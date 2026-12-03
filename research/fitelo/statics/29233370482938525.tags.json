@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "What's Your Weight-loss Blocker?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c37",
+    "product": "Body Map Review, 50+ factors, Rs 199",
+    "one_line": "A question headline over an overhead photo of hands on a laptop with coffee, a Body Map Review at 199 rupees, was 499, and three coral pills.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

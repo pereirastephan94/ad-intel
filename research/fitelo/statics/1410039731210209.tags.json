@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Fitelo 10X Cashback offer",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c38",
+    "product": "Weight-loss coaching, 10X cashback",
+    "one_line": "A man in a Fitelo polo, arms crossed, beside \"Fitelo 10X Cashback offer: lose weight and get 10 times your money back\", first 100 customers only.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

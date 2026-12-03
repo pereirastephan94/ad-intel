@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Same Price, Different Results.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c33",
+    "product": "Fitelo weight-loss plan, Rs 60 a day",
+    "one_line": "A two-column table sets \"Your Daily Coffee\" against the Fitelo plan at 60 rupees a day, with visible fat loss in 30 days and a 5-year warranty.",
+    "script_twin": null,
+    "offer_also": [
+      "cashback",
+      "other"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

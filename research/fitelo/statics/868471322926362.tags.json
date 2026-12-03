@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Know How to LOSE YOUR EXTRA KGS AT JUST 499/- 199",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c24",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A black card with no person: \"Know How to lose your extra kgs at just 499 (struck) 199\", a Body Map Review, first 100 customers only, Book now.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

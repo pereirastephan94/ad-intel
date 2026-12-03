@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "customer",
+    "founder_evidence": "image text: \"Simran Lost 27 kgs\"; \"The shown transformation is of real fitelo user\"",
+    "hook": "offer",
+    "hook_text": "Fitelo Plans Starts At ₹1800 /Month",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c29",
+    "product": "Fitelo weight-loss plans, from Rs 1800 a month",
+    "one_line": "A named woman, Simran, \"lost 27 kgs\" in two cut-outs, with a wedding-hall background, plans from 1800 rupees a month and a small \"real, not AI\" line.",
+    "script_twin": null,
+    "offer_also": [
+      "cashback"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

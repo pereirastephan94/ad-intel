@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "78 Slots Left At ₹199",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c26",
+    "product": "Body Map Review, 50+ factors, Rs 199",
+    "one_line": "A man in a Fitelo polo points at \"78 Slots Left At ₹199\" over a Body Map Review with three bullets and a Book your slot button; no was-price.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

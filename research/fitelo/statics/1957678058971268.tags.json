@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Fitelo Weight Loss Plans Now at Just ₹1800 /MONTH",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c30",
+    "product": "Fitelo weight-loss plans, from Rs 1800 a month",
+    "one_line": "A maroon card over a faint wall of customer photos: weight-loss plans now at just 1800 rupees a month, visible results in 30 days, a 5-year warranty, this week only.",
+    "script_twin": null,
+    "offer_also": [
+      "discount"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

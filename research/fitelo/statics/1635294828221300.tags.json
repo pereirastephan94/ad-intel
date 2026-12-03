@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "FIND YOUR WEIGHT LOSS BLOCKER",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c25",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A man in a Fitelo polo points at \"Find your weight loss blocker\", a Body Map Consultation at 199 rupees, was 499, with 2 lakh+ transformations and 99.8% satisfaction.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

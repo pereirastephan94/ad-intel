@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "customer",
+    "founder_evidence": "image text: \"BHAWANA 7 kg in 25 days\" (no label says customer)",
+    "hook": "number_claim",
+    "hook_text": "Lose upto 10 kg before your wedding",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c32",
+    "product": "Weight-loss plans, up to 30% off, 15 to 21 Nov",
+    "one_line": "A bride in a pink lehenga beside \"Lose upto 10 kg before your wedding\", \"BHAWANA 7 kg in 25 days\" and \"Upto 30% off ... 15th Nov - 21st Nov\".",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

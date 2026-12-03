@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "customer",
+    "founder_evidence": "image text: review card \"Gurmeet Kaur ... After my weight-loss journey, people now call me Santoor Mumma!\"",
+    "hook": "offer",
+    "hook_text": "Weight Loss Plans Now at ₹1800 /MONTH",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c39",
+    "product": "Fitelo weight-loss plans, from Rs 1800 a month",
+    "one_line": "A five-star review card by \"Gurmeet Kaur\" beside a smiling woman, then weight-loss plans at 1800 rupees a month, results in 30 days and a 5-year warranty.",
+    "script_twin": null,
+    "offer_also": [
+      "discount"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "face"
+    ],
+    "human_checked": false
+  }
+}
