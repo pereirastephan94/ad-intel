@@ -3,14 +3,13 @@
 Read this first, whatever model you are. It replaces NIGHT_PLAN.md as the working instructions (NIGHT_PLAN.md is the history).
 You are the lead session. Your job is to keep the pipeline moving and report to the owner in short, plain messages. You do not do the heavy work yourself.
 
-## COS status (updated 23 Nov 10:15 UTC)
-- Running: rr-pull.sh (restarted 10:12 UTC; it had sat idle 00:50 to 08:12 after a machine restart), scratch = /tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad, log sample.log.
-- Running (11:00 UTC): Opus agent on Atomberg vs Qubo; Sonnet agent on Cult.fit's 8 new write-ups; prepare + retranscribe for Mokobara (31 ads), DailyObjects (30), GIVA (57), log prep3.log. CaratLane: no ads yet.
-- Done 23 Nov: Qubo write-ups (23 videos, 12 images), idea pass (31 ideas), TAGGING rulings review 7.
-- Done: SSB vs Mesa page built (rubric 47 of 48). Artifact publish was denied, so it went to the owner as a file: deliverables/ssb-vs-mesa.html. Atomberg idea pass; SSB idea pass; Mesa extras.json; Qubo prepare + retranscribe.
+## COS status (updated 3 Dec UTC)
+- Puller restarted 3 Dec after sitting idle since 25 Nov 21:55 (container restart). Restarts keep killing it: check it first on every wake. scratch = /tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad, log sample.log. CaratLane first in the list (still no ads).
+- Running: Opus agent on Mokobara vs DailyObjects; Sonnet agents on GIVA idea pass and Fitelo's 24 new image write-ups.
+- Done: write-ups and idea passes for Qubo, Mokobara, DailyObjects, Cult.fit (60 ads); GIVA write-ups (22 videos, 29 images). SSB vs Mesa built (47 of 48), publish denied, sent as file deliverables/ssb-vs-mesa.html.
+- Next: GIVA vs CaratLane once CaratLane has ads; refresh page 1 (Stable Money vs Wint Wealth) on new ads.
 - Blocked: send_message to the original session (trusted device) and to SSB PG COS2 (denied).
-- 25 Nov 20:12 UTC: puller restarted after sitting idle since 23 Nov 12:04 (worker restart). Mokobara, DailyObjects, GIVA prepared and retranscribed; next their write-ups. Cult.fit idea pass refreshed (60 ads); next rebuild page 2.
-- Published by COS: Atomberg vs Qubo https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h (47 of 48). Mesa teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Prompt doc for others: Google Doc "Competitor ad teardown: prompt for Claude".
+- Published by COS: Atomberg vs Qubo https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h (47 of 48); Cult.fit vs Fitelo republished 3 Dec at its link (47 of 48, 60 Cult.fit ads). Mesa teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Prompt doc for others: Google Doc "Competitor ad teardown: prompt for Claude".
 
 ## Who does what (model policy, set by the owner on 20 Nov)
 | Work | Who | Notes |
