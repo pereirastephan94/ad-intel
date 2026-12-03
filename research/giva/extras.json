@@ -1,0 +1,205 @@
+{
+  "product_mix": {
+    "items": [
+      [
+        "Everyday 925 silver jewellery (mixed pieces)",
+        57
+      ],
+      [
+        "Black Friday sale, silver up to 30% off",
+        8
+      ],
+      [
+        "Price-drop bestsellers, silver up to 50% off",
+        3
+      ],
+      [
+        "GIVA Men",
+        2
+      ],
+      [
+        "Heer by GIVA, gold with lab-grown diamonds",
+        2
+      ],
+      [
+        "Thalassa summer collection",
+        1
+      ],
+      [
+        "Boxed gift set, Buy 2 Get 15% off",
+        1
+      ]
+    ],
+    "note": "Fifty-seven of 74 ads sell the everyday silver range, eight carry the Black Friday sale, three the price-drop bestsellers, two GIVA Men, two Heer gold with lab-grown diamonds, one the Thalassa collection and one a boxed gift set; no ad states a price for a piece and 17 image ads have no write-up."
+  },
+  "series": [
+    {
+      "name": "NEW15, the first-order code",
+      "ads": [
+        "1131794193178758",
+        "1247021461306981",
+        "1044702731949010"
+      ],
+      "note": "Forty of 74 ads carry the code; 15 ad texts say first order or purchase, 12 say 999 or above and 10 say neither."
+    },
+    {
+      "name": "Black Friday, up to 30% off from 25th November",
+      "ads": [
+        "2121373598516440",
+        "29568214479481422",
+        "1139674745449811"
+      ],
+      "note": "Eight ads, four films with different hooks and one shared end card, started 2026-11-20 to 2026-11-25; the films went live before the card's start date."
+    },
+    {
+      "name": "Prices crashed and price-drop messages",
+      "ads": [
+        "28639760969013348",
+        "4478219495729119",
+        "1645445383702495"
+      ],
+      "note": "Seven ads built on lower prices through a code or an up to claim, with no price shown; started 2026-10-12 to 2026-11-23."
+    },
+    {
+      "name": "One packshot, several ad texts",
+      "ads": [
+        "1722129616005913",
+        "2184648058837460",
+        "29384831454466431"
+      ],
+      "note": "The same plain ball studs sit under five ads and four different messages; pearl-style studs, a heart pendant and a teal ring repeat the pattern."
+    },
+    {
+      "name": "Police and evidence skits",
+      "ads": [
+        "1457780296455244",
+        "1695791128841991"
+      ],
+      "note": "A 911 call about GIVA as the thief of attention and a red-handed police skit for GIVA Men; both carry #AD."
+    },
+    {
+      "name": "Getting ready against the clock",
+      "ads": [
+        "1247021461306981",
+        "1181938367564348",
+        "1618294676370194"
+      ],
+      "note": "Four ads in which a woman is late or has 30 minutes and grabs GIVA pieces; both films end on a Silver, Gold, Lab Grown Diamonds card."
+    },
+    {
+      "name": "9 to 5 pair",
+      "ads": [
+        "1132227376365400",
+        "3361006940750709"
+      ],
+      "note": "Two phone-style films started 2026-11-17, one a calm monologue and one a rant, both landing on the all-products page."
+    },
+    {
+      "name": "Silent brand films with no offer",
+      "ads": [
+        "1796770731264473",
+        "1382365270334356",
+        "1607038831146627"
+      ],
+      "note": "Four ads with no speech and a GIVA end card; three carry the hashtag GIVA jewellery exchange fest, which no ad explains."
+    },
+    {
+      "name": "Creator-style ads",
+      "ads": [
+        "1131794193178758",
+        "39690423243905854",
+        "1125336073326009"
+      ],
+      "note": "Two first-person Wishlink ads and one that credits a handle in the ad text; no name is given on screen."
+    },
+    {
+      "name": "Store-count end card",
+      "ads": [
+        "3361006940750709",
+        "1641202894463916",
+        "2121373598516440"
+      ],
+      "note": "Ten ads on nine films end on 3000+ Fresh Styles, a store count and Lifetime Plating; three say 350+ Stores and seven say 400 Stores."
+    },
+    {
+      "name": "Four-platform catalogue set",
+      "ads": [
+        "2355454198624112",
+        "1129714790039248",
+        "1918847275968250"
+      ],
+      "note": "Ten catalogue ads add WhatsApp to Facebook, Instagram and Threads, started 2026-11-11 to 2026-11-24; eight have no write-up."
+    },
+    {
+      "name": "Unfilled catalogue placeholders",
+      "ads": [
+        "1801625404293475",
+        "1392592016276824",
+        "1375837511426625"
+      ],
+      "note": "Twenty-seven ads carry a product-name placeholder headline and five carry a placeholder as the whole ad text; all five were tagged from the creative alone."
+    }
+  ],
+  "contradictions": [
+    {
+      "text": "The end cards say 350+ Stores in three films and 400 Stores in six, and ten catalogue ad texts say 400+ stores; a 350+ card started three days after a 400 card.",
+      "ads": [
+        "3361006940750709",
+        "1519936816608280",
+        "1641202894463916",
+        "2121373598516440"
+      ]
+    },
+    {
+      "text": "One ad text says 1 Crore+ happy customers and two others say 20 lakh+, with no source for either.",
+      "ads": [
+        "1792767265096075",
+        "1129714790039248",
+        "1785047006039991"
+      ]
+    },
+    {
+      "text": "NEW15 is a first-order code in 15 ad texts, needs 999 or more in 12, states no condition in 10, and shows only star T&C apply on two silent clips.",
+      "ads": [
+        "1655569609248443",
+        "1401649552159470",
+        "1375837511426625",
+        "1801625404293475"
+      ]
+    },
+    {
+      "text": "Lifetime plating and a 6-month warranty sit side by side with no terms, and the Black Friday cards print Lifetime Plating beside an unreadable T&C line.",
+      "ads": [
+        "1247021461306981",
+        "1132227376365400",
+        "39690423243905854"
+      ]
+    },
+    {
+      "text": "Silver is the headline claim over pieces that are gold-toned or rose-gold in five ads.",
+      "ads": [
+        "1796770731264473",
+        "1140822805300303",
+        "1457780296455244",
+        "1655569609248443",
+        "1392592016276824"
+      ]
+    },
+    {
+      "text": "Four Black Friday films say starting 25th November from 20 to 22 November, one calls up to 30% the biggest deals of the year while up to 50% ran earlier, and one catalogue ad says no code needed while others still give NEW15.",
+      "ads": [
+        "2338917666965850",
+        "1139674745449811",
+        "1918847275968250",
+        "1645445383702495"
+      ]
+    },
+    {
+      "text": "The Heer ads say 0 making charges as an asterisked card with unreadable terms, as a headline reading up to 0, and as 0% on the entire collection.",
+      "ads": [
+        "2313116952778069",
+        "3084999575164828"
+      ]
+    }
+  ]
+}
