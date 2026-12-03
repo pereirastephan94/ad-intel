@@ -1,0 +1,90 @@
+"""Writes series.json for Mokobara (A) vs DailyObjects (B) from concept ids.
+Every series follows research/<brand>/concepts.md "Series and recurring devices"; ids are listed in full here
+(extras.json lists only three examples each), and each count is checked against the figure concepts.md gives
+(the script stops if one differs). DailyObjects' c22 has no write-up, so its one ad is added by library id.
+Shared devices that cut across ideas are read in lines on the page and kept out of the leaning score:
+Mokobara's "Fridayest of Fridays" ad text (12 ads), DailyObjects' silent films (15) and creator-style ad text (13).
+Usage: python3 make_series.py <out series.json>"""
+import json
+import sys
+from pathlib import Path
+
+R = Path(__file__).resolve().parents[2]
+
+
+def load(b):
+    ads = json.loads((R / b / "ads.json").read_text())
+    cid = {}
+    for k, a in ads.items():
+        f = (R / b / "videos" / a["video_asset"] / "tags.json") if a.get("video_asset") else (R / b / "statics" / f"{k}.tags.json")
+        cid[k] = json.loads(f.read_text())["tags"].get("concept_id") if f.exists() else None
+    return ads, cid
+
+
+A, ca = load("mokobara")
+B, cb = load("dailyobjects")
+
+
+def by_c(c, prefix, nums):
+    want = {f"{prefix}-c{n:02d}" for n in nums}
+    return [k for k in sorted(c) if c[k] in want]
+
+
+fridayest = [k for k in sorted(A) if "Fridayest of Fridays" in (A[k].get("body") or "")]
+assert len(fridayest) == 12  # shared ad text across three ideas: read in a line, not scored
+silent_b = ["1587769119420000", "28604292765855047", "1436336131960853", "2551011332075229", "1737526587462512",
+            "2147362132562237", "1145242458447678", "2118286432127187", "1486987706827415", "2515782665895946",
+            "2219639381939147", "2006853093331617", "1015591378165168", "1045706445147837", "1136260058896288"]
+assert len(silent_b) == 15 and all(k in B for k in silent_b)
+C22 = "3068383610032307"  # DailyObjects DCO ad with no video asset and no write-up (concepts.md c22)
+assert C22 in B and cb[C22] is None
+
+series = {
+    "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
+    "A": [
+        {"name": "Black Friday receipt series", "ads": by_c(ca, "MK", [20, 21]),
+         "note": "Nine ads on one yellow receipt template with the product swapped: four animated, five still, eight products, started 19 and 20 Nov 2026; every one under an up to 60% OFF tag, cuts 28.6 to 59.1 percent."},
+        {"name": "24k Mokogram collection", "ads": by_c(ca, "MK", [12, 13, 14, 15, 16, 17]),
+         "note": "Eight ads for the gold-monogram wallets: six Be caught in 24k cards started together on 24 Oct 2026, two silent films after; five cards show a price."},
+        {"name": "Black Friday voice reviews", "ads": by_c(ca, "MK", [1, 2, 3, 4, 5]),
+         "note": "Five vertical videos of 26 to 37 seconds with a woman's voice, started 19 to 21 Nov 2026; four sell luggage and one a tote; none shows a price."},
+        {"name": "Model cards with a struck price", "ads": by_c(ca, "MK", [6, 7, 8, 9, 10]),
+         "note": "Five backpack image ads: a model and a small struck-through price, cuts of 29 to 44 percent; three launch cards from 13 and 18 Nov and two catalogue cards from May."},
+        {"name": "Catalogue placeholders", "ads": by_c(ca, "MK", [9, 10, 11]),
+         "note": "Three backpack catalogue ads with an unfilled product-name headline, live 189 to 200 days, the oldest in the sample."},
+        {"name": "Whole-store sale, no product", "ads": by_c(ca, "MK", [18, 19]),
+         "note": "A warehouse animation and two fake content-warning cards that name no product and no price, only up to 60% off."},
+    ],
+    "B": [
+        {"name": "iPhone 18 case set", "ads": by_c(cb, "DO", [6, 7, 8, 9, 10, 11]),
+         "note": "Six ads to the iPhone 18 collection, started 14 Sep to 4 Nov 2026: two silent brand films live 70 days and four creator-style ads."},
+        {"name": "Loop power banks", "ads": by_c(cb, "DO", [17, 18, 19, 20, 21]) + [C22],
+         "note": "Six ads for one power bank, from an 81-second creator test to a silent climbing film, started 30 Sep to 5 Nov 2026; one has no write-up."},
+        {"name": "Array desk organiser", "ads": by_c(cb, "DO", [24, 25, 26, 27]),
+         "note": "Three films for one organiser in three colours, plus a desk build that uses it, started 16 Oct to 13 Nov 2026."},
+        {"name": "Stack ecosystem collection", "ads": by_c(cb, "DO", [12, 13, 14]),
+         "note": "Three ads to the Stack page, started 4 and 12 Nov 2026: a silent unboxing, a presenter and a creator's day."},
+        {"name": "Pivot studio pack-ups", "ads": by_c(cb, "DO", [1, 2]),
+         "note": "Two silent studio films of a person packing a named Pivot backpack, one ad-text line, live 125 and 91 days: the two oldest bag ads."},
+        {"name": "Discount code", "ads": by_c(cb, "DO", [8, 17]),
+         "note": "One creator code in the ad text of a Loop test and a Stack case video, with no amount and no end date."},
+        {"name": "What's in my bag", "ads": by_c(cb, "DO", [21, 30]),
+         "note": "Two bag-reveal talking heads that link to the home page and name the brand little or never."},
+        {"name": "Gifting pair", "ads": by_c(cb, "DO", [28, 29]),
+         "note": "Two gifting ads started 4 and 5 Nov 2026, days before Diwali (8 Nov); only one says Diwali."},
+        {"name": "Artist-collection pair", "ads": by_c(cb, "DO", [15, 16]),
+         "note": "A silent Halloween scene and a 68-second Hindi film about a hand-painting artist, each to an artist's case page."},
+    ],
+}
+
+expect = {"Black Friday receipt series": 9, "24k Mokogram collection": 8, "Black Friday voice reviews": 5,
+          "Model cards with a struck price": 5, "Catalogue placeholders": 3, "Whole-store sale, no product": 3,
+          "iPhone 18 case set": 6, "Loop power banks": 6, "Array desk organiser": 4, "Stack ecosystem collection": 3,
+          "Pivot studio pack-ups": 2, "Discount code": 2, "What's in my bag": 2, "Gifting pair": 2, "Artist-collection pair": 2}
+for side in ("A", "B"):
+    for s in series[side]:
+        n = len(s["ads"])
+        assert n == expect[s["name"]], (s["name"], n)
+        print(side, s["name"], n)
+Path(sys.argv[1]).write_text(json.dumps(series, indent=1, ensure_ascii=False))
+print("wrote", sys.argv[1])

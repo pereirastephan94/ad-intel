@@ -1,0 +1,159 @@
+{
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
+ "A": [
+  {
+   "name": "Black Friday receipt series",
+   "ads": [
+    "1407990971415347",
+    "1482740150489154",
+    "1489721833224639",
+    "1890081169096371",
+    "2013639655972253",
+    "2447533589388378",
+    "29016083868062139",
+    "29041923218770272",
+    "3514919895347383"
+   ],
+   "note": "Nine ads on one yellow receipt template with the product swapped: four animated, five still, eight products, started 19 and 20 Nov 2026; every one under an up to 60% OFF tag, cuts 28.6 to 59.1 percent."
+  },
+  {
+   "name": "24k Mokogram collection",
+   "ads": [
+    "1021945340935116",
+    "1124103903331394",
+    "1129518416116691",
+    "1683853953096506",
+    "1693166149181935",
+    "2165847847350860",
+    "878789688629860",
+    "933467106302386"
+   ],
+   "note": "Eight ads for the gold-monogram wallets: six Be caught in 24k cards started together on 24 Oct 2026, two silent films after; five cards show a price."
+  },
+  {
+   "name": "Black Friday voice reviews",
+   "ads": [
+    "1012290901232963",
+    "1208699715201102",
+    "1599986681883967",
+    "1945273759767684",
+    "2279621895937402"
+   ],
+   "note": "Five vertical videos of 26 to 37 seconds with a woman's voice, started 19 to 21 Nov 2026; four sell luggage and one a tote; none shows a price."
+  },
+  {
+   "name": "Model cards with a struck price",
+   "ads": [
+    "1163239279410812",
+    "1771069263997569",
+    "1850971816029084",
+    "1939849083329283",
+    "909923322059807"
+   ],
+   "note": "Five backpack image ads: a model and a small struck-through price, cuts of 29 to 44 percent; three launch cards from 13 and 18 Nov and two catalogue cards from May."
+  },
+  {
+   "name": "Catalogue placeholders",
+   "ads": [
+    "1594583851628685",
+    "1939849083329283",
+    "909923322059807"
+   ],
+   "note": "Three backpack catalogue ads with an unfilled product-name headline, live 189 to 200 days, the oldest in the sample."
+  },
+  {
+   "name": "Whole-store sale, no product",
+   "ads": [
+    "1470837681915878",
+    "1713882737000808",
+    "1818147429651588"
+   ],
+   "note": "A warehouse animation and two fake content-warning cards that name no product and no price, only up to 60% off."
+  }
+ ],
+ "B": [
+  {
+   "name": "iPhone 18 case set",
+   "ads": [
+    "1082503661262265",
+    "1145242458447678",
+    "1737526587462512",
+    "2118286432127187",
+    "2147362132562237",
+    "4594272790820701"
+   ],
+   "note": "Six ads to the iPhone 18 collection, started 14 Sep to 4 Nov 2026: two silent brand films live 70 days and four creator-style ads."
+  },
+  {
+   "name": "Loop power banks",
+   "ads": [
+    "1757183232006825",
+    "1788239835589553",
+    "2006853093331617",
+    "2219639381939147",
+    "28858961853760943",
+    "3068383610032307"
+   ],
+   "note": "Six ads for one power bank, from an 81-second creator test to a silent climbing film, started 30 Sep to 5 Nov 2026; one has no write-up."
+  },
+  {
+   "name": "Array desk organiser",
+   "ads": [
+    "1045706445147837",
+    "1136260058896288",
+    "1626584954996932",
+    "28976750415325681"
+   ],
+   "note": "Three films for one organiser in three colours, plus a desk build that uses it, started 16 Oct to 13 Nov 2026."
+  },
+  {
+   "name": "Stack ecosystem collection",
+   "ads": [
+    "1486987706827415",
+    "1668887338277124",
+    "40409194465345644"
+   ],
+   "note": "Three ads to the Stack page, started 4 and 12 Nov 2026: a silent unboxing, a presenter and a creator's day."
+  },
+  {
+   "name": "Pivot studio pack-ups",
+   "ads": [
+    "1587769119420000",
+    "28604292765855047"
+   ],
+   "note": "Two silent studio films of a person packing a named Pivot backpack, one ad-text line, live 125 and 91 days: the two oldest bag ads."
+  },
+  {
+   "name": "Discount code",
+   "ads": [
+    "1082503661262265",
+    "28858961853760943"
+   ],
+   "note": "One creator code in the ad text of a Loop test and a Stack case video, with no amount and no end date."
+  },
+  {
+   "name": "What's in my bag",
+   "ads": [
+    "1757183232006825",
+    "973511655827179"
+   ],
+   "note": "Two bag-reveal talking heads that link to the home page and name the brand little or never."
+  },
+  {
+   "name": "Gifting pair",
+   "ads": [
+    "1115933941189997",
+    "1140221508518281"
+   ],
+   "note": "Two gifting ads started 4 and 5 Nov 2026, days before Diwali (8 Nov); only one says Diwali."
+  },
+  {
+   "name": "Artist-collection pair",
+   "ads": [
+    "1664136018471636",
+    "2515782665895946"
+   ],
+   "note": "A silent Halloween scene and a 68-second Hindi film about a hand-painting artist, each to an artist's case page."
+  }
+ ]
+}

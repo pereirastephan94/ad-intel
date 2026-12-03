@@ -1,0 +1,6803 @@
+{
+ "meta": {
+  "snapshot_date": "2026-11-23",
+  "country": "IN",
+  "rules_version": "rows-v1",
+  "sample_rule": "Meta ads in India, live 22 to 23 Nov 2026 (UTC), taken in the Ad Library's own default order, not sorted by impressions. Mokobara: 31 of about 73 live ads; the first 30 of its all-ads view (after two empty tries) and the one ad its image-only view showed; its video-only view returned no ads twice (reporting about 61, then 33 video ads), so about 42 Mokobara ads are unseen. DailyObjects: the first 30 of about 63 live ads, all from its video-only view (which reported about 51); its all-ads view returned no ads three times and its image-only view twice, so its sample is 29 videos and one dynamic-creative ad with no write-up. Both samples are partial and unranked: shares say how each brand's first ads look, not what it pays most for.",
+  "sample_order": "default",
+  "sample_short": "Mokobara's are 31 of about 73 live ads, DailyObjects' 30 of about 63, in the Library's default order, not by impressions",
+  "brands": {
+   "A": {
+    "name": "Mokobara",
+    "dir": "research/mokobara",
+    "n": 31,
+    "n_video": 12,
+    "n_image": 19,
+    "unique_videos": 12,
+    "unclear": {
+     "video": 0,
+     "image": 0
+    },
+    "top30_all": {
+     "video": 12,
+     "image": 18,
+     "n": 30
+    }
+   },
+   "B": {
+    "name": "DailyObjects",
+    "dir": "research/dailyobjects",
+    "n": 30,
+    "n_video": 29,
+    "n_image": 1,
+    "unique_videos": 29,
+    "unclear": {
+     "video": 0,
+     "image": 1
+    },
+    "top30_all": null
+   }
+  },
+  "tag_check": {
+   "A": null,
+   "B": null
+  },
+  "thresholds": {
+   "present": 3,
+   "lead_ratio": 2,
+   "strong_ads": 8,
+   "strong_ideas": 3,
+   "thin_ads": 4,
+   "now_days": 30,
+   "small_base": 10
+  }
+ },
+ "rows": [
+  {
+   "id": "V1",
+   "label": "Person to camera",
+   "medium": "video",
+   "A": {
+    "n": 0,
+    "share": 0.0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "B": {
+    "n": 0,
+    "share": 0.0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "status": "neither",
+   "lead": null,
+   "ratio": null,
+   "evidence": "thin",
+   "small_base": true,
+   "cards": {
+    "A": [],
+    "B": []
+   }
+  },
+  {
+   "id": "V2",
+   "label": "Scene or story",
+   "medium": "video",
+   "A": {
+    "n": 0,
+    "share": 0.0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "B": {
+    "n": 3,
+    "share": 0.6,
+    "ideas": 3,
+    "median_days": 91,
+    "versions": 3,
+    "founder": 0,
+    "ad_ids": [
+     "1587769119420000",
+     "28604292765855047",
+     "1436336131960853"
+    ]
+   },
+   "status": "only_B",
+   "lead": "B",
+   "ratio": null,
+   "evidence": "thin",
+   "small_base": true,
+   "cards": {
+    "A": [],
+    "B": [
+     "1587769119420000",
+     "28604292765855047"
+    ]
+   }
+  },
+  {
+   "id": "V3",
+   "label": "Product or app demo",
+   "medium": "video",
+   "A": {
+    "n": 1,
+    "share": 0.25,
+    "ideas": 1,
+    "median_days": 4,
+    "versions": 1,
+    "founder": 0,
+    "ad_ids": [
+     "1945273759767684"
+    ]
+   },
+   "B": {
+    "n": 1,
+    "share": 0.2,
+    "ideas": 1,
+    "median_days": 24,
+    "versions": 1,
+    "founder": 0,
+    "ad_ids": [
+     "2312384699609513"
+    ]
+   },
+   "status": "neither",
+   "lead": null,
+   "ratio": null,
+   "evidence": "thin",
+   "small_base": true,
+   "cards": {
+    "A": [
+     "1945273759767684"
+    ],
+    "B": [
+     "2312384699609513"
+    ]
+   }
+  },
+  {
+   "id": "V4",
+   "label": "Text and motion",
+   "medium": "video",
+   "A": {
+    "n": 3,
+    "share": 0.75,
+    "ideas": 1,
+    "median_days": 3,
+    "versions": 3,
+    "founder": 0,
+    "ad_ids": [
+     "1482740150489154",
+     "1489721833224639",
+     "29041923218770272"
+    ]
+   },
+   "B": {
+    "n": 1,
+    "share": 0.2,
+    "ideas": 1,
+    "median_days": 27,
+    "versions": 1,
+    "founder": 0,
+    "ad_ids": [
+     "2551011332075229"
+    ]
+   },
+   "status": "only_A",
+   "lead": "A",
+   "ratio": null,
+   "evidence": "thin",
+   "small_base": true,
+   "cards": {
+    "A": [
+     "1482740150489154"
+    ],
+    "B": [
+     "2551011332075229"
+    ]
+   }
+  },
+  {
+   "id": "I1",
+   "label": "Offer-led",
+   "medium": "image",
+   "A": {
+    "n": 1,
+    "share": 0.1429,
+    "ideas": 1,
+    "median_days": 4,
+    "versions": 1,
+    "founder": 0,
+    "ad_ids": [
+     "1407990971415347"
+    ]
+   },
+   "B": {
+    "n": 0,
+    "share": 0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "status": "neither",
+   "lead": null,
+   "ratio": null,
+   "evidence": "thin",
+   "small_base": true,
+   "cards": {
+    "A": [
+     "1407990971415347"
+    ],
+    "B": []
+   }
+  },
+  {
+   "id": "I2",
+   "label": "Product or people",
+   "medium": "image",
+   "A": {
+    "n": 6,
+    "share": 0.8571,
+    "ideas": 6,
+    "median_days": 99.5,
+    "versions": 8,
+    "founder": 0,
+    "ad_ids": [
+     "909923322059807",
+     "1939849083329283",
+     "1594583851628685",
+     "1771069263997569",
+     "1850971816029084",
+     "1163239279410812"
+    ]
+   },
+   "B": {
+    "n": 0,
+    "share": 0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "status": "only_A",
+   "lead": "A",
+   "ratio": null,
+   "evidence": "moderate",
+   "small_base": true,
+   "cards": {
+    "A": [
+     "909923322059807",
+     "1939849083329283"
+    ],
+    "B": []
+   }
+  },
+  {
+   "id": "I3",
+   "label": "Proof",
+   "medium": "image",
+   "A": {
+    "n": 0,
+    "share": 0.0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "B": {
+    "n": 0,
+    "share": 0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "status": "neither",
+   "lead": null,
+   "ratio": null,
+   "evidence": "thin",
+   "small_base": true,
+   "cards": {
+    "A": [],
+    "B": []
+   }
+  }
+ ],
+ "rows_all": [
+  {
+   "id": "V1",
+   "label": "Person to camera",
+   "medium": "video",
+   "A": {
+    "n": 1,
+    "share": 0.0833,
+    "ideas": 1,
+    "median_days": 2,
+    "versions": 1,
+    "founder": 0,
+    "ad_ids": [
+     "2279621895937402"
+    ]
+   },
+   "B": {
+    "n": 8,
+    "share": 0.2759,
+    "ideas": 8,
+    "median_days": 21.0,
+    "versions": 8,
+    "founder": 0,
+    "ad_ids": [
+     "1082503661262265",
+     "1788239835589553",
+     "1757183232006825",
+     "1626584954996932",
+     "973511655827179",
+     "4594272790820701",
+     "1668887338277124",
+     "1115933941189997"
+    ]
+   },
+   "status": "only_B",
+   "lead": "B",
+   "ratio": null,
+   "evidence": "strong",
+   "small_base": false,
+   "cards": {
+    "A": [
+     "2279621895937402"
+    ],
+    "B": [
+     "1082503661262265",
+     "1788239835589553"
+    ]
+   }
+  },
+  {
+   "id": "V2",
+   "label": "Scene or story",
+   "medium": "video",
+   "A": {
+    "n": 1,
+    "share": 0.0833,
+    "ideas": 1,
+    "median_days": 10,
+    "versions": 1,
+    "founder": 0,
+    "ad_ids": [
+     "2165847847350860"
+    ]
+   },
+   "B": {
+    "n": 7,
+    "share": 0.2414,
+    "ideas": 7,
+    "median_days": 42,
+    "versions": 7,
+    "founder": 0,
+    "ad_ids": [
+     "1587769119420000",
+     "28604292765855047",
+     "2219639381939147",
+     "1436336131960853",
+     "2515782665895946",
+     "2118286432127187",
+     "1664136018471636"
+    ]
+   },
+   "status": "only_B",
+   "lead": "B",
+   "ratio": null,
+   "evidence": "moderate",
+   "small_base": false,
+   "cards": {
+    "A": [
+     "2165847847350860"
+    ],
+    "B": [
+     "1587769119420000",
+     "28604292765855047"
+    ]
+   }
+  },
+  {
+   "id": "V3",
+   "label": "Product or app demo",
+   "medium": "video",
+   "A": {
+    "n": 5,
+    "share": 0.4167,
+    "ideas": 5,
+    "median_days": 3,
+    "versions": 5,
+    "founder": 0,
+    "ad_ids": [
+     "1124103903331394",
+     "1945273759767684",
+     "1208699715201102",
+     "1012290901232963",
+     "1599986681883967"
+    ]
+   },
+   "B": {
+    "n": 9,
+    "share": 0.3103,
+    "ideas": 9,
+    "median_days": 18,
+    "versions": 9,
+    "founder": 0,
+    "ad_ids": [
+     "1045706445147837",
+     "28858961853760943",
+     "2312384699609513",
+     "40409194465345644",
+     "1140221508518281",
+     "2006853093331617",
+     "28976750415325681",
+     "1486987706827415",
+     "1136260058896288"
+    ]
+   },
+   "status": "even",
+   "lead": null,
+   "ratio": 1.34,
+   "evidence": "strong",
+   "small_base": false,
+   "cards": {
+    "A": [
+     "1124103903331394",
+     "1945273759767684"
+    ],
+    "B": [
+     "1045706445147837",
+     "28858961853760943"
+    ]
+   }
+  },
+  {
+   "id": "V4",
+   "label": "Text and motion",
+   "medium": "video",
+   "A": {
+    "n": 5,
+    "share": 0.4167,
+    "ideas": 2,
+    "median_days": 3,
+    "versions": 6,
+    "founder": 0,
+    "ad_ids": [
+     "1470837681915878",
+     "1482740150489154",
+     "1489721833224639",
+     "1890081169096371",
+     "29041923218770272"
+    ]
+   },
+   "B": {
+    "n": 5,
+    "share": 0.1724,
+    "ideas": 5,
+    "median_days": 70,
+    "versions": 5,
+    "founder": 0,
+    "ad_ids": [
+     "1015591378165168",
+     "1737526587462512",
+     "2147362132562237",
+     "2551011332075229",
+     "1145242458447678"
+    ]
+   },
+   "status": "A_lead",
+   "lead": "A",
+   "ratio": 2,
+   "evidence": "moderate",
+   "small_base": false,
+   "cards": {
+    "A": [
+     "1470837681915878",
+     "1482740150489154"
+    ],
+    "B": [
+     "1015591378165168",
+     "1737526587462512"
+    ]
+   }
+  },
+  {
+   "id": "I1",
+   "label": "Offer-led",
+   "medium": "image",
+   "A": {
+    "n": 5,
+    "share": 0.2632,
+    "ideas": 1,
+    "median_days": 4,
+    "versions": 6,
+    "founder": 0,
+    "ad_ids": [
+     "2447533589388378",
+     "3514919895347383",
+     "1407990971415347",
+     "2013639655972253",
+     "29016083868062139"
+    ]
+   },
+   "B": {
+    "n": 0,
+    "share": 0.0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "status": "only_A",
+   "lead": "A",
+   "ratio": null,
+   "evidence": "thin",
+   "small_base": true,
+   "cards": {
+    "A": [
+     "2447533589388378"
+    ],
+    "B": []
+   }
+  },
+  {
+   "id": "I2",
+   "label": "Product or people",
+   "medium": "image",
+   "A": {
+    "n": 14,
+    "share": 0.7368,
+    "ideas": 11,
+    "median_days": 30.0,
+    "versions": 21,
+    "founder": 0,
+    "ad_ids": [
+     "909923322059807",
+     "1939849083329283",
+     "1594583851628685",
+     "1129518416116691",
+     "933467106302386",
+     "1693166149181935",
+     "878789688629860",
+     "1021945340935116",
+     "1683853953096506",
+     "1771069263997569",
+     "1850971816029084",
+     "1163239279410812",
+     "1713882737000808",
+     "1818147429651588"
+    ]
+   },
+   "B": {
+    "n": 0,
+    "share": 0.0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "status": "only_A",
+   "lead": "A",
+   "ratio": null,
+   "evidence": "moderate",
+   "small_base": true,
+   "cards": {
+    "A": [
+     "909923322059807",
+     "1939849083329283"
+    ],
+    "B": []
+   }
+  },
+  {
+   "id": "I3",
+   "label": "Proof",
+   "medium": "image",
+   "A": {
+    "n": 0,
+    "share": 0.0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "B": {
+    "n": 0,
+    "share": 0.0,
+    "ideas": 0,
+    "median_days": null,
+    "versions": 0,
+    "founder": 0,
+    "ad_ids": []
+   },
+   "status": "neither",
+   "lead": null,
+   "ratio": null,
+   "evidence": "thin",
+   "small_base": true,
+   "cards": {
+    "A": [],
+    "B": []
+   }
+  }
+ ],
+ "focus": {
+  "key": "bags",
+  "label": "Bags",
+  "shared": [
+   "bags"
+  ],
+  "brands": {
+   "A": {
+    "n": 11,
+    "n_video": 4,
+    "n_image": 7,
+    "ideas": 9
+   },
+   "B": {
+    "n": 5,
+    "n_video": 5,
+    "n_image": 0,
+    "ideas": 5
+   }
+  }
+ },
+ "products": {
+  "counts": {
+   "A": {
+    "bags": 11,
+    "wallet": 10,
+    "luggage": 7,
+    "sale_no_product": 3
+   },
+   "B": {
+    "phone_case": 9,
+    "power_bank": 6,
+    "bags": 5,
+    "desk_organiser": 4,
+    "gift_mix": 3,
+    "artist_case": 2,
+    "node": 1
+   }
+  },
+  "labels": {
+   "bags": "Bags",
+   "wallet": "Wallets and card cases",
+   "luggage": "Luggage",
+   "sale_no_product": "Whole-store sale, no product",
+   "phone_case": "Phone cases and Stack add-ons",
+   "power_bank": "Loop power banks",
+   "desk_organiser": "Desk organisers",
+   "gift_mix": "Gifting and work-bag mixes",
+   "artist_case": "Artist-collection phone cases",
+   "node": "Node wireless chargers",
+   "site_moko_other": "Slings, travel accessories, tracker",
+   "site_do_other": "Watch bands, sleeves, chargers, stationery"
+  },
+  "site": {
+   "fetched": "2026-12-03",
+   "A": [
+    {
+     "key": "bags",
+     "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999), Rogue ₹9,999 (₹13,999), Transit Briefcase ₹5,499 (₹8,999), Sunflower Tote ₹6,999 (₹10,999) on 3 Dec",
+     "url": "https://mokobara.com/collections/bags-and-backpacks/products/beetle-toggle-backpack"
+    },
+    {
+     "key": "wallet",
+     "claim": "The Stash wallets: \"Crafted with soft, natural-grain leather.\", \"RFID protected.\", 12 months warranty; Bifold ₹2,199 (24k colours ₹2,499), Card Case ₹1,799 (24k ₹1,999); wallets are excluded from the 30-day trial",
+     "url": "https://mokobara.com/products/stash-bifold"
+    },
+    {
+     "key": "luggage",
+     "claim": "Transit range: \"3 Years Warranty\", TSA-approved lock; free airline damage cover with luggage; Transit Set of 3 ₹16,999 (₹38,999) on 3 Dec",
+     "url": "https://mokobara.com/collections/explore-transit-luggage/products/the-transit-luggage-set-of-3"
+    },
+    {
+     "key": "sale_no_product",
+     "claim": "The home page on 3 Dec shows no Black Friday page or banner; the menu lists a Clearance Sale",
+     "url": "https://mokobara.com/collections/clearance-sale-3-0",
+     "status": "unclear"
+    },
+    {
+     "key": "site_moko_other",
+     "claim": "Slings and crossbodies, packing cubes, the Moko Tracker (₹2,499, via Find My or Find Hub), gift cards",
+     "url": "https://mokobara.com/"
+    }
+   ],
+   "B": [
+    {
+     "key": "bags",
+     "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499). Lunar Daypack ₹3,999",
+     "url": "https://www.dailyobjects.com/pivot-taiga-backpack-basalt/dp?f=pid~BSLT-PVOT-TAIGA-BACKPACK"
+    },
+    {
+     "key": "phone_case",
+     "claim": "Stack: \"a modular system of phone accessories\"; Red Dot 2026, iF Design 2026 and European Product Design Award 2025 named; Leatherette for iPhone 18 Pro ₹2,499",
+     "url": "https://www.dailyobjects.com/collection?f=cname~stackecosystem,page~collection"
+    },
+    {
+     "key": "power_bank",
+     "claim": "The Loop: \"Qi2-Certified MagSafe-Compatible\" in 5,000, 10,000 and 20,000 mAh; 10,000 mAh ₹5,999 (₹8,499), 4.6 from 553 reviews",
+     "url": "https://www.dailyobjects.com/wireless-charger/lp?f=cid~1809,type~powerbank"
+    },
+    {
+     "key": "desk_organiser",
+     "claim": "The Array: \"Three trays, one compact footprint\", three colourways; ₹4,999",
+     "url": "https://www.dailyobjects.com/slate-array-desk-organiser"
+    },
+    {
+     "key": "artist_case",
+     "claim": "Artist MagSafe cases at ₹1,499; one page says \"seven expressions, three languages\"",
+     "url": "https://www.dailyobjects.com/collection?f=designer~kafeel-ji,hp_index~1,page~studio"
+    },
+    {
+     "key": "node",
+     "claim": "\"Meet Node. Modular wireless power, wherever you need it.\" Qi2.2 stand and 25W disc; no price in the served page",
+     "url": "https://www.dailyobjects.com/collection?f=cname~nodeecosystem,page~collection"
+    },
+    {
+     "key": "gift_mix",
+     "claim": "A gifting menu by occasion, relationship and price band, \"Gifts under 500\" to \"Gifts under 5000\"",
+     "url": "https://www.dailyobjects.com/"
+    },
+    {
+     "key": "wallet",
+     "claim": "The Analog RFID MagSafe card wallets, ₹2,499 and ₹2,999, plus men's and women's wallets; no sampled ad sells one",
+     "url": "https://www.dailyobjects.com/card-wallets/lp?f=cid~1302"
+    },
+    {
+     "key": "site_do_other",
+     "claim": "Watch bands, laptop sleeves, totes, crossbody and duffle bags, wireless chargers, stationery",
+     "url": "https://www.dailyobjects.com/"
+    }
+   ]
+  }
+ },
+ "lean": {
+  "A": {
+   "all": {
+    "n": 31,
+    "ideas_total": 21,
+    "top": [
+     {
+      "n": 5,
+      "versions": 6,
+      "longest_days": 4,
+      "products": [
+       "bags",
+       "luggage",
+       "wallet"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 9.63,
+      "lead_ad": "2447533589388378",
+      "rows": {
+       "I1": 5
+      },
+      "media": {
+       "image": 5
+      },
+      "idea": "MK-c21",
+      "ad_ids": [
+       "2447533589388378",
+       "3514919895347383",
+       "1407990971415347",
+       "2013639655972253",
+       "29016083868062139"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 2,
+      "longest_days": 200,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 8.17,
+      "lead_ad": "909923322059807",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "MK-c10",
+      "ad_ids": [
+       "909923322059807"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 2,
+      "longest_days": 189,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 7.8,
+      "lead_ad": "1939849083329283",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "MK-c09",
+      "ad_ids": [
+       "1939849083329283"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 189,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 7.3,
+      "lead_ad": "1594583851628685",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "MK-c11",
+      "ad_ids": [
+       "1594583851628685"
+      ]
+     },
+     {
+      "n": 4,
+      "versions": 4,
+      "longest_days": 3,
+      "products": [
+       "bags",
+       "luggage"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 6.1,
+      "lead_ad": "1482740150489154",
+      "rows": {
+       "V4": 4
+      },
+      "media": {
+       "video": 4
+      },
+      "idea": "MK-c20",
+      "ad_ids": [
+       "1482740150489154",
+       "1489721833224639",
+       "1890081169096371",
+       "29041923218770272"
+      ]
+     }
+    ],
+    "concentration": {
+     "top1": 0.1613,
+     "top3": 0.2258,
+     "top1_n": 5,
+     "top3_n": 7
+    },
+    "series": [
+     {
+      "n": 9,
+      "versions": 10,
+      "longest_days": 4,
+      "products": [
+       "bags",
+       "luggage",
+       "wallet"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 13.63,
+      "lead_ad": "2447533589388378",
+      "rows": {
+       "I1": 5,
+       "V4": 4
+      },
+      "media": {
+       "image": 5,
+       "video": 4
+      },
+      "name": "Black Friday receipt series",
+      "note": "Nine ads on one yellow receipt template with the product swapped: four animated, five still, eight products, started 19 and 20 Nov 2026; every one under an up to 60% OFF tag, cuts 28.6 to 59.1 percent.",
+      "ad_ids": [
+       "1407990971415347",
+       "1482740150489154",
+       "1489721833224639",
+       "1890081169096371",
+       "2013639655972253",
+       "2447533589388378",
+       "29016083868062139",
+       "29041923218770272",
+       "3514919895347383"
+      ],
+      "share": 0.2903
+     },
+     {
+      "n": 5,
+      "versions": 7,
+      "longest_days": 200,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 5,
+      "score": 12.67,
+      "lead_ad": "909923322059807",
+      "rows": {
+       "I2": 5
+      },
+      "media": {
+       "image": 5
+      },
+      "name": "Model cards with a struck price",
+      "note": "Five backpack image ads: a model and a small struck-through price, cuts of 29 to 44 percent; three launch cards from 13 and 18 Nov and two catalogue cards from May.",
+      "ad_ids": [
+       "1163239279410812",
+       "1771069263997569",
+       "1850971816029084",
+       "1939849083329283",
+       "909923322059807"
+      ],
+      "share": 0.1613
+     },
+     {
+      "n": 8,
+      "versions": 12,
+      "longest_days": 30,
+      "products": [
+       "wallet"
+      ],
+      "cities": 0,
+      "ideas": 6,
+      "score": 11.0,
+      "lead_ad": "1129518416116691",
+      "rows": {
+       "I2": 6,
+       "V3": 1,
+       "V2": 1
+      },
+      "media": {
+       "image": 6,
+       "video": 2
+      },
+      "name": "24k Mokogram collection",
+      "note": "Eight ads for the gold-monogram wallets: six Be caught in 24k cards started together on 24 Oct 2026, two silent films after; five cards show a price.",
+      "ad_ids": [
+       "1021945340935116",
+       "1124103903331394",
+       "1129518416116691",
+       "1683853953096506",
+       "1693166149181935",
+       "2165847847350860",
+       "878789688629860",
+       "933467106302386"
+      ],
+      "share": 0.2581
+     },
+     {
+      "n": 3,
+      "versions": 5,
+      "longest_days": 200,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 10.67,
+      "lead_ad": "909923322059807",
+      "rows": {
+       "I2": 3
+      },
+      "media": {
+       "image": 3
+      },
+      "name": "Catalogue placeholders",
+      "note": "Three backpack catalogue ads with an unfilled product-name headline, live 189 to 200 days, the oldest in the sample.",
+      "ad_ids": [
+       "1594583851628685",
+       "1939849083329283",
+       "909923322059807"
+      ],
+      "share": 0.0968
+     },
+     {
+      "n": 5,
+      "versions": 5,
+      "longest_days": 4,
+      "products": [
+       "bags",
+       "luggage"
+      ],
+      "cities": 0,
+      "ideas": 5,
+      "score": 7.13,
+      "lead_ad": "1945273759767684",
+      "rows": {
+       "V3": 4,
+       "V1": 1
+      },
+      "media": {
+       "video": 5
+      },
+      "name": "Black Friday voice reviews",
+      "note": "Five vertical videos of 26 to 37 seconds with a woman's voice, started 19 to 21 Nov 2026; four sell luggage and one a tote; none shows a price.",
+      "ad_ids": [
+       "1012290901232963",
+       "1208699715201102",
+       "1599986681883967",
+       "1945273759767684",
+       "2279621895937402"
+      ],
+      "share": 0.1613
+     },
+     {
+      "n": 3,
+      "versions": 5,
+      "longest_days": 4,
+      "products": [
+       "sale_no_product"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 4.13,
+      "lead_ad": "1470837681915878",
+      "rows": {
+       "V4": 1,
+       "I2": 2
+      },
+      "media": {
+       "video": 1,
+       "image": 2
+      },
+      "name": "Whole-store sale, no product",
+      "note": "A warehouse animation and two fake content-warning cards that name no product and no price, only up to 60% off.",
+      "ad_ids": [
+       "1470837681915878",
+       "1713882737000808",
+       "1818147429651588"
+      ],
+      "share": 0.0968
+     }
+    ]
+   },
+   "focus": {
+    "n": 11,
+    "ideas_total": 9,
+    "top": [
+     {
+      "n": 1,
+      "versions": 2,
+      "longest_days": 200,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 8.17,
+      "lead_ad": "909923322059807",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "MK-c10",
+      "ad_ids": [
+       "909923322059807"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 2,
+      "longest_days": 189,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 7.8,
+      "lead_ad": "1939849083329283",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "MK-c09",
+      "ad_ids": [
+       "1939849083329283"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 189,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 7.3,
+      "lead_ad": "1594583851628685",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "MK-c11",
+      "ad_ids": [
+       "1594583851628685"
+      ]
+     },
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 3,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 3.1,
+      "lead_ad": "1482740150489154",
+      "rows": {
+       "V4": 3
+      },
+      "media": {
+       "video": 3
+      },
+      "idea": "MK-c20",
+      "ad_ids": [
+       "1482740150489154",
+       "1489721833224639",
+       "29041923218770272"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 10,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 1.33,
+      "lead_ad": "1771069263997569",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "MK-c06",
+      "ad_ids": [
+       "1771069263997569"
+      ]
+     }
+    ],
+    "concentration": {
+     "top1": 0.0909,
+     "top3": 0.2727,
+     "top1_n": 1,
+     "top3_n": 3
+    },
+    "series": [
+     {
+      "n": 5,
+      "versions": 7,
+      "longest_days": 200,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 5,
+      "score": 12.67,
+      "lead_ad": "909923322059807",
+      "rows": {
+       "I2": 5
+      },
+      "media": {
+       "image": 5
+      },
+      "name": "Model cards with a struck price",
+      "note": "Five backpack image ads: a model and a small struck-through price, cuts of 29 to 44 percent; three launch cards from 13 and 18 Nov and two catalogue cards from May.",
+      "ad_ids": [
+       "1163239279410812",
+       "1771069263997569",
+       "1850971816029084",
+       "1939849083329283",
+       "909923322059807"
+      ],
+      "share": 0.4545
+     },
+     {
+      "n": 3,
+      "versions": 5,
+      "longest_days": 200,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 10.67,
+      "lead_ad": "909923322059807",
+      "rows": {
+       "I2": 3
+      },
+      "media": {
+       "image": 3
+      },
+      "name": "Catalogue placeholders",
+      "note": "Three backpack catalogue ads with an unfilled product-name headline, live 189 to 200 days, the oldest in the sample.",
+      "ad_ids": [
+       "1594583851628685",
+       "1939849083329283",
+       "909923322059807"
+      ],
+      "share": 0.2727
+     },
+     {
+      "n": 4,
+      "versions": 4,
+      "longest_days": 4,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 4.13,
+      "lead_ad": "1407990971415347",
+      "rows": {
+       "I1": 1,
+       "V4": 3
+      },
+      "media": {
+       "image": 1,
+       "video": 3
+      },
+      "name": "Black Friday receipt series",
+      "note": "Nine ads on one yellow receipt template with the product swapped: four animated, five still, eight products, started 19 and 20 Nov 2026; every one under an up to 60% OFF tag, cuts 28.6 to 59.1 percent.",
+      "ad_ids": [
+       "1407990971415347",
+       "1482740150489154",
+       "1489721833224639",
+       "29041923218770272"
+      ],
+      "share": 0.3636
+     }
+    ]
+   },
+   "by_product": {
+    "wallet": {
+     "n": 10,
+     "ideas_total": 7,
+     "top": [
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 30,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.5,
+       "lead_ad": "1129518416116691",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "MK-c14",
+       "ad_ids": [
+        "1129518416116691",
+        "1021945340935116"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 30,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.5,
+       "lead_ad": "933467106302386",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "MK-c15",
+       "ad_ids": [
+        "933467106302386",
+        "1683853953096506"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 30,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.5,
+       "lead_ad": "1693166149181935",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "MK-c16",
+       "ad_ids": [
+        "1693166149181935"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 30,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.5,
+       "lead_ad": "878789688629860",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "MK-c17",
+       "ad_ids": [
+        "878789688629860"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 4,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.13,
+       "lead_ad": "2013639655972253",
+       "rows": {
+        "I1": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "MK-c21",
+       "ad_ids": [
+        "2013639655972253",
+        "29016083868062139"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.2,
+      "top3": 0.5,
+      "top1_n": 2,
+      "top3_n": 5
+     },
+     "series": [
+      {
+       "n": 8,
+       "versions": 12,
+       "longest_days": 30,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 6,
+       "score": 11.0,
+       "lead_ad": "1129518416116691",
+       "rows": {
+        "I2": 6,
+        "V3": 1,
+        "V2": 1
+       },
+       "media": {
+        "image": 6,
+        "video": 2
+       },
+       "name": "24k Mokogram collection",
+       "note": "Eight ads for the gold-monogram wallets: six Be caught in 24k cards started together on 24 Oct 2026, two silent films after; five cards show a price.",
+       "ad_ids": [
+        "1021945340935116",
+        "1124103903331394",
+        "1129518416116691",
+        "1683853953096506",
+        "1693166149181935",
+        "2165847847350860",
+        "878789688629860",
+        "933467106302386"
+       ],
+       "share": 0.8
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 4,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.13,
+       "lead_ad": "2013639655972253",
+       "rows": {
+        "I1": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "name": "Black Friday receipt series",
+       "note": "Nine ads on one yellow receipt template with the product swapped: four animated, five still, eight products, started 19 and 20 Nov 2026; every one under an up to 60% OFF tag, cuts 28.6 to 59.1 percent.",
+       "ad_ids": [
+        "2013639655972253",
+        "29016083868062139"
+       ],
+       "share": 0.2
+      }
+     ]
+    },
+    "luggage": {
+     "n": 7,
+     "ideas_total": 6,
+     "top": [
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 4,
+       "products": [
+        "luggage"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.63,
+       "lead_ad": "2447533589388378",
+       "rows": {
+        "I1": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "MK-c21",
+       "ad_ids": [
+        "2447533589388378",
+        "3514919895347383"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 3,
+       "products": [
+        "luggage"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.1,
+       "lead_ad": "1208699715201102",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "MK-c02",
+       "ad_ids": [
+        "1208699715201102"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 3,
+       "products": [
+        "luggage"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.1,
+       "lead_ad": "1012290901232963",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "MK-c01",
+       "ad_ids": [
+        "1012290901232963"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 3,
+       "products": [
+        "luggage"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.1,
+       "lead_ad": "1599986681883967",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "MK-c04",
+       "ad_ids": [
+        "1599986681883967"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 3,
+       "products": [
+        "luggage"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.1,
+       "lead_ad": "1890081169096371",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "MK-c20",
+       "ad_ids": [
+        "1890081169096371"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.2857,
+      "top3": 0.5714,
+      "top1_n": 2,
+      "top3_n": 4
+     },
+     "series": [
+      {
+       "n": 4,
+       "versions": 4,
+       "longest_days": 3,
+       "products": [
+        "luggage"
+       ],
+       "cities": 0,
+       "ideas": 4,
+       "score": 4.1,
+       "lead_ad": "1012290901232963",
+       "rows": {
+        "V3": 3,
+        "V1": 1
+       },
+       "media": {
+        "video": 4
+       },
+       "name": "Black Friday voice reviews",
+       "note": "Five vertical videos of 26 to 37 seconds with a woman's voice, started 19 to 21 Nov 2026; four sell luggage and one a tote; none shows a price.",
+       "ad_ids": [
+        "1012290901232963",
+        "1208699715201102",
+        "1599986681883967",
+        "2279621895937402"
+       ],
+       "share": 0.5714
+      },
+      {
+       "n": 3,
+       "versions": 4,
+       "longest_days": 4,
+       "products": [
+        "luggage"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 3.63,
+       "lead_ad": "2447533589388378",
+       "rows": {
+        "V4": 1,
+        "I1": 2
+       },
+       "media": {
+        "video": 1,
+        "image": 2
+       },
+       "name": "Black Friday receipt series",
+       "note": "Nine ads on one yellow receipt template with the product swapped: four animated, five still, eight products, started 19 and 20 Nov 2026; every one under an up to 60% OFF tag, cuts 28.6 to 59.1 percent.",
+       "ad_ids": [
+        "1890081169096371",
+        "2447533589388378",
+        "3514919895347383"
+       ],
+       "share": 0.4286
+      }
+     ]
+    },
+    "sale_no_product": {
+     "n": 3,
+     "ideas_total": 2,
+     "top": [
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 4,
+       "products": [
+        "sale_no_product"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.63,
+       "lead_ad": "1713882737000808",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "MK-c19",
+       "ad_ids": [
+        "1713882737000808",
+        "1818147429651588"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 4,
+       "products": [
+        "sale_no_product"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.63,
+       "lead_ad": "1470837681915878",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "MK-c18",
+       "ad_ids": [
+        "1470837681915878"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.6667,
+      "top3": 1.0,
+      "top1_n": 2,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 3,
+       "versions": 5,
+       "longest_days": 4,
+       "products": [
+        "sale_no_product"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 4.13,
+       "lead_ad": "1470837681915878",
+       "rows": {
+        "V4": 1,
+        "I2": 2
+       },
+       "media": {
+        "video": 1,
+        "image": 2
+       },
+       "name": "Whole-store sale, no product",
+       "note": "A warehouse animation and two fake content-warning cards that name no product and no price, only up to 60% off.",
+       "ad_ids": [
+        "1470837681915878",
+        "1713882737000808",
+        "1818147429651588"
+       ],
+       "share": 1.0
+      }
+     ]
+    }
+   }
+  },
+  "B": {
+   "all": {
+    "n": 30,
+    "ideas_total": 30,
+    "top": [
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 125,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 5.17,
+      "lead_ad": "1587769119420000",
+      "rows": {
+       "V2": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c01",
+      "ad_ids": [
+       "1587769119420000"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 94,
+      "products": [
+       "node"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 4.13,
+      "lead_ad": "1015591378165168",
+      "rows": {
+       "V4": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c23",
+      "ad_ids": [
+       "1015591378165168"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 91,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 4.03,
+      "lead_ad": "28604292765855047",
+      "rows": {
+       "V2": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c02",
+      "ad_ids": [
+       "28604292765855047"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 70,
+      "products": [
+       "phone_case"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 3.33,
+      "lead_ad": "1737526587462512",
+      "rows": {
+       "V4": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c06",
+      "ad_ids": [
+       "1737526587462512"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 70,
+      "products": [
+       "phone_case"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 3.33,
+      "lead_ad": "2147362132562237",
+      "rows": {
+       "V4": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c07",
+      "ad_ids": [
+       "2147362132562237"
+      ]
+     }
+    ],
+    "concentration": {
+     "top1": 0.0333,
+     "top3": 0.1,
+     "top1_n": 1,
+     "top3_n": 3
+    },
+    "series": [
+     {
+      "n": 6,
+      "versions": 6,
+      "longest_days": 70,
+      "products": [
+       "phone_case"
+      ],
+      "cities": 0,
+      "ideas": 6,
+      "score": 8.33,
+      "lead_ad": "1737526587462512",
+      "rows": {
+       "V1": 2,
+       "V4": 3,
+       "V2": 1
+      },
+      "media": {
+       "video": 6
+      },
+      "name": "iPhone 18 case set",
+      "note": "Six ads to the iPhone 18 collection, started 14 Sep to 4 Nov 2026: two silent brand films live 70 days and four creator-style ads.",
+      "ad_ids": [
+       "1082503661262265",
+       "1145242458447678",
+       "1737526587462512",
+       "2118286432127187",
+       "2147362132562237",
+       "4594272790820701"
+      ],
+      "share": 0.2
+     },
+     {
+      "n": 6,
+      "versions": 6,
+      "longest_days": 54,
+      "products": [
+       "power_bank"
+      ],
+      "cities": 0,
+      "ideas": 6,
+      "score": 7.8,
+      "lead_ad": "2219639381939147",
+      "rows": {
+       "V1": 2,
+       "V3": 2,
+       "V2": 1,
+       "unclear": 1
+      },
+      "media": {
+       "video": 5,
+       "image": 1
+      },
+      "name": "Loop power banks",
+      "note": "Six ads for one power bank, from an 81-second creator test to a silent climbing film, started 30 Sep to 5 Nov 2026; one has no write-up.",
+      "ad_ids": [
+       "1757183232006825",
+       "1788239835589553",
+       "2006853093331617",
+       "2219639381939147",
+       "28858961853760943",
+       "3068383610032307"
+      ],
+      "share": 0.2
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 125,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 6.17,
+      "lead_ad": "1587769119420000",
+      "rows": {
+       "V2": 2
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "Pivot studio pack-ups",
+      "note": "Two silent studio films of a person packing a named Pivot backpack, one ad-text line, live 125 and 91 days: the two oldest bag ads.",
+      "ad_ids": [
+       "1587769119420000",
+       "28604292765855047"
+      ],
+      "share": 0.0667
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 57,
+      "products": [
+       "phone_case",
+       "power_bank"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 5.9,
+      "lead_ad": "1082503661262265",
+      "rows": {
+       "V1": 1,
+       "V3": 1
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "Discount code",
+      "note": "One creator code in the ad text of a Loop test and a Stack case video, with no amount and no end date.",
+      "ad_ids": [
+       "1082503661262265",
+       "28858961853760943"
+      ],
+      "share": 0.0667
+     },
+     {
+      "n": 4,
+      "versions": 4,
+      "longest_days": 38,
+      "products": [
+       "desk_organiser"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 5.27,
+      "lead_ad": "1045706445147837",
+      "rows": {
+       "V3": 3,
+       "V1": 1
+      },
+      "media": {
+       "video": 4
+      },
+      "name": "Array desk organiser",
+      "note": "Three films for one organiser in three colours, plus a desk build that uses it, started 16 Oct to 13 Nov 2026.",
+      "ad_ids": [
+       "1045706445147837",
+       "1136260058896288",
+       "1626584954996932",
+       "28976750415325681"
+      ],
+      "share": 0.1333
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 24,
+      "products": [
+       "gift_mix",
+       "power_bank"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 4.8,
+      "lead_ad": "1757183232006825",
+      "rows": {
+       "V1": 2
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "What's in my bag",
+      "note": "Two bag-reveal talking heads that link to the home page and name the brand little or never.",
+      "ad_ids": [
+       "1757183232006825",
+       "973511655827179"
+      ],
+      "share": 0.0667
+     },
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 19,
+      "products": [
+       "phone_case"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 3.63,
+      "lead_ad": "1668887338277124",
+      "rows": {
+       "V3": 2,
+       "V1": 1
+      },
+      "media": {
+       "video": 3
+      },
+      "name": "Stack ecosystem collection",
+      "note": "Three ads to the Stack page, started 4 and 12 Nov 2026: a silent unboxing, a presenter and a creator's day.",
+      "ad_ids": [
+       "1486987706827415",
+       "1668887338277124",
+       "40409194465345644"
+      ],
+      "share": 0.1
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 22,
+      "products": [
+       "artist_case"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 2.73,
+      "lead_ad": "2515782665895946",
+      "rows": {
+       "V2": 2
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "Artist-collection pair",
+      "note": "A silent Halloween scene and a 68-second Hindi film about a hand-painting artist, each to an artist's case page.",
+      "ad_ids": [
+       "1664136018471636",
+       "2515782665895946"
+      ],
+      "share": 0.0667
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 19,
+      "products": [
+       "gift_mix"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 2.63,
+      "lead_ad": "1115933941189997",
+      "rows": {
+       "V1": 1,
+       "V3": 1
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "Gifting pair",
+      "note": "Two gifting ads started 4 and 5 Nov 2026, days before Diwali (8 Nov); only one says Diwali.",
+      "ad_ids": [
+       "1115933941189997",
+       "1140221508518281"
+      ],
+      "share": 0.0667
+     }
+    ]
+   },
+   "focus": {
+    "n": 5,
+    "ideas_total": 5,
+    "top": [
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 125,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 5.17,
+      "lead_ad": "1587769119420000",
+      "rows": {
+       "V2": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c01",
+      "ad_ids": [
+       "1587769119420000"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 91,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 4.03,
+      "lead_ad": "28604292765855047",
+      "rows": {
+       "V2": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c02",
+      "ad_ids": [
+       "28604292765855047"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 42,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 2.4,
+      "lead_ad": "1436336131960853",
+      "rows": {
+       "V2": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c04",
+      "ad_ids": [
+       "1436336131960853"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 27,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 1.9,
+      "lead_ad": "2551011332075229",
+      "rows": {
+       "V4": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c05",
+      "ad_ids": [
+       "2551011332075229"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 24,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 1.8,
+      "lead_ad": "2312384699609513",
+      "rows": {
+       "V3": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c03",
+      "ad_ids": [
+       "2312384699609513"
+      ]
+     }
+    ],
+    "concentration": {
+     "top1": 0.2,
+     "top3": 0.6,
+     "top1_n": 1,
+     "top3_n": 3
+    },
+    "series": [
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 125,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 6.17,
+      "lead_ad": "1587769119420000",
+      "rows": {
+       "V2": 2
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "Pivot studio pack-ups",
+      "note": "Two silent studio films of a person packing a named Pivot backpack, one ad-text line, live 125 and 91 days: the two oldest bag ads.",
+      "ad_ids": [
+       "1587769119420000",
+       "28604292765855047"
+      ],
+      "share": 0.4
+     }
+    ]
+   },
+   "by_product": {
+    "phone_case": {
+     "n": 9,
+     "ideas_total": 9,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 70,
+       "products": [
+        "phone_case"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.33,
+       "lead_ad": "1737526587462512",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c06",
+       "ad_ids": [
+        "1737526587462512"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 70,
+       "products": [
+        "phone_case"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.33,
+       "lead_ad": "2147362132562237",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c07",
+       "ad_ids": [
+        "2147362132562237"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 57,
+       "products": [
+        "phone_case"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.9,
+       "lead_ad": "1082503661262265",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c08",
+       "ad_ids": [
+        "1082503661262265"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 19,
+       "products": [
+        "phone_case"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.63,
+       "lead_ad": "4594272790820701",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c09",
+       "ad_ids": [
+        "4594272790820701"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 19,
+       "products": [
+        "phone_case"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.63,
+       "lead_ad": "1668887338277124",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c14",
+       "ad_ids": [
+        "1668887338277124"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.1111,
+      "top3": 0.3333,
+      "top1_n": 1,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 6,
+       "versions": 6,
+       "longest_days": 70,
+       "products": [
+        "phone_case"
+       ],
+       "cities": 0,
+       "ideas": 6,
+       "score": 8.33,
+       "lead_ad": "1737526587462512",
+       "rows": {
+        "V1": 2,
+        "V4": 3,
+        "V2": 1
+       },
+       "media": {
+        "video": 6
+       },
+       "name": "iPhone 18 case set",
+       "note": "Six ads to the iPhone 18 collection, started 14 Sep to 4 Nov 2026: two silent brand films live 70 days and four creator-style ads.",
+       "ad_ids": [
+        "1082503661262265",
+        "1145242458447678",
+        "1737526587462512",
+        "2118286432127187",
+        "2147362132562237",
+        "4594272790820701"
+       ],
+       "share": 0.6667
+      },
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 19,
+       "products": [
+        "phone_case"
+       ],
+       "cities": 0,
+       "ideas": 3,
+       "score": 3.63,
+       "lead_ad": "1668887338277124",
+       "rows": {
+        "V3": 2,
+        "V1": 1
+       },
+       "media": {
+        "video": 3
+       },
+       "name": "Stack ecosystem collection",
+       "note": "Three ads to the Stack page, started 4 and 12 Nov 2026: a silent unboxing, a presenter and a creator's day.",
+       "ad_ids": [
+        "1486987706827415",
+        "1668887338277124",
+        "40409194465345644"
+       ],
+       "share": 0.3333
+      }
+     ]
+    },
+    "power_bank": {
+     "n": 6,
+     "ideas_total": 6,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 54,
+       "products": [
+        "power_bank"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.8,
+       "lead_ad": "2219639381939147",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c19",
+       "ad_ids": [
+        "2219639381939147"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 26,
+       "products": [
+        "power_bank"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.87,
+       "lead_ad": "28858961853760943",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c17",
+       "ad_ids": [
+        "28858961853760943"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 26,
+       "products": [
+        "power_bank"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.87,
+       "lead_ad": "1788239835589553",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c18",
+       "ad_ids": [
+        "1788239835589553"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 26,
+       "products": [
+        "power_bank"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.87,
+       "lead_ad": "3068383610032307",
+       "rows": {
+        "unclear": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "solo-3068383610032307",
+       "ad_ids": [
+        "3068383610032307"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 24,
+       "products": [
+        "power_bank"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.8,
+       "lead_ad": "1757183232006825",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c21",
+       "ad_ids": [
+        "1757183232006825"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.1667,
+      "top3": 0.5,
+      "top1_n": 1,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 6,
+       "versions": 6,
+       "longest_days": 54,
+       "products": [
+        "power_bank"
+       ],
+       "cities": 0,
+       "ideas": 6,
+       "score": 7.8,
+       "lead_ad": "2219639381939147",
+       "rows": {
+        "V1": 2,
+        "V3": 2,
+        "V2": 1,
+        "unclear": 1
+       },
+       "media": {
+        "video": 5,
+        "image": 1
+       },
+       "name": "Loop power banks",
+       "note": "Six ads for one power bank, from an 81-second creator test to a silent climbing film, started 30 Sep to 5 Nov 2026; one has no write-up.",
+       "ad_ids": [
+        "1757183232006825",
+        "1788239835589553",
+        "2006853093331617",
+        "2219639381939147",
+        "28858961853760943",
+        "3068383610032307"
+       ],
+       "share": 1.0
+      }
+     ]
+    },
+    "desk_organiser": {
+     "n": 4,
+     "ideas_total": 4,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 38,
+       "products": [
+        "desk_organiser"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.27,
+       "lead_ad": "1045706445147837",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c24",
+       "ad_ids": [
+        "1045706445147837"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 21,
+       "products": [
+        "desk_organiser"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.7,
+       "lead_ad": "1626584954996932",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c27",
+       "ad_ids": [
+        "1626584954996932"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 13,
+       "products": [
+        "desk_organiser"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.43,
+       "lead_ad": "28976750415325681",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c26",
+       "ad_ids": [
+        "28976750415325681"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 10,
+       "products": [
+        "desk_organiser"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.33,
+       "lead_ad": "1136260058896288",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c25",
+       "ad_ids": [
+        "1136260058896288"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.25,
+      "top3": 0.75,
+      "top1_n": 1,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 4,
+       "versions": 4,
+       "longest_days": 38,
+       "products": [
+        "desk_organiser"
+       ],
+       "cities": 0,
+       "ideas": 4,
+       "score": 5.27,
+       "lead_ad": "1045706445147837",
+       "rows": {
+        "V3": 3,
+        "V1": 1
+       },
+       "media": {
+        "video": 4
+       },
+       "name": "Array desk organiser",
+       "note": "Three films for one organiser in three colours, plus a desk build that uses it, started 16 Oct to 13 Nov 2026.",
+       "ad_ids": [
+        "1045706445147837",
+        "1136260058896288",
+        "1626584954996932",
+        "28976750415325681"
+       ],
+       "share": 1.0
+      }
+     ]
+    },
+    "gift_mix": {
+     "n": 3,
+     "ideas_total": 3,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 21,
+       "products": [
+        "gift_mix"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.7,
+       "lead_ad": "973511655827179",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c30",
+       "ad_ids": [
+        "973511655827179"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 19,
+       "products": [
+        "gift_mix"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.63,
+       "lead_ad": "1115933941189997",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c28",
+       "ad_ids": [
+        "1115933941189997"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 18,
+       "products": [
+        "gift_mix"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.6,
+       "lead_ad": "1140221508518281",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c29",
+       "ad_ids": [
+        "1140221508518281"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.3333,
+      "top3": 1.0,
+      "top1_n": 1,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 19,
+       "products": [
+        "gift_mix"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 2.63,
+       "lead_ad": "1115933941189997",
+       "rows": {
+        "V1": 1,
+        "V3": 1
+       },
+       "media": {
+        "video": 2
+       },
+       "name": "Gifting pair",
+       "note": "Two gifting ads started 4 and 5 Nov 2026, days before Diwali (8 Nov); only one says Diwali.",
+       "ad_ids": [
+        "1115933941189997",
+        "1140221508518281"
+       ],
+       "share": 0.6667
+      }
+     ]
+    },
+    "artist_case": {
+     "n": 2,
+     "ideas_total": 2,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 22,
+       "products": [
+        "artist_case"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.73,
+       "lead_ad": "2515782665895946",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c15",
+       "ad_ids": [
+        "2515782665895946"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 13,
+       "products": [
+        "artist_case"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.43,
+       "lead_ad": "1664136018471636",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c16",
+       "ad_ids": [
+        "1664136018471636"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.5,
+      "top3": 1.0,
+      "top1_n": 1,
+      "top3_n": 2
+     },
+     "series": [
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 22,
+       "products": [
+        "artist_case"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 2.73,
+       "lead_ad": "2515782665895946",
+       "rows": {
+        "V2": 2
+       },
+       "media": {
+        "video": 2
+       },
+       "name": "Artist-collection pair",
+       "note": "A silent Halloween scene and a 68-second Hindi film about a hand-painting artist, each to an artist's case page.",
+       "ad_ids": [
+        "1664136018471636",
+        "2515782665895946"
+       ],
+       "share": 1.0
+      }
+     ]
+    },
+    "node": {
+     "n": 1,
+     "ideas_total": 1,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 94,
+       "products": [
+        "node"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.13,
+       "lead_ad": "1015591378165168",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c23",
+       "ad_ids": [
+        "1015591378165168"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 1.0,
+      "top3": 1.0,
+      "top1_n": 1,
+      "top3_n": 1
+     },
+     "series": []
+    }
+   }
+  }
+ },
+ "idea_names": {
+  "A": {
+   "MK-c01": "Pack-with-me for the large Aisle Trunk, \"chronic overpacker\"",
+   "MK-c02": "Creator \"meet the Aisle Trunk\" pack-up",
+   "MK-c03": "\"Living out of a suitcase\" with the Transit large",
+   "MK-c04": "\"The Mokobara Affair\": pink Transit set with a name tag",
+   "MK-c05": "Astrid tote review, three reasons",
+   "MK-c06": "Beetle backpack card, ₹8,999 struck from ₹12,999",
+   "MK-c07": "Rogue backpack card, ₹9,999 struck from ₹13,999",
+   "MK-c08": "Boxer Studio backpack card, ₹8,999 struck from ₹12,999",
+   "MK-c09": "Hovercraft backpack catalogue card, ₹6,999 from ₹10,999",
+   "MK-c10": "Terra work backpack catalogue card, \"Try it for 30 days\"",
+   "MK-c11": "Grey backpack catalogue card, no price",
+   "MK-c12": "Gloved hands and poker table, 24k card sleeve",
+   "MK-c13": "Festive fashion film with the 24k Stash wallets",
+   "MK-c14": "\"Be caught in 24k\" card, Stash Bifold at ₹2,499",
+   "MK-c15": "\"Be caught in 24k\" card, blue Stash Card Case at ₹1,999",
+   "MK-c16": "\"Be caught in 24k\" card, Stash Travel Bifold, no price",
+   "MK-c17": "\"Be caught in 24k\" card, Stash Card Sleeve at ₹1,699",
+   "MK-c18": "Warehouse aisle where boxes and suitcases tumble",
+   "MK-c19": "Fake \"Sensitive Content\" warning, \"deals are unrealistic\"",
+   "MK-c20": "Receipt printer prints a Black Friday price (animated)",
+   "MK-c21": "Receipt card, a Black Friday price on a named product (still)"
+  },
+  "B": {
+   "DO-c01": "Silent studio pack-up, Taiga Backpack",
+   "DO-c02": "Silent studio pack-up, Lunar Daypack",
+   "DO-c03": "Creator packs a shoot into the Pivot backpack",
+   "DO-c04": "\"What I wore to office\" outfit montage",
+   "DO-c05": "\"Your next trip has a date!\" calendar",
+   "DO-c06": "Stack Leatherette 3D launch film",
+   "DO-c07": "\"What's new?\" iPhone 18 case range",
+   "DO-c08": "\"Build your stack\" iPhone 18 Pro review",
+   "DO-c09": "Creator shows four cases for a new phone",
+   "DO-c10": "\"Case Rotation\" 2.5 s split screen",
+   "DO-c11": "\"A day in my life\" Mumbai montage",
+   "DO-c12": "Silent Stack unboxing, \"Winter phone stack upgrade\"",
+   "DO-c13": "\"Your phone case is just for protection?\" system pitch",
+   "DO-c14": "Creator's Stack day, \"never getting bored\"",
+   "DO-c15": "Sherlock artist case, Halloween",
+   "DO-c16": "\"In The Name Of Love\" artist documentary",
+   "DO-c17": "Creator tests three Loop power banks",
+   "DO-c18": "Playground monologue: Loop keeps me charged",
+   "DO-c19": "Bouldering with a Loop power bank",
+   "DO-c20": "Silent magnetic snap demo, 10000 mAh",
+   "DO-c21": "\"What's in my bag\" with a Loop",
+   "DO-c22": "Pour-over coffee and Loop (DCO, not written up)",
+   "DO-c23": "Node launch, green disc rolling",
+   "DO-c24": "\"A fall desk reset\" Array unboxing",
+   "DO-c25": "First-person Array unboxing, slate grey",
+   "DO-c26": "Voiceover desk story, Array in Sand",
+   "DO-c27": "\"Girl lair\" desk with Note and Array",
+   "DO-c28": "Gift guide for a guy, Diwali",
+   "DO-c29": "\"New rule of gifting\" pretty and useful",
+   "DO-c30": "\"What's in my bag\" cafe work block"
+  }
+ },
+ "lean_rule": {
+  "days_per_point": 30,
+  "recut_points": 2,
+  "small_base": 10
+ },
+ "table_stakes": [],
+ "now": {
+  "A": {
+   "n": 28,
+   "ad_ids": [
+    "2279621895937402",
+    "1208699715201102",
+    "1012290901232963",
+    "1599986681883967",
+    "1482740150489154",
+    "1489721833224639",
+    "1890081169096371",
+    "29041923218770272",
+    "1713882737000808",
+    "1818147429651588",
+    "2447533589388378",
+    "3514919895347383",
+    "1945273759767684",
+    "1407990971415347",
+    "1470837681915878",
+    "2013639655972253",
+    "29016083868062139",
+    "1163239279410812",
+    "1771069263997569",
+    "2165847847350860",
+    "1850971816029084",
+    "1124103903331394",
+    "1129518416116691",
+    "1021945340935116",
+    "933467106302386",
+    "1683853953096506",
+    "1693166149181935",
+    "878789688629860"
+   ],
+   "by_row": {
+    "V1": 1,
+    "V3": 5,
+    "V4": 5,
+    "I2": 11,
+    "I1": 5,
+    "V2": 1
+   }
+  },
+  "B": {
+   "n": 21,
+   "ad_ids": [
+    "1136260058896288",
+    "1486987706827415",
+    "28976750415325681",
+    "1664136018471636",
+    "1140221508518281",
+    "2006853093331617",
+    "4594272790820701",
+    "1668887338277124",
+    "40409194465345644",
+    "1115933941189997",
+    "2118286432127187",
+    "1145242458447678",
+    "1626584954996932",
+    "973511655827179",
+    "2515782665895946",
+    "2312384699609513",
+    "1757183232006825",
+    "28858961853760943",
+    "1788239835589553",
+    "3068383610032307",
+    "2551011332075229"
+   ],
+   "by_row": {
+    "V3": 8,
+    "V2": 3,
+    "V1": 7,
+    "V4": 2,
+    "unclear": 1
+   }
+  }
+ },
+ "launches": {
+  "A": {
+   "2026-05": 3,
+   "2026-10": 6,
+   "2026-11": 22
+  },
+  "B": {
+   "2026-07": 1,
+   "2026-08": 2,
+   "2026-09": 4,
+   "2026-10": 8,
+   "2026-11": 15
+  }
+ },
+ "creatives": {
+  "A": {
+   "ads": 31,
+   "versions": 40,
+   "video_ads": 12,
+   "videos": 12,
+   "image_ads": 19,
+   "images": 15
+  },
+  "B": {
+   "ads": 30,
+   "versions": 30,
+   "video_ads": 29,
+   "videos": 29,
+   "image_ads": 1,
+   "images": 0
+  }
+ },
+ "clusters": {
+  "A": [
+   {
+    "from": "2026-10-24",
+    "to": "2026-10-24",
+    "n": 6,
+    "ad_ids": [
+     "1021945340935116",
+     "1129518416116691",
+     "1683853953096506",
+     "1693166149181935",
+     "878789688629860",
+     "933467106302386"
+    ],
+    "peak": [
+     "2026-10-24",
+     6
+    ],
+    "products": {
+     "wallet": 6
+    }
+   },
+   {
+    "from": "2026-11-13",
+    "to": "2026-11-13",
+    "n": 3,
+    "ad_ids": [
+     "1771069263997569",
+     "1850971816029084",
+     "2165847847350860"
+    ],
+    "peak": [
+     "2026-11-13",
+     3
+    ],
+    "products": {
+     "bags": 2,
+     "wallet": 1
+    }
+   },
+   {
+    "from": "2026-11-18",
+    "to": "2026-11-21",
+    "n": 18,
+    "ad_ids": [
+     "1163239279410812",
+     "1407990971415347",
+     "1470837681915878",
+     "1713882737000808",
+     "1818147429651588",
+     "1945273759767684",
+     "2013639655972253",
+     "2447533589388378",
+     "29016083868062139",
+     "3514919895347383",
+     "1012290901232963",
+     "1208699715201102",
+     "1482740150489154",
+     "1489721833224639",
+     "1599986681883967",
+     "1890081169096371",
+     "29041923218770272",
+     "2279621895937402"
+    ],
+    "peak": [
+     "2026-11-19",
+     9
+    ],
+    "products": {
+     "luggage": 7,
+     "bags": 6,
+     "sale_no_product": 3,
+     "wallet": 2
+    }
+   }
+  ],
+  "B": [
+   {
+    "from": "2026-10-27",
+    "to": "2026-11-05",
+    "n": 17,
+    "ad_ids": [
+     "2551011332075229",
+     "1788239835589553",
+     "28858961853760943",
+     "3068383610032307",
+     "1757183232006825",
+     "2312384699609513",
+     "2515782665895946",
+     "1626584954996932",
+     "973511655827179",
+     "1115933941189997",
+     "1145242458447678",
+     "1668887338277124",
+     "2118286432127187",
+     "40409194465345644",
+     "4594272790820701",
+     "1140221508518281",
+     "2006853093331617"
+    ],
+    "peak": [
+     "2026-11-04",
+     6
+    ],
+    "products": {
+     "power_bank": 5,
+     "phone_case": 5,
+     "gift_mix": 3,
+     "bags": 2,
+     "artist_case": 1,
+     "desk_organiser": 1
+    }
+   },
+   {
+    "from": "2026-11-10",
+    "to": "2026-11-13",
+    "n": 4,
+    "ad_ids": [
+     "1664136018471636",
+     "28976750415325681",
+     "1486987706827415",
+     "1136260058896288"
+    ],
+    "peak": [
+     "2026-11-10",
+     2
+    ],
+    "products": {
+     "desk_organiser": 2,
+     "artist_case": 1,
+     "phone_case": 1
+    }
+   }
+  ]
+ },
+ "cluster_rule": {
+  "gap_days": 3,
+  "min_ads": 3
+ },
+ "breakdowns": {
+  "hook": {
+   "A": {
+    "video": {
+     "callout": 5,
+     "offer": 4,
+     "visual_only": 2,
+     "story_open": 1
+    },
+    "image": {
+     "callout": 8,
+     "visual_only": 6,
+     "offer": 5
+    }
+   },
+   "B": {
+    "video": {
+     "story_open": 13,
+     "callout": 11,
+     "visual_only": 3,
+     "question": 2
+    },
+    "image": {}
+   }
+  },
+  "offer": {
+   "A": {
+    "discount": 17,
+    "none": 8,
+    "price_from": 5,
+    "free": 1
+   },
+   "B": {
+    "none": 27,
+    "discount": 2
+   }
+  },
+  "angle": {
+   "A": {
+    "price_value": 14,
+    "quality_design": 9,
+    "feature": 6,
+    "convenience_speed": 1,
+    "identity": 1
+   },
+   "B": {
+    "feature": 9,
+    "convenience_speed": 6,
+    "identity": 6,
+    "quality_design": 6,
+    "outcome": 2
+   }
+  },
+  "language": {
+   "A": {
+    "english": 31
+   },
+   "B": {
+    "english": 26,
+    "hinglish": 2,
+    "hindi": 1
+   }
+  },
+  "production": {
+   "A": {
+    "designed_static": 19,
+    "phone_lofi": 5,
+    "animation_craft": 4,
+    "high_film": 2,
+    "ai_or_stock": 1
+   },
+   "B": {
+    "phone_lofi": 19,
+    "high_film": 7,
+    "studio": 3
+   }
+  },
+  "face": {
+   "A": {
+    "actor_model": 21,
+    "none": 5,
+    "presenter": 3,
+    "creator": 2
+   },
+   "B": {
+    "actor_model": 7,
+    "none": 7,
+    "creator": 6,
+    "presenter": 6,
+    "customer": 2,
+    "celebrity_named": 1
+   }
+  },
+  "destination": {
+   "A": {
+    "web": 31
+   },
+   "B": {
+    "web": 30
+   }
+  },
+  "deadline": {
+   "A": 0,
+   "B": 0
+  },
+  "campaign_tags": {
+   "A": [],
+   "B": []
+  }
+ },
+ "pacing": {
+  "A": {
+   "all": {
+    "videos": 12,
+    "duration_s": 24.15,
+    "cuts_per_10s": 2.96,
+    "wpm": 28.5,
+    "first_cut_s": 4.73
+   },
+   "by_row": {
+    "V1": {
+     "videos": 1,
+     "duration_s": 35.2,
+     "cuts_per_10s": 2.27,
+     "wpm": 223,
+     "first_cut_s": 10.17
+    },
+    "V2": {
+     "videos": 1,
+     "duration_s": 32.7,
+     "cuts_per_10s": 13.44,
+     "wpm": 0,
+     "first_cut_s": 1.25
+    },
+    "V3": {
+     "videos": 5,
+     "duration_s": 31.7,
+     "cuts_per_10s": 4.35,
+     "wpm": 201,
+     "first_cut_s": 4.73
+    },
+    "V4": {
+     "videos": 5,
+     "duration_s": 5.2,
+     "cuts_per_10s": 0.0,
+     "wpm": 8,
+     "first_cut_s": null
+    }
+   }
+  },
+  "B": {
+   "all": {
+    "videos": 29,
+    "duration_s": 34.4,
+    "cuts_per_10s": 4.23,
+    "wpm": 67.0,
+    "first_cut_s": 2.31
+   },
+   "by_row": {
+    "V1": {
+     "videos": 8,
+     "duration_s": 37.55,
+     "cuts_per_10s": 3.06,
+     "wpm": 236.0,
+     "first_cut_s": 4.02
+    },
+    "V2": {
+     "videos": 7,
+     "duration_s": 24.6,
+     "cuts_per_10s": 5.12,
+     "wpm": 0,
+     "first_cut_s": 2.07
+    },
+    "V3": {
+     "videos": 9,
+     "duration_s": 29.8,
+     "cuts_per_10s": 5.94,
+     "wpm": 173,
+     "first_cut_s": 1.83
+    },
+    "V4": {
+     "videos": 5,
+     "duration_s": 26.7,
+     "cuts_per_10s": 3.8,
+     "wpm": 1.0,
+     "first_cut_s": 1.75
+    }
+   }
+  }
+ },
+ "standouts": {
+  "A": [
+   {
+    "ad_id": "1482740150489154",
+    "row": "V4",
+    "idea": "MK-c20",
+    "score": 3.1,
+    "why": "",
+    "frames": [
+     {
+      "t": 0,
+      "still": "videos/1689901169384317/still00_0s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 0.5,
+      "still": "videos/1689901169384317/still01_0.5s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 1,
+      "still": "videos/1689901169384317/still02_1s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 2,
+      "still": "videos/1689901169384317/still03_2s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 3,
+      "still": "videos/1689901169384317/still04_3s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 4.8,
+      "still": "videos/1689901169384317/still05_4.8s.jpg",
+      "spoken": ""
+     }
+    ]
+   },
+   {
+    "ad_id": "1945273759767684",
+    "row": "V3",
+    "idea": "MK-c05",
+    "score": 1.13,
+    "why": "",
+    "frames": [
+     {
+      "t": 0,
+      "still": "videos/1349114880556557/still00_0s.jpg",
+      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag."
+     },
+     {
+      "t": 0.5,
+      "still": "videos/1349114880556557/still01_0.5s.jpg",
+      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 1,
+      "still": "videos/1349114880556557/still02_1s.jpg",
+      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 2,
+      "still": "videos/1349114880556557/still03_2s.jpg",
+      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 3,
+      "still": "videos/1349114880556557/still04_3s.jpg",
+      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 4.8,
+      "still": "videos/1349114880556557/still05_4.8s.jpg",
+      "spoken": "This is the Astrid tote and hair's wirem obsessed."
+     },
+     {
+      "t": 6.1,
+      "still": "videos/1349114880556557/still06_6.1s.jpg",
+      "spoken": "This is the Astrid tote and hair's wirem obsessed.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 6.9,
+      "still": "videos/1349114880556557/still07_6.9s.jpg",
+      "spoken": "This is the Astrid tote and hair's wirem obsessed.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 13.2,
+      "still": "videos/1349114880556557/still08_13.2s.jpg",
+      "spoken": "and has pockets for all the little things I'm always losing."
+     },
+     {
+      "t": 14.2,
+      "still": "videos/1349114880556557/still09_14.2s.jpg",
+      "spoken": "and has pockets for all the little things I'm always losing.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 20.2,
+      "still": "videos/1349114880556557/still10_20.2s.jpg",
+      "spoken": "For my bottle, so it doesn't tumble around and a key holder, so I find my keys in seconds."
+     },
+     {
+      "t": 22,
+      "still": "videos/1349114880556557/still11_22s.jpg",
+      "spoken": "For my bottle, so it doesn't tumble around and a key holder, so I find my keys in seconds.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 22.8,
+      "still": "videos/1349114880556557/still12_22.8s.jpg",
+      "spoken": "And third, is she enough to take from work straight to the weekend plans?"
+     },
+     {
+      "t": 24.8,
+      "still": "videos/1349114880556557/still13_24.8s.jpg",
+      "spoken": "And third, is she enough to take from work straight to the weekend plans?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 25.5,
+      "still": "videos/1349114880556557/still14_25.5s.jpg",
+      "spoken": "And third, is she enough to take from work straight to the weekend plans?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 31.4,
+      "still": "videos/1349114880556557/still15_31.4s.jpg",
+      "spoken": "Take this as a sign shop."
+     }
+    ]
+   }
+  ],
+  "B": [
+   {
+    "ad_id": "1587769119420000",
+    "row": "V2",
+    "idea": "DO-c01",
+    "score": 5.17,
+    "why": "",
+    "frames": [
+     {
+      "t": 0,
+      "still": "videos/1864203990936517/still00_0s.jpg",
+      "spoken": "What exactly did we have today?"
+     },
+     {
+      "t": 0.5,
+      "still": "videos/1864203990936517/still01_0.5s.jpg",
+      "spoken": "What exactly did we have today?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 1,
+      "still": "videos/1864203990936517/still02_1s.jpg",
+      "spoken": "What exactly did we have today?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 2,
+      "still": "videos/1864203990936517/still03_2s.jpg",
+      "spoken": "What exactly did we have today?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 3,
+      "still": "videos/1864203990936517/still04_3s.jpg",
+      "spoken": "What exactly did we have today?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 8.2,
+      "still": "videos/1864203990936517/still05_8.2s.jpg",
+      "spoken": "What exactly did we have today?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 9.7,
+      "still": "videos/1864203990936517/still06_9.7s.jpg",
+      "spoken": "What exactly did we have today?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 11,
+      "still": "videos/1864203990936517/still07_11s.jpg",
+      "spoken": "What exactly did we have today?",
+      "spoken_repeat": true
+     },
+     {
+      "t": 12.7,
+      "still": "videos/1864203990936517/still08_12.7s.jpg",
+      "spoken": "Learn a new way."
+     },
+     {
+      "t": 15.8,
+      "still": "videos/1864203990936517/still09_15.8s.jpg",
+      "spoken": "Learn a new way.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 19.5,
+      "still": "videos/1864203990936517/still10_19.5s.jpg",
+      "spoken": "Learn a new way.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 20.2,
+      "still": "videos/1864203990936517/still11_20.2s.jpg",
+      "spoken": "Learn a new way.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 21.5,
+      "still": "videos/1864203990936517/still12_21.5s.jpg",
+      "spoken": "Then there is again,"
+     },
+     {
+      "t": 24.3,
+      "still": "videos/1864203990936517/still13_24.3s.jpg",
+      "spoken": ""
+     }
+    ]
+   },
+   {
+    "ad_id": "28604292765855047",
+    "row": "V2",
+    "idea": "DO-c02",
+    "score": 4.03,
+    "why": "",
+    "frames": [
+     {
+      "t": 0,
+      "still": "videos/1264857425395225/still00_0s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 0.5,
+      "still": "videos/1264857425395225/still01_0.5s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 1,
+      "still": "videos/1264857425395225/still02_1s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 2,
+      "still": "videos/1264857425395225/still03_2s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 3,
+      "still": "videos/1264857425395225/still04_3s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 5.4,
+      "still": "videos/1264857425395225/still05_5.4s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 9.1,
+      "still": "videos/1264857425395225/still06_9.1s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 12.3,
+      "still": "videos/1264857425395225/still07_12.3s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 14.5,
+      "still": "videos/1264857425395225/still08_14.5s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 15.8,
+      "still": "videos/1264857425395225/still09_15.8s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 17.7,
+      "still": "videos/1264857425395225/still10_17.7s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 18.7,
+      "still": "videos/1264857425395225/still11_18.7s.jpg",
+      "spoken": ""
+     },
+     {
+      "t": 22.2,
+      "still": "videos/1264857425395225/still12_22.2s.jpg",
+      "spoken": ""
+     }
+    ]
+   }
+  ]
+ },
+ "ads": {
+  "1713882737000808": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Sensitive Content. These Black Friday deals are unrealistic.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c19",
+    "product": "Store-wide Black Friday sale, up to 60% off",
+    "one_line": "A fake sensitive-content warning screen jokes that the Black Friday deals are unrealistic, with up to 60% off in small print.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 2,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=1713882737000808",
+   "still": "images/1713882737000808.jpg",
+   "hook_text": "Sensitive Content. These Black Friday deals are unrealistic.",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Elevate the joy of travel with Mokobara. Shop thoughtfully designed luggage & suitcase bags, travel bags, duffels, and backpacks. Made for modern travel.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 1
+   },
+   "product_key": "sale_no_product",
+   "city": null
+  },
+  "1818147429651588": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Sensitive Content. These Black Friday deals are unrealistic.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c19",
+    "product": "Store-wide Black Friday sale, up to 60% off",
+    "one_line": "A fake sensitive-content warning screen jokes that the Black Friday deals are unrealistic, with up to 60% off in small print.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=1818147429651588",
+   "still": "images/1818147429651588.jpg",
+   "hook_text": "Sensitive Content. These Black Friday deals are unrealistic.",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Elevate the joy of travel with Mokobara. Shop thoughtfully designed luggage & suitcase bags, travel bags, duffels, and backpacks. Made for modern travel.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 2
+   },
+   "product_key": "sale_no_product",
+   "city": null
+  },
+  "1771069263997569": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "mokobara",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c06",
+    "product": "Beetle Toggle Backpack, ₹8999 from ₹12999",
+    "one_line": "A model in orange sunglasses carries the Beetle backpack on white, with the logo and a price of ₹8999 against ₹12999.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 10,
+   "versions": 1,
+   "start_date": "2026-11-13",
+   "link": "https://www.facebook.com/ads/library/?id=1771069263997569",
+   "still": "images/1771069263997569.jpg",
+   "hook_text": "mokobara",
+   "headline": "Introducing Beetle. A sleek machine, built for the work-from-anywhere traveller.",
+   "body": "",
+   "link_description": "Introducing Beetle. A sleek machine with 5L of expansion. For days that blend work & travel.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 3
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1129518416116691": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Be caught in 24k",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c14",
+    "product": "Stash Bifold wallet, 24k Mokogram, ₹2499",
+    "one_line": "A dark styled photo of hands holding a gold-monogram bifold with prop notes, the slogan Be caught in 24k and a ₹2499 price tag.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "offer",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 30,
+   "versions": 2,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=1129518416116691",
+   "still": "images/1129518416116691.jpg",
+   "hook_text": "Be caught in 24k",
+   "headline": "The 24k collection - out now.",
+   "body": "Introducing the 24k Mokogram Collection. A touch of luxury brought to your everyday carry.",
+   "link_description": "Crafted with soft, natural-grain leather. Carries up to 12 cards. 6 quick-draw card slots. 1 discreet card slot. Double currency compartment. RFID protected. Clean, monostriped finish. Fine geometric embossing (exclusive to the Ka-ching variant).",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 4
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1021945340935116": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Be caught in 24k",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c14",
+    "product": "Stash Bifold wallet, 24k Mokogram, ₹2499",
+    "one_line": "A dark styled photo of hands holding a gold-monogram bifold with prop notes, the slogan Be caught in 24k and a ₹2499 price tag.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "offer",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 30,
+   "versions": 1,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=1021945340935116",
+   "still": "images/1021945340935116.jpg",
+   "hook_text": "Be caught in 24k",
+   "headline": "The 24k collection - out now.",
+   "body": "Introducing the 24k Mokogram Collection. A touch of luxury brought to your everyday carry.",
+   "link_description": "Crafted with soft, natural-grain leather. Carries up to 12 cards. 6 quick-draw card slots. 1 discreet card slot. Double currency compartment. RFID protected. Clean, monostriped finish. Fine geometric embossing (exclusive to the Ka-ching variant).",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 5
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "2447533589388378": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c21",
+    "product": "Transit Luggage Set of 3 (navy with yellow trim), ₹15,999 from ₹38,999",
+    "one_line": "A receipt-style card shows Transit Luggage - Set of 3 at ₹15,999 against an MRP of ₹38,999 under a huge Black Friday up to 60% off headline.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 2,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=2447533589388378",
+   "still": "images/2447533589388378.jpg",
+   "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Shop Mokobara's The Transit Luggage Set, a premium travel luggage with a flexible hard shell, smooth glide wheels, and water resistance. Covered by a 3-year warranty. Perfect for any trip.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 6
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "3514919895347383": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c21",
+    "product": "Transit Luggage Set of 3 (navy with yellow trim), ₹15,999 from ₹38,999",
+    "one_line": "A receipt-style card shows Transit Luggage - Set of 3 at ₹15,999 against an MRP of ₹38,999 under a huge Black Friday up to 60% off headline.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=3514919895347383",
+   "still": "images/3514919895347383.jpg",
+   "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Shop Mokobara's The Transit Luggage Set, a premium travel luggage with a flexible hard shell, smooth glide wheels, and water resistance. Covered by a 3-year warranty. Perfect for any trip.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 7
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1163239279410812": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "mokobara",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c08",
+    "product": "Boxer Studio backpack, ₹8999 from ₹12999",
+    "one_line": "A model carries the black Boxer Studio backpack on white, with the logo, product name and a price of ₹8999 against ₹12999.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-11-18",
+   "link": "https://www.facebook.com/ads/library/?id=1163239279410812",
+   "still": "images/1163239279410812.jpg",
+   "hook_text": "mokobara",
+   "headline": "Meet Boxer Studio. Designed for jabbing through your work day, and making organisation happen on its own.",
+   "body": "Introducing Boxer Studio. Designed to be the easiest part of your work day. With expandable capacity for overtime shenanigans.",
+   "link_description": "Made with nylon & vegan-leather trims. Main compartment with internal zipper pockets and and ID slot Dedicated tech compartment with scratch-free microsuede lining, and a quick-access charger pocket. Fits a 16’’ Mac. Expandable capacity of up to 5 litres. 2x ASAP access pockets on top. Quick...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 8
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "933467106302386": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Be caught in 24k",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c15",
+    "product": "Stash Card Case, 24k Mokogram, ₹1999",
+    "one_line": "A close-up of a hand with rings holding a blue gold-monogram card case on green satin, with the slogan Be caught in 24k and a ₹1999 price tag.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "offer",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 30,
+   "versions": 2,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=933467106302386",
+   "still": "images/933467106302386.jpg",
+   "hook_text": "Be caught in 24k",
+   "headline": "The 24k collection - out now.",
+   "body": "Introducing the 24k Mokogram Collection. A touch of luxury brought to your everyday carry.",
+   "link_description": "Crafted with soft, natural-grain leather. Carries up to 10 cards. 3 quick-draw card slots. Expandable cash pocket. RFID protected. Clean, monostriped finish.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 9
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1683853953096506": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Be caught in 24k",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c15",
+    "product": "Stash Card Case, 24k Mokogram, ₹1999",
+    "one_line": "A close-up of a hand with rings holding a blue gold-monogram card case on green satin, with the slogan Be caught in 24k and a ₹1999 price tag.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "offer",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 30,
+   "versions": 1,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=1683853953096506",
+   "still": "images/1683853953096506.jpg",
+   "hook_text": "Be caught in 24k",
+   "headline": "The 24k collection - out now.",
+   "body": "Introducing the 24k Mokogram Collection. A touch of luxury brought to your everyday carry.",
+   "link_description": "Crafted with soft, natural-grain leather. Carries up to 10 cards. 3 quick-draw card slots. Expandable cash pocket. RFID protected. Clean, monostriped finish.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 10
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1945273759767684": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Okay, the Mokobara Black Friday sale is here and I may have just found my next everyday bag.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c05",
+    "product": "Astrid tote, 22 L everyday bag",
+    "one_line": "A woman reviews the Astrid tote through three reasons: 22 L with laptop sleeve, bottle sleeve and key holder, and work-to-weekend style.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=1945273759767684",
+   "still": "videos/1349114880556557/still02_1s.jpg",
+   "hook_text": "Okay, the Mokobara Black Friday sale is here and I may have just found my next everyday bag.",
+   "headline": "",
+   "body": "Finally found my next everyday bag from @mokobara ⭐️\n\nThe Mokobara Black Friday Sale is Live! This is your sign to shop now 🤭🤍",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag. This is the Astrid tote and hair's wirem obsessed. First, it has a massive 22-litre capacity, fits my 16-inch laptop in a pair of sleeve and has pockets for all the little things I'm always losing. Second, there's sleeve. For my bottle, so it doesn't tumble around and a key holder, so I find my keys in seconds. And third, is she enough to take from work straight to the weekend plans? Mo Khabarablack Friday sale is like with their lowest prices. Take this as a sign shop.",
+   "asset": "1349114880556557",
+   "sample_views": {
+    "all": 11
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1693166149181935": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Be caught in 24k",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c16",
+    "product": "Stash Travel Bifold wallet, 24k Mokogram",
+    "one_line": "A dark styled photo of a hand holding a gold-monogram travel wallet with only the slogan Be caught in 24k and no price.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 30,
+   "versions": 2,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=1693166149181935",
+   "still": "images/1693166149181935.jpg",
+   "hook_text": "Be caught in 24k",
+   "headline": "The 24k collection - out now.",
+   "body": "Introducing the 24k Mokogram Collection. A touch of luxury brought to your everyday carry.",
+   "link_description": "Passport slot (sized for both 36 and 60 page passports) Crafted with soft, natural-grain leather. Double currency compartment sized to fit international currencies. Fits a boarding pass flat. Extra slots for SIM and ejector pin. RFID protected. Clean, monostriped finish. Fine geometric embossing (ex...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 12
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "878789688629860": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Be caught in 24k",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c17",
+    "product": "Stash Card Sleeve, 24k Mokogram, ₹1699",
+    "one_line": "A styled casino-mood photo of a laughing woman holding poker chip and blue gold-monogram card holders, with Be caught in 24k and a ₹1699 price tag.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 30,
+   "versions": 2,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=878789688629860",
+   "still": "images/878789688629860.jpg",
+   "hook_text": "Be caught in 24k",
+   "headline": "The 24k collection - out now.",
+   "body": "Introducing the 24k Mokogram Collection. A touch of luxury brought to your everyday carry.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 13
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "909923322059807": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "mokobara",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c10",
+    "product": "Terra Work Backpack, ₹9499 from ₹16999",
+    "one_line": "A smiling man carries the navy Terra Work backpack against a blue sky, with a price of ₹9499 against ₹16999 and a 30-day trial badge.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "offer",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 200,
+   "versions": 2,
+   "start_date": "2026-05-07",
+   "link": "https://www.facebook.com/ads/library/?id=909923322059807",
+   "still": "images/909923322059807.jpg",
+   "hook_text": "mokobara",
+   "headline": "{{product.name}}",
+   "body": "{{product.brand}}",
+   "link_description": "{{product.description}}",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 14
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1407990971415347": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c21",
+    "product": "Rogue Toggle Backpack, ₹9,999 from ₹13,999",
+    "one_line": "A receipt-style card shows Rogue Toggle Backpack at ₹9,999 against an MRP of ₹13,999 under a huge Black Friday up to 60% off headline.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=1407990971415347",
+   "still": "images/1407990971415347.jpg",
+   "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Crafted with nylon and vegan leather trims. Main compartment is built tall for added vertical space. Dedicated tech compartment with microsuede lining. Fits up to a 16’’ Mac. Top-frame quick-access pocket to find essentials without opening the backpack. Easy-find compartment with a key holder an...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 15
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1208699715201102": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "ad text ends 'ad' and tags @mokobara (paid-content disclosure; the speaker is not named)",
+    "hook": "callout",
+    "hook_text": "Mokobara's Black Friday sale is live, and if you don't know what to get, let me show you.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c02",
+    "product": "Aisle Trunk large suitcase, 105 L",
+    "one_line": "A woman introduces the large Aisle Trunk and shows it packing 105 litres, mesh pockets and a spill-proof pocket, ending on the Black Friday sale.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "hook",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1208699715201102",
+   "still": "videos/1822078485582348/still02_1s.jpg",
+   "hook_text": "Mokobara's Black Friday sale is live, and if you don't know what to get, let me show you.",
+   "headline": "",
+   "body": "In my defence, the @mokobara Black Friday Sale 🖤 is a pretty good excuse to upgrade your travel game. \nThe Aisle Trunk Large 🩵 is giving me all the reasons to pack for another trip. Honestly, zero regrets when the upgrade looks this good. ✨😋\n\n#mokobara #blackfridaysale #travelinstyle #mokobaraluggage #travelessentials ad",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Mukubara's Black Friday Salad is life and if you don't know what to get, let me show you. With the Isle trunk, this pack is a massive 105 litres, outfit, shoes, skin care, even the gifts I haven't wrapped yet, everything fits. Inside, there are mesh pockets and a spellproof pocket for the toiletries. So nothing leaks on my clothes and the shadow is an unbreakable folly to the cabinet and the Black Friday Salad is officially live so grab your eyes before it's gone.",
+   "asset": "1822078485582348",
+   "sample_views": {
+    "all": 16
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1012290901232963": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Mokobara's Black Friday sale is live and if you're a chronic overpacker then you need to watch this.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c01",
+    "product": "Aisle Trunk large suitcase, 105 L",
+    "one_line": "A woman unpacks a pile of clothes and shows the large Aisle Trunk interior, its 105 litres and spill-proof pocket, ending on the Black Friday sale.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1012290901232963",
+   "still": "videos/1157391340074875/still02_1s.jpg",
+   "hook_text": "Mokobara's Black Friday sale is live and if you're a chronic overpacker then you need to watch this.",
+   "headline": "",
+   "body": "@mokobara black friday sale is live, so if you have been waiting for the right time, then this is your sign to get yours now🫵🌟\n\n( travel, travel luggage, black friday sale, bag, mokobara, large luggage )\n\n#travelluggage #explorepage #foryoupage #fyp #instagram",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Mokobara's Black Friday sale is live and if you're a chronic co-op hacker then you need to watch this. So I picked up this large, old drunk and this is definitely the one I would recommend while checking out the sale. But the real question is, can all of this actually fit in your? 105 liters means I can pack what I need, what I might need and what I definitely wouldn't wear. And there's separate space for my toiletries, accessories, bags, so everything stays organized. There's this billproof pocket where it goes all my liquid products and there's also separate space for my dices. So yeah, she's definitely coming everywhere with me. If you also have been eyeing a Mokobara then don't forget to check out the Mokobara's Black Friday sale. It's live now. So this is your sign to get one.",
+   "asset": "1157391340074875",
+   "sample_views": {
+    "all": 17
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1599986681883967": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "ad text ends '#mokobara #ad' (paid-content disclosure; the speaker is not named)",
+    "hook": "callout",
+    "hook_text": "If there's one thing you could get in the Mokobara Black Friday sale, let that be the stunning set of the Transit check-in and the Transit cabin.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c04",
+    "product": "Transit luggage set of 2, pink, with name tag",
+    "one_line": "A woman with a mic recommends the pink Transit check-in and cabin set, its name personalisation, spill-proof pocket and nesting, in the sale.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "angle",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1599986681883967",
+   "still": "videos/2928590640842919/still02_1s.jpg",
+   "hook_text": "If there's one thing you could get in the Mokobara Black Friday sale, let that be the stunning set of the Transit check-in and the Transit cabin.",
+   "headline": "",
+   "body": "The Mokobara Black Friday sale is now live 💕 \n\npresenting the transit check-in and the transit cabin luggages in @mokobara ‘s best color. go steal yours in Mokobara’s Black Friday sale at heavily discounted prices 🧳\n\n#mokobara #ad",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "If there's one thing you could get in the MocoBara Black Friday sale, let that be the stunning set off to the transit check-in and the transit cabin. Let me convince you, like what do you mean that this comes in such a cute pink color and I get to personalize with my name on it. It's a German Mac Roll-On Shell so it's lightweight but takes a beating. Eight super silent wheels, two zippered compartments plus a spill-proof pocket for toiletries which is such a unique detail by the way. And the small one fits inside the medium one so storing them takes zero space. This is the kind of set that you want to take on your trips with you and it's honestly my color with my name on it. Go get yours before the stock runs out.",
+   "asset": "2928590640842919",
+   "sample_views": {
+    "all": 18
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1482740150489154": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "DISCOUNTED PRICE ₹8,999",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "MK-c20",
+    "product": "Beetle Toggle Backpack, ₹8,999 from ₹12,999",
+    "one_line": "A receipt prints out showing the Beetle Toggle Backpack at ₹8,999 against an MRP of ₹12,999 under a Black Friday up to 60% off banner.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1482740150489154",
+   "still": "videos/1689901169384317/still02_1s.jpg",
+   "hook_text": "DISCOUNTED PRICE ₹8,999",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Crafted with reverse coated nylon and vegan leather trims. Comes with 6 quick-access pockets for instantly finding and tucking in your essentials. Tech compartment comes with a scratch-proof microsuede laptop sleeve, fits up to a 15.6’’ laptop. Comes with an iPad sleeve & an elevated charger...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1689901169384317",
+   "sample_views": {
+    "all": 19
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "2165847847350860": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "The 24K Mokobara Stash Card Sleeve",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "MK-c13",
+    "product": "24K Stash card sleeve and travel wallet",
+    "one_line": "A silent festive fashion film shows a woman in red then black styling gold-monogram Stash wallets, with one title card naming the Card Sleeve.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 10,
+   "versions": 1,
+   "start_date": "2026-11-13",
+   "link": "https://www.facebook.com/ads/library/?id=2165847847350860",
+   "still": "videos/1172689801757881/still02_1s.jpg",
+   "hook_text": "The 24K Mokobara Stash Card Sleeve",
+   "headline": "",
+   "body": "From everyday essentials to festive plans, carry it all in style with @mokobara 24K Mokhogram Collection✨",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1172689801757881",
+   "sample_views": {
+    "all": 20
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1489721833224639": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "MK-c20",
+    "product": "Transit Briefcase, ₹4,499 from ₹8,999",
+    "one_line": "A receipt shows the Transit Briefcase at ₹4,499 against an MRP of ₹8,999 under a Black Friday up to 60% off banner, then a model with the bag.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1489721833224639",
+   "still": "videos/1853192149343474/still02_1s.jpg",
+   "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Music",
+   "asset": "1853192149343474",
+   "sample_views": {
+    "all": 21
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1124103903331394": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "2x QUICK-DRAW SLOTS (FRONT)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "MK-c12",
+    "product": "24k Stash Card Sleeve, leather card holder",
+    "one_line": "A silent red-set film with gloved hands, cards and chips shows the 24k Stash card sleeve slots front and back before a three-colour lineup.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 22,
+   "versions": 1,
+   "start_date": "2026-11-01",
+   "link": "https://www.facebook.com/ads/library/?id=1124103903331394",
+   "still": "videos/1063844683369237/still02_1s.jpg",
+   "hook_text": "2x QUICK-DRAW SLOTS (FRONT)",
+   "headline": "Get caught in 24k ✨",
+   "body": "Finished with our signature Mokogram print, now traced in gold - the 24k Mokogram Collection is made for the moments that call for some shine.",
+   "link_description": "Crafted with soft, natural-grain leather. 4 quick-access card slots. Comes with a sleeve for cash, extra cards and receipts. Clean, monostriped finish.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "guid password  sabe word  song  the Birthday fFi",
+   "asset": "1063844683369237",
+   "sample_views": {
+    "all": 22
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1850971816029084": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "mokobara",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c07",
+    "product": "Rogue Toggle Backpack, ₹9999 from ₹13999",
+    "one_line": "A model in yellow-lens sunglasses carries the Rogue backpack, labelled Rouge on the image, with a price of ₹9999 against ₹13999.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 10,
+   "versions": 1,
+   "start_date": "2026-11-13",
+   "link": "https://www.facebook.com/ads/library/?id=1850971816029084",
+   "still": "images/1850971816029084.jpg",
+   "hook_text": "mokobara",
+   "headline": "Rogue Toggle Backpack",
+   "body": "Introducing Rogue. Built like a jetpack, it’s designed to blend your work & travel plans. Go Rogue with your day.",
+   "link_description": "Introducing Rogue. Built like a jetpack, it’s made for atypical schedules. Like when you’re on a work desk, but the desk is in a caravan.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 23
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "2279621895937402": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Mokobara's Black Friday sale is now live, if you're confused about what to get,",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c03",
+    "product": "Transit check-in large luggage, 100 L",
+    "one_line": "A woman talks to camera about living out of a suitcase for 15 days, then lists the Transit large 100 L, TSA lock, 3-year warranty and 30-day trial.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "offer",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-11-21",
+   "link": "https://www.facebook.com/ads/library/?id=2279621895937402",
+   "still": "videos/2046440422736751/still02_1s.jpg",
+   "hook_text": "Mokobara's Black Friday sale is now live, if you're confused about what to get,",
+   "headline": "",
+   "body": "Some things just make travelling a little more exciting. 🧳🤍 Been loving my @mokobara suitcase lately practical, thoughtfully designed and pretty enough to make me want to pack for another trip already. 🧸\n\nCheck out their black friday sale, so that you can be excited like me to pack for your next trip.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Mokubara's Black Friday say this now, life if you're confused as what to get, he has a suitcase that has been where travel them by any and lately. Because I've been living my life out of a suitcase from last 15 days, one day I'm in Delhi, second day I'm in Agra, third day I'm in Ayodh, then now back to Delhi. This is their transit luggage in large. It has 100 liter of space, two separate compartments with closing zips, so you can clearly segregate everything. It also has a T.S. lock and a beautiful lightweight structure. Plus it has three or warranty, one year free airline damage cover and also 30 days risk free time. Black Friday say this life, go get your hands on Mokubara's finest pieces now.",
+   "asset": "2046440422736751",
+   "sample_views": {
+    "all": 24
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1470837681915878": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "BLACK FRIDAY SALE",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "MK-c18",
+    "product": "Store-wide Black Friday sale, up to 60% off",
+    "one_line": "Boxes and suitcases tumble down a warehouse aisle, then BLACK FRIDAY SALE and up to 60% OFF appear.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 2,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=1470837681915878",
+   "still": "videos/1134889155852216/still02_1s.jpg",
+   "hook_text": "BLACK FRIDAY SALE",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1134889155852216",
+   "sample_views": {
+    "all": 25
+   },
+   "product_key": "sale_no_product",
+   "city": null
+  },
+  "1939849083329283": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "mokobara",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c09",
+    "product": "Hovercraft Backpack, ₹6999 from ₹10999",
+    "one_line": "A smiling woman carries the navy Hovercraft backpack on grey with the logo and a price of ₹6999 against ₹10999.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 189,
+   "versions": 2,
+   "start_date": "2026-05-18",
+   "link": "https://www.facebook.com/ads/library/?id=1939849083329283",
+   "still": "images/1939849083329283.jpg",
+   "hook_text": "mokobara",
+   "headline": "{{product.name}}",
+   "body": "{{product.brand}}",
+   "link_description": "{{product.description}}",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 26
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1890081169096371": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "DISCOUNTED PRICE ₹8,999",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "MK-c20",
+    "product": "Aisle Trunk Set of 2, ₹8,999 from ₹21,999",
+    "one_line": "A receipt prints out showing the Aisle Trunk Set of 2 at ₹8,999 against an MRP of ₹21,999 under a Black Friday up to 60% off banner.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1890081169096371",
+   "still": "videos/1345187837646741/still02_1s.jpg",
+   "hook_text": "DISCOUNTED PRICE ₹8,999",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Travel smarter with the Aisle Trunk Set of 2, Aisle Cabin plus Check-in luggage. Ideal for 18–21 day trips, whether you’re travelling solo or with a companion.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "🎵",
+   "asset": "1345187837646741",
+   "sample_views": {
+    "all": 27
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "29041923218770272": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "DISCOUNTED PRICE ₹5,999",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "MK-c20",
+    "product": "Sunflower Tote, Black Friday price ₹5,999",
+    "one_line": "A receipt prints out showing the Sunflower Tote at ₹5,999 against an MRP of ₹10,999 under a Black Friday up to 60% off banner.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=29041923218770272",
+   "still": "videos/1120852310731483/still02_1s.jpg",
+   "hook_text": "DISCOUNTED PRICE ₹5,999",
+   "headline": "The Black Friday Sale",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Crafted with reverse coated nylon and vegan leather trims. Comes with 6 quick-access pockets for instantly finding and tucking in your essentials. Tech compartment comes with a scratch-proof microsuede laptop sleeve, fits up to a 15.6’’ laptop. Comes with an iPad sleeve & an elevated charger...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1120852310731483",
+   "sample_views": {
+    "all": 28
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "2013639655972253": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c21",
+    "product": "Stash Card Case (brown, perforated), ₹1,799 from ₹2,999",
+    "one_line": "A receipt-style card shows Stash Card Case at ₹1,799 against an MRP of ₹2,999 under a huge Black Friday up to 60% off headline.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=2013639655972253",
+   "still": "images/2013639655972253.jpg",
+   "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+   "headline": "Up to 60% off",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Crafted with soft, natural-grain leather. Carries up to 10 cards. 3 quick-draw card slots. Expandable cash pocket. RFID protected. Clean, monostriped finish.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 29
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "29016083868062139": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c21",
+    "product": "Stash Bifold Wallet (brown, perforated), ₹1,999 from ₹2,999",
+    "one_line": "A receipt-style card shows Stash Bifold Wallet at ₹1,999 against an MRP of ₹2,999 under a huge Black Friday up to 60% off headline.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=29016083868062139",
+   "still": "images/29016083868062139.jpg",
+   "hook_text": "BLACK FRIDAY SALE up to 60% OFF",
+   "headline": "Up to 60% off",
+   "body": "It’s the Fridayest of Fridays. Because it’s up to 60% off on all your Moko favourites.",
+   "link_description": "Crafted with soft, natural-grain leather. Carries up to 12 cards. 6 quick-draw card slots. 1 discreet card slot. Double currency compartment. RFID protected. Clean, monostriped finish. Fine geometric embossing (exclusive to the Ka-ching variant).",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 30
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1594583851628685": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c11",
+    "product": "Grey backpack, catalogue ad, no price",
+    "one_line": "A plain catalogue shot of a grey Mokobara backpack on white with no text, in an ad promising to make you feel like a million bucks.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 189,
+   "versions": 1,
+   "start_date": "2026-05-18",
+   "link": "https://www.facebook.com/ads/library/?id=1594583851628685",
+   "still": "images/1594583851628685.jpg",
+   "hook_text": "{{product.name}}",
+   "headline": "{{product.name}}",
+   "body": "No matter where you’re going, we’ll get you there feeling like a million bucks. Discover Mokobara.",
+   "link_description": "Elevate the joy of travel with Mokobara. Shop thoughtfully designed luggage & suitcase bags, travel bags, duffels, and backpacks. Made for modern travel.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "image": 1
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1587769119420000": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "PIVOT TAIGA BACKPACK",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c01",
+    "product": "Taiga Backpack, Pivot range",
+    "one_line": "Silent studio film of a man swinging on and packing the Taiga Backpack with a camera, book and bottle, ending on the logo.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 125,
+   "versions": 1,
+   "start_date": "2026-07-21",
+   "link": "https://www.facebook.com/ads/library/?id=1587769119420000",
+   "still": "videos/1864203990936517/still02_1s.jpg",
+   "hook_text": "PIVOT TAIGA BACKPACK",
+   "headline": "",
+   "body": "The week is in full swing. Meetings to errands, the Taiga moves with every version of your day, holding everything without ever slowing you down.\n\n With the Taiga Backpack.\n\nAlways somewhere. Pivot.\nShop on DailyObjects.com\n\n[ One Year of Pivot, DailyObjects, Everyday Carry, Sustainable Bags, Marine Weave, Conscious Carryalls ]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "What exactly did we have today? Learn a new way. Then there is again, your can",
+   "asset": "1864203990936517",
+   "sample_views": {
+    "video": 1
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1436336131960853": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "what i wore to office",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c04",
+    "product": "Bags (named in ad text only), office outfits",
+    "one_line": "Silent outfit montage captioned 'what i wore to office', with bags from DailyObjects named only in the ad text.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 42,
+   "versions": 1,
+   "start_date": "2026-10-12",
+   "link": "https://www.facebook.com/ads/library/?id=1436336131960853",
+   "still": "videos/1094876129838221/still02_1s.jpg",
+   "hook_text": "what i wore to office",
+   "headline": "",
+   "body": "monday to friday work fits 👔💼\nft. Bags from @dailyobjects_official \n\n{ 9 to 5 , corporate core , outfits for office , office fits , easy work wear , india , bombay gal , fyp , what to wear at work , brand manager , explore , ootd , fashion , chic , fits , relatable }",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1094876129838221",
+   "sample_views": {
+    "video": 2
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "28604292765855047": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "PIVOT LUNAR DAYPACK",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "DO-c02",
+    "product": "Pivot Lunar Daypack backpack",
+    "one_line": "A silent studio film of a person loading a black Lunar Daypack from a table of everyday items, opening on the Pivot name card.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 91,
+   "versions": 1,
+   "start_date": "2026-08-24",
+   "link": "https://www.facebook.com/ads/library/?id=28604292765855047",
+   "still": "videos/1264857425395225/still02_1s.jpg",
+   "hook_text": "PIVOT LUNAR DAYPACK",
+   "headline": "",
+   "body": "The week fits. So does everything else. \n\nWith the Lunar Daypack. \n\nAlways somewhere. Pivot.\nShop on DailyObjects.com \n\n[ One Year of Pivot, DailyObjects, Everyday Carry, Sustainable Bags, Marine Weave, Conscious Carryalls ]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1264857425395225",
+   "sample_views": {
+    "video": 3
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1045706445147837": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "a fall desk reset ft. Array Desk Organiser",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c24",
+    "product": "Array Desk Organiser, red",
+    "one_line": "Silent, fast-cut desk reset: a red Array Desk Organiser is unboxed, assembled and filled with pens, glasses, a watch and a phone.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 38,
+   "versions": 1,
+   "start_date": "2026-10-16",
+   "link": "https://www.facebook.com/ads/library/?id=1045706445147837",
+   "still": "videos/1426980919633646/still02_1s.jpg",
+   "hook_text": "a fall desk reset ft. Array Desk Organiser",
+   "headline": "",
+   "body": "A colourful addition to my space this fall with the Array Desk Organiser from @dailyobjects_official 🎃🤎🍂\n\n#ArrayDeskOrganiser #ArraybyDailyObjects #LayerLiftLock\n#LayerUpWithArray",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Yeh ek Hinglish ad hai, Roman script mein likha hua. DailyObjects phone cases, bags, desk accessories App download karo, aaj hi invest karo, best offer, kya aap jaante ho? DailyObjects phone cases, bags, desk accessories App download karo, aaj hi invest karo, best offer, kya aap jaante ho? DailyObjects phone cases, bags, desk accessories",
+   "asset": "1426980919633646",
+   "sample_views": {
+    "video": 4
+   },
+   "product_key": "desk_organiser",
+   "city": null
+  },
+  "1015591378165168": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c23",
+    "product": "Node ecosystem accessory, new launch",
+    "one_line": "A silent 3D film of a green ridged disc rolling over sculpted orange and blue shapes, ending on the DO logo, for the Node launch.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 94,
+   "versions": 1,
+   "start_date": "2026-08-21",
+   "link": "https://www.facebook.com/ads/library/?id=1015591378165168",
+   "still": "videos/1227982752591644/still02_1s.jpg",
+   "hook_text": "Two",
+   "headline": "",
+   "body": "Power that moves when you do. \n\nMeet Node. \n\nNow live on DailyObjects.com \n\n[NodeEcosystem, MakeRoomForPower, LifestyleTech, New Launch]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Two",
+   "asset": "1227982752591644",
+   "sample_views": {
+    "video": 5
+   },
+   "product_key": "node",
+   "city": null
+  },
+  "1737526587462512": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words; black frame, then a case builds from particles)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c06",
+    "product": "Stack Leatherette phone case, iPhone 18 Pro",
+    "one_line": "Wordless 3D product film of Stack Leatherette cases forming from particles, in several colours, with a kickstand and magnetic grip.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "production",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 70,
+   "versions": 1,
+   "start_date": "2026-09-14",
+   "link": "https://www.facebook.com/ads/library/?id=1737526587462512",
+   "still": "videos/1106169092411103/still02_1s.jpg",
+   "hook_text": "(no words; black frame, then a case builds from particles)",
+   "headline": "",
+   "body": "Meet Stack Leatherette Phone Case.\n\nRich textures, deeper hues, and more ways to make it yours.\n\nThe intuitive Camera Control button brings perfect control to every action, every shot.\n\nStack up at DailyObjects.com!\n\n[ Stack Ecosystem, iPhone 18 Pro, Stack Leatherette, New Drop ]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1106169092411103",
+   "sample_views": {
+    "video": 6
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "2551011332075229": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "your next trip has a date!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c05",
+    "product": "Travel bags and carry essentials",
+    "one_line": "Silent 8 second clip where a calendar over a packed bag fills with photo tiles under the line 'your next trip has a date!'.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 27,
+   "versions": 1,
+   "start_date": "2026-10-27",
+   "link": "https://www.facebook.com/ads/library/?id=2551011332075229",
+   "still": "videos/1917270429645169/still02_1s.jpg",
+   "hook_text": "your next trip has a date!",
+   "headline": "",
+   "body": "Trip date: locked in. 🗓️ Bag: packed. Excuses: none.\n\nPack smart with DailyObjects and let the countdown begin. ✈️\n.\n.\n.\n[dailyobjects, pack with me, vacation, mini road trip, travel essentials, aesthetic]\n#ad #explore #fyp",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "i",
+   "asset": "1917270429645169",
+   "sample_views": {
+    "video": 7
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "2312384699609513": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "ad text: '#ad'; spoken: 'As a content creator I'm always carrying my camera, iPad...'",
+    "hook": "story_open",
+    "hook_text": "I finally found a backpack that fits all my shoot essentials and actually looks good.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c03",
+    "product": "Pivot backpack",
+    "one_line": "A content creator packs an iPad and small items into the Pivot backpack and says it fits his shoot kit and matches his outfit.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 24,
+   "versions": 1,
+   "start_date": "2026-10-30",
+   "link": "https://www.facebook.com/ads/library/?id=2312384699609513",
+   "still": "videos/1153786630323194/still02_1s.jpg",
+   "hook_text": "I finally found a backpack that fits all my shoot essentials and actually looks good.",
+   "headline": "",
+   "body": "One less thing to figure out before a shoot.\n\n#ad #bags #explore",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "I finally found a backpack that fits all my shoot essentials and actually looks good. As a content creator I'm always carrying my camera, iPad, skincare essentials and a couple of accessories. So I got myself the pivot backpack from daily objects and now everything fits in one place. And the best part, it actually goes with my outfit so I don't have to compromise on style. One less thing to worry about before heading out for a shoot.",
+   "asset": "1153786630323194",
+   "sample_views": {
+    "video": 8
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "28858961853760943": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "ad text: '#collaboration ... Use this code for a discount: DOXNABEEL5'",
+    "hook": "callout",
+    "hook_text": "Guys yeh DailyObjects ke naye loop power banks hai",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "DO-c17",
+    "product": "Loop power banks, 5000 to 20000 mAh",
+    "one_line": "A creator tests whether three Loop power banks are true MagSafe with 15W output, shows features, and gives a discount code.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 26,
+   "versions": 1,
+   "start_date": "2026-10-28",
+   "link": "https://www.facebook.com/ads/library/?id=28858961853760943",
+   "still": "videos/1076464077834415/still02_1s.jpg",
+   "hook_text": "Guys yeh DailyObjects ke naye loop power banks hai",
+   "headline": "",
+   "body": "#collaboration Power up on the go ⚡ Sleek, fast, and built for your hustle — meet the Loop Power Bank🔋\nUse this code for a discount: DOXNABEEL5\nShop now at dailyobjects.com 🛒\n\n#StayCharged #LoopPowerBank #DailyObjects #DOXNABEEL5 #PowerInStyle #TechEssentials #EverydayCarry #FastCharge #OnTheGoPower #PortableCharger #SmartCharging",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Guys yeh DailyObjects ke naye loop power banks hai Aur yeh power banks claim karte hai to be true max safe Kya yeh sachme true max safe hai? Kya yeh 15W ka output de satte hai? Is gadget se inko main check karne wala ho Yeh aap e paas yeh 3 power banks hai 3 ho jo hai aluminium ke bane ve hai Bahaudhi khubsurat inka design hai Yeh 5000mAh capacity wala hai Yeh 10000mAh Aur yeh 20000mAh Inme se kisi ko bhi aapke iPhone ke taad jab aap connect karenge To magnetically attach ho jaega Aur isme max safe wala animation bhi aaj jayega Lekin yeh max safe wala animation In sasta power banks pe bhi aapko dekhne mil jaata hai अपकर आप चाज कर सकते है। तीनोई पावर बैक्स आपको एक यूइसबी पोट मिलता हैं इन पावर बैक्स को चाज के लिए लगो ले 20 वाट वायर्ड आपपूट के लिए। तीनोई पावर बैक्स न आपको चाज़िंग इंडिकेटर भी हैं और 10,000 और 20,000 मह लिए पावर बैंक्स में हैं. एसा एक मेटल स्टैंड भी मिलता हैं, जिसकियासे आप फोन को यह से रख कर वीडियो देख सकते हैं. फोट्रेट मोड में भी और इस तरीके से लैंट्सकेप मोड में भी. आप भी अगर देली आपजेक्स की लूप पावर बैंग स लेना चाते हो, तो देली आपजेक्स टॉटकोम पे जाएए और मेरा कूपन कोट इसतमाल कीजिये पर ग्रेट दिसकांट। और इसका लिंक मेरे भायो में।",
+   "asset": "1076464077834415",
+   "sample_views": {
+    "video": 9
+   },
+   "product_key": "power_bank",
+   "city": null
+  },
+  "1082503661262265": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "creator",
+    "founder_evidence": "ad text: 'Use this code for a discount: DOXNABEEL5' (creator-style code; no frame names him)",
+    "hook": "callout",
+    "hook_text": "Apne naya iPhone 18 Pro mein sim dalne ke pehle yeh karo",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "DO-c08",
+    "product": "Stack cases for iPhone 18 Pro",
+    "one_line": "A bearded man shows the Stack Clear, Leatherette, Wallet Stand and Lanyard for the iPhone 18 Pro and says build your stack.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 57,
+   "versions": 1,
+   "start_date": "2026-09-27",
+   "link": "https://www.facebook.com/ads/library/?id=1082503661262265",
+   "still": "videos/3645451588962112/still02_1s.jpg",
+   "hook_text": "Apne naya iPhone 18 Pro mein sim dalne ke pehle yeh karo",
+   "headline": "",
+   "body": "Use this code for a discount: DOXNABEEL5\nShop now at dailyobjects.com\nThe ultimate Day-1 upgrade for your iPhone 18! 📦✨\nBuild your complete ecosystem with the DailyObjects Stack range:\n✨ Clear Case: Anti-yellowing & scratch-proof.\n🤎 Leatherette: Premium vegan leather with camera control.\n💳 Wallet Stand: Holds 3 cards with dual-orientation.\n🔗 Lanyard: Adjustable & hands-free.\nBuild your Stack today!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Apne naya iPhone 18 Pro mein sim dalne ke pehle yeh karo Original design flex karna hai? Yeh hai Stack Clear Case Anti-yellowing UV coating Aur scratch proof body ke saath aapka phone hamsha naya lagega Premium feel ki re try karo Stack Leatherette Advanced vegan leather se bana hai Sweat aur fingerprint resistant hai Aur isme dedicated camera control button bhi milta hai Case ko aur smart banate hai Stack Wallet Stand ke saath Isme aata hai 3 cards holder Aur iska precision hinge, portrait aur landscape dono views ko support karta hai Hands free jana hai Stack Lanyard attach karo इसका stack and lock mechanism और adjustable cord आपको देता है effortless और stylish look. अपने iPhone 18 Pro को दो एक ultimate wardrobe देली object से आज ही अपना stack build करो.",
+   "asset": "3645451588962112",
+   "sample_views": {
+    "video": 10
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "2219639381939147": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c19",
+    "product": "Loop magnetic power bank with stand, 10000mAh",
+    "one_line": "Bouldering film: a climber clips a Loop power bank to a phone case, props it on a ledge with the stand and films the climb.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 54,
+   "versions": 1,
+   "start_date": "2026-09-30",
+   "link": "https://www.facebook.com/ads/library/?id=2219639381939147",
+   "still": "videos/1432192564418476/still02_1s.jpg",
+   "hook_text": "",
+   "headline": "",
+   "body": "Chase milestones🏃 \nChase unparalleled power ♾️\n\nShop DailyObjects LOOP Qi2-certified MagSafe-Compatible battery pack.\n\n[DailyObjects, LOOP, Qi2-Certified Power Banks, 15W Fast Wireless Charging, MagSafe Compatible Power Banks, Leatherite Accessories, Enamel iPhone case]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1432192564418476",
+   "sample_views": {
+    "video": 11
+   },
+   "product_key": "power_bank",
+   "city": null
+  },
+  "1626584954996932": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "If you're in your twenties, here's your reason to gift yourself something super cute.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c27",
+    "product": "Note lamp-charger and Array desk organiser",
+    "one_line": "A woman builds a 'girl lair' desk with the Note lamp and charger and the Array organiser, and asks viewers to comment DESK for links.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook_text",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 21,
+   "versions": 1,
+   "start_date": "2026-11-02",
+   "link": "https://www.facebook.com/ads/library/?id=1626584954996932",
+   "still": "videos/1148785811013509/still02_1s.jpg",
+   "hook_text": "If you're in your twenties, here's your reason to gift yourself something super cute.",
+   "headline": "",
+   "body": "Comment DESK for the links // Get yourself some cute stuff, maybe? ♥️🫧🦢 @dailyobjects_official \n.\n.\n.\n.\n.\n.\n[ desk setup , daily objects , desk accessories, desk tour, desk finds]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "If you're in your 20s, it has your reason to gift yourself something super cute. Like I'm currently building my dream girl there and we're starting with my desk. So I picked out a few things from daily objects and I have a formula for a desk that is fun but does not take up all my space. First up, note, it's a lamp, a charging stand, all in one. We love and over-discheever guys. Next up, array. Because see, I have a million little things but unfortunately I do not have a million square feet of desk space. Also, it is stackable. Yeah, I think when your hobbies turn into something bigger, your space needs to keep up with you. Anyway, if you want to build your own girl there, comment, desk and I will send the product links to you.",
+   "asset": "1148785811013509",
+   "sample_views": {
+    "video": 12
+   },
+   "product_key": "desk_organiser",
+   "city": null
+  },
+  "4594272790820701": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Guys, I just got myself new iPhone 17 Pro and here are 4 cases that I'm obsessed with.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c09",
+    "product": "iPhone 17 Pro cases, four colours, circle texture",
+    "one_line": "A creator shows a new iPhone 17 Pro box, then four DailyObjects cases, praising leather-like feel and fingerprint resistance, and asks which you would pick.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "language",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 19,
+   "versions": 1,
+   "start_date": "2026-11-04",
+   "link": "https://www.facebook.com/ads/library/?id=4594272790820701",
+   "still": "videos/1631040661736872/still02_1s.jpg",
+   "hook_text": "Guys, I just got myself new iPhone 17 Pro and here are 4 cases that I'm obsessed with.",
+   "headline": "",
+   "body": "⭐️\n\nhere are 4 dailyobjects cases \nim obsessed with😍\n\n#fyp #phonecases #recommended #mumbai #edits \n(edits, phone cases, dailyobjects haul, fyp)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Guys, I just got myself new iPhone 17 Pro and here are 4 cases that I'm obsessed with. First, Lagoon Loop. It has such a bgc shell wipe. This one's my favorite and I love that it looks good while keeping my phone protected. Then, fake. The silver on the phone looks so good with it and it works with Naxave which makes wireless charging super convenient. Next, to allow it blue. The leather it feels is so nice and it's sweat and fingerprint resistant. So it stays looking clean. Both the Aliyah Red has the same premium leather like feel and red is always a good pick. Honestly, I love switching my cases depending on the outfit and mood. So which one would you pick? Chalibai, the other one.",
+   "asset": "1631040661736872",
+   "sample_views": {
+    "video": 13
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "1757183232006825": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "The things you carry in your bag says a lot about you.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c21",
+    "product": "Loop power bank in a what's-in-my-bag list",
+    "one_line": "A creator lists what is in their bag, features the DailyObjects Loop power bank with a stand, then asks viewers what their daily objects are.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 24,
+   "versions": 1,
+   "start_date": "2026-10-30",
+   "link": "https://www.facebook.com/ads/library/?id=1757183232006825",
+   "still": "videos/1675773990788472/still02_1s.jpg",
+   "hook_text": "The things you carry in your bag says a lot about you.",
+   "headline": "",
+   "body": "What’s in my bag",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "The things you carry in your bag says a lot about you. Here are some of my things that are always in my bag. Number one is my phone obviously and unfortunately. Number two is my power bank to always keep my phone going. I had been eyeing this one specifically from daily objects. This is their loop power bank. I love how sleek and convenient this is. I got a 20,000 image so it caught me and my sisters. And it has this tiny stand so I can scroll or work uninterrupted. Very important. Number three will be the book that I'm currently reading. This is Sheehan by Annie Ernault. A reading lamp comes in very handy when you're stuck in traffic. These mere objects together make me feel prepared, secure and powerful. So what are some of your daily objects?",
+   "asset": "1675773990788472",
+   "sample_views": {
+    "video": 14
+   },
+   "product_key": "power_bank",
+   "city": null
+  },
+  "1668887338277124": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "creator",
+    "founder_evidence": "ad text: '#ad' (paid disclosure; no creator handle or name is given)",
+    "hook": "story_open",
+    "hook_text": "My phone goes everywhere with me but what I carry with it changes every single day",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c14",
+    "product": "Stack ecosystem: wallet stand, Flex Stand, colour plates",
+    "one_line": "A creator walks through a day with the Stack phone system (wallet stand, Flex Stand, colour swaps) and says it has won design awards.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 19,
+   "versions": 1,
+   "start_date": "2026-11-04",
+   "link": "https://www.facebook.com/ads/library/?id=1668887338277124",
+   "still": "videos/1460678239361761/still02_1s.jpg",
+   "hook_text": "My phone goes everywhere with me but what I carry with it changes every single day",
+   "headline": "",
+   "body": "i’ve been using the stack ecosystem by @dailyobjects_official for the longest time now, and i’m never getting bored of it 😙\n\n#ad",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "My phone goes everywhere with me but what I carry with it changes every single day, which is why I've been loving the satiaco system by daily objects. My everyday setup is the blue trees with a black plate and my partner has the exact opposite one, the black on low and I think that's a dollar food. When I'm running errands without a bag, I just snap on the wall of sand, it holds my cards, some cash and even doubles as a kickstand. For slow sand days at a cafe, I switch to the flex stand and when I'm on set, the Lena is a lifesaver because I don't have to keep holding my phone all day. Plus, I love switching of the colors depending on the mode. This tag ecosystem has one dream international design awards and I can see why it's roughly designed, it's functional and it actually keeps up with it.",
+   "asset": "1460678239361761",
+   "sample_views": {
+    "video": 15
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "40409194465345644": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "You think your phone case is just meant for protection?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c13",
+    "product": "Stack phone case with wallet, grip, lanyard",
+    "one_line": "A presenter reframes the phone case as a system and shows the wallet, kickstand, grip and lanyard that attach to Stack.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 19,
+   "versions": 1,
+   "start_date": "2026-11-04",
+   "link": "https://www.facebook.com/ads/library/?id=40409194465345644",
+   "still": "videos/1104603922344797/still02_1s.jpg",
+   "hook_text": "You think your phone case is just meant for protection?",
+   "headline": "",
+   "body": "I just love the fact that these everyday things can be useful and beautiful 🫶🏼\n\n@dailyobjects_official",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "You think your phone case is just meant for protection? Think again. Meet Stack by Daily Objects. Let me show you how this system makes my life easier. The wallet attaches directly to the phone case. It holds my ID, debit card and a little bit of cash. That's one less thing to carry and it doubles up as a phone stand. When I need to set up a short, the kickstand comes in handy. The grip makes it easier to hold the phone without constantly worrying about dropping it. And when I'm shooting in my hands a busy, the lanyard keeps my phone hands free so I can take BTS footage on the go. The best part about this system is that everything attaches to the phone case. So I can swap things in and out as in a neat. It's functional, modular and colourful. And that's pretty much everything I want from the things that I carry every day.",
+   "asset": "1104603922344797",
+   "sample_views": {
+    "video": 16
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "1788239835589553": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "I don't believe in living in the moment because I want to document everything.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c18",
+    "product": "Loop power bank and Stack phone case",
+    "one_line": "A woman talks through a playground about documenting everything, then pitches the Loop 10,000 mAh power bank and the Stack case add-ons.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 26,
+   "versions": 1,
+   "start_date": "2026-10-28",
+   "link": "https://www.facebook.com/ads/library/?id=1788239835589553",
+   "still": "videos/1011624121965699/still02_1s.jpg",
+   "hook_text": "I don't believe in living in the moment because I want to document everything.",
+   "headline": "",
+   "body": "i refuse to get a new phone till i get the most out of it, so best believe i'm attached to the loop power bank by @dailyobjects_official 🫂\n\n#phoneaccesories #phonecovers #dailyobjects",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "I don't believe in living in the moment because I want to document everything. Pictures, videos, more pictures and everything in between. So naturally my phone is at 13% most of the times which is why I carry loop from daily objects. It is a 10,000 mah power bank that can fully charge my phone twice in one day. But listen, if I'm carrying my phone everywhere I want it to do more. That's where stat comes in. It's a phone case that lets me add a lanyard, a wallet for my handy cash and cards, plus a bunch of other add-ons I can switch between. So when you spend a few hours with your friends and then come back home with this little ball of glowing light in your chest. Yeah, I want to hold on to that. I don't want to live this legend, wait for it, deri time and never live it again. So loop keeps me charged, stat keeps me sorted and I keep documenting every little moment.",
+   "asset": "1011624121965699",
+   "sample_views": {
+    "video": 17
+   },
+   "product_key": "power_bank",
+   "city": null
+  },
+  "973511655827179": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "If you're obsessed with growth the way I am you know how important systems are.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c30",
+    "product": "Tote, phone cases, stack wallet, tech case",
+    "one_line": "A woman at a cafe table shows what is in her work bag, including DailyObjects items, without naming the brand aloud.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 21,
+   "versions": 1,
+   "start_date": "2026-11-02",
+   "link": "https://www.facebook.com/ads/library/?id=973511655827179",
+   "still": "videos/3752132068284285/still02_1s.jpg",
+   "hook_text": "If you're obsessed with growth the way I am you know how important systems are.",
+   "headline": "",
+   "body": "Showing you my staples for a cafe work block with @dailyobjects_official always coming in clutch🥳",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "If you're obsessed with growth the way I am you know how important systems are. So let's go through what's in my bag for a regular cafe work block. This is the puffed tote I'm carrying today. It fits every single thing I need and I love the little charm on it. Now my phone typically has one of these two phone cases on it, this mint green one and then the cat one. I just switched depending on my mood but I find the cat one's so cute. I also stick this stack wallet at the back. It's slim and it holds my metro card so I don't have to dig through my bag every time. For content stuff I keep my mic and storage in this park that kid. It's a sturdy hard case so absolutely nothing gets damaged in the bag. Then my MacBook because obviously we're not getting any work done without it. And of course your phones because we always need music on the go. My Hippis Kishti is here so I'm getting to work. Thank you so much for watching.",
+   "asset": "3752132068284285",
+   "sample_views": {
+    "video": 18
+   },
+   "product_key": "gift_mix",
+   "city": null
+  },
+  "28976750415325681": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "ad text carries '#ad' and first-person copy: 'Super blessed to be able to create (and get this organiser haha) with the folks at DO again'",
+    "hook": "story_open",
+    "hook_text": "The desk is where my ideas come to life.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c26",
+    "product": "Array desk organiser, Sand colour",
+    "one_line": "A woman's voiceover over desk b-roll praises the Array organiser's neat sections, trays, pen stand and cable room.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 13,
+   "versions": 1,
+   "start_date": "2026-11-10",
+   "link": "https://www.facebook.com/ads/library/?id=28976750415325681",
+   "still": "videos/2204882066908033/still02_1s.jpg",
+   "hook_text": "The desk is where my ideas come to life.",
+   "headline": "",
+   "body": "an Array of ideas with @dailyobjects_official ˚✩☁︎︎⋆｡\n\nSince the time I was in high school, I used to be the type of kid who went all out in doing up her study desk. From posters, to organizers to boxes of stationery… you name it, I had it all 🧑🏼‍🩰Even throughout by bachelor days and at my Master’s dorm, my work desk was where the real magic happened, and I made sure I kept it equipped and decorated in the way that best fit my style, and my work-ways ⋰˚☆\n\nThe Array from @dailyobjects_official has been my latest addition to my desk, and it holds all my most reached-out-to everyday tools — my pens, drawing pencils, washi tapes, and has storage to segregate them according to your use case!\nAlso, this may be very specific to me, but I am super particular about how my desk organizers look; and it’s really tough to find a nice, functional, spacious one in the colour of your choice! The Array in ‘Sand’ couldn’t have been a better choice for me <3\n\nSuper blessed to be able to create (and get this organiser haha) with the folks at DO again 🫶🏽\n\n#dailyobjects #deskorganization #ad",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "The desk is where my ideas come to life. I spend a substantial amount of time working at my desk, be it for office work, editing for content, paying down ideas, and the best way to transition between these workflows is by an anchor that holds all the things I need. The array from daily objects is such an organizer that holds the things I need, compartmentalized and need clean sections. Different tasks demand different tools. Some reach out to more often than the others. The array makes room to accommodate all types. From its storage trays, a pen stand to provisions for cables. And while you're at it, don't forget to give it a little personal touch. After all, it's your desk, your space, and an array of ideas waiting to come alive.",
+   "asset": "2204882066908033",
+   "sample_views": {
+    "video": 19
+   },
+   "product_key": "desk_organiser",
+   "city": null
+  },
+  "2147362132562237": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "What's new?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c07",
+    "product": "iPhone 18 case range, six colours",
+    "one_line": "Silent animated reveal of rendered cases in six named colours, stands, clear and artist cases, ending on the DA logo.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 70,
+   "versions": 1,
+   "start_date": "2026-09-14",
+   "link": "https://www.facebook.com/ads/library/?id=2147362132562237",
+   "still": "videos/4562864280595773/still02_1s.jpg",
+   "hook_text": "What's new?",
+   "headline": "",
+   "body": "It’s here. And so are we.\n\nNew colours. New textures. New forms. Art on the way.\nOur biggest Case collection yet, now live for the latest iPhone drop.\n\n#iPhone18Pro #iPhone18ProMax #iPhoneDuo #iPhone18ProCase",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "4562864280595773",
+   "sample_views": {
+    "video": 20
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "3068383610032307": {
+   "brand": "B",
+   "medium": "image",
+   "row": null,
+   "tags": {},
+   "tagging": {},
+   "days": 26,
+   "versions": 1,
+   "start_date": "2026-10-28",
+   "link": "https://www.facebook.com/ads/library/?id=3068383610032307",
+   "still": null,
+   "hook_text": "",
+   "headline": "",
+   "body": "Mid-week vibes: a perfect pour over and content that hits just right.\n\n[DailyObjects, LOOP Power Bank, Qi2-Certified Power Bank, MagSafe Compatible, Pour over coffee]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "video": 21
+   },
+   "product_key": "power_bank",
+   "city": null
+  },
+  "1486987706827415": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Winter phone stack upgrade",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c12",
+    "product": "Stack case, flip wallet and stand unboxing",
+    "one_line": "Silent unboxing of a Daily Objects box with a Stack case, flip-open wallet and stand, under the title 'Winter phone stack upgrade'.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 11,
+   "versions": 1,
+   "start_date": "2026-11-12",
+   "link": "https://www.facebook.com/ads/library/?id=1486987706827415",
+   "still": "videos/1020831964388700/still02_1s.jpg",
+   "hook_text": "Winter phone stack upgrade",
+   "headline": "",
+   "body": "Unboxing my new everyday essentials from @dailyobjects_official \n\n[slow living, visual diary, homebody, cozy creator, girls, soft girl aesthetic, aesthetic edits, carousel, inspo, pinterest, documenting, lifestyle, phone accessories]\n#homebody #romanticizeyourlife #aestheticedits #fyp #explore",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "... ... ...",
+   "asset": "1020831964388700",
+   "sample_views": {
+    "video": 22
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "2515782665895946": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Sherlock holmes & spooky season",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c15",
+    "product": "Sherlock artist phone case, Amrit Pal collection",
+    "one_line": "Silent cosy Halloween home scene where a woman unboxes and holds the Sherlock-design artist case, ending on a mirror selfie.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 22,
+   "versions": 1,
+   "start_date": "2026-11-01",
+   "link": "https://www.facebook.com/ads/library/?id=2515782665895946",
+   "still": "videos/1821331599184436/still02_1s.jpg",
+   "hook_text": "Sherlock holmes & spooky season",
+   "headline": "",
+   "body": "Sherlock Holmes and spooky vibes with @dailyobjects_official artist collection phone case x Amrit Pal \n.\n.\n.\n.\n.\n. #dailyobjects #phonecases #haloween #phoneaccesories #indiareels \nReelindia reels tech haloween phone case gloomy spooky spooky vibes November daily objects. Daily objec",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Music",
+   "asset": "1821331599184436",
+   "sample_views": {
+    "video": 23
+   },
+   "product_key": "artist_case",
+   "city": null
+  },
+  "1115933941189997": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "If you're shopping for a guy this Diwali and have absolutely no idea what to get him,",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c28",
+    "product": "Gift guide: tech kit, Note charger, Stack wallet",
+    "one_line": "A woman shows three DailyObjects gifts for a guy: a cable tech kit, the Note lamp and charger, and a Stack wallet stand.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 19,
+   "versions": 1,
+   "start_date": "2026-11-04",
+   "link": "https://www.facebook.com/ads/library/?id=1115933941189997",
+   "still": "videos/1143614304986342/still02_1s.jpg",
+   "hook_text": "If you're shopping for a guy this Diwali and have absolutely no idea what to get him,",
+   "headline": "",
+   "body": "Shopping for a guy this Diwali and have absolutely no idea what to get him? \n\nConsider this your sign to save this gifting guide.\n\n#techgifts #giftingideas #diwaligifts #chicgifts #giftingguides",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "If you're shopping for a guy to stay wally and have absolutely no idea what to get him, consider this a little gifting guy. First, the sand park tech kit to keep all his cables and tech adventures organized because nobody needs a tangled mess of wires in the bags. Next, the Note 2 in 1 wireless charging ecosystem. This can be for his desk or bedside table and if you live with him, this will honestly be a gift for yourself too. And lastly, Tangerine's stack phone wallets stand. A pop-up of color, a place for his cards and a phone stand all in one. I love gifts that are practical but still have a little personality and daily objects sticks both the boxes. What I love about this brand is that obviously all the products are functional but they also design keeping aesthetics in mind. So if you're shopping for someone who's obsessed with tech, save this and don't pay",
+   "asset": "1143614304986342",
+   "sample_views": {
+    "video": 24
+   },
+   "product_key": "gift_mix",
+   "city": null
+  },
+  "1140221508518281": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "My new rule of gifting can be please a tie of the gates that are just there because I love a pretty gift",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c29",
+    "product": "Gifting: cable kit, Stack case and wallet stand, lamp",
+    "one_line": "A presenter mocks sweets-and-snacks gifting, then shows DailyObjects pieces (cable kit, phone case, wallet stand, lamp) as gifts that are pretty and useful.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "hook_text"
+    ],
+    "human_checked": false
+   },
+   "days": 18,
+   "versions": 1,
+   "start_date": "2026-11-05",
+   "link": "https://www.facebook.com/ads/library/?id=1140221508518281",
+   "still": "videos/1435862458022010/still02_1s.jpg",
+   "hook_text": "My new rule of gifting can be please a tie of the gates that are just there because I love a pretty gift",
+   "headline": "",
+   "body": "@dailyobjects_official making my gifting and daily life easier and fun 🧑🏻‍🩰⭐️\n\n[daily objects, lifestyle, daily life, design, cool, precision, product design, fyp]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "My new rule of gifting can be please a tie of the gates that are just there because I love a pretty gift but I love a pretty gift that actually has a purpose even more. Like a kit that looks so simple but is basically a dedicated little home for all your cables, ear pods, lip balm and 17 other things that are otherwise just floating around in your band. At a phone case you can play around with, switch up the colors at a wallet that fits so seamlessly and turns into a stand for all those videos you watch. I love when something is designed so thoughtfully that it becomes a part of daily life and somehow feels fresh every time or something that's super cheap but also generally useful. I love how one little piece can do so much and make your everyday routine that much easier without compromising on how good it looks because flowers are lovely and tie is great. But finding something that's beautiful a little different and something someone will actually use and enjoy that's my kind of gifting.",
+   "asset": "1435862458022010",
+   "sample_views": {
+    "video": 25
+   },
+   "product_key": "gift_mix",
+   "city": null
+  },
+  "2118286432127187": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "a day in my life",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c11",
+    "product": "Phone cases in maroon, tan, navy, blue-grey",
+    "one_line": "Silent time-stamped Mumbai day-in-the-life montage in which new DailyObjects phone cases appear at breakfast, coffee, the sea and shopping.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 19,
+   "versions": 1,
+   "start_date": "2026-11-04",
+   "link": "https://www.facebook.com/ads/library/?id=2118286432127187",
+   "still": "videos/1180169244987227/still02_1s.jpg",
+   "hook_text": "a day in my life",
+   "headline": "",
+   "body": "A day out in Mumbai, packed with @dailyobjects_official ⭐️\n\n#adayinmylife #mumbaidiaries #explorepage #dailyobjects",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1180169244987227",
+   "sample_views": {
+    "video": 26
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "1664136018471636": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "celebrity_named",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Hum Hindustan mein paida hue, aankhein kholi Hindustan mein.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "hindi",
+    "production": "high_film",
+    "concept_id": "DO-c16",
+    "product": "In The Name Of Love artist phone cases",
+    "one_line": "Documentary of a hand-painting artist speaking in Hindi about love and Indian sign art, ending on a case with his painting.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 13,
+   "versions": 1,
+   "start_date": "2026-11-10",
+   "link": "https://www.facebook.com/ads/library/?id=1664136018471636",
+   "still": "videos/28862242250106668/still02_1s.jpg",
+   "hook_text": "Hum Hindustan mein paida hue, aankhein kholi Hindustan mein.",
+   "headline": "",
+   "body": "Love has many ways of speaking. Some are said out loud. Some are painted, remembered, or simply felt. ❤️\n\nIn The Name Of Love is a collection by 70 year-old artist Kafeel Ahmed Ansari, who brings seven everyday expressions of love to life through his distinctive visual language. Rooted in the tradition of hand-painted Indian commercial art, his work draws from the world around him, from Bollywood cinema to the streets.\n\nThe collection is part of The Art. The Artist. The Object., a series where DailyObjects invites artists to give their work a life beyond the canvas, one that’s held, used and lived with every day.\n\nSeven expressions. Countless ways to say it. \n\nFind yours in In The Name Of Love, now live on DailyObjects.com",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "हम इंदुस्तान में पैदा हुए, आखे खोली हिंदुस्तान में, हिंदुस्तान कोई देखा, जो गुरू लोग थे वो सब हिंदुस्तानी हैं, उनको करते हुए देखा, तो उसी का नसरान हम ने कर लिया. दुकान थी दून पिरोविजन इस्टोल की लुगाइ पता नहीं होता था सहकडो दिब्च तो हिंदी में उर्दू में लिख दिया करते थे सामान का नाम भूम मचके ही एक्दम मुब्ले के लिए बहुत अच्छा लिखते हैं वे ही काईल अपने प्राइश करने का शॉक भैसे भी है। कौस्कष करते हैं, परमाइस पूरी की जा।",
+   "asset": "28862242250106668",
+   "sample_views": {
+    "video": 27
+   },
+   "product_key": "artist_case",
+   "city": null
+  },
+  "1145242458447678": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "creator",
+    "founder_evidence": "ad headline: 'peacharchive.zip'; ad text: 'loving the new cases from @dailyobjects_official'",
+    "hook": "callout",
+    "hook_text": "Case Rotation",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c10",
+    "product": "iPhone 18 cases, colour range",
+    "one_line": "Silent 2.5 second split screen: a grid of six cases beside quick outfit and desk clips, titled Case Rotation.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 19,
+   "versions": 1,
+   "start_date": "2026-11-04",
+   "link": "https://www.facebook.com/ads/library/?id=1145242458447678",
+   "still": "videos/17975672157161028/still02_1s.jpg",
+   "hook_text": "Case Rotation",
+   "headline": "peacharchive.zip",
+   "body": "because my cases are part of my outfits, loving the new cases from @dailyobjects_official 💌",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "17975672157161028",
+   "sample_views": {
+    "video": 28
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "1136260058896288": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "adding organisation to my everyday with the Array Desk Organiser",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c25",
+    "product": "Array Desk Organiser, stone grey (slate)",
+    "one_line": "Silent first-person unboxing of a grey Array Desk Organiser, then used for brushes, skincare and a propped phone, under a constant product-name caption.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 10,
+   "versions": 1,
+   "start_date": "2026-11-13",
+   "link": "https://www.facebook.com/ads/library/?id=1136260058896288",
+   "still": "videos/1442842164628257/still02_1s.jpg",
+   "hook_text": "adding organisation to my everyday with the Array Desk Organiser",
+   "headline": "",
+   "body": "a little upgrade to my everyday desk setup 🪽",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Lintas",
+   "asset": "1442842164628257",
+   "sample_views": {
+    "video": 29
+   },
+   "product_key": "desk_organiser",
+   "city": null
+  },
+  "2006853093331617": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "All that a power bank should have",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "DO-c20",
+    "product": "Magnetic power bank, 10000mAh",
+    "one_line": "A silent close-up demo of a black power bank being picked up and snapped magnetically onto a phone case, under two short text cards.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 18,
+   "versions": 1,
+   "start_date": "2026-11-05",
+   "link": "https://www.facebook.com/ads/library/?id=2006853093331617",
+   "still": "videos/1325260706458710/still02_1s.jpg",
+   "hook_text": "All that a power bank should have",
+   "headline": "",
+   "body": "",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Without 있다고, my heart unwavering Park is bracken. Walk...",
+   "asset": "1325260706458710",
+   "sample_views": {
+    "video": 30
+   },
+   "product_key": "power_bank",
+   "city": null
+  }
+ },
+ "rerun": null
+}

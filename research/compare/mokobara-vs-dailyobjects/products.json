@@ -1,19 +1,95 @@
 {
  "labels": {
-  "sale_no_product": "Sale no product",
-  "gift_mix": "Gift mix",
-  "artist_case": "Artist case",
-  "desk_organiser": "Desk organiser",
-  "node": "Node",
-  "power_bank": "Power bank",
-  "phone_case": "Phone case",
-  "wallet": "Wallet",
+  "bags": "Bags",
+  "wallet": "Wallets and card cases",
   "luggage": "Luggage",
-  "bags": "Bags"
+  "sale_no_product": "Whole-store sale, no product",
+  "phone_case": "Phone cases and Stack add-ons",
+  "power_bank": "Loop power banks",
+  "desk_organiser": "Desk organisers",
+  "gift_mix": "Gifting and work-bag mixes",
+  "artist_case": "Artist-collection phone cases",
+  "node": "Node wireless chargers",
+  "site_moko_other": "Slings, travel accessories, tracker",
+  "site_do_other": "Watch bands, sleeves, chargers, stationery"
  },
  "site": {
-  "A": [],
-  "B": []
+  "fetched": "2026-12-03",
+  "A": [
+   {
+    "key": "bags",
+    "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999), Rogue ₹9,999 (₹13,999), Transit Briefcase ₹5,499 (₹8,999), Sunflower Tote ₹6,999 (₹10,999) on 3 Dec",
+    "url": "https://mokobara.com/collections/bags-and-backpacks/products/beetle-toggle-backpack"
+   },
+   {
+    "key": "wallet",
+    "claim": "The Stash wallets: \"Crafted with soft, natural-grain leather.\", \"RFID protected.\", 12 months warranty; Bifold ₹2,199 (24k colours ₹2,499), Card Case ₹1,799 (24k ₹1,999); wallets are excluded from the 30-day trial",
+    "url": "https://mokobara.com/products/stash-bifold"
+   },
+   {
+    "key": "luggage",
+    "claim": "Transit range: \"3 Years Warranty\", TSA-approved lock; free airline damage cover with luggage; Transit Set of 3 ₹16,999 (₹38,999) on 3 Dec",
+    "url": "https://mokobara.com/collections/explore-transit-luggage/products/the-transit-luggage-set-of-3"
+   },
+   {
+    "key": "sale_no_product",
+    "claim": "The home page on 3 Dec shows no Black Friday page or banner; the menu lists a Clearance Sale",
+    "url": "https://mokobara.com/collections/clearance-sale-3-0",
+    "status": "unclear"
+   },
+   {
+    "key": "site_moko_other",
+    "claim": "Slings and crossbodies, packing cubes, the Moko Tracker (₹2,499, via Find My or Find Hub), gift cards",
+    "url": "https://mokobara.com/"
+   }
+  ],
+  "B": [
+   {
+    "key": "bags",
+    "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499). Lunar Daypack ₹3,999",
+    "url": "https://www.dailyobjects.com/pivot-taiga-backpack-basalt/dp?f=pid~BSLT-PVOT-TAIGA-BACKPACK"
+   },
+   {
+    "key": "phone_case",
+    "claim": "Stack: \"a modular system of phone accessories\"; Red Dot 2026, iF Design 2026 and European Product Design Award 2025 named; Leatherette for iPhone 18 Pro ₹2,499",
+    "url": "https://www.dailyobjects.com/collection?f=cname~stackecosystem,page~collection"
+   },
+   {
+    "key": "power_bank",
+    "claim": "The Loop: \"Qi2-Certified MagSafe-Compatible\" in 5,000, 10,000 and 20,000 mAh; 10,000 mAh ₹5,999 (₹8,499), 4.6 from 553 reviews",
+    "url": "https://www.dailyobjects.com/wireless-charger/lp?f=cid~1809,type~powerbank"
+   },
+   {
+    "key": "desk_organiser",
+    "claim": "The Array: \"Three trays, one compact footprint\", three colourways; ₹4,999",
+    "url": "https://www.dailyobjects.com/slate-array-desk-organiser"
+   },
+   {
+    "key": "artist_case",
+    "claim": "Artist MagSafe cases at ₹1,499; one page says \"seven expressions, three languages\"",
+    "url": "https://www.dailyobjects.com/collection?f=designer~kafeel-ji,hp_index~1,page~studio"
+   },
+   {
+    "key": "node",
+    "claim": "\"Meet Node. Modular wireless power, wherever you need it.\" Qi2.2 stand and 25W disc; no price in the served page",
+    "url": "https://www.dailyobjects.com/collection?f=cname~nodeecosystem,page~collection"
+   },
+   {
+    "key": "gift_mix",
+    "claim": "A gifting menu by occasion, relationship and price band, \"Gifts under 500\" to \"Gifts under 5000\"",
+    "url": "https://www.dailyobjects.com/"
+   },
+   {
+    "key": "wallet",
+    "claim": "The Analog RFID MagSafe card wallets, ₹2,499 and ₹2,999, plus men's and women's wallets; no sampled ad sells one",
+    "url": "https://www.dailyobjects.com/card-wallets/lp?f=cid~1302"
+   },
+   {
+    "key": "site_do_other",
+    "claim": "Watch bands, laptop sleeves, totes, crossbody and duffle bags, wireless chargers, stationery",
+    "url": "https://www.dailyobjects.com/"
+   }
+  ]
  },
  "ads": {
   "1713882737000808": "sale_no_product",

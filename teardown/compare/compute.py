@@ -306,8 +306,9 @@ def group_stats(ads, ids, products):
             "media": dict(Counter(a["medium"] for a in sel))}
 
 
-def workhorses(ads, products, series, scope_ids=None):
-    """Rank ideas (concept_id) by leaning score; series scored the same way; concentration of the sample."""
+def workhorses(ads, products, series, scope_ids=None, limit=WORKHORSES):
+    """Rank ideas (concept_id) by leaning score; series scored the same way; concentration of the sample.
+    limit=None keeps every idea (standouts use it, so a video idea below the listed five still counts)."""
     pool = {k: a for k, a in ads.items() if scope_ids is None or k in scope_ids}
     by_idea = defaultdict(list)
     for k, a in pool.items():
@@ -332,7 +333,7 @@ def workhorses(ads, products, series, scope_ids=None):
     ser.sort(key=lambda x: -x["score"])
     return {
         "n": len(pool), "ideas_total": len(ideas),
-        "top": ideas[:WORKHORSES],
+        "top": ideas[:limit],
         "concentration": {"top1": round(sum(x["n"] for x in ideas[:1]) / total, 4),
                           "top3": round(sum(x["n"] for x in ideas[:3]) / total, 4),
                           "top1_n": sum(x["n"] for x in ideas[:1]), "top3_n": sum(x["n"] for x in ideas[:3])},
@@ -603,7 +604,8 @@ def main():
         "breakdowns": breakdowns,
         "pacing": {k: pacing(brands[k], uv[k]) for k in ("A", "B")},
         "standouts": {
-            k: standouts_lean(k, lean[k]["focus" if focus else "all"], brands[k], d)
+            k: standouts_lean(k, workhorses(brands[k], products, None, set(focus["sub"][k]) if focus else None, limit=None),
+                              brands[k], d)
             for k, d in (("A", args.dir_a), ("B", args.dir_b))
         },
         "ads": {k: {f: v for f, v in a.items() if f not in ("metrics", "page_name")} for k, a in ads_all.items()},
