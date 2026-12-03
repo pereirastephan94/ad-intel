@@ -3,26 +3,30 @@
     "items": [
       [
         "Weight-loss coaching with a cashback offer",
-        21
-      ],
-      [
-        "Fitelo smart scale at ₹999",
-        5
-      ],
-      [
-        "Weight-loss plans, up to 30% off",
-        4
-      ],
-      [
-        "Weight-loss coaching, no offer in the video",
-        2
+        22
       ],
       [
         "Body Map Review at ₹199",
+        15
+      ],
+      [
+        "Fitelo smart scale at ₹999",
+        8
+      ],
+      [
+        "Weight-loss plans, up to 30% off",
+        6
+      ],
+      [
+        "Weight-loss plans from ₹1800 a month",
+        5
+      ],
+      [
+        "Weight-loss coaching, no offer in the creative",
         2
       ]
     ],
-    "note": "Twenty-one of 34 ads sell weight-loss coaching with a cashback offer, five sell the smart scale, and the other eight sell cheaper plans or a ₹199 review."
+    "note": "Twenty-two of 58 ads sell weight-loss coaching with a cashback offer, fifteen sell the ₹199 Body Map Review, eight sell the smart scale, and the other thirteen sell plans (six up to 30% off, five from ₹1800 a month) or coaching with no offer (two)."
   },
   "series": [
     {
@@ -51,6 +55,33 @@
         "1146824311226546"
       ],
       "note": "Nineteen ads hand a customer's story to the same grey-haired man pointing at '10X cashback' and 'first 100 customers only'."
+    },
+    {
+      "name": "Body Map Review image set",
+      "ads": [
+        "1062078456591453",
+        "1474654654512585",
+        "1373346128072270"
+      ],
+      "note": "Fifteen image ads in nine concepts sell the ₹199 review, struck from ₹499 on all but one; ten show the same grey-haired man in a Fitelo polo, and three draw a 'BOOK NOW' button on the image while the ad button sends a WhatsApp message."
+    },
+    {
+      "name": "₹1800 a month image set",
+      "ads": [
+        "1136777495913811",
+        "1957678058971268",
+        "2561524504335040"
+      ],
+      "note": "Five image ads show plans at ₹1800 a month (₹60 a day on one) and none shows the offer in its own ad text or headline: three carry 10X cashback text and two a 'Book Now & Get upto 30% OFF' headline."
+    },
+    {
+      "name": "Identical image, different ad",
+      "ads": [
+        "1802973824311203",
+        "868471322926362",
+        "1159228533346956"
+      ],
+      "note": "Seven pairs, 14 of the 28 image ads, use one image file under two Library ids; two pairs differ in ad text and button."
     }
   ],
   "contradictions": [
@@ -91,6 +122,44 @@
       "ads": [
         "1912200749756133",
         "1777858350163803"
+      ]
+    },
+    {
+      "text": "Image ads promise 15 kg in 120 days, 10 kg in 90 days and 7 kg in 25 days (about 7.8 kg per 4 weeks), while the small print on the videos says a typical user loses 2-3 kg in 4 weeks; none of the 28 image ads carries that line.",
+      "ads": [
+        "1112941481357431",
+        "1885107459323348",
+        "1897587587888527"
+      ]
+    },
+    {
+      "text": "One ₹199 image says 'FOR FIRST 100 CUSTOMERS', another '78 Slots Left', and a third calls ₹199 a 'LAUNCH PRICE' on an ad that has run 57 days.",
+      "ads": [
+        "1635294828221300",
+        "1474654654512585",
+        "1897587587888527"
+      ]
+    },
+    {
+      "text": "'At its lowest price ever' and 'Only 200 scales left' appear for a ₹999 scale price advertised since 14 July, beside other ads that say 50 left, first 100 users or this week only.",
+      "ads": [
+        "1159228533346956",
+        "925451983928233",
+        "926250147231507"
+      ]
+    },
+    {
+      "text": "The image offers a flat ₹1800 a month or 10X cashback, while the ad headline or text says up to 30% off or 10X cashback; the image and the ad sell different offers.",
+      "ads": [
+        "1957678058971268",
+        "2561524504335040",
+        "1136777495913811"
+      ]
+    },
+    {
+      "text": "The cashback image ties the payout to losing weight, the ad text to starting the programme.",
+      "ads": [
+        "1410039731210209"
       ]
     }
   ]
