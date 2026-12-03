@@ -5,11 +5,11 @@ You are the lead session. Your job is to keep the pipeline moving and report to 
 
 ## COS status (updated 3 Dec UTC)
 - Puller restarted 3 Dec after sitting idle since 25 Nov 21:55 (container restart). Restarts keep killing it: check it first on every wake. scratch = /tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad, log sample.log. CaratLane first in the list (still no ads).
-- Running: Opus agent on Mokobara vs DailyObjects; Sonnet agents on GIVA idea pass and Fitelo's 24 new image write-ups.
+- Running: puller only (restarted 3 Dec 17:55 UTC; it had ended 09:47). Next: refresh Cult.fit vs Fitelo on all 58 Fitelo ads.
 - Done: write-ups and idea passes for Qubo, Mokobara, DailyObjects, Cult.fit (60 ads); GIVA write-ups (22 videos, 29 images). SSB vs Mesa built (47 of 48), publish denied, sent as file deliverables/ssb-vs-mesa.html.
 - Next: GIVA vs CaratLane once CaratLane has ads; refresh page 1 (Stable Money vs Wint Wealth) on new ads.
 - Blocked: send_message to the original session (trusted device) and to SSB PG COS2 (denied).
-- Published by COS: Atomberg vs Qubo https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h (47 of 48); Cult.fit vs Fitelo republished 3 Dec at its link (47 of 48, 60 Cult.fit ads). Mesa teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Prompt doc for others: Google Doc "Competitor ad teardown: prompt for Claude".
+- Published by COS: Mokobara vs DailyObjects https://claude.ai/artifact/2Fd8U57xS5jh1yTHHw4Jnq (47 of 48, 3 Dec); Atomberg vs Qubo https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h (47 of 48); Cult.fit vs Fitelo republished 3 Dec at its link (47 of 48, 60 Cult.fit ads). Mesa teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Prompt doc for others: Google Doc "Competitor ad teardown: prompt for Claude".
 
 ## Who does what (model policy, set by the owner on 20 Nov)
 | Work | Who | Notes |
@@ -42,7 +42,7 @@ Never read sub-agent transcripts or `list_events` of other sessions: they flood 
 1. Stable Money vs Wint Wealth: PUBLISHED https://claude.ai/artifact/MsxdvaRyVXemXciA35N7KJ
 2. Cult.fit vs Fitelo: PUBLISHED https://claude.ai/artifact/5sZG7mWZYjdFsbQarkXo5V
 3. Atomberg vs Qubo: PUBLISHED https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h
-4. Mokobara vs DailyObjects: nothing pulled yet (DailyObjects page found by search only on 20 Nov 01:01).
+4. Mokobara vs DailyObjects: PUBLISHED https://claude.ai/artifact/2Fd8U57xS5jh1yTHHw4Jnq
 5. GIVA vs CaratLane: nothing pulled yet.
 6. Scaler School of Business (the owner's own school) vs Mesa: SSB 30 of 36 ads pulled 04:26 UTC; Mesa has 249 ads, video tags done, image tags in progress. The owner wants "what Mesa does that we do not".
 Mesa's own full teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Google Doc sent earlier.
