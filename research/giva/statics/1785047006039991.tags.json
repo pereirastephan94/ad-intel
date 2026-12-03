@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c49",
+    "product": "Solitaire stud earrings",
+    "one_line": "A bare solitaire stud packshot; the text answers worry about buying jewellery online with 20 lakh+ happy customers and offers 15% off ₹999+, code NEW15.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c35",
+    "product": "Stacked rings, up to 50% off sale",
+    "one_line": "Three rose-gold toned rings beside a plum panel reading FINALLY!! A Price Drop on your silver favourites, with a very large UP TO 50% OFF.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook_text"
+    ],
+    "human_checked": false
+  }
+}

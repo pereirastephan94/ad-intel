@@ -1,0 +1,12 @@
+{
+ "sale_no_product": ["store-wide"],
+ "gift_mix": ["gift guide", "gifting", "tech case"],
+ "artist_case": ["artist"],
+ "desk_organiser": ["desk organiser", "array"],
+ "node": ["node"],
+ "power_bank": ["power bank", "power banks", "loop"],
+ "phone_case": ["phone case", "phone cases", "stack", "iphone"],
+ "wallet": ["wallet", "wallets", "card case", "card sleeve"],
+ "luggage": ["luggage", "suitcase", "aisle trunk"],
+ "bags": ["backpack", "tote", "briefcase", "bags", "daypack"]
+}
