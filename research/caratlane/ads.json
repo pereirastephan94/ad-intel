@@ -1,1 +1,66 @@
-{}
+{
+ "1617652059568448": {
+  "library_id": "1617652059568448",
+  "link": "https://www.facebook.com/ads/library/?id=1617652059568448",
+  "page_id": "77179773544",
+  "page_name": "CaratLane - A Tata Product",
+  "is_active": true,
+  "start_date": "2026-11-26",
+  "days_running": 7,
+  "media_type": "DPA",
+  "body": "Your favourite unstudded gold designs now at 15% off on making charges. Pick your everyday shine at CaratLane - A TATA Product. *TCA",
+  "headline": "{{product.name}}",
+  "link_description": "",
+  "cta": "Shop now",
+  "landing_url": "https://www.caratlane.com/jewellery/plain+gold-14kt+yellow-18kt+yellow.html?utm_source=Facebook&utm_medium=cpm&utm_campaign=Acq_UnstuddedCamp&utm_content=Acq_UnstuddedCamp_14%2618NPIM",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/927734765_1203602818899599_3912541485417910838_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=gMgEwQhn934Q7kNvwFiCDlE&_nc_oc=AdpzOIphi4Kdgo8aYrds9lCDNxoEwHMyX7lICOpxQWguMVHb4IXBjJ9UOls6GH-Grnw&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=UQywRX8GKVaiu6sSuEeSXA&_nc_ss=7b389&oh=00_AQXAO0jdNeh2YfogIvs5t7WKCk1kO4rF7K7NjbS3uRvW-w&oe=6B1796C8",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 6,
+   "display_format": "DPA",
+   "categories": [
+    "Jewelry/watches"
+   ]
+  },
+  "sample_views": {
+   "image": 1
+  }
+ },
+ "2016240772378404": {
+  "library_id": "2016240772378404",
+  "link": "https://www.facebook.com/ads/library/?id=2016240772378404",
+  "page_id": "77179773544",
+  "page_name": "CaratLane - A Tata Product",
+  "is_active": true,
+  "start_date": "2026-11-25",
+  "days_running": 8,
+  "media_type": "DPA",
+  "body": "Shop your 22KT sparkle & get FLAT 10% OFF on making. Gift it, wear it, love it at CaratLane - A TATA Product. *TCA",
+  "headline": "{{product.name}}",
+  "link_description": "",
+  "cta": "Shop now",
+  "landing_url": "https://www.caratlane.com/jewellery/22kt+gold.html?utm_source=Facebook&utm_medium=cpm&utm_campaign=Acq_UnstuddedCamp&utm_content=Acq_UnstuddedCamp_22KTNPIM",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/914765718_1700376485054897_3170224157821848293_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=e8UqBPMlaMgQ7kNvwEPtz9J&_nc_oc=AdqqRhcMY5rQlljeCzNajAc67gFy5ZiFpvIv8kNzvIZ8y9DEnHt9e9Uoj7Oz8IWU_rw&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=UQywRX8GKVaiu6sSuEeSXA&_nc_ss=7b389&oh=00_AQXOokQDSWCVn06nhh3ozTnU6c_2jFsPRQfvKB2WdHrFVg&oe=6B178918",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 6,
+   "display_format": "DPA",
+   "categories": [
+    "Jewelry/watches"
+   ]
+  },
+  "sample_views": {
+   "image": 2
+  }
+ }
+}
