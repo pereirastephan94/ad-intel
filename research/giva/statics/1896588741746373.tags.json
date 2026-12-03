@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BUY 2 GET 15% OFF On Your First Order",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": null,
+    "product": "Gift-boxed jewellery set, Buy 2 Get 15% off",
+    "one_line": "Maroon GIVA gift boxes with a heart ring, infinity bracelet and drop earrings under BUY 2 GET 15% OFF on your first order, code COMBO15.",
+    "script_twin": null,
+    "offer_also": [
+      "emi_or_bundle",
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

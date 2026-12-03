@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BESTSELLERS Now at a price drop",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": null,
+    "product": "Silver solitaire-style ring, up to 50% off",
+    "one_line": "A silver solitaire-style ring on navy with three trust icons and a white bar reading Upto 50% OFF, headed Bestsellers now at a price drop.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "deadline"
+    ],
+    "human_checked": false
+  }
+}

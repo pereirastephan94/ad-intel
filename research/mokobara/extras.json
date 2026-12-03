@@ -1,0 +1,133 @@
+{
+  "product_mix": {
+    "items": [
+      [
+        "Wallets and card cases",
+        10
+      ],
+      [
+        "Backpacks",
+        8
+      ],
+      [
+        "Luggage (Aisle Trunk, Transit sets)",
+        7
+      ],
+      [
+        "Totes and briefcase",
+        3
+      ],
+      [
+        "Whole-store Black Friday sale, no product",
+        3
+      ]
+    ],
+    "note": "Ten of 31 ads sell wallets and card cases, eight sell backpacks, seven sell luggage, three sell a tote or briefcase and three name no product; 19 ads show a price."
+  },
+  "series": [
+    {
+      "name": "Black Friday receipt series",
+      "ads": [
+        "1489721833224639",
+        "1407990971415347",
+        "2447533589388378"
+      ],
+      "note": "Nine ads (four animated, five still) on one yellow receipt template with the product swapped; started 2026-11-19 to 2026-11-20 and sell eight products, with cuts of 28.6 to 59.1 percent under one up to 60% off tag."
+    },
+    {
+      "name": "Fridayest of Fridays ad text",
+      "ads": [
+        "1713882737000808",
+        "1470837681915878",
+        "2013639655972253"
+      ],
+      "note": "Twelve ads share one ad text about up to 60% off: nine receipts, one warehouse animation and two warning cards; only the receipts show a price."
+    },
+    {
+      "name": "Black Friday voice reviews",
+      "ads": [
+        "1012290901232963",
+        "1208699715201102",
+        "1945273759767684"
+      ],
+      "note": "Five vertical videos of 26 to 37 s with a woman's voice, started 2026-11-19 to 2026-11-21, none showing a price; two carry a paid-content tag and no creator handle appears."
+    },
+    {
+      "name": "24k Mokogram collection",
+      "ads": [
+        "1021945340935116",
+        "1683853953096506",
+        "1124103903331394"
+      ],
+      "note": "Eight ads for the gold-monogram wallets; six Be caught in 24k cards started together on 2026-10-24 and five show a price."
+    },
+    {
+      "name": "Model cards with a struck price",
+      "ads": [
+        "1771069263997569",
+        "1850971816029084",
+        "1163239279410812"
+      ],
+      "note": "Five ads show a model with a backpack and a struck-through price, with cuts of 29 to 44 percent; two are catalogue cards."
+    },
+    {
+      "name": "Catalogue placeholders",
+      "ads": [
+        "1939849083329283",
+        "909923322059807",
+        "1594583851628685"
+      ],
+      "note": "Three catalogue ads with an unfilled product name headline have run 189 to 200 days, the oldest of the sample."
+    }
+  ],
+  "contradictions": [
+    {
+      "text": "Nine receipts sit under one up to 60% off tag but cut 28.6 to 59.1 percent; none reaches 60, and the two headed Up to 60% off cut 40.0 and 33.3 percent.",
+      "ads": [
+        "1890081169096371",
+        "2013639655972253",
+        "29016083868062139",
+        "1407990971415347"
+      ]
+    },
+    {
+      "text": "The Sunflower Tote receipt reads MRP 10,000 at half a second and 10,999 from one second, with the same 5,999 sale price.",
+      "ads": [
+        "29041923218770272"
+      ]
+    },
+    {
+      "text": "Beetle and Rogue show the same prices on 13 November launch cards and on the Black Friday receipts, so the sale price equals the earlier price; Boxer Studio shows the Beetle figures.",
+      "ads": [
+        "1771069263997569",
+        "1482740150489154",
+        "1850971816029084",
+        "1407990971415347",
+        "1163239279410812"
+      ]
+    },
+    {
+      "text": "The Beetle receipt video lands on the Teleporter backpack page and carries a link description written for another bag.",
+      "ads": [
+        "1482740150489154",
+        "29041923218770272"
+      ]
+    },
+    {
+      "text": "One review says three-year warranty, a year of free airline damage cover and a 30-day trial with no terms shown, and another says lowest prices with no price shown.",
+      "ads": [
+        "2279621895937402",
+        "1945273759767684"
+      ]
+    },
+    {
+      "text": "The 24k cards show the Stash Bifold at 2,499 and the Card Case at 1,999 while the receipts show 1,999 and 1,799 against an MRP of 2,999 for what may be other variants.",
+      "ads": [
+        "1021945340935116",
+        "1683853953096506",
+        "29016083868062139",
+        "2013639655972253"
+      ]
+    }
+  ]
+}

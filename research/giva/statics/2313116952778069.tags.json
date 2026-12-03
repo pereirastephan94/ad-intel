@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": null,
+    "product": "Heer gold lab-grown diamond ring, 0 making charges",
+    "one_line": "A gold lab-grown diamond ring in a mint velvet box with the line For moments that call for nothing less and 0 MAKING CHARGES.",
+    "script_twin": null,
+    "offer_also": [
+      "other"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

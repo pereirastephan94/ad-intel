@@ -12,6 +12,10 @@
   },
   {
    "media": "image"
+  },
+  {
+   "media": "image",
+   "retry": 1
   }
  ],
  "total": 279,
@@ -49,14 +53,12 @@
   "2026-11-23T08:49:45.990Z PAUSED: 57 unique ads of ~279",
   "2026-11-23T10:36:42.865Z view {\"media\":\"image\"} -> 0 ads (window total 0), 0 new, 57 unique of ~279",
   "2026-11-23T10:36:42.868Z stopping after 1 view(s) as asked",
-  "2026-11-23T10:36:42.868Z PAUSED: 57 unique ads of ~279"
+  "2026-11-23T10:36:42.868Z PAUSED: 57 unique ads of ~279",
+  "2026-11-25T21:12:33.583Z view {\"media\":\"image\",\"retry\":1} -> 30 ads (window total 34), 17 new, 74 unique of ~279",
+  "2026-11-25T21:12:33.585Z stopping after 1 view(s) as asked",
+  "2026-11-25T21:12:33.586Z DONE: 74 unique ads of ~279"
  ],
  "keywordsQueued": true,
- "queue": [
-  {
-   "media": "image",
-   "retry": 1
-  }
- ],
+ "queue": [],
  "stage": 1
 }

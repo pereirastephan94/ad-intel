@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "PRICE DROP ON GIVA bestsellers",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": null,
+    "product": "Rose-gold antler necklace, up to 50% off",
+    "one_line": "A rose-gold antler necklace on purple with three trust icons and a white bar reading Upto 50% OFF, headed Price drop on GIVA bestsellers.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "deadline"
+    ],
+    "human_checked": false
+  }
+}

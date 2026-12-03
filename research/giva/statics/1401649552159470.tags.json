@@ -1,0 +1,31 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 15% OFF on purchase of ₹999",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": null,
+    "product": "Rose-gold toned stacking bracelets, 15% off",
+    "one_line": "A styled wrist photo of stacked bracelets with Stack it up, Turn the charm up and a FLAT 15% OFF on ₹999 code box.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}
