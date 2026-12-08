@@ -1,0 +1,32 @@
+{
+ "duration_s": 50.8,
+ "width": 720,
+ "height": 1280,
+ "cuts": 6,
+ "cuts_per_10s": 1.18,
+ "first_cut_s": 27.52,
+ "cuts_in_first_5s": 0,
+ "cut_times": [
+  27.52,
+  33.2,
+  38.68,
+  42.24,
+  43.4,
+  47.56
+ ],
+ "has_audio": true,
+ "speech_share": 0.99,
+ "words": 122,
+ "words_per_min": 144,
+ "first_speech_s": 0,
+ "level_speech_db": -18.3,
+ "level_gaps_db": -18.8,
+ "gap_seconds": 0.4,
+ "gap_tonal_share": 0.39,
+ "gap_flatness": 0.044,
+ "tempo_bpm": 112,
+ "beat_strength": 3.08,
+ "level_first_1s_db": -19.0,
+ "level_last_2s_db": -21.3,
+ "music_bed_guess": "no gaps to judge"
+}

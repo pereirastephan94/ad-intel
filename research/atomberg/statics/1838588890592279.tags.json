@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "A little more safety in the kitchen",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c30",
+    "product": "Velza hand blender, safety features",
+    "one_line": "The same shield-backed Velza image in 9:16 under the line a little more safety in the kitchen, listing three protections.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

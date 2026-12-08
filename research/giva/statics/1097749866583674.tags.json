@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 20% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c68",
+    "product": "Gold-toned ring, flat 20% off code STEAL",
+    "one_line": "A gold-toned stone-set ring on a red bow with \"Ring in the gifting season\" and FLAT 20% OFF, code STEAL.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

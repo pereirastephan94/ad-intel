@@ -1,0 +1,24 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "UPTO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c64",
+    "product": "Silver jewellery, up to 50% off BOSS sale",
+    "one_line": "A huge halo-ring close-up with \"This ring will look good on you\" and UPTO 50% OFF on a pink BOSS sale card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

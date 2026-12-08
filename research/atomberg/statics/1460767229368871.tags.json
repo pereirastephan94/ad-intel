@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "One of the safest handblenders in the market",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c30",
+    "product": "Velza hand blender, safety features",
+    "one_line": "A shield-backed hand blender image claims one of the safest handblenders, listing a 20-second auto cut-off, no auto restart and thermal overload protection.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}
