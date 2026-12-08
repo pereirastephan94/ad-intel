@@ -41,6 +41,11 @@
    "media": "all",
    "sort": "relevancy_monthly_grouped",
    "dir": "desc"
+  },
+  {
+   "media": "all",
+   "sort": "total_impressions",
+   "dir": "desc"
   }
  ],
  "total": 343,
@@ -107,64 +112,68 @@
   "2026-12-08T18:42:42.967Z   video 1110713648636730 ok (48.6s, 16 stills)",
   "2026-12-08T18:42:43.304Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 30 ads (window total 343), 30 new, 104 unique of ~343",
   "2026-12-08T18:42:43.307Z stopping after 1 view(s) as asked",
-  "2026-12-08T18:42:43.307Z PAUSED: 104 unique ads of ~343"
+  "2026-12-08T18:42:43.307Z PAUSED: 104 unique ads of ~343",
+  "2026-12-08T20:43:17.097Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 104 unique of ~343",
+  "2026-12-08T20:43:17.101Z stopping after 1 view(s) as asked",
+  "2026-12-08T20:43:17.101Z PAUSED: 104 unique ads of ~343"
  ],
  "keywordsQueued": true,
  "queue": [
   {
    "media": "all",
    "sort": "total_impressions",
+   "dir": "asc"
+  },
+  {
+   "media": "video",
+   "sort": "relevancy_monthly_grouped",
    "dir": "desc"
+  },
+  {
+   "media": "video",
+   "sort": "total_impressions",
+   "dir": "desc"
+  },
+  {
+   "media": "video",
+   "sort": "total_impressions",
+   "dir": "asc"
+  },
+  {
+   "media": "image",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
+  },
+  {
+   "media": "image",
+   "sort": "total_impressions",
+   "dir": "desc"
+  },
+  {
+   "media": "image",
+   "sort": "total_impressions",
+   "dir": "asc"
+  },
+  {
+   "media": "meme",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
+   "dir": "desc"
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
+   "dir": "asc"
   },
   {
    "media": "all",
    "sort": "total_impressions",
-   "dir": "asc"
-  },
-  {
-   "media": "video",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
-  {
-   "media": "video",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
-  {
-   "media": "video",
-   "sort": "total_impressions",
-   "dir": "asc"
-  },
-  {
-   "media": "image",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
-  {
-   "media": "image",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
-  {
-   "media": "image",
-   "sort": "total_impressions",
-   "dir": "asc"
-  },
-  {
-   "media": "meme",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
-  {
-   "media": "meme",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
-  {
-   "media": "meme",
-   "sort": "total_impressions",
-   "dir": "asc"
+   "dir": "desc",
+   "retry": 1
   }
  ],
  "stage": 2

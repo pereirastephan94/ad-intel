@@ -65,6 +65,62 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass, small model)",
+  "text": "New Year ka Resolution, New Year se pehle achit karo, kya se aayi inse sunte? 6th month mein mein 30 kg weight reduce kiya. Meera pehle 98 kg tha, saab mjaka banatthe the, ke tum kabhi patali nahi ushti. Feer meinin fatelo join kiya, ab mere 68 kg pe aayi. Meine pehle plan liya tha, toh usme jada variety mein thi, kusme daliya, khichdi, daliya, khichdi. Aur fatelo mein jase boh jada variety aur boh hot recipes me liya, kar banane mein bhi saan rethe tha. इतने बिजी लाई स्टल में लेई लूज नहीं कर पहेगी लेके आज वो सब से जादा कोमपिडन्स और फित लगती है",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.4,
+    "text": "New Year ka Resolution, New Year se pehle achit karo, kya se aayi inse sunte?"
+   },
+   {
+    "start": 4.4,
+    "end": 7.6,
+    "text": "6th month mein mein 30 kg weight reduce kiya."
+   },
+   {
+    "start": 7.6,
+    "end": 13.2,
+    "text": "Meera pehle 98 kg tha, saab mjaka banatthe the, ke tum kabhi patali nahi ushti."
+   },
+   {
+    "start": 13.2,
+    "end": 16.6,
+    "text": "Feer meinin fatelo join kiya, ab mere 68 kg pe aayi."
+   },
+   {
+    "start": 16.6,
+    "end": 20.7,
+    "text": "Meine pehle plan liya tha, toh usme jada variety mein thi,"
+   },
+   {
+    "start": 20.7,
+    "end": 22.7,
+    "text": "kusme daliya, khichdi, daliya, khichdi."
+   },
+   {
+    "start": 22.7,
+    "end": 26.5,
+    "text": "Aur fatelo mein jase boh jada variety aur boh hot recipes me liya,"
+   },
+   {
+    "start": 26.5,
+    "end": 28.1,
+    "text": "kar banane mein bhi saan rethe tha."
+   },
+   {
+    "start": 28.1,
+    "end": 30.9,
+    "text": "इतने बिजी लाई स्टल में लेई लूज नहीं कर पहेगी"
+   },
+   {
+    "start": 30.9,
+    "end": 34.9,
+    "text": "लेके आज वो सब से जादा कोमपिडन्स और फित लगती है"
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "New York Resolution, New Year's A'Pallia, How to make this? In 6 months I have reduced 30 KG My first 98 KG was made by FAM, that you would never have been born Then I joined the TELLO Now I have got my 68 KGP I had bought a TELLO I didn't have a lot of variety I had a lot of dallya, chuddy, dallya, chuddy And in a TELLO, I got a lot of variety and I got a lot of recipes And I was able to make it In such a busy lifestyle I couldn't wait for the LOOS But today the most Competence and fit LOOS WAIT And win up to 5 LAK RUPIE Plan starts at just 60 RUPIE'S DAY Book your consultation now",
   "segments": [

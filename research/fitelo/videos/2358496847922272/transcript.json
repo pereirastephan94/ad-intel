@@ -61,6 +61,47 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass, small model)",
+  "text": "15 kg kum karna itna nahi ji ho ba main bilkul li mein hi socha tha. Jaada weight ki wajas energy itni lo rahit hi thi ki poora din kum karna muskil ho ja tha. Nahi crash dieting karni padhi. Aur saath hi mind ko chho stress, motivation, craving aur weight loss struggle par kum kar tha hai. Aaj main 15 kg kum kar chuki hu, energy vapas aagai hai aur confidence hui. Aagar weight ki wajas aap hi struggle kar rahe ho, to fatelo try koro. Book your consultation now.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.6,
+    "text": "15 kg kum karna itna nahi ji ho ba main bilkul li mein hi socha tha."
+   },
+   {
+    "start": 3.6,
+    "end": 8.1,
+    "text": "Jaada weight ki wajas energy itni lo rahit hi thi ki poora din kum karna muskil ho ja tha."
+   },
+   {
+    "start": 8.1,
+    "end": 9.9,
+    "text": "Nahi crash dieting karni padhi."
+   },
+   {
+    "start": 9.9,
+    "end": 15.2,
+    "text": "Aur saath hi mind ko chho stress, motivation, craving aur weight loss struggle par kum kar tha hai."
+   },
+   {
+    "start": 15.2,
+    "end": 19.4,
+    "text": "Aaj main 15 kg kum kar chuki hu, energy vapas aagai hai aur confidence hui."
+   },
+   {
+    "start": 19.4,
+    "end": 23.1,
+    "text": "Aagar weight ki wajas aap hi struggle kar rahe ho, to fatelo try koro."
+   },
+   {
+    "start": 23.1,
+    "end": 24.6,
+    "text": "Book your consultation now."
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "15KGKMKNAE-TINAE-TIO, ba mme nye bilkul vinais ho chata Jada VEET ki vajas energi tni lor ae tti ki pura dhin karm kana muskul ho chata na hi krasdh dhaetin kaneye padi aur saathi mine ko chho estres motivation craving aur VEET LOS estragal paa karm kata hai Aaj mai 15KGKMKKR chukin ho energi vapas aag ae hai aur karm pinyansfi Aagar VEET ki vajas ae bhi estragal kana hai ho to fatel aur try kore book your consultation nao",
   "segments": [
