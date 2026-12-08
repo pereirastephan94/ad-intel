@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "hook": "question",
+    "hook_text": "Weight loss toh karna hai, but guarantee kya hai ki hoga hi?",
+    "offer": "other",
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "FT-c52",
+    "product": "Weight loss with a 100% money-back guarantee",
+    "one_line": "A voiceover over captions: three named customers (Ankita 26 kg, Gaurav Sharma 46 kg, Dhruv 20 kg in 90 days), then why Fitelo is confident enough to guarantee and a 100% money-back card.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "expert_or_staff",
+    "hook": "problem",
+    "hook_text": "Main toh bolta hoon weight loss ka kharcha kuch hai hi nahi.",
+    "offer": "price_from",
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c58",
+    "product": "Weight-loss plans from ₹60 a day",
+    "one_line": "The same dietitian footage as 985413484287864 opening on \"weight loss costs next to nothing\": 60 rupees a day, cheaper than momos, 99.3% see visible results, \"guaranteed weight loss\".",
+    "offer_also": [
+      "other"
+    ],
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

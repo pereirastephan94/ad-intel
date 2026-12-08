@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "hook": "offer",
+    "hook_text": "5,000 ka Fitelo ka smart scale ab mil raha hai sirf 949 mein.",
+    "offer": "discount",
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c60",
+    "product": "Fitelo Smart Scale at ₹949 (was ₹5,000)",
+    "one_line": "A man to camera says the Rs 5,000 Fitelo smart scale is now Rs 949, shows the app readings and 25 parameters, and ends on a Shop now card; the ad text adds a free consultation.",
+    "offer_also": [
+      "free"
+    ],
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

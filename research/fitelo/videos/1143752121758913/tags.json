@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "hook": "question",
+    "hook_text": "Weight loss ke liye strength training achi hai ya cardio activity?",
+    "offer": "none",
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "FT-c54",
+    "product": "Weight-loss consultation, team of doctors, dietitians, coaches",
+    "one_line": "A gym scene with a voiceover answering strength or cardio, keto or fasting, calorie counting or portion control, then \"no guesswork, no random diets\" and a consultation CTA.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "hook": "story_open",
+    "hook_text": "Yeh Rashi hai. Rashi ko PCOS hai aur weight loss karna hai.",
+    "offer": "discount",
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "animation_craft",
+    "concept_id": "FT-c59",
+    "product": "Body Map Review at ₹199 (was ₹499), first 100",
+    "one_line": "A hand-drawn story of Rashi, who has PCOS and cannot keep weight off, then the Body Map Review (50+ factors, 12-month map) at ₹199 for the first 100 customers.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

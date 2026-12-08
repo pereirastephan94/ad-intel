@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "hook": "callout",
+    "hook_text": "New Year ka resolution, New Year se pehle achieve karo.",
+    "offer": "price_from",
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c55",
+    "product": "Weight-loss plans from ₹60 a day",
+    "one_line": "A presenter sets up a New Year resolution, then a woman says she went from 98 kg to 68 kg (30 kg in 6 months) and a man in a turban looks fit, ending on a ₹60 a day end card.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

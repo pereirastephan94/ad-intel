@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "hook": "story_open",
+    "hook_text": "Yaar mujhe 10 kilo weight loss karna hai, par ek problem hai.",
+    "offer": "none",
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c61",
+    "product": "Weight-loss plans and consultation",
+    "one_line": "Two women talk about losing 10 kg without hair fall or dull skin, then a voiceover says Fitelo has 50+ plans and a team that picks yours, and ends on Book now; no offer.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

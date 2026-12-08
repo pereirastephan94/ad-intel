@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "hook": "story_open",
+    "hook_text": "Yeh aapka diet plan, workout bhi kar lena, ho jayega aapka 15 kg weight loss.",
+    "offer": "other",
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "FT-c51",
+    "product": "Weight loss with a 100% money-back guarantee",
+    "one_line": "The same office skit as 3015359542157641 cut longer and opening on the diet plan line: a customer asks for a guarantee, a presenter says Fitelo gives 100% money back and visible results in 14 days.",
+    "script_twin": "3015359542157641",
+    "founder_evidence": "",
+    "deadline": false,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

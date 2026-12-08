@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "hook": "number_claim",
+    "hook_text": "15 kg kam karna itna easy hoga, kabhi socha nahi tha.",
+    "offer": "none",
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c56",
+    "product": "Weight-loss coaching with a mind coach",
+    "one_line": "A woman to camera says losing 15 kg was easier than she thought, with no crash dieting and a mind coach for cravings and stress, then book a consultation; no timeframe.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

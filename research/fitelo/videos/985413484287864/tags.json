@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "expert_or_staff",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Sir, lekin main weight loss pe zyada kharcha nahi kar sakta.",
+    "offer": "price_from",
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c57",
+    "product": "Weight-loss plans from ₹60 a day",
+    "one_line": "A labelled dietitian answers a cost objection: 60 rupees a day for the whole month, cheaper than a plate of momos, 24x7 support, 99.3% see visible results, \"guaranteed weight loss\".",
+    "offer_also": [
+      "other"
+    ],
+    "deadline": false,
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

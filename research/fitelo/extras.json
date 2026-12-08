@@ -1,166 +1,244 @@
 {
-  "product_mix": {
-    "items": [
-      [
-        "Weight-loss coaching with a cashback offer",
-        22
-      ],
-      [
-        "Body Map Review at ₹199",
-        15
-      ],
-      [
-        "Fitelo smart scale at ₹999",
-        8
-      ],
-      [
-        "Weight-loss plans, up to 30% off",
-        6
-      ],
-      [
-        "Weight-loss plans from ₹1800 a month",
-        5
-      ],
-      [
-        "Weight-loss coaching, no offer in the creative",
-        2
-      ]
-    ],
-    "note": "Twenty-two of 58 ads sell weight-loss coaching with a cashback offer, fifteen sell the ₹199 Body Map Review, eight sell the smart scale, and the other thirteen sell plans (six up to 30% off, five from ₹1800 a month) or coaching with no offer (two)."
-  },
-  "series": [
-    {
-      "name": "Cashback cheque prop",
-      "ads": [
-        "1912200749756133",
-        "1637013901394490",
-        "4723519161196734"
-      ],
-      "note": "The same collage of cheques marked '100 % CASHBACK OFFER' and 'WINNER' runs in 16 ads, while the voice promises 10X cashback and up to 5 lakh rupees."
-    },
-    {
-      "name": "Named customer with a starting weight",
-      "ads": [
-        "2190284715234477",
-        "1129807916396583",
-        "2166915778033433"
-      ],
-      "note": "Three ads open on a customer's name, town and starting weight over a full-length photo, and two end on the identical 'up to 30% off' card."
-    },
-    {
-      "name": "Customer story, same cashback end card",
-      "ads": [
-        "1449280067157528",
-        "1550858456795923",
-        "1146824311226546"
-      ],
-      "note": "Nineteen ads hand a customer's story to the same grey-haired man pointing at '10X cashback' and 'first 100 customers only'."
-    },
-    {
-      "name": "Body Map Review image set",
-      "ads": [
-        "1062078456591453",
-        "1474654654512585",
-        "1373346128072270"
-      ],
-      "note": "Fifteen image ads in nine concepts sell the ₹199 review, struck from ₹499 on all but one; ten show the same grey-haired man in a Fitelo polo, and three draw a 'BOOK NOW' button on the image while the ad button sends a WhatsApp message."
-    },
-    {
-      "name": "₹1800 a month image set",
-      "ads": [
-        "1136777495913811",
-        "1957678058971268",
-        "2561524504335040"
-      ],
-      "note": "Five image ads show plans at ₹1800 a month (₹60 a day on one) and none shows the offer in its own ad text or headline: three carry 10X cashback text and two a 'Book Now & Get upto 30% OFF' headline."
-    },
-    {
-      "name": "Identical image, different ad",
-      "ads": [
-        "1802973824311203",
-        "868471322926362",
-        "1159228533346956"
-      ],
-      "note": "Seven pairs, 14 of the 28 image ads, use one image file under two Library ids; two pairs differ in ad text and button."
-    }
+ "product_mix": {
+  "items": [
+   [
+    "Weight-loss coaching with a cashback offer",
+    22
+   ],
+   [
+    "Body Map Review at ₹199",
+    25
+   ],
+   [
+    "Fitelo smart scale at ₹999 or ₹949",
+    10
+   ],
+   [
+    "Weight-loss plans, up to 30% off",
+    6
+   ],
+   [
+    "Weight-loss plans from ₹1800 a month or ₹60 a day",
+    13
+   ],
+   [
+    "Weight loss with a 100% money-back guarantee",
+    3
+   ],
+   [
+    "Weight-loss coaching, no offer in the creative",
+    9
+   ]
   ],
-  "contradictions": [
-    {
-      "text": "One ad says 25 kg lost in 90 days and another 28 kg in 6 months, while the small print says a typical user loses 2-3 kg in 4 weeks.",
-      "ads": [
-        "4832221937013486",
-        "1449280067157528",
-        "4723519161196734"
-      ]
-    },
-    {
-      "text": "The voice says 10X cashback and up to 5 lakh rupees, the cheques say 100% and show about ₹4,250 to ₹16,000, and another end card says only up to ₹5,00,000.",
-      "ads": [
-        "1912200749756133",
-        "1685798322850756",
-        "4832221937013486"
-      ]
-    },
-    {
-      "text": "End cards say 'Offer Valid Till 31st October only', yet all three ads were still listed active on 20 November, 20 to 24 days later.",
-      "ads": [
-        "2148142946075233",
-        "29321645884190090",
-        "2166915778033433"
-      ]
-    },
-    {
-      "text": "The smart scale tracks 18 metrics in one ad and 25 in others, and the Amazon page shown inside the 25-metric video still says 18+.",
-      "ads": [
-        "1033007776294158",
-        "2941541369549817",
-        "925451983928233"
-      ]
-    },
-    {
-      "text": "The same woman is 'Malika, lost 35 kgs' in one ad and 'Mallika', 104 kg to 66 kg, which is 38 kg, in another.",
-      "ads": [
-        "1912200749756133",
-        "1777858350163803"
-      ]
-    },
-    {
-      "text": "Image ads promise 15 kg in 120 days, 10 kg in 90 days and 7 kg in 25 days (about 7.8 kg per 4 weeks), while the small print on the videos says a typical user loses 2-3 kg in 4 weeks; none of the 28 image ads carries that line.",
-      "ads": [
-        "1112941481357431",
-        "1885107459323348",
-        "1897587587888527"
-      ]
-    },
-    {
-      "text": "One ₹199 image says 'FOR FIRST 100 CUSTOMERS', another '78 Slots Left', and a third calls ₹199 a 'LAUNCH PRICE' on an ad that has run 57 days.",
-      "ads": [
-        "1635294828221300",
-        "1474654654512585",
-        "1897587587888527"
-      ]
-    },
-    {
-      "text": "'At its lowest price ever' and 'Only 200 scales left' appear for a ₹999 scale price advertised since 14 July, beside other ads that say 50 left, first 100 users or this week only.",
-      "ads": [
-        "1159228533346956",
-        "925451983928233",
-        "926250147231507"
-      ]
-    },
-    {
-      "text": "The image offers a flat ₹1800 a month or 10X cashback, while the ad headline or text says up to 30% off or 10X cashback; the image and the ad sell different offers.",
-      "ads": [
-        "1957678058971268",
-        "2561524504335040",
-        "1136777495913811"
-      ]
-    },
-    {
-      "text": "The cashback image ties the payout to losing weight, the ad text to starting the programme.",
-      "ads": [
-        "1410039731210209"
-      ]
-    }
-  ]
+  "note": "Twenty-two of 88 ads sell weight-loss coaching with a cashback offer, twenty-five sell the ₹199 Body Map Review, ten the smart scale, and the other thirty-one sell plans from ₹1800 a month or ₹60 a day (thirteen), plans up to 30% off (six), a 100% money-back guarantee (three) or coaching with no offer in the creative (nine)."
+ },
+ "series": [
+  {
+   "name": "Cashback cheque prop",
+   "ads": [
+    "1912200749756133",
+    "1637013901394490",
+    "4723519161196734"
+   ],
+   "note": "The same collage of cheques marked '100 % CASHBACK OFFER' and 'WINNER' runs in 16 ads, while the voice promises 10X cashback and up to 5 lakh rupees."
+  },
+  {
+   "name": "Named customer with a starting weight",
+   "ads": [
+    "2190284715234477",
+    "1129807916396583",
+    "2166915778033433"
+   ],
+   "note": "Three ads open on a customer's name, town and starting weight over a full-length photo, and two end on the identical 'up to 30% off' card."
+  },
+  {
+   "name": "Customer story, same cashback end card",
+   "ads": [
+    "1449280067157528",
+    "1550858456795923",
+    "1146824311226546"
+   ],
+   "note": "Nineteen ads hand a customer's story to the same grey-haired man pointing at '10X cashback' and 'first 100 customers only'."
+  },
+  {
+   "name": "Body Map Review image set",
+   "ads": [
+    "1062078456591453",
+    "1560206205918509",
+    "1823901278917711"
+   ],
+   "note": "Twenty-five ads in sixteen concepts sell the ₹199 review, struck from ₹499 on all but one; twenty-two are images and three are videos (c47, c48, c59) that end on the same ₹199 card."
+  },
+  {
+   "name": "₹1800 a month image set",
+   "ads": [
+    "1136777495913811",
+    "1957678058971268",
+    "2561524504335040"
+   ],
+   "note": "Five image ads show plans at ₹1800 a month (₹60 a day on one) and none shows the offer in its own ad text or headline: three carry 10X cashback text and two a 'Book Now & Get upto 30% OFF' headline."
+  },
+  {
+   "name": "Identical image, different ad",
+   "ads": [
+    "1802973824311203",
+    "868471322926362",
+    "1159228533346956"
+   ],
+   "note": "Seven pairs, 14 of the 28 image ads, use one image file under two Library ids; two pairs differ in ad text and button."
+  },
+  {
+   "name": "₹60 a day end card",
+   "ads": [
+    "1669494814565492",
+    "1893308352084017",
+    "1174228541777322"
+   ],
+   "note": "Seven December videos end on the same 'India's No. 1 Weight loss plan, NOW STARTS @ ₹60/DAY' card with the grey-haired man pointing; one more uses the same card at ₹1800 a month."
+  },
+  {
+   "name": "Dietitian Ajay Pal Singh",
+   "ads": [
+    "1174228541777322",
+    "1657016806438803",
+    "1135138142616004"
+   ],
+   "note": "Three dietitian-to-camera videos are named by a lower-third as 'Founding member, Fitelo'; two are the same footage with a different opening line."
+  },
+  {
+   "name": "Money-back guarantee",
+   "ads": [
+    "2354967378622548",
+    "974833855460047",
+    "2027444694598004"
+   ],
+   "note": "Three ads say '100% money back' while the small print on every frame says results vary."
+  }
+ ],
+ "contradictions": [
+  {
+   "text": "One ad says 25 kg lost in 90 days and another 28 kg in 6 months, while the small print says a typical user loses 2-3 kg in 4 weeks.",
+   "ads": [
+    "4832221937013486",
+    "1449280067157528",
+    "4723519161196734"
+   ]
+  },
+  {
+   "text": "The voice says 10X cashback and up to 5 lakh rupees, the cheques say 100% and show about ₹4,250 to ₹16,000, and another end card says only up to ₹5,00,000.",
+   "ads": [
+    "1912200749756133",
+    "1685798322850756",
+    "4832221937013486"
+   ]
+  },
+  {
+   "text": "End cards say 'Offer Valid Till 31st October only', yet all three ads were still listed active on 20 November, 20 to 24 days later.",
+   "ads": [
+    "2148142946075233",
+    "29321645884190090",
+    "2166915778033433"
+   ]
+  },
+  {
+   "text": "The smart scale tracks 18 metrics in one ad and 25 in others, and the Amazon page shown inside the 25-metric video still says 18+.",
+   "ads": [
+    "1033007776294158",
+    "2941541369549817",
+    "925451983928233"
+   ]
+  },
+  {
+   "text": "The same woman is 'Malika, lost 35 kgs' in one ad and 'Mallika', 104 kg to 66 kg, which is 38 kg, in another.",
+   "ads": [
+    "1912200749756133",
+    "1777858350163803"
+   ]
+  },
+  {
+   "text": "Image ads promise 15 kg in 120 days, 10 kg in 90 days and 7 kg in 25 days (about 7.8 kg per 4 weeks), while the small print on the videos says a typical user loses 2-3 kg in 4 weeks; none of the 28 image ads carries that line.",
+   "ads": [
+    "1112941481357431",
+    "1885107459323348",
+    "1897587587888527"
+   ]
+  },
+  {
+   "text": "One ₹199 image says 'FOR FIRST 100 CUSTOMERS', another '78 Slots Left', and a third calls ₹199 a 'LAUNCH PRICE' on an ad that has run 57 days.",
+   "ads": [
+    "1635294828221300",
+    "1474654654512585",
+    "1897587587888527"
+   ]
+  },
+  {
+   "text": "'At its lowest price ever' and 'Only 200 scales left' appear for a ₹999 scale price advertised since 14 July, beside other ads that say 50 left, first 100 users or this week only.",
+   "ads": [
+    "1159228533346956",
+    "925451983928233",
+    "926250147231507"
+   ]
+  },
+  {
+   "text": "The image offers a flat ₹1800 a month or 10X cashback, while the ad headline or text says up to 30% off or 10X cashback; the image and the ad sell different offers.",
+   "ads": [
+    "1957678058971268",
+    "2561524504335040",
+    "1136777495913811"
+   ]
+  },
+  {
+   "text": "The cashback image ties the payout to losing weight, the ad text to starting the programme.",
+   "ads": [
+    "1410039731210209"
+   ]
+  },
+  {
+   "text": "Three ads promise 100% money back and 'visible results in just 14 days' while the same frames say a typical user loses 2-3 kg in 4 weeks and that results vary; no terms are shown.",
+   "ads": [
+    "2354967378622548",
+    "974833855460047",
+    "2027444694598004"
+   ]
+  },
+  {
+   "text": "One video says 65 kilos lost with no weight or time, another 46 kg in about seven months, another 20 kg in 2 months (10 kg a month), against the small print of 2-3 kg in 4 weeks.",
+   "ads": [
+    "1669494814565492",
+    "2027444694598004",
+    "1011828508669939"
+   ]
+  },
+  {
+   "text": "The smart scale is ₹949 in one video and its ad text, and ₹999 in the other scale ads that are still running.",
+   "ads": [
+    "4625697561053252",
+    "2941541369549817",
+    "2176968766517522"
+   ]
+  },
+  {
+   "text": "The dietitian videos say 99.3% of customers see visible results; the Body Map images print a 99.8% satisfaction rate.",
+   "ads": [
+    "1174228541777322",
+    "1657016806438803",
+    "1635294828221300"
+   ]
+  },
+  {
+   "text": "One image says '78 Slots Left At ₹499' while its ad text says ₹199 for the first 100 customers; an earlier image has the same slot count at ₹199.",
+   "ads": [
+    "2363923857729146",
+    "1474654654512585"
+   ]
+  },
+  {
+   "text": "Ads carry the 10X cashback, first 100 text over videos that sell ₹60 a day or a consultation only; the video and the text offer different things.",
+   "ads": [
+    "1174228541777322",
+    "1175914164956378",
+    "2616415482160819"
+   ]
+  }
+ ]
 }

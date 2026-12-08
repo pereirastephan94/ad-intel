@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "expert_or_staff",
+    "hook": "callout",
+    "hook_text": "Yeh comment padho.",
+    "offer": "price_from",
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c62",
+    "product": "Weight-loss plans from ₹60 a day (end card only)",
+    "one_line": "A dietitian reads a comment about gaining 20 kg from dieting, criticises \"body positivity\" content that glorifies obesity, lists health risks, and says Fitelo plans address health and lifestyle.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

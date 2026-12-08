@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "hook": "story_open",
+    "hook_text": "Ma'am, mujhe 15 kilo weight lose karna hai.",
+    "offer": "other",
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "FT-c51",
+    "product": "Weight loss with a 100% money-back guarantee",
+    "one_line": "A skit where a customer asks for a guarantee on 15 kg of weight loss, then a presenter says Fitelo gives a guaranteed programme or 100% money back, visible results in 14 days.",
+    "script_twin": "4742699875950838",
+    "founder_evidence": "",
+    "deadline": false,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

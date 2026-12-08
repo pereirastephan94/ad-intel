@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "hook": "story_open",
+    "hook_text": "Ek cheez notice ki maine, humare paas duniya ki har cheez ke liye time hota hai.",
+    "offer": "none",
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c53",
+    "product": "Weight-loss consultation, no offer in the video",
+    "one_line": "A voiceover over everyday b-roll about having time for everything except health, \"New Year se pakka\", then a book-your-consultation line; the ad text carries the 10X cashback.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}
