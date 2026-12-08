@@ -32,6 +32,10 @@
   {
    "media": "image",
    "retry": 8
+  },
+  {
+   "media": "meme",
+   "retry": 7
   }
  ],
  "total": 279,
@@ -84,13 +88,16 @@
   "2026-12-08T13:05:58.391Z PAUSED: 74 unique ads of ~279",
   "2026-12-08T15:03:34.475Z view {\"media\":\"image\",\"retry\":8} -> 0 ads (window total 28), 0 new, 74 unique of ~279",
   "2026-12-08T15:03:34.480Z stopping after 1 view(s) as asked",
-  "2026-12-08T15:03:34.480Z PAUSED: 74 unique ads of ~279"
+  "2026-12-08T15:03:34.480Z PAUSED: 74 unique ads of ~279",
+  "2026-12-08T16:52:08.882Z view {\"media\":\"meme\",\"retry\":7} -> 0 ads (window total 0), 0 new, 74 unique of ~279",
+  "2026-12-08T16:52:08.886Z stopping after 1 view(s) as asked",
+  "2026-12-08T16:52:08.886Z PAUSED: 74 unique ads of ~279"
  ],
  "keywordsQueued": true,
  "queue": [
   {
    "media": "meme",
-   "retry": 7
+   "retry": 8
   },
   {
    "media": "all",
