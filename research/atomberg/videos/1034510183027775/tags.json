@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Atomberg Efficio exhaust fan, iski design bhi kaafi minimal aur modern hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c31",
+    "product": "BLDC exhaust fan, 20 W",
+    "one_line": "A female voiceover and hands-only demo of an Atomberg BLDC exhaust fan: removable grill, smoke test, 20 W motor and back flaps.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "hook_text"
+    ],
+    "human_checked": false
+  }
+}

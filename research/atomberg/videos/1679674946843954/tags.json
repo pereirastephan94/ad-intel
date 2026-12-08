@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Yeh hand blender onion chop kar sakta hai? But kaise? [?] (caption: YE HAND BLENDER ONION CHOP KAR SAKTA HAI)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c41",
+    "product": "Velza chopper hand blender, 20 second cut-off",
+    "one_line": "A reviewer chops onions with the Velza chopper in seconds and demonstrates its 20 second auto cut-off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "language",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

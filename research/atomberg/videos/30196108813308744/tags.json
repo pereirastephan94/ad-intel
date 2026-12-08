@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Poora din office karne ke baad ghar aake khana bhi banana padta hai. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c43",
+    "product": "BLDC wall fan, remote, up to ₹400 a summer",
+    "one_line": "A woman cooking after work explains why a wall fan beats a ceiling fan in the kitchen: remote, six speeds, swing and tilt, and a saving of up to ₹400.",
+    "script_twin": "1698632025376662",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "language",
+      "face",
+      "hook_text"
+    ],
+    "human_checked": false
+  }
+}

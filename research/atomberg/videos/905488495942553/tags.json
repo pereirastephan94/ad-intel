@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Maine ghar ke kabaad mixer bechkar dekho kitne paise kamaye.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c36",
+    "product": "Zenova BLDC mixer grinder, 550 W, Coarse Mode",
+    "one_line": "A son sells his mother's old mixer during Diwali cleaning and swaps in the Zenova, whose 550 W BLDC motor and Coarse Mode answer her doubts.",
+    "script_twin": "1694444572062390",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle",
+      "hook_text"
+    ],
+    "human_checked": false
+  }
+}

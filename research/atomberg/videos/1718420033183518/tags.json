@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Aap log hamesha mujhse kitchen products ke baare mein poochte rehte ho. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c39",
+    "product": "Zephyr nutri blender, three modes",
+    "one_line": "A woman and a man go through a busy morning with the Zephyr nutri blender: fruit and milk in turbo, lid on, drink from the jar.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook_text",
+      "language"
+    ],
+    "human_checked": false
+  }
+}

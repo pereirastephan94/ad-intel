@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "You can't make everyone happy unless you're my banana pancakes, which are loved by my toddler, husband and dog",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "AT-c37",
+    "product": "Zephyr nutri blender, jars and 1 minute auto cut-off",
+    "one_line": "A mum-style presenter makes banana pancakes and nut powder in the Zephyr and praises its three lids, pulse mode and 1 minute auto cut-off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

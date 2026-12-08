@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Oh, by the way, this has a very unique feature, where after a minute it automatically shuts down.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "AT-c38",
+    "product": "Zephyr nutri blender, three modes",
+    "one_line": "A presenter cooks a herb marinade and chicken marinade to show the Zephyr's pulse, coarse and turbo modes, jar lock and 1 minute auto shut-off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

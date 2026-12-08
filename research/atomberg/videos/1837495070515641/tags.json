@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Silbatta kuch hi din mein museum mein nazar aane wala hai, kyonki 14 saal purani company ka mixer bilkul silbatte jaisi chatni pees deta hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c32",
+    "product": "Zenova BLDC mixer grinder, Coarse Mode",
+    "one_line": "Chutney close-ups, a stone silbatta and website captures sell the Zenova's Coarse Mode, four jars with lock detection and a 3 year warranty.",
+    "script_twin": "1177977108496049",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row",
+      "hook_text"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Agar ek compact aur powerful mixer chahiye, to 750 ya 1000 watt dekhkar to bilkul mat kharidna. [?]",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "AT-c35",
+    "product": "Zenova BLDC mixer grinder, 550 W, ₹7,399 on phone screen",
+    "one_line": "A man says he regretted buying a 1000 W mixer, then orders the 550 W Zenova, shown on a phone with ₹7,399 and 38% off.",
+    "script_twin": "1612363910647058",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

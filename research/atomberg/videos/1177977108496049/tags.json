@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Chatni peesne ke liye roz silbatta ghisna padta hai, to aapki yeh problem 14 saal purani company solve kar sakti hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c32",
+    "product": "Zenova BLDC mixer grinder, Coarse Mode",
+    "one_line": "Chutney close-ups, a stone silbatta and website captures sell the Zenova's Coarse Mode, four jars with lock detection and a 3 year warranty.",
+    "script_twin": "1806935250594030",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

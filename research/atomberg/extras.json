@@ -3,7 +3,7 @@
     "items": [
       [
         "Intellon adaptive RO water purifier",
-        10
+        11
       ],
       [
         "Smart BLDC ceiling fans",
@@ -11,22 +11,38 @@
       ],
       [
         "Zenova BLDC mixer grinder",
-        8
+        17
       ],
       [
         "Renesa BLDC pedestal fan",
+        8
+      ],
+      [
+        "BLDC wall fans",
         3
+      ],
+      [
+        "BLDC exhaust fans",
+        2
       ],
       [
         "SL 1 smart lock",
         2
       ],
       [
-        "Studio BLDC exhaust fan",
-        1
+        "Zephyr nutri blender",
+        3
+      ],
+      [
+        "Velza hand blender",
+        6
+      ],
+      [
+        "Catalogue cards, product not named",
+        2
       ]
     ],
-    "note": "Ten of 30 ads sell the Intellon water purifier, ten sell fans (six ceiling, three pedestal, one exhaust), eight sell the Zenova mixer grinder and two sell a smart lock; none shows a price."
+    "note": "Zenova mixer grinders carry 17 of 60 ads, the Intellon 11, pedestal fans 8 and the Velza hand blender 6; fans together are 19 and kitchen appliances (Zenova, Zephyr, Velza, catalogue cards) 28. Only two ads show a price, on a phone order screen (Zenova, ₹7,399, 38% off)."
   },
   "series": [
     {
@@ -63,6 +79,62 @@
         "1090290693943316"
       ],
       "note": "Six of ten fan ads carry a ₹1,500 a year or ₹400 a summer saving, each worded differently between speech, card and ad text."
+    },
+    {
+      "name": "Same footage, many openings",
+      "ads": [
+        "1164191323007732",
+        "1486010713665550",
+        "29528257043534372",
+        "1153564520868595",
+        "1480962217329995"
+      ],
+      "note": "Five shoots are cut into 14 video assets and 15 ads that reorder the same lines: Zenova chutney (3), grandmother pedestal fan review (4 ads), man and his 1000 W mixer (2), Diwali mixer-sale skit (3) and wall fan after work (3)."
+    },
+    {
+      "name": "Zenova December set",
+      "ads": [
+        "1164191323007732",
+        "2489411161591082",
+        "4724666681137937",
+        "29528257043534372",
+        "1204283752273376",
+        "1153564520868595",
+        "1795840945050719",
+        "1056682517458166"
+      ],
+      "note": "Eight ads share one ad text and one headline; five started on 2026-12-04 and three on 2026-12-08."
+    },
+    {
+      "name": "Velza hand blender launch",
+      "ads": [
+        "1162320943053798",
+        "1460767229368871",
+        "1838588890592279",
+        "1473547564253001",
+        "1691521475936945",
+        "1559234352715591"
+      ],
+      "note": "Six ads in five concepts started on 2026-12-07 and 2026-12-08, three videos and two statics with the same safety ad text; the 20-second auto cut-off is on the image and in two videos, not in the ad text."
+    },
+    {
+      "name": "Zephyr nutri blender set",
+      "ads": [
+        "1515037817397216",
+        "1092527247145312",
+        "4159987167465028"
+      ],
+      "note": "Three creator-style videos, all started 2026-12-08; auto cut-off is 1 minute and peak power 1200 W, against 20 seconds and 900 W for the Velza."
+    },
+    {
+      "name": "Saving line on pedestal and wall fans",
+      "ads": [
+        "1486010713665550",
+        "2227837814497192",
+        "2620132648428677",
+        "2440848363118987"
+      ],
+      "note": "Up to ₹400 appears in 11 fan ads, worded every season, every summer or almost 400 across voice, card and ad text; one end card adds Zepto, Instamart and Blinkit."
     }
   ],
   "contradictions": [
@@ -105,6 +177,54 @@
       "ads": [
         "2607900756305385",
         "1847305846649162"
+      ]
+    },
+    {
+      "text": "The Zenova page capture reads Grinds every ingredient that a 1000W* mixer can, while the man in c35 and the skit in c36 say the motor is 550 W BLDC and c35 tells viewers not to buy by watts.",
+      "ads": [
+        "1164191323007732",
+        "29528257043534372",
+        "1153564520868595"
+      ]
+    },
+    {
+      "text": "The Zenova voice and ad text say a 3 year warranty, while the website capture in the same c32 videos reads 2+1* Year Warranty with no terms.",
+      "ads": [
+        "1164191323007732",
+        "2489411161591082",
+        "4724666681137937",
+        "29528257043534372"
+      ]
+    },
+    {
+      "text": "The Velza hand blender has a 20 second auto cut-off while the Zephyr nutri blender has a 1 minute one, and peak power is 900 W against 1200 W; no test is shown for either.",
+      "ads": [
+        "1473547564253001",
+        "1559234352715591",
+        "1092527247145312",
+        "1515037817397216"
+      ]
+    },
+    {
+      "text": "The Intellon ad text says it adapts based on your water's TDS, while another Intellon video says TDS alone does not decide water quality.",
+      "ads": [
+        "1687402423176618",
+        "1393478602160610"
+      ]
+    },
+    {
+      "text": "One wall fan ad is headlined India's No. 1 BLDC fans with no source and gives up to 400 rupees every summer, while its voice says almost 400 rupees per season; the other two promise near-silent operation and a fit for a study corner, gym or dining nook that the video never says.",
+      "ads": [
+        "2620132648428677",
+        "1480962217329995",
+        "1110042225397916"
+      ]
+    },
+    {
+      "text": "The exhaust fan video says 20 W and shows a white fan with a black fan on its end card; the earlier Studio exhaust fan says 6.8 W, and the new headline promises odour removal that is never spoken.",
+      "ads": [
+        "1716525729972457",
+        "2196136394504676"
       ]
     }
   ]

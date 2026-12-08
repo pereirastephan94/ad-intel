@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Tumhari mummy tumhara favourite khana banaye, agar tum use yeh 2-in-1 product gift kar do. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "AT-c40",
+    "product": "Velza chopper hand blender, 20 second cut-off",
+    "one_line": "A bearded presenter pitches the Velza chopper hand blender as a gift for mum: chopping, blending, anti-splash guard and a 20 second auto cut-off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook_text"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Mere liye iska chopper jar ise aur useful bana deta hai. [?] (caption: For me, its chopper jar makes it more useful.)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "AT-c42",
+    "product": "Velza chopper hand blender, 900 W peak, 3 year warranty",
+    "one_line": "A hands-only demo of the Velza hand blender's chopper jar, claiming 30 minutes saved daily, 900 W peak power and a 3 year warranty.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "language",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

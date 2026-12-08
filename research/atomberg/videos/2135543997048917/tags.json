@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "So I really can't get away without cooking, even on the hottest days.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "AT-c45",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a summer",
+    "one_line": "A young woman who avoids cooking is outwitted by her mum, who orders a pedestal fan; the fan's lightness, remote and six speeds are listed and the end card says up to ₹400 a summer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}
