@@ -20,7 +20,8 @@
     },
     "top30_all": {
      "video": 29,
-     "image": 1
+     "image": 1,
+     "n": 30
     }
    },
    "B": {
@@ -53,7 +54,11 @@
    "thin_ads": 4,
    "now_days": 30,
    "small_base": 10
-  }
+  },
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo and for Atomberg's first 30, 8 Dec 2026 for Atomberg's newest 30.",
+  "snapshot_note": "Atomberg's newest 30 ads were read live on 8 Dec 2026; Qubo's 42 and Atomberg's first 30 were read live on 20 Nov 2026 and not checked again.",
+  "order_note": "The sample follows the Library's default order and, for half of Atomberg's ads, its relevancy order, not impressions; Atomberg's December bar is the relevancy view.",
+  "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend."
  },
  "rows": [
   {

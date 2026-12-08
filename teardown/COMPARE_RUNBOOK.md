@@ -72,3 +72,5 @@ After any change to compute.py, build.py or template.html, rebuild every publish
 
 ## 9. Score and report
 Score under RUBRIC.md v4 line by line, honestly; a 2 needs the evidence the line names. Iterate until it ships or say exactly which line cannot reach 2 and why (line 13 stays at 1 until a hand tag check exists). Report: both action plans and script titles, the score, tool changes (and document them in COMPARE_SPEC.md), what the websites showed, and what is still weak. Add any new miss to RUBRIC.md's change log and to the list in step 6.
+
+Found on Atomberg vs Qubo on 60 ads: a crawler that records a relevancy-sorted view under the same "all" key as the default view, which doubled every rank and mixed the top 30 line (pair-local first_view.py); "a Diwali skit, 3 ads" when only 2 of its 3 cuts say Diwali (one is captions only); two "auto cut-off" figures (20 s and 1 minute) that the site shows are different features, not one figure stated twice (read the FAQ before calling it a contradiction); a sample note saying views were "sorted by impressions" when those views were only queued. Re-read crawl-state "done", not "queue".

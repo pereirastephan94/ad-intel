@@ -865,7 +865,8 @@ class Page:
                 f'<span class="v num">{self.c["launches"][k].get(mth, 0)}</span></div>' for k in ("A", "B"))
             rows.append(f'<div class="brow"><div class="bl">{fmt_month(mth)}</div><div class="bars">{bars}</div></div>')
         sub = ("Ads still in the sample, by start month. Impressions add up over time, so older months are favoured." if self.by_impr
-               else "Ads still in the sample, by start month. The sample follows the Library's default order, not impressions.")
+               else "Ads still in the sample, by start month. " + (E(self.c["meta"]["order_note"]) if self.c["meta"].get("order_note")
+                                                                    else "The sample follows the Library's default order, not impressions."))
         parts.append(f'<div class="chart" style="margin-top:18px"><h3>When the sampled ads started</h3>'
                      f'<p class="sub">{sub}</p>'
                      f'{self.legend()}{"".join(rows)}</div>')
@@ -1109,7 +1110,8 @@ class Page:
             ("We use what is public: whether the Library ranks an ad highest by impressions, how long it has run, and how many versions run."
              if self.by_impr else
              "We use what is public: which ads the Library shows first, how long each has run, and how many versions run. "
-             "The default order is the Library's own and is not documented, so it is not a ranking by impressions or spend."),
+             + (E(m["order_method"]) if m.get("order_method") else
+                "The default order is the Library's own and is not documented, so it is not a ranking by impressions or spend.")),
             self.shares_line(),
             "<b>Days live</b> are days so far: ads still running are counted to the snapshot date.",
             "<b>Versions</b> are the Library's count of ads that share a creative. Mixed-format set-ups, where Meta combines images, videos and text, "

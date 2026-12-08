@@ -1,12 +1,15 @@
 """Writes research/compare/atomberg-vs-qubo/perspectives.json (v4 schema: plan + scripts, shared product).
 
-Usage: python3 make_persp.py <out perspectives.json>
-A = Atomberg, B = Qubo. Focus product: smart door locks, the only product both advertise
-(Atomberg's SL 1 against Qubo's lock range). Atomberg's Intellon is a water purifier and Qubo's Q200 and Q1000
-are air purifiers, so the purifiers are compared in "What is comparable", not in the map.
+Refresh of 8 Dec 2026: Atomberg 60 ads (30 more from the Library's relevancy view, all started 3 to 8 Dec),
+Qubo unchanged at 42 (read 20 Nov). Usage: python3 make_persp.py <out perspectives.json>
+A = Atomberg, B = Qubo. Focus product: smart door locks, still the only product both advertise (Atomberg's SL 1,
+2 of 60 ads, against Qubo's lock range, 13 of 42). Atomberg's Intellon is a water purifier and Qubo's Q200 and
+Q1000 are air purifiers, so the purifiers sit in "What is comparable", with Atomberg's December kitchen launch.
 Every figure was checked against comparison.json, research/<brand>/concepts.md, series.json or site.md
-(COMPARE_RUNBOOK.md step 6; check_figures.py in this folder). Scripts use only facts from the brand's own ads or site;
-anything that varies or is unknown is a [placeholder]. No founder appears in any ad of either brand.
+(COMPARE_RUNBOOK.md step 6; check_figures.py in this folder). Scripts use only facts from the brand's own ads or
+site; anything that varies or is unknown is a [placeholder]. No founder appears in any ad of either brand.
+Most new Atomberg Hinglish lines are first-pass romanisations marked [?] in the write-ups: none is quoted here
+inside quotation marks; the page quotes only English captions, ad text, page captures or lines without [?].
 """
 import json
 import sys
@@ -18,28 +21,37 @@ COMP = json.loads((HERE / "comparison.json").read_text())
 
 
 def ids(k, idea):
-    return [l for l, a in COMP["ads"].items() if a["brand"] == k and a["tags"].get("concept_id") == idea]
+    return sorted(l for l, a in COMP["ads"].items() if a["brand"] == k and a["tags"].get("concept_id") == idea)
 
 
 LOCK_A = ids("A", "AT-c02")                      # the parents' front door film, 2 ads
 TECH_A = ids("A", "AT-c11") + ids("A", "AT-c12") + ids("A", "AT-c18")
 GAG_A = ids("A", "AT-c17") + ids("A", "AT-c25")
 ZEN_A = ids("A", "AT-c23") + ids("A", "AT-c24")
+NANI_A = ["1486010713665550", "2227837814497192", "1838029863936128", "1513899883925813"]   # AT-c34, three openings
+CHUTNEY_A = ["1164191323007732", "2489411161591082", "4724666681137937"]                    # AT-c32, page captures
+ORDER_A = ["29528257043534372", "1204283752273376"]                                          # AT-c35, 550 W, order screen
+DIWALI_A = ["1153564520868595", "1056682517458166", "1795840945050719"]                      # AT-c36
+VELZA_CUT = ["1691521475936945", "1473547564253001", "1460767229368871"]                     # 20 seconds: c41, c40, image
+ZEPHYR_CUT = ["1515037817397216", "1092527247145312"]                                       # 1 minute: c37, c38
 CUST_B = ids("B", "QB-c04")                      # four customers on the lock, 620 days
-KEYS_B = ids("B", "QB-c05")
 CARDS_B = ids("B", "QB-c08") + ids("B", "QB-c09") + ids("B", "QB-c06") + ids("B", "QB-c07")
 DONT_B = ids("B", "QB-c16") + ids("B", "QB-c21") + ids("B", "QB-c29")
 BELL_B = ids("B", "QB-c03") + ids("B", "QB-c02")
 AIG_B = ids("B", "QB-c12")
+for name, group, n in [("LOCK_A", LOCK_A, 2), ("TECH_A", TECH_A, 4), ("GAG_A", GAG_A, 2), ("NANI_A", NANI_A, 4),
+                       ("CHUTNEY_A", CHUTNEY_A, 3), ("ORDER_A", ORDER_A, 2), ("DIWALI_A", DIWALI_A, 3),
+                       ("CUST_B", CUST_B, 1), ("CARDS_B", CARDS_B, 8), ("DONT_B", DONT_B, 4), ("BELL_B", BELL_B, 2)]:
+    assert len(group) == n and all(l in COMP["ads"] for l in group), name
 
 # ---------------------------------------------------------------- compliance and measures
 COMPLIANCE_A = [
     "Say \"6 ways to unlock\" only when all six are shown or listed: fingerprint, PIN, remote OTP, NFC card, the Atomberg Home App and the key.",
-    "Data claims exactly as the SL 1 page puts them: \"Data Stored in India\", AES128 from app to lock, AES256 from app to cloud. No \"unhackable\", \"100% safe\" or \"no break-in\".",
-    "Price and EMI as on the product page on the day of the edit, with \"M.R.P. incl. of all taxes\"; no cost EMI applies to the cards the page lists.",
-    "Free installation \"in select pincodes\", as the page says; never \"free installation everywhere\".",
-    "Warranty: 2 years, as the SL 1 page states.",
-    "Written consent from every family member on screen; hide house numbers, gate names and the street.",
+    "Data claims exactly as the SL 1 page puts them: \"Data Stored in India\", AES256 from app to cloud. No \"unhackable\", \"100% safe\" or \"no break-in\".",
+    "Price and EMI as on the product page on the day of the edit (₹14,999 and from ₹1,667 a month on 8 Dec, ₹1,250 on 23 Nov), with \"M.R.P. incl. of all taxes\".",
+    "Free installation in the page's own words on the day (\"in select pincodes\" on 23 Nov); never \"free installation everywhere\".",
+    "Warranty: 2 years, as the SL 1 page states; no \"3 years\" borrowed from the kitchen range.",
+    "Written consent from every family member or character actor on screen; hide house numbers, gate names and the street.",
 ]
 COMPLIANCE_B = [
     "One warranty per model, as its product page states (Select 2 years, Nova 3 years); never \"2+ years\" or a figure the page does not show.",
@@ -73,7 +85,7 @@ A_SCRIPTS = []
 rows = [
     {"t": "0-5 s", "voice": "Mummy ko ab chaabi dhoondhni nahi padti.",
      "screen": "Mother's finger on the SL 1 reader; the door opens. Caption: \"Bina chaabi\".", "note": "The payoff first; the lock in frame from second 1."},
-    {"t": "5-12 s", "voice": "Pehle main door ka purana lock tha. Bahar se kholna unke liye mushkil hota tha.",
+    {"t": "5-12 s", "voice": "Pehle door ka purana lock tha. Bahar se kholna unke liye mushkil hota tha.",
      "screen": "The old key lock; father turning a key.", "note": "The problem your film already uses, in 7 seconds instead of 24."},
     {"t": "12-20 s", "voice": "Ab fingerprint, PIN, phone, OTP, card ya chaabi. Chhe tareeke.",
      "screen": "Six icons, one per word: Fingerprint, PIN, Remote OTP, NFC card, App, Key.", "note": "All six, so the ad text's \"6 ways\" is true on screen."},
@@ -82,12 +94,12 @@ rows = [
     {"t": "28-34 s", "voice": "Aur data India mein hi store hota hai.",
      "screen": "Caption: \"Data stored in India\".", "note": "The trust line, as the product page words it."},
     {"t": "34-40 s", "voice": "Atomberg SL 1. Parents ke ghar ke liye. Link neeche hai.",
-     "screen": "End card: SL 1, 6 ways to unlock, [price], [EMI a month], free installation in select pincodes.", "note": "Spoken ask and an end card, which the current film lacks."},
+     "screen": "End card: SL 1, 6 ways to unlock, [price], [EMI a month], free installation as the page words it.", "note": "An end card, which the current film lacks."},
 ]
 A_SCRIPTS.append({
     "title": "Parents' front door in 40 seconds: the lock opens by second 5",
     "persona": "30 to 40, lives away from their parents, buys for the parents' home; speaks Hinglish.",
-    "why": "Your only lock idea runs as 2 ads and 3 versions: a son fits the SL 1 for his parents. The lock appears at 25 s of 71.5, and the film ends with no card or price. All 13 of Qubo's lock ads are in English.",
+    "why": "Your only lock idea runs as 2 ads and 3 versions: a son fits the SL 1 for his parents. The lock appears at 25 s of 71.5, and the film ends with no card or price. All 13 of Qubo's lock ads are in English, and none of your 30 newest ads is a lock.",
     "evidence_ads": LOCK_A,
     "format": "Family vlog, phone footage, one voiceover, vertical 9:16, captions on",
     "length": "40 seconds", "language": "Hinglish",
@@ -96,7 +108,7 @@ A_SCRIPTS.append({
                  "Har mahine parents ke ghar ke liye ek chhota sa upgrade."],
     "beats": beats(rows, ["Payoff hook", "Problem", "Six ways", "Phone access", "Trust", "Ask"]), "script": rows,
     "on_screen": "Lock in frame from second 1; six icons when the six ways are said; app screen readable; no house number.",
-    "end_card": "Atomberg SL 1, \"6 Ways to Unlock\", [price] or [EMI a month], \"Free installation in select pincodes\", atomberg.com.",
+    "end_card": "Atomberg SL 1, \"6 Ways to Unlock\", [price] or [EMI a month], free installation in the page's words, atomberg.com.",
 })
 
 rows = [
@@ -131,8 +143,8 @@ A_SCRIPTS.append({
 rows = [
     {"t": "0-4 s", "voice": "Smart lock lagane se pehle ek sawaal: aapke darwaze ka data jaata kahan hai?",
      "screen": "Presenter to camera beside a door with the SL 1. Lower-third: [name], [role], Atomberg.", "note": "The doubt, as your technician films open on one."},
-    {"t": "4-12 s", "voice": "Atomberg SL 1 mein data India mein store hota hai. App se lock tak Bluetooth par AES128, app se cloud tak AES256.",
-     "screen": "Captions: \"Data stored in India\" / \"AES128\" / \"AES256 over HTTPS\".", "note": "The page's security lines, word for word."},
+    {"t": "4-12 s", "voice": "Atomberg SL 1 mein data India mein store hota hai, aur app se cloud tak AES256 encryption.",
+     "screen": "Captions: \"Data stored in India\" / \"AES256, app to cloud\".", "note": "The page's security lines, word for word."},
     {"t": "12-20 s", "voice": "Koi PIN guess karne ki koshish kare? Paanch galat try ke baad lock ek minute ruk jaata hai.",
      "screen": "Keypad, wrong PIN, lock-out tone; caption with the page's line.", "note": "One safety mechanism, shown."},
     {"t": "20-27 s", "voice": "Aur access aap dete ho, phone se. Log mein sab dikhta hai.",
@@ -158,33 +170,32 @@ A_SCRIPTS.append({
 })
 
 rows = [
-    {"t": "0-5 s", "voice": "Tamil cut: \"Amma ippo saaviya thedave vendaam.\" Telugu cut: \"Amma ippudu taalam chevi vetakakkarledu.\"",
-     "screen": "Mother's finger on the reader, door opens. Caption in the same language.", "note": "The same payoff hook as direction 1."},
-    {"t": "5-12 s", "voice": "[Voice of: \"The old lock was hard for her from outside.\"]",
-     "screen": "Old key lock.", "note": "Problem."},
-    {"t": "12-20 s", "voice": "[Voice of: \"Fingerprint, PIN, phone, OTP, card or key: six ways.\"]",
-     "screen": "Six icons, labels in English with the language caption under them.", "note": "Six ways."},
-    {"t": "20-28 s", "voice": "[Voice of: \"I give access from my phone and see who came in.\"]",
-     "screen": "App screens.", "note": "Phone access."},
-    {"t": "28-34 s", "voice": "[Voice of: \"The data stays in India.\"]",
-     "screen": "Caption: \"Data stored in India\".", "note": "Trust."},
-    {"t": "34-40 s", "voice": "[Voice of: \"Atomberg SL 1. Link below.\"]",
-     "screen": "End card in the same language.", "note": "Ask."},
+    {"t": "0-4 s", "voice": "Bachchon, aaj Nani review karegi smart lock ka.",
+     "screen": "The same costumed grandmother, goggles on, at a front door; the young man on his phone behind her.", "note": "Your Nani review's opening shape: character to camera, a gag behind."},
+    {"t": "4-12 s", "voice": "Chaabi? Woh toh main har roz bhool jaati hoon. Isme bas ungli lagao.",
+     "screen": "Her finger on the SL 1 reader; the door opens. Caption in English.", "note": "Fingerprint, shown in her hands."},
+    {"t": "12-20 s", "voice": "PIN, card, phone, OTP, aur chaabi bhi. Chhe tareeke, maine gine.",
+     "screen": "Six icons pop up one by one as she counts on her fingers.", "note": "All six ways, as the page lists them."},
+    {"t": "20-28 s", "voice": "Mera naati office se hi darwaza khol deta hai, aur dekh leta hai kaun aaya.",
+     "screen": "The young man's phone: access and log screens, readable.", "note": "Phone access and the log, the job the son does in your family film."},
+    {"t": "28-35 s", "voice": "Aur data India mein rehta hai. Nani approves!",
+     "screen": "Caption: \"Data stored in India\"; she gives a thumbs up.", "note": "Your headline's own close."},
+    {"t": "35-40 s", "voice": "(no voice)",
+     "screen": "End card: SL 1, 6 ways to unlock, [price], atomberg.com.", "note": "The same end card shape as the fan review."},
 ]
 A_SCRIPTS.append({
-    "title": "The same door in Tamil and in Telugu, for South Indian homes",
-    "persona": "Tamil or Telugu speaking son or daughter buying for parents in Chennai, Coimbatore or Hyderabad.",
-    "why": "Your Zenova regional set runs 5 ads, 4 of them in Tamil or Telugu, and 8 of your 29 videos are Tamil or Telugu. None of Qubo's 30 videos is, and all 13 of its lock ads are English.",
-    "evidence_ads": ZEN_A[:3] + ids("A", "AT-c05") + ids("A", "AT-c14"),
-    "format": "Direction 1's footage, two new voiceovers by native speakers, captions in each language, vertical",
-    "length": "40 seconds", "language": "Tamil and Telugu (one cut each)",
-    "openings": ["Tamil: Amma ippo saaviya thedave vendaam.",
-                 "Telugu: Amma ippudu taalam chevi vetakakkarledu.",
-                 "Tamil: Appa Amma veettu kadhava aaru vazhiyila thirakkalaam."],
-    "beats": beats(rows, ["Payoff hook", "Problem", "Six ways", "Phone access", "Trust", "Ask"]), "script": rows,
-    "on_screen": "Captions in the voice's language; product names and \"6 ways\" in English, as your Zenova regional ads keep the product name.",
-    "end_card": "Atomberg SL 1, \"6 Ways to Unlock\", [price], \"Free installation in select pincodes\", in the cut's language.",
-    "label": "A recommendation: the opening lines are a non-native draft and the lines in [brackets] are for a native Tamil or Telugu writer to write; have both checked before the shoot.",
+    "title": "Nani approves the SL 1: your costumed reviewer, at the front door",
+    "persona": "Hinglish-speaking families who stop for a character; grown children buying for parents and grandparents.",
+    "why": "Your Nani review of the pedestal fan runs as 4 ads and 5 versions in three openings, all started 4 Dec; 9 of your 30 newest ads put a person to camera. No lock ad of either brand does.",
+    "evidence_ads": NANI_A,
+    "format": "Character review to camera, a living-room gag cut in, vertical, English captions",
+    "length": "40 seconds", "language": "Hinglish",
+    "openings": ["Bachchon, aaj Nani review karegi smart lock ka.",
+                 "Chaabi? Woh toh main har roz bhool jaati hoon.",
+                 "Nani ko chaabi nahi, ungli chahiye."],
+    "beats": beats(rows, ["Character hook", "Fingerprint", "Six ways", "Phone access", "Trust and sign-off", "End card"]), "script": rows,
+    "on_screen": "English captions as in the fan review; six icons when she counts; no claim the fan review makes about savings.",
+    "end_card": "Atomberg SL 1, \"6 Ways to Unlock\", [price], atomberg.com.",
 })
 
 rows = [
@@ -214,6 +225,36 @@ A_SCRIPTS.append({
     "beats": beats(rows, ["Gag hook", "Turn", "Six ways", "Phone access", "Close gag", "End card"]), "script": rows,
     "on_screen": "The fake box clearly a prop (no real brand on it); six icons when the six ways are said.",
     "end_card": "Atomberg SL 1, \"6 Ways to Unlock\", [price], atomberg.com.",
+})
+
+rows = [
+    {"t": "0-5 s", "voice": "Tamil cut: \"Amma ippo saaviya thedave vendaam.\" Telugu cut: \"Amma ippudu taalam chevi vetakakkarledu.\"",
+     "screen": "Mother's finger on the reader, door opens. Caption in the same language.", "note": "The same payoff hook as direction 1."},
+    {"t": "5-12 s", "voice": "[Voice of: \"The old lock was hard for her from outside.\"]",
+     "screen": "Old key lock.", "note": "Problem."},
+    {"t": "12-20 s", "voice": "[Voice of: \"Fingerprint, PIN, phone, OTP, card or key: six ways.\"]",
+     "screen": "Six icons, labels in English with the language caption under them.", "note": "Six ways."},
+    {"t": "20-28 s", "voice": "[Voice of: \"I give access from my phone and see who came in.\"]",
+     "screen": "App screens.", "note": "Phone access."},
+    {"t": "28-34 s", "voice": "[Voice of: \"The data stays in India.\"]",
+     "screen": "Caption: \"Data stored in India\".", "note": "Trust."},
+    {"t": "34-40 s", "voice": "[Voice of: \"Atomberg SL 1. Link below.\"]",
+     "screen": "End card in the same language.", "note": "Ask."},
+]
+A_SCRIPTS.append({
+    "title": "The same door in Tamil and in Telugu, for South Indian homes",
+    "persona": "Tamil or Telugu speaking son or daughter buying for parents in Chennai, Coimbatore or Hyderabad.",
+    "why": "8 of your 54 videos are Tamil or Telugu, 4 of them in your Zenova regional set; all 8 started before December, and none of Qubo's 30 videos is regional. All 13 of Qubo's lock ads are English.",
+    "evidence_ads": ZEN_A[:3] + ids("A", "AT-c05") + ids("A", "AT-c14"),
+    "format": "Direction 1's footage, two new voiceovers by native speakers, captions in each language, vertical",
+    "length": "40 seconds", "language": "Tamil and Telugu (one cut each)",
+    "openings": ["Tamil: Amma ippo saaviya thedave vendaam.",
+                 "Telugu: Amma ippudu taalam chevi vetakakkarledu.",
+                 "Tamil: Appa Amma veettu kadhava aaru vazhiyila thirakkalaam."],
+    "beats": beats(rows, ["Payoff hook", "Problem", "Six ways", "Phone access", "Trust", "Ask"]), "script": rows,
+    "on_screen": "Captions in the voice's language; product names and \"6 ways\" in English, as your Zenova regional ads keep the product name.",
+    "end_card": "Atomberg SL 1, \"6 Ways to Unlock\", [price], free installation in the page's words, in the cut's language.",
+    "label": "A recommendation: the opening lines are a non-native draft and the lines in [brackets] are for a native Tamil or Telugu writer to write; have both checked before the shoot.",
 })
 for s in A_SCRIPTS:
     s.setdefault("compliance", COMPLIANCE_A)
@@ -371,55 +412,56 @@ for s in B_SCRIPTS:
 
 SER_B_CARDS = "series:B:Smart lock catalogue cards"
 SER_B_DONT = "series:B:Don't buy X reverse-psychology lists"
+LOCK_FILL_B = [l for l in sorted(COMP["ads"]) if COMP["ads"][l]["brand"] == "B"
+               and COMP["ads"][l]["product_key"] == "smart_lock" and "{{product.brand}}" in COMP["ads"][l]["body"]]
 
 persp = {
     "A": {
-        "verdict": "Smart locks: Qubo's lock catalogue ads are 10 of 42, up to 605 days; you run 2 of 30. Your edge: a Hinglish family film; Qubo's lock ads are English.",
+        "verdict": "Smart locks: Qubo's catalogue set is 10 of 42 ads, up to 605 days; yours are 2 of 60. Your edge: one Hinglish family film; Qubo's 13 are English.",
         "plan": {
             "focus": {"title": "Run SL 1 image cards, one claim each.",
-                      "why": "Qubo's lock catalogue set is 10 of its 42 ads, 8 of them image cards, live 373 to 605 days: fingerprint, 7 ways, fitting, warranty. You run one image ad, no lock card.",
+                      "why": "Qubo's lock catalogue set is 10 of its 42 ads, 8 of them image cards, live 373 to 605 days. Your 6 image ads sell the Velza, the Intellon and two kitchen cards; none sells the lock.",
                       "basis": SER_B_CARDS, "evidence": "strong", "effort": "Low",
-                      "first_test": "Four SL 1 cards: 6 ways to unlock, data stored in India, [price] or [EMI a month], free installation in select pincodes."},
+                      "first_test": "Four SL 1 cards: 6 ways to unlock, data stored in India, [price] or [EMI a month], free installation in the page's words."},
             "start": [
                 {"title": "Cut the parents' door film to 40 seconds.",
-                 "why": "Your only lock idea, 2 ads and 3 versions in Hinglish, shows the lock at 25 s of 71.5 and ends with no card or price. All 13 of Qubo's lock ads are English.",
+                 "why": "Your only lock idea, 2 ads and 3 versions in Hinglish, shows the lock at 25 s of 71.5 and ends with no end card or price. All 13 of Qubo's lock ads are English.",
                  "basis": "idea:A:AT-c02", "evidence": "moderate", "effort": "Low",
                  "first_test": "Recut: fingerprint unlock by second 5, phone access and the log, end card with SL 1, 6 ways and [price].",
                  "script": 1},
-                {"title": "Give the lock a Tamil and a Telugu voice.",
-                 "why": "Your Zenova regional set runs 5 ads, 4 in Tamil or Telugu; 8 of your 29 videos are Tamil or Telugu. None of Qubo's 30 videos is.",
-                 "basis": "series:A:Zenova regional demo set", "evidence": "strong", "effort": "Low",
-                 "first_test": "Native Tamil and Telugu voiceovers on the 40-second lock cut, captions in the same language, same end card.",
-                 "script": 4},
                 {"title": "Put a presenter on the lock's data and PIN safety.",
                  "why": "Your technician series, 4 Intellon ads live up to 242 days, has a presenter answer one doubt to camera. No lock ad of either brand puts a person to camera.",
                  "basis": "series:A:Technician and AMC trust (Intellon)", "evidence": "strong", "effort": "Low",
                  "first_test": "One presenter, 36 seconds, Hinglish: data stored in India, the lock-out after 5 wrong PINs, the key as backup.",
                  "script": 3},
+                {"title": "Send your Nani reviewer to the front door.",
+                 "why": "Your Nani pedestal fan review runs as 4 ads and 5 versions in three openings, all from 4 Dec; 9 of your 30 newest ads put a person to camera, none on the lock.",
+                 "basis": "idea:A:AT-c34", "evidence": "moderate", "effort": "Low",
+                 "first_test": "Same character and set, 40 seconds, Hinglish: fingerprint, the six ways counted on her fingers, phone access, English captions.",
+                 "script": 4},
             ],
             "stop": [
-                {"title": "Show all six unlocking ways the ad text promises.",
-                 "why": "Both lock ads say 6 ways of unlocking; the box shows five icons and the voice names four. The SL 1 page lists six.",
-                 "basis": "ads:" + ",".join(LOCK_A), "effort": "Low",
-                 "first_test": "Add a six-icon caption at the fingerprint shot: fingerprint, PIN, remote OTP, NFC card, app, key.",
-                 "script": 2},
-                {"title": "Give each saving one figure and one period.",
-                 "why": "₹1,500 is every season, per year or has no period across 3 fan ads; ₹400 is a season or a summer, up to or flat; the Intellon carries four cost promises.",
-                 "basis": "contradictions:A", "effort": "Low",
-                 "first_test": "Today: \"up to ₹1,500 a year\" wherever it appears, as the Renesa Halo page says; source the ₹400 or drop it."},
+                {"title": "Say one Zenova warranty and one wattage.",
+                 "why": "Your chutney films say 3 years over a page capture reading 2+1* Year Warranty and a 1000W* mixer; your order-screen films say 550 W and warn against buying by watts.",
+                 "basis": "ads:" + ",".join(CHUTNEY_A + ORDER_A), "effort": "Low",
+                 "first_test": "Today: \"3 years with registration\" in voice, captions and ad text; drop the 1000W* capture or set it beside 550 W."},
+                {"title": "Say what each blender's auto cut-off does.",
+                 "why": "Your Velza ads say a 20-second cut-off, your Zephyr ads 1 minute. The site shows two features: the Velza resets if no mode is chosen in 20 s; the Zephyr stops after 1 minute running.",
+                 "basis": "ads:" + ",".join(VELZA_CUT + ZEPHYR_CUT), "effort": "Low",
+                 "first_test": "Caption each: Velza, back to Safety Mode if no mode is chosen in 20 s; Zephyr, stops after 1 minute of running."},
             ],
         },
-        "workhorse_read": "You spread 30 ads over 26 ideas; no idea has more than 2 ads, and your largest series are the fan saving line (6 ads) and the technician films (4). Qubo leans on its lock catalogue set, 10 ads live up to 605 days, inside the product you share.",
-        "now_read": "5 of your 30 started in the last 30 days, all on 4 to 6 Nov: three ceiling fan ads and two Intellon technician cuts; no lock ad since 8 Sep. Qubo started 15 of 42 in that time, 7 of them purifiers and 1 a lock card.",
+        "workhorse_read": "By the leaning score your ₹400 saving line leads (11 pedestal and wall fan ads), then the technician films (4 Intellon ads, up to 242 days). Your 30 newest ads, 1 to 5 days old, spread over 19 ideas, none above 4 ads. Qubo leans on its lock catalogue set, 10 ads up to 605 days, inside the product you share.",
+        "now_read": "All 30 ads from your relevancy view started 3 to 8 Dec, 14 on 4 Dec: 9 Zenova, 6 Velza, 5 pedestal fan, 3 Zephyr, 3 wall fan, 2 catalogue cards, 1 exhaust fan, 1 Intellon; no lock. Qubo was read on 20 Nov: 5 of its 42 started from 8 Nov, the last on 17 Nov.",
         "india_read": [
-            "Language: video, you speak Hinglish in 17 of 29, Tamil in 5, Telugu in 3, English in 2; Qubo Hinglish in 19 of 30, English in 11, no regional language. Image: your 1 and Qubo's 12 are English. Locks: your 2 Hinglish, Qubo's 13 English.",
-            "Timing: your 5 newest started 4 to 6 Nov, the days before Diwali (8 Nov 2026); Qubo's 9 ads of 27 Oct to 3 Nov, 7 of them purifiers, came in the two weeks before it.",
-            "Destination: 29 of your 30 go to atomberg.com and 1 to Amazon.in; all 42 of Qubo's go to quboworld.com. Both your lock ads land on the SL 1 page; 11 of Qubo's land on its lock collection.",
+            "Language: video, you speak Hinglish in 38 of 54, English in 6, Tamil in 5, Telugu in 3 (2 unclear); Qubo Hinglish in 19 of 30, English in 11. Image: your 6 and Qubo's 12 are English. Your 8 Tamil and Telugu ads all started before December. Locks: your 2 Hinglish, Qubo's 13 English.",
+            "Timing: your Diwali clean-up skit started 4 Dec (3 ads, 2 of them name Diwali), 26 days after Diwali (8 Nov 2026); your 5 ads of 4 to 6 Nov came 2 to 4 days before it. Qubo's 9 ads of 27 Oct to 3 Nov, 7 of them purifiers, came 5 to 12 days before it.",
+            "Destination: 59 of your 60 go to atomberg.com (2 catalogue cards to the home page, one Zenova ad to the Zenova Fresh juicer page) and 1 to Amazon.in; all 42 of Qubo's go to quboworld.com. Both your lock ads land on the SL 1 page; 11 of Qubo's land on its lock collection.",
         ],
         "scripts": A_SCRIPTS,
     },
     "B": {
-        "verdict": "Smart locks: Atomberg sells its lock in Hinglish, a family film, 2 of 30 ads; your 13 are English. Your edge: catalogue ads, 10 of 42, up to 605 days.",
+        "verdict": "Smart locks: Atomberg's one Hinglish family film is 2 of 60 ads; your 13 are English. Your edge: the lock catalogue set, 10 of 42, up to 605 days.",
         "plan": {
             "focus": {"title": "Run \"Don't buy a smart lock\" in Hinglish.",
                       "why": "Your Don't buy lists run 4 ads on a camera, a dashcam and a purifier, live up to 154 days. All 13 of your lock ads are English, and none puts a person to camera.",
@@ -441,8 +483,7 @@ persp = {
             "stop": [
                 {"title": "Fill the brand field; state one warranty per lock.",
                  "why": "10 of your 13 lock ads show unfilled brand text. Two cards say 3 Years Warranty, two say 2+ Years; the Select page says 2 years, the Nova 3.",
-                 "basis": "ads:" + ",".join(l for l in sorted(COMP["ads"]) if COMP["ads"][l]["brand"] == "B"
-                                            and COMP["ads"][l]["product_key"] == "smart_lock" and "{{product.brand}}" in COMP["ads"][l]["body"]), "effort": "Low",
+                 "basis": "ads:" + ",".join(LOCK_FILL_B), "effort": "Low",
                  "first_test": "Today: fill the brand in the catalogue, set each card's warranty to its product page, drop \"Get offer\" where none exists."},
                 {"title": "Stop calling AI Guard free.",
                  "why": "One camera ad says AI Guard is built in free; its app frame reads AI Guard Pro Current Plan, and your cameras page says the features need an active plan.",
@@ -450,29 +491,29 @@ persp = {
                  "first_test": "Recut the line to \"AI Guard plan included for [period]\", or drop it, to match the cameras page."},
             ],
         },
-        "workhorse_read": "Your largest series is the lock catalogue set, 10 of 42 ads live 373 to 605 days, all made in 2025; your newest weight is the purifier push (6 ads since 16 Oct). Atomberg's 30 ads sit on 26 ideas, none above 2 ads; its lock is one family film.",
-        "now_read": "15 of your 42 started in the last 30 days: 7 purifiers, 3 cameras, 2 doorbells, 2 dashcam road clips and 1 lock card (21 Oct). Atomberg started 5 of 30 in that time, all on 4 to 6 Nov: ceiling fans and Intellon, no lock.",
+        "workhorse_read": "Your largest series is the lock catalogue set, 10 of 42 ads live 373 to 605 days, all made in 2025; your newest weight is the purifier push (6 ads from 16 Oct). Atomberg's 60 ads sit on 45 ideas, none above 4 ads; its lock is one family film, and its 30 newest ads are mostly a kitchen launch.",
+        "now_read": "5 of your 42 started from 8 Nov: the doorbell pair (11 Nov), two dashcam road clips (16 Nov) and the AI Guard explainer (17 Nov); your sample was read on 20 Nov. Atomberg's 30 newest started 3 to 8 Dec, 20 of them mixers and blenders (Zenova, Velza, Zephyr, two catalogue cards); no lock.",
         "india_read": [
-            "Language: video, you speak Hinglish in 19 of 30 and English in 11; Atomberg Hinglish in 17 of 29, Tamil in 5, Telugu in 3, English in 2. Image: your 12 and Atomberg's 1 are English. Locks: your 13 English, Atomberg's 2 Hinglish.",
-            "Timing: your 9 ads of 27 Oct to 3 Nov, 7 of them purifiers, came in the two weeks before Diwali (8 Nov 2026); Atomberg's 5 newest started 4 to 6 Nov. 11 of your 13 lock ads started between March and November 2025.",
-            "Destination: all 42 of yours go to quboworld.com, 11 lock ads to the lock collection and 2 to the Select page; 29 of Atomberg's 30 go to atomberg.com and 1 to Amazon.in.",
+            "Language: video, you speak Hinglish in 19 of 30 and English in 11; Atomberg Hinglish in 38 of 54, English in 6, Tamil in 5, Telugu in 3 (2 unclear). Image: your 12 and Atomberg's 6 are English. Locks: your 13 English, Atomberg's 2 Hinglish.",
+            "Timing: your 9 ads of 27 Oct to 3 Nov, 7 of them purifiers, came 5 to 12 days before Diwali (8 Nov 2026); Atomberg started a Diwali clean-up skit on 4 Dec, 26 days after it (3 ads, 2 name Diwali). 11 of your 13 lock ads started between March and November 2025.",
+            "Destination: all 42 of yours go to quboworld.com, 11 lock ads to the lock collection and 2 to the Select page; 59 of Atomberg's 60 go to atomberg.com and 1 to Amazon.in.",
         ],
         "scripts": B_SCRIPTS,
     },
     "extras": {
-        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md) and from each brand's website (research/<brand>/site.md, both read 23 Nov 2026). Atomberg's sample is the first 30 of about 308 live ads; Qubo's is 42 of about 72. Compare shares, not counts.",
+        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md) and from each brand's website (research/<brand>/site.md: Atomberg re-read 8 Dec 2026, Qubo read 23 Nov 2026). Atomberg's sample is 60 of about 308 live ads, half of them its newest; Qubo's is 42 of about 72, read 20 Nov. Compare shares, not counts.",
         "contradictions": {
             "A": [
-                {"text": "The ₹1,500 fan saving is \"every season\" in one caption, \"per year\" on the box and in the ad text, \"every year\" in a headline over a video that never says it, and has no period in the speech.",
-                 "ads": ["903369339373221", "1322308182660958", "1707854647238748"]},
-                {"text": "The pedestal saving is \"every season\" in the ad text and \"every summer\" on the card, and one voice drops \"up to\" and says a flat ₹400. No page read on the site gives ₹400.",
-                 "ads": ["1090290693943316", "1324690546431376", "1087130470664197"]},
-                {"text": "The Intellon promises a 2-year unconditional warranty, 2 years with no service cost, no AMC, zero maintenance and the lowest maintenance costs, in different ads, with no terms shown; the site says a 2-year \"No Service Cost\" warranty.",
-                 "ads": ["1393478602160610", "1100991832415673", "962040276504976", "1753637709267652"]},
-                {"text": "The Intellon's saving is 2X more water saving in one ad, about 25,000 rupees over 8 years in another (the site's figure), a litres-a-day usage chart in a third and up to ₹13,000 on the image ad, a figure on no page read.",
-                 "ads": ["1393478602160610", "1100991832415673", "962040276504976", "981664110853974"]},
-                {"text": "The smart lock ad text says 6 ways of unlocking; the box shows five icons and the voice names four. The SL 1 page lists six.",
-                 "ads": LOCK_A},
+                {"text": "Zenova power: the order-screen and Diwali films say a 550 W motor, and the first warns against buying a mixer by 750 or 1000 watt; the chutney films show a page capture saying it grinds every ingredient that \"a 1000W* mixer can\".",
+                 "ads": CHUTNEY_A[:1] + ORDER_A[:1] + DIWALI_A[:1]},
+                {"text": "Zenova warranty: 3 years in the chutney and order-screen voices and in the shared ad text; the chutney films' own page capture reads \"2+1* Year Warranty\", and the site gives the third year only on registration.",
+                 "ads": CHUTNEY_A + ORDER_A[:1]},
+                {"text": "Auto cut-off: 20 seconds on the Velza (image, a presenter and a reviewer who says it cuts off after 20 seconds) and 1 minute on the Zephyr; the site says the Velza resets if no mode is chosen in 20 s and the Zephyr stops after 1 minute running.",
+                 "ads": VELZA_CUT + ZEPHYR_CUT},
+                {"text": "Intellon: one ad text says it adapts \"based on your water's TDS\", as the site's TDS-Based Filtration does; a Telugu presenter says TDS alone does not decide water quality.",
+                 "ads": ["1687402423176618", "1393478602160610"]},
+                {"text": "Fan savings: ₹1,500 is every season, per year or has no period across 3 ceiling fan ads; ₹400 is a season or a summer, up to or flat, across 11 pedestal and wall fan ads. The site gives ₹400 to 1100 a summer for wall fans and no ₹400 for the pedestal fan.",
+                 "ads": ["903369339373221", "1322308182660958", "1324690546431376", "1090290693943316", "2620132648428677"]},
             ],
             "B": [
                 {"text": "The lock cards say 3 Years Warranty with no asterisk in one pair of ads and 2+ Years Warranty with starred free installation and unstated terms in another; the Select page says 2 years.",
@@ -489,10 +530,10 @@ persp = {
         },
         "comparable": {
             "title": "Water purifier against air purifier, and other like for like",
-            "lede": "Atomberg's Intellon cleans drinking water; Qubo's Q200 and Q1000 clean room air. They are different products, so neither is in the lock map above. These are the things the two purifier pushes, and the two samples, can fairly be set side by side on.",
+            "lede": "Atomberg's Intellon cleans drinking water; Qubo's Q200 and Q1000 clean room air. They are different products, so neither is in the lock map above. Atomberg's December kitchen launch has no Qubo product to set against it. These are the things the two samples can fairly be set side by side on.",
             "rows": [
                 {"label": "The purifier each one sells",
-                 "A": {"text": "The Intellon water purifier: 10 of 30 ads across 9 ideas; 4 are a person to camera, 3 of them on service visits and bills.",
+                 "A": {"text": "The Intellon water purifier: 11 of 60 ads across 10 ideas; 4 are a person to camera, 3 of them on service visits and bills.",
                        "ads": TECH_A + ids("A", "AT-c13")},
                  "B": {"text": "Air purifiers: 9 of 42 ads across 5 ideas; the smoke demo carries 5, and 3 are presenters on room size, auto mode or the Don't buy list.",
                        "ads": ids("B", "QB-c27")[:1] + ids("B", "QB-c29") + ids("B", "QB-c30") + ids("B", "QB-c31")}},
@@ -501,16 +542,23 @@ persp = {
                        "ads": TECH_A + ["1100991832415673"]},
                  "B": {"text": "Filters as a sarcastic aside: \"filter saste mein aur aasaani se mil jaata hai\" is reason three of the Don't buy list; the smoke demo shows a dirty filter.",
                        "ads": ids("B", "QB-c29") + ids("B", "QB-c27")[:1]}},
+                {"label": "The newest push",
+                 "A": {"text": "A kitchen launch: 20 of the 30 ads started 3 to 8 Dec sell the Zenova, the new Velza and Zephyr blenders, or unnamed kitchen cards.",
+                       "ads": CHUTNEY_A[:1] + ids("A", "AT-c40") + ids("A", "AT-c37") + ids("A", "AT-c27")},
+                 "B": {"text": "A purifier push: 6 ads with one collection page started 16 Oct to 3 Nov, 5 of them the smoke demo.",
+                       "ads": ids("B", "QB-c27")[:2] + ids("B", "QB-c28")}},
                 {"label": "A price in the ad",
-                 "A": {"text": "None of 30 ads shows a price; the only money figures are savings.", "ads": []},
+                 "A": {"text": "No ad states a price in text or voice; 2 show a phone order screen at ₹7,399, the site's Zenova price on 23 Nov (₹7,199 on 8 Dec).",
+                       "ads": ORDER_A},
                  "B": {"text": "5 of 42 show or state one: ₹3,490 and ₹7,990 on images, INR 5990 and ₹6,490 in text, 19,900 said aloud.",
                        "ads": ["1088717086222561", "1011962618598558", "1828691691913803", "1068646366168711", "1158325139855724"]}},
                 {"label": "Free installation",
-                 "A": {"text": "No ad offers free installation; the site offers it in select pincodes.", "ads": []},
+                 "A": {"text": "None of 60 ads offers free installation; the SL 1 page does.", "ads": []},
                  "B": {"text": "8 of 42 ads say free installation: six lock ads and two doorbell ads.",
                        "ads": ids("B", "QB-c08") + ids("B", "QB-c09") + ids("B", "QB-c10") + ids("B", "QB-c11") + BELL_B}},
                 {"label": "Made against sent",
-                 "A": {"text": "28 distinct videos and images behind 30 ads and 35 versions: nearly every ad is its own creative.", "ads": []},
+                 "A": {"text": "57 distinct videos and images behind 60 ads and 74 versions; the new batch cuts five shoots into 14 videos with different openings.",
+                       "ads": NANI_A[:2] + CHUTNEY_A[:2]},
                  "B": {"text": "31 distinct videos and images behind 42 ads and 54 versions; four lock cards each run as two ads, and the smoke demo as five.",
                        "ads": CARDS_B[:2] + ids("B", "QB-c27")[:2]}},
             ],
