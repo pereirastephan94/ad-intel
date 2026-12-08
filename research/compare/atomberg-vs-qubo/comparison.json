@@ -1,27 +1,26 @@
 {
  "meta": {
-  "snapshot_date": "2026-11-20",
+  "snapshot_date": "2026-12-08",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, live on 20 Nov 2026 (UTC), taken in the Ad Library's own default order, not sorted by impressions. Atomberg: the first 30 of about 308 live ads, all from the all-ads view (29 video, 1 image); the video-only view (three tries, one reporting 218 video ads) and the image-only view (two tries) returned no ads, so about 278 Atomberg ads are unseen. Qubo: 42 of about 72 live ads, 30 from the all-ads view (after three empty tries) and 12 more from the video-only view (which showed 30 of about 50 video ads); the image-only view returned no ads in four tries, so Qubo's 12 image ads are only those among its first 30. Both samples are partial and unranked: shares say how each brand's first ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, from Ad Library views that were not sorted by impressions. Atomberg: 60 of about 308 live ads, from two views of all ads: the first 30 in the Library's default order (read 20 Nov 2026; 29 video, 1 image) and 30 more from the view sorted by relevancy (read 8 Dec 2026; it showed about 282 ads, and all 30 were new to the sample and started 3 to 8 Dec, so this half is Atomberg's newest ads, not its most shown). The video-only view (three tries, one reporting 218 video ads) and the image-only view (nine tries) returned no ads, so about 248 Atomberg ads are unseen. Qubo: 42 of about 72 live ads, all read 20 Nov 2026: 30 from the all-ads view in default order (its first try returned none) and 12 more from the video-only view (which showed 30 of about 50 video ads). Qubo's image-only view returned no ads in ten tries and its relevancy view returned none on 8 Dec, so its 12 image ads are only those among its first 30 and no Qubo ad started after 17 Nov is in the sample. The views sorted by impressions are queued for both brands and have not been read. Days live are counted to the day each ad was read. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "Atomberg's are the first 30 of about 308 live ads, Qubo's 42 of about 72, in the Library's default order, not by impressions",
+  "sample_short": "Atomberg's are 60 of about 308 live ads, Qubo's 42 of about 72, in the Library's default and relevancy orders, not by impressions",
   "brands": {
    "A": {
     "name": "Atomberg",
     "dir": "research/atomberg",
-    "n": 30,
-    "n_video": 29,
-    "n_image": 1,
-    "unique_videos": 27,
+    "n": 60,
+    "n_video": 54,
+    "n_image": 6,
+    "unique_videos": 51,
     "unclear": {
      "video": 0,
      "image": 0
     },
     "top30_all": {
      "video": 29,
-     "image": 1,
-     "n": 30
+     "image": 1
     }
    },
    "B": {
@@ -314,11 +313,11 @@
    "label": "Person to camera",
    "medium": "video",
    "A": {
-    "n": 7,
-    "share": 0.2414,
-    "ideas": 6,
-    "median_days": 64,
-    "versions": 9,
+    "n": 16,
+    "share": 0.2963,
+    "ideas": 11,
+    "median_days": 4.0,
+    "versions": 21,
     "founder": 0,
     "ad_ids": [
      "1984592862185202",
@@ -327,7 +326,16 @@
      "1820644579124274",
      "1100991832415673",
      "28649458564750381",
-     "1769808607610025"
+     "1769808607610025",
+     "1838029863936128",
+     "1204283752273376",
+     "29528257043534372",
+     "1513899883925813",
+     "2227837814497192",
+     "1486010713665550",
+     "1691521475936945",
+     "1473547564253001",
+     "1515037817397216"
     ]
    },
    "B": {
@@ -353,7 +361,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.52,
+   "ratio": 1.24,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -372,11 +380,11 @@
    "label": "Scene or story",
    "medium": "video",
    "A": {
-    "n": 13,
-    "share": 0.4483,
-    "ideas": 12,
-    "median_days": 88,
-    "versions": 15,
+    "n": 22,
+    "share": 0.4074,
+    "ideas": 17,
+    "median_days": 42.5,
+    "versions": 25,
     "founder": 0,
     "ad_ids": [
      "1707854647238748",
@@ -391,7 +399,16 @@
      "985790447890966",
      "903369339373221",
      "1753637709267652",
-     "1821826982190361"
+     "1821826982190361",
+     "1153564520868595",
+     "1056682517458166",
+     "1795840945050719",
+     "1698370861801140",
+     "2440848363118987",
+     "4159987167465028",
+     "1480962217329995",
+     "2620132648428677",
+     "1110042225397916"
     ]
    },
    "B": {
@@ -417,7 +434,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.22,
+   "ratio": 1.11,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -436,11 +453,11 @@
    "label": "Product or app demo",
    "medium": "video",
    "A": {
-    "n": 9,
-    "share": 0.3103,
-    "ideas": 7,
-    "median_days": 104,
-    "versions": 10,
+    "n": 15,
+    "share": 0.2778,
+    "ideas": 11,
+    "median_days": 16,
+    "versions": 18,
     "founder": 0,
     "ad_ids": [
      "962040276504976",
@@ -451,7 +468,13 @@
      "28024802573817859",
      "1393478602160610",
      "1448549386633875",
-     "1771966834102683"
+     "1771966834102683",
+     "1716525729972457",
+     "1092527247145312",
+     "1559234352715591",
+     "2489411161591082",
+     "4724666681137937",
+     "1164191323007732"
     ]
    },
    "B": {
@@ -471,7 +494,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.86,
+   "ratio": 1.67,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -489,13 +512,15 @@
    "label": "Text and motion",
    "medium": "video",
    "A": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 1,
+    "share": 0.0185,
+    "ideas": 1,
+    "median_days": 4,
+    "versions": 1,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "1687402423176618"
+    ]
    },
    "B": {
     "n": 3,
@@ -516,7 +541,9 @@
    "evidence": "thin",
    "small_base": false,
    "cards": {
-    "A": [],
+    "A": [
+     "1687402423176618"
+    ],
     "B": [
      "1088717086222561",
      "1697443892164420"
@@ -560,14 +587,17 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 1,
-    "share": 1.0,
-    "ideas": 1,
-    "median_days": 224,
-    "versions": 1,
+    "n": 4,
+    "share": 0.6667,
+    "ideas": 4,
+    "median_days": 4.0,
+    "versions": 5,
     "founder": 0,
     "ad_ids": [
-     "981664110853974"
+     "981664110853974",
+     "1135439515769497",
+     "1796193568156643",
+     "1162320943053798"
     ]
    },
    "B": {
@@ -592,14 +622,15 @@
      "3319211058286132"
     ]
    },
-   "status": "only_B",
-   "lead": "B",
-   "ratio": null,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.5,
    "evidence": "moderate",
    "small_base": true,
    "cards": {
     "A": [
-     "981664110853974"
+     "981664110853974",
+     "1135439515769497"
     ],
     "B": [
      "2040285316467019",
@@ -612,13 +643,16 @@
    "label": "Proof",
    "medium": "image",
    "A": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 2,
+    "share": 0.3333,
+    "ideas": 1,
+    "median_days": 1.0,
+    "versions": 4,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "1460767229368871",
+     "1838588890592279"
+    ]
    },
    "B": {
     "n": 0,
@@ -635,7 +669,9 @@
    "evidence": "thin",
    "small_base": true,
    "cards": {
-    "A": [],
+    "A": [
+     "1460767229368871"
+    ],
     "B": []
    }
   }
@@ -664,12 +700,16 @@
  "products": {
   "counts": {
    "A": {
-    "water_purifier": 10,
-    "mixer_grinder": 8,
+    "mixer_grinder": 17,
+    "water_purifier": 11,
+    "pedestal_fan": 8,
     "ceiling_fan": 6,
-    "pedestal_fan": 3,
+    "hand_blender": 6,
+    "wall_fan": 3,
+    "nutri_blender": 3,
     "smart_lock": 2,
-    "exhaust_fan": 1
+    "exhaust_fan": 2,
+    "catalogue_card": 2
    },
    "B": {
     "smart_lock": 13,
@@ -692,45 +732,64 @@
    "dashcam": "Dashcams",
    "video_doorbell": "Video doorbell",
    "security_bundle": "Security bundle",
-   "kitchen_other": "Juicers, blenders, other fans",
-   "auto_other": "Car, tracker and lighting lines"
+   "auto_other": "Car, tracker and lighting lines",
+   "hand_blender": "Hand blender (Velza)",
+   "nutri_blender": "Nutri blender (Zephyr)",
+   "wall_fan": "Wall fans",
+   "catalogue_card": "Catalogue cards, product not named",
+   "kitchen_other": "Juicers, other mixers, other fans"
   },
   "site": {
-   "fetched": "2026-11-23",
+   "fetched": "2026-12-08",
    "A": [
     {
      "key": "smart_lock",
-     "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, 5 steel bolts, 2 year warranty; ₹14,999 (list ₹25,000), EMI from ₹1,250 a month; free installation in select pincodes. Azhero ₹10,499 and Cypheo Elite ₹29,999 also listed",
-     "url": "https://atomberg.com/products/atomberg-smart-lock-key-free-locks-care-free-lifestyle"
+     "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, 5 steel bolts, 2 year warranty; ₹14,999 (list ₹25,000), EMI from ₹1,667 a month; free installation. Azhero and Cypheo Elite also listed",
+     "url": "https://atomberg.com/smart-lock-sl-1"
     },
     {
      "key": "water_purifier",
-     "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\" (for home and domestic use), 2-year \"No Service Cost\" warranty, \"Up to ₹25,000 in 8 years\" saving; ₹18,999 (list ₹27,999)",
+     "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"TDS-Based Filtration\": it \"Auto-detects input TDS and picks the ideal purification mode\"; \"Up to ₹25,000 in 8 years\"; ₹17,999 (list ₹27,999)",
      "url": "https://atomberg.com/products/intellon-waterpurifier"
     },
     {
      "key": "mixer_grinder",
-     "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", BLDC motor, 4 jars with chopper, 2+1 year warranty; ₹7,399 (list ₹11,999)",
-     "url": "https://atomberg.com/products/atomberg-zenova-mixer-grinder-with-coarse-mode"
+     "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration); ₹7,199 (list ₹11,999)",
+     "url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode"
+    },
+    {
+     "key": "hand_blender",
+     "claim": "The Velza: \"900W Peak Power\", \"One Of The Safest Hand Blenders*\", \"3 Yr Warranty\" (2 + 1 on registration); returns to Safety Mode if no mode is chosen within 20 seconds; ₹2,699 with chopper",
+     "url": "https://atomberg.com/products/atomberg-velza"
+    },
+    {
+     "key": "nutri_blender",
+     "claim": "The Zephyr: \"3 Blending Modes\", \"One Of The Safest Nutri Blenders*\", \"2 Yrs Warranty\" (1 + 1 on registration); stops after 1 minute of continuous running; ₹3,699 for 3 jars",
+     "url": "https://atomberg.com/products/atomberg-zephyr-nutri-blender"
     },
     {
      "key": "ceiling_fan",
-     "claim": "\"Save Up to 65% on Electricity\"; the Renesa Halo \"Saves Up To ₹ 1500/Year\"; Aris Contour smart fan ₹7,099, Renesa Halo from ₹4,099",
+     "claim": "\"Save Up to 65% on Electricity\"; three fan tiles say up to ₹1,500 a year; fans from ₹3,599",
      "url": "https://atomberg.com/collections/atomberg-ceiling-fans"
     },
     {
      "key": "pedestal_fan",
-     "claim": "The Renesa pedestal fan: \"up to 65% less energy compared to regular fans\", 35 W, 1500 RPM, remote; ₹3,699. No ₹400 saving on the page",
+     "claim": "The Renesa pedestal fan: \"up to 65% less energy compared to regular fans\", 35W, 1500 RPM, remote; ₹3,799. No ₹400 saving on the page",
      "url": "https://atomberg.com/collections/pedestal-fans"
     },
     {
+     "key": "wall_fan",
+     "claim": "The Renesa wall fan, ₹3,799; BLDC wall fans \"can save anywhere from ₹400 [to] 1100 every summer\"",
+     "url": "https://atomberg.com/collections/wall-fans"
+    },
+    {
      "key": "exhaust_fan",
-     "claim": "The Studio exhaust fan, \"Say goodbye to fumes and odours\"; ₹1,799",
-     "url": "https://atomberg.com/collections/exhaust-fans"
+     "claim": "Studio and Efficio exhaust fans, \"Say goodbye to fumes and odours\"; ₹1,249 to ₹2,099",
+     "url": "https://atomberg.com/exhaust-fans"
     },
     {
      "key": "kitchen_other",
-     "claim": "Juicers, blenders, the Yulia and Tavi mixer grinders, wall, table and personal fans",
+     "claim": "Juicers, the Zenova Fresh juicer mixer, the Yulia and Tavi mixer grinders, table and personal fans",
      "url": "https://atomberg.com/"
     }
    ],
@@ -776,8 +835,8 @@
  "lean": {
   "A": {
    "all": {
-    "n": 30,
-    "ideas_total": 26,
+    "n": 60,
+    "ideas_total": 45,
     "top": [
      {
       "n": 1,
@@ -891,43 +950,47 @@
      }
     ],
     "concentration": {
-     "top1": 0.0333,
-     "top3": 0.1,
+     "top1": 0.0167,
+     "top3": 0.05,
      "top1_n": 1,
      "top3_n": 3
     },
     "series": [
      {
-      "n": 6,
-      "versions": 6,
-      "longest_days": 214,
+      "n": 11,
+      "versions": 12,
+      "longest_days": 168,
       "products": [
-       "ceiling_fan",
-       "pedestal_fan"
+       "pedestal_fan",
+       "wall_fan"
       ],
       "cities": 0,
       "ideas": 6,
-      "score": 15.13,
-      "lead_ad": "1707854647238748",
+      "score": 19.1,
+      "lead_ad": "1324690546431376",
       "rows": {
-       "V1": 1,
-       "V2": 4,
-       "V3": 1
+       "V1": 5,
+       "V2": 6
       },
       "media": {
-       "video": 6
+       "video": 11
       },
-      "name": "Rupee saving line on fans",
-      "note": "Six of the ten fan ads give a saving: ₹1,500 a year on ceiling fans or ₹400 a summer on the pedestal fan, worded differently in speech, card and ad text.",
+      "name": "Saving line on pedestal and wall fans",
+      "note": "Eleven fan ads (eight pedestal, three wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400.",
       "ad_ids": [
        "1087130470664197",
        "1090290693943316",
-       "1322308182660958",
+       "1110042225397916",
        "1324690546431376",
-       "1707854647238748",
-       "903369339373221"
+       "1480962217329995",
+       "1486010713665550",
+       "1513899883925813",
+       "1838029863936128",
+       "2227837814497192",
+       "2440848363118987",
+       "2620132648428677"
       ],
-      "share": 0.2
+      "share": 0.1833
      },
      {
       "n": 4,
@@ -948,14 +1011,14 @@
        "video": 4
       },
       "name": "Technician and AMC trust (Intellon)",
-      "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days.",
+      "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days on 20 November.",
       "ad_ids": [
        "1769808607610025",
        "1820644579124274",
        "28649458564750381",
        "962040276504976"
       ],
-      "share": 0.1333
+      "share": 0.0667
      },
      {
       "n": 2,
@@ -981,7 +1044,67 @@
        "1024253483886747",
        "985790447890966"
       ],
-      "share": 0.0667
+      "share": 0.0333
+     },
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 214,
+      "products": [
+       "ceiling_fan"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 10.13,
+      "lead_ad": "1707854647238748",
+      "rows": {
+       "V3": 1,
+       "V2": 2
+      },
+      "media": {
+       "video": 3
+      },
+      "name": "₹1,500 a year on ceiling fans",
+      "note": "Three ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box and headline.",
+      "ad_ids": [
+       "1322308182660958",
+       "1707854647238748",
+       "903369339373221"
+      ],
+      "share": 0.05
+     },
+     {
+      "n": 6,
+      "versions": 12,
+      "longest_days": 1,
+      "products": [
+       "hand_blender"
+      ],
+      "cities": 0,
+      "ideas": 5,
+      "score": 9.03,
+      "lead_ad": "1162320943053798",
+      "rows": {
+       "I2": 1,
+       "I3": 2,
+       "V1": 2,
+       "V3": 1
+      },
+      "media": {
+       "image": 3,
+       "video": 3
+      },
+      "name": "Velza hand blender launch",
+      "note": "Six ads in five ideas, started 7 and 8 December 2026 on one ad text and the Velza page: three videos and three image ads on safety, the chopper and gifting.",
+      "ad_ids": [
+       "1162320943053798",
+       "1460767229368871",
+       "1473547564253001",
+       "1559234352715591",
+       "1691521475936945",
+       "1838588890592279"
+      ],
+      "share": 0.1
      },
      {
       "n": 5,
@@ -1010,7 +1133,68 @@
        "2233034374286141",
        "28024802573817859"
       ],
-      "share": 0.1667
+      "share": 0.0833
+     },
+     {
+      "n": 8,
+      "versions": 8,
+      "longest_days": 4,
+      "products": [
+       "mixer_grinder"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 8.13,
+      "lead_ad": "1056682517458166",
+      "rows": {
+       "V2": 3,
+       "V3": 3,
+       "V1": 2
+      },
+      "media": {
+       "video": 8
+      },
+      "name": "Zenova December set",
+      "note": "Eight mixer ads on one ad text and one headline, started 4 and 8 December 2026: a chutney film in three cuts, a man and his old 1000 W mixer in two, a Diwali clean-up skit in three.",
+      "ad_ids": [
+       "1056682517458166",
+       "1153564520868595",
+       "1164191323007732",
+       "1204283752273376",
+       "1795840945050719",
+       "2489411161591082",
+       "29528257043534372",
+       "4724666681137937"
+      ],
+      "share": 0.1333
+     },
+     {
+      "n": 3,
+      "versions": 5,
+      "longest_days": 1,
+      "products": [
+       "nutri_blender"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 4.03,
+      "lead_ad": "1092527247145312",
+      "rows": {
+       "V3": 1,
+       "V1": 1,
+       "V2": 1
+      },
+      "media": {
+       "video": 3
+      },
+      "name": "Zephyr nutri blender set",
+      "note": "Three presenter and couple videos in English or Hinglish, all started 8 December 2026 on the Zephyr page.",
+      "ad_ids": [
+       "1092527247145312",
+       "1515037817397216",
+       "4159987167465028"
+      ],
+      "share": 0.05
      }
     ]
    },
@@ -1051,162 +1235,9 @@
     "series": []
    },
    "by_product": {
-    "water_purifier": {
-     "n": 10,
-     "ideas_total": 9,
-     "top": [
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 242,
-       "products": [
-        "water_purifier"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 9.07,
-       "lead_ad": "962040276504976",
-       "rows": {
-        "V3": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c18",
-       "ad_ids": [
-        "962040276504976"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 224,
-       "products": [
-        "water_purifier"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 8.47,
-       "lead_ad": "981664110853974",
-       "rows": {
-        "I2": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "AT-c19",
-       "ad_ids": [
-        "981664110853974"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 171,
-       "products": [
-        "water_purifier"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 6.7,
-       "lead_ad": "794075307105430",
-       "rows": {
-        "V2": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c16",
-       "ad_ids": [
-        "794075307105430"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 2,
-       "longest_days": 64,
-       "products": [
-        "water_purifier"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 3.63,
-       "lead_ad": "985790447890966",
-       "rows": {
-        "V2": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c17",
-       "ad_ids": [
-        "985790447890966"
-       ]
-      },
-      {
-       "n": 2,
-       "versions": 4,
-       "longest_days": 14,
-       "products": [
-        "water_purifier"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 3.47,
-       "lead_ad": "28649458564750381",
-       "rows": {
-        "V1": 2
-       },
-       "media": {
-        "video": 2
-       },
-       "idea": "AT-c11",
-       "ad_ids": [
-        "28649458564750381",
-        "1769808607610025"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 0.1,
-      "top3": 0.3,
-      "top1_n": 1,
-      "top3_n": 3
-     },
-     "series": [
-      {
-       "n": 4,
-       "versions": 6,
-       "longest_days": 242,
-       "products": [
-        "water_purifier"
-       ],
-       "cities": 0,
-       "ideas": 3,
-       "score": 13.07,
-       "lead_ad": "962040276504976",
-       "rows": {
-        "V1": 3,
-        "V3": 1
-       },
-       "media": {
-        "video": 4
-       },
-       "name": "Technician and AMC trust (Intellon)",
-       "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days.",
-       "ad_ids": [
-        "1769808607610025",
-        "1820644579124274",
-        "28649458564750381",
-        "962040276504976"
-       ],
-       "share": 0.4
-      }
-     ]
-    },
     "mixer_grinder": {
-     "n": 8,
-     "ideas_total": 7,
+     "n": 17,
+     "ideas_total": 11,
      "top": [
       {
        "n": 1,
@@ -1321,8 +1352,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.125,
-      "top3": 0.375,
+      "top1": 0.0588,
+      "top3": 0.1765,
       "top1_n": 1,
       "top3_n": 3
      },
@@ -1354,7 +1385,352 @@
         "2233034374286141",
         "28024802573817859"
        ],
-       "share": 0.625
+       "share": 0.2941
+      },
+      {
+       "n": 8,
+       "versions": 8,
+       "longest_days": 4,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 3,
+       "score": 8.13,
+       "lead_ad": "1056682517458166",
+       "rows": {
+        "V2": 3,
+        "V3": 3,
+        "V1": 2
+       },
+       "media": {
+        "video": 8
+       },
+       "name": "Zenova December set",
+       "note": "Eight mixer ads on one ad text and one headline, started 4 and 8 December 2026: a chutney film in three cuts, a man and his old 1000 W mixer in two, a Diwali clean-up skit in three.",
+       "ad_ids": [
+        "1056682517458166",
+        "1153564520868595",
+        "1164191323007732",
+        "1204283752273376",
+        "1795840945050719",
+        "2489411161591082",
+        "29528257043534372",
+        "4724666681137937"
+       ],
+       "share": 0.4706
+      }
+     ]
+    },
+    "water_purifier": {
+     "n": 11,
+     "ideas_total": 10,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 242,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 9.07,
+       "lead_ad": "962040276504976",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c18",
+       "ad_ids": [
+        "962040276504976"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 224,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 8.47,
+       "lead_ad": "981664110853974",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c19",
+       "ad_ids": [
+        "981664110853974"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 171,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.7,
+       "lead_ad": "794075307105430",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c16",
+       "ad_ids": [
+        "794075307105430"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 64,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.63,
+       "lead_ad": "985790447890966",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c17",
+       "ad_ids": [
+        "985790447890966"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 4,
+       "longest_days": 14,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.47,
+       "lead_ad": "28649458564750381",
+       "rows": {
+        "V1": 2
+       },
+       "media": {
+        "video": 2
+       },
+       "idea": "AT-c11",
+       "ad_ids": [
+        "28649458564750381",
+        "1769808607610025"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.0909,
+      "top3": 0.2727,
+      "top1_n": 1,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 4,
+       "versions": 6,
+       "longest_days": 242,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 3,
+       "score": 13.07,
+       "lead_ad": "962040276504976",
+       "rows": {
+        "V1": 3,
+        "V3": 1
+       },
+       "media": {
+        "video": 4
+       },
+       "name": "Technician and AMC trust (Intellon)",
+       "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days on 20 November.",
+       "ad_ids": [
+        "1769808607610025",
+        "1820644579124274",
+        "28649458564750381",
+        "962040276504976"
+       ],
+       "share": 0.3636
+      }
+     ]
+    },
+    "pedestal_fan": {
+     "n": 8,
+     "ideas_total": 5,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 168,
+       "products": [
+        "pedestal_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.6,
+       "lead_ad": "1324690546431376",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c08",
+       "ad_ids": [
+        "1324690546431376"
+       ]
+      },
+      {
+       "n": 4,
+       "versions": 5,
+       "longest_days": 4,
+       "products": [
+        "pedestal_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.63,
+       "lead_ad": "1838029863936128",
+       "rows": {
+        "V1": 4
+       },
+       "media": {
+        "video": 4
+       },
+       "idea": "AT-c34",
+       "ad_ids": [
+        "1838029863936128",
+        "1513899883925813",
+        "2227837814497192",
+        "1486010713665550"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 105,
+       "products": [
+        "pedestal_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.5,
+       "lead_ad": "1087130470664197",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c09",
+       "ad_ids": [
+        "1087130470664197"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 88,
+       "products": [
+        "pedestal_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.93,
+       "lead_ad": "1090290693943316",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c07",
+       "ad_ids": [
+        "1090290693943316"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 4,
+       "products": [
+        "pedestal_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.13,
+       "lead_ad": "2440848363118987",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c45",
+       "ad_ids": [
+        "2440848363118987"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.125,
+      "top3": 0.75,
+      "top1_n": 1,
+      "top3_n": 6
+     },
+     "series": [
+      {
+       "n": 8,
+       "versions": 9,
+       "longest_days": 168,
+       "products": [
+        "pedestal_fan"
+       ],
+       "cities": 0,
+       "ideas": 5,
+       "score": 14.1,
+       "lead_ad": "1324690546431376",
+       "rows": {
+        "V1": 5,
+        "V2": 3
+       },
+       "media": {
+        "video": 8
+       },
+       "name": "Saving line on pedestal and wall fans",
+       "note": "Eleven fan ads (eight pedestal, three wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400.",
+       "ad_ids": [
+        "1087130470664197",
+        "1090290693943316",
+        "1324690546431376",
+        "1486010713665550",
+        "1513899883925813",
+        "1838029863936128",
+        "2227837814497192",
+        "2440848363118987"
+       ],
+       "share": 1.0
       }
      ]
     },
@@ -1499,8 +1875,8 @@
        "media": {
         "video": 3
        },
-       "name": "Rupee saving line on fans",
-       "note": "Six of the ten fan ads give a saving: ₹1,500 a year on ceiling fans or ₹400 a summer on the pedestal fan, worded differently in speech, card and ad text.",
+       "name": "₹1,500 a year on ceiling fans",
+       "note": "Three ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box and headline.",
        "ad_ids": [
         "1322308182660958",
         "1707854647238748",
@@ -1510,74 +1886,296 @@
       }
      ]
     },
-    "pedestal_fan": {
-     "n": 3,
-     "ideas_total": 3,
+    "hand_blender": {
+     "n": 6,
+     "ideas_total": 5,
      "top": [
       {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 168,
+       "n": 2,
+       "versions": 4,
+       "longest_days": 1,
        "products": [
-        "pedestal_fan"
+        "hand_blender"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 6.6,
-       "lead_ad": "1324690546431376",
+       "score": 3.03,
+       "lead_ad": "1460767229368871",
        "rows": {
-        "V2": 1
+        "I3": 2
        },
        "media": {
-        "video": 1
+        "image": 2
        },
-       "idea": "AT-c08",
+       "idea": "AT-c30",
        "ad_ids": [
-        "1324690546431376"
+        "1460767229368871",
+        "1838588890592279"
        ]
       },
       {
        "n": 1,
-       "versions": 1,
-       "longest_days": 105,
+       "versions": 2,
+       "longest_days": 1,
        "products": [
-        "pedestal_fan"
+        "hand_blender"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 4.5,
-       "lead_ad": "1087130470664197",
+       "score": 1.53,
+       "lead_ad": "1559234352715591",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c42",
+       "ad_ids": [
+        "1559234352715591"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 1,
+       "products": [
+        "hand_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.53,
+       "lead_ad": "1691521475936945",
        "rows": {
         "V1": 1
        },
        "media": {
         "video": 1
        },
-       "idea": "AT-c09",
+       "idea": "AT-c41",
        "ad_ids": [
-        "1087130470664197"
+        "1691521475936945"
        ]
       },
       {
        "n": 1,
-       "versions": 1,
-       "longest_days": 88,
+       "versions": 2,
+       "longest_days": 1,
        "products": [
-        "pedestal_fan"
+        "hand_blender"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 3.93,
-       "lead_ad": "1090290693943316",
+       "score": 1.53,
+       "lead_ad": "1162320943053798",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c29",
+       "ad_ids": [
+        "1162320943053798"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 1,
+       "products": [
+        "hand_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.53,
+       "lead_ad": "1473547564253001",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c40",
+       "ad_ids": [
+        "1473547564253001"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.3333,
+      "top3": 0.6667,
+      "top1_n": 2,
+      "top3_n": 4
+     },
+     "series": [
+      {
+       "n": 6,
+       "versions": 12,
+       "longest_days": 1,
+       "products": [
+        "hand_blender"
+       ],
+       "cities": 0,
+       "ideas": 5,
+       "score": 9.03,
+       "lead_ad": "1162320943053798",
+       "rows": {
+        "I2": 1,
+        "I3": 2,
+        "V1": 2,
+        "V3": 1
+       },
+       "media": {
+        "image": 3,
+        "video": 3
+       },
+       "name": "Velza hand blender launch",
+       "note": "Six ads in five ideas, started 7 and 8 December 2026 on one ad text and the Velza page: three videos and three image ads on safety, the chopper and gifting.",
+       "ad_ids": [
+        "1162320943053798",
+        "1460767229368871",
+        "1473547564253001",
+        "1559234352715591",
+        "1691521475936945",
+        "1838588890592279"
+       ],
+       "share": 1.0
+      }
+     ]
+    },
+    "wall_fan": {
+     "n": 3,
+     "ideas_total": 1,
+     "top": [
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 1,
+       "products": [
+        "wall_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.03,
+       "lead_ad": "1480962217329995",
+       "rows": {
+        "V2": 3
+       },
+       "media": {
+        "video": 3
+       },
+       "idea": "AT-c43",
+       "ad_ids": [
+        "1480962217329995",
+        "2620132648428677",
+        "1110042225397916"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 1.0,
+      "top3": 1.0,
+      "top1_n": 3,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 1,
+       "products": [
+        "wall_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.03,
+       "lead_ad": "1110042225397916",
+       "rows": {
+        "V2": 3
+       },
+       "media": {
+        "video": 3
+       },
+       "name": "Saving line on pedestal and wall fans",
+       "note": "Eleven fan ads (eight pedestal, three wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400.",
+       "ad_ids": [
+        "1110042225397916",
+        "1480962217329995",
+        "2620132648428677"
+       ],
+       "share": 1.0
+      }
+     ]
+    },
+    "nutri_blender": {
+     "n": 3,
+     "ideas_total": 3,
+     "top": [
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 1,
+       "products": [
+        "nutri_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.53,
+       "lead_ad": "4159987167465028",
        "rows": {
         "V2": 1
        },
        "media": {
         "video": 1
        },
-       "idea": "AT-c07",
+       "idea": "AT-c39",
        "ad_ids": [
-        "1090290693943316"
+        "4159987167465028"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 1,
+       "products": [
+        "nutri_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.53,
+       "lead_ad": "1092527247145312",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c38",
+       "ad_ids": [
+        "1092527247145312"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 1,
+       "products": [
+        "nutri_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.03,
+       "lead_ad": "1515037817397216",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c37",
+       "ad_ids": [
+        "1515037817397216"
        ]
       }
      ],
@@ -1590,36 +2188,37 @@
      "series": [
       {
        "n": 3,
-       "versions": 3,
-       "longest_days": 168,
+       "versions": 5,
+       "longest_days": 1,
        "products": [
-        "pedestal_fan"
+        "nutri_blender"
        ],
        "cities": 0,
        "ideas": 3,
-       "score": 8.6,
-       "lead_ad": "1324690546431376",
+       "score": 4.03,
+       "lead_ad": "1092527247145312",
        "rows": {
+        "V3": 1,
         "V1": 1,
-        "V2": 2
+        "V2": 1
        },
        "media": {
         "video": 3
        },
-       "name": "Rupee saving line on fans",
-       "note": "Six of the ten fan ads give a saving: ₹1,500 a year on ceiling fans or ₹400 a summer on the pedestal fan, worded differently in speech, card and ad text.",
+       "name": "Zephyr nutri blender set",
+       "note": "Three presenter and couple videos in English or Hinglish, all started 8 December 2026 on the Zephyr page.",
        "ad_ids": [
-        "1087130470664197",
-        "1090290693943316",
-        "1324690546431376"
+        "1092527247145312",
+        "1515037817397216",
+        "4159987167465028"
        ],
        "share": 1.0
       }
      ]
     },
     "exhaust_fan": {
-     "n": 1,
-     "ideas_total": 1,
+     "n": 2,
+     "ideas_total": 2,
      "top": [
       {
        "n": 1,
@@ -1642,13 +2241,92 @@
        "ad_ids": [
         "2196136394504676"
        ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 5,
+       "products": [
+        "exhaust_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.17,
+       "lead_ad": "1716525729972457",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c31",
+       "ad_ids": [
+        "1716525729972457"
+       ]
       }
      ],
      "concentration": {
-      "top1": 1.0,
+      "top1": 0.5,
       "top3": 1.0,
       "top1_n": 1,
-      "top3_n": 1
+      "top3_n": 2
+     },
+     "series": []
+    },
+    "catalogue_card": {
+     "n": 2,
+     "ideas_total": 2,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 4,
+       "products": [
+        "catalogue_card"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.13,
+       "lead_ad": "1135439515769497",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c27",
+       "ad_ids": [
+        "1135439515769497"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 4,
+       "products": [
+        "catalogue_card"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.13,
+       "lead_ad": "1796193568156643",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c28",
+       "ad_ids": [
+        "1796193568156643"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.5,
+      "top3": 1.0,
+      "top1_n": 1,
+      "top3_n": 2
      },
      "series": []
     }
@@ -2894,7 +3572,26 @@
    "AT-c23": "Telugu macro demo: coarse paste, chopper, jar lock",
    "AT-c24": "Curry and idli macro montage (Tamil)",
    "AT-c25": "\"AutoSilbatta\" gag, then the real Zenova",
-   "AT-c26": "\"Yeh mera favorite jar hai\", four jars"
+   "AT-c26": "\"Yeh mera favorite jar hai\", four jars",
+   "AT-c27": "\"Skip the predictable gifts\": nutri blender set card",
+   "AT-c28": "\"Skip the predictable gifts\": mixer grinder card",
+   "AT-c29": "Velza, \"Sleek, sturdy and ready for every meal\"",
+   "AT-c30": "Velza safety shield, \"One of the safest handblenders\"",
+   "AT-c31": "Exhaust fan demo: removable grill, smoke test, back flaps",
+   "AT-c32": "\"Roz silbatta ghisna padta hai\" (Zenova chutney)",
+   "AT-c33": "Zenova safety in a messy kitchen (English)",
+   "AT-c34": "\"Nani Approves Of Atomberg!\" pedestal fan review",
+   "AT-c35": "\"Watt dekhkar mixer mat kharidna\" (man's story)",
+   "AT-c36": "Diwali clean-up: old mixer sold, Zenova ordered",
+   "AT-c37": "Zephyr, banana pancakes and nut powder",
+   "AT-c38": "Zephyr, herb and chicken marinade, three modes",
+   "AT-c39": "Zephyr for a busy morning",
+   "AT-c40": "Velza chopper as a gift for mum",
+   "AT-c41": "Velza chopper review, onions and the cut-off test",
+   "AT-c42": "Velza chopper jar, 30 minutes saved",
+   "AT-c43": "Wall fan for the kitchen after work",
+   "AT-c44": "City water-quality tier list (Intellon)",
+   "AT-c45": "Mum outsmarts a cook-avoider with a pedestal fan"
   },
   "B": {
    "QB-c01": "Woman reviews the Video Doorbell Pro",
@@ -2938,45 +3635,61 @@
  "table_stakes": [],
  "now": {
   "A": {
-   "n": 5,
+   "n": 30,
    "ad_ids": [
-    "28649458564750381",
-    "1769808607610025",
-    "1821826982190361",
-    "1448549386633875",
-    "1771966834102683"
+    "2489411161591082",
+    "4724666681137937",
+    "1164191323007732",
+    "1480962217329995",
+    "2620132648428677",
+    "1110042225397916",
+    "4159987167465028",
+    "1515037817397216",
+    "1092527247145312",
+    "1559234352715591",
+    "1691521475936945",
+    "1162320943053798",
+    "1460767229368871",
+    "1838588890592279",
+    "1473547564253001",
+    "1204283752273376",
+    "1153564520868595",
+    "1056682517458166",
+    "1795840945050719",
+    "29528257043534372",
+    "1135439515769497",
+    "1796193568156643",
+    "1698370861801140",
+    "1687402423176618",
+    "2440848363118987",
+    "1838029863936128",
+    "1513899883925813",
+    "2227837814497192",
+    "1486010713665550",
+    "1716525729972457"
    ],
    "by_row": {
-    "V1": 2,
-    "V2": 1,
-    "V3": 2
+    "V3": 6,
+    "V2": 9,
+    "V1": 9,
+    "I2": 3,
+    "I3": 2,
+    "V4": 1
    }
   },
   "B": {
-   "n": 15,
+   "n": 5,
    "ad_ids": [
     "1140748798813160",
     "1697443892164420",
     "1457136399076624",
     "1785722476024970",
-    "952919071005083",
-    "2326755088112721",
-    "1859211195067641",
-    "1688019089779159",
-    "3010177869346117",
-    "1128142260039107",
-    "3003013503374014",
-    "1700224211606846",
-    "1120606077408108",
-    "1158325139855724",
-    "3319211058286132"
+    "952919071005083"
    ],
    "by_row": {
-    "V1": 4,
+    "V1": 2,
     "V4": 2,
-    "V2": 3,
-    "V3": 5,
-    "I2": 1
+    "V2": 1
    }
   }
  },
@@ -2989,7 +3702,8 @@
    "2026-08": 7,
    "2026-09": 5,
    "2026-10": 3,
-   "2026-11": 5
+   "2026-11": 5,
+   "2026-12": 30
   },
   "B": {
    "2025-03": 2,
@@ -3005,12 +3719,12 @@
  },
  "creatives": {
   "A": {
-   "ads": 30,
-   "versions": 35,
-   "video_ads": 29,
-   "videos": 27,
-   "image_ads": 1,
-   "images": 1
+   "ads": 60,
+   "versions": 74,
+   "video_ads": 54,
+   "videos": 51,
+   "image_ads": 6,
+   "images": 6
   },
   "B": {
    "ads": 42,
@@ -3096,6 +3810,57 @@
     "products": {
      "ceiling_fan": 3,
      "water_purifier": 2
+    }
+   },
+   {
+    "from": "2026-12-03",
+    "to": "2026-12-08",
+    "n": 30,
+    "ad_ids": [
+     "1716525729972457",
+     "1056682517458166",
+     "1135439515769497",
+     "1153564520868595",
+     "1204283752273376",
+     "1486010713665550",
+     "1513899883925813",
+     "1687402423176618",
+     "1698370861801140",
+     "1795840945050719",
+     "1796193568156643",
+     "1838029863936128",
+     "2227837814497192",
+     "2440848363118987",
+     "29528257043534372",
+     "1162320943053798",
+     "1460767229368871",
+     "1473547564253001",
+     "1691521475936945",
+     "1838588890592279",
+     "1092527247145312",
+     "1110042225397916",
+     "1164191323007732",
+     "1480962217329995",
+     "1515037817397216",
+     "1559234352715591",
+     "2489411161591082",
+     "2620132648428677",
+     "4159987167465028",
+     "4724666681137937"
+    ],
+    "peak": [
+     "2026-12-04",
+     14
+    ],
+    "products": {
+     "mixer_grinder": 9,
+     "hand_blender": 6,
+     "pedestal_fan": 5,
+     "nutri_blender": 3,
+     "wall_fan": 3,
+     "catalogue_card": 2,
+     "exhaust_fan": 1,
+     "water_purifier": 1
     }
    }
   ],
@@ -3247,15 +4012,16 @@
   "hook": {
    "A": {
     "video": {
-     "story_open": 15,
-     "problem": 5,
-     "question": 3,
+     "story_open": 23,
+     "problem": 14,
+     "callout": 9,
+     "question": 4,
      "visual_only": 2,
-     "unclear": 2,
-     "callout": 2
+     "unclear": 2
     },
     "image": {
-     "callout": 1
+     "callout": 4,
+     "visual_only": 2
     }
    },
    "B": {
@@ -3277,9 +4043,9 @@
   },
   "offer": {
    "A": {
-    "none": 28,
-    "other": 1,
-    "discount": 1
+    "none": 56,
+    "discount": 3,
+    "other": 1
    },
    "B": {
     "none": 27,
@@ -3291,10 +4057,11 @@
   },
   "angle": {
    "A": {
-    "feature": 16,
-    "quality_design": 5,
-    "convenience_speed": 5,
-    "trust_safety": 2,
+    "feature": 25,
+    "convenience_speed": 10,
+    "quality_design": 9,
+    "outcome": 9,
+    "trust_safety": 5,
     "unclear": 1,
     "price_value": 1
    },
@@ -3308,10 +4075,10 @@
   },
   "language": {
    "A": {
-    "hinglish": 17,
+    "hinglish": 38,
+    "english": 12,
     "regional:tamil": 5,
     "regional:telugu": 3,
-    "english": 3,
     "unclear": 2
    },
    "B": {
@@ -3321,10 +4088,10 @@
   },
   "production": {
    "A": {
-    "phone_lofi": 17,
-    "studio": 6,
-    "high_film": 5,
-    "designed_static": 1,
+    "phone_lofi": 31,
+    "high_film": 12,
+    "studio": 9,
+    "designed_static": 7,
     "ai_or_stock": 1
    },
    "B": {
@@ -3337,11 +4104,12 @@
   },
   "face": {
    "A": {
-    "presenter": 11,
-    "actor_model": 9,
-    "none": 6,
-    "creator": 2,
-    "customer": 2
+    "actor_model": 18,
+    "presenter": 18,
+    "none": 14,
+    "customer": 4,
+    "character": 4,
+    "creator": 2
    },
    "B": {
     "none": 14,
@@ -3353,7 +4121,7 @@
   },
   "destination": {
    "A": {
-    "web": 30
+    "web": 60
    },
    "B": {
     "web": 42
@@ -3392,33 +4160,40 @@
  "pacing": {
   "A": {
    "all": {
-    "videos": 27,
-    "duration_s": 44.1,
+    "videos": 51,
+    "duration_s": 46.9,
     "cuts_per_10s": 3.96,
-    "wpm": 107,
-    "first_cut_s": 2.37
+    "wpm": 171,
+    "first_cut_s": 1.9
    },
    "by_row": {
     "V1": {
-     "videos": 7,
-     "duration_s": 57.2,
-     "cuts_per_10s": 2.11,
+     "videos": 15,
+     "duration_s": 53.4,
+     "cuts_per_10s": 2.9,
      "wpm": 163,
-     "first_cut_s": 4.96
+     "first_cut_s": 3.79
     },
     "V2": {
-     "videos": 12,
-     "duration_s": 42.75,
-     "cuts_per_10s": 4.77,
-     "wpm": 133.5,
-     "first_cut_s": 1.21
+     "videos": 21,
+     "duration_s": 42.5,
+     "cuts_per_10s": 4.65,
+     "wpm": 171,
+     "first_cut_s": 1.16
     },
     "V3": {
-     "videos": 8,
-     "duration_s": 39.6,
-     "cuts_per_10s": 4.06,
-     "wpm": 80.5,
+     "videos": 14,
+     "duration_s": 45.6,
+     "cuts_per_10s": 3.54,
+     "wpm": 139.5,
      "first_cut_s": 1.4
+    },
+    "V4": {
+     "videos": 1,
+     "duration_s": 93.5,
+     "cuts_per_10s": 1.39,
+     "wpm": 212,
+     "first_cut_s": 2.9
     }
    }
   },
@@ -5202,6 +5977,1484 @@
     "all": 30
    },
    "product_key": "water_purifier",
+   "city": null
+  },
+  "2489411161591082": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Chatni banane ke liye silbatta nikaalna, peesna aur phir saaf karna, roz ka yeh jhanjhat aap chhodiye.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c32",
+    "product": "Zenova BLDC mixer grinder, Coarse Mode",
+    "one_line": "Chutney close-ups, a stone silbatta and website captures sell the Zenova's Coarse Mode, four jars with lock detection and a 3 year warranty.",
+    "script_twin": "1177977108496049",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=2489411161591082",
+   "still": "videos/1806935250594030/still02_1s.jpg",
+   "hook_text": "Chatni banane ke liye silbatta nikaalna, peesna aur phir saaf karna, roz ka yeh jhanjhat aap chhodiye.",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "چٹنی بھنانے کے لیے سلبطتہ نکال نہ پیس نہ اور فر صاف کر نہ روز کا ایجنجٹ آپ چھوڑیے کی چاہدہ سال پرانی کمین کا میکسر بلکول سلبطتے جسی چٹنی پیس دیتا ہے میں بات کریوں اٹم بگ کے زنووہ میکسر گرینڈر کی جس نے مارکٹ میں دھومہ چارک کی ہے ابھی تک دو لک سے زیادہ لوہ خریت چکے ہیں کیوں کی اس میں کورس موڑ ہے جو چٹنی اور مسالوں کو ایک دم سلبطتے جسے دانے دار پیس دیتا ہے ایجنگٹس بیل دیسی موتر اس میں چار جارز ہے with log detection مطلبہ بگر جار پرپولی لوگ نہیں ہوا تو میکسر چلے گا ہی نہیں Wendless body mid dust liquid اور کیڈے جانے کا بھی رسک نہیں ہے اور 3 سال کی ورنٹی کے ساتھ ہم سربس بھی ملتی ہے تو اگر ابھی وہی دانے دار چٹنی اور فرش پسے مسالوں کا مزالے نہ چاہتے ہو تو ATEMBOX ZINOVA MIXER RINDER کو ORDER CALLO",
+   "asset": "1806935250594030",
+   "sample_views": {
+    "all": 1
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "4724666681137937": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Silbatta kuch hi din mein museum mein nazar aane wala hai, kyonki 14 saal purani company ka mixer bilkul silbatte jaisi chatni pees deta hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c32",
+    "product": "Zenova BLDC mixer grinder, Coarse Mode",
+    "one_line": "Chutney close-ups, a stone silbatta and website captures sell the Zenova's Coarse Mode, four jars with lock detection and a 3 year warranty.",
+    "script_twin": "1177977108496049",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "hook_text"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=4724666681137937",
+   "still": "videos/1837495070515641/still02_1s.jpg",
+   "hook_text": "Silbatta kuch hi din mein museum mein nazar aane wala hai, kyonki 14 saal purani company ka mixer bilkul silbatte jaisi chatni pees deta hai.",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "ڈھاک کچھ دین میں نہ میュزیمس میں نظر آنے والا ہے ڈھاکچھ چڑھا سالپورانی کمپنی کا میکسر ڈھل بڑھٹھے جیسی چٹھنی پیس دے تھا ہے ڈھاکچھ کریوں اٹھم بگ کے زنووہ میکسر گرینڈر کی ڈھاکچھ میں دھوں مچارک کی ہے ڈھاکچھ سے زیادہ لوگ خریٹ چکے ہیں ڈھاکچھ میں کورس موڑ ہے ڈھاکچھنی اور مسالوں کو ڈھاکچھ سے زنووہ میکسر گرینڈر کو اوڑھ کر لوے",
+   "asset": "1837495070515641",
+   "sample_views": {
+    "all": 2
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "1164191323007732": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Chatni peesne ke liye roz silbatta ghisna padta hai, to aapki yeh problem 14 saal purani company solve kar sakti hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c32",
+    "product": "Zenova BLDC mixer grinder, Coarse Mode",
+    "one_line": "Chutney close-ups, a stone silbatta and website captures sell the Zenova's Coarse Mode, four jars with lock detection and a 3 year warranty.",
+    "script_twin": "1806935250594030",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1164191323007732",
+   "still": "videos/1177977108496049/still02_1s.jpg",
+   "hook_text": "Chatni peesne ke liye roz silbatta ghisna padta hai, to aapki yeh problem 14 saal purani company solve kar sakti hai.",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "چٹنی پیس نے کے لیے روز سلبتٹہ گسنا پڑھتا ہے تو آپ کی یہ پروبлом چاہدہ سالپرانی کمپنی سالف کر سکتی ہے میں بات کریوں اٹم بگ کے زنووہ میکسر گرینڈر کی جس نے مارکٹ میں دھوم مچارک کی ہے ابھی تک دولاک سے زیادہ لوگ خریٹ چکے ہیں کیوں کہ اس میں کورس موڑ ہے جو چٹنی اور مسالوں کو ایک دم سلبتٹے جیسے دانے دار پیس دے تا ہے ایسے انگتی بیل دیسی موتر اس میں چار جارز ہے with lock detection اتلا بگر جار پروپریلی lock نہیں ہوا تو میکسر چلے گا ہی نہیں وینٹلس body میں dust, liquid اور کیڈے جانے کا بھی رسک نہیں ہے اور 3 سال کی ورنٹی کے ساتھ ہوم سربس بھی ملتی ہے تو اگر آپ بھی وہی دانے دار چٹنی اور فرش پیسے مسالوں کا مزالے نہ چاہتے ہو تو اٹم بگ زنووہ میکسر گرینڈر کو اوڑر کر لو",
+   "asset": "1177977108496049",
+   "sample_views": {
+    "all": 3
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "1480962217329995": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Now, after a long day at work, I can come home and cook comfortably. [English caption; Hinglish line unclear]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c43",
+    "product": "BLDC wall fan, remote, up to ₹400 a summer",
+    "one_line": "A woman cooking after work explains why a wall fan beats a ceiling fan in the kitchen: remote, six speeds, swing and tilt, and a saving of up to ₹400.",
+    "script_twin": "30196108813308744",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1480962217329995",
+   "still": "videos/1698632025376662/still02_1s.jpg",
+   "hook_text": "Now, after a long day at work, I can come home and cook comfortably. [English caption; Hinglish line unclear]",
+   "headline": "Upgrade To BLDC Wall Fans",
+   "body": "Keep your study corner, home gym, or dining nook completely breezy. Atomberg BLDC wall fans deliver heavy airflow with near-silent operation. Shop now.",
+   "link_description": "Upgrade to Atomberg BLDC wall fan for ultimate comfort",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "So, now, after a long day of work, you can make it easily. Now, you can't put the ceiling fan in your kitchen, because it can get gas flames from it. So, this is why it is easier to put a wall fan. At number, wall fan. Its air flows are really good. So, when I want to make a wall, I get the air from the fridge. And I can control it with remote. If it has six speed options, then I want the air from the fridge. Can I control it easily? And I am working at 90 degree swing and 45 degree tilt. So, I am making gas stove on gas stove. Or I am getting the sink where I want to go. This has BLDC motor, which helps to save almost 400 rupees per season. And now, I can work on my own without any tension.",
+   "asset": "1698632025376662",
+   "sample_views": {
+    "all": 4
+   },
+   "product_key": "wall_fan",
+   "city": null
+  },
+  "2620132648428677": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Ab kitchen mein ceiling fan nahin laga sakte, kyunki usse gas ki flames bujh sakti hain. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c43",
+    "product": "BLDC wall fan, remote, up to ₹400 a summer",
+    "one_line": "A woman cooking after work explains why a wall fan beats a ceiling fan in the kitchen: remote, six speeds, swing and tilt, and a saving of up to ₹400.",
+    "script_twin": "1698632025376662",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "face",
+     "hook_text"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=2620132648428677",
+   "still": "videos/3766415980173840/still02_1s.jpg",
+   "hook_text": "Ab kitchen mein ceiling fan nahin laga sakte, kyunki usse gas ki flames bujh sakti hain. [?]",
+   "headline": "India’s No. 1 BLDC fans for modern Indian homes",
+   "body": "Squeeze maximum energy efficiency out of your wall-mounted cooling! Atomberg BLDC wall fans save up to ₹400 every summer while delivering powerful airflow. Buy now.",
+   "link_description": "Upgrade to Atomberg BLDC wall fan for ultimate comfort",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "اب ki chinn may ceiling phantom lagaanayi sakti hai po ki uthse gas ki flames bhootsak tiyain ísslye ye ye walfan lagaanayi zahaba sahi rata hai At number, walfan ísska air flows uch mi kaffi tezain po khana ba naate samay moja jaha hava chaye waha assani se miljaatia aur issi may remote se control bi gaar sakti ho issi may 6 speed ke options hai po jaha hai moja tez hava chaye ho kya thodi kum may ze haassani se control kaar sakti ho aur isske 90 degree swing aur 45 degree tilt ki madagse me jaha kaam gaarayi ho tu chai may gas stove pe khana ba naarii ho ya sinku may bartan doori ho mujit jaha hava chaye vaha miljaatia iss may BLDC motorne jo hr sezen me almost 400 rupees ke bhajat ka na me marat kaetay aur aur aur aam may bina kizi tanshen ke apna kaam kaar sakti ho",
+   "asset": "3766415980173840",
+   "sample_views": {
+    "all": 5
+   },
+   "product_key": "wall_fan",
+   "city": null
+  },
+  "1110042225397916": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Poora din office karne ke baad ghar aake khana bhi banana padta hai. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c43",
+    "product": "BLDC wall fan, remote, up to ₹400 a summer",
+    "one_line": "A woman cooking after work explains why a wall fan beats a ceiling fan in the kitchen: remote, six speeds, swing and tilt, and a saving of up to ₹400.",
+    "script_twin": "1698632025376662",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "face",
+     "hook_text"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1110042225397916",
+   "still": "videos/30196108813308744/still02_1s.jpg",
+   "hook_text": "Poora din office karne ke baad ghar aake khana bhi banana padta hai. [?]",
+   "headline": "Upgrade To BLDC Wall Fans",
+   "body": "Keep your study corner, home gym, or dining nook completely breezy. Atomberg BLDC wall fans deliver heavy airflow with near-silent operation. Shop now.",
+   "link_description": "Upgrade to Atomberg BLDC wall fan for ultimate comfort",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "پورa dhan office karne ke baad gharaage khana bhi baanana bhajaan aur agar bhajawa khana garam bhi karna bhajaan po bhi siddharth je sa lukta hai to this parishani ko door kane ke liye aur meri dhan se baashtne liye meri pati ne order ki hai at number wall fan apki je nme seing fan pula ghani saak te po ki uthse gas ki flames bhoots saak te hai islye yeh, wall fan lagana zada sa hi rata hai iskha air flows hachme kaffi deza hai po khana bha natesa me moja jeha hava cha yeh, waha asani se miljaad hi hai aur iskha meh remodse control bhi kar sat te um iskha sikse speed ke options hai to chahi moja teza hava cha yeh kya thodi kum mehze asani se control kar sat te um iskha 90 degree swing aur 45 degree tilt ke madad se meh jaha kaan kare hi hum to chahi meh gas aslof hai khana bhana bhana na riyo yaa sinku bha bhatan doori hum jaha hwa cha yeh, waha mih jaddi hai iskha meh bhi bhi rdc motorha jo khar seezan meh almost 400 hr bhajaat kane meh marat kata hai aur abhmeh bheena kisi tanshin ke apna kaam karsak teo",
+   "asset": "30196108813308744",
+   "sample_views": {
+    "all": 6
+   },
+   "product_key": "wall_fan",
+   "city": null
+  },
+  "4159987167465028": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Aap log hamesha mujhse kitchen products ke baare mein poochte rehte ho. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c39",
+    "product": "Zephyr nutri blender, three modes",
+    "one_line": "A woman and a man go through a busy morning with the Zephyr nutri blender: fruit and milk in turbo, lid on, drink from the jar.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook_text",
+     "language"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=4159987167465028",
+   "still": "videos/1718420033183518/still02_1s.jpg",
+   "hook_text": "Aap log hamesha mujhse kitchen products ke baare mein poochte rehte ho. [?]",
+   "headline": "Durable Jars Made for Daily Use",
+   "body": "If you use your nutriblender often, the difference shows up in the little things.\nBetter blending control. Better jars. Better everyday convenience.\nThat’s what makes Atomberg Zephyr a smarter choice than a basic nutriblender.",
+   "link_description": "More control over every blend, with jars designed to fit your everyday routine.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "اپلے گمیشہ میرے سے کچھیں پڑھیکھ سپوچھتے رہتے ہیں نا تو یہ ہے اٹم باکھا نیریٹریپ لیکن اس کے 3 یونک مورٹ جہیں پلس, کرس اور τربوں چٹنی, ایڈپس, موڈی, شیکس بہت ایزی بہت جاتا ہے ویٹھ پورفیک ٹیکشہ اور دیزائیں میں اس کا بہت مورڈے ہیں بس فروٹ شا دوٹ دالو, ٹربوں مورٹ دباو بس حنجرییں اور ایک مینٹ با دا تو کتو تمہاں پر کان بھی کرتی رہی بس جار میں لدس لگا اور یہ پورف کے لیرے رہی ہے امکز میں Transfagantye کی ضرورت بھی نہیں ہے ابھیور کام کرتے کرتے ہیں از اسپریوں اس کر لتے اور میں پیککنگ میں دارکی لپس پرگلگا کنگی پیے اور اگر آپ کی بسو باک دورڈوالی ہے تو یہ اٹم باکا نیری بلین بہت کامائل",
+   "asset": "1718420033183518",
+   "sample_views": {
+    "all": 7
+   },
+   "product_key": "nutri_blender",
+   "city": null
+  },
+  "1515037817397216": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "You can't make everyone happy unless you're my banana pancakes, which are loved by my toddler, husband and dog",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "AT-c37",
+    "product": "Zephyr nutri blender, jars and 1 minute auto cut-off",
+    "one_line": "A mum-style presenter makes banana pancakes and nut powder in the Zephyr and praises its three lids, pulse mode and 1 minute auto cut-off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1515037817397216",
+   "still": "videos/1611034674123385/still02_1s.jpg",
+   "hook_text": "You can't make everyone happy unless you're my banana pancakes, which are loved by my toddler, husband and dog",
+   "headline": "Durable Jars Made for Daily Use",
+   "body": "If you use your nutriblender often, the difference shows up in the little things.\nBetter blending control. Better jars. Better everyday convenience.\nThat’s what makes Atomberg Zephyr a smarter choice than a basic nutriblender.",
+   "link_description": "More control over every blend, with jars designed to fit your everyday routine.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "You can't make everyone happy unless you're my banana pancakes which are loved by my toddler husband and dog and it takes less than 5 minutes to make. You just pop all these ingredients into the Atemberg Zephyr Neutri blender. With its turbo mode it takes just 15 to 20 seconds to come together and look at that perfectly blended. Then you just pop it onto a hot buttered pan and you're done. This has protein, calcium, fiber, healthy fats and zero added sugar. My secret hero ingredient is the nut and seed powder. I prep this every Sunday. I use the solo jar of the Atemberg Neutri blender because the pulse mode does an amazing job of breaking down the nuts and seeds down to a very fine powder which is very important especially if you have little kids. Plus this comes with 3 different lid so I can just pop on the spill-free lid and put it in the fridge. Sometimes I add this powder mix into curries as well to thicken it up instead of using cream. So even if you don't have kids this is a very healthy hack to have on hand. And on days when her kindness demands my undivided attention I can just turn the Nutri blender on and leave it unattended. All thanks to its hands-free feature and 1 minute auto cut off. It will literally shut down if you forget about it after a 1 minute of blending. Perfect for a mom who has her hands full. What can I say the Atemberg Zephyr Neutri blender mix? I'll leave it in here.",
+   "asset": "1611034674123385",
+   "sample_views": {
+    "all": 8
+   },
+   "product_key": "nutri_blender",
+   "city": null
+  },
+  "1092527247145312": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Oh, by the way, this has a very unique feature, where after a minute it automatically shuts down.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "AT-c38",
+    "product": "Zephyr nutri blender, three modes",
+    "one_line": "A presenter cooks a herb marinade and chicken marinade to show the Zephyr's pulse, coarse and turbo modes, jar lock and 1 minute auto shut-off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1092527247145312",
+   "still": "videos/1665090872072388/still02_1s.jpg",
+   "hook_text": "Oh, by the way, this has a very unique feature, where after a minute it automatically shuts down.",
+   "headline": "More Control. Better Design.",
+   "body": "Three modes. Three different outcomes. One seriously good-looking Nutri Blender.\nFrom hard grinding to textured chutneys to smooth blends, Zephyr gives you more control without compromising on design.",
+   "link_description": "More Than One Kind of Blend",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Oh by the way this has a very unique feature where after a minute it automatically shuts down. The Atemberg Ziffair's new chief lenders. It comes with jar lock detection which ensures there are no accidents to start or spits. So I'm using Pieskot and my new Atemberg Ziffair new chief lenders. It gives me short control bars helping me get that fresh chunky herbaceous texture without overplanning it. And if you have extra marinade just switch to the plain lid and store it in the same jar. I'm using the core smooth because I don't want this much. I want the rustic grainy silberta style texture. Now this marinade needs to be super smooth like jureus and creamy so we are going in with turbo mode. For 1200 watts, take power. The Atemberg Ziffair breaks down the sesame seeds and emulsifies everything into this silky marinade such coats every piece of chicken beautifully.",
+   "asset": "1665090872072388",
+   "sample_views": {
+    "all": 9
+   },
+   "product_key": "nutri_blender",
+   "city": null
+  },
+  "1559234352715591": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Mere liye iska chopper jar ise aur useful bana deta hai. [?] (caption: For me, its chopper jar makes it more useful.)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "AT-c42",
+    "product": "Velza chopper hand blender, 900 W peak, 3 year warranty",
+    "one_line": "A hands-only demo of the Velza hand blender's chopper jar, claiming 30 minutes saved daily, 900 W peak power and a 3 year warranty.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1559234352715591",
+   "still": "videos/40781605498104840/still02_1s.jpg",
+   "hook_text": "Mere liye iska chopper jar ise aur useful bana deta hai. [?] (caption: For me, its chopper jar makes it more useful.)",
+   "headline": "Smarter Safety for Everyday Use",
+   "body": "A hand blender you use every day should think about safety too. Velza comes with Intelligent Safety Mode, Thermal Overload Protection and No Auto-Restart for more confident everyday blending.",
+   "link_description": "Blend with more confidence every day.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "میری لیے اس کا چופر جار اسے اور یو اسفل بنா دیتا ہے یہ ہے اٹمبرک بلزا چופپس حانگلینڈر اس میں ملتے ہیں دو بلینڈگ موز گوز اور تربو گورس موڈ میں بناریں گچن کی گواکہ مولے جہاں ٹیکشر بھی ریٹےگ کرنا ہے اور جب چاہی یہ اسفلینڈگ سمپٹے سوچھٹو تربو موڈ جسے چاکلٹ مکشے لیکن میری لیے اس کا چופر جار اسے اور یو اسفل بنா دیتا ہے این اور تمیدوز جسے ا every day ingredients کو بیٹلی چاک کرنے کے لئے without taking out a separate chopper and saving 30 minutes of daily chopping time 900W peak power اور LED interface کے ساتھ نوز کرنا بھی جو لیسنپل ہے and you also get a 3 year warranty which is best in class اگر آپ بھی ایک ایسا ملتی پرپس کچنٹول ایکس پر کچنٹول ایکس پرورت کر رہے ہیں تو اٹمبرک بلزا چاکلٹ بسکہ ضرور چکاک کریں",
+   "asset": "40781605498104840",
+   "sample_views": {
+    "all": 10
+   },
+   "product_key": "hand_blender",
+   "city": null
+  },
+  "1691521475936945": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Yeh hand blender onion chop kar sakta hai? But kaise? [?] (caption: YE HAND BLENDER ONION CHOP KAR SAKTA HAI)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c41",
+    "product": "Velza chopper hand blender, 20 second cut-off",
+    "one_line": "A reviewer chops onions with the Velza chopper in seconds and demonstrates its 20 second auto cut-off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-07",
+   "link": "https://www.facebook.com/ads/library/?id=1691521475936945",
+   "still": "videos/1679674946843954/still02_1s.jpg",
+   "hook_text": "Yeh hand blender onion chop kar sakta hai? But kaise? [?] (caption: YE HAND BLENDER ONION CHOP KAR SAKTA HAI)",
+   "headline": "Smarter Safety for Everyday Use",
+   "body": "A hand blender you use every day should think about safety too. Velza comes with Intelligent Safety Mode, Thermal Overload Protection and No Auto-Restart for more confident everyday blending.",
+   "link_description": "Blend with more confidence every day.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "یہ hand lender Onions Shopkarsakta but kese Well Atembergne beja Wellzah Shopkwiz to review Let's check it out So, here are Onions and here are those shopping charges which may chop anewara How do I attach this? Well, fairly easy So... It happened in seconds If chopping a ginger tea chala ga yap hirto Too fast and there's a feature that I want to show you it's called Auto Cutoff Mode See This is the sound of the device So, if I turn it on and it's like this then it gets cut off after 20 seconds So, if I now accidentally do it it will lock off and this will not be a kitchen mishap This is great!",
+   "asset": "1679674946843954",
+   "sample_views": {
+    "all": 11
+   },
+   "product_key": "hand_blender",
+   "city": null
+  },
+  "1162320943053798": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Sleek, sturdy and ready for every meal",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c29",
+    "product": "Velza hand blender",
+    "one_line": "A top-down lifestyle shot of the Velza hand blender among smoothie, berries and gravy, headlined sleek, sturdy and ready for every meal.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-07",
+   "link": "https://www.facebook.com/ads/library/?id=1162320943053798",
+   "still": "images/1162320943053798.jpg",
+   "hook_text": "Sleek, sturdy and ready for every meal",
+   "headline": "Made for Everyday Blending",
+   "body": "Designed to stay within reach. Velza brings together easy one-hand operation, premium design and intelligent blending modes in one compact hand blender.",
+   "link_description": "Thoughtfully designed for daily cooking.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 12
+   },
+   "product_key": "hand_blender",
+   "city": null
+  },
+  "1460767229368871": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "One of the safest handblenders in the market",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c30",
+    "product": "Velza hand blender, safety features",
+    "one_line": "A shield-backed hand blender image claims one of the safest handblenders, listing a 20-second auto cut-off, no auto restart and thermal overload protection.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-07",
+   "link": "https://www.facebook.com/ads/library/?id=1460767229368871",
+   "still": "images/1460767229368871.jpg",
+   "hook_text": "One of the safest handblenders in the market",
+   "headline": "Safety Built Into Every Blend",
+   "body": "A hand blender you use every day should think about safety too. Velza comes with Intelligent Safety Mode, Thermal Overload Protection and No Auto-Restart for more confident everyday blending.",
+   "link_description": "Blend with more confidence every day.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 13
+   },
+   "product_key": "hand_blender",
+   "city": null
+  },
+  "1838588890592279": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "A little more safety in the kitchen",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c30",
+    "product": "Velza hand blender, safety features",
+    "one_line": "The same shield-backed Velza image in 9:16 under the line a little more safety in the kitchen, listing three protections.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-07",
+   "link": "https://www.facebook.com/ads/library/?id=1838588890592279",
+   "still": "images/1838588890592279.jpg",
+   "hook_text": "A little more safety in the kitchen",
+   "headline": "Safety Built Into Every Blend",
+   "body": "A hand blender you use every day should think about safety too. Velza comes with Intelligent Safety Mode, Thermal Overload Protection and No Auto-Restart for more confident everyday blending.",
+   "link_description": "Blend with more confidence every day.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 14
+   },
+   "product_key": "hand_blender",
+   "city": null
+  },
+  "1473547564253001": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Tumhari mummy tumhara favourite khana banaye, agar tum use yeh 2-in-1 product gift kar do. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "AT-c40",
+    "product": "Velza chopper hand blender, 20 second cut-off",
+    "one_line": "A bearded presenter pitches the Velza chopper hand blender as a gift for mum: chopping, blending, anti-splash guard and a 20 second auto cut-off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook_text"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-07",
+   "link": "https://www.facebook.com/ads/library/?id=1473547564253001",
+   "still": "videos/1673614004351449/still02_1s.jpg",
+   "hook_text": "Tumhari mummy tumhara favourite khana banaye, agar tum use yeh 2-in-1 product gift kar do. [?]",
+   "headline": "Smarter Safety for Everyday Use",
+   "body": "A hand blender you use every day should think about safety too. Velza comes with Intelligent Safety Mode, Thermal Overload Protection and No Auto-Restart for more confident everyday blending.",
+   "link_description": "Blend with more confidence every day.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Tumari momi tumara favorit khana banai ki Agarulia 2 in 1 product gift kar biya یہ atember ka bheza choppil hang blender یہ to kaafi ki hu lagra hai یہ chopping blending doorogar lia da hai Aavis ko test kar hai Sapsa hai phele chopping Bhaayi yeh to Bhoo hodhi crazy yeh Kamsa ka mbinke tis maadma ching Aparia blending k Bhese ye hang blender hai Jo 2 t-mots ke sa da Just look at the consistency Sapsa hai zharuri hai ska ye Anti splash guard design Jis ki vade se Blending karte na chite kamsa ka mbinke Pludge ska stainless steel se ba ne bled se Cheezhe easy blend doorogar Aap kyoke eesme 20s again auto got off Intelligent ramp upot thermal protection Jase feature bheye To yeh market mes sapsa hai zada Saeprest hang blender me se Yeh to sapkar le da ya",
+   "asset": "1673614004351449",
+   "sample_views": {
+    "all": 15
+   },
+   "product_key": "hand_blender",
+   "city": null
+  },
+  "1204283752273376": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Meri tarah watt dekhkar mixer grinder bilkul mat lena. [?]",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "AT-c35",
+    "product": "Zenova BLDC mixer grinder, 550 W, ₹7,399 on phone screen",
+    "one_line": "A man says he regretted buying a 1000 W mixer, then orders the 550 W Zenova, shown on a phone with ₹7,399 and 38% off.",
+    "script_twin": "1519715590023471",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1204283752273376",
+   "still": "videos/1612363910647058/still02_1s.jpg",
+   "hook_text": "Meri tarah watt dekhkar mixer grinder bilkul mat lena. [?]",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "میری طرح سے فوٹھ دیکھر میکسر گرینڈر بلکھل مطلاح میں نے بھی ایک ہزار وٹھائی کی میکسر خریدہ تھا کیوں کہ دوان والے نے مجھ پتایا تھا یہ سب سے زیادہ پورھ پھول ہے بیس دنی ایس کرنے کے بعد اس میں لکے جو نے لگی چاپر اور جو سے کسی کام کے نہیں رہے اور اس موتی حلدی کو بھی وہ نہیں پیس پیا گستمر케ر کن کیا کوئی بھی سپوٹھ نہیں ملا دو ور لکل میں کینکسے سہی کرویا اس کے بعد بھی پرولم کم نہیں ہوئی فیر میری دوست میں مجھے بتایا ایٹمبر کے اس میکسر گرینڈر کے بارے میں اس کی پانس و پچاس وٹھ کی بیلٹیسی موتر حلدی جیسے کڑک مسالی کو بھی آسانی سے پیس دیتایا والی کج بھی بلکھل نہیں ہے 14 سال پر اور نے برین تھا اور 13 سال کی اس میں وہ انٹی ملائی تو اسے میں نے ترن تاوتر کر دیا آپ منوں گی نہیں اس میکسر گرینڈر میں ایک ایسا فیچھ رہے جو چٹنی کو سلبٹی ایسا دانیدار پیس دیتایا اور ساتھ میں بلے ہیں اس کے چار اٹشمنٹ جو چوپنگ گرینڈر اور گرینڈر اور جو سنگ کا بھی کام کرتے ہیں میں تو کہتا ہوں کہ آپ میکسر گرینڈر گرینڈر لینے کے بارے میں سوج رہے ہیں تو وٹ کے چکر میں میری ترام بے باکو مضبنہ",
+   "asset": "1612363910647058",
+   "sample_views": {
+    "all": 16
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "1153564520868595": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Abhi is Diwali ki safai ke chakkar mein mummy ko pata hi nahi chala ki maine unka favourite purana mixer bech diya.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c36",
+    "product": "Zenova BLDC mixer grinder, 550 W, Coarse Mode",
+    "one_line": "A son sells his mother's old mixer during Diwali cleaning and swaps in the Zenova, whose 550 W BLDC motor and Coarse Mode answer her doubts.",
+    "script_twin": "1920958999071338",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1153564520868595",
+   "still": "videos/1694444572062390/still02_1s.jpg",
+   "hook_text": "Abhi is Diwali ki safai ke chakkar mein mummy ko pata hi nahi chala ki maine unka favourite purana mixer bech diya.",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Abi, his divaily ke Safaayun aur momi do pataayin itsela ki manye aur han ka favourite kruana mixer bae jdiya To pakagal ka ya? Chana Mixer ka baad mein bae jdiya Momi, Haraf te to uske motor khara baad ha dhiti aur league bhi to kar tha ha? Dukanvali ne kaha tha, ae sabse pao aur full mixer hai Tabhi to haldi piste da hai, muska bae ture da da hai Mixer Grandar itne pohru ful ka ha ho te hai Tabhi to me ne e eitem baar ka Janowark Mixer Grandar order kia hai In ski pan supa caas wad ki BLDC motor Haldi je se karak masale kohi Aram se pizditi hai Madhla bhi smi sabkoos pizd hai Haa Wa rabhi ska korsmode use khar ke Chatni ko silbatte jaise dhar dara bhi pizd hai Achha wa, to ne ho po rana mixer dais dhiya",
+   "asset": "1694444572062390",
+   "sample_views": {
+    "all": 17
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "1056682517458166": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Maine ghar ke kabaad mixer bechkar dekho kitne paise kamaye.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c36",
+    "product": "Zenova BLDC mixer grinder, 550 W, Coarse Mode",
+    "one_line": "A son sells his mother's old mixer during Diwali cleaning and swaps in the Zenova, whose 550 W BLDC motor and Coarse Mode answer her doubts.",
+    "script_twin": "1694444572062390",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "hook_text"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1056682517458166",
+   "still": "videos/905488495942553/still02_1s.jpg",
+   "hook_text": "Maine ghar ke kabaad mixer bechkar dekho kitne paise kamaye.",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Jazz bukan 10KR, Jagantaklyeshthna Did you give me a break? Raja Sata Genau Zengur vez 문을 لا",
+   "asset": "905488495942553",
+   "sample_views": {
+    "all": 18
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "1795840945050719": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Abhi is Diwali ki safai mein finally purana mixer bech diya. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c36",
+    "product": "Zenova BLDC mixer grinder, 550 W, Coarse Mode",
+    "one_line": "A son sells his mother's old mixer during Diwali cleaning and swaps in the Zenova, whose 550 W BLDC motor and Coarse Mode answer her doubts.",
+    "script_twin": "1694444572062390",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1795840945050719",
+   "still": "videos/1920958999071338/still02_1s.jpg",
+   "hook_text": "Abhi is Diwali ki safai mein finally purana mixer bech diya. [?]",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Abhi, hiz dhivali ki sir, try me finally. Pranak ka baad mixtar besh dhyam en. Kupagal hir ka? Chano mixtar ka baad mi besh dhyam. Mami, haraf tithu, uski motor khara bha dhiti. And league bhi to kar tha ha? Dukan bhali nai kaha tha, ae sabse pohr ful mixtar hai. Tabhi to haldi piste dhyam, uska blade tu dhyal a tha. Mixtar grander itne pohr ful ka hao te hai. Tabhi to mein ne e e atem baar ka, Zenovaak mixtar grander order khi hai. Iski pansu paachas wad ki BLDC motor, haldi je se karak masalik o bhi aram se pizditi. Mastala bhi sa sabkoos pizd hai. Haa. Aar abhi sa korsmodeu sa kake, chutney ko silbatte, jaise dardara bhi pizd hai. Aacha wa, tu ne ho pohr anamik sir, daiz dhyam.",
+   "asset": "1920958999071338",
+   "sample_views": {
+    "all": 19
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "29528257043534372": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Agar ek compact aur powerful mixer chahiye, to 750 ya 1000 watt dekhkar to bilkul mat kharidna. [?]",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "AT-c35",
+    "product": "Zenova BLDC mixer grinder, 550 W, ₹7,399 on phone screen",
+    "one_line": "A man says he regretted buying a 1000 W mixer, then orders the 550 W Zenova, shown on a phone with ₹7,399 and 38% off.",
+    "script_twin": "1612363910647058",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=29528257043534372",
+   "still": "videos/1519715590023471/still02_1s.jpg",
+   "hook_text": "Agar ek compact aur powerful mixer chahiye, to 750 ya 1000 watt dekhkar to bilkul mat kharidna. [?]",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "اگریک کمپیکٹ اور پاورپھول میکسر چیئے تو 750 یا 1000 وورٹ کر دیکھر تو بلکھن مکھریگنا میں نے بھی 1,000 وورٹائے کی میکسر خریدہ تھا کیوں کہ دوان والے نے مجھے پتایا تھا یہ سب سے زیادہ پاورپھول ہے بیس دنی ایس کرنے کے بعد اس میں لکے جو نے لگی چاپر اور جو سے کسی کام کے نہیں رہے اور اس موتی حلدی کو بھی وہ نہیں پیس پیا کسٹمر کے ارکون کیا کوئی بھی سپوٹ نہیں ملا دو اور لکل میکنیک سے صحی کرویا اس کے بعد بھی پرولم کم نہیں ہوئی فیر میرے دو اس نے مجھے بتایا ایٹمبر کے اس میکسر گرنڈر کے بارے میں اس کی 550 وورٹ کی بیلٹیسی موتر حلدی جیسے کڑک مسالی کو بھی آسانی سے پیس دیتایا فولی کج بھی بلکھن نہیں ہے 14 سالپر اورنہ برین تھا و 30 سالکی اس میں مولٹی ملے تھی تو اسے میں نے ترن تاوتر کر دیا اب مانوں یہ نہیں اس میکسر گرنڈر میں ایک ایسا فیچر ہے جو چٹنی کو سلبٹی ایسا دانیدار پیس دیتایا اور ساتھم میں لے ہیں اس کے چار اٹیچمین جو چوپن گرنڈرگ اور بلندگ اور جو سنگ کا بھی کام کرتے ہیں میں تو کہتا ہوں کہ آپ میکسر گرنڈرگر لینے کے بارے میں سوج رہا تو وورٹ کے چکر میں میری ترام بے باکو مضبننا",
+   "asset": "1519715590023471",
+   "sample_views": {
+    "all": 20
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "1135439515769497": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c27",
+    "product": "Blender set with three jars, strawberry smoothie",
+    "one_line": "A white catalogue card shows a black blender set with strawberry milk in the jar and no headline; the ad text suggests skipping predictable gifts for kitchen appliances.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1135439515769497",
+   "still": "images/1135439515769497.jpg",
+   "hook_text": "Atomberg Technologies",
+   "headline": "Atomberg Technologies",
+   "body": "Skip the predictable gifts this season. Give the joy of effortless cooking with sleek, high-performance Atomberg kitchen appliances built to last.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 21
+   },
+   "product_key": "catalogue_card",
+   "city": null
+  },
+  "1796193568156643": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c28",
+    "product": "BLDC mixer grinder, four jars",
+    "one_line": "A white catalogue card shows a black four-jar mixer grinder with a blue-ring dial and no headline; the ad text suggests skipping predictable gifts for kitchen appliances.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1796193568156643",
+   "still": "images/1796193568156643.jpg",
+   "hook_text": "Atomberg Technologies",
+   "headline": "Atomberg Technologies",
+   "body": "Skip the predictable gifts this season. Give the joy of effortless cooking with sleek, high-performance Atomberg kitchen appliances built to last.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 22
+   },
+   "product_key": "catalogue_card",
+   "city": null
+  },
+  "1698370861801140": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "When your kitchen gets this chaotic, you need appliances that do more but take up less space.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "AT-c33",
+    "product": "Zenova BLDC mixer grinder, safety features",
+    "one_line": "A woman in her kitchen explains the Zenova's lid locks, jar lock detection, fault indication and no auto restart after a power cut.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1698370861801140",
+   "still": "videos/1182847054095064/still02_1s.jpg",
+   "hook_text": "When your kitchen gets this chaotic, you need appliances that do more but take up less space.",
+   "headline": "A Smarter Mixer for Your Everyday Kitchen",
+   "body": "Meet Atomberg Zenova BLDC Mixer Grinder, thoughtfully designed for your everyday kitchen needs.\n\n🔒 Jar Lock Detection – Operates only when the jar is securely locked\n💡 Fault Indication – Alerts you when something isn't right\n⚡ No Auto-Restart – Prevents unexpected restarts after power cuts\n🥣 Versatile Jars – From grinding to chopping, one appliance does it all\n\nUpgrade to a safer, smarter kitchen with Atomberg Zenova.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "When your kitchen gets this chaotic, you need to apply it to more but take up less space. Meet the Atomberg Zenuwa mixer grinder powered by an advanced PLDC motor. For someone as clumsy as me, I love that the jars come with lid locks so I can have a safer hands-free experience. Plus the jar lock detection means the mixer won't run unless the jar is properly in place. It also has fault indications so you know when something needs your attention. And my favorite safety feature, no auto restart. So after a power cut, the Zenuwa won't suddenly start running when the power comes back. Well my kitchen is finally accident free. Thanks to my Atomberg Zenuwa mixer grinder.",
+   "asset": "1182847054095064",
+   "sample_views": {
+    "all": 23
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "1687402423176618": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "India's cities ranked, based on where you get the purest water. [first-pass text]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "AT-c44",
+    "product": "Intellon adaptive RO water purifier",
+    "one_line": "An animated tier list of Indian cities by water quality leads into the Intellon's adaptive RO path, filter health app and 2 year no service cost line.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "hook_text",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1687402423176618",
+   "still": "videos/2109381033017732/still02_1s.jpg",
+   "hook_text": "India's cities ranked, based on where you get the purest water. [first-pass text]",
+   "headline": "Which Indian City Has the Best Water Quality?",
+   "body": "Which city has the best water quality? The answer might surprise you!\n\nBut here's something even more surprising. Two homes in the same city could be getting completely different quality water. And even the water coming into your own home can change between summer and monsoon. This means the purification your family needs today might not be what it needs a few months later.\n\nYet most traditional RO purifiers continue using the same purification process, regardless of these changes. This can lead to unnecessary filtration, water wastage and additional load on filters.\n\nMeet Atomberg Intellon Adaptive RO - https://atomberg.com/products/intellon-waterpurifier\n\nIt automatically adapts its purification process based on your water's TDS, using RO only when needed.\n\nBecause your water purifier should understand your water, not just your city.",
+   "link_description": "",
+   "cta": "See details",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "India's cities ranked, based on where you get the purest water. Bangalore, Bangalore's water is covered with caviar and borwell, and borwell has hot water. So, B tier. They have put 4 cans of water in 4 cans. 8-year. Before telling the best or worst cities rankings, you should tell us about this ranking on the average of the city. But if you go to detail, there is something else. There is water in the Baneer of the only one. Esteele levels. There is a huge heart in the Wagoli. D tier. 1. 2 different levels of water. Bangalore, like B tier and city, water in some areas gets absorbed into the water. So, what is the water in your house? Less or less. Aaroh, or UV. You have to put a lot of smoke. Right? It's wrong. If you put an atom-burg-interlorn water purifier, you won't have to put a smoke. This is the quality of your house's water quality every time. And it is also decided that which purification method to use. Normal water purifier only uses a R.O. It gets more load on the membranes and also increases the maintenance. The interlorn water purifier isn't like that. Soft water is UV plus UV filter is saved from minerals. And if it's hard water, it only uses R.O. It also helps with water's life. And also helps with maintenance. And also, it also helps with 2 years of no-pass service and warranty. Which city is the top and bottom? Let's reveal the suspense. Dilean. The water is also the same with the river. Yamuna is polluted and the water is also getting rid of the water. Seat year. The winner is the Swapna Nagri Mumbai. The water is also like a dream. Mumbai gets good water thanks to its 7 fresh water lakes. Esteele. Remember this. Whether it's your water ester or de-tier. Adaptive water purifier is applied. So that it's applied to the water and you're not.",
+   "asset": "2109381033017732",
+   "sample_views": {
+    "all": 24
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "2440848363118987": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "So I really can't get away without cooking, even on the hottest days.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "AT-c45",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a summer",
+    "one_line": "A young woman who avoids cooking is outwitted by her mum, who orders a pedestal fan; the fan's lightness, remote and six speeds are listed and the end card says up to ₹400 a summer.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=2440848363118987",
+   "still": "videos/2135543997048917/still02_1s.jpg",
+   "hook_text": "So I really can't get away without cooking, even on the hottest days.",
+   "headline": "Buy Atomberg Pedestal Fans Now",
+   "body": "Keep cool and comfortable with the Atomberg Renesa pedestal fan—high air delivery with low noise operation.",
+   "link_description": "Adjust speed, swing & more with remote-control",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "So I really can't get away without cooking even on the hottest days. I have avoided cooking my entire life. And now my mom is after my life. Ki Beta, cooking secret. Very important. But it's summer in Mumbai already and I cannot stand in the kitchen. But little by little I know that my mom would out-spot me with this atom-book pedestal bag which she ordered from Lincoln. Wait, am I? It's super lightweight so I can easily move it around the house. Comes with a remote. So super convenient too. Has 90 degree swings and designed to be energy efficient. It also has six-speed option. And now that the kitchen is cool, I gotta go find other excuses to avoid cooking.",
+   "asset": "2135543997048917",
+   "sample_views": {
+    "all": 25
+   },
+   "product_key": "pedestal_fan",
+   "city": null
+  },
+  "1838029863936128": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "character",
+    "founder_evidence": "ad headline: \"Nani Approves Of Atomberg!\"",
+    "hook": "problem",
+    "hook_text": "Oh, it's so hot. [English caption; Hinglish line unclear]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "AT-c34",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a season",
+    "one_line": "A costumed grandmother reviews the Atomberg pedestal fan: remote, six speeds, swing and tilt, carried alone, and a saving of up to ₹400 each season.",
+    "script_twin": "1371336388298948",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "production",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 2,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1838029863936128",
+   "still": "videos/29121706244188212/still02_1s.jpg",
+   "hook_text": "Oh, it's so hot. [English caption; Hinglish line unclear]",
+   "headline": "Nani Approves Of Atomberg!",
+   "body": "Sit back, relax, and enjoy the powerful breeze of Atomberg BLDC pedestal fan. Use the universal remote to control swing, speed, and more! Buy now",
+   "link_description": "Save up to ₹400 every season with Atomberg BLDC pedestal fans",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "اوک, танkela mo rai 에y, fan on dhar de na Kuj bhi karm kane I just certified specialist Aaj meri vikar ne wali ho Atember ke yey, pedastel fan ko Atember ke fan me miltah hai yey remod i seme aram se pared ke ON OFF KAR SAKTI HO aur sim utnai nahi i seme chey speed option se LAS TAMER MO DOS LEAP MO RDI hai Ya maschi zayna Atember ke fan ko dhid hoop mas thawadhe rai Iseme 90 Degreeswing aur 45 Degrees til thay yey, itna light wet haig ki meyre nalak betepan dipende nahi rena padta hai mey khu di se kahi bhi leja sakti ho Atember ke fan meilaghi hai Advanced BL DC motor yey normal pedastel fan ke mukable Inverter pe double chalta hai aur her season 4 suru pe taksave kar vata hai Savings vee aur shanti vee",
+   "asset": "29121706244188212",
+   "sample_views": {
+    "all": 26
+   },
+   "product_key": "pedestal_fan",
+   "city": null
+  },
+  "1513899883925813": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "character",
+    "founder_evidence": "ad headline: \"Nani Approves Of Atomberg!\"",
+    "hook": "problem",
+    "hook_text": "Oh, it's so hot. [English caption; Hinglish line unclear]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "AT-c34",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a season",
+    "one_line": "A costumed grandmother reviews the Atomberg pedestal fan: remote, six speeds, swing and tilt, carried alone, and a saving of up to ₹400 each season.",
+    "script_twin": "1371336388298948",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "production",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1513899883925813",
+   "still": "videos/29121706244188212/still02_1s.jpg",
+   "hook_text": "Oh, it's so hot. [English caption; Hinglish line unclear]",
+   "headline": "Nani Approves Of Atomberg!",
+   "body": "Sit back, relax, and enjoy the powerful breeze of Atomberg BLDC pedestal fan. Use the universal remote to control swing, speed, and more! Buy now",
+   "link_description": "Save up to ₹400 every season with Atomberg BLDC pedestal fans",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "اوک, танkela mo rai 에y, fan on dhar de na Kuj bhi karm kane I just certified specialist Aaj meri vikar ne wali ho Atember ke yey, pedastel fan ko Atember ke fan me miltah hai yey remod i seme aram se pared ke ON OFF KAR SAKTI HO aur sim utnai nahi i seme chey speed option se LAS TAMER MO DOS LEAP MO RDI hai Ya maschi zayna Atember ke fan ko dhid hoop mas thawadhe rai Iseme 90 Degreeswing aur 45 Degrees til thay yey, itna light wet haig ki meyre nalak betepan dipende nahi rena padta hai mey khu di se kahi bhi leja sakti ho Atember ke fan meilaghi hai Advanced BL DC motor yey normal pedastel fan ke mukable Inverter pe double chalta hai aur her season 4 suru pe taksave kar vata hai Savings vee aur shanti vee",
+   "asset": "29121706244188212",
+   "sample_views": {
+    "all": 27
+   },
+   "product_key": "pedestal_fan",
+   "city": null
+  },
+  "2227837814497192": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "character",
+    "founder_evidence": "ad headline: \"Nani Approves Of Atomberg!\"",
+    "hook": "story_open",
+    "hook_text": "Mere zamane mein Kishore ji mujhe Hawa Hawai bulate the. [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "AT-c34",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a season",
+    "one_line": "A costumed grandmother reviews the Atomberg pedestal fan: remote, six speeds, swing and tilt, carried alone, and a saving of up to ₹400 each season.",
+    "script_twin": "1371336388298948",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "production",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=2227837814497192",
+   "still": "videos/1507443111254776/still02_1s.jpg",
+   "hook_text": "Mere zamane mein Kishore ji mujhe Hawa Hawai bulate the. [?]",
+   "headline": "Nani Approves Of Atomberg!",
+   "body": "Sit back, relax, and enjoy the powerful breeze of Atomberg BLDC pedestal fan. Use the universal remote to control swing, speed, and more! Buy now",
+   "link_description": "Save up to ₹400 every season with Atomberg BLDC pedestal fans",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "میری zaman میں کی شریع جی مجھے ہوا ہوا ہوای بلتے تھے I just certified specialist today, my review, I am going to review Atembert, this is a postal song Focke, tanngaromur hai Hey, panagardhe na kuch bhi kankani But Atembert ke fan me milta hai یہ remote, اس سے میں عرام سے پہٹ کے ON OFF کر سکتی ہوں And, I am not only اس میں CHEI SPEED OUKTIONS LAS TAMMERMORR OR SLIPPORBhi hai Ya maschi zayna Atembert ke fan kodek hoop Maas thawadhe rai اس میں 90°F OR 45°F یہ اتنا Litewit hai ki میری نالag betepat dipende نہیں رہنا پڑھا I am not only taking it anywhere Atembert fan me lagi hai Advanced beer DC motor یہ normal pedestal fan ke mukable Inherter pe double chalta hai OR HER SISN 4 SOUR PETAXEV KARWA TAYA Javings vee OR SHANTE VIEW",
+   "asset": "1507443111254776",
+   "sample_views": {
+    "all": 28
+   },
+   "product_key": "pedestal_fan",
+   "city": null
+  },
+  "1486010713665550": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "character",
+    "founder_evidence": "ad headline: \"Nani Approves Of Atomberg!\"",
+    "hook": "question",
+    "hook_text": "Isn't it amazing? [English caption; Hinglish line unclear]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "AT-c34",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a season",
+    "one_line": "A costumed grandmother reviews the Atomberg pedestal fan: remote, six speeds, swing and tilt, carried alone, and a saving of up to ₹400 each season.",
+    "script_twin": "1507443111254776",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "production",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1486010713665550",
+   "still": "videos/1371336388298948/still02_1s.jpg",
+   "hook_text": "Isn't it amazing? [English caption; Hinglish line unclear]",
+   "headline": "Nani Approves Of Atomberg!",
+   "body": "Sit back, relax, and enjoy the powerful breeze of Atomberg BLDC pedestal fan. Use the universal remote to control swing, speed, and more! Buy now",
+   "link_description": "Save up to ₹400 every season with Atomberg BLDC pedestal fans",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "کیا, maschis ena, fok, tangururur hai e, tanodardhe na kuch bhi kankane i just certified specialist aj mhe review karnaywali ho atember ke ye pedestil frang ko atember ke fan mein miltah hai ye remote iss se mein aaram se pahet ke on ofkar sakti ho aur sim utnai nahi iss bhi chhe speed auksion se lass timer mode aur sleep mode bhi hai atember ke fan ko dekho mas thawarhe rai iss mein 90 degree swing aur 45 degree til hai ye i tna light wet haig ki mje mje nalak bettepad dipende nahi nahi rena padta hai mme kho dee se kahe bhi leja sakti ho atember ke fan ne legi hai advanced BL DC motor ye normal pedestil frang ke mukable inverter pe double chalta hai aur hars season 4 suru pe tak saiv kar vata hai savings bhi aur shanti bhi",
+   "asset": "1371336388298948",
+   "sample_views": {
+    "all": 29
+   },
+   "product_key": "pedestal_fan",
+   "city": null
+  },
+  "1716525729972457": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Atomberg Efficio exhaust fan, iski design bhi kaafi minimal aur modern hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c31",
+    "product": "BLDC exhaust fan, 20 W",
+    "one_line": "A female voiceover and hands-only demo of an Atomberg BLDC exhaust fan: removable grill, smoke test, 20 W motor and back flaps.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "hook_text"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1716525729972457",
+   "still": "videos/1034510183027775/still02_1s.jpg",
+   "hook_text": "Atomberg Efficio exhaust fan, iski design bhi kaafi minimal aur modern hai.",
+   "headline": "Say Goodbye To Odour & Dust",
+   "body": "Atomberg BLDC exhaust fans have high air suction, silent operation, and a back-flap to keep dust and insects away! The ultimate aesthetic home upgrade. Buy now.",
+   "link_description": "Upgrade to Atomberg BLDC exhaust fans",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Atomberg Afecio exhaust fan, iski design bhi kaafi minimal aur modern hai. Isse install karna bhi bahot easy hai. Iski front grill removable hai, to safai ke liye aap isse nikaal sakte hai. Aur nikaalne ke baad isse bapad se lagana bhi bahot asaan hai. Isme BLDC motor hai. Is fan ki suction capacity hai 650 cm hai, jo ki kaafi badiya hai. Saadhi main dhoop batti se bhi aapko dikhari hoon, philaal smoke yahan wahan od raha hai. Aur fan on karte se hi ye fan ke andar jaane laga hai. Iski motor hai 20 watt ki. इसके काफी लो नौईस और विब्रेशन फ्री आपरेशन हैं इसके बैट फ्लाप्स अपन हो जाते हैं जब फैन चलता है और फैन बनद होने के बाद ही बनद हो जाते हैं ताकि केढे मकोडे अंदर नहां अंटर करें ये फैन्स सूटबल है कोर मेडियम टो लार्ज किछन्स, बात्रूम, आफिस और सिम्मिलर स्पेसें.",
+   "asset": "1034510183027775",
+   "sample_views": {
+    "all": 30
+   },
+   "product_key": "exhaust_fan",
    "city": null
   },
   "1859211195067641": {

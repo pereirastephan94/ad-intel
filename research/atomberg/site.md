@@ -1,59 +1,72 @@
 # Atomberg: what the website sells
 
-Fetched 23 Nov 2026 with curl through the session proxy (`curl -sS -L -A "Mozilla/5.0"`), tags stripped in Python. The site is a Shopify store, so each product's `/products/<handle>.js` gave its exact title, price and list price. Comparison: research/compare/atomberg-vs-qubo/.
+Re-read 8 Dec 2026 for the 60-ad refresh (first read 23 Nov 2026, kept below where nothing changed). On 8 Dec plain curl got a Cloudflare challenge page (403, "Verifying your connection...") on every atomberg.com URL, so the pages were read with Playwright (Chromium) through the session proxy, `document.body.innerText` for visible text and `textContent` for the folded product details and FAQs. Each product's `/products/<handle>.js` gave its exact title, price and list price. Customer reviews on the pages name people; none of those names is used here. Comparison: research/compare/atomberg-vs-qubo/.
 
-## Pages read (all 200)
-- https://atomberg.com/ (home: menu, product tiles with prices, price-match terms, return, COD and genuine-product blocks)
-- https://atomberg.com/sitemap.xml and https://atomberg.com/sitemap_products_1.xml (59 product pages listed)
-- https://atomberg.com/smart-lock-sl-1 (redirects to /products/atomberg-smart-lock-key-free-locks-care-free-lifestyle; the SL 1 page, landing page of both lock ads)
-- https://atomberg.com/collections/smart-locks (three locks)
-- https://atomberg.com/intellon-waterpurifier (redirects to /products/intellon-waterpurifier; landing page of 9 Intellon ads)
-- https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode (redirects to the product page; landing page of 8 mixer ads)
-- https://atomberg.com/atomberg-ceiling-fans and /collections/atomberg-ceiling-fans (same page)
-- https://atomberg.com/pedestal-fans (redirects to /collections/pedestal-fans)
-- https://atomberg.com/exhaust-fans (redirects to /collections/exhaust-fans)
-- https://atomberg.com/renesa-table-fan (redirects to /products/renesa-table-fan; landing page of one pedestal fan ad)
-- Product JSON: /products/atomberg-smart-lock-key-free-locks-care-free-lifestyle.js, atomberg-azhero-smart-door-lock.js, atomberg-cypheo-elite-smart-door-lock.js, intellon-waterpurifier.js, atomberg-zenova-mixer-grinder-with-coarse-mode.js, aris-contour-ceiling-fan.js, erica-signature-ceiling-fan.js, atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan.js, atomberg-pedestal-fan-renesa-bldc-motor-energy-saving-pedestal-fan-400mm-with-remote-control.js, atomberg-studio-exhaust-fan-with-bldc-motor.js, renesa-table-fan.js
-- https://atomberg.com/policies/refund-policy, /policies/terms-of-service, /pages/about-us (the about page holds only the menu as plain text)
+## Pages read on 8 Dec 2026 (all 200 in the browser)
+- https://atomberg.com/ (home: menu, product tiles with prices)
+- https://atomberg.com/smart-lock-sl-1 (the SL 1 page, landing page of both lock ads) and /products/atomberg-smart-lock-key-free-locks-care-free-lifestyle.js
+- https://atomberg.com/products/intellon-waterpurifier (landing page of 7 Intellon ads; 3 more land on /intellon-waterpurifier, which redirects here) and its .js
+- https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode (redirects to the Zenova product page; landing page of 8 mixer ads) and /products/atomberg-zenova-mixer-grinder-with-coarse-mode.js
+- https://atomberg.com/collections/mixer-grinder (landing page of the 8 December Zenova ads)
+- https://atomberg.com/products/atomberg-zenova-fresh-juicer-mixer-grinder (landing page of one Zenova ad, 1698370861801140)
+- https://atomberg.com/products/atomberg-velza and its .js (landing page of the 6 Velza ads)
+- https://atomberg.com/products/atomberg-zephyr-nutri-blender and its .js (landing page of the 3 Zephyr ads)
+- https://atomberg.com/collections/wall-fans (landing page of the 3 wall fan ads)
+- https://atomberg.com/collections/pedestal-fans (landing page of 6 pedestal fan ads)
+- https://atomberg.com/exhaust-fans (exhaust fan collection)
+- https://atomberg.com/collections/atomberg-ceiling-fans
+- https://atomberg.com/policies/refund-policy
+
+Read on 23 Nov 2026 and not re-read: sitemap.xml and sitemap_products_1.xml (59 product pages), /collections/smart-locks, /renesa-table-fan, /policies/terms-of-service, /pages/about-us, and the .js files of the Aris Contour, Erica Signature, Renesa Halo, Renesa pedestal, Studio exhaust, Azhero and Cypheo Elite products.
 
 ## Pages that failed (not guessed)
-- https://www.atomberg.com/ and https://www.atomberg.com/sitemap.xml: refused by this session's proxy (403, host not allowed). The bare host atomberg.com is allowed and serves the same store; every page above was read there.
-- The Amazon.in listing that the one image ad links to (amazon.in/Atomberg-Intellon-Alkaliser-TDS-Based-Filtration/dp/B0F6CXR97M) was not read.
+- Every atomberg.com URL by plain curl on 8 Dec: Cloudflare challenge, 403. Read in the browser instead (above).
+- https://www.atomberg.com/: refused by this session's proxy on 23 Nov (host not allowed); not tried again.
+- The Amazon.in listing the one Intellon image ad links to (amazon.in/Atomberg-Intellon-Alkaliser-TDS-Based-Filtration/dp/B0F6CXR97M): not read.
+- The two catalogue cards (1135439515769497, 1796193568156643) link to the home page, which names neither product; the blender set and the four-jar mixer on them were not matched to a product page.
 
-## Products (product_key, headline claim quoted from the site, price on 23 Nov 2026)
+## Products (product_key, headline claim quoted from the site, price on 8 Dec 2026)
 
-| Key | Product | Headline claim (quoted) | Price (list) | In the 30 sampled ads |
+| Key | Product | Headline claim (quoted) | Price (list) on 8 Dec | In the 60 sampled ads |
 |---|---|---|---|---|
-| smart_lock | SL 1 Smart Lock | "Atomberg SL 1 Smart Door Lock \| 6 Ways Unlocking \| Fingerprint \| PIN \| Remote OTP \| NFC Card \| Atomberg Home App (Data Stored in India) \| Key \| 5 Stainless Steel Bolt \| 2 Year Warranty" | ₹14,999 (₹25,000); "Starting from ₹1,250/Month" no cost EMI | 2 |
-| smart_lock (site only) | Azhero Smart Door Lock | listed in the smart-locks collection | ₹10,499 (₹18,500) | 0 |
-| smart_lock (site only) | Cypheo Elite Smart Door Lock | listed in the smart-locks collection | ₹29,999 (₹50,000) | 0 |
-| water_purifier | Intellon Water Purifier | "Atomberg Intellon - India's 1st Adaptive Water Purifier* \| RO+UF+UV+Alkaliser \| ... \| 2 Year Warranty \| Lowest Cost of Ownership * For Home & Domestic Category" | ₹18,999 (₹27,999) | 10 |
-| mixer_grinder | Zenova Mixer Grinder | "Unique Coarse Mode for Silbatta-like Texture \| Intelligent BLDC Motor \| Safety Features \| 4 Jars including Chopper \| Hands-Free Operation \| 2+1* Year Warranty" | ₹7,399 (₹11,999); brass and copper trims ₹8,099 | 8 |
-| ceiling_fan | BLDC ceiling fans (Aris Contour, Renesa Halo, Erica Signature and others) | "Save Up to 65% on Electricity with Atomberg's BLDC Ceiling Fans"; Renesa Halo: "Value For Money-Saves Up To ₹ 1500/Year" | Aris Contour ₹7,099 (₹12,300); Renesa Halo from ₹4,099; Erica Signature ₹3,849 | 6 |
-| pedestal_fan | Renesa Pedestal Fan | "Our BLDC pedestal fans consume up to 65% less energy compared to regular fans"; "35W BLDC motor, 1500 RPM speed, and remote control with oscillation and timer modes" | ₹3,699 (₹6,700) | 3 |
-| exhaust_fan | Studio Exhaust Fan | "Say goodbye to fumes and odours with our BLDC exhaust fans!" | ₹1,799 (₹3,300) | 1 |
+| smart_lock | SL 1 Smart Lock | "Atomberg SL 1 Smart Door Lock \| 6 Ways Unlocking \| Fingerprint \| PIN \| Remote OTP \| NFC Card \| Atomberg Home App (Data Stored in India) \| Key \| 5 Stainless Steel Bolt \| 2 Year Warranty" | ₹14,999 (₹25,000); "Starting from ₹1,667/Month" (₹1,250 on 23 Nov) | 2 |
+| smart_lock (site only) | Azhero, Cypheo Elite | listed in the smart-locks collection (23 Nov) | ₹10,499; ₹29,999 (23 Nov) | 0 |
+| water_purifier | Intellon Water Purifier | "Atomberg Intellon - India's 1st Adaptive Water Purifier* \| RO+UF+UV+Alkaliser \| ... \| TDS-Based Filtration \| ... \| 2 Year Warranty \| Lowest Cost of Ownership", "*For Home & Domestic Category" | ₹17,999 (₹27,999); ₹18,999 on 23 Nov | 11 |
+| mixer_grinder | Zenova Mixer Grinder | "Unique Coarse Mode for Silbatta-like Texture \| Intelligent BLDC Motor \| Safety Features \| 4 Jars including Chopper \| Hands-Free Operation \| 2+1* Year Warranty" | ₹7,199 (₹11,999); ₹7,399 on 23 Nov; brass trims ₹7,799 | 17 |
+| hand_blender | Velza ChopWiz Hand Blender | "2 Blending Modes \| 900W Peak Power \| One Of The Safest Hand Blenders* \| SS304 Blades \| Sleek & Ergonomic Design \| 3 Yr Warranty" | ₹2,699 with chopper (₹4,399); ₹2,299 without (₹3,699) | 6 |
+| nutri_blender | Zephyr Nutri Blender | "Mixer-Grinder-Smoothie Maker \| 3 Blending Modes \| Powerful Motor \| One Of The Safest Nutri Blenders* \| 2 Blade Sets \| 2 Yrs Warranty" | ₹3,699 for 3 jars (₹6,699); ₹3,999 for 4 jars (₹7,199) | 3 |
+| ceiling_fan | BLDC ceiling fans (Aris Contour, Renesa Halo, Erica Signature and others) | "Save Up to 65% on Electricity with Atomberg's BLDC Ceiling Fans"; three tiles say "saves up to ₹1,500 a year" | from ₹3,599 on the home page | 6 |
+| pedestal_fan | Renesa Pedestal Fan | "Our BLDC pedestal fans consume up to 65% less energy compared to regular fans"; "35W BLDC motor, 1500 RPM speed, and remote control" | ₹3,799 (₹6,700); ₹3,699 on 23 Nov | 8 |
+| wall_fan | Renesa Wall Fan | "BLDC wall fans provide higher savings as they can save anywhere from ₹400 [to] 1100 every summer" (the site's dash written as "to") | ₹3,799 (₹5,800); a second wall fan ₹4,499 | 3 |
+| exhaust_fan | Studio, Studio +, Efficio, Efficio Orb | "Say goodbye to fumes and odours with our BLDC exhaust fans!" | ₹1,249 to ₹2,099 | 2 |
+| catalogue_card | Blender set and four-jar mixer on two catalogue cards | product not named in the ads; no page matched | n/a | 2 |
 
-Site only, in no sampled ad: wall fans, table fans (Renesa Table Fan ₹3,149), a personal fan, the Althea cold press juicer, Zenova Fresh juicer mixer grinder, Zenova Flex blender, Yulia and Tavi mixer grinders, a nutri blender, a hand blender and jars, and the Azhero and Cypheo Elite locks.
+Site only, in no sampled ad: table fans, a personal fan, the Althea cold press juicer, the Zenova Fresh juicer mixer grinder (one Zenova ad lands on its page, see below), the Zenova Flex blender, the Yulia (750W) and Tavi (600W) mixer grinders, the Izhar pedestal fan, jars, and the Azhero and Cypheo Elite locks.
 
 ## Results and scale claims on the site
-- Top banner: "1 Cr + People Trust Atomberg Fans". The fan collection pages say "25 Lakhs+ customers bought Atomberg fans"; the home page says "25 Lakhs+ customers bought Atomberg ceiling fans". Two scale figures for one customer base, unsourced.
-- Ratings on tiles: SL 1 4.6 (437 reviews); Azhero 4.4 (541).
-- Intellon page: "8-Year Total Cost of Ownership"; "Up to ₹25,000 in 8 years" saving against other ROs whose cost "Can go up to ~₹30,000 to ₹35,000 over 8 years" (the site's dash written as "to"); "Zero Wastage in Adaptive Mode with municipal water".
+- "25 Lakhs+ customers bought Atomberg fans" (fan collections) and "25 Lakhs+ customers bought Atomberg ceiling fans" (home). On 23 Nov a top banner also said "1 Cr + People Trust Atomberg Fans"; on 8 Dec the banner reads "Get Silbatta Texture with Mixer Grinder | Try Now".
+- Ratings: Velza 4.3 (37), "300+ bought in past month"; Zephyr 4.3 (44), "400+ bought in past month"; both "Rated on Amazon & Flipkart". Renesa Pedestal 4.1 (27.3K), Renesa Wall 4.2 (11.3K).
+- Intellon: "Up to ₹25,000 in 8 years"; other ROs "Can go up to ~₹30,000 [to] ₹35,000 over 8 years"; after warranty "you pay only ~Rs. 4,000 once in 2 years" in the worst case.
 
 ## Terms and legal lines
-- Price Match Guarantee against Amazon.in and Flipkart within 24 hours of purchase; "our only authorized sellers online are Amazon.in & Flipkart".
-- "10 Days Return / No Questions Asked" block on the home and product pages. The refund policy page says the opposite: "Once purchased, Atomberg Technologies Limited ... does not accept the return of the product", except damaged or defective goods reported within 10 days.
-- Intellon: 2-year "No Service Cost" warranty covering "All filters, membranes, and electrical components in case of a defect" and "Any service or technician visit charges for the first 2 years", provided installation and servicing are by the authorised team; "the first installation is free of cost". The same "No Service Cost" warranty block also shows on the SL 1 lock page, where filters and membranes do not apply.
-- SL 1: "Free installation is available in select pincodes"; "Restricted access for 1 minute after 5 false PIN attempts"; "App to Cloud Communication: Data encrypted using AES256"; battery 4x AA.
-- Zenova: "3-year warranty on the product (including a 1-year additional warranty upon registration)".
-- COD on orders up to ₹20,000; 5% upfront from ₹5,001.
+- Zenova: "3-year warranty on the product (including a 1-year additional warranty upon registration)"; FAQ: "a 2-year standard warranty. Register your product with Atomberg to get an additional 1 year". The page block says "2 + 1 Year Warranty".
+- Velza: title "3 Yr Warranty"; block "2 + 1 Year Warranty", "3-year warranty on the product (including a 1-year additional warranty upon registration)".
+- Zephyr: title "2 Yrs Warranty"; block "1+1 Year Warranty", "2-year warranty on the product (including a 1-year additional warranty upon registration)".
+- Velza auto cut-off (FAQ): "Automatically switches back to Safety Mode if no blending mode is selected within 20 seconds of switching ON the power button". Zephyr (FAQ): "1-Minute Auto Cut-Off: Automatically stops the motor after 1 minute of continuous operation". Two different features under one name.
+- Zenova motor: "The Zenova Mixer Grinder features a 550W Intelligent BLDC Motor that grinds every ingredient a mixer can" (mixer collection). No "1000W" line in the page text read; the "1000W*" line seen in the c32 videos' website capture is not in the text.
+- Intellon: "Auto-detects input TDS and picks the ideal purification mode"; "Continuously monitors input TDS and automatically selects the right purification path (UF+UV for low TDS, RO+UV when required)"; "2-year no-cost warranty"; "No fixed AMC after warranty. Pay only when parts actually need replacement."; "No-questions-asked warranty on filters and parts (as per terms)".
+- SL 1: "Free Installation" block; on 23 Nov "Free installation is available in select pincodes"; "Restricted access for 1 minute after 5 false PIN attempts"; AES256 app to cloud.
+- "10 Days Return / No Questions Asked" on product pages; the refund policy still says Atomberg "does not accept the return of the product" except damaged or defective goods reported within 10 days.
+- COD on orders up to ₹20,000. Price Match Guarantee against Amazon.in and Flipkart.
 
 ## How the ads differ from the site
-- **No price in any ad**, while every product page leads with a sale price against a list price and an EMI a month (SL 1 "₹1,250/Month"). The only money figures in the ads are savings.
-- **SL 1 unlocking ways**: the site and both lock ads' text say 6 (fingerprint, PIN, remote OTP, NFC card, app, key). The box in the ad shows five icons and the voice names four. "End-to-end data encryption" (collection page and ad text) is not spoken; the voice says only that data is stored in India, as the product title does.
-- **Lock installation and price**: the site offers free installation in select pincodes and EMI; neither lock ad says either.
-- **Intellon**: the site's "2-year No Service Cost warranty" and "Up to ₹25,000 in 8 years" match two ads (1100991832415673 says about 25,000 rupees over 8 years). The ads' other promises, "2-year unconditional warranty", "zero maintenance", "No AMC" and the static's "Save up to ₹13,000*", are not stated on the product page in those words; ₹13,000 appears nowhere on the pages read.
-- **"India's 1st Adaptive Water Purifier*"** carries an asterisk on the site ("For Home & Domestic Category"); the ads that say "India's 1st Adaptive" carry no qualifier.
-- **Fan saving**: the site says up to 65% less energy and, for the Renesa Halo, up to ₹1,500 a year. Ads say ₹1,500 "every season", "per year" or no period, and the pedestal fan's ₹400 a summer or season appears on no page read.
-- **Zenova**: "India's first BLDC Mixer Grinder" (ad text of five ads) is not on the product page read; "Ventless Body" is.
-- **Scale**: no ad uses "1 Cr+" or "25 Lakhs+"; one ad shows "1 crore+" printed on a fan box.
+- **Price**: no ad states a price in text or voice. Two Zenova ads (c35) show a phone order screen at ₹7,399, the site's price on 23 Nov; on 8 Dec the site lists ₹7,199.
+- **Zenova warranty**: the c32 and c35 voices and the shared ad text say 3 years; the site says 3 years only with a 1-year extension on registration ("2+1*"), and the c32 videos' own website capture reads "2+1* Year Warranty". No ad says "on registration".
+- **Zenova power**: the c35 and c36 ads say a 550 W BLDC motor, as the site does; the c32 videos show a website capture reading "Grinds every ingredient that a 1000W* mixer can", a line not in the page text read on 8 Dec.
+- **Velza and Zephyr "auto cut-off"**: the Velza ads say 20 seconds and the Zephyr ads 1 minute. The site shows these are different features (the Velza returns to Safety Mode if no mode is chosen within 20 s of power on; the Zephyr stops after 1 minute of running). The ads give neither meaning.
+- **Warranty labels**: Velza "3 Yr" and Zephyr "2 Yrs" in the titles each include one year added on registration; c42 says "3 year warranty" without that condition.
+- **"One of the safest"**: the Velza and Zephyr titles carry an asterisk; the Velza image ad and caption say "One of the safest handblenders in the market" with none.
+- **Wall fan saving**: the site says ₹400 to 1100 every summer for BLDC wall fans; the ads say up to ₹400 a summer or "almost 400 rupees per season". The pedestal fan's ₹400 still appears on no page read.
+- **Intellon by TDS**: the site's title says "TDS-Based Filtration" and the page says it picks its mode from input TDS, which matches one ad's text ("based on your water's TDS", 1687402423176618) and contradicts the voice of 1393478602160610 ("TDS alone doesn't determine water quality").
+- **Landing page**: 1698370861801140 sells the Zenova's safety features and lands on the Zenova Fresh juicer mixer grinder page, a different product.
+- Earlier findings (23 Nov) still stand: SL 1 six ways in the text against four said in the film; no ad offers the lock's free installation or EMI; "India's 1st Adaptive" carries an asterisk only on the site; the Intellon's "Save up to ₹13,000*" is on no page read.

@@ -1,19 +1,19 @@
 {
  "meta": {
-  "snapshot_date": "2026-11-23",
+  "snapshot_date": "2026-12-08",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, live 22 to 23 Nov 2026 (UTC), taken in the Ad Library's own default order, not sorted by impressions. Mokobara: 31 of about 73 live ads; the first 30 of its all-ads view (after two empty tries) and the one ad its image-only view showed; its video-only view returned no ads twice (reporting about 61, then 33 video ads), so about 42 Mokobara ads are unseen. DailyObjects: the first 30 of about 63 live ads, all from its video-only view (which reported about 51); its all-ads view returned no ads three times and its image-only view twice, so its sample is 29 videos and one dynamic-creative ad with no write-up. Both samples are partial and unranked: shares say how each brand's first ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, pulled from the Ad Library on 22 to 23 Nov and 8 Dec 2026 (UTC). Mokobara: 59 of about 73 live ads, from two views. On 22 Nov its all-ads view, in the Library's own default order, gave its first 30 (after two empty tries) and its image-only view one more on 23 Nov; on 8 Dec its all-ads view sorted by total impressions, high to low, gave 30 (it reported about 54), 28 of them new. Its video-only view returned no ads twice (reporting about 61, then 33), its meme view twice, its all-ads view sorted by relevancy twice and sorted by impressions low to high once, so about 14 live Mokobara ads are unseen. DailyObjects: the first 30 of about 63 live ads, all from its video-only view on 23 Nov in default order (it reported about 51); its all-ads view returned no ads three times, and once each on 8 Dec when sorted by relevancy (reporting about 66) and by impressions, and its image-only view returned none seven times, so its sample is 29 videos and one dynamic-creative ad with no write-up. Days live are counted to the day each ad was pulled: 22 to 23 Nov for Mokobara's first 31 and DailyObjects' 30, 8 Dec for Mokobara's 28 new ads. Half of Mokobara's sample is ranked by impressions and none of DailyObjects' is: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "Mokobara's are 31 of about 73 live ads, DailyObjects' 30 of about 63, in the Library's default order, not by impressions",
+  "sample_short": "x",
   "brands": {
    "A": {
     "name": "Mokobara",
     "dir": "research/mokobara",
-    "n": 31,
-    "n_video": 12,
-    "n_image": 19,
-    "unique_videos": 12,
+    "n": 59,
+    "n_video": 25,
+    "n_image": 34,
+    "unique_videos": 23,
     "unclear": {
      "video": 0,
      "image": 0
@@ -90,13 +90,20 @@
    "label": "Scene or story",
    "medium": "video",
    "A": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 6,
+    "share": 0.3529,
+    "ideas": 5,
+    "median_days": 28.0,
+    "versions": 7,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "28158097393784899",
+     "1741754800300370",
+     "4545861875685886",
+     "1486824106887434",
+     "2661078821012672",
+     "29859224050380639"
+    ]
    },
    "B": {
     "n": 3,
@@ -111,13 +118,16 @@
      "1436336131960853"
     ]
    },
-   "status": "only_B",
-   "lead": "B",
-   "ratio": null,
-   "evidence": "thin",
+   "status": "even",
+   "lead": null,
+   "ratio": 1.7,
+   "evidence": "moderate",
    "small_base": true,
    "cards": {
-    "A": [],
+    "A": [
+     "28158097393784899",
+     "4545861875685886"
+    ],
     "B": [
      "1587769119420000",
      "28604292765855047"
@@ -129,13 +139,20 @@
    "label": "Product or app demo",
    "medium": "video",
    "A": {
-    "n": 1,
-    "share": 0.25,
-    "ideas": 1,
-    "median_days": 4,
-    "versions": 1,
+    "n": 8,
+    "share": 0.4706,
+    "ideas": 7,
+    "median_days": 61.5,
+    "versions": 10,
     "founder": 0,
     "ad_ids": [
+     "1718748366086703",
+     "1358325136280432",
+     "1063829719552611",
+     "2138189536906537",
+     "1089733583942274",
+     "1168035819138519",
+     "1027588722978907",
      "1945273759767684"
     ]
    },
@@ -150,14 +167,15 @@
      "2312384699609513"
     ]
    },
-   "status": "neither",
-   "lead": null,
+   "status": "only_A",
+   "lead": "A",
    "ratio": null,
-   "evidence": "thin",
+   "evidence": "moderate",
    "small_base": true,
    "cards": {
     "A": [
-     "1945273759767684"
+     "1718748366086703",
+     "1358325136280432"
     ],
     "B": [
      "2312384699609513"
@@ -170,7 +188,7 @@
    "medium": "video",
    "A": {
     "n": 3,
-    "share": 0.75,
+    "share": 0.1765,
     "ideas": 1,
     "median_days": 3,
     "versions": 3,
@@ -211,13 +229,14 @@
    "label": "Offer-led",
    "medium": "image",
    "A": {
-    "n": 1,
-    "share": 0.1429,
-    "ideas": 1,
-    "median_days": 4,
-    "versions": 1,
+    "n": 2,
+    "share": 0.2222,
+    "ideas": 2,
+    "median_days": 4.5,
+    "versions": 2,
     "founder": 0,
     "ad_ids": [
+     "1519544103381152",
      "1407990971415347"
     ]
    },
@@ -237,6 +256,7 @@
    "small_base": true,
    "cards": {
     "A": [
+     "1519544103381152",
      "1407990971415347"
     ],
     "B": []
@@ -247,16 +267,17 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 6,
-    "share": 0.8571,
-    "ideas": 6,
-    "median_days": 99.5,
-    "versions": 8,
+    "n": 7,
+    "share": 0.7778,
+    "ideas": 7,
+    "median_days": 116,
+    "versions": 9,
     "founder": 0,
     "ad_ids": [
      "909923322059807",
      "1939849083329283",
      "1594583851628685",
+     "1046920098205758",
      "1771069263997569",
      "1850971816029084",
      "1163239279410812"
@@ -324,7 +345,7 @@
    "medium": "video",
    "A": {
     "n": 1,
-    "share": 0.0833,
+    "share": 0.04,
     "ideas": 1,
     "median_days": 2,
     "versions": 1,
@@ -371,14 +392,20 @@
    "label": "Scene or story",
    "medium": "video",
    "A": {
-    "n": 1,
-    "share": 0.0833,
-    "ideas": 1,
-    "median_days": 10,
-    "versions": 1,
+    "n": 7,
+    "share": 0.28,
+    "ideas": 6,
+    "median_days": 28,
+    "versions": 8,
     "founder": 0,
     "ad_ids": [
-     "2165847847350860"
+     "28158097393784899",
+     "1741754800300370",
+     "4545861875685886",
+     "1486824106887434",
+     "2661078821012672",
+     "2165847847350860",
+     "29859224050380639"
     ]
    },
    "B": {
@@ -398,14 +425,15 @@
      "1664136018471636"
     ]
    },
-   "status": "only_B",
-   "lead": "B",
-   "ratio": null,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.16,
    "evidence": "moderate",
    "small_base": false,
    "cards": {
     "A": [
-     "2165847847350860"
+     "28158097393784899",
+     "4545861875685886"
     ],
     "B": [
      "1587769119420000",
@@ -418,14 +446,21 @@
    "label": "Product or app demo",
    "medium": "video",
    "A": {
-    "n": 5,
-    "share": 0.4167,
-    "ideas": 5,
-    "median_days": 3,
-    "versions": 5,
+    "n": 12,
+    "share": 0.48,
+    "ideas": 11,
+    "median_days": 14.5,
+    "versions": 14,
     "founder": 0,
     "ad_ids": [
+     "1718748366086703",
+     "1358325136280432",
+     "1063829719552611",
+     "2138189536906537",
+     "1089733583942274",
      "1124103903331394",
+     "1168035819138519",
+     "1027588722978907",
      "1945273759767684",
      "1208699715201102",
      "1012290901232963",
@@ -453,13 +488,13 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.34,
+   "ratio": 1.55,
    "evidence": "strong",
    "small_base": false,
    "cards": {
     "A": [
-     "1124103903331394",
-     "1945273759767684"
+     "1718748366086703",
+     "1358325136280432"
     ],
     "B": [
      "1045706445147837",
@@ -473,7 +508,7 @@
    "medium": "video",
    "A": {
     "n": 5,
-    "share": 0.4167,
+    "share": 0.2,
     "ideas": 2,
     "median_days": 3,
     "versions": 6,
@@ -501,9 +536,9 @@
      "1145242458447678"
     ]
    },
-   "status": "A_lead",
-   "lead": "A",
-   "ratio": 2,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.16,
    "evidence": "moderate",
    "small_base": false,
    "cards": {
@@ -522,18 +557,32 @@
    "label": "Offer-led",
    "medium": "image",
    "A": {
-    "n": 5,
-    "share": 0.2632,
-    "ideas": 1,
+    "n": 19,
+    "share": 0.5588,
+    "ideas": 2,
     "median_days": 4,
-    "versions": 6,
+    "versions": 21,
     "founder": 0,
     "ad_ids": [
+     "1834502880967923",
+     "1607457968072305",
+     "1132468756231544",
+     "1159010787013015",
+     "1393915119319373",
+     "1519544103381152",
+     "2028656561121967",
+     "1780944676320269",
+     "1618360656272129",
      "2447533589388378",
      "3514919895347383",
      "1407990971415347",
      "2013639655972253",
-     "29016083868062139"
+     "29016083868062139",
+     "1881587892980225",
+     "1792517615158526",
+     "2265498897515277",
+     "1130830353051118",
+     "1722027479493044"
     ]
    },
    "B": {
@@ -548,10 +597,11 @@
    "status": "only_A",
    "lead": "A",
    "ratio": null,
-   "evidence": "thin",
+   "evidence": "moderate",
    "small_base": true,
    "cards": {
     "A": [
+     "1834502880967923",
      "2447533589388378"
     ],
     "B": []
@@ -562,16 +612,17 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 14,
-    "share": 0.7368,
-    "ideas": 11,
-    "median_days": 30.0,
-    "versions": 21,
+    "n": 15,
+    "share": 0.4412,
+    "ideas": 12,
+    "median_days": 30,
+    "versions": 22,
     "founder": 0,
     "ad_ids": [
      "909923322059807",
      "1939849083329283",
      "1594583851628685",
+     "1046920098205758",
      "1129518416116691",
      "933467106302386",
      "1693166149181935",
@@ -648,10 +699,10 @@
   ],
   "brands": {
    "A": {
-    "n": 11,
-    "n_video": 4,
-    "n_image": 7,
-    "ideas": 9
+    "n": 26,
+    "n_video": 17,
+    "n_image": 9,
+    "ideas": 22
    },
    "B": {
     "n": 5,
@@ -664,10 +715,11 @@
  "products": {
   "counts": {
    "A": {
-    "bags": 11,
-    "wallet": 10,
-    "luggage": 7,
-    "sale_no_product": 3
+    "bags": 26,
+    "wallet": 14,
+    "luggage": 13,
+    "sale_no_product": 3,
+    "accessories": 3
    },
    "B": {
     "phone_case": 9,
@@ -691,7 +743,8 @@
    "artist_case": "Artist-collection phone cases",
    "node": "Node wireless chargers",
    "site_moko_other": "Slings, travel accessories, tracker",
-   "site_do_other": "Watch bands, sleeves, chargers, stationery"
+   "site_do_other": "Watch bands, sleeves, chargers, stationery",
+   "accessories": "Laptop sleeves and a toiletry bag"
   },
   "site": {
    "fetched": "2026-12-03",
@@ -710,6 +763,12 @@
      "key": "luggage",
      "claim": "Transit range: \"3 Years Warranty\", TSA-approved lock; free airline damage cover with luggage; Transit Set of 3 ₹16,999 (₹38,999) on 3 Dec",
      "url": "https://mokobara.com/collections/explore-transit-luggage/products/the-transit-luggage-set-of-3"
+    },
+    {
+     "key": "accessories",
+     "claim": "Laptop sleeves and the toiletry bag: their pages were not among those read on 3 Dec",
+     "url": "https://mokobara.com/",
+     "status": "not_read"
     },
     {
      "key": "sale_no_product",
@@ -775,9 +834,47 @@
  "lean": {
   "A": {
    "all": {
-    "n": 31,
-    "ideas_total": 21,
+    "n": 59,
+    "ideas_total": 34,
     "top": [
+     {
+      "n": 14,
+      "versions": 15,
+      "longest_days": 5,
+      "products": [
+       "accessories",
+       "bags",
+       "luggage",
+       "wallet"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 20.67,
+      "lead_ad": "1834502880967923",
+      "rows": {
+       "I1": 14
+      },
+      "media": {
+       "image": 14
+      },
+      "idea": "MK-c33",
+      "ad_ids": [
+       "1834502880967923",
+       "1607457968072305",
+       "1132468756231544",
+       "1159010787013015",
+       "1393915119319373",
+       "1519544103381152",
+       "2028656561121967",
+       "1780944676320269",
+       "1618360656272129",
+       "1881587892980225",
+       "1792517615158526",
+       "2265498897515277",
+       "1130830353051118",
+       "1722027479493044"
+      ]
+     },
      {
       "n": 5,
       "versions": 6,
@@ -871,41 +968,86 @@
       "ad_ids": [
        "1594583851628685"
       ]
-     },
-     {
-      "n": 4,
-      "versions": 4,
-      "longest_days": 3,
-      "products": [
-       "bags",
-       "luggage"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 6.1,
-      "lead_ad": "1482740150489154",
-      "rows": {
-       "V4": 4
-      },
-      "media": {
-       "video": 4
-      },
-      "idea": "MK-c20",
-      "ad_ids": [
-       "1482740150489154",
-       "1489721833224639",
-       "1890081169096371",
-       "29041923218770272"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.1613,
-     "top3": 0.2258,
-     "top1_n": 5,
-     "top3_n": 7
+     "top1": 0.2373,
+     "top3": 0.339,
+     "top1_n": 14,
+     "top3_n": 20
     },
     "series": [
+     {
+      "n": 14,
+      "versions": 15,
+      "longest_days": 5,
+      "products": [
+       "accessories",
+       "bags",
+       "luggage",
+       "wallet"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 20.67,
+      "lead_ad": "1834502880967923",
+      "rows": {
+       "I1": 14
+      },
+      "media": {
+       "image": 14
+      },
+      "name": "Holiday Sale cards",
+      "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%.",
+      "ad_ids": [
+       "1130830353051118",
+       "1132468756231544",
+       "1159010787013015",
+       "1393915119319373",
+       "1519544103381152",
+       "1607457968072305",
+       "1618360656272129",
+       "1722027479493044",
+       "1780944676320269",
+       "1792517615158526",
+       "1834502880967923",
+       "1881587892980225",
+       "2028656561121967",
+       "2265498897515277"
+      ],
+      "share": 0.2373
+     },
+     {
+      "n": 6,
+      "versions": 9,
+      "longest_days": 200,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 5,
+      "score": 14.17,
+      "lead_ad": "909923322059807",
+      "rows": {
+       "I2": 4,
+       "V2": 2
+      },
+      "media": {
+       "image": 4,
+       "video": 2
+      },
+      "name": "Catalogue placeholders",
+      "note": "Six catalogue ads with an unfilled product-name headline: three May cards live 189 to 200 days, two Teriyaki films and a totes card from August.",
+      "ad_ids": [
+       "1046920098205758",
+       "1594583851628685",
+       "1741754800300370",
+       "1939849083329283",
+       "28158097393784899",
+       "909923322059807"
+      ],
+      "share": 0.1017
+     },
      {
       "n": 9,
       "versions": 10,
@@ -940,7 +1082,7 @@
        "29041923218770272",
        "3514919895347383"
       ],
-      "share": 0.2903
+      "share": 0.1525
      },
      {
       "n": 5,
@@ -968,7 +1110,7 @@
        "1939849083329283",
        "909923322059807"
       ],
-      "share": 0.1613
+      "share": 0.0847
      },
      {
       "n": 8,
@@ -1002,33 +1144,36 @@
        "878789688629860",
        "933467106302386"
       ],
-      "share": 0.2581
+      "share": 0.1356
      },
      {
-      "n": 3,
-      "versions": 5,
-      "longest_days": 200,
+      "n": 5,
+      "versions": 8,
+      "longest_days": 124,
       "products": [
        "bags"
       ],
       "cities": 0,
       "ideas": 3,
-      "score": 10.67,
-      "lead_ad": "909923322059807",
+      "score": 10.63,
+      "lead_ad": "1358325136280432",
       "rows": {
-       "I2": 3
+       "V3": 3,
+       "V2": 2
       },
       "media": {
-       "image": 3
+       "video": 5
       },
-      "name": "Catalogue placeholders",
-      "note": "Three backpack catalogue ads with an unfilled product-name headline, live 189 to 200 days, the oldest in the sample.",
+      "name": "Going Places sale ads",
+      "note": "Five ads started 6 Aug 2026 and still live 124 days later; three say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text.",
       "ad_ids": [
-       "1594583851628685",
-       "1939849083329283",
-       "909923322059807"
+       "1063829719552611",
+       "1358325136280432",
+       "1718748366086703",
+       "1741754800300370",
+       "28158097393784899"
       ],
-      "share": 0.0968
+      "share": 0.0847
      },
      {
       "n": 5,
@@ -1058,7 +1203,34 @@
        "1945273759767684",
        "2279621895937402"
       ],
-      "share": 0.1613
+      "share": 0.0847
+     },
+     {
+      "n": 4,
+      "versions": 4,
+      "longest_days": 28,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 4.93,
+      "lead_ad": "1486824106887434",
+      "rows": {
+       "V2": 4
+      },
+      "media": {
+       "video": 4
+      },
+      "name": "Belle Tote films",
+      "note": "Four silent films of 24 to 28 seconds, four different women with the Croquette edition tote in olive or brown, started 10 Nov to 29 Nov 2026; no price, no sale, no caption.",
+      "ad_ids": [
+       "1486824106887434",
+       "2661078821012672",
+       "29859224050380639",
+       "4545861875685886"
+      ],
+      "share": 0.0678
      },
      {
       "n": 3,
@@ -1086,13 +1258,38 @@
        "1713882737000808",
        "1818147429651588"
       ],
-      "share": 0.0968
+      "share": 0.0508
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 7,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 2.23,
+      "lead_ad": "1168035819138519",
+      "rows": {
+       "V3": 2
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "Beetle Toggle creator videos",
+      "note": "Two creator-style Beetle videos on 1 and 2 Dec 2026, an unboxing with sound and a hands-only film with bullet captions; no price.",
+      "ad_ids": [
+       "1027588722978907",
+       "1168035819138519"
+      ],
+      "share": 0.0339
      }
     ]
    },
    "focus": {
-    "n": 11,
-    "ideas_total": 9,
+    "n": 26,
+    "ideas_total": 22,
     "top": [
      {
       "n": 1,
@@ -1161,59 +1358,90 @@
       ]
      },
      {
-      "n": 3,
+      "n": 2,
       "versions": 3,
-      "longest_days": 3,
+      "longest_days": 124,
       "products": [
        "bags"
       ],
       "cities": 0,
       "ideas": 1,
-      "score": 3.1,
-      "lead_ad": "1482740150489154",
+      "score": 6.63,
+      "lead_ad": "1718748366086703",
       "rows": {
-       "V4": 3
+       "V3": 2
       },
       "media": {
-       "video": 3
+       "video": 2
       },
-      "idea": "MK-c20",
+      "idea": "MK-c29",
       "ad_ids": [
-       "1482740150489154",
-       "1489721833224639",
-       "29041923218770272"
+       "1718748366086703",
+       "1063829719552611"
       ]
      },
      {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 10,
+      "n": 2,
+      "versions": 3,
+      "longest_days": 124,
       "products": [
        "bags"
       ],
       "cities": 0,
       "ideas": 1,
-      "score": 1.33,
-      "lead_ad": "1771069263997569",
+      "score": 6.63,
+      "lead_ad": "28158097393784899",
       "rows": {
-       "I2": 1
+       "V2": 2
       },
       "media": {
-       "image": 1
+       "video": 2
       },
-      "idea": "MK-c06",
+      "idea": "MK-c23",
       "ad_ids": [
-       "1771069263997569"
+       "28158097393784899",
+       "1741754800300370"
       ]
      }
     ],
     "concentration": {
-     "top1": 0.0909,
-     "top3": 0.2727,
+     "top1": 0.0385,
+     "top3": 0.1154,
      "top1_n": 1,
      "top3_n": 3
     },
     "series": [
+     {
+      "n": 6,
+      "versions": 9,
+      "longest_days": 200,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 5,
+      "score": 14.17,
+      "lead_ad": "909923322059807",
+      "rows": {
+       "I2": 4,
+       "V2": 2
+      },
+      "media": {
+       "image": 4,
+       "video": 2
+      },
+      "name": "Catalogue placeholders",
+      "note": "Six catalogue ads with an unfilled product-name headline: three May cards live 189 to 200 days, two Teriyaki films and a totes card from August.",
+      "ad_ids": [
+       "1046920098205758",
+       "1594583851628685",
+       "1741754800300370",
+       "1939849083329283",
+       "28158097393784899",
+       "909923322059807"
+      ],
+      "share": 0.2308
+     },
      {
       "n": 5,
       "versions": 7,
@@ -1240,33 +1468,63 @@
        "1939849083329283",
        "909923322059807"
       ],
-      "share": 0.4545
+      "share": 0.1923
      },
      {
-      "n": 3,
-      "versions": 5,
-      "longest_days": 200,
+      "n": 5,
+      "versions": 8,
+      "longest_days": 124,
       "products": [
        "bags"
       ],
       "cities": 0,
       "ideas": 3,
-      "score": 10.67,
-      "lead_ad": "909923322059807",
+      "score": 10.63,
+      "lead_ad": "1358325136280432",
       "rows": {
-       "I2": 3
+       "V3": 3,
+       "V2": 2
       },
       "media": {
-       "image": 3
+       "video": 5
       },
-      "name": "Catalogue placeholders",
-      "note": "Three backpack catalogue ads with an unfilled product-name headline, live 189 to 200 days, the oldest in the sample.",
+      "name": "Going Places sale ads",
+      "note": "Five ads started 6 Aug 2026 and still live 124 days later; three say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text.",
       "ad_ids": [
-       "1594583851628685",
-       "1939849083329283",
-       "909923322059807"
+       "1063829719552611",
+       "1358325136280432",
+       "1718748366086703",
+       "1741754800300370",
+       "28158097393784899"
       ],
-      "share": 0.2727
+      "share": 0.1923
+     },
+     {
+      "n": 4,
+      "versions": 4,
+      "longest_days": 28,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 4.93,
+      "lead_ad": "1486824106887434",
+      "rows": {
+       "V2": 4
+      },
+      "media": {
+       "video": 4
+      },
+      "name": "Belle Tote films",
+      "note": "Four silent films of 24 to 28 seconds, four different women with the Croquette edition tote in olive or brown, started 10 Nov to 29 Nov 2026; no price, no sale, no caption.",
+      "ad_ids": [
+       "1486824106887434",
+       "2661078821012672",
+       "29859224050380639",
+       "4545861875685886"
+      ],
+      "share": 0.1538
      },
      {
       "n": 4,
@@ -1295,15 +1553,65 @@
        "1489721833224639",
        "29041923218770272"
       ],
-      "share": 0.3636
+      "share": 0.1538
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 7,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 2.23,
+      "lead_ad": "1168035819138519",
+      "rows": {
+       "V3": 2
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "Beetle Toggle creator videos",
+      "note": "Two creator-style Beetle videos on 1 and 2 Dec 2026, an unboxing with sound and a hands-only film with bullet captions; no price.",
+      "ad_ids": [
+       "1027588722978907",
+       "1168035819138519"
+      ],
+      "share": 0.0769
      }
     ]
    },
    "by_product": {
     "wallet": {
-     "n": 10,
-     "ideas_total": 7,
+     "n": 14,
+     "ideas_total": 8,
      "top": [
+      {
+       "n": 4,
+       "versions": 4,
+       "longest_days": 5,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.17,
+       "lead_ad": "2028656561121967",
+       "rows": {
+        "I1": 4
+       },
+       "media": {
+        "image": 4
+       },
+       "idea": "MK-c33",
+       "ad_ids": [
+        "2028656561121967",
+        "2265498897515277",
+        "1130830353051118",
+        "1722027479493044"
+       ]
+      },
       {
        "n": 2,
        "versions": 3,
@@ -1393,36 +1701,13 @@
        "ad_ids": [
         "878789688629860"
        ]
-      },
-      {
-       "n": 2,
-       "versions": 2,
-       "longest_days": 4,
-       "products": [
-        "wallet"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 2.13,
-       "lead_ad": "2013639655972253",
-       "rows": {
-        "I1": 2
-       },
-       "media": {
-        "image": 2
-       },
-       "idea": "MK-c21",
-       "ad_ids": [
-        "2013639655972253",
-        "29016083868062139"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.2,
-      "top3": 0.5,
-      "top1_n": 2,
-      "top3_n": 5
+      "top1": 0.2857,
+      "top3": 0.5714,
+      "top1_n": 4,
+      "top3_n": 8
      },
      "series": [
       {
@@ -1457,7 +1742,34 @@
         "878789688629860",
         "933467106302386"
        ],
-       "share": 0.8
+       "share": 0.5714
+      },
+      {
+       "n": 4,
+       "versions": 4,
+       "longest_days": 5,
+       "products": [
+        "wallet"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.17,
+       "lead_ad": "2028656561121967",
+       "rows": {
+        "I1": 4
+       },
+       "media": {
+        "image": 4
+       },
+       "name": "Holiday Sale cards",
+       "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%.",
+       "ad_ids": [
+        "1130830353051118",
+        "1722027479493044",
+        "2028656561121967",
+        "2265498897515277"
+       ],
+       "share": 0.2857
       },
       {
        "n": 2,
@@ -1482,14 +1794,41 @@
         "2013639655972253",
         "29016083868062139"
        ],
-       "share": 0.2
+       "share": 0.1429
       }
      ]
     },
     "luggage": {
-     "n": 7,
-     "ideas_total": 6,
+     "n": 13,
+     "ideas_total": 7,
      "top": [
+      {
+       "n": 6,
+       "versions": 7,
+       "longest_days": 5,
+       "products": [
+        "luggage"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.67,
+       "lead_ad": "1834502880967923",
+       "rows": {
+        "I1": 6
+       },
+       "media": {
+        "image": 6
+       },
+       "idea": "MK-c33",
+       "ad_ids": [
+        "1834502880967923",
+        "1607457968072305",
+        "1159010787013015",
+        "1393915119319373",
+        "1780944676320269",
+        "1881587892980225"
+       ]
+      },
       {
        "n": 2,
        "versions": 3,
@@ -1578,37 +1917,44 @@
        "ad_ids": [
         "1599986681883967"
        ]
-      },
+      }
+     ],
+     "concentration": {
+      "top1": 0.4615,
+      "top3": 0.6923,
+      "top1_n": 6,
+      "top3_n": 9
+     },
+     "series": [
       {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 3,
+       "n": 6,
+       "versions": 7,
+       "longest_days": 5,
        "products": [
         "luggage"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 1.1,
-       "lead_ad": "1890081169096371",
+       "score": 6.67,
+       "lead_ad": "1834502880967923",
        "rows": {
-        "V4": 1
+        "I1": 6
        },
        "media": {
-        "video": 1
+        "image": 6
        },
-       "idea": "MK-c20",
+       "name": "Holiday Sale cards",
+       "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%.",
        "ad_ids": [
-        "1890081169096371"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 0.2857,
-      "top3": 0.5714,
-      "top1_n": 2,
-      "top3_n": 4
-     },
-     "series": [
+        "1159010787013015",
+        "1393915119319373",
+        "1607457968072305",
+        "1780944676320269",
+        "1834502880967923",
+        "1881587892980225"
+       ],
+       "share": 0.4615
+      },
       {
        "n": 4,
        "versions": 4,
@@ -1635,7 +1981,7 @@
         "1599986681883967",
         "2279621895937402"
        ],
-       "share": 0.5714
+       "share": 0.3077
       },
       {
        "n": 3,
@@ -1663,7 +2009,7 @@
         "2447533589388378",
         "3514919895347383"
        ],
-       "share": 0.4286
+       "share": 0.2308
       }
      ]
     },
@@ -1749,6 +2095,70 @@
         "1470837681915878",
         "1713882737000808",
         "1818147429651588"
+       ],
+       "share": 1.0
+      }
+     ]
+    },
+    "accessories": {
+     "n": 3,
+     "ideas_total": 1,
+     "top": [
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 5,
+       "products": [
+        "accessories"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.17,
+       "lead_ad": "1132468756231544",
+       "rows": {
+        "I1": 3
+       },
+       "media": {
+        "image": 3
+       },
+       "idea": "MK-c33",
+       "ad_ids": [
+        "1132468756231544",
+        "1618360656272129",
+        "1792517615158526"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 1.0,
+      "top3": 1.0,
+      "top1_n": 3,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 5,
+       "products": [
+        "accessories"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.17,
+       "lead_ad": "1132468756231544",
+       "rows": {
+        "I1": 3
+       },
+       "media": {
+        "image": 3
+       },
+       "name": "Holiday Sale cards",
+       "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%.",
+       "ad_ids": [
+        "1132468756231544",
+        "1618360656272129",
+        "1792517615158526"
        ],
        "share": 1.0
       }
@@ -2997,7 +3407,20 @@
    "MK-c18": "Warehouse aisle where boxes and suitcases tumble",
    "MK-c19": "Fake \"Sensitive Content\" warning, \"deals are unrealistic\"",
    "MK-c20": "Receipt printer prints a Black Friday price (animated)",
-   "MK-c21": "Receipt card, a Black Friday price on a named product (still)"
+   "MK-c21": "Receipt card, a Black Friday price on a named product (still)",
+   "MK-c22": "Silent city-walk film for the Belle Tote, brown, grey coat",
+   "MK-c23": "Teriyaki Backpack street film, catalogue ad",
+   "MK-c24": "ASMR unboxing of the Beetle Toggle, \"details I notice as a designer\"",
+   "MK-c25": "\"Sorcery\" review of the Transit Autopilot, \"#collab\"",
+   "MK-c26": "Belle Tote studio film, olive, black blazer",
+   "MK-c27": "Astrid Tote \"not just a bag\", coffee shop to office",
+   "MK-c28": "Belle Tote studio film, brown, grey suit",
+   "MK-c29": "Work Backpack, \"my entire life spread across a table\"",
+   "MK-c30": "Teleporter Toggle silent demo with counted pockets",
+   "MK-c31": "Beetle Toggle hands-only, bullet captions, \"take this as a sign\"",
+   "MK-c32": "Belle Tote city film with a mokobara paper bag, olive",
+   "MK-c33": "Holiday Sale card, price struck on a named product (green argyle)",
+   "MK-c34": "Totes and handbags catalogue card, plain product shot"
   },
   "B": {
    "DO-c01": "Silent studio pack-up, Taiga Backpack",
@@ -3037,11 +3460,30 @@
   "recut_points": 2,
   "small_base": 10
  },
- "table_stakes": [],
+ "table_stakes": [
+  "V2"
+ ],
  "now": {
   "A": {
-   "n": 28,
+   "n": 48,
    "ad_ids": [
+    "1130830353051118",
+    "1722027479493044",
+    "1881587892980225",
+    "1792517615158526",
+    "2265498897515277",
+    "1834502880967923",
+    "1607457968072305",
+    "1132468756231544",
+    "1159010787013015",
+    "1393915119319373",
+    "1519544103381152",
+    "2028656561121967",
+    "1780944676320269",
+    "1618360656272129",
+    "1027588722978907",
+    "1168035819138519",
+    "29859224050380639",
     "2279621895937402",
     "1208699715201102",
     "1012290901232963",
@@ -3063,6 +3505,9 @@
     "1771069263997569",
     "2165847847350860",
     "1850971816029084",
+    "2661078821012672",
+    "4545861875685886",
+    "1486824106887434",
     "1124103903331394",
     "1129518416116691",
     "1021945340935116",
@@ -3072,12 +3517,12 @@
     "878789688629860"
    ],
    "by_row": {
+    "I1": 19,
+    "V3": 7,
+    "V2": 5,
     "V1": 1,
-    "V3": 5,
     "V4": 5,
-    "I2": 11,
-    "I1": 5,
-    "V2": 1
+    "I2": 11
    }
   },
   "B": {
@@ -3117,8 +3562,10 @@
  "launches": {
   "A": {
    "2026-05": 3,
-   "2026-10": 6,
-   "2026-11": 22
+   "2026-08": 6,
+   "2026-10": 8,
+   "2026-11": 26,
+   "2026-12": 16
   },
   "B": {
    "2026-07": 1,
@@ -3130,12 +3577,12 @@
  },
  "creatives": {
   "A": {
-   "ads": 31,
-   "versions": 40,
-   "video_ads": 12,
-   "videos": 12,
-   "image_ads": 19,
-   "images": 15
+   "ads": 59,
+   "versions": 72,
+   "video_ads": 25,
+   "videos": 23,
+   "image_ads": 34,
+   "images": 29
   },
   "B": {
    "ads": 30,
@@ -3148,6 +3595,25 @@
  },
  "clusters": {
   "A": [
+   {
+    "from": "2026-08-06",
+    "to": "2026-08-06",
+    "n": 5,
+    "ad_ids": [
+     "1063829719552611",
+     "1358325136280432",
+     "1718748366086703",
+     "1741754800300370",
+     "28158097393784899"
+    ],
+    "peak": [
+     "2026-08-06",
+     5
+    ],
+    "products": {
+     "bags": 5
+    }
+   },
    {
     "from": "2026-10-24",
     "to": "2026-10-24",
@@ -3169,20 +3635,23 @@
     }
    },
    {
-    "from": "2026-11-13",
+    "from": "2026-11-10",
     "to": "2026-11-13",
-    "n": 3,
+    "n": 6,
     "ad_ids": [
+     "1486824106887434",
+     "4545861875685886",
      "1771069263997569",
      "1850971816029084",
-     "2165847847350860"
+     "2165847847350860",
+     "2661078821012672"
     ],
     "peak": [
      "2026-11-13",
-     3
+     4
     ],
     "products": {
-     "bags": 2,
+     "bags": 5,
      "wallet": 1
     }
    },
@@ -3219,6 +3688,40 @@
      "bags": 6,
      "sale_no_product": 3,
      "wallet": 2
+    }
+   },
+   {
+    "from": "2026-11-29",
+    "to": "2026-12-05",
+    "n": 17,
+    "ad_ids": [
+     "29859224050380639",
+     "1168035819138519",
+     "1027588722978907",
+     "1132468756231544",
+     "1159010787013015",
+     "1393915119319373",
+     "1519544103381152",
+     "1607457968072305",
+     "1618360656272129",
+     "1780944676320269",
+     "1834502880967923",
+     "2028656561121967",
+     "1792517615158526",
+     "1881587892980225",
+     "2265498897515277",
+     "1130830353051118",
+     "1722027479493044"
+    ],
+    "peak": [
+     "2026-12-03",
+     9
+    ],
+    "products": {
+     "luggage": 6,
+     "bags": 4,
+     "wallet": 4,
+     "accessories": 3
     }
    }
   ],
@@ -3289,15 +3792,15 @@
   "hook": {
    "A": {
     "video": {
+     "visual_only": 11,
+     "story_open": 5,
      "callout": 5,
-     "offer": 4,
-     "visual_only": 2,
-     "story_open": 1
+     "offer": 4
     },
     "image": {
+     "offer": 19,
      "callout": 8,
-     "visual_only": 6,
-     "offer": 5
+     "visual_only": 7
     }
    },
    "B": {
@@ -3312,8 +3815,8 @@
   },
   "offer": {
    "A": {
-    "discount": 17,
-    "none": 8,
+    "discount": 34,
+    "none": 19,
     "price_from": 5,
     "free": 1
    },
@@ -3324,9 +3827,9 @@
   },
   "angle": {
    "A": {
-    "price_value": 14,
-    "quality_design": 9,
-    "feature": 6,
+    "price_value": 28,
+    "quality_design": 16,
+    "feature": 13,
     "convenience_speed": 1,
     "identity": 1
    },
@@ -3340,7 +3843,7 @@
   },
   "language": {
    "A": {
-    "english": 31
+    "english": 59
    },
    "B": {
     "english": 26,
@@ -3350,10 +3853,11 @@
   },
   "production": {
    "A": {
-    "designed_static": 19,
-    "phone_lofi": 5,
+    "designed_static": 34,
+    "phone_lofi": 10,
+    "high_film": 8,
     "animation_craft": 4,
-    "high_film": 2,
+    "studio": 2,
     "ai_or_stock": 1
    },
    "B": {
@@ -3364,10 +3868,10 @@
   },
   "face": {
    "A": {
-    "actor_model": 21,
-    "none": 5,
-    "presenter": 3,
-    "creator": 2
+    "actor_model": 41,
+    "none": 8,
+    "presenter": 7,
+    "creator": 3
    },
    "B": {
     "actor_model": 7,
@@ -3380,14 +3884,14 @@
   },
   "destination": {
    "A": {
-    "web": 31
+    "web": 59
    },
    "B": {
     "web": 30
    }
   },
   "deadline": {
-   "A": 0,
+   "A": 2,
    "B": 0
   },
   "campaign_tags": {
@@ -3398,11 +3902,11 @@
  "pacing": {
   "A": {
    "all": {
-    "videos": 12,
-    "duration_s": 24.15,
-    "cuts_per_10s": 2.96,
-    "wpm": 28.5,
-    "first_cut_s": 4.73
+    "videos": 23,
+    "duration_s": 27.5,
+    "cuts_per_10s": 4.35,
+    "wpm": 7,
+    "first_cut_s": 2.5
    },
    "by_row": {
     "V1": {
@@ -3413,18 +3917,18 @@
      "first_cut_s": 10.17
     },
     "V2": {
-     "videos": 1,
-     "duration_s": 32.7,
-     "cuts_per_10s": 13.44,
-     "wpm": 0,
-     "first_cut_s": 1.25
+     "videos": 6,
+     "duration_s": 26.6,
+     "cuts_per_10s": 10.54,
+     "wpm": 0.0,
+     "first_cut_s": 2.45
     },
     "V3": {
-     "videos": 5,
-     "duration_s": 31.7,
+     "videos": 11,
+     "duration_s": 37.2,
      "cuts_per_10s": 4.35,
-     "wpm": 201,
-     "first_cut_s": 4.73
+     "wpm": 194,
+     "first_cut_s": 2.47
     },
     "V4": {
      "videos": 5,
@@ -3478,140 +3982,184 @@
  "standouts": {
   "A": [
    {
-    "ad_id": "1482740150489154",
-    "row": "V4",
-    "idea": "MK-c20",
-    "score": 3.1,
+    "ad_id": "1718748366086703",
+    "row": "V3",
+    "idea": "MK-c29",
+    "score": 6.63,
     "why": "",
     "frames": [
      {
       "t": 0,
-      "still": "videos/1689901169384317/still00_0s.jpg",
-      "spoken": ""
+      "still": "videos/730039376644377/still00_0s.jpg",
+      "spoken": "This is my entire life spread across on a table."
      },
      {
       "t": 0.5,
-      "still": "videos/1689901169384317/still01_0.5s.jpg",
-      "spoken": ""
+      "still": "videos/730039376644377/still01_0.5s.jpg",
+      "spoken": "This is my entire life spread across on a table.",
+      "spoken_repeat": true
      },
      {
       "t": 1,
-      "still": "videos/1689901169384317/still02_1s.jpg",
-      "spoken": ""
+      "still": "videos/730039376644377/still02_1s.jpg",
+      "spoken": "This is my entire life spread across on a table.",
+      "spoken_repeat": true
      },
      {
       "t": 2,
-      "still": "videos/1689901169384317/still03_2s.jpg",
-      "spoken": ""
+      "still": "videos/730039376644377/still03_2s.jpg",
+      "spoken": "This is my entire life spread across on a table.",
+      "spoken_repeat": true
      },
      {
       "t": 3,
-      "still": "videos/1689901169384317/still04_3s.jpg",
+      "still": "videos/730039376644377/still04_3s.jpg",
+      "spoken": "I'm traveling with this everyday,"
+     },
+     {
+      "t": 6.5,
+      "still": "videos/730039376644377/still05_6.5s.jpg",
+      "spoken": "especially on shoots, sometimes a little scary."
+     },
+     {
+      "t": 11.4,
+      "still": "videos/730039376644377/still06_11.4s.jpg",
+      "spoken": "And that's when I found the solution."
+     },
+     {
+      "t": 15.9,
+      "still": "videos/730039376644377/still07_15.9s.jpg",
+      "spoken": "without having to worry about my gear every four seconds."
+     },
+     {
+      "t": 18,
+      "still": "videos/730039376644377/still08_18s.jpg",
+      "spoken": "And as someone who loves good design,"
+     },
+     {
+      "t": 19.4,
+      "still": "videos/730039376644377/still09_19.4s.jpg",
+      "spoken": "I just couldn't resist when I saw this."
+     },
+     {
+      "t": 21,
+      "still": "videos/730039376644377/still10_21s.jpg",
+      "spoken": "It's almost like an organization cheat code."
+     },
+     {
+      "t": 21.8,
+      "still": "videos/730039376644377/still11_21.8s.jpg",
+      "spoken": "It's almost like an organization cheat code.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 24.7,
+      "still": "videos/730039376644377/still12_24.7s.jpg",
+      "spoken": "The neatest tech department perfectly padded"
+     },
+     {
+      "t": 28.2,
+      "still": "videos/730039376644377/still13_28.2s.jpg",
+      "spoken": "or a client meeting, it's my daily driver."
+     },
+     {
+      "t": 30.2,
+      "still": "videos/730039376644377/still14_30.2s.jpg",
       "spoken": ""
      },
      {
-      "t": 4.8,
-      "still": "videos/1689901169384317/still05_4.8s.jpg",
-      "spoken": ""
+      "t": 37.8,
+      "still": "videos/730039376644377/still15_37.8s.jpg",
+      "spoken": "you need to check this out."
      }
     ]
    },
    {
-    "ad_id": "1945273759767684",
-    "row": "V3",
-    "idea": "MK-c05",
-    "score": 1.13,
+    "ad_id": "28158097393784899",
+    "row": "V2",
+    "idea": "MK-c23",
+    "score": 6.63,
     "why": "",
     "frames": [
      {
       "t": 0,
-      "still": "videos/1349114880556557/still00_0s.jpg",
-      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag."
+      "still": "videos/1130989469001850/still00_0s.jpg",
+      "spoken": ""
      },
      {
       "t": 0.5,
-      "still": "videos/1349114880556557/still01_0.5s.jpg",
-      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag.",
-      "spoken_repeat": true
+      "still": "videos/1130989469001850/still01_0.5s.jpg",
+      "spoken": ""
      },
      {
       "t": 1,
-      "still": "videos/1349114880556557/still02_1s.jpg",
-      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag.",
-      "spoken_repeat": true
+      "still": "videos/1130989469001850/still02_1s.jpg",
+      "spoken": ""
      },
      {
       "t": 2,
-      "still": "videos/1349114880556557/still03_2s.jpg",
-      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag.",
-      "spoken_repeat": true
+      "still": "videos/1130989469001850/still03_2s.jpg",
+      "spoken": ""
      },
      {
       "t": 3,
-      "still": "videos/1349114880556557/still04_3s.jpg",
-      "spoken": "Okay, the Mo Khabarablack Friday sale is here and I may have just gone my next everyday bag.",
-      "spoken_repeat": true
+      "still": "videos/1130989469001850/still04_3s.jpg",
+      "spoken": ""
      },
      {
-      "t": 4.8,
-      "still": "videos/1349114880556557/still05_4.8s.jpg",
-      "spoken": "This is the Astrid tote and hair's wirem obsessed."
+      "t": 4.4,
+      "still": "videos/1130989469001850/still05_4.4s.jpg",
+      "spoken": ""
      },
      {
-      "t": 6.1,
-      "still": "videos/1349114880556557/still06_6.1s.jpg",
-      "spoken": "This is the Astrid tote and hair's wirem obsessed.",
-      "spoken_repeat": true
+      "t": 5.5,
+      "still": "videos/1130989469001850/still06_5.5s.jpg",
+      "spoken": ""
      },
      {
-      "t": 6.9,
-      "still": "videos/1349114880556557/still07_6.9s.jpg",
-      "spoken": "This is the Astrid tote and hair's wirem obsessed.",
-      "spoken_repeat": true
+      "t": 6.4,
+      "still": "videos/1130989469001850/still07_6.4s.jpg",
+      "spoken": ""
      },
      {
-      "t": 13.2,
-      "still": "videos/1349114880556557/still08_13.2s.jpg",
-      "spoken": "and has pockets for all the little things I'm always losing."
+      "t": 7.6,
+      "still": "videos/1130989469001850/still08_7.6s.jpg",
+      "spoken": ""
      },
      {
-      "t": 14.2,
-      "still": "videos/1349114880556557/still09_14.2s.jpg",
-      "spoken": "and has pockets for all the little things I'm always losing.",
-      "spoken_repeat": true
+      "t": 9.6,
+      "still": "videos/1130989469001850/still09_9.6s.jpg",
+      "spoken": ""
      },
      {
-      "t": 20.2,
-      "still": "videos/1349114880556557/still10_20.2s.jpg",
-      "spoken": "For my bottle, so it doesn't tumble around and a key holder, so I find my keys in seconds."
+      "t": 11,
+      "still": "videos/1130989469001850/still10_11s.jpg",
+      "spoken": ""
      },
      {
-      "t": 22,
-      "still": "videos/1349114880556557/still11_22s.jpg",
-      "spoken": "For my bottle, so it doesn't tumble around and a key holder, so I find my keys in seconds.",
-      "spoken_repeat": true
+      "t": 12.8,
+      "still": "videos/1130989469001850/still11_12.8s.jpg",
+      "spoken": ""
      },
      {
-      "t": 22.8,
-      "still": "videos/1349114880556557/still12_22.8s.jpg",
-      "spoken": "And third, is she enough to take from work straight to the weekend plans?"
+      "t": 13.8,
+      "still": "videos/1130989469001850/still12_13.8s.jpg",
+      "spoken": ""
      },
      {
-      "t": 24.8,
-      "still": "videos/1349114880556557/still13_24.8s.jpg",
-      "spoken": "And third, is she enough to take from work straight to the weekend plans?",
-      "spoken_repeat": true
+      "t": 14.8,
+      "still": "videos/1130989469001850/still13_14.8s.jpg",
+      "spoken": ""
      },
      {
-      "t": 25.5,
-      "still": "videos/1349114880556557/still14_25.5s.jpg",
-      "spoken": "And third, is she enough to take from work straight to the weekend plans?",
-      "spoken_repeat": true
+      "t": 15.9,
+      "still": "videos/1130989469001850/still14_15.9s.jpg",
+      "spoken": ""
      },
      {
-      "t": 31.4,
-      "still": "videos/1349114880556557/still15_31.4s.jpg",
-      "spoken": "Take this as a sign shop."
+      "t": 26,
+      "still": "videos/1130989469001850/still15_26s.jpg",
+      "spoken": ""
      }
     ]
    }
@@ -5320,9 +5868,1412 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "image": 1
+    "image": 1,
+    "all": 1
    },
    "product_key": "bags",
+   "city": null
+  },
+  "2138189536906537": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "FITS UP TO A 15.6'' LAPTOP (first caption, at 7.8 s; the first 3 seconds have no words)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "MK-c30",
+    "product": "Teleporter Toggle Backpack, 6 pockets",
+    "one_line": "A silent studio demo counts the Teleporter Toggle pockets by caption and shows the laptop sleeve, expansion and airstrap.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 64,
+   "versions": 1,
+   "start_date": "2026-10-05",
+   "link": "https://www.facebook.com/ads/library/?id=2138189536906537",
+   "still": "videos/943644441693776/still02_1s.jpg",
+   "hook_text": "FITS UP TO A 15.6'' LAPTOP (first caption, at 7.8 s; the first 3 seconds have no words)",
+   "headline": "Teleporter Toggle Backpack",
+   "body": "A pocket for every situation you’ll be in this week. Meet Teleporter Toggle - designed to keep phasing between places.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "PF EnRaan------------",
+   "asset": "943644441693776",
+   "sample_views": {
+    "all": 2
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1718748366086703": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "This is my entire life spread across on a table.",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c29",
+    "product": "Work Backpack, Going Places sale",
+    "one_line": "A man lays out his work gear, then shows how the Work Backpack holds a laptop and tech; ad text says up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "offer",
+     "deadline",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 124,
+   "versions": 2,
+   "start_date": "2026-08-06",
+   "link": "https://www.facebook.com/ads/library/?id=1718748366086703",
+   "still": "videos/730039376644377/still02_1s.jpg",
+   "hook_text": "This is my entire life spread across on a table.",
+   "headline": "The Work Backpack",
+   "body": "Before August slips away, go on a little trip. Up to 50% off at the Going Places Sale",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "This is my entire life spread across on a table. I'm traveling with this everyday, especially on shoots, sometimes a little scary. And honestly, I've been searching for a new backpack for a long time. And that's when I found the solution. Something that I've been looking for a long time, without having to worry about my gear every four seconds. And as someone who loves good design, I just couldn't resist when I saw this. It's almost like an organization cheat code. The neatest tech department perfectly padded and honestly looks dumb. So it doesn't matter if I'm heading to a shoot or a client meeting, it's my daily driver. So if you're someone like me who wants to carry the equipment without any worry, and especially without compromising on the look, you need to check this out.",
+   "asset": "730039376644377",
+   "sample_views": {
+    "all": 3
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1063829719552611": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "This is my entire life spread across on a table.",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c29",
+    "product": "Work Backpack, Going Places sale",
+    "one_line": "A man lays out his work gear, then shows how the Work Backpack holds a laptop and tech; ad text says up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "offer",
+     "deadline",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 124,
+   "versions": 1,
+   "start_date": "2026-08-06",
+   "link": "https://www.facebook.com/ads/library/?id=1063829719552611",
+   "still": "videos/730039376644377/still02_1s.jpg",
+   "hook_text": "This is my entire life spread across on a table.",
+   "headline": "The Work Backpack",
+   "body": "Before August slips away, go on a little trip. Up to 50% off at the Going Places Sale",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "This is my entire life spread across on a table. I'm traveling with this everyday, especially on shoots, sometimes a little scary. And honestly, I've been searching for a new backpack for a long time. And that's when I found the solution. Something that I've been looking for a long time, without having to worry about my gear every four seconds. And as someone who loves good design, I just couldn't resist when I saw this. It's almost like an organization cheat code. The neatest tech department perfectly padded and honestly looks dumb. So it doesn't matter if I'm heading to a shoot or a client meeting, it's my daily driver. So if you're someone like me who wants to carry the equipment without any worry, and especially without compromising on the look, you need to check this out.",
+   "asset": "730039376644377",
+   "sample_views": {
+    "all": 4
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1089733583942274": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "ad text ends '#collab' (partnership hashtag); no handle or name shown",
+    "hook": "story_open",
+    "hook_text": "I don't know what sorcery Mokobara is doing with the Transit Autopilot backpack because I've been able to fit all of this stuff.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "MK-c25",
+    "product": "Transit Autopilot backpack, tech sections",
+    "one_line": "A man in a cap tests how much gear (drones, tablet, power bank) the Transit Autopilot takes and tours its sleeves and pockets.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "row",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 59,
+   "versions": 1,
+   "start_date": "2026-10-10",
+   "link": "https://www.facebook.com/ads/library/?id=1089733583942274",
+   "still": "videos/1373702911604232/still02_1s.jpg",
+   "hook_text": "I don't know what sorcery Mokobara is doing with the Transit Autopilot backpack because I've been able to fit all of this stuff.",
+   "headline": "",
+   "body": "As much of a meticulous packer as I am, the @mokobara Transit Autopilot deserves the credit here. Everything I’ve thrown at it fits, whether it’s a short trip or everyday carry.\n\n#collab",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "I don't know what Sorcery Mochabara is doing with the transit autopilot backpack because I've been able to fit all of this stuff. In this backpack it's ridiculous. The clamsher design opens super wide for easy packing and better visibility and they've even added two pockets here. My favorite part, the tech section. The laptop sleeve is elevated to inches from the base, you know what, drop your bag as much as you want your laptop is well protected. Another sleeve for an iPad, hell, I could even fit my second drone here and in the additional pocket for chargers, power banks etc. The bottle pocket is collapsible which is a nice detail, whether shoulder straps are 20 degrees at shape to follow the natural cover for shoulders. It's made with nylon and vegan leather, it looks good, it is really well-built and you know what I would easily be able to do a short trip with this as well. Nice to eat on Mochabara and cheers.",
+   "asset": "1373702911604232",
+   "sample_views": {
+    "all": 5
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1046920098205758": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words on the image; the only text is the brand name on the bag)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c34",
+    "product": "Totes and handbags collection, catalogue card",
+    "one_line": "A plain white-background product shot of a small cream canvas and black leather handbag, with ad text about totes for every hour.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 116,
+   "versions": 1,
+   "start_date": "2026-08-14",
+   "link": "https://www.facebook.com/ads/library/?id=1046920098205758",
+   "still": "images/1046920098205758.jpg",
+   "hook_text": "(no words on the image; the only text is the brand name on the bag)",
+   "headline": "{{product.name}}",
+   "body": "Shop totes designed to work round the clock ⌚ From morning meetings to movie night.",
+   "link_description": "Shop stylish tote bags and handbags for everyday use. Explore office, laptop and leather totes designed for modern carry. Deep discounts, easy returns, and warranty.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 6
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1358325136280432": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "My Mokobara tote is not just a bag.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c27",
+    "product": "Astrid Tote, Going Places sale",
+    "one_line": "A woman voices a day of use for the Astrid Tote (coffee shop, office, gym, car); the ad text carries up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "offer",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 124,
+   "versions": 2,
+   "start_date": "2026-08-06",
+   "link": "https://www.facebook.com/ads/library/?id=1358325136280432",
+   "still": "videos/1896570884099141/still02_1s.jpg",
+   "hook_text": "My Mokobara tote is not just a bag.",
+   "headline": "The Astrid Tote",
+   "body": "If the world is your oyster, we’ll be your plus-one. Up to 50% off at the Going Places sale.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "My mocha baratoat is not just a bag. It's my coffee shop. All I need to do is pull out my tumbler, this day's secure, and this bottle holder, so I can have a sip whenever I like. It's also my office. It holds my diaries, pens, and has a sleeve, which keeps my laptop safe, so I don't have to worry and can focus on being a boss girl. It's so comfy and so stylish. This door is definitely the main character. But coming back, it's also super functional, so it's always got my back. From changing my makeup in case of last-minute plans, to helping me squeeze in a quick workout on the days I'm not that motivated, she always has makeup on. This door fits everything I need. It's my safe space. I think we might be best friends now, because anywhere I go, it comes along with me. It's the perfect everyday bag. And apart from all of this, it's also extremely spacious. Like really spacious. And I live in Bombay, so believe me when I say that.",
+   "asset": "1896570884099141",
+   "sample_views": {
+    "all": 7
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "2661078821012672": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "MK-c22",
+    "product": "Belle Tote, Croquette edition, brown",
+    "one_line": "A silent street-styled film follows a woman in a grey coat and sunglasses with a brown crocodile-embossed Belle Tote, ending on the logo.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 25,
+   "versions": 1,
+   "start_date": "2026-11-13",
+   "link": "https://www.facebook.com/ads/library/?id=2661078821012672",
+   "still": "videos/1097099073321525/still02_1s.jpg",
+   "hook_text": "(no words or text in the first 3 seconds)",
+   "headline": "",
+   "body": "carrying entire lifestyle in @mokobara \nBelle Tote, The Croquette edition 🤍\n\n#explorepage #reels #fashion #bag #travel",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "started making A-Roll.",
+   "asset": "1097099073321525",
+   "sample_views": {
+    "all": 8
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "4545861875685886": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "MK-c28",
+    "product": "Belle Tote, Croquette edition, brown",
+    "one_line": "A silent studio film shows a woman in a grey suit with a brown crocodile-embossed Belle Tote, ending on the logo.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 28,
+   "versions": 1,
+   "start_date": "2026-11-10",
+   "link": "https://www.facebook.com/ads/library/?id=4545861875685886",
+   "still": "videos/4447409875507533/still02_1s.jpg",
+   "hook_text": "(no words or text in the first 3 seconds)",
+   "headline": "",
+   "body": "minimal, understated, @mokobara \n\nin frame:\nbelle tote - the croquette edition",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "4447409875507533",
+   "sample_views": {
+    "all": 9
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "28158097393784899": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "MK-c23",
+    "product": "Teriyaki Backpack (catalogue ad)",
+    "one_line": "A silent street film shows a man in dark clothes posing with and opening a grey, white and orange backpack; ad text is placeholders.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 124,
+   "versions": 2,
+   "start_date": "2026-08-06",
+   "link": "https://www.facebook.com/ads/library/?id=28158097393784899",
+   "still": "videos/1130989469001850/still02_1s.jpg",
+   "hook_text": "(no words or text in the first 3 seconds)",
+   "headline": "{{product.name}}",
+   "body": "{{product.brand}}",
+   "link_description": "{{product.description}}",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1130989469001850",
+   "sample_views": {
+    "all": 10
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1741754800300370": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "MK-c23",
+    "product": "Teriyaki Backpack (catalogue ad)",
+    "one_line": "A silent street film shows a man in dark clothes posing with and opening a grey, white and orange backpack; ad text is placeholders.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 124,
+   "versions": 1,
+   "start_date": "2026-08-06",
+   "link": "https://www.facebook.com/ads/library/?id=1741754800300370",
+   "still": "videos/1130989469001850/still02_1s.jpg",
+   "hook_text": "(no words or text in the first 3 seconds)",
+   "headline": "{{product.name}}",
+   "body": "{{product.brand}}",
+   "link_description": "{{product.description}}",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1130989469001850",
+   "sample_views": {
+    "all": 11
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1486824106887434": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "MK-c26",
+    "product": "Belle Tote, Croquette edition, olive",
+    "one_line": "A silent studio film shows a woman in a black blazer with an olive crocodile-embossed Belle Tote at many angles, ending on the logo.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 28,
+   "versions": 1,
+   "start_date": "2026-11-10",
+   "link": "https://www.facebook.com/ads/library/?id=1486824106887434",
+   "still": "videos/1604768564729217/still02_1s.jpg",
+   "hook_text": "(no words or text in the first 3 seconds)",
+   "headline": "",
+   "body": "A little something to add to your everyday rotation. \n\nThe Belle Tote, now in The Croquette Edition.\n@mokobara",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1604768564729217",
+   "sample_views": {
+    "all": 12
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1027588722978907": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "The Beetle Toggle (title, from 0.5 s)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c31",
+    "product": "Beetle Toggle backpack, bullet captions",
+    "one_line": "Hands lift the Beetle Toggle from its dust bag and caption its pockets and laptop space; ad text says take this as a sign.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 6,
+   "versions": 1,
+   "start_date": "2026-12-02",
+   "link": "https://www.facebook.com/ads/library/?id=1027588722978907",
+   "still": "videos/944762068719596/still02_1s.jpg",
+   "hook_text": "The Beetle Toggle (title, from 0.5 s)",
+   "headline": "",
+   "body": "Take this as a sign to buy yourself that @mokobara backpack! 🤞🏻\n\n#mokobara #bagpack #trendingreels",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "1.5% 2.5% 2.5% 2.5%",
+   "asset": "944762068719596",
+   "sample_views": {
+    "all": 13
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1834502880967923": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Transit Luggage Set of 3, 16299 from 38999",
+    "one_line": "A Holiday Sale card shows a woman with three navy cases at 16299 from 38999, a 58.2 percent cut under up to 50%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 2,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1834502880967923",
+   "still": "images/1834502880967923.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Shop Mokobara's The Transit Luggage Set, a premium travel luggage with a flexible hard shell, smooth glide wheels, and water resistance. Covered by a 3-year warranty. Perfect for any trip.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 14
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1607457968072305": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Transit Luggage Set of 3, 16299 from 38999",
+    "one_line": "A Holiday Sale card shows a woman with three navy cases at 16299 from 38999, a 58.2 percent cut under up to 50%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1607457968072305",
+   "still": "images/1607457968072305.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Shop Mokobara's The Transit Luggage Set, a premium travel luggage with a flexible hard shell, smooth glide wheels, and water resistance. Covered by a 3-year warranty. Perfect for any trip.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 15
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "29859224050380639": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "MK-c32",
+    "product": "Belle Tote, olive, with mokobara paper bag",
+    "one_line": "A silent city film shows a woman in a white blouse holding a mokobara paper bag, then an olive crocodile-embossed tote and its texture.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 9,
+   "versions": 1,
+   "start_date": "2026-11-29",
+   "link": "https://www.facebook.com/ads/library/?id=29859224050380639",
+   "still": "videos/972685802304021/still02_1s.jpg",
+   "hook_text": "(no words or text in the first 3 seconds)",
+   "headline": "",
+   "body": "out in the city with @mokobara 🤎",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "vidéo-continue",
+   "asset": "972685802304021",
+   "sample_views": {
+    "all": 16
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1132468756231544": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Hanging Toiletry Bag, 2999 from 5999",
+    "one_line": "A Holiday Sale card shows a woman with a toiletry bag at 2999 from 5999; the ad text says up to 60%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1132468756231544",
+   "still": "images/1132468756231544.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "The Black Friday Sale",
+   "body": "Remember to add “Black Friday up to 60% off on everything Moko” to your to-do list :)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 17
+   },
+   "product_key": "accessories",
+   "city": null
+  },
+  "1881587892980225": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Access Trunk Luggage, 15999 from 25999",
+    "one_line": "A Holiday Sale card shows a man lying on an open green case at 15999 from 25999, a 38.5 percent cut.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1881587892980225",
+   "still": "images/1881587892980225.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Buy The Access Trunk Luggage with flat-top design, expandable capacity, smooth ninja wheels & TSA lock. Pack more, stress less on every journey!",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 18
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1159010787013015": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Transit Luggage Set of 2, 10499 from 23999",
+    "one_line": "A Holiday Sale card shows a man with two black cases at 10499 from 23999, a 56.3 percent cut under up to 50%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1159010787013015",
+   "still": "images/1159010787013015.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Buy now the Transit Luggage Set of 2 by Mokobara. Enjoy expandable hard-shell suitcases with silent wheels, TSA locks, and convenient nesting design for all your travels.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 19
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1792517615158526": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Aisle Laptop Sleeve 15.6 inch, 1399 from 2499",
+    "one_line": "A Holiday Sale card shows a man putting a laptop in a tan sleeve at 1399 from 2499, a 44.0 percent cut.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=1792517615158526",
+   "still": "images/1792517615158526.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Up to 50% off",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Crafted with Aerology Nylon fabric. Microsuede lining on the inside protects your tech from scratches. Fits up to a 15.6’’ laptop; Max width: 36 cm; Max height: 26 cm Premium, colour-matched zippers. Size: 38 x 28 x 2.5 cm; Weight: 0.21 kg",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 20
+   },
+   "product_key": "accessories",
+   "city": null
+  },
+  "1393915119319373": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Aisle Trunk Set of 3, 14799 from 34999",
+    "one_line": "A Holiday Sale card shows a woman with three orange cases at 14799 from 34999, a 57.7 percent cut under up to 50%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1393915119319373",
+   "still": "images/1393915119319373.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Travel smarter with the Aisle Trunk Set of 2, Aisle Cabin plus Check-in luggage. Ideal for 18–21 day trips, whether you’re travelling solo or with a companion.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 22
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1519544103381152": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Teleporter Toggle Backpack, 10699 from 14999",
+    "one_line": "A Holiday Sale card shows a man wearing the Teleporter Toggle at 10699 from 14999, a 28.7 percent cut.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1519544103381152",
+   "still": "images/1519544103381152.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Crafted with reverse coated nylon and vegan leather trims. Comes with 6 quick-access pockets for instantly finding and tucking in your essentials. Tech compartment comes with a scratch-proof microsuede laptop sleeve, fits up to a 15.6’’ laptop. Comes with an iPad sleeve & an elevated charger...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 23
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1168035819138519": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c24",
+    "product": "Beetle Toggle backpack, ASMR unboxing",
+    "one_line": "A creator-style ASMR unboxing of the Beetle Toggle shows the box, pockets and laptop sleeve, with captions on sound and design.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "hook",
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 7,
+   "versions": 1,
+   "start_date": "2026-12-01",
+   "link": "https://www.facebook.com/ads/library/?id=1168035819138519",
+   "still": "videos/1132807083054988/still02_1s.jpg",
+   "hook_text": "(no words or text in the first 3 seconds)",
+   "headline": "",
+   "body": "details i notice as a designer 👀\n\nthe new beetle toggle by @mokobara. sound on.\n\n#mokobara #beetletoggle #asmr #hnyspace",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "포도",
+   "asset": "1132807083054988",
+   "sample_views": {
+    "all": 24
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "2028656561121967": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Stash Bifold Wallet, 2199 from 2999",
+    "one_line": "A Holiday Sale card shows a woman holding a bifold wallet at 2199 from 2999; ad text says up to 60%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=2028656561121967",
+   "still": "images/2028656561121967.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "The Black Friday Sale",
+   "body": "Up to 60% off on you and your bestie’s Moko wish list. Give them a call. Black Friday is here.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 25
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1780944676320269": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Aisle Trunk Set of 2, 9799 from 21999",
+    "one_line": "A Holiday Sale card shows a man with two pale blue cases at 9799 from 21999, a 55.5 percent cut under up to 50%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1780944676320269",
+   "still": "images/1780944676320269.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "The Aisle Trunk Set of 3 by Mokobara. Textured PC suitcases with ninja wheels, TSA locks and organized packing built for tough travel. Risk-free trial and up to 6 year warranty.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 26
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1130830353051118": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Stash Travel Wallet, 2499 from 3999",
+    "one_line": "A Holiday Sale card shows a smiling woman with the Stash Travel Wallet at 2499 from 3999 under up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-05",
+   "link": "https://www.facebook.com/ads/library/?id=1130830353051118",
+   "still": "images/1130830353051118.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Up to 50% off",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Passport slot (sized for both 36 and 60 page passports) Crafted with soft, natural-grain leather. Double currency compartment sized to fit international currencies. Fits a boarding pass flat. Extra slots for SIM and ejector pin. RFID protected. Clean, monostriped finish. Fine geometric embossing (ex...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 27
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1722027479493044": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Stash Card Sleeve, 1399 from 2299",
+    "one_line": "A Holiday Sale card shows a woman holding a card sleeve at 1399 from 2299, a 39.1 percent cut.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-05",
+   "link": "https://www.facebook.com/ads/library/?id=1722027479493044",
+   "still": "images/1722027479493044.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Up to 50% off",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Crafted with soft, natural-grain leather. 4 quick-access card slots. Comes with a sleeve for cash, extra cards and receipts. Clean, monostriped finish.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 28
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1618360656272129": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Aisle Laptop Sleeve 14 inch, 1199 from 1999",
+    "one_line": "A Holiday Sale card shows a woman carrying a laptop sleeve at 1199 from 1999; the ad text says up to 60%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1618360656272129",
+   "still": "images/1618360656272129.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Up to 50% off",
+   "body": "It’s Black Friday a.k.a the most shoppable time of the year. Bag up to 60% off on your favourites.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 29
+   },
+   "product_key": "accessories",
+   "city": null
+  },
+  "2265498897515277": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "24k Stash Card Sleeve, 1699 from 2499",
+    "one_line": "A Holiday Sale card on a velvet and fur photo shows hands fanning a blue gold-monogram card sleeve at 1699 from 2499.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=2265498897515277",
+   "still": "images/2265498897515277.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Up to 50% off",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Crafted with soft, natural-grain leather. 4 quick-access card slots. Comes with a sleeve for cash, extra cards and receipts. Clean, monostriped finish.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 30
+   },
+   "product_key": "wallet",
    "city": null
   },
   "1587769119420000": {

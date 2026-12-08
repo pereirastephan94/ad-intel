@@ -2,6 +2,26 @@
  "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
  "A": [
   {
+   "name": "Holiday Sale cards",
+   "ads": [
+    "1130830353051118",
+    "1132468756231544",
+    "1159010787013015",
+    "1393915119319373",
+    "1519544103381152",
+    "1607457968072305",
+    "1618360656272129",
+    "1722027479493044",
+    "1780944676320269",
+    "1792517615158526",
+    "1834502880967923",
+    "1881587892980225",
+    "2028656561121967",
+    "2265498897515277"
+   ],
+   "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%."
+  },
+  {
    "name": "Black Friday receipt series",
    "ads": [
     "1407990971415347",
@@ -31,6 +51,17 @@
    "note": "Eight ads for the gold-monogram wallets: six Be caught in 24k cards started together on 24 Oct 2026, two silent films after; five cards show a price."
   },
   {
+   "name": "Going Places sale ads",
+   "ads": [
+    "1063829719552611",
+    "1358325136280432",
+    "1718748366086703",
+    "1741754800300370",
+    "28158097393784899"
+   ],
+   "note": "Five ads started 6 Aug 2026 and still live 124 days later; three say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text."
+  },
+  {
    "name": "Black Friday voice reviews",
    "ads": [
     "1012290901232963",
@@ -40,6 +71,28 @@
     "2279621895937402"
    ],
    "note": "Five vertical videos of 26 to 37 seconds with a woman's voice, started 19 to 21 Nov 2026; four sell luggage and one a tote; none shows a price."
+  },
+  {
+   "name": "Belle Tote films",
+   "ads": [
+    "1486824106887434",
+    "2661078821012672",
+    "29859224050380639",
+    "4545861875685886"
+   ],
+   "note": "Four silent films of 24 to 28 seconds, four different women with the Croquette edition tote in olive or brown, started 10 Nov to 29 Nov 2026; no price, no sale, no caption."
+  },
+  {
+   "name": "Catalogue placeholders",
+   "ads": [
+    "1046920098205758",
+    "1594583851628685",
+    "1741754800300370",
+    "1939849083329283",
+    "28158097393784899",
+    "909923322059807"
+   ],
+   "note": "Six catalogue ads with an unfilled product-name headline: three May cards live 189 to 200 days, two Teriyaki films and a totes card from August."
   },
   {
    "name": "Model cards with a struck price",
@@ -53,13 +106,12 @@
    "note": "Five backpack image ads: a model and a small struck-through price, cuts of 29 to 44 percent; three launch cards from 13 and 18 Nov and two catalogue cards from May."
   },
   {
-   "name": "Catalogue placeholders",
+   "name": "Beetle Toggle creator videos",
    "ads": [
-    "1594583851628685",
-    "1939849083329283",
-    "909923322059807"
+    "1027588722978907",
+    "1168035819138519"
    ],
-   "note": "Three backpack catalogue ads with an unfilled product-name headline, live 189 to 200 days, the oldest in the sample."
+   "note": "Two creator-style Beetle videos on 1 and 2 Dec 2026, an unboxing with sound and a hands-only film with bullet captions; no price."
   },
   {
    "name": "Whole-store sale, no product",

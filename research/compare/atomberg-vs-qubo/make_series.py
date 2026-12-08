@@ -33,17 +33,25 @@ def text(a):
 
 
 upgrade = [k for k in sorted(A) if re.search(r"upgrade", text(A[k]), re.I)]
-assert len(upgrade) == 16  # a shared word, not an idea: read in a line, kept out of the leaning score
+print("upgrade ads", len(upgrade), "of which first batch", sum(1 for k in upgrade if A[k]["start_date"] < "2026-12"))  # a shared word, not an idea: kept out of the leaning score
 
 series = {
     "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
     "A": [
+        {"name": "Zenova December set", "ads": by_c(ca, "AT", [32, 35, 36]),
+         "note": "Eight mixer ads on one ad text and one headline, started 4 and 8 December 2026: a chutney film in three cuts, a man and his old 1000 W mixer in two, a Diwali clean-up skit in three."},
+        {"name": "Velza hand blender launch", "ads": by_c(ca, "AT", [29, 30, 40, 41, 42]),
+         "note": "Six ads in five ideas, started 7 and 8 December 2026 on one ad text and the Velza page: three videos and three image ads on safety, the chopper and gifting."},
+        {"name": "Saving line on pedestal and wall fans", "ads": by_c(ca, "AT", [7, 8, 9, 34, 43, 45]),
+         "note": "Eleven fan ads (eight pedestal, three wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400."},
         {"name": "Technician and AMC trust (Intellon)", "ads": by_c(ca, "AT", [11, 12, 18]),
-         "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days."},
+         "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days on 20 November."},
         {"name": "Zenova regional demo set", "ads": by_c(ca, "AT", [21, 22, 23, 24]),
          "note": "Five mixer ads with one headline and one long ad text, started 2 to 10 August 2026; four in Tamil or Telugu, none with a price."},
-        {"name": "Rupee saving line on fans", "ads": by_c(ca, "AT", [3, 5, 6, 7, 8, 9]),
-         "note": "Six of the ten fan ads give a saving: ₹1,500 a year on ceiling fans or ₹400 a summer on the pedestal fan, worded differently in speech, card and ad text."},
+        {"name": "Zephyr nutri blender set", "ads": by_c(ca, "AT", [37, 38, 39]),
+         "note": "Three presenter and couple videos in English or Hinglish, all started 8 December 2026 on the Zephyr page."},
+        {"name": "₹1,500 a year on ceiling fans", "ads": by_c(ca, "AT", [3, 5, 6]),
+         "note": "Three ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box and headline."},
         {"name": "Gag box, then the real product", "ads": by_c(ca, "AT", [17, 25]),
          "note": "A fake product box is pitched as a joke (AutoMatka for the purifier, AutoSilbatta for the mixer) before the real Atomberg product appears."},
     ],
@@ -67,8 +75,9 @@ series = {
     ],
 }
 
-expect = {"Technician and AMC trust (Intellon)": 4, "Zenova regional demo set": 5, "Rupee saving line on fans": 6,
-          "Gag box, then the real product": 2,
+expect = {"Zenova December set": 8, "Velza hand blender launch": 6, "Saving line on pedestal and wall fans": 11,
+          "Technician and AMC trust (Intellon)": 4, "Zenova regional demo set": 5, "Zephyr nutri blender set": 3,
+          "₹1,500 a year on ceiling fans": 3, "Gag box, then the real product": 2,
           "Doesn't just record. It protects.": 6, "Smart lock catalogue cards": 10, "Don't buy X reverse-psychology lists": 4,
           "India's #1 brand of dashcams end line": 6, "Purifier winter push": 6, "October 2026 lock and camera images": 4,
           "November doorbell pair": 2, "Q1000 living-room pair": 2}

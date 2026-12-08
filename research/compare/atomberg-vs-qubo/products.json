@@ -11,45 +11,64 @@
   "dashcam": "Dashcams",
   "video_doorbell": "Video doorbell",
   "security_bundle": "Security bundle",
-  "kitchen_other": "Juicers, blenders, other fans",
-  "auto_other": "Car, tracker and lighting lines"
+  "auto_other": "Car, tracker and lighting lines",
+  "hand_blender": "Hand blender (Velza)",
+  "nutri_blender": "Nutri blender (Zephyr)",
+  "wall_fan": "Wall fans",
+  "catalogue_card": "Catalogue cards, product not named",
+  "kitchen_other": "Juicers, other mixers, other fans"
  },
  "site": {
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-08",
   "A": [
    {
     "key": "smart_lock",
-    "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, 5 steel bolts, 2 year warranty; ₹14,999 (list ₹25,000), EMI from ₹1,250 a month; free installation in select pincodes. Azhero ₹10,499 and Cypheo Elite ₹29,999 also listed",
-    "url": "https://atomberg.com/products/atomberg-smart-lock-key-free-locks-care-free-lifestyle"
+    "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, 5 steel bolts, 2 year warranty; ₹14,999 (list ₹25,000), EMI from ₹1,667 a month; free installation. Azhero and Cypheo Elite also listed",
+    "url": "https://atomberg.com/smart-lock-sl-1"
    },
    {
     "key": "water_purifier",
-    "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\" (for home and domestic use), 2-year \"No Service Cost\" warranty, \"Up to ₹25,000 in 8 years\" saving; ₹18,999 (list ₹27,999)",
+    "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"TDS-Based Filtration\": it \"Auto-detects input TDS and picks the ideal purification mode\"; \"Up to ₹25,000 in 8 years\"; ₹17,999 (list ₹27,999)",
     "url": "https://atomberg.com/products/intellon-waterpurifier"
    },
    {
     "key": "mixer_grinder",
-    "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", BLDC motor, 4 jars with chopper, 2+1 year warranty; ₹7,399 (list ₹11,999)",
-    "url": "https://atomberg.com/products/atomberg-zenova-mixer-grinder-with-coarse-mode"
+    "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration); ₹7,199 (list ₹11,999)",
+    "url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode"
+   },
+   {
+    "key": "hand_blender",
+    "claim": "The Velza: \"900W Peak Power\", \"One Of The Safest Hand Blenders*\", \"3 Yr Warranty\" (2 + 1 on registration); returns to Safety Mode if no mode is chosen within 20 seconds; ₹2,699 with chopper",
+    "url": "https://atomberg.com/products/atomberg-velza"
+   },
+   {
+    "key": "nutri_blender",
+    "claim": "The Zephyr: \"3 Blending Modes\", \"One Of The Safest Nutri Blenders*\", \"2 Yrs Warranty\" (1 + 1 on registration); stops after 1 minute of continuous running; ₹3,699 for 3 jars",
+    "url": "https://atomberg.com/products/atomberg-zephyr-nutri-blender"
    },
    {
     "key": "ceiling_fan",
-    "claim": "\"Save Up to 65% on Electricity\"; the Renesa Halo \"Saves Up To ₹ 1500/Year\"; Aris Contour smart fan ₹7,099, Renesa Halo from ₹4,099",
+    "claim": "\"Save Up to 65% on Electricity\"; three fan tiles say up to ₹1,500 a year; fans from ₹3,599",
     "url": "https://atomberg.com/collections/atomberg-ceiling-fans"
    },
    {
     "key": "pedestal_fan",
-    "claim": "The Renesa pedestal fan: \"up to 65% less energy compared to regular fans\", 35 W, 1500 RPM, remote; ₹3,699. No ₹400 saving on the page",
+    "claim": "The Renesa pedestal fan: \"up to 65% less energy compared to regular fans\", 35W, 1500 RPM, remote; ₹3,799. No ₹400 saving on the page",
     "url": "https://atomberg.com/collections/pedestal-fans"
    },
    {
+    "key": "wall_fan",
+    "claim": "The Renesa wall fan, ₹3,799; BLDC wall fans \"can save anywhere from ₹400 [to] 1100 every summer\"",
+    "url": "https://atomberg.com/collections/wall-fans"
+   },
+   {
     "key": "exhaust_fan",
-    "claim": "The Studio exhaust fan, \"Say goodbye to fumes and odours\"; ₹1,799",
-    "url": "https://atomberg.com/collections/exhaust-fans"
+    "claim": "Studio and Efficio exhaust fans, \"Say goodbye to fumes and odours\"; ₹1,249 to ₹2,099",
+    "url": "https://atomberg.com/exhaust-fans"
    },
    {
     "key": "kitchen_other",
-    "claim": "Juicers, blenders, the Yulia and Tavi mixer grinders, wall, table and personal fans",
+    "claim": "Juicers, the Zenova Fresh juicer mixer, the Yulia and Tavi mixer grinders, table and personal fans",
     "url": "https://atomberg.com/"
    }
   ],
@@ -122,6 +141,36 @@
   "981664110853974": "water_purifier",
   "1324690546431376": "pedestal_fan",
   "1393478602160610": "water_purifier",
+  "2489411161591082": "mixer_grinder",
+  "4724666681137937": "mixer_grinder",
+  "1164191323007732": "mixer_grinder",
+  "1480962217329995": "wall_fan",
+  "2620132648428677": "wall_fan",
+  "1110042225397916": "wall_fan",
+  "4159987167465028": "nutri_blender",
+  "1515037817397216": "nutri_blender",
+  "1092527247145312": "nutri_blender",
+  "1559234352715591": "hand_blender",
+  "1691521475936945": "hand_blender",
+  "1162320943053798": "hand_blender",
+  "1460767229368871": "hand_blender",
+  "1838588890592279": "hand_blender",
+  "1473547564253001": "hand_blender",
+  "1204283752273376": "mixer_grinder",
+  "1153564520868595": "mixer_grinder",
+  "1056682517458166": "mixer_grinder",
+  "1795840945050719": "mixer_grinder",
+  "29528257043534372": "mixer_grinder",
+  "1135439515769497": "catalogue_card",
+  "1796193568156643": "catalogue_card",
+  "1698370861801140": "mixer_grinder",
+  "1687402423176618": "water_purifier",
+  "2440848363118987": "pedestal_fan",
+  "1838029863936128": "pedestal_fan",
+  "1513899883925813": "pedestal_fan",
+  "2227837814497192": "pedestal_fan",
+  "1486010713665550": "pedestal_fan",
+  "1716525729972457": "exhaust_fan",
   "1859211195067641": "air_purifier",
   "3010177869346117": "air_purifier",
   "2326755088112721": "air_purifier",

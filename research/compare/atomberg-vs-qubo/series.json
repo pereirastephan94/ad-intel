@@ -2,6 +2,49 @@
  "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
  "A": [
   {
+   "name": "Zenova December set",
+   "ads": [
+    "1056682517458166",
+    "1153564520868595",
+    "1164191323007732",
+    "1204283752273376",
+    "1795840945050719",
+    "2489411161591082",
+    "29528257043534372",
+    "4724666681137937"
+   ],
+   "note": "Eight mixer ads on one ad text and one headline, started 4 and 8 December 2026: a chutney film in three cuts, a man and his old 1000 W mixer in two, a Diwali clean-up skit in three."
+  },
+  {
+   "name": "Velza hand blender launch",
+   "ads": [
+    "1162320943053798",
+    "1460767229368871",
+    "1473547564253001",
+    "1559234352715591",
+    "1691521475936945",
+    "1838588890592279"
+   ],
+   "note": "Six ads in five ideas, started 7 and 8 December 2026 on one ad text and the Velza page: three videos and three image ads on safety, the chopper and gifting."
+  },
+  {
+   "name": "Saving line on pedestal and wall fans",
+   "ads": [
+    "1087130470664197",
+    "1090290693943316",
+    "1110042225397916",
+    "1324690546431376",
+    "1480962217329995",
+    "1486010713665550",
+    "1513899883925813",
+    "1838029863936128",
+    "2227837814497192",
+    "2440848363118987",
+    "2620132648428677"
+   ],
+   "note": "Eleven fan ads (eight pedestal, three wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400."
+  },
+  {
    "name": "Technician and AMC trust (Intellon)",
    "ads": [
     "1769808607610025",
@@ -9,7 +52,7 @@
     "28649458564750381",
     "962040276504976"
    ],
-   "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days."
+   "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days on 20 November."
   },
   {
    "name": "Zenova regional demo set",
@@ -23,16 +66,22 @@
    "note": "Five mixer ads with one headline and one long ad text, started 2 to 10 August 2026; four in Tamil or Telugu, none with a price."
   },
   {
-   "name": "Rupee saving line on fans",
+   "name": "Zephyr nutri blender set",
    "ads": [
-    "1087130470664197",
-    "1090290693943316",
+    "1092527247145312",
+    "1515037817397216",
+    "4159987167465028"
+   ],
+   "note": "Three presenter and couple videos in English or Hinglish, all started 8 December 2026 on the Zephyr page."
+  },
+  {
+   "name": "₹1,500 a year on ceiling fans",
+   "ads": [
     "1322308182660958",
-    "1324690546431376",
     "1707854647238748",
     "903369339373221"
    ],
-   "note": "Six of the ten fan ads give a saving: ₹1,500 a year on ceiling fans or ₹400 a summer on the pedestal fan, worded differently in speech, card and ad text."
+   "note": "Three ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box and headline."
   },
   {
    "name": "Gag box, then the real product",

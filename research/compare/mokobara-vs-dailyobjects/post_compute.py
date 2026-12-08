@@ -1,0 +1,40 @@
+"""Pair-local fixes to comparison.json after compute.py (run by build.sh; no shared tool is changed).
+1. Mokobara's ads.json records one "all" rank per ad, but two all-ads views fed it: the default order on 22 Nov
+   (ranks 1 to 30) and the impressions-sorted view on 8 Dec (28 new ads plus the grey catalogue card, whose
+   image-only ad took rank 1 there, and the 24k travel wallet film, which kept its 22 Nov rank). compute.py sorts the
+   ranks together, so its top 30 line mixes both views. Here it is set from the 22 Nov default view only, which is
+   what build.py's wording ("first 30 in the Library's all-ads view") says.
+2. compute.py counts "launched in the last 30 days" against one snapshot date, but the ads were pulled on two dates
+   (22 to 23 Nov and 8 Dec). Here an ad is recent when it had run 30 days or fewer on the day it was pulled
+   (its days_running), so DailyObjects and Mokobara's first 31 are read as of 23 Nov and Mokobara's 28 new as of 8 Dec.
+Usage: python3 post_compute.py <comparison.json>"""
+import datetime as dt
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+p = Path(sys.argv[1])
+C = json.loads(p.read_text())
+R = Path(__file__).resolve().parents[2]
+raw = json.loads((R / "mokobara" / "ads.json").read_text())
+
+
+def pulled(a):
+    return (dt.date.fromisoformat(a["start_date"]) + dt.timedelta(days=a["days_running"])).isoformat()
+
+
+default_view = [l for l, a in raw.items() if pulled(a) <= "2026-11-23" and "image" not in (a.get("sample_views") or {})]
+assert len(default_view) == 30 and sorted(raw[l]["sample_views"]["all"] for l in default_view) == list(range(1, 31))
+new = [l for l, a in raw.items() if pulled(a) == "2026-12-08"]
+assert len(new) == 28
+ads = C["ads"]
+C["meta"]["brands"]["A"]["top30_all"] = {
+    "video": sum(1 for l in default_view if ads[l]["medium"] == "video"),
+    "image": sum(1 for l in default_view if ads[l]["medium"] == "image"), "n": 30}
+for k in ("A", "B"):
+    recent = [l for l, a in ads.items() if a["brand"] == k and a["days"] is not None and int(a["days"]) <= C["meta"]["thresholds"]["now_days"]]
+    recent.sort(key=lambda l: ads[l]["start_date"], reverse=True)
+    C["now"][k] = {"n": len(recent), "ad_ids": recent, "by_row": dict(Counter(ads[l]["row"] or "unclear" for l in recent))}
+p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
+print("post_compute: A top30", C["meta"]["brands"]["A"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"])
