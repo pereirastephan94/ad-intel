@@ -96,14 +96,64 @@
  "keywordsQueued": true,
  "queue": [
   {
-   "media": "meme",
-   "retry": 8
+   "media": "all",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
   },
   {
    "media": "all",
+   "sort": "total_impressions",
+   "dir": "desc"
+  },
+  {
+   "media": "all",
+   "sort": "total_impressions",
+   "dir": "asc"
+  },
+  {
+   "media": "video",
    "sort": "relevancy_monthly_grouped",
-   "dir": "desc",
-   "retry": 7
+   "dir": "desc"
+  },
+  {
+   "media": "video",
+   "sort": "total_impressions",
+   "dir": "desc"
+  },
+  {
+   "media": "video",
+   "sort": "total_impressions",
+   "dir": "asc"
+  },
+  {
+   "media": "image",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
+  },
+  {
+   "media": "image",
+   "sort": "total_impressions",
+   "dir": "desc"
+  },
+  {
+   "media": "image",
+   "sort": "total_impressions",
+   "dir": "asc"
+  },
+  {
+   "media": "meme",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
+   "dir": "desc"
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
+   "dir": "asc"
   }
  ],
  "stage": 2

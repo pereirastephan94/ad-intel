@@ -37,6 +37,14 @@ function urlFor(v) {
   return u
 }
 
+// Search words for keyword views.
+const WORDS = ['Ascend', 'PGP', 'MBA', 'undergraduate', 'CAT', 'XAT', 'founders', 'startup', 'AI', 'placement', 'salary', 'career',
+  'internship', 'cohort', 'scholarship', 'admission', 'apply', 'job', 'LPA', 'CTC', 'business', 'build', 'immersion', 'tech', 'sales',
+  'marketing', 'product', 'consulting', 'finance', 'experience', 'learn', 'IIM', 'Bangalore', 'Mesa', 'school', 'year', 'work', 'why',
+  'how', 'you', 'your', 'the', 'not', 'from', 'with', 'for', 'and', 'is', 'to', 'in', 'of', 'a', 'I', 'we', 'our', 'this', 'what', 'who',
+  'India', 'leaders', 'students', 'class', 'program', 'programme', 'founder', 'CEO', 'real', 'world', 'batch', 'join', 'now', 'today']
+const EXTRA = (process.env.EXTRA_WORDS || '').split(',').map((w) => w.trim()).filter(Boolean)
+
 if (!state.queue) {
   const q = []
   for (const media of ['all', 'video', 'image', 'meme'])
@@ -56,19 +64,35 @@ if (!state.queue) {
 // A keyword inside the page view does narrow the list, so slice by words instead.
 if (!state.keywordsQueued) {
   state.queue = state.queue.filter((v) => !v.from && !v.to)
-  const words = ['Ascend', 'PGP', 'MBA', 'undergraduate', 'CAT', 'XAT', 'founders', 'startup', 'AI', 'placement', 'salary', 'career',
-    'internship', 'cohort', 'scholarship', 'admission', 'apply', 'job', 'LPA', 'CTC', 'business', 'build', 'immersion', 'tech', 'sales',
-    'marketing', 'product', 'consulting', 'finance', 'experience', 'learn', 'IIM', 'Bangalore', 'Mesa', 'school', 'year', 'work', 'why',
-    'how', 'you', 'your', 'the', 'not', 'from', 'with', 'for', 'and', 'is', 'to', 'in', 'of', 'a', 'I', 'we', 'our', 'this', 'what', 'who',
-    'India', 'leaders', 'students', 'class', 'program', 'programme', 'founder', 'CEO', 'real', 'world', 'batch', 'join', 'now', 'today']
   // EXTRA_WORDS go first: they are the advertiser's own product names, so they split the list best.
-  const extra = (process.env.EXTRA_WORDS || '').split(',').map((w) => w.trim()).filter(Boolean)
   const have = new Set()
-  for (const q of [...extra, ...words]) { if (have.has(q.toLowerCase())) continue; have.add(q.toLowerCase()); state.queue.push({ q }) }
+  for (const q of [...EXTRA, ...WORDS]) { if (have.has(q.toLowerCase())) continue; have.add(q.toLowerCase()); state.queue.push({ q }) }
   state.keywordsQueued = true
 }
 const key = (v) => JSON.stringify([v.media || 'all', v.sort || '', v.dir || '', v.from || '', v.to || '', v.q || '', v.retry || 0])
 const seenViews = new Set(state.done.map(key))
+// The same view regardless of retry count: a view already tried (even if it came back empty) is not offered again.
+const baseKey = (v) => key({ ...v, retry: 0 })
+const triedViews = new Set(state.done.map(baseKey))
+
+// When the queue runs dry, offer the next view types not yet tried: every plain media/sort view first, then keyword views.
+// Date windows are left out on purpose (see the note above: the date filter matches "ran during").
+function refill() {
+  const inQueue = new Set(state.queue.map(baseKey))
+  const fresh = (v) => !triedViews.has(baseKey(v)) && !inQueue.has(baseKey(v))
+  const plain = []
+  for (const media of ['all', 'video', 'image', 'meme'])
+    for (const [sort, dir] of [[undefined, undefined], ['relevancy_monthly_grouped', 'desc'], ['total_impressions', 'desc'], ['total_impressions', 'asc']])
+      plain.push(sort ? { media, sort, dir } : { media })
+  let next = plain.filter(fresh)
+  if (!next.length) {
+    const have = new Set()
+    next = []
+    for (const q of [...EXTRA, ...WORDS]) { if (have.has(q.toLowerCase())) continue; have.add(q.toLowerCase()); if (fresh({ q })) next.push({ q }) }
+  }
+  state.queue.push(...next)
+  if (next.length) log(`queue was empty: added ${next.length} new view(s), first ${JSON.stringify(next[0])}`)
+}
 
 function assetId(u) {
   try { return String(JSON.parse(Buffer.from(new URL(u).searchParams.get('efg'), 'base64').toString()).xpv_asset_id) } catch { return null }
@@ -108,6 +132,7 @@ let emptyStreak = 0
 let views = 0
 let complete = false
 const MAX_VIEWS = Number(process.env.MAX_VIEWS || 0) // 0 = no limit
+if (!state.queue.length) refill()
 while (state.queue.length) {
   const v = state.queue.shift()
   if (seenViews.has(key(v))) continue
@@ -134,9 +159,11 @@ while (state.queue.length) {
   }
   // Facebook sometimes answers a keyword view with nothing even when ads match; try each such view once more, later.
   if (v.q && !res.ads.length && !v.retry) state.queue.push({ ...v, retry: 1 })
-  // The same happens to plain views; a sample run has only a few, so try those up to twice more.
-  if (!v.q && !v.from && !v.to && !res.ads.length && !res.total && (v.retry || 0) < 12) state.queue.unshift({ ...v, retry: (v.retry || 0) + 1 })
-  state.done.push(v)
+  // The same happens to plain views; retry an empty one at most twice, at the BACK of the queue so it cannot block fresh views.
+  // After that it is dropped (it is recorded in state.done, so refill() will not offer it again).
+  if (!v.q && !v.from && !v.to && !res.ads.length && !res.total && (v.retry || 0) < 2) state.queue.push({ ...v, retry: (v.retry || 0) + 1 })
+  state.done.push(v); triedViews.add(baseKey(v))
+  if (!state.queue.length) refill()
   save()
   emptyStreak = res.ads.length === 0 && res.total == null ? emptyStreak + 1 : 0
   if (emptyStreak >= 3) { log('three empty views in a row: Facebook may be refusing us. Pausing 45 min.'); await sleep(45 * 60000); emptyStreak = 0 }
