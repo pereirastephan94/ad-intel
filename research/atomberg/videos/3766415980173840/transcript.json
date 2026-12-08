@@ -1,0 +1,187 @@
+{
+ "asset": "3766415980173840",
+ "first_seen_in": "2620132648428677",
+ "duration_s": 44.4,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4,
+   "why": "scene change"
+  },
+  {
+   "t": 4.8,
+   "why": "scene change"
+  },
+  {
+   "t": 11.9,
+   "why": "scene change"
+  },
+  {
+   "t": 13.8,
+   "why": "scene change"
+  },
+  {
+   "t": 15.6,
+   "why": "scene change"
+  },
+  {
+   "t": 18,
+   "why": "scene change"
+  },
+  {
+   "t": 19,
+   "why": "scene change"
+  },
+  {
+   "t": 26.3,
+   "why": "scene change"
+  },
+  {
+   "t": 31.2,
+   "why": "scene change"
+  },
+  {
+   "t": 35.3,
+   "why": "scene change"
+  },
+  {
+   "t": 44.1,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "اب ki chinn may ceiling phantom lagaanayi sakti hai po ki uthse gas ki flames bhootsak tiyain ísslye ye ye walfan lagaanayi zahaba sahi rata hai At number, walfan ísska air flows uch mi kaffi tezain po khana ba naate samay moja jaha hava chaye waha assani se miljaatia aur issi may remote se control bi gaar sakti ho issi may 6 speed ke options hai po jaha hai moja tez hava chaye ho kya thodi kum may ze haassani se control kaar sakti ho aur isske 90 degree swing aur 45 degree tilt ki madagse me jaha kaam gaarayi ho tu chai may gas stove pe khana ba naarii ho ya sinku may bartan doori ho mujit jaha hava chaye vaha miljaatia iss may BLDC motorne jo hr sezen me almost 400 rupees ke bhajat ka na me marat kaetay aur aur aur aam may bina kizi tanshen ke apna kaam kaar sakti ho",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.1,
+    "text": "اب ki chinn may ceiling phantom lagaanayi sakti hai"
+   },
+   {
+    "start": 2.1,
+    "end": 4.7,
+    "text": "po ki uthse gas ki flames bhootsak tiyain"
+   },
+   {
+    "start": 4.7,
+    "end": 7.3,
+    "text": "ísslye ye ye walfan lagaanayi zahaba sahi rata hai"
+   },
+   {
+    "start": 7.3,
+    "end": 8.7,
+    "text": "At number, walfan"
+   },
+   {
+    "start": 8.7,
+    "end": 11.3,
+    "text": "ísska air flows uch mi kaffi tezain"
+   },
+   {
+    "start": 11.3,
+    "end": 13.8,
+    "text": "po khana ba naate samay moja jaha hava chaye"
+   },
+   {
+    "start": 13.8,
+    "end": 15.6,
+    "text": "waha assani se miljaatia"
+   },
+   {
+    "start": 15.6,
+    "end": 17.8,
+    "text": "aur issi may remote se control bi gaar sakti ho"
+   },
+   {
+    "start": 17.8,
+    "end": 19.6,
+    "text": "issi may 6 speed ke options hai"
+   },
+   {
+    "start": 19.6,
+    "end": 21.3,
+    "text": "po jaha hai moja tez hava chaye ho"
+   },
+   {
+    "start": 21.3,
+    "end": 22.3,
+    "text": "kya thodi kum"
+   },
+   {
+    "start": 22.3,
+    "end": 24.3,
+    "text": "may ze haassani se control kaar sakti ho"
+   },
+   {
+    "start": 24.3,
+    "end": 25.9,
+    "text": "aur isske 90 degree swing"
+   },
+   {
+    "start": 25.9,
+    "end": 29.2,
+    "text": "aur 45 degree tilt ki madagse me jaha kaam gaarayi ho"
+   },
+   {
+    "start": 29.3,
+    "end": 31.5,
+    "text": "tu chai may gas stove pe khana ba naarii ho"
+   },
+   {
+    "start": 31.5,
+    "end": 33,
+    "text": "ya sinku may bartan doori ho"
+   },
+   {
+    "start": 33,
+    "end": 35.3,
+    "text": "mujit jaha hava chaye vaha miljaatia"
+   },
+   {
+    "start": 35.3,
+    "end": 36.8,
+    "text": "iss may BLDC motorne jo"
+   },
+   {
+    "start": 36.8,
+    "end": 37.6,
+    "text": "hr sezen me"
+   },
+   {
+    "start": 37.6,
+    "end": 39.4,
+    "text": "almost 400 rupees ke bhajat ka na me"
+   },
+   {
+    "start": 39.4,
+    "end": 40.5,
+    "text": "marat kaetay"
+   },
+   {
+    "start": 40.5,
+    "end": 43.6,
+    "text": "aur aur aur aam may bina kizi tanshen ke apna kaam kaar sakti ho"
+   }
+  ]
+ }
+}

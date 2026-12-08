@@ -1,0 +1,168 @@
+{
+ "asset": "1694444572062390",
+ "first_seen_in": "1153564520868595",
+ "duration_s": 42.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 15.5,
+   "why": "scene change"
+  },
+  {
+   "t": 19.9,
+   "why": "scene change"
+  },
+  {
+   "t": 22.2,
+   "why": "scene change"
+  },
+  {
+   "t": 28.3,
+   "why": "scene change"
+  },
+  {
+   "t": 29.6,
+   "why": "scene change"
+  },
+  {
+   "t": 31.4,
+   "why": "scene change"
+  },
+  {
+   "t": 32.5,
+   "why": "scene change"
+  },
+  {
+   "t": 34.5,
+   "why": "scene change"
+  },
+  {
+   "t": 38.6,
+   "why": "scene change"
+  },
+  {
+   "t": 42.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Abi, his divaily ke Safaayun aur momi do pataayin itsela ki manye aur han ka favourite kruana mixer bae jdiya To pakagal ka ya? Chana Mixer ka baad mein bae jdiya Momi, Haraf te to uske motor khara baad ha dhiti aur league bhi to kar tha ha? Dukanvali ne kaha tha, ae sabse pao aur full mixer hai Tabhi to haldi piste da hai, muska bae ture da da hai Mixer Grandar itne pohru ful ka ha ho te hai Tabhi to me ne e eitem baar ka Janowark Mixer Grandar order kia hai In ski pan supa caas wad ki BLDC motor Haldi je se karak masale kohi Aram se pizditi hai Madhla bhi smi sabkoos pizd hai Haa Wa rabhi ska korsmode use khar ke Chatni ko silbatte jaise dhar dara bhi pizd hai Achha wa, to ne ho po rana mixer dais dhiya",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3.3,
+    "text": "Abi, his divaily ke Safaayun aur momi do pataayin itsela ki"
+   },
+   {
+    "start": 3.3,
+    "end": 6.1,
+    "text": "manye aur han ka favourite kruana mixer bae jdiya"
+   },
+   {
+    "start": 6.4,
+    "end": 7.4,
+    "text": "To pakagal ka ya?"
+   },
+   {
+    "start": 7.4,
+    "end": 9,
+    "text": "Chana Mixer ka baad mein bae jdiya"
+   },
+   {
+    "start": 9,
+    "end": 11.1,
+    "text": "Momi, Haraf te to uske motor khara baad ha dhiti"
+   },
+   {
+    "start": 11.1,
+    "end": 12.4,
+    "text": "aur league bhi to kar tha ha?"
+   },
+   {
+    "start": 12.4,
+    "end": 15.4,
+    "text": "Dukanvali ne kaha tha, ae sabse pao aur full mixer hai"
+   },
+   {
+    "start": 15.4,
+    "end": 17.6,
+    "text": "Tabhi to haldi piste da hai, muska bae ture da da hai"
+   },
+   {
+    "start": 17.6,
+    "end": 19.8,
+    "text": "Mixer Grandar itne pohru ful ka ha ho te hai"
+   },
+   {
+    "start": 19.8,
+    "end": 21.6,
+    "text": "Tabhi to me ne e eitem baar ka"
+   },
+   {
+    "start": 21.6,
+    "end": 23.6,
+    "text": "Janowark Mixer Grandar order kia hai"
+   },
+   {
+    "start": 23.6,
+    "end": 26.6,
+    "text": "In ski pan supa caas wad ki BLDC motor"
+   },
+   {
+    "start": 26.6,
+    "end": 28.5,
+    "text": "Haldi je se karak masale kohi"
+   },
+   {
+    "start": 28.5,
+    "end": 29.5,
+    "text": "Aram se pizditi hai"
+   },
+   {
+    "start": 29.5,
+    "end": 31.3,
+    "text": "Madhla bhi smi sabkoos pizd hai"
+   },
+   {
+    "start": 31.3,
+    "end": 31.8,
+    "text": "Haa"
+   },
+   {
+    "start": 31.8,
+    "end": 33.7,
+    "text": "Wa rabhi ska korsmode use khar ke"
+   },
+   {
+    "start": 33.7,
+    "end": 36.2,
+    "text": "Chatni ko silbatte jaise dhar dara bhi pizd hai"
+   },
+   {
+    "start": 36.2,
+    "end": 38.6,
+    "text": "Achha wa, to ne ho po rana mixer dais dhiya"
+   }
+  ]
+ }
+}

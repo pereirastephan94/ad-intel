@@ -1,0 +1,117 @@
+{
+ "asset": "1182847054095064",
+ "first_seen_in": "1698370861801140",
+ "duration_s": 45.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.8,
+   "why": "scene change"
+  },
+  {
+   "t": 6.2,
+   "why": "scene change"
+  },
+  {
+   "t": 10.8,
+   "why": "scene change"
+  },
+  {
+   "t": 11.2,
+   "why": "scene change"
+  },
+  {
+   "t": 12.9,
+   "why": "scene change"
+  },
+  {
+   "t": 17.2,
+   "why": "scene change"
+  },
+  {
+   "t": 22.7,
+   "why": "scene change"
+  },
+  {
+   "t": 26.3,
+   "why": "scene change"
+  },
+  {
+   "t": 30.7,
+   "why": "scene change"
+  },
+  {
+   "t": 34.1,
+   "why": "scene change"
+  },
+  {
+   "t": 45.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "When your kitchen gets this chaotic, you need to apply it to more but take up less space. Meet the Atomberg Zenuwa mixer grinder powered by an advanced PLDC motor. For someone as clumsy as me, I love that the jars come with lid locks so I can have a safer hands-free experience. Plus the jar lock detection means the mixer won't run unless the jar is properly in place. It also has fault indications so you know when something needs your attention. And my favorite safety feature, no auto restart. So after a power cut, the Zenuwa won't suddenly start running when the power comes back. Well my kitchen is finally accident free. Thanks to my Atomberg Zenuwa mixer grinder.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 5.7,
+    "text": "When your kitchen gets this chaotic, you need to apply it to more but take up less space."
+   },
+   {
+    "start": 5.7,
+    "end": 11.7,
+    "text": "Meet the Atomberg Zenuwa mixer grinder powered by an advanced PLDC motor. For someone as"
+   },
+   {
+    "start": 11.7,
+    "end": 17.1,
+    "text": "clumsy as me, I love that the jars come with lid locks so I can have a safer hands-free experience."
+   },
+   {
+    "start": 17.1,
+    "end": 22.3,
+    "text": "Plus the jar lock detection means the mixer won't run unless the jar is properly in place."
+   },
+   {
+    "start": 22.3,
+    "end": 26.2,
+    "text": "It also has fault indications so you know when something needs your attention."
+   },
+   {
+    "start": 26.2,
+    "end": 31.9,
+    "text": "And my favorite safety feature, no auto restart. So after a power cut, the Zenuwa won't suddenly"
+   },
+   {
+    "start": 31.9,
+    "end": 38.2,
+    "text": "start running when the power comes back. Well my kitchen is finally accident free. Thanks to my"
+   },
+   {
+    "start": 38.2,
+    "end": 42.2,
+    "text": "Atomberg Zenuwa mixer grinder."
+   }
+  ]
+ }
+}

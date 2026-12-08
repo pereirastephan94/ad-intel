@@ -1,0 +1,118 @@
+{
+ "asset": "905488495942553",
+ "first_seen_in": "1056682517458166",
+ "duration_s": 39,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 12,
+   "why": "scene change"
+  },
+  {
+   "t": 16.4,
+   "why": "scene change"
+  },
+  {
+   "t": 18.8,
+   "why": "scene change"
+  },
+  {
+   "t": 24.8,
+   "why": "scene change"
+  },
+  {
+   "t": 26.1,
+   "why": "scene change"
+  },
+  {
+   "t": 27.9,
+   "why": "scene change"
+  },
+  {
+   "t": 29,
+   "why": "scene change"
+  },
+  {
+   "t": 31,
+   "why": "scene change"
+  },
+  {
+   "t": 35.2,
+   "why": "scene change"
+  },
+  {
+   "t": 38.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Jazz bukan 10KR, Jagantaklyeshthna Did you give me a break? Raja Sata Genau Zengur vez 문을 لا",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Jazz bukan 10KR,"
+   },
+   {
+    "start": 2.4,
+    "end": 11,
+    "text": "Jagantaklyeshthna"
+   },
+   {
+    "start": 11,
+    "end": 13.1,
+    "text": "Did you give me a break?"
+   },
+   {
+    "start": 13.1,
+    "end": 16.1,
+    "text": "Raja"
+   },
+   {
+    "start": 16.1,
+    "end": 20.2,
+    "text": "Sata"
+   },
+   {
+    "start": 20.2,
+    "end": 22.5,
+    "text": "Genau"
+   },
+   {
+    "start": 22.5,
+    "end": 25.4,
+    "text": "Zengur"
+   },
+   {
+    "start": 25.4,
+    "end": 32.4,
+    "text": "vez 문을"
+   },
+   {
+    "start": 32.4,
+    "end": 42.8,
+    "text": "لا"
+   }
+  ]
+ }
+}

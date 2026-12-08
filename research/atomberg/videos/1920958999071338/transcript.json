@@ -1,0 +1,183 @@
+{
+ "asset": "1920958999071338",
+ "first_seen_in": "1795840945050719",
+ "duration_s": 40.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 13.1,
+   "why": "scene change"
+  },
+  {
+   "t": 17.5,
+   "why": "scene change"
+  },
+  {
+   "t": 19.8,
+   "why": "scene change"
+  },
+  {
+   "t": 25.9,
+   "why": "scene change"
+  },
+  {
+   "t": 27.2,
+   "why": "scene change"
+  },
+  {
+   "t": 29,
+   "why": "scene change"
+  },
+  {
+   "t": 30.1,
+   "why": "scene change"
+  },
+  {
+   "t": 32.1,
+   "why": "scene change"
+  },
+  {
+   "t": 36.2,
+   "why": "scene change"
+  },
+  {
+   "t": 39.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Abhi, hiz dhivali ki sir, try me finally. Pranak ka baad mixtar besh dhyam en. Kupagal hir ka? Chano mixtar ka baad mi besh dhyam. Mami, haraf tithu, uski motor khara bha dhiti. And league bhi to kar tha ha? Dukan bhali nai kaha tha, ae sabse pohr ful mixtar hai. Tabhi to haldi piste dhyam, uska blade tu dhyal a tha. Mixtar grander itne pohr ful ka hao te hai. Tabhi to mein ne e e atem baar ka, Zenovaak mixtar grander order khi hai. Iski pansu paachas wad ki BLDC motor, haldi je se karak masalik o bhi aram se pizditi. Mastala bhi sa sabkoos pizd hai. Haa. Aar abhi sa korsmodeu sa kake, chutney ko silbatte, jaise dardara bhi pizd hai. Aacha wa, tu ne ho pohr anamik sir, daiz dhyam.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 1.9,
+    "text": "Abhi, hiz dhivali ki sir, try me finally."
+   },
+   {
+    "start": 2,
+    "end": 3.6,
+    "text": "Pranak ka baad mixtar besh dhyam en."
+   },
+   {
+    "start": 4,
+    "end": 5,
+    "text": "Kupagal hir ka?"
+   },
+   {
+    "start": 5,
+    "end": 6.6,
+    "text": "Chano mixtar ka baad mi besh dhyam."
+   },
+   {
+    "start": 6.7,
+    "end": 8.6,
+    "text": "Mami, haraf tithu, uski motor khara bha dhiti."
+   },
+   {
+    "start": 8.7,
+    "end": 10,
+    "text": "And league bhi to kar tha ha?"
+   },
+   {
+    "start": 10,
+    "end": 11.4,
+    "text": "Dukan bhali nai kaha tha,"
+   },
+   {
+    "start": 11.5,
+    "end": 13,
+    "text": "ae sabse pohr ful mixtar hai."
+   },
+   {
+    "start": 13.1,
+    "end": 15.1,
+    "text": "Tabhi to haldi piste dhyam, uska blade tu dhyal a tha."
+   },
+   {
+    "start": 15.2,
+    "end": 17.4,
+    "text": "Mixtar grander itne pohr ful ka hao te hai."
+   },
+   {
+    "start": 17.5,
+    "end": 19.1,
+    "text": "Tabhi to mein ne e e atem baar ka,"
+   },
+   {
+    "start": 19.2,
+    "end": 21.2,
+    "text": "Zenovaak mixtar grander order khi hai."
+   },
+   {
+    "start": 21.2,
+    "end": 24.2,
+    "text": "Iski pansu paachas wad ki BLDC motor,"
+   },
+   {
+    "start": 24.2,
+    "end": 27,
+    "text": "haldi je se karak masalik o bhi aram se pizditi."
+   },
+   {
+    "start": 27,
+    "end": 28.7,
+    "text": "Mastala bhi sa sabkoos pizd hai."
+   },
+   {
+    "start": 28.8,
+    "end": 29.3,
+    "text": "Haa."
+   },
+   {
+    "start": 29.4,
+    "end": 31.1,
+    "text": "Aar abhi sa korsmodeu sa kake,"
+   },
+   {
+    "start": 31.2,
+    "end": 32.5,
+    "text": "chutney ko silbatte,"
+   },
+   {
+    "start": 32.6,
+    "end": 33.7,
+    "text": "jaise dardara bhi pizd hai."
+   },
+   {
+    "start": 33.8,
+    "end": 34.4,
+    "text": "Aacha wa,"
+   },
+   {
+    "start": 34.5,
+    "end": 35.4,
+    "text": "tu ne ho pohr anamik sir,"
+   },
+   {
+    "start": 35.5,
+    "end": 36.2,
+    "text": "daiz dhyam."
+   }
+  ]
+ }
+}

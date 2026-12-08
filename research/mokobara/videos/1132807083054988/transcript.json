@@ -1,0 +1,82 @@
+{
+ "asset": "1132807083054988",
+ "first_seen_in": "1168035819138519",
+ "duration_s": 43.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.2,
+   "why": "scene change"
+  },
+  {
+   "t": 10.2,
+   "why": "scene change"
+  },
+  {
+   "t": 15.1,
+   "why": "scene change"
+  },
+  {
+   "t": 17.6,
+   "why": "scene change"
+  },
+  {
+   "t": 21,
+   "why": "scene change"
+  },
+  {
+   "t": 23.9,
+   "why": "scene change"
+  },
+  {
+   "t": 24,
+   "why": "scene change"
+  },
+  {
+   "t": 27.7,
+   "why": "scene change"
+  },
+  {
+   "t": 35.6,
+   "why": "scene change"
+  },
+  {
+   "t": 37,
+   "why": "scene change"
+  },
+  {
+   "t": 43.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "ko",
+  "text": "포도",
+  "segments": [
+   {
+    "start": 0,
+    "end": 26.5,
+    "text": "포도"
+   }
+  ]
+ }
+}

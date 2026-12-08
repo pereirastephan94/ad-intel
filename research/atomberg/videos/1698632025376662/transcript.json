@@ -1,0 +1,152 @@
+{
+ "asset": "1698632025376662",
+ "first_seen_in": "1480962217329995",
+ "duration_s": 49.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.8,
+   "why": "scene change"
+  },
+  {
+   "t": 7.6,
+   "why": "scene change"
+  },
+  {
+   "t": 9.9,
+   "why": "scene change"
+  },
+  {
+   "t": 17,
+   "why": "scene change"
+  },
+  {
+   "t": 18.9,
+   "why": "scene change"
+  },
+  {
+   "t": 20.7,
+   "why": "scene change"
+  },
+  {
+   "t": 23.1,
+   "why": "scene change"
+  },
+  {
+   "t": 25.7,
+   "why": "scene change"
+  },
+  {
+   "t": 33.8,
+   "why": "scene change"
+  },
+  {
+   "t": 37.9,
+   "why": "scene change"
+  },
+  {
+   "t": 49.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "So, now, after a long day of work, you can make it easily. Now, you can't put the ceiling fan in your kitchen, because it can get gas flames from it. So, this is why it is easier to put a wall fan. At number, wall fan. Its air flows are really good. So, when I want to make a wall, I get the air from the fridge. And I can control it with remote. If it has six speed options, then I want the air from the fridge. Can I control it easily? And I am working at 90 degree swing and 45 degree tilt. So, I am making gas stove on gas stove. Or I am getting the sink where I want to go. This has BLDC motor, which helps to save almost 400 rupees per season. And now, I can work on my own without any tension.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 5,
+    "text": "So, now, after a long day of work, you can make it easily."
+   },
+   {
+    "start": 5,
+    "end": 7.2,
+    "text": "Now, you can't put the ceiling fan in your kitchen,"
+   },
+   {
+    "start": 7.2,
+    "end": 9.8,
+    "text": "because it can get gas flames from it."
+   },
+   {
+    "start": 9.8,
+    "end": 12.4,
+    "text": "So, this is why it is easier to put a wall fan."
+   },
+   {
+    "start": 12.4,
+    "end": 13.9,
+    "text": "At number, wall fan."
+   },
+   {
+    "start": 13.9,
+    "end": 16.4,
+    "text": "Its air flows are really good."
+   },
+   {
+    "start": 16.4,
+    "end": 20.7,
+    "text": "So, when I want to make a wall, I get the air from the fridge."
+   },
+   {
+    "start": 20.7,
+    "end": 22.9,
+    "text": "And I can control it with remote."
+   },
+   {
+    "start": 22.9,
+    "end": 26.5,
+    "text": "If it has six speed options, then I want the air from the fridge."
+   },
+   {
+    "start": 26.5,
+    "end": 29.4,
+    "text": "Can I control it easily?"
+   },
+   {
+    "start": 29.6,
+    "end": 34.4,
+    "text": "And I am working at 90 degree swing and 45 degree tilt."
+   },
+   {
+    "start": 34.4,
+    "end": 36.6,
+    "text": "So, I am making gas stove on gas stove."
+   },
+   {
+    "start": 36.6,
+    "end": 40.4,
+    "text": "Or I am getting the sink where I want to go."
+   },
+   {
+    "start": 40.4,
+    "end": 45.6,
+    "text": "This has BLDC motor, which helps to save almost 400 rupees per season."
+   },
+   {
+    "start": 45.6,
+    "end": 48.8,
+    "text": "And now, I can work on my own without any tension."
+   }
+  ]
+ }
+}

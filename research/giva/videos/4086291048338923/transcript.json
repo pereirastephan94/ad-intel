@@ -1,0 +1,107 @@
+{
+ "asset": "4086291048338923",
+ "first_seen_in": "1177318801472404",
+ "duration_s": 28,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.5,
+   "why": "scene change"
+  },
+  {
+   "t": 5.2,
+   "why": "scene change"
+  },
+  {
+   "t": 7.3,
+   "why": "scene change"
+  },
+  {
+   "t": 8.8,
+   "why": "scene change"
+  },
+  {
+   "t": 10.6,
+   "why": "scene change"
+  },
+  {
+   "t": 12,
+   "why": "scene change"
+  },
+  {
+   "t": 13.3,
+   "why": "scene change"
+  },
+  {
+   "t": 16.3,
+   "why": "scene change"
+  },
+  {
+   "t": 20.6,
+   "why": "scene change"
+  },
+  {
+   "t": 22.8,
+   "why": "scene change"
+  },
+  {
+   "t": 27.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Not to sound demanding but if you're gifting me something this Christmas, I'd really appreciate a little silver. Let me show you. Jiva has so many beautiful designs to choose from and their 95 silver pieces with 6 months warranty are perfect for gifting or even treating yourself. So if you're still figuring out Christmas gifts, consider this your sign. Shop Jiva and use my code new15 to get 15% off your first purchase.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 5.8,
+    "text": "Not to sound demanding but if you're gifting me something this Christmas, I'd really appreciate a little silver."
+   },
+   {
+    "start": 5.8,
+    "end": 6.6,
+    "text": "Let me show you."
+   },
+   {
+    "start": 6.6,
+    "end": 13.4,
+    "text": "Jiva has so many beautiful designs to choose from and their 95 silver pieces with 6 months warranty"
+   },
+   {
+    "start": 13.4,
+    "end": 16.6,
+    "text": "are perfect for gifting or even treating yourself."
+   },
+   {
+    "start": 16.6,
+    "end": 20.9,
+    "text": "So if you're still figuring out Christmas gifts, consider this your sign."
+   },
+   {
+    "start": 20.9,
+    "end": 25.5,
+    "text": "Shop Jiva and use my code new15 to get 15% off your first purchase."
+   }
+  ]
+ }
+}

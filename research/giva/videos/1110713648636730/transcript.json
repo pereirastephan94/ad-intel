@@ -1,0 +1,137 @@
+{
+ "asset": "1110713648636730",
+ "first_seen_in": "1678983720332799",
+ "duration_s": 48.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.5,
+   "why": "scene change"
+  },
+  {
+   "t": 9.7,
+   "why": "scene change"
+  },
+  {
+   "t": 11.7,
+   "why": "scene change"
+  },
+  {
+   "t": 13.8,
+   "why": "scene change"
+  },
+  {
+   "t": 20.8,
+   "why": "scene change"
+  },
+  {
+   "t": 22.8,
+   "why": "scene change"
+  },
+  {
+   "t": 31.1,
+   "why": "scene change"
+  },
+  {
+   "t": 33,
+   "why": "scene change"
+  },
+  {
+   "t": 36.1,
+   "why": "scene change"
+  },
+  {
+   "t": 45.4,
+   "why": "scene change"
+  },
+  {
+   "t": 48.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "My friends wedding was filled with evening light. And of course I need to make an entrance. And I might as well make a look fabulous. I love how the right jewelry can instantly elevate even the simplest outfit. Adding a little jeba sparkle to these minimal yet statement making pieces to complete the look. Now it's time for the last step. Posting coach step 101 always get your pictures done before the wedding. The next step is to show off your bling. So add some movement, maybe show off your sparkle. Sometimes the best pictures happen in motion. I love the pictures and I cannot wait to post them. Shall we? Let's go make an entrance.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "My friends wedding was filled with evening light."
+   },
+   {
+    "start": 3,
+    "end": 6,
+    "text": "And of course I need to make an entrance."
+   },
+   {
+    "start": 6,
+    "end": 10,
+    "text": "And I might as well make a look fabulous."
+   },
+   {
+    "start": 10,
+    "end": 15,
+    "text": "I love how the right jewelry can instantly elevate even the simplest outfit."
+   },
+   {
+    "start": 15,
+    "end": 22,
+    "text": "Adding a little jeba sparkle to these minimal yet statement making pieces to complete the look."
+   },
+   {
+    "start": 22,
+    "end": 25,
+    "text": "Now it's time for the last step."
+   },
+   {
+    "start": 25,
+    "end": 29,
+    "text": "Posting coach step 101 always get your pictures done before the wedding."
+   },
+   {
+    "start": 29,
+    "end": 32,
+    "text": "The next step is to show off your bling."
+   },
+   {
+    "start": 32,
+    "end": 35,
+    "text": "So add some movement, maybe show off your sparkle."
+   },
+   {
+    "start": 35,
+    "end": 38,
+    "text": "Sometimes the best pictures happen in motion."
+   },
+   {
+    "start": 40,
+    "end": 43,
+    "text": "I love the pictures and I cannot wait to post them."
+   },
+   {
+    "start": 43,
+    "end": 46,
+    "text": "Shall we? Let's go make an entrance."
+   }
+  ]
+ }
+}

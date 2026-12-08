@@ -1,0 +1,237 @@
+{
+ "asset": "30196108813308744",
+ "first_seen_in": "1110042225397916",
+ "duration_s": 58.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.2,
+   "why": "scene change"
+  },
+  {
+   "t": 6,
+   "why": "scene change"
+  },
+  {
+   "t": 8.6,
+   "why": "scene change"
+  },
+  {
+   "t": 19.7,
+   "why": "scene change"
+  },
+  {
+   "t": 27,
+   "why": "scene change"
+  },
+  {
+   "t": 29.1,
+   "why": "scene change"
+  },
+  {
+   "t": 30.5,
+   "why": "scene change"
+  },
+  {
+   "t": 34.5,
+   "why": "scene change"
+  },
+  {
+   "t": 42.5,
+   "why": "scene change"
+  },
+  {
+   "t": 46.7,
+   "why": "scene change"
+  },
+  {
+   "t": 57.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "پورa dhan office karne ke baad gharaage khana bhi baanana bhajaan aur agar bhajawa khana garam bhi karna bhajaan po bhi siddharth je sa lukta hai to this parishani ko door kane ke liye aur meri dhan se baashtne liye meri pati ne order ki hai at number wall fan apki je nme seing fan pula ghani saak te po ki uthse gas ki flames bhoots saak te hai islye yeh, wall fan lagana zada sa hi rata hai iskha air flows hachme kaffi deza hai po khana bha natesa me moja jeha hava cha yeh, waha asani se miljaad hi hai aur iskha meh remodse control bhi kar sat te um iskha sikse speed ke options hai to chahi moja teza hava cha yeh kya thodi kum mehze asani se control kar sat te um iskha 90 degree swing aur 45 degree tilt ke madad se meh jaha kaan kare hi hum to chahi meh gas aslof hai khana bhana bhana na riyo yaa sinku bha bhatan doori hum jaha hwa cha yeh, waha mih jaddi hai iskha meh bhi bhi rdc motorha jo khar seezan meh almost 400 hr bhajaat kane meh marat kata hai aur abhmeh bheena kisi tanshin ke apna kaam karsak teo",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.6,
+    "text": "پورa dhan office karne ke baad gharaage"
+   },
+   {
+    "start": 2.6,
+    "end": 4.1,
+    "text": "khana bhi baanana bhajaan"
+   },
+   {
+    "start": 4.1,
+    "end": 5.5,
+    "text": "aur agar bhajawa khana"
+   },
+   {
+    "start": 5.5,
+    "end": 6.7,
+    "text": "garam bhi karna bhajaan"
+   },
+   {
+    "start": 6.7,
+    "end": 8.6,
+    "text": "po bhi siddharth je sa lukta hai"
+   },
+   {
+    "start": 8.6,
+    "end": 10.8,
+    "text": "to this parishani ko door kane ke liye"
+   },
+   {
+    "start": 10.8,
+    "end": 12.4,
+    "text": "aur meri dhan se baashtne liye"
+   },
+   {
+    "start": 12.4,
+    "end": 13.8,
+    "text": "meri pati ne order ki hai"
+   },
+   {
+    "start": 13.8,
+    "end": 14.5,
+    "text": "at number"
+   },
+   {
+    "start": 14.5,
+    "end": 15.2,
+    "text": "wall fan"
+   },
+   {
+    "start": 15.2,
+    "end": 17.4,
+    "text": "apki je nme seing fan pula ghani saak te"
+   },
+   {
+    "start": 17.4,
+    "end": 20,
+    "text": "po ki uthse gas ki flames bhoots saak te hai"
+   },
+   {
+    "start": 20,
+    "end": 22.6,
+    "text": "islye yeh, wall fan lagana zada sa hi rata hai"
+   },
+   {
+    "start": 22.6,
+    "end": 25.1,
+    "text": "iskha air flows hachme kaffi deza hai"
+   },
+   {
+    "start": 25.1,
+    "end": 26.1,
+    "text": "po khana bha natesa me"
+   },
+   {
+    "start": 26.1,
+    "end": 29.4,
+    "text": "moja jeha hava cha yeh, waha asani se miljaad hi hai"
+   },
+   {
+    "start": 29.4,
+    "end": 31.4,
+    "text": "aur iskha meh remodse control bhi kar sat te"
+   },
+   {
+    "start": 31.4,
+    "end": 33.3,
+    "text": "um iskha sikse speed ke options hai"
+   },
+   {
+    "start": 33.3,
+    "end": 35.2,
+    "text": "to chahi moja teza hava cha yeh"
+   },
+   {
+    "start": 35.2,
+    "end": 36,
+    "text": "kya thodi kum"
+   },
+   {
+    "start": 36,
+    "end": 38.1,
+    "text": "mehze asani se control kar sat te"
+   },
+   {
+    "start": 38.1,
+    "end": 39.8,
+    "text": "um iskha 90 degree swing"
+   },
+   {
+    "start": 39.8,
+    "end": 41.8,
+    "text": "aur 45 degree tilt ke madad se meh"
+   },
+   {
+    "start": 41.8,
+    "end": 43.1,
+    "text": "jaha kaan kare hi hum"
+   },
+   {
+    "start": 43.1,
+    "end": 44.8,
+    "text": "to chahi meh gas aslof hai khana bhana"
+   },
+   {
+    "start": 44.8,
+    "end": 46.7,
+    "text": "bhana na riyo yaa sinku bha bhatan doori hum"
+   },
+   {
+    "start": 46.7,
+    "end": 49.1,
+    "text": "jaha hwa cha yeh, waha mih jaddi hai"
+   },
+   {
+    "start": 49.1,
+    "end": 50.5,
+    "text": "iskha meh bhi bhi rdc motorha"
+   },
+   {
+    "start": 50.5,
+    "end": 51.4,
+    "text": "jo khar seezan meh"
+   },
+   {
+    "start": 51.4,
+    "end": 52.7,
+    "text": "almost 400 hr"
+   },
+   {
+    "start": 52.7,
+    "end": 54.3,
+    "text": "bhajaat kane meh marat kata hai"
+   },
+   {
+    "start": 54.3,
+    "end": 57.4,
+    "text": "aur abhmeh bheena kisi tanshin ke apna kaam karsak teo"
+   }
+  ]
+ }
+}

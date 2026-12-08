@@ -40,6 +40,9 @@
    "sort": "relevancy_monthly_grouped",
    "dir": "desc",
    "retry": 8
+  },
+  {
+   "q": "you"
   }
  ],
  "total": 214,
@@ -105,9 +108,86 @@
   "2026-12-03T19:43:30.050Z   video 3295743690617515 ok (50.8s, 12 stills)",
   "2026-12-03T19:43:30.051Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":8} -> 30 ads (window total 214), 30 new, 88 unique of ~214",
   "2026-12-03T19:43:30.053Z stopping after 1 view(s) as asked",
-  "2026-12-03T19:43:30.053Z DONE: 88 unique ads of ~214"
+  "2026-12-03T19:43:30.053Z DONE: 88 unique ads of ~214",
+  "2026-12-08T19:23:42.355Z view {\"q\":\"you\"} -> 0 ads (window total 0), 0 new, 88 unique of ~214",
+  "2026-12-08T19:23:42.363Z stopping after 1 view(s) as asked",
+  "2026-12-08T19:23:42.363Z PAUSED: 88 unique ads of ~214"
  ],
  "keywordsQueued": true,
- "queue": [],
- "stage": 2
+ "queue": [
+  {
+   "q": "your"
+  },
+  {
+   "q": "the"
+  },
+  {
+   "q": "and"
+  },
+  {
+   "q": "for"
+  },
+  {
+   "q": "with"
+  },
+  {
+   "q": "now"
+  },
+  {
+   "q": "get"
+  },
+  {
+   "q": "new"
+  },
+  {
+   "q": "free"
+  },
+  {
+   "q": "best"
+  },
+  {
+   "q": "offer"
+  },
+  {
+   "q": "app"
+  },
+  {
+   "q": "today"
+  },
+  {
+   "q": "aap"
+  },
+  {
+   "q": "hai"
+  },
+  {
+   "q": "ke"
+  },
+  {
+   "q": "se"
+  },
+  {
+   "q": "ka"
+  },
+  {
+   "q": "to"
+  },
+  {
+   "q": "in"
+  },
+  {
+   "q": "a"
+  },
+  {
+   "q": "is"
+  },
+  {
+   "q": "of"
+  },
+  {
+   "q": "you",
+   "retry": 1
+  }
+ ],
+ "stage": 3
 }
