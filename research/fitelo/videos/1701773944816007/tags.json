@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "hook": "problem",
+    "hook_text": "I was Depressed because of Weight gain",
+    "offer": "cashback",
+    "angle": "outcome",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "FT-c50",
+    "product": "Weight-loss plan, from ₹60 a day, win up to 5 lakh",
+    "one_line": "Captioned photos of an unnamed woman, \"I was Depressed because of Weight gain\", then a cheque collage, win up to 5 lakh rupees and a plan at 60 rupees a day; no kilos given.",
+    "offer_also": [
+      "price_from"
+    ],
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "hook": "number_claim",
+    "hook_text": "15 KGS DOWN IN 3 MONTHS",
+    "offer": "discount",
+    "angle": "outcome",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "FT-c47",
+    "product": "Body Map Review at ₹199 (was ₹499)",
+    "one_line": "A silent photo montage of Kanika, Haryana, 15 kg down in 3 months (about 5 kg a month), Body Map named as the reason, then a ₹199 Body Map Consultation card.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "hook": "number_claim",
+    "hook_text": "20 KG DOWN IN 2 MONTHS",
+    "offer": "discount",
+    "angle": "outcome",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "FT-c48",
+    "product": "Body Map Consultation at ₹199 (was ₹499)",
+    "one_line": "A silent photo montage of Neha Tiwari, 80 KG, 20 kg down in 2 months (10 kg a month), with hormonal imbalance and pre-diabetes named, then a ₹199 Body Map card.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

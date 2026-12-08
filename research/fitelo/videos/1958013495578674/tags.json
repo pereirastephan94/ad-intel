@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "hook": "story_open",
+    "hook_text": "Doctor's ne bola tha, surgery hi last option hai.",
+    "offer": "cashback",
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c45",
+    "product": "Weight-loss plan, from ₹60 a day, win up to 5 lakh",
+    "one_line": "Photos of Satinder, Hyderabad, over a voice saying he lost 65 kilos without surgery (no timeframe), then win up to 5 lakh rupees and a plan from 60 rupees a day.",
+    "offer_also": [
+      "price_from"
+    ],
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

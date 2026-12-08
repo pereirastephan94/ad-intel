@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "hook": "problem",
+    "hook_text": "5 YEARS OF WEIGHT LOSS STRUGGLE",
+    "offer": "cashback",
+    "angle": "outcome",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "FT-c46",
+    "product": "Weight-loss plan, ₹1800 a month, win up to 5 lakh",
+    "one_line": "Captioned photos of Abir, Mumbai, at 124 KG after five years of struggle, \"Then He Joined\", no after weight, then win up to 5 lakh rupees and a plan at 1,800 rupees a month.",
+    "offer_also": [
+      "price_from"
+    ],
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}
