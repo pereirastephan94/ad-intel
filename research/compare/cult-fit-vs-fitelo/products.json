@@ -178,7 +178,31 @@
   "29321645884190090": "weight_loss_coaching",
   "970142368900928": "weight_loss_coaching",
   "926250147231507": "smart_scale",
-  "1461564966113780": "weight_loss_coaching"
+  "1461564966113780": "weight_loss_coaching",
+  "1062078456591453": "body_map_review",
+  "1802973824311203": "body_map_review",
+  "868471322926362": "body_map_review",
+  "2599335657237365": "body_map_review",
+  "1635294828221300": "body_map_review",
+  "1112624054963332": "body_map_review",
+  "1474654654512585": "body_map_review",
+  "1897587587888527": "body_map_review",
+  "1112941481357431": "body_map_review",
+  "1136777495913811": "weight_loss_coaching",
+  "1442141964187437": "weight_loss_coaching",
+  "1957678058971268": "weight_loss_coaching",
+  "1159228533346956": "smart_scale",
+  "2210709843657576": "smart_scale",
+  "1885107459323348": "weight_loss_coaching",
+  "1703976754452268": "weight_loss_coaching",
+  "1160151093359538": "body_map_review",
+  "1688068659708606": "weight_loss_coaching",
+  "1704313397820214": "smart_scale",
+  "1498793748810608": "body_map_review",
+  "1373346128072270": "body_map_review",
+  "29233370482938525": "body_map_review",
+  "1410039731210209": "weight_loss_coaching",
+  "2561524504335040": "weight_loss_coaching"
  },
- "_note": "Product per ad drafted by teardown/compare/products.py with product_rules.json, checked against research/<brand>/concepts.md (Products advertised). site from research/<brand>/site.md. cities: the place named in each ad's own text (Cult.fit re-sends one film per centre). Fitelo: only its 34 written-up ads (written_up.py); the 24 image ads pulled on 23 Nov have no write-ups. Cult.fit: all 60, one (1891868971786839) not yet written up, so 'unclear'."
+ "_note": "Product per ad drafted by teardown/compare/products.py with product_rules.json, checked against research/<brand>/concepts.md (Products advertised). site from research/<brand>/site.md. cities: the place named in each ad's own text (Cult.fit re-sends one film per centre). Fitelo: all 58 ads (3 Dec 2026): weight_loss_coaching 35 (22 cashback, 6 up to 30% off, 5 from Rs 1800 a month, 2 no offer), body_map_review 15, smart_scale 8. Cult.fit: all 60, one (1891868971786839) not yet written up, so 'unclear'."
 }

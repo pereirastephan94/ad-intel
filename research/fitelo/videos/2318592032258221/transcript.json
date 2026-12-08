@@ -1,0 +1,77 @@
+{
+ "asset": "2318592032258221",
+ "first_seen_in": "1134654099604572",
+ "duration_s": 20,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.1,
+   "why": "scene change"
+  },
+  {
+   "t": 6.1,
+   "why": "scene change"
+  },
+  {
+   "t": 8.1,
+   "why": "scene change"
+  },
+  {
+   "t": 10.1,
+   "why": "scene change"
+  },
+  {
+   "t": 13.5,
+   "why": "scene change"
+  },
+  {
+   "t": 19.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Music Music Lose weight and win up to 5 lakh rupees. Plan starts at just 1,800 rupees monthly.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 6.6,
+    "text": "Music"
+   },
+   {
+    "start": 6.6,
+    "end": 13.4,
+    "text": "Music"
+   },
+   {
+    "start": 13.4,
+    "end": 16.5,
+    "text": "Lose weight and win up to 5 lakh rupees."
+   },
+   {
+    "start": 16.5,
+    "end": 19.9,
+    "text": "Plan starts at just 1,800 rupees monthly."
+   }
+  ]
+ }
+}

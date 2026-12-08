@@ -16,9 +16,9 @@ Fetched 20 Nov 2026 with curl through the session proxy; home page, plans and te
 
 | Key | Product | Headline claim or price | In the sampled ads |
 |---|---|---|---|
-| weight_loss_coaching | Weight-loss programme (Fitelo 360, "Pro plans") | "A weight loss program made around you." Built on BodyMap, "100+ parameters"; "dietitians, doctors, diagnostics, diet plans, live yoga, trainers, psychologists, a smart scale, recipes and coaches, all in one plan". No price on the site; FAQ: on the first consultation "You pay only if you choose a Pro plan." Five-year guarantee: after you reach your goal "we keep watching your weigh-ins for five years". | 27 ads (21 with a cashback offer, 4 with up to 30% off, 2 with no offer) |
-| smart_scale | Fitelo smart scale | "A scale that reads more than weight" (body fat, muscle); sold in the store, which did not load. No price on fitelo.co. | 5 ads (₹999) |
-| body_map_review | BodyMap test | "Takes 2 minutes"; "Always included in the app: ... The BodyMap test"; "100+ parameters". No ₹199 price on the pages read. | 2 ads ("Body Map Review" at ₹199, was ₹499, "50+ parameters") |
+| weight_loss_coaching | Weight-loss programme (Fitelo 360, "Pro plans") | "A weight loss program made around you." Built on BodyMap, "100+ parameters"; "dietitians, doctors, diagnostics, diet plans, live yoga, trainers, psychologists, a smart scale, recipes and coaches, all in one plan". No price on the site; FAQ: on the first consultation "You pay only if you choose a Pro plan." Five-year guarantee: after you reach your goal "we keep watching your weigh-ins for five years". | 35 ads (22 with a cashback offer, 6 with up to 30% off, 5 at ₹1800 a month, 2 with no offer) |
+| smart_scale | Fitelo smart scale | "A scale that reads more than weight" (body fat, muscle); sold in the store, which did not load. No price on fitelo.co. | 8 ads (7 at ₹999; one image shows no price) |
+| body_map_review | BodyMap test | "Takes 2 minutes"; "Always included in the app: ... The BodyMap test"; "100+ parameters". No ₹199 price on the pages read. | 15 image ads ("Body Map Review" or "Consultation" at ₹199, struck from ₹499 on 14, "50+" parameters or factors) |
 | health_plans | PCOS, thyroid, diabetes, after pregnancy, menopause, weight gain | "Programmes for every age and goal"; health plans "start showing results in as little as 100 days". | none |
 
 Also on the site: live classes every day, 1000+ recipes, centres in Gurugram and Mohali (Chandigarh), app on both stores.
@@ -32,7 +32,7 @@ Also on the site: live classes every day, 1000+ recipes, centres in Gurugram and
 - The site names two co-founders and other staff; no sampled ad names them, so this file does not either.
 
 ## How the ads differ from the site
-- Cashback: no 10X, 100%, "up to 5 lakh" or "first 100 customers" offer appears on any page read. 21 of 34 sampled ads carry one.
+- Cashback: no 10X, 100%, "up to 5 lakh" or "first 100 customers" offer appears on any page read. 22 of 58 sampled ads carry one (counts updated 3 Dec 2026 to all 58 ads).
 - Coaches: ads say "1000+ experienced coaches"; the site says 800+.
 - BodyMap: ads sell a "Body Map Review" at ₹199 with "50+ parameters" (one video shows "100+ Parameters Analysis"); the site says 100+ parameters and lists the test as included in the app.
 - Typical result: the ads' small print says "In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs"; the site says about half a kilo a week after a quicker first fortnight. The two agree; the ads' headline kilos (25 to 38 kg) are individual stories, as the site's are.
@@ -42,4 +42,9 @@ Also on the site: live classes every day, 1000+ recipes, centres in Gurugram and
 - fitelo.co, /services/plans-overview/ and /terms-conditions/ (200): still no cashback, 10X, "5 lakh" or "first 100" offer on any page read; still no price; "claims no Guarantee of results" and the 40% administrative fee unchanged; "about half a kilo a week" and "2 lakh+ users across 70+ countries" unchanged.
 - Coaches: "800+" coaches and experts as before, and another block says "over 300+ highly-qualified Fitelo coaches"; the ads say 1000+.
 - The ads' landing pages on wellness.fitelo.co still refused by the proxy (403).
-- Sample note: Fitelo's ads.json gained 24 image ads on 23 Nov; they have no write-ups yet, so this file's ad counts stay on the 34 written-up ads.
+- Sample note (25 Nov): Fitelo's ads.json gained 24 image ads on 23 Nov, then without write-ups; since 3 Dec all 58 are written up and the counts above use all 58.
+
+## Re-check, 3 Dec 2026 (all 58 ads written up)
+- https://fitelo.co/ (200): still no price, no cashback, no ₹199 and no ₹1800 on the page; "2 lakh+ transformations" and "99.3 % satisfaction" unchanged; BodyMap "100+ parameters"; "about half a kilo a week" unchanged; the five-year guarantee still means "we keep watching your weigh-ins for five years".
+- Against the 28 image ads: three ₹199 images print "99.8% SATISFACTION RATE" where the site says 99.3%, and "2 LAKH+ TRANSFORMATIONS" as the site does; the 15 Body Map images say "50+" parameters or factors where the site says 100+; three ₹1800 images say "5-Year Weight Loss Warranty" where the site says a five-year guarantee that watches weigh-ins and its terms say it "claims no Guarantee of results"; no page read shows ₹1800 a month or ₹199.
+- The ads' landing pages on wellness.fitelo.co were not re-tried.

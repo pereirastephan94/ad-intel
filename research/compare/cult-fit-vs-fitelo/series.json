@@ -1,5 +1,5 @@
 {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 34 written-up ads. Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 58-ad concepts.md (all written up, 3 Dec 2026); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the man in a Fitelo polo on 14 image ads, a face across three products rather than one creative (the page names him as a device in the text). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
  "A": [
   {
    "name": "Fitstart Days sale card",
@@ -120,15 +120,50 @@
    "note": "A collage of cheques stamped \"100 % CASHBACK OFFER\" (about ₹4,250 to ₹16,000) in eight videos, while the voice in all but one promises 10X."
   },
   {
+   "name": "Body Map Review at ₹199",
+   "ads": [
+    "2605110029938293",
+    "915290991413947",
+    "1062078456591453",
+    "1802973824311203",
+    "868471322926362",
+    "2599335657237365",
+    "1635294828221300",
+    "1112624054963332",
+    "1474654654512585",
+    "1897587587888527",
+    "1112941481357431",
+    "1160151093359538",
+    "1498793748810608",
+    "1373346128072270",
+    "29233370482938525"
+   ],
+   "note": "Fifteen image ads in nine ideas sell a ₹199 Body Map Review, struck from ₹499 on all but one; ten show the same grey-haired man in a Fitelo polo, five show no person, and the headline promise moves from \"10 kg in 90 days\" to \"15 kg in 120 days\" to no kilos at all."
+  },
+  {
    "name": "Smart scale at ₹999",
    "ads": [
     "2941541369549817",
-    "925451983928233",
     "1033007776294158",
+    "925451983928233",
     "2008324226545509",
-    "926250147231507"
+    "926250147231507",
+    "1159228533346956",
+    "2210709843657576",
+    "1704313397820214"
    ],
-   "note": "Five ideas sell the same scale; four say ₹999 against ₹4,999 or ₹5,000 with a free dietitian call, and \"this week\", \"3 days\" or \"Only 50 Scales Left\"; one image shows no price."
+   "note": "Seven ideas sell the same scale in 8 ads; seven say ₹999 against ₹4,999 or ₹5,000, six of them under \"this week\", \"3 days\", \"Only 50 Scales Left\" or \"Only 200 scales left\"; one image shows no price."
+  },
+  {
+   "name": "₹1800 a month image set",
+   "ads": [
+    "1136777495913811",
+    "1442141964187437",
+    "1957678058971268",
+    "1688068659708606",
+    "2561524504335040"
+   ],
+   "note": "Five image ads, all started 18 to 20 November, show plans at ₹1800 a month (₹60 a day on one); none shows the offer its own ad text or headline sells (10X cashback on three, up to 30% off on two)."
   },
   {
    "name": "Named customer with a starting weight",

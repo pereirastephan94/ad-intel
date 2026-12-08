@@ -3,7 +3,7 @@
   "snapshot_date": "2026-11-20",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Per brand, the first ads the Ad Library shows for the page in its own default order, pulled 19 to 20 Nov 2026 (UTC). Cult.fit's views sorted by total impressions came back empty six times, so both brands were pulled unsorted: this sample is not a ranking by impressions. Cult.fit: 60 ads, all video; 30 from its image filter on 19 Nov (it listed 35 ads, all of them video) and 30 more from its video-only view on 20 Nov (about 796); its all-ads view came back empty three times, so Cult.fit's sample holds no image ads, and one video (1 of 60) could not be downloaded and has no write-up. Fitelo: the first 30 of about 182 in the all-ads view, plus 4 more from the first 30 of its video-only view (about 150); its image-only view came back empty three times. A later Fitelo image view on 23 Nov listed 28 image ads, 24 of them new; those 24 have no write-ups yet and are left out, so Fitelo's 34 hold 4 image ads.",
+  "sample_rule": "Per brand, the first ads the Ad Library shows for the page in its own default order, pulled 19 to 23 Nov 2026 (UTC). Cult.fit's views sorted by total impressions came back empty six times, so both brands were pulled unsorted: this sample is not a ranking by impressions. Cult.fit: 60 ads, all video; 30 from its image filter on 19 Nov (it listed 35 ads, all of them video) and 30 more from its video-only view on 20 Nov (about 796); its all-ads view came back empty three times, so Cult.fit's sample holds no image ads, and one video (1 of 60) could not be downloaded and has no write-up. Fitelo: 58 ads, 30 video and 28 image; the first 30 of about 182 in the all-ads view and 4 more from the first 30 of its video-only view (about 150) on 19 Nov; its image-only view came back empty three times, so the 28 image ads come from its images-and-memes view on 23 Nov (28 listed, 24 of them new; empty once the same day). All 58 are written up. A Fitelo all-ads view sorted by relevance on 25 Nov came back empty.",
   "sample_order": "default",
   "sample_short": "the first the Library shows, in its default order, not by impressions",
   "brands": {
@@ -22,10 +22,10 @@
    },
    "B": {
     "name": "Fitelo",
-    "dir": "/tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad/fitelo-written",
-    "n": 34,
+    "dir": "research/fitelo",
+    "n": 58,
     "n_video": 30,
-    "n_image": 4,
+    "n_image": 28,
     "unique_videos": 21,
     "unclear": {
      "video": 0,
@@ -308,24 +308,33 @@
     "ad_ids": []
    },
    "B": {
-    "n": 1,
-    "share": 0.25,
-    "ideas": 1,
-    "median_days": 35,
-    "versions": 1,
+    "n": 9,
+    "share": 0.3214,
+    "ideas": 7,
+    "median_days": 5,
+    "versions": 11,
     "founder": 0,
     "ad_ids": [
-     "2008324226545509"
+     "1159228533346956",
+     "2008324226545509",
+     "1474654654512585",
+     "2210709843657576",
+     "1957678058971268",
+     "1136777495913811",
+     "1442141964187437",
+     "1410039731210209",
+     "2561524504335040"
     ]
    },
-   "status": "neither",
-   "lead": null,
+   "status": "only_B",
+   "lead": "B",
    "ratio": null,
-   "evidence": "thin",
+   "evidence": "moderate",
    "small_base": true,
    "cards": {
     "A": [],
     "B": [
+     "1159228533346956",
      "2008324226545509"
     ]
    }
@@ -344,28 +353,43 @@
     "ad_ids": []
    },
    "B": {
-    "n": 3,
-    "share": 0.75,
-    "ideas": 2,
-    "median_days": 54,
-    "versions": 5,
+    "n": 18,
+    "share": 0.6429,
+    "ideas": 11,
+    "median_days": 24.0,
+    "versions": 23,
     "founder": 0,
     "ad_ids": [
      "1033007776294158",
+     "1635294828221300",
+     "1897587587888527",
      "915290991413947",
-     "2605110029938293"
+     "868471322926362",
+     "1062078456591453",
+     "2605110029938293",
+     "1112941481357431",
+     "1160151093359538",
+     "1112624054963332",
+     "1802973824311203",
+     "2599335657237365",
+     "1498793748810608",
+     "1373346128072270",
+     "29233370482938525",
+     "1885107459323348",
+     "1703976754452268",
+     "1704313397820214"
     ]
    },
    "status": "only_B",
    "lead": "B",
    "ratio": null,
-   "evidence": "thin",
+   "evidence": "moderate",
    "small_base": true,
    "cards": {
     "A": [],
     "B": [
      "1033007776294158",
-     "915290991413947"
+     "1635294828221300"
     ]
    }
   },
@@ -383,13 +407,15 @@
     "ad_ids": []
    },
    "B": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 1,
+    "share": 0.0357,
+    "ideas": 1,
+    "median_days": 5,
+    "versions": 1,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "1688068659708606"
+    ]
    },
    "status": "neither",
    "lead": null,
@@ -398,7 +424,9 @@
    "small_base": true,
    "cards": {
     "A": [],
-    "B": []
+    "B": [
+     "1688068659708606"
+    ]
    }
   }
  ],
@@ -413,9 +441,9 @@
     "unclear": 1
    },
    "B": {
-    "weight_loss_coaching": 27,
-    "smart_scale": 5,
-    "body_map_review": 2
+    "weight_loss_coaching": 35,
+    "body_map_review": 15,
+    "smart_scale": 8
    }
   },
   "labels": {
@@ -1303,8 +1331,8 @@
   },
   "B": {
    "all": {
-    "n": 34,
-    "ideas_total": 23,
+    "n": 58,
+    "ideas_total": 39,
     "top": [
      {
       "n": 7,
@@ -1332,6 +1360,55 @@
        "1116659684664030",
        "1130303452837399",
        "2219477718950780"
+      ]
+     },
+     {
+      "n": 4,
+      "versions": 6,
+      "longest_days": 54,
+      "products": [
+       "body_map_review"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 6.8,
+      "lead_ad": "915290991413947",
+      "rows": {
+       "I2": 4
+      },
+      "media": {
+       "image": 4
+      },
+      "idea": "FT-c16",
+      "ad_ids": [
+       "915290991413947",
+       "1062078456591453",
+       "2605110029938293",
+       "1802973824311203"
+      ]
+     },
+     {
+      "n": 3,
+      "versions": 4,
+      "longest_days": 57,
+      "products": [
+       "body_map_review"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 5.4,
+      "lead_ad": "1635294828221300",
+      "rows": {
+       "I2": 3
+      },
+      "media": {
+       "image": 3
+      },
+      "idea": "FT-c25",
+      "ad_ids": [
+       "1635294828221300",
+       "1160151093359538",
+       "1112624054963332"
       ]
      },
      {
@@ -1377,59 +1454,13 @@
       "ad_ids": [
        "925451983928233"
       ]
-     },
-     {
-      "n": 2,
-      "versions": 4,
-      "longest_days": 54,
-      "products": [
-       "body_map_review"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 4.8,
-      "lead_ad": "915290991413947",
-      "rows": {
-       "I2": 2
-      },
-      "media": {
-       "image": 2
-      },
-      "idea": "FT-c16",
-      "ad_ids": [
-       "915290991413947",
-       "2605110029938293"
-      ]
-     },
-     {
-      "n": 2,
-      "versions": 5,
-      "longest_days": 24,
-      "products": [
-       "weight_loss_coaching"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 4.3,
-      "lead_ad": "2148142946075233",
-      "rows": {
-       "V4": 2
-      },
-      "media": {
-       "video": 2
-      },
-      "idea": "FT-c12",
-      "ad_ids": [
-       "2148142946075233",
-       "29321645884190090"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.2059,
-     "top3": 0.2647,
+     "top1": 0.1207,
+     "top3": 0.2414,
      "top1_n": 7,
-     "top3_n": 9
+     "top3_n": 14
     },
     "series": [
      {
@@ -1473,7 +1504,7 @@
        "1449280067157528",
        "970142368900928"
       ],
-      "share": 0.5588
+      "share": 0.3276
      },
      {
       "n": 16,
@@ -1513,39 +1544,110 @@
        "2219477718950780",
        "1685798322850756"
       ],
-      "share": 0.4706
+      "share": 0.2759
      },
      {
-      "n": 5,
-      "versions": 6,
+      "n": 15,
+      "versions": 19,
+      "longest_days": 57,
+      "products": [
+       "body_map_review"
+      ],
+      "cities": 0,
+      "ideas": 9,
+      "score": 18.9,
+      "lead_ad": "1635294828221300",
+      "rows": {
+       "I2": 14,
+       "I1": 1
+      },
+      "media": {
+       "image": 15
+      },
+      "name": "Body Map Review at ₹199",
+      "note": "Fifteen image ads in nine ideas sell a ₹199 Body Map Review, struck from ₹499 on all but one; ten show the same grey-haired man in a Fitelo polo, five show no person, and the headline promise moves from \"10 kg in 90 days\" to \"15 kg in 120 days\" to no kilos at all.",
+      "ad_ids": [
+       "2605110029938293",
+       "915290991413947",
+       "1062078456591453",
+       "1802973824311203",
+       "868471322926362",
+       "2599335657237365",
+       "1635294828221300",
+       "1112624054963332",
+       "1474654654512585",
+       "1897587587888527",
+       "1112941481357431",
+       "1160151093359538",
+       "1498793748810608",
+       "1373346128072270",
+       "29233370482938525"
+      ],
+      "share": 0.2586
+     },
+     {
+      "n": 8,
+      "versions": 10,
       "longest_days": 129,
       "products": [
        "smart_scale"
       ],
       "cities": 0,
-      "ideas": 5,
-      "score": 9.8,
-      "lead_ad": "925451983928233",
+      "ideas": 7,
+      "score": 13.3,
+      "lead_ad": "1033007776294158",
       "rows": {
        "V3": 2,
+       "I2": 2,
        "V1": 1,
-       "I2": 1,
-       "I1": 1
+       "I1": 3
       },
       "media": {
        "video": 3,
-       "image": 2
+       "image": 5
       },
       "name": "Smart scale at ₹999",
-      "note": "Five ideas sell the same scale; four say ₹999 against ₹4,999 or ₹5,000 with a free dietitian call, and \"this week\", \"3 days\" or \"Only 50 Scales Left\"; one image shows no price.",
+      "note": "Seven ideas sell the same scale in 8 ads; seven say ₹999 against ₹4,999 or ₹5,000, six of them under \"this week\", \"3 days\", \"Only 50 Scales Left\" or \"Only 200 scales left\"; one image shows no price.",
       "ad_ids": [
        "2941541369549817",
-       "925451983928233",
        "1033007776294158",
+       "925451983928233",
        "2008324226545509",
-       "926250147231507"
+       "926250147231507",
+       "1159228533346956",
+       "2210709843657576",
+       "1704313397820214"
       ],
-      "share": 0.1471
+      "share": 0.1379
+     },
+     {
+      "n": 5,
+      "versions": 6,
+      "longest_days": 5,
+      "products": [
+       "weight_loss_coaching"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 5.67,
+      "lead_ad": "1957678058971268",
+      "rows": {
+       "I1": 4,
+       "I3": 1
+      },
+      "media": {
+       "image": 5
+      },
+      "name": "₹1800 a month image set",
+      "note": "Five image ads, all started 18 to 20 November, show plans at ₹1800 a month (₹60 a day on one); none shows the offer its own ad text or headline sells (10X cashback on three, up to 30% off on two).",
+      "ad_ids": [
+       "1136777495913811",
+       "1442141964187437",
+       "1957678058971268",
+       "1688068659708606",
+       "2561524504335040"
+      ],
+      "share": 0.0862
      },
      {
       "n": 3,
@@ -1571,14 +1673,14 @@
        "1129807916396583",
        "2166915778033433"
       ],
-      "share": 0.0882
+      "share": 0.0517
      }
     ]
    },
    "by_product": {
     "weight_loss_coaching": {
-     "n": 27,
-     "ideas_total": 17,
+     "n": 35,
+     "ideas_total": 23,
      "top": [
       {
        "n": 7,
@@ -1701,8 +1803,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.2593,
-      "top3": 0.4074,
+      "top1": 0.2,
+      "top3": 0.3143,
       "top1_n": 7,
       "top3_n": 11
      },
@@ -1748,7 +1850,7 @@
         "1449280067157528",
         "970142368900928"
        ],
-       "share": 0.7037
+       "share": 0.5429
       },
       {
        "n": 16,
@@ -1788,7 +1890,36 @@
         "2219477718950780",
         "1685798322850756"
        ],
-       "share": 0.5926
+       "share": 0.4571
+      },
+      {
+       "n": 5,
+       "versions": 6,
+       "longest_days": 5,
+       "products": [
+        "weight_loss_coaching"
+       ],
+       "cities": 0,
+       "ideas": 4,
+       "score": 5.67,
+       "lead_ad": "1957678058971268",
+       "rows": {
+        "I1": 4,
+        "I3": 1
+       },
+       "media": {
+        "image": 5
+       },
+       "name": "₹1800 a month image set",
+       "note": "Five image ads, all started 18 to 20 November, show plans at ₹1800 a month (₹60 a day on one); none shows the offer its own ad text or headline sells (10X cashback on three, up to 30% off on two).",
+       "ad_ids": [
+        "1136777495913811",
+        "1442141964187437",
+        "1957678058971268",
+        "1688068659708606",
+        "2561524504335040"
+       ],
+       "share": 0.1429
       },
       {
        "n": 3,
@@ -1814,13 +1945,182 @@
         "1129807916396583",
         "2166915778033433"
        ],
-       "share": 0.1111
+       "share": 0.0857
+      }
+     ]
+    },
+    "body_map_review": {
+     "n": 15,
+     "ideas_total": 9,
+     "top": [
+      {
+       "n": 4,
+       "versions": 6,
+       "longest_days": 54,
+       "products": [
+        "body_map_review"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.8,
+       "lead_ad": "915290991413947",
+       "rows": {
+        "I2": 4
+       },
+       "media": {
+        "image": 4
+       },
+       "idea": "FT-c16",
+       "ad_ids": [
+        "915290991413947",
+        "1062078456591453",
+        "2605110029938293",
+        "1802973824311203"
+       ]
+      },
+      {
+       "n": 3,
+       "versions": 4,
+       "longest_days": 57,
+       "products": [
+        "body_map_review"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 5.4,
+       "lead_ad": "1635294828221300",
+       "rows": {
+        "I2": 3
+       },
+       "media": {
+        "image": 3
+       },
+       "idea": "FT-c25",
+       "ad_ids": [
+        "1635294828221300",
+        "1160151093359538",
+        "1112624054963332"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 53,
+       "products": [
+        "body_map_review"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.27,
+       "lead_ad": "868471322926362",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "FT-c24",
+       "ad_ids": [
+        "868471322926362",
+        "2599335657237365"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 57,
+       "products": [
+        "body_map_review"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.9,
+       "lead_ad": "1897587587888527",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "FT-c27",
+       "ad_ids": [
+        "1897587587888527"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 27,
+       "products": [
+        "body_map_review"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.9,
+       "lead_ad": "1112941481357431",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "FT-c28",
+       "ad_ids": [
+        "1112941481357431"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.2667,
+      "top3": 0.6,
+      "top1_n": 4,
+      "top3_n": 9
+     },
+     "series": [
+      {
+       "n": 15,
+       "versions": 19,
+       "longest_days": 57,
+       "products": [
+        "body_map_review"
+       ],
+       "cities": 0,
+       "ideas": 9,
+       "score": 18.9,
+       "lead_ad": "1635294828221300",
+       "rows": {
+        "I2": 14,
+        "I1": 1
+       },
+       "media": {
+        "image": 15
+       },
+       "name": "Body Map Review at ₹199",
+       "note": "Fifteen image ads in nine ideas sell a ₹199 Body Map Review, struck from ₹499 on all but one; ten show the same grey-haired man in a Fitelo polo, five show no person, and the headline promise moves from \"10 kg in 90 days\" to \"15 kg in 120 days\" to no kilos at all.",
+       "ad_ids": [
+        "2605110029938293",
+        "915290991413947",
+        "1062078456591453",
+        "1802973824311203",
+        "868471322926362",
+        "2599335657237365",
+        "1635294828221300",
+        "1112624054963332",
+        "1474654654512585",
+        "1897587587888527",
+        "1112941481357431",
+        "1160151093359538",
+        "1498793748810608",
+        "1373346128072270",
+        "29233370482938525"
+       ],
+       "share": 1.0
       }
      ]
     },
     "smart_scale": {
-     "n": 5,
-     "ideas_total": 5,
+     "n": 8,
+     "ideas_total": 7,
      "top": [
       {
        "n": 1,
@@ -1867,6 +2167,29 @@
        ]
       },
       {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 38,
+       "products": [
+        "smart_scale"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.77,
+       "lead_ad": "1159228533346956",
+       "rows": {
+        "I1": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "FT-c31",
+       "ad_ids": [
+        "1159228533346956",
+        "2210709843657576"
+       ]
+      },
+      {
        "n": 1,
        "versions": 2,
        "longest_days": 46,
@@ -1909,106 +2232,51 @@
        "ad_ids": [
         "2941541369549817"
        ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 35,
-       "products": [
-        "smart_scale"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 2.17,
-       "lead_ad": "2008324226545509",
-       "rows": {
-        "I1": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "FT-c18",
-       "ad_ids": [
-        "2008324226545509"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.2,
-      "top3": 0.6,
+      "top1": 0.125,
+      "top3": 0.5,
       "top1_n": 1,
-      "top3_n": 3
+      "top3_n": 4
      },
      "series": [
       {
-       "n": 5,
-       "versions": 6,
+       "n": 8,
+       "versions": 10,
        "longest_days": 129,
        "products": [
         "smart_scale"
        ],
        "cities": 0,
-       "ideas": 5,
-       "score": 9.8,
-       "lead_ad": "925451983928233",
+       "ideas": 7,
+       "score": 13.3,
+       "lead_ad": "1033007776294158",
        "rows": {
         "V3": 2,
+        "I2": 2,
         "V1": 1,
-        "I2": 1,
-        "I1": 1
+        "I1": 3
        },
        "media": {
         "video": 3,
-        "image": 2
+        "image": 5
        },
        "name": "Smart scale at ₹999",
-       "note": "Five ideas sell the same scale; four say ₹999 against ₹4,999 or ₹5,000 with a free dietitian call, and \"this week\", \"3 days\" or \"Only 50 Scales Left\"; one image shows no price.",
+       "note": "Seven ideas sell the same scale in 8 ads; seven say ₹999 against ₹4,999 or ₹5,000, six of them under \"this week\", \"3 days\", \"Only 50 Scales Left\" or \"Only 200 scales left\"; one image shows no price.",
        "ad_ids": [
         "2941541369549817",
-        "925451983928233",
         "1033007776294158",
+        "925451983928233",
         "2008324226545509",
-        "926250147231507"
+        "926250147231507",
+        "1159228533346956",
+        "2210709843657576",
+        "1704313397820214"
        ],
        "share": 1.0
       }
      ]
-    },
-    "body_map_review": {
-     "n": 2,
-     "ideas_total": 1,
-     "top": [
-      {
-       "n": 2,
-       "versions": 4,
-       "longest_days": 54,
-       "products": [
-        "body_map_review"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 4.8,
-       "lead_ad": "915290991413947",
-       "rows": {
-        "I2": 2
-       },
-       "media": {
-        "image": 2
-       },
-       "idea": "FT-c16",
-       "ad_ids": [
-        "915290991413947",
-        "2605110029938293"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 1.0,
-      "top3": 1.0,
-      "top1_n": 2,
-      "top3_n": 2
-     },
-     "series": []
     }
    }
   }
@@ -2051,7 +2319,23 @@
    "FT-c20": "\"Weight loss can make you look younger\"",
    "FT-c21": "Amanpreet: \"90+ kg Weight and double XL size\"",
    "FT-c22": "Smart scale demo: \"want to lose WEIGHT FAST?\"",
-   "FT-c23": "Six customers: \"Maine Fitelo ka 120 days ka diet plan liya tha\""
+   "FT-c23": "Six customers: \"Maine Fitelo ka 120 days ka diet plan liya tha\"",
+   "FT-c24": "Black card: \"Know How to LOSE YOUR EXTRA KGS AT JUST 499/- 199\"",
+   "FT-c25": "\"FIND YOUR WEIGHT LOSS BLOCKER\" with 2 lakh+ and 99.8% strip",
+   "FT-c26": "\"78 Slots Left At ₹199\"",
+   "FT-c27": "Mascot: \"LOSE 10 KGS IN 90 DAYS\", launch price ₹199",
+   "FT-c28": "\"To lose 15 kg in 120 days\" Body Map Review",
+   "FT-c29": "\"Simran Lost 27 kgs\", plans from ₹1800 a month",
+   "FT-c30": "₹1800 a month over a wall of customer photos",
+   "FT-c31": "\"Milind Soman's Smart Scale, At its lowest price ever\"",
+   "FT-c32": "Bride: \"Lose upto 10 kg before your wedding\", Bhawana 7 kg in 25 days",
+   "FT-c33": "\"Same Price, Different Results.\" coffee against plan",
+   "FT-c34": "\"YOUR SCALE SHOWS LESS WEIGHT. But is it Fat or Muscle?\"",
+   "FT-c35": "\"Before your next diet, Understand your body.\"",
+   "FT-c36": "\"3 Signals Before Your Next Diet\" traffic light",
+   "FT-c37": "\"What's Your Weight-loss Blocker?\" laptop and coffee",
+   "FT-c38": "\"Fitelo 10X Cashback offer\" static",
+   "FT-c39": "Review card \"Santoor Mumma\", plans at ₹1800 a month"
   }
  },
  "lean_rule": {
@@ -2098,9 +2382,25 @@
    }
   },
   "B": {
-   "n": 16,
+   "n": 35,
    "ad_ids": [
+    "1703976754452268",
+    "1704313397820214",
+    "1410039731210209",
+    "2561524504335040",
+    "1136777495913811",
+    "1442141964187437",
+    "1957678058971268",
+    "1885107459323348",
+    "1688068659708606",
+    "2210709843657576",
+    "1373346128072270",
+    "29233370482938525",
+    "1498793748810608",
     "4832221937013486",
+    "1802973824311203",
+    "2599335657237365",
+    "1112624054963332",
     "1130303452837399",
     "2219477718950780",
     "1130206799365682",
@@ -2109,15 +2409,21 @@
     "4723519161196734",
     "1836729131107152",
     "1017982897981736",
+    "1474654654512585",
     "2166915778033433",
     "2148142946075233",
     "1146824311226546",
+    "1112941481357431",
+    "1160151093359538",
     "995872249468747",
     "2190284715234477",
     "1637013901394490",
     "1449280067157528"
    ],
    "by_row": {
+    "I2": 11,
+    "I1": 7,
+    "I3": 1,
     "V4": 5,
     "V1": 11
    }
@@ -2132,9 +2438,9 @@
   "B": {
    "2026-07": 2,
    "2026-08": 1,
-   "2026-09": 3,
-   "2026-10": 27,
-   "2026-11": 1
+   "2026-09": 5,
+   "2026-10": 33,
+   "2026-11": 17
   }
  },
  "creatives": {
@@ -2147,12 +2453,12 @@
    "images": 0
   },
   "B": {
-   "ads": 34,
-   "versions": 58,
+   "ads": 58,
+   "versions": 87,
    "video_ads": 30,
    "videos": 21,
-   "image_ads": 4,
-   "images": 4
+   "image_ads": 28,
+   "images": 21
   }
  },
  "clusters": {
@@ -2290,11 +2596,49 @@
   ],
   "B": [
    {
+    "from": "2026-09-24",
+    "to": "2026-09-27",
+    "n": 4,
+    "ad_ids": [
+     "1620379199757741",
+     "1635294828221300",
+     "1897587587888527",
+     "915290991413947"
+    ],
+    "peak": [
+     "2026-09-27",
+     3
+    ],
+    "products": {
+     "body_map_review": 3,
+     "weight_loss_coaching": 1
+    }
+   },
+   {
+    "from": "2026-10-05",
+    "to": "2026-10-06",
+    "n": 3,
+    "ad_ids": [
+     "926250147231507",
+     "1062078456591453",
+     "2605110029938293"
+    ],
+    "peak": [
+     "2026-10-06",
+     2
+    ],
+    "products": {
+     "body_map_review": 2,
+     "smart_scale": 1
+    }
+   },
+   {
     "from": "2026-10-16",
-    "to": "2026-10-31",
-    "n": 25,
+    "to": "2026-11-02",
+    "n": 30,
     "ad_ids": [
      "1129807916396583",
+     "1159228533346956",
      "1461564966113780",
      "1577870316987974",
      "1685798322850756",
@@ -2308,9 +2652,12 @@
      "1637013901394490",
      "2190284715234477",
      "995872249468747",
+     "1112941481357431",
      "1146824311226546",
+     "1160151093359538",
      "2148142946075233",
      "2166915778033433",
+     "1474654654512585",
      "1017982897981736",
      "1836729131107152",
      "4723519161196734",
@@ -2318,14 +2665,45 @@
      "1130206799365682",
      "1130303452837399",
      "2219477718950780",
-     "29321645884190090"
+     "29321645884190090",
+     "1112624054963332"
     ],
     "peak": [
      "2026-10-16",
-     8
+     9
     ],
     "products": {
      "weight_loss_coaching": 23,
+     "body_map_review": 4,
+     "smart_scale": 3
+    }
+   },
+   {
+    "from": "2026-11-16",
+    "to": "2026-11-20",
+    "n": 13,
+    "ad_ids": [
+     "1498793748810608",
+     "1373346128072270",
+     "2210709843657576",
+     "29233370482938525",
+     "1688068659708606",
+     "1885107459323348",
+     "1957678058971268",
+     "1136777495913811",
+     "1442141964187437",
+     "1410039731210209",
+     "1703976754452268",
+     "1704313397820214",
+     "2561524504335040"
+    ],
+    "peak": [
+     "2026-11-20",
+     4
+    ],
+    "products": {
+     "weight_loss_coaching": 8,
+     "body_map_review": 3,
      "smart_scale": 2
     }
    }
@@ -2357,9 +2735,11 @@
      "callout": 1
     },
     "image": {
-     "number_claim": 2,
-     "story_open": 1,
-     "offer": 1
+     "offer": 9,
+     "number_claim": 8,
+     "callout": 7,
+     "story_open": 3,
+     "question": 1
     }
    }
   },
@@ -2371,8 +2751,9 @@
     "other": 1
    },
    "B": {
-    "cashback": 21,
-    "discount": 9,
+    "discount": 26,
+    "cashback": 22,
+    "price_from": 6,
     "none": 3,
     "free": 1
    }
@@ -2387,9 +2768,9 @@
     "convenience_speed": 4
    },
    "B": {
-    "outcome": 23,
-    "price_value": 8,
-    "feature": 3
+    "outcome": 34,
+    "price_value": 14,
+    "feature": 10
    }
   },
   "language": {
@@ -2398,8 +2779,8 @@
     "hinglish": 24
    },
    "B": {
-    "hinglish": 21,
-    "english": 13
+    "english": 37,
+    "hinglish": 21
    }
   },
   "production": {
@@ -2409,9 +2790,9 @@
     "animation_craft": 9
    },
    "B": {
+    "designed_static": 28,
     "phone_lofi": 24,
     "studio": 5,
-    "designed_static": 4,
     "high_film": 1
    }
   },
@@ -2423,10 +2804,10 @@
     "customer": 7
    },
    "B": {
-    "customer": 23,
-    "presenter": 5,
-    "actor_model": 5,
-    "none": 1
+    "customer": 28,
+    "actor_model": 17,
+    "none": 8,
+    "presenter": 5
    }
   },
   "destination": {
@@ -2435,12 +2816,13 @@
     "app": 30
    },
    "B": {
-    "web": 34
+    "web": 55,
+    "whatsapp": 3
    }
   },
   "deadline": {
    "A": 0,
-   "B": 3
+   "B": 5
   },
   "campaign_tags": {
    "A": [],
@@ -7588,6 +7970,1180 @@
    "asset": "423409637350438",
    "sample_views": {
     "video": 30
+   },
+   "product_key": "weight_loss_coaching",
+   "city": null
+  },
+  "1062078456591453": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "To lose 10 kg in 90 days",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c16",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A grey-haired man in a Fitelo polo stands arms crossed beside \"To lose 10 kg in 90 days\" and a Body Map Review at 199 rupees, was 499; the same image as 2605110029938293.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 48,
+   "versions": 1,
+   "start_date": "2026-10-06",
+   "link": "https://www.facebook.com/ads/library/?id=1062078456591453",
+   "still": "images/1062078456591453.jpg",
+   "hook_text": "To lose 10 kg in 90 days",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 4
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1802973824311203": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "To lose 10 kg in 90 days",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c16",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A grey-haired man in a Fitelo polo points at the Body Map Review under \"Lose 10 kg in 90 days\", 199 rupees, was 499; the same image as 915290991413947, with a WhatsApp button.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 17,
+   "versions": 1,
+   "start_date": "2026-11-06",
+   "link": "https://www.facebook.com/ads/library/?id=1802973824311203",
+   "still": "images/1802973824311203.jpg",
+   "hook_text": "To lose 10 kg in 90 days",
+   "headline": "Find What's Blocking Your Weight Loss",
+   "body": "Struggling to Lose Weight?\nFind Your Weight-Loss Blocker for Just ₹199 🔥\n\n✅ 50+ Parameters Assessed\n✅ Personalised 12-Month Weight-Loss Roadmap\n✅ Expert-Led Body Map Consultation\n✅ Understand What Could Be Holding You Back\n\n🎁 Special Launch Price: ₹199 ( was ₹499 )\nFor the First 100 Customers\n\nStop guessing. Start understanding your body.\n\n👉 Book Your Body Map Consultation Now",
+   "link_description": "Fitelo",
+   "cta": "Send WhatsApp message",
+   "destination": "whatsapp",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 6
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "868471322926362": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Know How to LOSE YOUR EXTRA KGS AT JUST 499/- 199",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c24",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A black card with no person: \"Know How to lose your extra kgs at just 499 (struck) 199\", a Body Map Review, first 100 customers only, Book now.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 53,
+   "versions": 2,
+   "start_date": "2026-10-01",
+   "link": "https://www.facebook.com/ads/library/?id=868471322926362",
+   "still": "images/868471322926362.jpg",
+   "hook_text": "Know How to LOSE YOUR EXTRA KGS AT JUST 499/- 199",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nFind Your Weight-Loss Blocker for Just ₹199 🔥\n\n✅ 50+ Parameters Assessed\n✅ Personalised 12-Month Weight-Loss Roadmap\n✅ Expert-Led Body Map Consultation\n✅ Understand What Could Be Holding You Back\n\n🎁 Special Launch Price: ₹199 ( was ₹499 )\nFor the First 100 Customers\n\nStop guessing. Start understanding your body.\n\n👉 Book Your Body Map Consultation Now",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 7
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "2599335657237365": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Know How to LOSE YOUR EXTRA KGS AT JUST 499/- 199",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c24",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A black card with no person: \"Know How to lose your extra kgs at just 499 (struck) 199\", a Body Map Review, first 100 customers only, with a WhatsApp button.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 17,
+   "versions": 1,
+   "start_date": "2026-11-06",
+   "link": "https://www.facebook.com/ads/library/?id=2599335657237365",
+   "still": "images/2599335657237365.jpg",
+   "hook_text": "Know How to LOSE YOUR EXTRA KGS AT JUST 499/- 199",
+   "headline": "Find What's Blocking Your Weight Loss",
+   "body": "Struggling to Lose Weight?\nFind Your Weight-Loss Blocker for Just ₹199 🔥\n\n✅ 50+ Parameters Assessed\n✅ Personalised 12-Month Weight-Loss Roadmap\n✅ Expert-Led Body Map Consultation\n✅ Understand What Could Be Holding You Back\n\n🎁 Special Launch Price: ₹199 ( was ₹499 )\nFor the First 100 Customers\n\nStop guessing. Start understanding your body.\n\n👉 Book Your Body Map Consultation Now",
+   "link_description": "Fitelo",
+   "cta": "Send WhatsApp message",
+   "destination": "whatsapp",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 8
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1635294828221300": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "FIND YOUR WEIGHT LOSS BLOCKER",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c25",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A man in a Fitelo polo points at \"Find your weight loss blocker\", a Body Map Consultation at 199 rupees, was 499, with 2 lakh+ transformations and 99.8% satisfaction.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 57,
+   "versions": 2,
+   "start_date": "2026-09-27",
+   "link": "https://www.facebook.com/ads/library/?id=1635294828221300",
+   "still": "images/1635294828221300.jpg",
+   "hook_text": "FIND YOUR WEIGHT LOSS BLOCKER",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 9
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1112624054963332": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "FIND YOUR WEIGHT LOSS BLOCKER",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c25",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A man in a Fitelo polo points at \"Find your weight loss blocker\", a Body Map Consultation at 199 rupees, was 499, with 2 lakh+ transformations and 99.8% satisfaction.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 21,
+   "versions": 1,
+   "start_date": "2026-11-02",
+   "link": "https://www.facebook.com/ads/library/?id=1112624054963332",
+   "still": "images/1112624054963332.jpg",
+   "hook_text": "FIND YOUR WEIGHT LOSS BLOCKER",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 10
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1474654654512585": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "78 Slots Left At ₹199",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c26",
+    "product": "Body Map Review, 50+ factors, Rs 199",
+    "one_line": "A man in a Fitelo polo points at \"78 Slots Left At ₹199\" over a Body Map Review with three bullets and a Book your slot button; no was-price.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 26,
+   "versions": 1,
+   "start_date": "2026-10-28",
+   "link": "https://www.facebook.com/ads/library/?id=1474654654512585",
+   "still": "images/1474654654512585.jpg",
+   "hook_text": "78 Slots Left At ₹199",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 11
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1897587587888527": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "LOSE 10 KGS IN 90 DAYS",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c27",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A black card with a waving cartoon character in the word LOSE: \"Lose 10 kgs in 90 days\", a Body Map Review, launch price 199 rupees, was 499.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 57,
+   "versions": 1,
+   "start_date": "2026-09-27",
+   "link": "https://www.facebook.com/ads/library/?id=1897587587888527",
+   "still": "images/1897587587888527.jpg",
+   "hook_text": "LOSE 10 KGS IN 90 DAYS",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "Fitelo",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 12
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1112941481357431": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "To lose 15 kg in 120 days",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c28",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A man in a Fitelo polo stands arms crossed beside \"To lose 15 kg in 120 days\" and a Body Map Review at 199 rupees, was 499.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 27,
+   "versions": 1,
+   "start_date": "2026-10-27",
+   "link": "https://www.facebook.com/ads/library/?id=1112941481357431",
+   "still": "images/1112941481357431.jpg",
+   "hook_text": "To lose 15 kg in 120 days",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 13
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1136777495913811": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "customer",
+    "founder_evidence": "image text: \"Simran Lost 27 kgs\"; \"The shown transformation is of real fitelo user\"",
+    "hook": "offer",
+    "hook_text": "Fitelo Plans Starts At ₹1800 /Month",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c29",
+    "product": "Fitelo weight-loss plans, from Rs 1800 a month",
+    "one_line": "A named woman, Simran, \"lost 27 kgs\" in two cut-outs, with a wedding-hall background, plans from 1800 rupees a month and a small \"real, not AI\" line.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 2,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=1136777495913811",
+   "still": "images/1136777495913811.jpg",
+   "hook_text": "Fitelo Plans Starts At ₹1800 /Month",
+   "headline": "Trusted by 2 Lakh+ Indians",
+   "body": "🚨 INDIA’S BIGGEST WEIGHT-LOSS OFFER IS HERE! 🔥\n\n🎁 Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! 💪✨\n\nA plan built around your health, habits & lifestyle, with: 👇\n\n✅ Personalised weight-loss plan 🎯\n✅ 1-on-1 dietitian guidance 👩‍⚕️\n✅ Expert coaching & support 🤝\n✅ Fitness & movement support 🏃‍♀️🧘‍♂️\n✅ Progress tracking on the Fitelo app 📱📊\n\n❤️ Trusted by 2 lakh+ Indians across 70+ countries. 🌍🇮🇳\n\n🎯 10X CASHBACK is available for the first 100 customers only! ⏳🔥\n\n👉 Book your consultation now! 📲✨",
+   "link_description": "Fitelo By Dietitian Mac Singh",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 14
+   },
+   "product_key": "weight_loss_coaching",
+   "city": null
+  },
+  "1442141964187437": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "customer",
+    "founder_evidence": "image text: \"Simran Lost 27 kgs\"; \"The shown transformation is of real fitelo user\"",
+    "hook": "offer",
+    "hook_text": "Fitelo Plans Starts At ₹1800 /Month",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c29",
+    "product": "Fitelo weight-loss plans, from Rs 1800 a month",
+    "one_line": "A named woman, Simran, \"lost 27 kgs\" in two cut-outs, with a wedding-hall background, plans from 1800 rupees a month and a small \"real, not AI\" line.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=1442141964187437",
+   "still": "images/1442141964187437.jpg",
+   "hook_text": "Fitelo Plans Starts At ₹1800 /Month",
+   "headline": "Trusted by 2 Lakh+ Indians",
+   "body": "🚨 INDIA’S BIGGEST WEIGHT-LOSS OFFER IS HERE! 🔥\n\n🎁 Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! 💪✨\n\nA plan built around your health, habits & lifestyle, with: 👇\n\n✅ Personalised weight-loss plan 🎯\n✅ 1-on-1 dietitian guidance 👩‍⚕️\n✅ Expert coaching & support 🤝\n✅ Fitness & movement support 🏃‍♀️🧘‍♂️\n✅ Progress tracking on the Fitelo app 📱📊\n\n❤️ Trusted by 2 lakh+ Indians across 70+ countries. 🌍🇮🇳\n\n🎯 10X CASHBACK is available for the first 100 customers only! ⏳🔥\n\n👉 Book your consultation now! 📲✨",
+   "link_description": "Fitelo By Dietitian Mac Singh",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 15
+   },
+   "product_key": "weight_loss_coaching",
+   "city": null
+  },
+  "1957678058971268": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Fitelo Weight Loss Plans Now at Just ₹1800 /MONTH",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c30",
+    "product": "Fitelo weight-loss plans, from Rs 1800 a month",
+    "one_line": "A maroon card over a faint wall of customer photos: weight-loss plans now at just 1800 rupees a month, visible results in 30 days, a 5-year warranty, this week only.",
+    "script_twin": null,
+    "offer_also": [
+     "discount"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-11-18",
+   "link": "https://www.facebook.com/ads/library/?id=1957678058971268",
+   "still": "images/1957678058971268.jpg",
+   "hook_text": "Fitelo Weight Loss Plans Now at Just ₹1800 /MONTH",
+   "headline": "Book Now & Get Upto 30% Off",
+   "body": "Achieve your fitness goals with Fitelo's customised diet plan  👇\n\nTransformation is possible with Fitelo's 👇\n\n✔️ 1000+ experienced coaches\n🍱 Customised diet plan\n🍲 1000+ healthy recipes\n🍔 Multiple cheat meals\nAnd more! 🤩\n\nClick Book Now to get diet plan details 👉",
+   "link_description": "Fitelo By Dietitian Mac Singh",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 16
+   },
+   "product_key": "weight_loss_coaching",
+   "city": null
+  },
+  "1159228533346956": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "image text: \"Milind Soman's Smart Scale\"",
+    "hook": "offer",
+    "hook_text": "At its lowest price ever",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c31",
+    "product": "Fitelo Smart Scale 2.0, 999 rupees",
+    "one_line": "A man holds the Smart Scale 2.0 under the printed line \"Milind Soman's Smart Scale\" and \"At its lowest price ever\", 999 rupees, was 4999, only 200 left.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 38,
+   "versions": 2,
+   "start_date": "2026-10-16",
+   "link": "https://www.facebook.com/ads/library/?id=1159228533346956",
+   "still": "images/1159228533346956.jpg",
+   "hook_text": "At its lowest price ever",
+   "headline": "Fitelo | Smart Scale",
+   "body": "Get your Health report, not just Weight\n\n✅ Tracks 25+ Key Health Metrics \n✅ Body Fat, BMI, Muscle Mass & More \n✅ Lightweight, Portable & Highly Accurate \n✅ Seamless App Sync on Your Phone\n\n🎁 FREE 1:1 dietitian consultation worth ₹500\n\nNow at just ₹999! Don’t miss out!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 17
+   },
+   "product_key": "smart_scale",
+   "city": null
+  },
+  "2210709843657576": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "image text: \"Milind Soman's Smart Scale\"",
+    "hook": "offer",
+    "hook_text": "At its lowest price ever",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c31",
+    "product": "Fitelo Smart Scale 2.0, 999 rupees",
+    "one_line": "A man holds the Smart Scale 2.0 under the printed line \"Milind Soman's Smart Scale\" and \"At its lowest price ever\", 999 rupees, was 4999, only 200 left.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 6,
+   "versions": 1,
+   "start_date": "2026-11-17",
+   "link": "https://www.facebook.com/ads/library/?id=2210709843657576",
+   "still": "images/2210709843657576.jpg",
+   "hook_text": "At its lowest price ever",
+   "headline": "Fitelo | Smart Scale",
+   "body": "Get your Health report, not just Weight\n\n✅ Tracks 25+ Key Health Metrics \n✅ Body Fat, BMI, Muscle Mass & More \n✅ Lightweight, Portable & Highly Accurate \n✅ Seamless App Sync on Your Phone\n\n🎁 FREE 1:1 dietitian consultation worth ₹500\n\nNow at just ₹999! Don’t miss out!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 18
+   },
+   "product_key": "smart_scale",
+   "city": null
+  },
+  "1885107459323348": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "customer",
+    "founder_evidence": "image text: \"BHAWANA 7 kg in 25 days\" (no label says customer)",
+    "hook": "number_claim",
+    "hook_text": "Lose upto 10 kg before your wedding",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c32",
+    "product": "Weight-loss plans, up to 30% off, 15 to 21 Nov",
+    "one_line": "A bride in a pink lehenga beside \"Lose upto 10 kg before your wedding\", \"BHAWANA 7 kg in 25 days\" and \"Upto 30% off ... 15th Nov - 21st Nov\".",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 2,
+   "start_date": "2026-11-18",
+   "link": "https://www.facebook.com/ads/library/?id=1885107459323348",
+   "still": "images/1885107459323348.jpg",
+   "hook_text": "Lose upto 10 kg before your wedding",
+   "headline": "Book Now & Get upto 30% OFF",
+   "body": "Achieve your fitness goals with Fitelo's customised diet plan  👇\n\nTransformation is possible with Fitelo's 👇\n\n✔️ 1000+ experienced coaches\n🍱 Customised diet plan\n🍲 1000+ healthy recipes\n🍔 Multiple cheat meals\nAnd more! 🤩\n\n🎯 Limited to the first 100 customers only.\n\nClick Book Now to get diet plan details 👉",
+   "link_description": "Fitelo By Dietitian Mac Singh",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 19
+   },
+   "product_key": "weight_loss_coaching",
+   "city": null
+  },
+  "1703976754452268": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "customer",
+    "founder_evidence": "image text: \"BHAWANA 7 kg in 25 days\" (no label says customer)",
+    "hook": "number_claim",
+    "hook_text": "Lose upto 10 kg before your wedding",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c32",
+    "product": "Weight-loss plans, up to 30% off, 15 to 21 Nov",
+    "one_line": "A bride in a pink lehenga beside \"Lose upto 10 kg before your wedding\", \"BHAWANA 7 kg in 25 days\" and \"Upto 30% off ... 15th Nov - 21st Nov\".",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1703976754452268",
+   "still": "images/1703976754452268.jpg",
+   "hook_text": "Lose upto 10 kg before your wedding",
+   "headline": "Book Now & Get upto 30% OFF",
+   "body": "Achieve your fitness goals with Fitelo's customised diet plan  👇\n\nTransformation is possible with Fitelo's 👇\n\n✔️ 1000+ experienced coaches\n🍱 Customised diet plan\n🍲 1000+ healthy recipes\n🍔 Multiple cheat meals\nAnd more! 🤩\n\n🎯 Limited to the first 100 customers only.\n\nClick Book Now to get diet plan details 👉",
+   "link_description": "Fitelo By Dietitian Mac Singh",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 20
+   },
+   "product_key": "weight_loss_coaching",
+   "city": null
+  },
+  "1160151093359538": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Find Your Weight Loss Blocker",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c25",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A man in a Fitelo polo, hands in pockets, beside \"Find your weight loss blocker\", a Body Map Consultation at 199 rupees, was 499, with 2 lakh+ transformations; a cream layout of 1635294828221300.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 27,
+   "versions": 1,
+   "start_date": "2026-10-27",
+   "link": "https://www.facebook.com/ads/library/?id=1160151093359538",
+   "still": "images/1160151093359538.jpg",
+   "hook_text": "Find Your Weight Loss Blocker",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 21
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1688068659708606": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Same Price, Different Results.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c33",
+    "product": "Fitelo weight-loss plan, Rs 60 a day",
+    "one_line": "A two-column table sets \"Your Daily Coffee\" against the Fitelo plan at 60 rupees a day, with visible fat loss in 30 days and a 5-year warranty.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback",
+     "other"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-11-18",
+   "link": "https://www.facebook.com/ads/library/?id=1688068659708606",
+   "still": "images/1688068659708606.jpg",
+   "hook_text": "Same Price, Different Results.",
+   "headline": "Trusted by 2 Lakh+ Indians",
+   "body": "🚨 INDIA’S BIGGEST WEIGHT-LOSS OFFER IS HERE! 🔥\n\n🎁 Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! 💪✨\n\nA plan built around your health, habits & lifestyle, with: 👇\n\n✅ Personalised weight-loss plan 🎯\n✅ 1-on-1 dietitian guidance 👩‍⚕️\n✅ Expert coaching & support 🤝\n✅ Fitness & movement support 🏃‍♀️🧘‍♂️\n✅ Progress tracking on the Fitelo app 📱📊\n\n❤️ Trusted by 2 lakh+ Indians across 70+ countries. 🌍🇮🇳\n\n🎯 10X CASHBACK is available for the first 100 customers only! ⏳🔥\n\n👉 Book your consultation now! 📲✨",
+   "link_description": "Fitelo By Dietitian Mac Singh",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 22
+   },
+   "product_key": "weight_loss_coaching",
+   "city": null
+  },
+  "1704313397820214": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "YOUR SCALE SHOWS LESS WEIGHT.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c34",
+    "product": "Fitelo Smart Scale, 25 metrics, 999 rupees",
+    "one_line": "A woman in sportswear holds the scale under \"Your scale shows less weight. But is it fat or muscle?\", 25 metrics, 999 rupees, was 4999; the text adds a 15% code.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1704313397820214",
+   "still": "images/1704313397820214.jpg",
+   "hook_text": "YOUR SCALE SHOWS LESS WEIGHT.",
+   "headline": "Fitelo | Smart Scale",
+   "body": "🔥Get 15% OFF on Your First Order!🔥\nUse Code ‘FIRST’ at Checkout – Limited Time Only!\n\nGet Your Health Report — Not Just Weight\n\n✅ Tracks 25+ Key Health Metrics\n✅ Body Fat, BMI, Muscle Mass & More\n✅ Lightweight, Portable & Highly Accurate\n✅ Seamless App Sync to Your Phone\n\nNow at just ₹999! Don’t miss out!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 23
+   },
+   "product_key": "smart_scale",
+   "city": null
+  },
+  "1498793748810608": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Before your next diet, Understand your body.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c35",
+    "product": "Body Map Review, 50+ parameters, Rs 199",
+    "one_line": "A man in a Fitelo polo points at \"Before your next diet, Understand your body.\" with a Body Map Review at 199 rupees, was 499, and a WhatsApp button on the ad.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 7,
+   "versions": 1,
+   "start_date": "2026-11-16",
+   "link": "https://www.facebook.com/ads/library/?id=1498793748810608",
+   "still": "images/1498793748810608.jpg",
+   "hook_text": "Before your next diet, Understand your body.",
+   "headline": "Find What's Blocking Your Weight Loss",
+   "body": "Struggling to Lose Weight?\nFind Your Weight-Loss Blocker for Just ₹199 🔥\n\n✅ 50+ Parameters Assessed\n✅ Personalised 12-Month Weight-Loss Roadmap\n✅ Expert-Led Body Map Consultation\n✅ Understand What Could Be Holding You Back\n\n🎁 Special Launch Price: ₹199 ( was ₹499 )\nFor the First 100 Customers\n\nStop guessing. Start understanding your body.\n\n👉 Book Your Body Map Consultation Now",
+   "link_description": "Fitelo",
+   "cta": "Send WhatsApp message",
+   "destination": "whatsapp",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 24
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1373346128072270": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "3 Signals Before Your Next Diet",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c36",
+    "product": "Body Map Review, 50+ factors, Rs 199",
+    "one_line": "A traffic-light graphic says stop random diets, think what is blocking you, go and get the Body Map Review at 199 rupees, was 499.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 6,
+   "versions": 1,
+   "start_date": "2026-11-17",
+   "link": "https://www.facebook.com/ads/library/?id=1373346128072270",
+   "still": "images/1373346128072270.jpg",
+   "hook_text": "3 Signals Before Your Next Diet",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 25
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "29233370482938525": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "What's Your Weight-loss Blocker?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c37",
+    "product": "Body Map Review, 50+ factors, Rs 199",
+    "one_line": "A question headline over an overhead photo of hands on a laptop with coffee, a Body Map Review at 199 rupees, was 499, and three coral pills.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 6,
+   "versions": 1,
+   "start_date": "2026-11-17",
+   "link": "https://www.facebook.com/ads/library/?id=29233370482938525",
+   "still": "images/29233370482938525.jpg",
+   "hook_text": "What's Your Weight-loss Blocker?",
+   "headline": "Unlock a Healthy Lifestyle Today | Fitelo",
+   "body": "Struggling to Lose Weight?\nDiscover What’s Holding You Back at Just ₹199 🔥\n\n✅ 50+ Parameter Assessment\n✅ Expert-Led Review\n✅ Identify Potential Weight-Loss Blockers\n✅ Personalised Weight-Loss Roadmap\n\nStart your transformation journey today.\n\n👉 Book Now for ₹199",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 26
+   },
+   "product_key": "body_map_review",
+   "city": null
+  },
+  "1410039731210209": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Fitelo 10X Cashback offer",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c38",
+    "product": "Weight-loss coaching, 10X cashback",
+    "one_line": "A man in a Fitelo polo, arms crossed, beside \"Fitelo 10X Cashback offer: lose weight and get 10 times your money back\", first 100 customers only.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1410039731210209",
+   "still": "images/1410039731210209.jpg",
+   "hook_text": "Fitelo 10X Cashback offer",
+   "headline": "Trusted by 2 Lakh+ Indians",
+   "body": "INDIA’S BIGGEST WEIGHT-LOSS OFFER IS HERE! 🔥\n\n🎁 Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! 💪✨\n\nBecause weight loss isn’t just about following a diet. 🥗\nIt’s about having the right plan for your health, habits & lifestyle. ❤️\n\nWith Fitelo, you get:\n\n✅ Personalised weight-loss plan 🎯\n✅ 1-on-1 dietitian guidance 👩‍⚕️\n✅ Expert coaching & support 🤝\n✅ Movement, yoga & fitness support 🧘‍♀️🏃‍♂️\n✅ Progress tracking through the Fitelo app 📱📈\n\n🌍 Trusted by 2 lakh+ Indians across 70+ countries! 🇮🇳\n\n🎯 10X CASHBACK is available for the first 100 customers only! ⏳🔥\n\nReady to start doing weight loss differently? 💯\n\n👉 Book your consultation now! 📲",
+   "link_description": "Fitelo By Dietitian Mac Singh",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 27
+   },
+   "product_key": "weight_loss_coaching",
+   "city": null
+  },
+  "2561524504335040": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "customer",
+    "founder_evidence": "image text: review card \"Gurmeet Kaur ... After my weight-loss journey, people now call me Santoor Mumma!\"",
+    "hook": "offer",
+    "hook_text": "Weight Loss Plans Now at ₹1800 /MONTH",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c39",
+    "product": "Fitelo weight-loss plans, from Rs 1800 a month",
+    "one_line": "A five-star review card by \"Gurmeet Kaur\" beside a smiling woman, then weight-loss plans at 1800 rupees a month, results in 30 days and a 5-year warranty.",
+    "script_twin": null,
+    "offer_also": [
+     "discount"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=2561524504335040",
+   "still": "images/2561524504335040.jpg",
+   "hook_text": "Weight Loss Plans Now at ₹1800 /MONTH",
+   "headline": "Book Now & Get upto 30% OFF",
+   "body": "Achieve your fitness goals with Fitelo's customised diet plan  👇\n\nTransformation is possible with Fitelo's 👇\n\n✔️ 1000+ experienced coaches\n🍱 Customised diet plan\n🍲 1000+ healthy recipes\n🍔 Multiple cheat meals\nAnd more! 🤩\n\n🎯 Limited to the first 100 customers only.\n\nClick Book Now to get diet plan details 👉",
+   "link_description": "Fitelo By Dietitian Mac Singh",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 28
    },
    "product_key": "weight_loss_coaching",
    "city": null

@@ -1,0 +1,172 @@
+{
+ "asset": "1134342956073802",
+ "first_seen_in": "4625697561053252",
+ "duration_s": 44,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.6,
+   "why": "scene change"
+  },
+  {
+   "t": 6.5,
+   "why": "scene change"
+  },
+  {
+   "t": 11.6,
+   "why": "scene change"
+  },
+  {
+   "t": 15.9,
+   "why": "scene change"
+  },
+  {
+   "t": 18.9,
+   "why": "scene change"
+  },
+  {
+   "t": 22.1,
+   "why": "scene change"
+  },
+  {
+   "t": 23.9,
+   "why": "scene change"
+  },
+  {
+   "t": 27.4,
+   "why": "scene change"
+  },
+  {
+   "t": 34.1,
+   "why": "scene change"
+  },
+  {
+   "t": 39.4,
+   "why": "scene change"
+  },
+  {
+   "t": 43.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "5,000 ka fitº FOx Body & 15 Parrameters JeSet 45% RLucAK PEAN AMI Pi理 R.� AAREE DRA Barr Ryan Foald R&b Sut Aleks P장님 DAD Didn't",
+  "segments": [
+   {
+    "start": 0,
+    "end": 25.5,
+    "text": "5,000 ka fitº FOx"
+   },
+   {
+    "start": 25.5,
+    "end": 27.2,
+    "text": "Body & 15 Parrameters"
+   },
+   {
+    "start": 27.2,
+    "end": 28.9,
+    "text": "JeSet 45%"
+   },
+   {
+    "start": 29,
+    "end": 30.1,
+    "text": "RLucAK"
+   },
+   {
+    "start": 30.3,
+    "end": 31,
+    "text": "PEAN"
+   },
+   {
+    "start": 31,
+    "end": 32,
+    "text": "AMI"
+   },
+   {
+    "start": 32.5,
+    "end": 34.4,
+    "text": "Pi理"
+   },
+   {
+    "start": 34.7,
+    "end": 35.9,
+    "text": "R.�"
+   },
+   {
+    "start": 35.9,
+    "end": 36.8,
+    "text": "AAREE"
+   },
+   {
+    "start": 36.8,
+    "end": 39,
+    "text": "DRA"
+   },
+   {
+    "start": 39,
+    "end": 39.8,
+    "text": "Barr"
+   },
+   {
+    "start": 39.8,
+    "end": 41.7,
+    "text": "Ryan"
+   },
+   {
+    "start": 41.7,
+    "end": 43.7,
+    "text": "Foald"
+   },
+   {
+    "start": 43.7,
+    "end": 45.3,
+    "text": "R&b"
+   },
+   {
+    "start": 45.5,
+    "end": 46.3,
+    "text": "Sut"
+   },
+   {
+    "start": 46.3,
+    "end": 47,
+    "text": "Aleks"
+   },
+   {
+    "start": 47,
+    "end": 47.7,
+    "text": "P장님"
+   },
+   {
+    "start": 47.7,
+    "end": 51.1,
+    "text": "DAD"
+   },
+   {
+    "start": 51.1,
+    "end": 51.8,
+    "text": "Didn't"
+   }
+  ]
+ }
+}

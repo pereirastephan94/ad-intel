@@ -1,0 +1,75 @@
+{
+ "asset": "1958013495578674",
+ "first_seen_in": "1669494814565492",
+ "duration_s": 15.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.3,
+   "why": "scene change"
+  },
+  {
+   "t": 11.3,
+   "why": "scene change"
+  },
+  {
+   "t": 15.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Drs. Neh Bholatha, Surgery Heal, Last Option Dem, He Joined Fitalo And today 65 kgs, CUM, Kee, Voh Bhe, Bina Surgery Kee Lose Weight & Win Up to 5 Lakh Rupees Plan Starts at Just 60 Rupees Daily Book Your Consultation Now",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.9,
+    "text": "Drs. Neh Bholatha, Surgery Heal, Last Option"
+   },
+   {
+    "start": 2.9,
+    "end": 4.7,
+    "text": "Dem, He Joined Fitalo"
+   },
+   {
+    "start": 4.7,
+    "end": 8.6,
+    "text": "And today 65 kgs, CUM, Kee, Voh Bhe, Bina Surgery Kee"
+   },
+   {
+    "start": 8.6,
+    "end": 11.2,
+    "text": "Lose Weight & Win Up to 5 Lakh Rupees"
+   },
+   {
+    "start": 11.2,
+    "end": 13.7,
+    "text": "Plan Starts at Just 60 Rupees Daily"
+   },
+   {
+    "start": 13.7,
+    "end": 15.3,
+    "text": "Book Your Consultation Now"
+   }
+  ]
+ }
+}

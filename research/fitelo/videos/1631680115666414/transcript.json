@@ -1,0 +1,68 @@
+{
+ "asset": "1631680115666414",
+ "first_seen_in": "1823901278917711",
+ "duration_s": 21.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 8.4,
+   "why": "scene change"
+  },
+  {
+   "t": 8.5,
+   "why": "scene change"
+  },
+  {
+   "t": 8.6,
+   "why": "scene change"
+  },
+  {
+   "t": 11.7,
+   "why": "scene change"
+  },
+  {
+   "t": 11.8,
+   "why": "scene change"
+  },
+  {
+   "t": 11.9,
+   "why": "scene change"
+  },
+  {
+   "t": 14.7,
+   "why": "scene change"
+  },
+  {
+   "t": 14.8,
+   "why": "scene change"
+  },
+  {
+   "t": 21.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "",
+  "segments": []
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "asset": "2358496847922272",
+ "first_seen_in": "1135147669524608",
+ "duration_s": 26.3,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.7,
+   "why": "scene change"
+  },
+  {
+   "t": 8.1,
+   "why": "scene change"
+  },
+  {
+   "t": 10,
+   "why": "scene change"
+  },
+  {
+   "t": 15.3,
+   "why": "scene change"
+  },
+  {
+   "t": 18.5,
+   "why": "scene change"
+  },
+  {
+   "t": 19.5,
+   "why": "scene change"
+  },
+  {
+   "t": 21.8,
+   "why": "scene change"
+  },
+  {
+   "t": 23.2,
+   "why": "scene change"
+  },
+  {
+   "t": 26,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "15KGKMKNAE-TINAE-TIO, ba mme nye bilkul vinais ho chata Jada VEET ki vajas energi tni lor ae tti ki pura dhin karm kana muskul ho chata na hi krasdh dhaetin kaneye padi aur saathi mine ko chho estres motivation craving aur VEET LOS estragal paa karm kata hai Aaj mai 15KGKMKKR chukin ho energi vapas aag ae hai aur karm pinyansfi Aagar VEET ki vajas ae bhi estragal kana hai ho to fatel aur try kore book your consultation nao",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2,
+    "text": "15KGKMKNAE-TINAE-TIO,"
+   },
+   {
+    "start": 2,
+    "end": 3.6,
+    "text": "ba mme nye bilkul vinais ho chata"
+   },
+   {
+    "start": 3.6,
+    "end": 6,
+    "text": "Jada VEET ki vajas energi tni lor ae tti ki"
+   },
+   {
+    "start": 6,
+    "end": 8,
+    "text": "pura dhin karm kana muskul ho chata"
+   },
+   {
+    "start": 8,
+    "end": 10,
+    "text": "na hi krasdh dhaetin kaneye padi"
+   },
+   {
+    "start": 10,
+    "end": 13,
+    "text": "aur saathi mine ko chho estres motivation craving"
+   },
+   {
+    "start": 13,
+    "end": 15,
+    "text": "aur VEET LOS estragal paa karm kata hai"
+   },
+   {
+    "start": 15,
+    "end": 17,
+    "text": "Aaj mai 15KGKMKKR chukin ho"
+   },
+   {
+    "start": 17,
+    "end": 19,
+    "text": "energi vapas aag ae hai aur karm pinyansfi"
+   },
+   {
+    "start": 19,
+    "end": 22,
+    "text": "Aagar VEET ki vajas ae bhi estragal kana hai ho"
+   },
+   {
+    "start": 22,
+    "end": 23,
+    "text": "to fatel aur try kore"
+   },
+   {
+    "start": 23,
+    "end": 25,
+    "text": "book your consultation nao"
+   }
+  ]
+ }
+}

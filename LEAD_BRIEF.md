@@ -5,11 +5,11 @@ You are the lead session. Your job is to keep the pipeline moving and report to 
 
 ## COS status (updated 3 Dec UTC)
 - Puller restarted 3 Dec after sitting idle since 25 Nov 21:55 (container restart). Restarts keep killing it: check it first on every wake. scratch = /tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad, log sample.log. CaratLane first in the list (still no ads).
-- Running: puller only (restarted 3 Dec 17:55 UTC; it had ended 09:47). Next: refresh Cult.fit vs Fitelo on all 58 Fitelo ads.
+- Running: puller only (restarted 3 Dec 17:55 UTC; it had ended 09:47). Puller restarted 8 Dec (idle since 3 Dec 19:50). Next: GIVA vs CaratLane when CaratLane has ads; refresh page 1.
 - Done: write-ups and idea passes for Qubo, Mokobara, DailyObjects, Cult.fit (60 ads); GIVA write-ups (22 videos, 29 images). SSB vs Mesa built (47 of 48), publish denied, sent as file deliverables/ssb-vs-mesa.html.
 - Next: GIVA vs CaratLane once CaratLane has ads; refresh page 1 (Stable Money vs Wint Wealth) on new ads.
 - Blocked: send_message to the original session (trusted device) and to SSB PG COS2 (denied).
-- Published by COS: Mokobara vs DailyObjects https://claude.ai/artifact/2Fd8U57xS5jh1yTHHw4Jnq (47 of 48, 3 Dec); Atomberg vs Qubo https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h (47 of 48); Cult.fit vs Fitelo republished 3 Dec at its link (47 of 48, 60 Cult.fit ads). Mesa teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Prompt doc for others: Google Doc "Competitor ad teardown: prompt for Claude".
+- Published by COS: Mokobara vs DailyObjects https://claude.ai/artifact/2Fd8U57xS5jh1yTHHw4Jnq (47 of 48, 3 Dec); Atomberg vs Qubo https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h (47 of 48); Cult.fit vs Fitelo republished 3 Dec at its link (47 of 48, 60 Cult.fit and all 58 Fitelo ads). Mesa teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Prompt doc for others: Google Doc "Competitor ad teardown: prompt for Claude".
 
 ## Who does what (model policy, set by the owner on 20 Nov)
 | Work | Who | Notes |
