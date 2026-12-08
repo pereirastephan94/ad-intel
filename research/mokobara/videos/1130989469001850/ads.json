@@ -1,0 +1,70 @@
+[
+ {
+  "library_id": "28158097393784899",
+  "link": "https://www.facebook.com/ads/library/?id=28158097393784899",
+  "page_id": "877758885907009",
+  "page_name": "Mokobara",
+  "is_active": true,
+  "start_date": "2026-08-06",
+  "days_running": 124,
+  "media_type": "VIDEO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://mokobara.com/products/the-teriyaki-backpack",
+  "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPJ-HmX6TYArFRJgu61Qd5viTWn1XwTGJ-cvcl47DAh5S0nMmXzCKrGWl36zy8m-6HEThYAnYqB3KozqLKdPZ98f_nQuDKrwEkFAQUY7bLMng.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=f0aQvxf1vL8Q7kNvwH-KT-K&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzA5ODk0NjkwMDE4NTAsImFzc2V0X2FnZV9kYXlzIjozMTMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6b99b0f60749a7a2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DMDRENzE1NjM2NTYxNUVENUZDNEMzNEQ0OUJFNjA4OF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdGNDRDNDFCN0U3ODJBM0NCRUUyRDJGM0REN0IzRDlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0oduYoKiCBBUCKAJDMywXQDozMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=wDSNfwALIx1v_8ky44d-fg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_9vZZk9VOzVb-FbD7JNFnhZ8zN_jPD_PJPs4otNkm6dG4dqQ5JtvO_9xyjb6Y1WFQquJOYOs7uFKoGLIwQtmjxOTx1qGUqbjuI6WlLrkBdofzLeY-WSeTW2HYg&oh=00_AQVgWTT62UxXh5L0-Cz7gxl8rYaO7M8wRsaPa2IOQ3sjvg&oe=6B1E02D7",
+  "thumbnail_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/767743378_2354607522015449_8562552229228425725_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wpDSKd-pv7AQ7kNvwFLiUM5&_nc_oc=AdoNjlbrKnUronV0hqbDQMF0hbpm9KikRXBl_CKXExdVO5u5ps79q72IKrVElozoXCQ&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wDSNfwALIx1v_8ky44d-fg&_nc_ss=7b389&oh=00_AQUc5D__oATUXW42Gl1EdKvv__8DeOLf5zHioqOU35WMAw&oe=6B1E2075",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Bags & Luggage"
+   ]
+  },
+  "sample_views": {
+   "all": 10
+  },
+  "video_asset": "1130989469001850"
+ },
+ {
+  "library_id": "1741754800300370",
+  "link": "https://www.facebook.com/ads/library/?id=1741754800300370",
+  "page_id": "877758885907009",
+  "page_name": "Mokobara",
+  "is_active": true,
+  "start_date": "2026-08-06",
+  "days_running": 124,
+  "media_type": "VIDEO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://mokobara.com/products/the-teriyaki-backpack",
+  "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPJ-HmX6TYArFRJgu61Qd5viTWn1XwTGJ-cvcl47DAh5S0nMmXzCKrGWl36zy8m-6HEThYAnYqB3KozqLKdPZ98f_nQuDKrwEkFAQUY7bLMng.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=f0aQvxf1vL8Q7kNvwH-KT-K&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzA5ODk0NjkwMDE4NTAsImFzc2V0X2FnZV9kYXlzIjozMTMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6b99b0f60749a7a2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DMDRENzE1NjM2NTYxNUVENUZDNEMzNEQ0OUJFNjA4OF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdGNDRDNDFCN0U3ODJBM0NCRUUyRDJGM0REN0IzRDlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0oduYoKiCBBUCKAJDMywXQDozMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=wDSNfwALIx1v_8ky44d-fg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0GnucUUfhGpCAS1HC6tB0zDZcWImWrxERgo-bOaE-LHbkMcfY-09Rokbx488CCaqd_2jw0ftvN5UxX727GIa-p6cbtlYSFJumkZ0eHtqm49WAcHZsr1Tw1MIhI&oh=00_AQXHfW-fU3YscZqDVr_Whw5-piQedsg9ziD2yKZwonCQVw&oe=6B1E02D7",
+  "thumbnail_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/769051424_3800925216727602_4732375436221813356_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=EnBhPyhWl1wQ7kNvwG4LQhx&_nc_oc=Adrrv04D7gplBkxB0PL-JQOKGQzK5DDlIfKF9B7WDWj_OWGV5HBdfIP0LiXsArsdfd8&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wDSNfwALIx1v_8ky44d-fg&_nc_ss=7b389&oh=00_AQX0sUJE1n9jXQvTj-nzPXleHW2Knv7mKxhmmHRXjoC-wQ&oe=6B1E264F",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Bags & Luggage"
+   ]
+  },
+  "sample_views": {
+   "all": 11
+  },
+  "video_asset": "1130989469001850"
+ }
+]
