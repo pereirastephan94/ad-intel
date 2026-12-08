@@ -25,7 +25,7 @@ First 30 s and last 15 s in full, middle by beat.
 | 45.7-52.4 | And you know what, I would easily be able to do a short trip with this as well. Nice one Mokobara [?], cheers. | |
 
 ## First 3 seconds
-0 s: a man in a black cap and black t-shirt stands behind a round wooden table holding a charcoal backpack upright with both hands, orange wall and white curtains behind. 0.5 s: caption "I don't know what". 1 s: "sorcery". 2 s: he leans in and the caption reads "Mokobara is doing with". 3 s: hands on top of the bag, head tilted. Hook: an awed opinion, said straight to the lens.
+0 s: a man in a black cap and black t-shirt stands behind a round wooden table holding a charcoal backpack upright with both hands, orange wall and white curtains behind. 0.5 s: caption "I don't know what". 1 s: "sorcery". 2 s: he leans in and the caption reads "Mokobara is doing with". 3 s: hands resting on the bag's upper edge, head tilted. Hook: an awed opinion, said straight to the lens.
 
 ## Person on screen
 Unnamed man, apparent 40s. Black cap with a small printed logo (not legible), black short-sleeved v-neck t-shirt, grey-streaked beard, a metal wristwatch. Relaxed, quick, enthusiastic. He looks at the lens for the first 3 s, then at the bag; his hands do most of the work. No name caption.

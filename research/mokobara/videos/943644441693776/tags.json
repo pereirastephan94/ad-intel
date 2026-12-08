@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "FITS UP TO A 15.6'' LAPTOP (first caption, at 7.8 s; the first 3 seconds have no words)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "MK-c30",
+    "product": "Teleporter Toggle Backpack, 6 pockets",
+    "one_line": "A silent studio demo counts the Teleporter Toggle pockets by caption and shows the laptop sleeve, expansion and airstrap.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "24k Stash Card Sleeve, 1699 from 2499",
+    "one_line": "A Holiday Sale card on a velvet and fur photo shows hands fanning a blue gold-monogram card sleeve at 1699 from 2499.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

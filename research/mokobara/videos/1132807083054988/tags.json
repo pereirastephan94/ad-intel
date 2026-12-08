@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c24",
+    "product": "Beetle Toggle backpack, ASMR unboxing",
+    "one_line": "A creator-style ASMR unboxing of the Beetle Toggle shows the box, pockets and laptop sleeve, with captions on sound and design.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row",
+      "hook",
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

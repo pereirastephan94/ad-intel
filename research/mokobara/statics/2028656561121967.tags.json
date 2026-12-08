@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Stash Bifold Wallet, 2199 from 2999",
+    "one_line": "A Holiday Sale card shows a woman holding a bifold wallet at 2199 from 2999; ad text says up to 60%.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

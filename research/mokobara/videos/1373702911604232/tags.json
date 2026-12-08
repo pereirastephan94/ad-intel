@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "ad text ends '#collab' (partnership hashtag); no handle or name shown",
+    "hook": "story_open",
+    "hook_text": "I don't know what sorcery Mokobara is doing with the Transit Autopilot backpack because I've been able to fit all of this stuff.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "MK-c25",
+    "product": "Transit Autopilot backpack, tech sections",
+    "one_line": "A man in a cap tests how much gear (drones, tablet, power bank) the Transit Autopilot takes and tours its sleeves and pockets.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook",
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

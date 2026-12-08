@@ -1,0 +1,31 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "This is my entire life spread across on a table.",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c29",
+    "product": "Work Backpack, Going Places sale",
+    "one_line": "A man lays out his work gear, then shows how the Work Backpack holds a laptop and tech; ad text says up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook",
+      "offer",
+      "deadline",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "The Beetle Toggle (title, from 0.5 s)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c31",
+    "product": "Beetle Toggle backpack, bullet captions",
+    "one_line": "Hands lift the Beetle Toggle from its dust bag and caption its pockets and laptop space; ad text says take this as a sign.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

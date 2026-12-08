@@ -2,19 +2,23 @@
   "product_mix": {
     "items": [
       [
-        "Wallets and card cases",
-        10
-      ],
-      [
         "Backpacks",
-        8
+        17
       ],
       [
-        "Luggage (Aisle Trunk, Transit sets)",
-        7
+        "Wallets and card cases",
+        14
       ],
       [
-        "Totes and briefcase",
+        "Luggage (Aisle Trunk, Transit, Access Trunk sets)",
+        13
+      ],
+      [
+        "Totes, handbag and briefcase",
+        9
+      ],
+      [
+        "Laptop sleeves and a toiletry bag",
         3
       ],
       [
@@ -22,7 +26,7 @@
         3
       ]
     ],
-    "note": "Ten of 31 ads sell wallets and card cases, eight sell backpacks, seven sell luggage, three sell a tote or briefcase and three name no product; 19 ads show a price."
+    "note": "Seventeen of 59 ads sell backpacks, 14 sell wallets and card cases, 13 sell luggage, 9 sell a tote, a handbag or a briefcase, 3 sell laptop sleeves or a toiletry bag and 3 name no product; 33 ads show a price."
   },
   "series": [
     {
@@ -75,9 +79,44 @@
       "ads": [
         "1939849083329283",
         "909923322059807",
-        "1594583851628685"
+        "28158097393784899"
       ],
-      "note": "Three catalogue ads with an unfilled product name headline have run 189 to 200 days, the oldest of the sample."
+      "note": "Six ads carry unfilled product placeholders: three catalogue cards that have run 189 to 200 days, the oldest of the sample, a two-ad silent film that started on 2026-08-06, and a six-card ad with a placeholder headline only."
+    },
+    {
+      "name": "Holiday Sale cards",
+      "ads": [
+        "1607457968072305",
+        "1393915119319373",
+        "2028656561121967"
+      ],
+      "note": "Fourteen ads on one green argyle card with a Holiday Sale sticker reading up to 50% off, a model photo, a product name and a struck price; started 2026-12-03 to 2026-12-05 and sell 13 products, with cuts of 26.7 to 58.2 percent. Four luggage cards cut more than 50."
+    },
+    {
+      "name": "Belle Tote films",
+      "ads": [
+        "1097099073321525",
+        "1604768564729217",
+        "972685802304021"
+      ],
+      "note": "Four silent films of 24 to 28 seconds with four different women, two with an olive tote and two with a brown one, started 2026-11-10 to 2026-11-29; each ends on the logo and none shows a price."
+    },
+    {
+      "name": "Going Places sale ads still live",
+      "ads": [
+        "1358325136280432",
+        "1718748366086703",
+        "28158097393784899"
+      ],
+      "note": "Five ads that started on 2026-08-06 and had run 124 days; the two with ad text say up to 50% off at the Going Places sale, and one of them says before August slips away."
+    },
+    {
+      "name": "Beetle Toggle creator videos",
+      "ads": [
+        "1168035819138519",
+        "1027588722978907"
+      ],
+      "note": "Two creator-style videos for the same backpack that started on 2026-12-01 and 2026-12-02; neither shows a price or names its maker."
     }
   ],
   "contradictions": [
@@ -127,6 +166,48 @@
         "1683853953096506",
         "29016083868062139",
         "2013639655972253"
+      ]
+    },
+    {
+      "text": "Four luggage cards cut 55.5 to 58.2 percent under a sticker that says up to 50% off; the other nine cards cut 26.7 to 50.0 percent.",
+      "ads": [
+        "1607457968072305",
+        "1393915119319373",
+        "1159010787013015",
+        "1780944676320269"
+      ]
+    },
+    {
+      "text": "Three cards that started on 2026-12-03 carry ad text for up to 60% off and Black Friday while the card in the same ad says up to 50% off.",
+      "ads": [
+        "1132468756231544",
+        "1618360656272129",
+        "2028656561121967"
+      ]
+    },
+    {
+      "text": "The Holiday card prices are higher than the Black Friday receipt prices for the same products: Transit Set of 3 at 16,299 against 15,999, Aisle Trunk Set of 2 at 9,799 against 8,999 and Stash Bifold at 2,199 against 1,999.",
+      "ads": [
+        "1607457968072305",
+        "2447533589388378",
+        "1780944676320269",
+        "1890081169096371",
+        "2028656561121967",
+        "29016083868062139"
+      ]
+    },
+    {
+      "text": "The Aisle Trunk cards are crossed: the card that shows three cases links to the Set of 2 page, and the card that shows two cases links to the Set of 3 page.",
+      "ads": [
+        "1393915119319373",
+        "1780944676320269"
+      ]
+    },
+    {
+      "text": "Ads that started on 2026-08-06 say before August slips away and up to 50% off, and were still live 124 days later.",
+      "ads": [
+        "1718748366086703",
+        "1358325136280432"
       ]
     }
   ]

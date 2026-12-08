@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "My Mokobara tote is not just a bag.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "MK-c27",
+    "product": "Astrid Tote, Going Places sale",
+    "one_line": "A woman voices a day of use for the Astrid Tote (coffee shop, office, gym, car); the ad text carries up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook",
+      "offer",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}
