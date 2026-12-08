@@ -1,5 +1,5 @@
 {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 58-ad concepts.md (all written up, 3 Dec 2026); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the man in a Fitelo polo on 14 image ads, a face across three products rather than one creative (the page names him as a device in the text). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 88-ad concepts.md (all written up, 8 Dec 2026); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
  "A": [
   {
    "name": "Fitstart Days sale card",
@@ -128,31 +128,43 @@
     "1802973824311203",
     "868471322926362",
     "2599335657237365",
+    "1466743204926123",
     "1635294828221300",
     "1112624054963332",
+    "1160151093359538",
     "1474654654512585",
     "1897587587888527",
     "1112941481357431",
-    "1160151093359538",
     "1498793748810608",
+    "1734182804898631",
     "1373346128072270",
-    "29233370482938525"
+    "29233370482938525",
+    "1608494917630794",
+    "1560206205918509",
+    "1571004078173258",
+    "1668096024775865",
+    "2363923857729146",
+    "1823901278917711",
+    "1011828508669939",
+    "1711257340655176"
    ],
-   "note": "Fifteen image ads in nine ideas sell a ₹199 Body Map Review, struck from ₹499 on all but one; ten show the same grey-haired man in a Fitelo polo, five show no person, and the headline promise moves from \"10 kg in 90 days\" to \"15 kg in 120 days\" to no kilos at all."
+   "note": "Twenty-five ads in sixteen ideas sell a ₹199 Body Map Review, struck from ₹499 on all but two (one shows no was-price, one prints ₹499 as the price while its ad text says ₹199); 22 are images and 3 are December videos that end on the same ₹199 card. Twelve of the 22 images show the same grey-haired man in a Fitelo polo; the headline moves from \"10 kg in 90 days\" to \"15 kg in 120 days\" to a weight-loss blocker with no kilos."
   },
   {
-   "name": "Smart scale at ₹999",
+   "name": "Smart scale at ₹999 or ₹949",
    "ads": [
     "2941541369549817",
     "1033007776294158",
     "925451983928233",
     "2008324226545509",
+    "2176968766517522",
     "926250147231507",
     "1159228533346956",
     "2210709843657576",
-    "1704313397820214"
+    "1704313397820214",
+    "4625697561053252"
    ],
-   "note": "Seven ideas sell the same scale in 8 ads; seven say ₹999 against ₹4,999 or ₹5,000, six of them under \"this week\", \"3 days\", \"Only 50 Scales Left\" or \"Only 200 scales left\"; one image shows no price."
+   "note": "Eight ideas sell the same scale in 10 ads; eight say ₹999 against ₹4,999 or ₹5,000, a December video says ₹949, and one image shows no price. Stock and time lines differ: \"this week\", \"3 days\", \"Only 50 Scales Left\", \"Only 200 scales left\"."
   },
   {
    "name": "₹1800 a month image set",
@@ -164,6 +176,38 @@
     "2561524504335040"
    ],
    "note": "Five image ads, all started 18 to 20 November, show plans at ₹1800 a month (₹60 a day on one); none shows the offer its own ad text or headline sells (10X cashback on three, up to 30% off on two)."
+  },
+  {
+   "name": "₹60 a day end card",
+   "ads": [
+    "1669494814565492",
+    "1270368415447987",
+    "2570634216749118",
+    "1893308352084017",
+    "1174228541777322",
+    "1657016806438803",
+    "1135138142616004",
+    "1134654099604572"
+   ],
+   "note": "Seven December videos end on one card, \"India's No. 1 Weight loss plan, NOW STARTS @ ₹60 /DAY\", with the grey-haired man pointing, and an eighth on the same card at ₹1800 a month; none shows a was-price or a plan length. Five of the eight carry the 10X cashback ad text, which neither card mentions."
+  },
+  {
+   "name": "100% money back",
+   "ads": [
+    "2354967378622548",
+    "974833855460047",
+    "2027444694598004"
+   ],
+   "note": "An office skit in two cuts and a three-customer voiceover say \"100% money back\" aloud, on the end card and in the ad text, while every frame carries \"Individual results may vary\"; no condition, period or refund route is shown. All three started 3 December."
+  },
+  {
+   "name": "Dietitian to camera",
+   "ads": [
+    "1174228541777322",
+    "1657016806438803",
+    "1135138142616004"
+   ],
+   "note": "Three December videos put one dietitian, labelled on screen as a founding member of Fitelo, to camera; two are the same footage with a different first line, both saying 60 rupees a day and captioned \"99.3% customers\" with visible results."
   },
   {
    "name": "Named customer with a starting weight",

@@ -194,7 +194,7 @@ class Page:
         line = a["hook_text"] or a["headline"]
         return (f'<article class="card">{img_tag(uri, "Still from the ad", "" if a["medium"] == "video" else "fit")}'
                 f'<div class="cb"><div class="q">&ldquo;{E(line)}&rdquo;</div>'
-                f'<div class="meta num">{a["days"]} days live, {plural(a["versions"], "version")}<br>'
+                f'<div class="meta num">{plural(a["days"], "day")} live, {plural(a["versions"], "version")}<br>'
                 f'<a href="{E(a["link"])}" target="_blank" rel="noopener">Open in Ad Library</a></div></div></article>')
 
     # ---------- first screen
@@ -450,7 +450,7 @@ class Page:
         return (f'<div class="wh" id="{anchor}">{img_tag(uri, "Still from the ad", "" if a["medium"] == "video" else "fit")}'
                 f'<div><div class="whn">{E(self.idea_name(k, x["idea"]))}</div>'
                 f'<div class="q whq">&ldquo;{E(a["hook_text"] or a["headline"])}&rdquo;</div>'
-                f'<div class="whs num">{plural(x["n"], "ad")}, {plural(x["versions"], "version")}, longest {x["longest_days"]} days live'
+                f'<div class="whs num">{plural(x["n"], "ad")}, {plural(x["versions"], "version")}, longest {plural(x["longest_days"], "day")} live'
                 f'{", " + E(prods) if prods else ""}{self.places(x)}. Score {x.get("score", "")}.</div>'
                 f'<div class="adlinks">{self.ad_links(x["ad_ids"]).strip()}</div></div></div>')
 
@@ -469,7 +469,7 @@ class Page:
         n_brand = self.c["meta"]["brands"][k]["n"]
         return (f'<div class="series" id="{anchor}"><div class="whn">{E(x["name"])}</div>'
                 f'<div class="whs num">{x["n"]} of {n_brand} ads, {plural(x["ideas"], "idea")}, {plural(x["versions"], "version")}, '
-                f'longest {x["longest_days"]} days live; products: {E(prods)}{self.places(x)}. Score {x["score"]}.</div>'
+                f'longest {plural(x["longest_days"], "day")} live; products: {E(prods)}{self.places(x)}. Score {x["score"]}.</div>'
                 f'<p class="small">{E(x.get("note", ""))}</p><div class="strip">{"".join(stills[:6])}</div>'
                 f'<div class="adlinks">{self.ad_links(x["ad_ids"]).strip()}</div></div>')
 
@@ -486,12 +486,12 @@ class Page:
             if ser:
                 a = self.ad(ser["lead_ad"])
                 line = (f'<b>{E(ser["name"])}</b>: {ser["n"]} of {lean["n"]} ads, {ser["versions"]} versions, '
-                        f'longest {ser["longest_days"]} days, {plural(len(ser["products"]), "product")}{self.places(ser)}.')
+                        f'longest {plural(ser["longest_days"], "day")}, {plural(len(ser["products"]), "product")}{self.places(ser)}.')
                 anchor = f'series-{k}-{slug(ser["name"])}'
             else:
                 a = self.ad(top["lead_ad"])
                 line = (f'<b>{E(self.idea_name(k, top["idea"]))}</b>: {top["n"]} of {lean["n"]} ads, {top["versions"]} versions, '
-                        f'longest {top["longest_days"]} days.')
+                        f'longest {plural(top["longest_days"], "day")}.')
                 anchor = f'idea-{k}-{slug(top["idea"])}'
             out.append(f'<a class="lm" href="#{anchor}" data-fold="{anchor}">{img_tag(self.img.uri(k, a["still"], 120), "Still", "" if a["medium"] == "video" else "fit")}'
                        f'<div><div class="lmw"><span class="sw {k}"></span>{who}</div><div class="small num">{line}</div>'
@@ -1041,7 +1041,7 @@ class Page:
             g = self.lean_group(k, "idea", s["idea"]) or {}
             scope = f' {lowfirst(self.flabel())}' if self.flabel() else ""
             return (f'{"Its highest" if i == 0 else "Its second highest"}-scoring{scope} video idea by leaning score ({s["score"]}): '
-                    f'{plural(g.get("n", 1), "ad")}, {plural(g.get("versions", a["versions"]), "version")}, longest {g.get("longest_days", a["days"])} days live.')
+                    f'{plural(g.get("n", 1), "ad")}, {plural(g.get("versions", a["versions"]), "version")}, longest {plural(g.get("longest_days", a["days"]), "day")} live.')
         r = self.rows[s["row"]]
         th = self.other(k)
         mine, theirs = r[k]["share"], r[th]["share"]
@@ -1058,7 +1058,7 @@ class Page:
             lead = (f'{r["label"]} is {self.names[k]}\'s other present row; here it trails {self.names[th]} '
                     f'({pair}).')
         return (f'{lead} This is the idea in that row with the most days live '
-                f'({a["days"]} days, {plural(a["versions"], "version")}).')
+                f'({plural(a["days"], "day")}, {plural(a["versions"], "version")}).')
 
     def rerun_section(self):
         rr = self.c.get("rerun")
@@ -1099,7 +1099,7 @@ class Page:
         m = self.c["meta"]
         th = m["thresholds"]
         lines = [f"<b>Sample.</b> {E(m['sample_rule'])}",
-                 f"<b>Snapshot.</b> {fmt_date(m['snapshot_date'])}. Ads live on that day only."]
+                 f"<b>Snapshot.</b> {fmt_date(m['snapshot_date'])}. " + E(m.get("snapshot_note") or "Ads live on that day only.")]
         for k in "AB":
             b = m["brands"][k]
             unc = b["unclear"]["video"] + b["unclear"]["image"]
@@ -1113,7 +1113,7 @@ class Page:
              + (E(m["order_method"]) if m.get("order_method") else
                 "The default order is the Library's own and is not documented, so it is not a ranking by impressions or spend.")),
             self.shares_line(),
-            "<b>Days live</b> are days so far: ads still running are counted to the snapshot date.",
+            "<b>Days live</b> are days so far: " + E(m.get("days_note") or "ads still running are counted to the snapshot date."),
             "<b>Versions</b> are the Library's count of ads that share a creative. Mixed-format set-ups, where Meta combines images, videos and text, "
             "inflate it, so we lean on ideas, not versions.",
             f"<b>Status rules.</b> A brand is present in a row at {th['present']} ads. Only: one side present. "
@@ -1144,7 +1144,7 @@ class Page:
                 a = self.ad(l)
                 t = a["tags"]
                 row = self.rows[a["row"]]["label"] if a["row"] else "unclear"
-                meta = (f'{a["medium"].title()} ad, {row.lower() if a["row"] else row}. {a["days"]} days live from '
+                meta = (f'{a["medium"].title()} ad, {row.lower() if a["row"] else row}. {plural(a["days"], "day")} live from '
                         f'{fmt_date(a["start_date"], short=True)}, {plural(a["versions"], "version")}. '
                         f'Opens with: {nice(t.get("hook"))}. Offer: {nice(t.get("offer"))}. On screen: {nice(t.get("face"))}. '
                         f'Language: {nice(t.get("language"))}. Button goes to: {nice(a["destination"])}.')

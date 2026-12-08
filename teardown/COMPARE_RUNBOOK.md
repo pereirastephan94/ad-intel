@@ -56,6 +56,8 @@ Found on Cult.fit vs Fitelo on 58 ads: a face tag "celebrity_named" set from a p
 
 Found on Mokobara vs DailyObjects: "26 Black Friday ads" when 17 name the sale (count with a grep, not from memory); "6 of 12 videos have a voice" when one silent film's transcript is machine noise (5 of 12; use concepts.md's silent list); "no written claim" on a film whose ad text tags the material in brackets; "your oldest bag ads in either sample" when the rival's are older; a struck "Black Friday price" equal to the launch price and to the site's price after the sale (read the site after a sale and compare). Sale dates: Black Friday 2026 is Friday 27 Nov.
 
+Found on Cult.fit vs Fitelo on 88 ads: a crawler view sorted by relevance recorded under the same `all` key as the default all-ads view, which mixed two views in the top 30 line (take the first view's ads by their other keys); a v3 "you run no scene" that the new December skits made false (5 of 50); a "Ten images show the man" that became twelve once duplicates joined (recount after every pull); a series note "four of eight carry the 10X text" that a grep made five; a spoken figure the small-model transcript only half hears ("saath months" read as seven): say "the transcript hears" or quote the caption.
+
 ## 7. Build, lint, look
 ```
 python3 teardown/compare/build.py $P/comparison.json $P/perspectives.json research/<a> research/<b> <scratchpad>/pages/<pair>/

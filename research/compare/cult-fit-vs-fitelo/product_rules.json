@@ -4,5 +4,9 @@
  "cult_membership": ["cult membership", "cult group workouts", "group workouts"],
  "smart_scale": ["smart scale", "scale"],
  "body_map_review": ["body map"],
- "weight_loss_coaching": ["weight-loss", "weight loss", "diet plan", "diet coaching", "120-day"]
+ "plans_money_back": ["money-back", "money back"],
+ "plans_per_month": ["60 a day", "1800 a month", "₹1800 a month", "₹60 a day"],
+ "plans_30_off": ["30% off"],
+ "coaching_cashback": ["cashback", "10x", "5 lakh"],
+ "coaching_no_offer": ["weight-loss", "weight loss", "diet plan", "diet coaching", "120-day", "consultation", "coaching"]
 }

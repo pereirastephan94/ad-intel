@@ -1,10 +1,10 @@
 {
  "A": {
-  "verdict": "No product is shared. Fitelo hands 19 of its 58 ads to customer stories; your 60 name no member. Your edge: scene or story, 33 of 60 videos.",
+  "verdict": "No product is shared. Fitelo puts a person to camera in 25 of its 50 videos; you, 10 of 60. Your edge: scene or story, 33 of 60 videos.",
   "plan": {
    "focus": {
     "title": "Name real members of each centre, on camera.",
-    "why": "Fitelo hands 19 of its 58 ads, 10 ideas, to customer stories that end on one offer card. Your first-person films (trek montage, mother, confession) name nobody.",
+    "why": "Fitelo hands 19 of its 88 ads, 10 ideas, to customer stories that end on one offer card. Your first-person films (trek montage, mother, confession) name nobody.",
     "basis": "series:B:Customer story, same cashback end card",
     "evidence": "strong",
     "effort": "Medium",
@@ -31,12 +31,12 @@
      "script": 3
     },
     {
-     "title": "Sell cult Transform to Fitelo's weight-loss buyer.",
-     "why": "Fitelo's most re-used idea, a nursing officer's 90-day story, runs as 7 ads with 13 versions. cult Transform, your coaching for weight loss on the site, is in none of your 60 ads.",
-     "basis": "idea:B:FT-c05",
+     "title": "Answer Fitelo's ₹199 review with cult Transform.",
+     "why": "Fitelo's largest series sells a ₹199 Body Map Review: 25 of its 88 ads, 16 ideas, asking what blocks your weight loss. cult Transform, your weight-loss coaching on the site, is in none of your 60.",
+     "basis": "series:B:Body Map Review at ₹199",
      "evidence": "strong",
      "effort": "Medium",
-     "first_test": "A Transform coach answers \"I want to lose weight, not join a gym\" to camera, 40 seconds, price as [your Transform price].",
+     "first_test": "A Transform coach answers \"why is my weight stuck?\" to camera, 40 seconds, price as [your Transform price].",
      "script": 4
     }
    ],
@@ -56,18 +56,18 @@
     }
    ]
   },
-  "workhorse_read": "You spread 60 ads over 13 ideas (one is an ad not yet written up): your largest series, five films selling class variety, carries 19 ads and 42 versions, and three films re-sent by place carry 11 in 7 places. Fitelo spreads 58 over 39 ideas but hands 19 to one format, a customer story ending on the same cashback card, and 15 of its 28 image ads to a ₹199 Body Map Review.",
-  "now_read": "24 of your 60 sampled ads started in the last 30 days: 12 on 4 November, 10 on 16 and 17 November (the 9 Fitstart cards among them) and 2 on 30 October; 28 date from September. Your starts come in five bursts (8 to 9 Sep, 23 to 25 Sep, 18 to 19 Oct, 4 Nov, 16 to 17 Nov), 23 videos behind 60 ads. Fitelo started 35 of 58 in the last 30 days, 16 videos (11 person to camera) and 19 image ads, and 29 of its 58 between 16 and 31 October.",
+  "workhorse_read": "You spread 60 ads over 13 ideas (one an ad not yet written up): your largest series, five films selling class variety, carries 19 ads and 42 versions, and three films re-sent by place carry 11 in 7 places. Fitelo spreads 88 ads over 62 ideas but hands 25 to a ₹199 Body Map Review and 19 to customer stories that end on one cashback card.",
+  "now_read": "Your 60 were last pulled on 20 November, so anything started since is not in the sample. 22 started in the 30 days to 3 December: 12 on 4 November and 10 on 16 and 17 November, the 9 Fitstart cards among them. Fitelo started 46 of its 88 in that window: 30 on 1 to 3 December (10 Body Map Review, 8 at ₹60 a day or ₹1800 a month, 3 with 100% money back) and 16 in November, 15 of them image ads.",
   "india_read": [
-   "Language: your videos speak Hinglish in 24 of 60 and English in 35 (9 of those are silent sale cards), with 1 not written up; Fitelo's videos speak Hinglish in 21 of 30, and all 28 of its image ads are in English.",
-   "Timing: you launched 28 ads in September (19 on 25 September), 12 on 4 November, four days before Diwali (8 November), and the Fitstart sale on 16 and 17 November; Fitelo launched 33 of 58 in October, 9 on 16 October, and 17 in November, 16 of them image ads.",
-   "Destination: 30 of your 60 ads open a lead form on Facebook (\"we'll call you\"), 29 go to the Cult app link and 1 to Google Play; 55 of Fitelo's 58 go to its own web pages and 3 open a WhatsApp chat."
+   "Language: your videos speak Hinglish in 24 of 60 and English in 35 (9 of those are silent sale cards), with 1 not written up; Fitelo's videos are Hinglish in 36 of 50 and English or silent in 14, and all 38 of its image ads are in English.",
+   "Timing: you launched 28 ads in September (19 on 25 September), 12 on 4 November, four days before Diwali (8 November), and the Fitstart sale on 16 and 17 November; Fitelo launched 33 of 88 in October, 17 in November and 30 on 1 to 3 December, about three weeks after Diwali, two of them about New Year resolutions.",
+   "Destination: 30 of your 60 ads open a lead form on Facebook (\"we'll call you\") and 30 go to the Cult app or its store page; 81 of Fitelo's 88 go to its own web pages and 7, all selling the Body Map Review, open a WhatsApp chat."
   ],
   "scripts": [
    {
     "title": "Member-led stories: one real member per centre, filmed in that centre",
     "persona": "25 to 40, lives near one named centre, has paid for a gym before and stopped going.",
-    "why": "Fitelo hands 19 of its 58 ads to customer stories and puts a customer on screen in 23 of its 30 videos, most with a name and a town. Your first-person films (a trek montage on 7 ads, a mother's first class, a confession) name nobody and no centre.",
+    "why": "Fitelo hands 19 of its 88 ads to customer stories and puts a customer on screen in 31 of its 50 videos, many with a name and a town. Your first-person films (a trek montage on 7 ads, a mother's first class, a confession) name nobody and no centre.",
     "evidence_ads": [
      "4723519161196734",
      "1449280067157528",
@@ -166,7 +166,7 @@
    {
     "title": "A character series: the break-up guy, one life event per episode",
     "persona": "22 to 30, uses humour as a reason, would not watch a gym advert but would watch a running joke.",
-    "why": "Your break-up gag is your highest-scoring idea: 6 ads, 16 versions, live up to 56 days, one man, four events, one answer; four of the six run under named centres. Fitelo's recurring face, an unnamed man on its cashback end card and on 14 of its 28 image ads, only points at offers and never plays a scene.",
+    "why": "Your break-up gag is your highest-scoring idea: 6 ads, 16 versions, live up to 56 days, one man, four events, one answer; four of the six run under named centres. Fitelo's recurring face, an unnamed man in a Fitelo polo, points at offers on its end cards and on 17 of its 38 image ads.",
     "evidence_ads": [
      "1533712601774060",
      "1644460903932522",
@@ -365,7 +365,7 @@
    {
     "title": "Coach-led scripts for the weight-loss buyer: a cult Transform coach to camera",
     "persona": "28 to 45, wants to lose weight, does not want a gym, is weighing a diet coaching app.",
-    "why": "Fitelo's most re-used idea, a nursing officer's 90-day story, runs as 7 ads with 13 versions; 35 of its 58 ads sell weight-loss coaching and 15 more a ₹199 Body Map Review. cult Transform, your coaching for weight loss on the site, is in none of your 60.",
+    "why": "Fitelo's largest series, a ₹199 Body Map Review asking what blocks your weight loss, runs as 25 of its 88 ads; its most re-used idea, a nursing officer's story, as 7 ads. cult Transform, your weight-loss coaching on the site, is in none of your 60.",
     "evidence_ads": [
      "4723519161196734",
      "995872249468747",
@@ -661,21 +661,21 @@
   ]
  },
  "B": {
-  "verdict": "No product is shared. Cult.fit runs scene or story in 33 of 60 videos; you run none of 30. Your edge: customer stories, 19 of your 58 ads.",
+  "verdict": "No product is shared. Cult.fit runs scene or story in 33 of its 60 videos; you, 5 of 50. Your edge: person to camera, 25 of your 50 videos.",
   "plan": {
    "focus": {
-    "title": "Keep customer stories, with timeframe and typical line on screen.",
-    "why": "Customer stories carry 19 of your 58 ads, 10 ideas, into one cashback card. Seven give no timeframe; four drop the \"2-3 kg in 4 weeks\" line before the offer.",
-    "basis": "series:B:Customer story, same cashback end card",
+    "title": "Lead with the ₹199 Body Map Review.",
+    "why": "Your largest series: 25 of your 88 ads, 16 ideas, live up to 57 days. One of its images prints \"78 Slots Left At ₹499\" over ad text selling ₹199.",
+    "basis": "series:B:Body Map Review at ₹199",
     "evidence": "strong",
     "effort": "Low",
-    "first_test": "Recut the 7-ad nursing officer video with one kilo figure, its timeframe, and the typical line kept to the end card.",
+    "first_test": "A dietitian explains the review to camera, 40 seconds, one price with a real end date, beside the current images.",
     "script": 1
    },
    "start": [
     {
      "title": "Tell one story as a scene, as Cult.fit does.",
-     "why": "Cult.fit runs scene or story in 33 of its 60 videos across 6 ideas, among them a gym tour and a mother trying her first group class. You run none of your 30.",
+     "why": "Cult.fit runs scene or story in 33 of its 60 videos across 6 ideas, among them a gym tour and a mother's first group class. You run 5 of 50, all started 2 or 3 December.",
      "basis": "row:V2",
      "evidence": "strong",
      "effort": "Medium",
@@ -683,59 +683,259 @@
      "script": 2
     },
     {
+     "title": "Give every story's kilo figure a timeframe.",
+     "why": "Customer stories carry 19 of your 88 ads, 10 ideas, 36 versions. Seven of the ten give no timeframe; four drop the \"2-3 kg in 4 weeks\" line before the offer.",
+     "basis": "series:B:Customer story, same cashback end card",
+     "evidence": "strong",
+     "effort": "Low",
+     "first_test": "Recut the 7-ad nursing officer video with one kilo figure, its timeframe, and the typical line kept to the end card.",
+     "script": 3
+    },
+    {
      "title": "Open each story on the customer's town.",
-     "why": "Cult.fit re-sends three films with the place in the text: 11 of its 60 ads across 7 places. Your stories caption towns such as Bareilly and Indore, but run under the same ad text.",
+     "why": "Cult.fit re-sends three films with the place in the text: 11 of its 60 ads across 7 places. Your stories caption towns such as Bareilly, Indore and Hyderabad, each in one ad.",
      "basis": "series:A:One film, a new centre and price each time",
      "evidence": "strong",
      "effort": "Low",
      "first_test": "Three cuts of one story, each opening \"[town] se [member name]\", each sent to that town's state.",
-     "script": 3
-    },
-    {
-     "title": "One scale price, metric count and stock line.",
-     "why": "Seven scale ideas run as 8 ads: seven say ₹999 against ₹4,999 or ₹5,000, they count 18 or 25 metrics, stock is 50 scales in one and 200 in two, and a \"3 days\" ad has run 129 days.",
-     "basis": "series:B:Smart scale at ₹999",
-     "evidence": "strong",
-     "effort": "Low",
-     "first_test": "One 30-second demo: step on, read the app, ₹999 and [old price] once, a dated end card.",
      "script": 4
     }
    ],
    "stop": [
     {
-     "title": "Put the typical-result line on kilo images.",
-     "why": "8 of your 28 image ads set kilos against days: 10 kg in 90 days on 5, 15 in 120 on 1, 7 in 25 on 2. None carries the \"2-3 kg in 4 weeks\" line.",
-     "basis": "ads:2605110029938293,915290991413947,1062078456591453,1802973824311203,1897587587888527,1112941481357431,1885107459323348,1703976754452268",
+     "title": "Make the money-back line match your own terms.",
+     "why": "Three December ads say \"Get 100% of Your Money Back!\" with no condition while every frame says results may vary; your terms claim no guarantee of results and keep a non-refundable 40% fee.",
+     "basis": "ads:2354967378622548,974833855460047,2027444694598004",
      "effort": "Low",
-     "first_test": "Add the line under the headline on the four 10 kg in 90 days images; keep 7 kg in 25 days only with Bhawana's records.",
-     "script": 5
+     "first_test": "Put the refund condition, period and route on the end card as the terms state them, or drop the line.",
+     "script": 6
     },
     {
-     "title": "Make every ₹199 scarcity line true on the day.",
-     "why": "\"FOR FIRST 100 CUSTOMERS\" sits on 5 Body Map images, one live 57 days; another says \"78 Slots Left\"; a \"LAUNCH PRICE\" card has run 57 days, and new ₹199 images were still starting on 17 November.",
-     "basis": "ads:1635294828221300,868471322926362,2599335657237365,1112624054963332,1160151093359538,1474654654512585,1897587587888527,1373346128072270,29233370482938525",
+     "title": "Say one price per product, in every ad.",
+     "why": "One image prints \"78 Slots Left At ₹499\" over text selling ₹199, the count a ₹199 image showed five weeks earlier; a December scale video says ₹949, eight scale ads ₹999.",
+     "basis": "ads:2363923857729146,1474654654512585,4625697561053252,2941541369549817",
      "effort": "Low",
-     "first_test": "Swap the count for a real end date on the 3-ad Body Map Consultation image, and drop \"launch\" from ₹199.",
-     "script": 6
+     "first_test": "Correct or pull the ₹499 image; say one scale price in every scale ad and on the store page.",
+     "script": 5
     }
    ]
   },
-  "workhorse_read": "You lean on one format: customer stories carry 19 of your 58 ads across 10 ideas, and the nursing officer video alone 7; on images, a ₹199 Body Map Review carries 15 of your 28 across 9 ideas. Cult.fit spreads 60 ads over 13 ideas; its largest series, five films selling class variety, carries 19, and it re-sends three films by place, 11 ads in 7 places.",
-  "now_read": "35 of your 58 sampled ads started in the last 30 days: 16 videos, 11 of them person to camera, and 19 image ads; 29 of 58 started 16 to 31 October, 9 on 16 October, and 16 image ads followed in November. Cult.fit started 24 of its 60 in the same 30 days, 9 of them Fitstart sale cards; its starts come in five bursts from 8 September to 17 November, 23 videos behind 60 ads.",
+  "workhorse_read": "You spread 88 ads over 62 ideas, the three highest-scoring carrying 13 (15%), but lean on two sets: a ₹199 Body Map Review on 25 ads across 16 ideas, and customer stories on 19 across 10. Cult.fit spreads 60 ads over 13 ideas; its largest series, five films selling class variety, carries 19, and it re-sends three films by place, 11 ads in 7 places.",
+  "now_read": "46 of your 88 started in the 30 days to 3 December: 30 on 1 to 3 December (20 videos, 10 images: 10 Body Map Review, 8 at ₹60 a day or ₹1800 a month, 7 with no offer, 3 with 100% money back, 2 scale) and 16 in November, 15 of them image ads. Cult.fit's 60 were last pulled on 20 November; 22 started in the same window, 9 of them Fitstart sale cards.",
   "india_read": [
-   "Language: your videos speak Hinglish in 21 of 30 and English in 9, and all 28 of your image ads are in English; Cult.fit's videos speak Hinglish in 24 of 60 and English in 35 (9 of those are silent sale cards), and its sample holds no image ads.",
-   "Timing: you launched 33 of 58 in October, 9 on 16 October, about three weeks before Diwali (8 November), and 17 in November, 16 of them image ads, among them a bride card dated 15 to 21 November; Cult.fit launched 28 in September, 12 on 4 November and its Fitstart sale on 16 and 17 November.",
-   "Destination: 55 of your 58 ads go to your own web pages, for coaching or the scale store, and 3 Body Map images open a WhatsApp chat; 30 of Cult.fit's 60 open a lead form on Facebook (\"we'll call you\") and 30 go to its app or app store page."
+   "Language: your videos are Hinglish in 36 of 50 and English or silent in 14, and all 38 of your image ads are in English; Cult.fit's videos speak Hinglish in 24 of 60 and English in 35 (9 of those are silent sale cards), and its sample holds no image ads.",
+   "Timing: you launched 33 of 88 in October (9 on 16 October), 17 in November, among them a bride card dated 15 to 21 November, and 30 on 1 to 3 December, about three weeks after Diwali (8 November), two of them about New Year resolutions; Cult.fit launched 28 in September, 12 on 4 November and its Fitstart sale on 16 and 17 November.",
+   "Destination: 81 of your 88 ads go to your own web pages, for coaching, the review or the scale store, and 7, all selling the Body Map Review, open a WhatsApp chat; 30 of Cult.fit's 60 open a lead form on Facebook (\"we'll call you\") and 30 go to its app or app store page."
   ],
   "scripts": [
    {
-    "title": "Persona-led member stories with one kilo figure, its timeframe and the typical line to the end",
+    "title": "Dietitian-led Body Map Review explainers: what the review looks at, and what happens on the call",
+    "persona": "Has tried two or three diets, lost and regained, and does not know why the weight stopped moving.",
+    "why": "The ₹199 Body Map Review is your largest series: 25 of your 88 ads, 16 ideas, live up to 57 days. Its three videos are photo montages or a paper-craft story; your three dietitian videos sell ₹60 a day instead. Your site says your dietitian goes through BodyMap with you on the first call.",
+    "evidence_ads": [
+     "1635294828221300",
+     "1823901278917711",
+     "1711257340655176",
+     "1174228541777322",
+     "2363923857729146"
+    ],
+    "format": "Dietitian to camera, phone, vertical, with the review's own screens",
+    "length": "40 seconds",
+    "language": "Hinglish voice, English captions as on the Body Map images",
+    "openings": [
+     "Teen diet try kiye, weight wahi ka wahi? Pehle blocker dhoondo.",
+     "Agli diet se pehle, apni body samjho.",
+     "Main [dietitian name], Fitelo dietitian. Yeh hai Body Map Review."
+    ],
+    "beats": [
+     {
+      "t": "0-3 s",
+      "beat": "Hook",
+      "note": "The images' own question, said aloud: what is blocking your weight loss?"
+     },
+     {
+      "t": "3-12 s",
+      "beat": "Problem",
+      "note": "Diet after diet, and nobody asked why the weight stopped."
+     },
+     {
+      "t": "12-24 s",
+      "beat": "Mechanism",
+      "note": "What the review asks and reads, as the landing page lists it; no figure the page does not give."
+     },
+     {
+      "t": "24-32 s",
+      "beat": "Proof",
+      "note": "The dietitian call that follows: what to change first, what to leave alone."
+     },
+     {
+      "t": "32-37 s",
+      "beat": "Offer",
+      "note": "One price, the same as image, ad text and landing page, with a real end date."
+     },
+     {
+      "t": "37-40 s",
+      "beat": "Call to action",
+      "note": "Book now; no kilos promised in this direction."
+     }
+    ],
+    "script": [
+     {
+      "t": "0-3 s",
+      "voice": "Teen diet try kiye, weight wahi ka wahi? Pehle blocker dhoondo.",
+      "screen": "Caption: \"What's your weight-loss blocker?\""
+     },
+     {
+      "t": "3-12 s",
+      "voice": "Main [dietitian name], Fitelo mein dietitian. Har nayi diet ke saath koi yeh nahi poochta ki weight ruka kyun.",
+      "screen": "Lower-third: [dietitian name], dietitian, Fitelo."
+     },
+     {
+      "t": "12-24 s",
+      "voice": "Body Map Review mein aap apni neend, khana, routine aur health ke sawaalon ke jawab dete ho. Hum [parameter count] cheezein dekhte hain.",
+      "screen": "The review's own screens; caption \"[parameter count, as the landing page states it]\"."
+     },
+     {
+      "t": "24-32 s",
+      "voice": "Phir call pe main batati hoon ki aapke case mein pehle kya badalna hai, aur kya waisa hi rehne dena hai.",
+      "screen": "Video call, names blurred; caption \"What to change first\"."
+     },
+     {
+      "t": "32-37 s",
+      "voice": "Body Map Review [review price] mein, [end date] tak.",
+      "screen": "Text: \"Body Map Review [review price]\" / \"till [end date]\"."
+     },
+     {
+      "t": "37-40 s",
+      "voice": "Book now dabao, apna slot chuno.",
+      "screen": "End card: Book now."
+     }
+    ],
+    "on_screen": "One name for the product (Body Map Review or Consultation, as the landing page uses it), one parameter count (the images say 50+, the site 100+) and one price; no kilos or days in this direction.",
+    "end_card": "\"Find your weight-loss blocker\", Body Map Review [review price] till [end date], Book now. A slot count only if it is true that day.",
+    "compliance": [
+     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, as all 19 December videos already do, and add it to every image that names kilos (none of the 38 image ads carries it).",
+     "Every kilo figure is the member's own, with its start weight and timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
+     "No \"guaranteed weight loss\" or \"100% money back\" unless the ad states the condition, period and refund route, and they match the terms (which today say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price).",
+     "One price per product in voice, image, ad text and landing page (₹199 or ₹499 for the Body Map Review; ₹949 or ₹999 for the scale); one offer per ad, and ad text that names the offer the video names.",
+     "No slot, stock or date line (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\", \"this week\", \"31st October\") that is not true on the day the ad runs; \"launch price\" only in the launch weeks.",
+     "One satisfaction or results figure with its source and definition (captions say 99.3% of customers see visible results, three images 99.8% satisfaction, the site 99.3% satisfaction); leave out health outcomes beyond weight (pregnancy, PCOS, pre-diabetes) unless a doctor's line and the member's consent support them."
+    ],
+    "measure": [
+     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control) or the matching December video",
+     "Bookings on the landing page or WhatsApp (81 of 88 sampled ads go to your web pages, 7 open a WhatsApp chat) and cost per booking",
+     "Booked review or consultation to paid plan, within 14 days",
+     "Comments asking \"kitne din mein\", about refunds or about the price, a sign of which claim the viewer doubts"
+    ]
+   },
+   {
+    "title": "Scene scripts: a family dinner where the plan changes the timing, not the food",
+    "persona": "The person who cooks for a family and will not cook a separate diet meal.",
+    "why": "Cult.fit runs scene or story in 33 of its 60 videos across 6 ideas, among them a mother trying her first group class. Your 5 of 50 all started 2 or 3 December: a guarantee skit, a gym question and answer, two women talking about hair fall.",
+    "evidence_ads": [
+     "1428286499400835",
+     "1529622859191185",
+     "2354967378622548",
+     "1713856883423551"
+    ],
+    "format": "Scene, phone, vertical, a kitchen and dining table, no talking to camera",
+    "length": "40 seconds",
+    "language": "Hinglish",
+    "openings": [
+     "Mummy, aapki diet ke liye alag sabzi banegi kya?",
+     "Diet pe ho? Toh roti kyun kha rahi ho?",
+     "Ek hi khana, poore ghar ke liye."
+    ],
+    "beats": [
+     {
+      "t": "0-3 s",
+      "beat": "Hook",
+      "note": "A family member's question at the stove."
+     },
+     {
+      "t": "3-12 s",
+      "beat": "Problem",
+      "note": "Past diets meant separate food; it never lasted."
+     },
+     {
+      "t": "12-24 s",
+      "beat": "Mechanism",
+      "note": "Dietitian call on speaker: same food, timing and portions change, as the site says."
+     },
+     {
+      "t": "24-32 s",
+      "beat": "Proof",
+      "note": "The app's weekly plan on the phone; the smart scale reading next morning."
+     },
+     {
+      "t": "32-37 s",
+      "beat": "Offer",
+      "note": "The live offer, one figure."
+     },
+     {
+      "t": "37-40 s",
+      "beat": "Call to action",
+      "note": "Book your consultation; typical line."
+     }
+    ],
+    "script": [
+     {
+      "t": "0-3 s",
+      "voice": "Beti: Mummy, aapki diet ke liye alag sabzi banegi kya?",
+      "screen": "Kitchen, two pans on the stove."
+     },
+     {
+      "t": "3-12 s",
+      "voice": "Mummy: Pehle har diet mein alag khana banta tha. Do hafte chala, phir band.",
+      "screen": "Caption: \"Har baar alag khana. Har baar band.\""
+     },
+     {
+      "t": "12-24 s",
+      "voice": "Dietitian (on speaker): Roti aur chawal rehne dijiye. Bas dinner thoda jaldi, aur portion yeh rakhiye.",
+      "screen": "Phone on speaker; caption \"Roti and rice stay. Timing and portions change.\""
+     },
+     {
+      "t": "24-32 s",
+      "voice": "Mummy: Plan har hafte app pe update hota hai.",
+      "screen": "App weekly plan; next morning a scale reading on the phone, no figure invented: [her own reading]."
+     },
+     {
+      "t": "32-37 s",
+      "voice": "VO: Fitelo, [live offer, one figure], [condition].",
+      "screen": "Text: \"[live offer]\"."
+     },
+     {
+      "t": "37-40 s",
+      "voice": "VO: Consultation book karo.",
+      "screen": "End card, Book now, typical-result line at the foot."
+     }
+    ],
+    "on_screen": "No before and after figure in this direction; it sells the method. If a reading is shown it is the actor's real one or left out.",
+    "end_card": "\"Ghar ka khana, aapka plan\", [live offer] with its condition, Book now, typical-result line.",
+    "compliance": [
+     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, as all 19 December videos already do, and add it to every image that names kilos (none of the 38 image ads carries it).",
+     "Every kilo figure is the member's own, with its start weight and timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
+     "No \"guaranteed weight loss\" or \"100% money back\" unless the ad states the condition, period and refund route, and they match the terms (which today say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price).",
+     "One price per product in voice, image, ad text and landing page (₹199 or ₹499 for the Body Map Review; ₹949 or ₹999 for the scale); one offer per ad, and ad text that names the offer the video names.",
+     "No slot, stock or date line (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\", \"this week\", \"31st October\") that is not true on the day the ad runs; \"launch price\" only in the launch weeks.",
+     "One satisfaction or results figure with its source and definition (captions say 99.3% of customers see visible results, three images 99.8% satisfaction, the site 99.3% satisfaction); leave out health outcomes beyond weight (pregnancy, PCOS, pre-diabetes) unless a doctor's line and the member's consent support them."
+    ],
+    "measure": [
+     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control) or the matching December video",
+     "Bookings on the landing page or WhatsApp (81 of 88 sampled ads go to your web pages, 7 open a WhatsApp chat) and cost per booking",
+     "Booked review or consultation to paid plan, within 14 days",
+     "Comments asking \"kitne din mein\", about refunds or about the price, a sign of which claim the viewer doubts"
+    ]
+   },
+   {
+    "title": "Member stories: one kilo figure, its timeframe and the typical line to the end",
     "persona": "Woman, 28 to 45, a homemaker or salaried, has tried diets and the gym and stopped; eats at home.",
-    "why": "Customer stories are your workhorse: 19 of your 58 ads, 10 ideas, 36 versions, and the nursing officer video alone runs as 7 ads with 13 versions. Seven of the ten give no timeframe.",
+    "why": "Customer stories carry 19 of your 88 ads, 10 ideas, 36 versions, and the nursing officer video alone 7 ads. Seven of the ten give no timeframe and four drop the typical line before the offer; your December videos keep it on screen throughout.",
     "evidence_ads": [
      "4723519161196734",
      "1449280067157528",
-     "1146824311226546"
+     "1146824311226546",
+     "1823901278917711"
     ],
     "format": "Member to camera at home, phone, vertical, captions on, presenter only for the last 5 seconds",
     "length": "40 seconds",
@@ -809,130 +1009,33 @@
       "screen": "End card: Book now. Typical line still at the foot."
      }
     ],
-    "on_screen": "One kilo figure, said once, identical in caption and ad text. The typical-result line never leaves the screen.",
+    "on_screen": "One kilo figure with its start weight and timeframe, said once, identical in caption and ad text. The typical-result line never leaves the screen.",
     "end_card": "\"[live offer]\" with its condition, Book now, and \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\"",
     "compliance": [
-     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, and on every image that names kilos; today it drops off before the offer in seven video ideas and is on none of the 28 image ads.",
-     "Every kilo figure is the member's own, with its timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
-     "One cashback figure per ad (10X, 100% or up to ₹5 lakh, not all three), with its condition (first 100, date) on screen and matching the landing page.",
-     "No dated card after its date, no \"this week\" or \"3 days\" on an ad that runs longer, no slot or stock count (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\") that is not true that day, and \"launch price\" only in the launch weeks.",
-     "No \"guarantee\" or \"warranty\" of results: Fitelo's own terms say it claims no guarantee of results. If the five-year guarantee is shown, say what it covers (weigh-ins watched after the goal).",
-     "Leave out health outcomes beyond weight (pregnancy, thyroid, PCOS) unless a doctor's line and the member's consent support them."
+     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, as all 19 December videos already do, and add it to every image that names kilos (none of the 38 image ads carries it).",
+     "Every kilo figure is the member's own, with its start weight and timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
+     "No \"guaranteed weight loss\" or \"100% money back\" unless the ad states the condition, period and refund route, and they match the terms (which today say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price).",
+     "One price per product in voice, image, ad text and landing page (₹199 or ₹499 for the Body Map Review; ₹949 or ₹999 for the scale); one offer per ad, and ad text that names the offer the video names.",
+     "No slot, stock or date line (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\", \"this week\", \"31st October\") that is not true on the day the ad runs; \"launch price\" only in the launch weeks.",
+     "One satisfaction or results figure with its source and definition (captions say 99.3% of customers see visible results, three images 99.8% satisfaction, the site 99.3% satisfaction); leave out health outcomes beyond weight (pregnancy, PCOS, pre-diabetes) unless a doctor's line and the member's consent support them."
     ],
     "measure": [
-     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control)",
-     "Consultation bookings on the landing page (55 of 58 sampled ads go to a web page, 3 to a WhatsApp chat) and cost per booking",
-     "Booked consultation to paid plan, within 14 days",
-     "Comments asking \"kitne din mein\" or about the cashback terms, a sign of which claim the viewer doubts"
-    ]
-   },
-   {
-    "title": "Scene scripts: a family dinner where the plan changes the timing, not the food",
-    "persona": "The person who cooks for a family and will not cook a separate diet meal.",
-    "why": "Cult.fit runs scene or story in 33 of its 60 videos across 6 ideas, among them a mother trying her first group class; you run none of your 30. Your site's line \"Roti and rice stay. Timing and portions change\" is in no ad.",
-    "evidence_ads": [
-     "1428286499400835",
-     "1529622859191185",
-     "1153711787290276"
-    ],
-    "format": "Scene, phone, vertical, a kitchen and dining table, no talking to camera",
-    "length": "40 seconds",
-    "language": "Hinglish",
-    "openings": [
-     "Mummy, aapki diet ke liye alag sabzi banegi kya?",
-     "Diet pe ho? Toh roti kyun kha rahi ho?",
-     "Ek hi khana, poore ghar ke liye."
-    ],
-    "beats": [
-     {
-      "t": "0-3 s",
-      "beat": "Hook",
-      "note": "A family member's question at the stove."
-     },
-     {
-      "t": "3-12 s",
-      "beat": "Problem",
-      "note": "Past diets meant separate food; it never lasted."
-     },
-     {
-      "t": "12-24 s",
-      "beat": "Mechanism",
-      "note": "Dietitian call on speaker: same food, timing and portions change."
-     },
-     {
-      "t": "24-32 s",
-      "beat": "Proof",
-      "note": "The app's weekly plan on the phone; the smart scale reading next morning."
-     },
-     {
-      "t": "32-37 s",
-      "beat": "Offer",
-      "note": "The live offer, one figure."
-     },
-     {
-      "t": "37-40 s",
-      "beat": "Call to action",
-      "note": "Book your consultation; typical line."
-     }
-    ],
-    "script": [
-     {
-      "t": "0-3 s",
-      "voice": "Beti: Mummy, aapki diet ke liye alag sabzi banegi kya?",
-      "screen": "Kitchen, two pans on the stove."
-     },
-     {
-      "t": "3-12 s",
-      "voice": "Mummy: Pehle har diet mein alag khana banta tha. Do hafte chala, phir band.",
-      "screen": "Caption: \"Har baar alag khana. Har baar band.\""
-     },
-     {
-      "t": "12-24 s",
-      "voice": "Dietitian (on speaker): Roti aur chawal rehne dijiye. Bas dinner thoda jaldi, aur portion yeh rakhiye.",
-      "screen": "Phone on speaker; caption \"Roti and rice stay. Timing and portions change.\""
-     },
-     {
-      "t": "24-32 s",
-      "voice": "Mummy: Plan har hafte app pe update hota hai.",
-      "screen": "App weekly plan; next morning a scale reading on the phone, no figure invented: [her own reading]."
-     },
-     {
-      "t": "32-37 s",
-      "voice": "VO: Fitelo, [live offer, one figure], [condition].",
-      "screen": "Text: \"[live offer]\"."
-     },
-     {
-      "t": "37-40 s",
-      "voice": "VO: Consultation book karo.",
-      "screen": "End card, Book now, typical-result line at the foot."
-     }
-    ],
-    "on_screen": "No before and after figure in this direction; it sells the method. If a reading is shown it is the actor's real one or left out.",
-    "end_card": "\"Ghar ka khana, aapka plan\", [live offer] with its condition, Book now, typical-result line.",
-    "compliance": [
-     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, and on every image that names kilos; today it drops off before the offer in seven video ideas and is on none of the 28 image ads.",
-     "Every kilo figure is the member's own, with its timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
-     "One cashback figure per ad (10X, 100% or up to ₹5 lakh, not all three), with its condition (first 100, date) on screen and matching the landing page.",
-     "No dated card after its date, no \"this week\" or \"3 days\" on an ad that runs longer, no slot or stock count (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\") that is not true that day, and \"launch price\" only in the launch weeks.",
-     "No \"guarantee\" or \"warranty\" of results: Fitelo's own terms say it claims no guarantee of results. If the five-year guarantee is shown, say what it covers (weigh-ins watched after the goal).",
-     "Leave out health outcomes beyond weight (pregnancy, thyroid, PCOS) unless a doctor's line and the member's consent support them."
-    ],
-    "measure": [
-     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control)",
-     "Consultation bookings on the landing page (55 of 58 sampled ads go to a web page, 3 to a WhatsApp chat) and cost per booking",
-     "Booked consultation to paid plan, within 14 days",
-     "Comments asking \"kitne din mein\" or about the cashback terms, a sign of which claim the viewer doubts"
+     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control) or the matching December video",
+     "Bookings on the landing page or WhatsApp (81 of 88 sampled ads go to your web pages, 7 open a WhatsApp chat) and cost per booking",
+     "Booked review or consultation to paid plan, within 14 days",
+     "Comments asking \"kitne din mein\", about refunds or about the price, a sign of which claim the viewer doubts"
     ]
    },
    {
     "title": "Town-led re-cuts: one member story per town, the town in the first frame",
     "persona": "A viewer in a smaller city who doubts a national app knows food like theirs.",
-    "why": "Cult.fit re-sends three films with the place in the text: 11 of its 60 ads across 7 places. Your stories already caption towns (Bareilly, Indore, Delhi, Jharkhand), but each runs under the same ad text.",
+    "why": "Cult.fit re-sends three films with the place in the text: 11 of its 60 ads across 7 places. Your stories already caption towns (Bareilly, Indore, Delhi, and in December Hyderabad, Mumbai, Haryana), but each story runs once, under shared ad text.",
     "evidence_ads": [
      "2404800830259411",
      "4606351752947622",
      "2190284715234477",
-     "1685798322850756"
+     "1669494814565492",
+     "1134654099604572"
     ],
     "format": "Member to camera with a town caption, three cuts of one shoot, vertical",
     "length": "35 seconds",
@@ -1009,31 +1112,31 @@
     "on_screen": "Send each cut only to the state of its town and put the town in the ad text as well; shoot the member's own kitchen.",
     "end_card": "\"[town] ki thali, aapka plan\", [live offer], Book now, typical-result line.",
     "compliance": [
-     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, and on every image that names kilos; today it drops off before the offer in seven video ideas and is on none of the 28 image ads.",
-     "Every kilo figure is the member's own, with its timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
-     "One cashback figure per ad (10X, 100% or up to ₹5 lakh, not all three), with its condition (first 100, date) on screen and matching the landing page.",
-     "No dated card after its date, no \"this week\" or \"3 days\" on an ad that runs longer, no slot or stock count (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\") that is not true that day, and \"launch price\" only in the launch weeks.",
-     "No \"guarantee\" or \"warranty\" of results: Fitelo's own terms say it claims no guarantee of results. If the five-year guarantee is shown, say what it covers (weigh-ins watched after the goal).",
-     "Leave out health outcomes beyond weight (pregnancy, thyroid, PCOS) unless a doctor's line and the member's consent support them."
+     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, as all 19 December videos already do, and add it to every image that names kilos (none of the 38 image ads carries it).",
+     "Every kilo figure is the member's own, with its start weight and timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
+     "No \"guaranteed weight loss\" or \"100% money back\" unless the ad states the condition, period and refund route, and they match the terms (which today say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price).",
+     "One price per product in voice, image, ad text and landing page (₹199 or ₹499 for the Body Map Review; ₹949 or ₹999 for the scale); one offer per ad, and ad text that names the offer the video names.",
+     "No slot, stock or date line (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\", \"this week\", \"31st October\") that is not true on the day the ad runs; \"launch price\" only in the launch weeks.",
+     "One satisfaction or results figure with its source and definition (captions say 99.3% of customers see visible results, three images 99.8% satisfaction, the site 99.3% satisfaction); leave out health outcomes beyond weight (pregnancy, PCOS, pre-diabetes) unless a doctor's line and the member's consent support them."
     ],
     "measure": [
-     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control)",
-     "Consultation bookings on the landing page (55 of 58 sampled ads go to a web page, 3 to a WhatsApp chat) and cost per booking",
-     "Booked consultation to paid plan, within 14 days",
-     "Comments asking \"kitne din mein\" or about the cashback terms, a sign of which claim the viewer doubts"
+     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control) or the matching December video",
+     "Bookings on the landing page or WhatsApp (81 of 88 sampled ads go to your web pages, 7 open a WhatsApp chat) and cost per booking",
+     "Booked review or consultation to paid plan, within 14 days",
+     "Comments asking \"kitne din mein\", about refunds or about the price, a sign of which claim the viewer doubts"
     ]
    },
    {
     "title": "Smart scale demo scripts: step on, read the app, one price and one end date",
     "persona": "Someone who already weighs themselves and wants more than one number, shopping for a scale.",
-    "why": "Seven scale ideas run as 8 ads: seven say ₹999 against ₹4,999 or ₹5,000, they count 18 or 25 metrics, stock is \"Only 50 Scales Left\" in one and \"Only 200 scales left\" in two, and two have run 129 days. Product demo is 2 of your 30 videos and 0 of Cult.fit's 60.",
+    "why": "Eight scale ideas run as 10 ads: eight say ₹999 and a December video ₹949, against an old price of ₹4,999 or ₹5,000; they count 18 or 25 metrics, and stock is 50 scales in one, 200 in two. Product demo is 2 of your 50 videos and 0 of Cult.fit's 60.",
     "evidence_ads": [
+     "4625697561053252",
      "2941541369549817",
      "925451983928233",
      "926250147231507",
      "2008324226545509",
-     "1159228533346956",
-     "1704313397820214"
+     "1159228533346956"
     ],
     "format": "Product demo, phone, vertical, bathroom floor and phone screen",
     "length": "30 seconds",
@@ -1062,7 +1165,7 @@
      {
       "t": "18-24 s",
       "beat": "Offer",
-      "note": "₹999 and the old price once; the free dietitian consultation."
+      "note": "One price and the old price once, the same as the store page; the free dietitian consultation."
      },
      {
       "t": "24-30 s",
@@ -1088,8 +1191,8 @@
      },
      {
       "t": "18-24 s",
-      "voice": "Price ₹999, pehle [old price]. Saath mein ek free dietitian consultation.",
-      "screen": "Text: \"₹999 (was [old price])\" / \"Free 1:1 dietitian consultation worth ₹500\"."
+      "voice": "Price [scale price], pehle [old price]. Saath mein ek free dietitian consultation.",
+      "screen": "Text: \"[scale price] (was [old price])\" / \"Free dietitian consultation\"."
      },
      {
       "t": "24-30 s",
@@ -1097,48 +1200,46 @@
       "screen": "End card: Shop now, \"till [end date]\"."
      }
     ],
-    "on_screen": "One metric count and one old price in voice, card and store page; the store's own page today must say the same.",
-    "end_card": "Smart scale, ₹999 (was [old price]), \"till [end date]\", free dietitian consultation, Shop now.",
+    "on_screen": "One price, one old price and one metric count in voice, card, ad text and store page; the ads today say ₹999 or ₹949.",
+    "end_card": "Smart scale, [scale price] (was [old price]), \"till [end date]\", free dietitian consultation, Shop now.",
     "compliance": [
-     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, and on every image that names kilos; today it drops off before the offer in seven video ideas and is on none of the 28 image ads.",
-     "Every kilo figure is the member's own, with its timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
-     "One cashback figure per ad (10X, 100% or up to ₹5 lakh, not all three), with its condition (first 100, date) on screen and matching the landing page.",
-     "No dated card after its date, no \"this week\" or \"3 days\" on an ad that runs longer, no slot or stock count (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\") that is not true that day, and \"launch price\" only in the launch weeks.",
-     "No \"guarantee\" or \"warranty\" of results: Fitelo's own terms say it claims no guarantee of results. If the five-year guarantee is shown, say what it covers (weigh-ins watched after the goal).",
-     "Leave out health outcomes beyond weight (pregnancy, thyroid, PCOS) unless a doctor's line and the member's consent support them."
+     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, as all 19 December videos already do, and add it to every image that names kilos (none of the 38 image ads carries it).",
+     "Every kilo figure is the member's own, with its start weight and timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
+     "No \"guaranteed weight loss\" or \"100% money back\" unless the ad states the condition, period and refund route, and they match the terms (which today say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price).",
+     "One price per product in voice, image, ad text and landing page (₹199 or ₹499 for the Body Map Review; ₹949 or ₹999 for the scale); one offer per ad, and ad text that names the offer the video names.",
+     "No slot, stock or date line (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\", \"this week\", \"31st October\") that is not true on the day the ad runs; \"launch price\" only in the launch weeks.",
+     "One satisfaction or results figure with its source and definition (captions say 99.3% of customers see visible results, three images 99.8% satisfaction, the site 99.3% satisfaction); leave out health outcomes beyond weight (pregnancy, PCOS, pre-diabetes) unless a doctor's line and the member's consent support them."
     ],
     "measure": [
-     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control)",
-     "Consultation bookings on the landing page (55 of 58 sampled ads go to a web page, 3 to a WhatsApp chat) and cost per booking",
-     "Booked consultation to paid plan, within 14 days",
-     "Comments asking \"kitne din mein\" or about the cashback terms, a sign of which claim the viewer doubts"
+     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control) or the matching December video",
+     "Bookings on the landing page or WhatsApp (81 of 88 sampled ads go to your web pages, 7 open a WhatsApp chat) and cost per booking",
+     "Booked review or consultation to paid plan, within 14 days",
+     "Comments asking \"kitne din mein\", about refunds or about the price, a sign of which claim the viewer doubts"
     ]
    },
    {
-    "title": "Founder-to-camera scripts: why we tell you 2 to 3 kg in 4 weeks",
-    "label": "Recommendation: no sampled ad of either brand puts a declared founder on screen (one cheque prop prints \"CEO, FITELO\" under a signature, with no one shown), so this is untested in this sample.",
-    "persona": "A sceptic who has seen \"25 kg in 90 days\" ads and does not believe any of them.",
-    "why": "Your headline kilos run to 35 in the customer-story series and 25 kg in 90 days on a 7-ad video, and five image ads promise 10 kg in 90 days with no small print, while your videos' small print says a typical user loses 2-3 kg in 4 weeks; your site says about half a kilo a week.",
+    "title": "Founder-to-camera scripts: what our guarantee covers, and what a typical member loses",
+    "label": "Recommendation: no sampled ad of either brand puts a declared founder on screen (three December videos label a dietitian \"Founding member\", which is not a founder), so this is untested in this sample.",
+    "persona": "A sceptic who has seen \"guaranteed weight loss or 100% money back\" and wants to know the catch.",
+    "why": "Three December ads say \"Get 100% of Your Money Back!\" with no condition, while each frame says individual results may vary; your terms say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price.",
     "evidence_ads": [
-     "4723519161196734",
-     "4832221937013486",
-     "1912200749756133",
-     "2605110029938293",
-     "1897587587888527"
+     "2354967378622548",
+     "974833855460047",
+     "2027444694598004"
     ],
     "format": "Founder to camera, one take, lower-third with name and role",
     "length": "40 seconds",
     "language": "Hinglish",
     "openings": [
-     "Main [founder name], Fitelo. Aapne 25 kilo wale ads dekhe honge. Sach batata hoon.",
+     "Main [founder name], Fitelo. Guarantee ka matlab kya hai, seedha batata hoon.",
      "Ek typical member 4 hafte mein 2 se 3 kilo kam karta hai. Yahi sach hai.",
-     "Fast weight loss ka promise? Hum nahi karte."
+     "Paise wapas kab milte hain? 40 second."
     ],
     "beats": [
      {
       "t": "0-3 s",
       "beat": "Hook",
-      "note": "Name, role, the honest number."
+      "note": "Name, role, the guarantee question."
      },
      {
       "t": "3-12 s",
@@ -1146,19 +1247,19 @@
       "note": "Big numbers are individual stories, not what to expect."
      },
      {
-      "t": "12-24 s",
+      "t": "12-22 s",
       "beat": "Mechanism",
-      "note": "Why steady loss holds: BodyMap, the dietitian, weekly changes."
+      "note": "BodyMap, the dietitian, weekly changes; the site's pace line."
      },
      {
-      "t": "24-32 s",
+      "t": "22-32 s",
       "beat": "Proof",
-      "note": "The site's line: a quicker first fortnight, then about half a kilo a week."
+      "note": "The refund condition, period and route, read from the terms on screen."
      },
      {
       "t": "32-37 s",
       "beat": "Offer",
-      "note": "Free first consultation; pay only for a plan, as the site says."
+      "note": "First consultation, as the site words it."
      },
      {
       "t": "37-40 s",
@@ -1169,28 +1270,28 @@
     "script": [
      {
       "t": "0-3 s",
-      "voice": "Main [founder name], Fitelo. Aapne 25 kilo wale ads dekhe honge. Sach batata hoon.",
+      "voice": "Main [founder name], Fitelo. Guarantee ka matlab kya hai, seedha batata hoon.",
       "screen": "Lower-third: [founder name], [role], Fitelo."
      },
      {
       "t": "3-12 s",
-      "voice": "Woh kuch members ki apni kahaniyan hain. Ek typical member 4 hafte mein 2 se 3 kilo kam karta hai.",
-      "screen": "Caption: \"Typical: 2-3 kg in 4 weeks. Individual results may vary.\""
+      "voice": "Ads mein aapne bade numbers dekhe honge. Woh kuch members ki apni kahaniyan hain. Ek typical member 4 hafte mein 2 se 3 kilo kam karta hai.",
+      "screen": "Caption: \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\""
      },
      {
-      "t": "12-24 s",
-      "voice": "Pehle BodyMap test, phir dietitian aapke ghar ke khane pe plan banata hai, aur har hafte badalta hai.",
-      "screen": "Captions: BodyMap / Dietitian / Weekly changes."
+      "t": "12-22 s",
+      "voice": "Pehle BodyMap test, phir dietitian aapke khane pe plan banata hai, aur har hafte badalta hai. Pehle do hafte thoda tez, phir lagbhag aadha kilo har hafte.",
+      "screen": "Captions: BodyMap / Dietitian / Weekly changes; \"estimate for a typical member\"."
      },
      {
-      "t": "24-32 s",
-      "voice": "Pehle do hafte thoda tez, phir lagbhag aadha kilo har hafte. Yahi tikta hai.",
-      "screen": "Simple line chart, labelled \"estimate for a typical member\"."
+      "t": "22-32 s",
+      "voice": "Paise wapas tab milte hain jab [refund condition], [refund period] ke andar, [how to claim]. Poori shartein screen pe hain.",
+      "screen": "The terms on screen: \"[refund condition] / [refund period] / [how to claim]\"."
      },
      {
       "t": "32-37 s",
-      "voice": "Pehli consultation pe plan samjho. Paise tabhi, jab plan lo.",
-      "screen": "Text: \"First consultation: pay only if you choose a plan\"."
+      "voice": "Pehli consultation pe plan samjho, phir decide karo.",
+      "screen": "Text: \"First consultation: [as the site words it]\"."
      },
      {
       "t": "37-40 s",
@@ -1198,128 +1299,29 @@
       "screen": "End card, Book now, typical-result line."
      }
     ],
-    "on_screen": "The founder must be named in the ad itself; the page counts a founder only where the ad says so. Quote the site's pace line as the site words it.",
-    "end_card": "Name and role, logo, \"Typical: 2-3 kg in 4 weeks\", Book now, \"Individual results may vary\".",
+    "on_screen": "The founder must be named in the ad itself; the page counts a founder only where the ad says so. Every refund term read out must be the one in the terms on the day of the edit.",
+    "end_card": "Name and role, logo, \"Typical: 2-3 kg in 4 weeks. Individual results may vary.\", [refund condition] in full, Book now.",
     "compliance": [
-     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, and on every image that names kilos; today it drops off before the offer in seven video ideas and is on none of the 28 image ads.",
-     "Every kilo figure is the member's own, with its timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
-     "One cashback figure per ad (10X, 100% or up to ₹5 lakh, not all three), with its condition (first 100, date) on screen and matching the landing page.",
-     "No dated card after its date, no \"this week\" or \"3 days\" on an ad that runs longer, no slot or stock count (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\") that is not true that day, and \"launch price\" only in the launch weeks.",
-     "No \"guarantee\" or \"warranty\" of results: Fitelo's own terms say it claims no guarantee of results. If the five-year guarantee is shown, say what it covers (weigh-ins watched after the goal).",
-     "Leave out health outcomes beyond weight (pregnancy, thyroid, PCOS) unless a doctor's line and the member's consent support them."
+     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, as all 19 December videos already do, and add it to every image that names kilos (none of the 38 image ads carries it).",
+     "Every kilo figure is the member's own, with its start weight and timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
+     "No \"guaranteed weight loss\" or \"100% money back\" unless the ad states the condition, period and refund route, and they match the terms (which today say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price).",
+     "One price per product in voice, image, ad text and landing page (₹199 or ₹499 for the Body Map Review; ₹949 or ₹999 for the scale); one offer per ad, and ad text that names the offer the video names.",
+     "No slot, stock or date line (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\", \"this week\", \"31st October\") that is not true on the day the ad runs; \"launch price\" only in the launch weeks.",
+     "One satisfaction or results figure with its source and definition (captions say 99.3% of customers see visible results, three images 99.8% satisfaction, the site 99.3% satisfaction); leave out health outcomes beyond weight (pregnancy, PCOS, pre-diabetes) unless a doctor's line and the member's consent support them."
     ],
     "measure": [
-     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control)",
-     "Consultation bookings on the landing page (55 of 58 sampled ads go to a web page, 3 to a WhatsApp chat) and cost per booking",
-     "Booked consultation to paid plan, within 14 days",
-     "Comments asking \"kitne din mein\" or about the cashback terms, a sign of which claim the viewer doubts"
-    ]
-   },
-   {
-    "title": "Expert-led Body Map Review explainers: a dietitian shows what the ₹199 review looks at",
-    "persona": "Has tried two or three diets, lost and regained, and does not know why the weight stopped moving.",
-    "why": "The ₹199 Body Map Review carries 15 of your 28 image ads across 9 ideas, asking \"What's Your Weight-loss Blocker?\", yet no video of yours sells it; ten images show the same unnamed man pointing, five no person. Your site says your dietitian goes through BodyMap with you on the first call.",
-    "evidence_ads": [
-     "1635294828221300",
-     "29233370482938525",
-     "1373346128072270",
-     "1498793748810608"
-    ],
-    "format": "Dietitian to camera, phone, vertical, with the review's own screens",
-    "length": "40 seconds",
-    "language": "Hinglish voice, English captions as on the Body Map images",
-    "openings": [
-     "Teen diet try kiye, weight wahi ka wahi? Pehle blocker dhoondo.",
-     "Agli diet se pehle, apni body samjho.",
-     "Main [dietitian name], Fitelo dietitian. Yeh hai Body Map Review."
-    ],
-    "beats": [
-     {
-      "t": "0-3 s",
-      "beat": "Hook",
-      "note": "The images' own question, said aloud: what is blocking your weight loss?"
-     },
-     {
-      "t": "3-12 s",
-      "beat": "Problem",
-      "note": "Diet after diet, and nobody asked why the weight stopped."
-     },
-     {
-      "t": "12-24 s",
-      "beat": "Mechanism",
-      "note": "What the review asks and reads, as the landing page lists it; no figure the page does not give."
-     },
-     {
-      "t": "24-32 s",
-      "beat": "Proof",
-      "note": "The dietitian call that follows: what to change first, what to leave alone, as the site says."
-     },
-     {
-      "t": "32-37 s",
-      "beat": "Offer",
-      "note": "₹199, with its real end date; the old price only if it was charged."
-     },
-     {
-      "t": "37-40 s",
-      "beat": "Call to action",
-      "note": "Book now; no kilos promised in this direction."
-     }
-    ],
-    "script": [
-     {
-      "t": "0-3 s",
-      "voice": "Teen diet try kiye, weight wahi ka wahi? Pehle blocker dhoondo.",
-      "screen": "Caption: \"What's your weight-loss blocker?\""
-     },
-     {
-      "t": "3-12 s",
-      "voice": "Main [dietitian name], Fitelo mein dietitian. Har nayi diet ke saath koi yeh nahi poochta ki weight ruka kyun.",
-      "screen": "Lower-third: [dietitian name], dietitian, Fitelo."
-     },
-     {
-      "t": "12-24 s",
-      "voice": "Body Map Review mein aap apni neend, khana, routine aur health ke sawaalon ke jawab dete ho. Hum [parameter count] cheezein dekhte hain.",
-      "screen": "The review's own screens; caption \"[parameter count, as the landing page states it]\"."
-     },
-     {
-      "t": "24-32 s",
-      "voice": "Phir call pe main batati hoon ki aapke case mein pehle kya badalna hai, aur kya waisa hi rehne dena hai.",
-      "screen": "Video call, names blurred; caption \"What to change first\"."
-     },
-     {
-      "t": "32-37 s",
-      "voice": "Body Map Review ₹199 mein, [end date] tak.",
-      "screen": "Text: \"Body Map Review ₹199\" / \"till [end date]\"."
-     },
-     {
-      "t": "37-40 s",
-      "voice": "Book now dabao, apna slot chuno.",
-      "screen": "End card: Book now."
-     }
-    ],
-    "on_screen": "One name for the product (Body Map Review or Consultation, as the landing page uses it) and one parameter count; the images say 50+, the site 100+. No kilos or days in this direction.",
-    "end_card": "\"Find your weight-loss blocker\", Body Map Review ₹199 till [end date], Book now. A slot count only if it is true that day.",
-    "compliance": [
-     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, and on every image that names kilos; today it drops off before the offer in seven video ideas and is on none of the 28 image ads.",
-     "Every kilo figure is the member's own, with its timeframe, said once and the same in voice, caption and ad text; keep the member's consent and records, since ASCI's code expects testimonials to be genuine and claims backed.",
-     "One cashback figure per ad (10X, 100% or up to ₹5 lakh, not all three), with its condition (first 100, date) on screen and matching the landing page.",
-     "No dated card after its date, no \"this week\" or \"3 days\" on an ad that runs longer, no slot or stock count (\"first 100\", \"78 Slots Left\", \"Only 200 scales left\") that is not true that day, and \"launch price\" only in the launch weeks.",
-     "No \"guarantee\" or \"warranty\" of results: Fitelo's own terms say it claims no guarantee of results. If the five-year guarantee is shown, say what it covers (weigh-ins watched after the goal).",
-     "Leave out health outcomes beyond weight (pregnancy, thyroid, PCOS) unless a doctor's line and the member's consent support them."
-    ],
-    "measure": [
-     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control)",
-     "Consultation bookings on the landing page (55 of 58 sampled ads go to a web page, 3 to a WhatsApp chat) and cost per booking",
-     "Booked consultation to paid plan, within 14 days",
-     "Comments asking \"kitne din mein\" or about the cashback terms, a sign of which claim the viewer doubts"
+     "Hold to 3 seconds and to 15 seconds against the nursing officer video (your 7-ad control) or the matching December video",
+     "Bookings on the landing page or WhatsApp (81 of 88 sampled ads go to your web pages, 7 open a WhatsApp chat) and cost per booking",
+     "Booked review or consultation to paid plan, within 14 days",
+     "Comments asking \"kitne din mein\", about refunds or about the price, a sign of which claim the viewer doubts"
     ]
    }
   ]
  },
  "extras": {
-  "source": "Read from each brand's ads by hand (research/<brand>/concepts.md: Cult.fit's 60 ads, Fitelo's 58) and from each brand's own website on 20 and 25 Nov 2026, Fitelo's home page again on 3 Dec 2026 (research/<brand>/site.md).",
+  "source": "Read from each brand's ads by hand (research/<brand>/concepts.md: Cult.fit's 60 ads, Fitelo's 88) and from each brand's own website on 20 and 25 Nov 2026, Fitelo's home page, plans and terms again on 3 and 8 Dec 2026 (research/<brand>/site.md). Most of Fitelo's December scripts are machine transcripts; figures are quoted only where they are also on screen or in the ad text, or are marked as what the transcript hears.",
   "products_note": "No shared product: gym and sports passes priced by city against remote weight-loss coaching, a ₹199 review and a scale.",
-  "map_note": "These two sell different things, a gym and sports pass against remote diet coaching and a device, so this map compares each whole sample, not one product. The like-for-like is the buyer's job, get fit or lose weight: see What is comparable below. Cult.fit's sample holds no image ads because its all-ads view came back empty, so the image rows describe Fitelo's 28 image ads alone, not a gap in Cult.fit's advertising. Fitelo's image ads were pulled on 23 Nov and their days live run to that date.",
+  "map_note": "These two sell different things, a gym and sports pass against remote diet coaching and a device, so this map compares each whole sample, not one product. The like-for-like is the buyer's job, get fit or lose weight: see What is comparable below. Cult.fit's sample holds no image ads because its all-ads view came back empty, so the image rows describe Fitelo's 38 image ads alone, not a gap in Cult.fit's advertising. Fitelo's newest 30 ads, all started 1 to 3 December, came from one relevance-ordered view, so its sample leans to its latest work. The first-30 line below uses Fitelo's 19 November view, in the default order.",
   "comparable": {
    "title": "What is comparable",
    "lede": "Different products, the same buyer. These are the parts of the two brands' ads that can be set side by side.",
@@ -1336,13 +1338,14 @@
       ]
      },
      "B": {
-      "text": "Cashback on 22 of 58 (10X, 100% or up to ₹5 lakh, for the first 100 customers), a ₹199 Body Map Review on 15 image ads, the scale at ₹999 on 7 of 8 scale ads, up to 30% off on 6 and plans at ₹1800 a month on 5 images.",
+      "text": "Cashback on 22 of 88 (10X, 100% or up to ₹5 lakh, for the first 100), a ₹199 Body Map Review on 25, plans from ₹60 a day or ₹1800 a month on 13, the scale at ₹999 or ₹949 on 9 of 10, up to 30% off on 6, \"100% money back\" on 3; 9 show no offer.",
       "ads": [
        "1912200749756133",
        "2605110029938293",
-       "2941541369549817",
+       "1174228541777322",
+       "4625697561053252",
        "1711017009950319",
-       "1957678058971268"
+       "2354967378622548"
       ]
      }
     },
@@ -1357,12 +1360,12 @@
       ]
      },
      "B": {
-      "text": "Customers: 23 of 30 videos put a customer on screen, most with a name, a town and kilos lost, and a cheque collage stamped \"100 % CASHBACK OFFER\" appears in 16. On images, 5 of 28 show a named customer or review; three ₹199 images print \"99.8% SATISFACTION RATE\", where the site says 99.3%.",
+      "text": "Customers: 31 of 50 videos put a customer on screen, many named with a town and kilos, and a cheque collage stamped \"100 % CASHBACK OFFER\" appears in 16; 7 of 38 image ads show a customer or a review card. A dietitian video captions \"99.3% customers\" with visible results; three images print \"99.8% SATISFACTION RATE\".",
       "ads": [
        "4723519161196734",
-       "2190284715234477",
        "1685798322850756",
        "1136777495913811",
+       "1174228541777322",
        "1635294828221300"
       ]
      }
@@ -1377,12 +1380,12 @@
       ]
      },
      "B": {
-      "text": "Videos: headline kilos of 18 to 38 against the small print \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs\"; 25 kg in 90 days is about 8 kg a month, and the line leaves before the offer in 7 ideas. Images: 10 kg in 90 days, 15 kg in 120 days and 7 kg in 25 days on 8 of 28, and the line on none.",
+      "text": "Videos: kilos from 15 to 65 beside the small print \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs\": 65 kilos with no start weight or timeframe, \"20 KG DOWN IN 2 MONTHS\", 25 kg in 90 days; since December the line stays on screen throughout. Images: 10 kg in 90 days, 15 kg in 120 days, 7 kg in 25 days, the line on none of 38.",
       "ads": [
+       "1669494814565492",
+       "1011828508669939",
        "4832221937013486",
-       "4723519161196734",
        "2605110029938293",
-       "1112941481357431",
        "1885107459323348"
       ]
      }
@@ -1397,10 +1400,11 @@
       ]
      },
      "B": {
-      "text": "39 ideas in 58 ads: the highest-scoring carries 7 (12%), the three highest 14 (24%); but one format, the customer story, carries 19, and one image offer, the ₹199 Body Map Review, 15.",
+      "text": "62 ideas in 88 ads: the highest-scoring carries 7 (8%), the three highest 13 (15%); but one offer, the ₹199 Body Map Review, carries 25 across 16 ideas, and one format, the customer story, 19.",
       "ads": [
-       "4723519161196734",
-       "915290991413947"
+       "995872249468747",
+       "1635294828221300",
+       "1912200749756133"
       ]
      }
     },
@@ -1415,18 +1419,19 @@
       ]
      },
      "B": {
-      "text": "55 of 58 to Fitelo's own web pages, coaching and the ₹199 review on wellness.fitelo.co and the scale on fitelostore.co, with \"Book now\" or \"Shop now\"; 3 Body Map images open a WhatsApp chat.",
+      "text": "81 of 88 to Fitelo's own web pages, coaching and the ₹199 review on wellness.fitelo.co and the scale on fitelostore.co, with \"Book now\", \"Shop now\" or \"See details\"; 7, all selling the Body Map Review, open a WhatsApp chat.",
       "ads": [
        "1912200749756133",
        "2941541369549817",
-       "1802973824311203"
+       "1802973824311203",
+       "1711257340655176"
       ]
      }
     },
     {
      "label": "Deadlines and age",
      "A": {
-      "text": "No dated deadline (\"Limited-time deal\" on 2 ads, an undated sale on 9). Ads started between 8 September and 17 November; seven started on 8 September and have run 73 days.",
+      "text": "No dated deadline (\"Limited-time deal\" on 2 ads, an undated sale on 9). Ads started between 8 September and 17 November; seven started on 8 September and had run 73 days on 20 November.",
       "ads": [
        "4606351752947622",
        "1088984333744777",
@@ -1434,11 +1439,13 @@
       ]
      },
      "B": {
-      "text": "\"31st October\" on 3 ads still live on 20 November; \"this week\" on scale ads live 35 days; \"FOR FIRST 100 CUSTOMERS\" on a ₹199 image live 57 days. Ads date from 14 July to 20 November; two scale ads have run 129 days.",
+      "text": "\"31st October\" on 3 ads still live on 20 November; \"this week\" on scale ads live 35 days and on a December copy; \"78 Slots Left\" on a ₹199 image from 28 October and a ₹499 image from 1 December. Ads date from 14 July to 3 December; two scale ads had run 129 days by 20 November.",
       "ads": [
        "2148142946075233",
        "2941541369549817",
-       "1635294828221300",
+       "2176968766517522",
+       "1474654654512585",
+       "2363923857729146",
        "925451983928233"
       ]
      }
@@ -1494,54 +1501,51 @@
    ],
    "B": [
     {
-     "text": "Kilos against the small print \"2-3 kg in 4 weeks\": one video says 25 kg in 90 days, the 7-ad video asks \"Want to lose 20kg?\" over 87 to 60 kg, and images promise 10 kg in 90 days or 15 kg in 120 days or show 7 kg in 25 days; none of the 28 images carries the line.",
+     "text": "Money back against the small print and the terms: three December ads say \"Get 100% of Your Money Back!\" in the ad text and \"Or 100% MoneyBack\" on the end card, with no condition, period or route, while every frame says \"Individual results may vary\"; the terms say Fitelo \"claims no Guarantee of results\".",
      "ads": [
-      "4832221937013486",
-      "4723519161196734",
-      "2605110029938293",
-      "1112941481357431",
-      "1885107459323348"
+      "2354967378622548",
+      "974833855460047",
+      "2027444694598004"
      ]
     },
     {
-     "text": "The voice says 10X cashback and up to 5 lakh rupees, the cheques say 100% for about ₹4,250 to ₹16,000, another end card only up to ₹5,00,000; the one cashback image ties the payout to losing weight, its ad text to starting. The site shows no cashback offer.",
+     "text": "Kilos against \"2-3 Kgs\" in 4 weeks on the same frames: 65 kilos with no start weight or timeframe, 46 kg in what the transcript hears as seven months, \"20 KG DOWN IN 2 MONTHS\"; images promise 10 kg in 90 days with no small print.",
      "ads": [
-      "1912200749756133",
-      "1685798322850756",
-      "4832221937013486",
-      "1410039731210209"
+      "1669494814565492",
+      "2027444694598004",
+      "1011828508669939",
+      "2605110029938293"
      ]
     },
     {
-     "text": "Scarcity and dates: \"Offer Valid Till 31st October only\" on three ads still live on 20 November; \"FOR FIRST 100 CUSTOMERS\" on ₹199 images for 57 days beside one saying \"78 Slots Left\"; a \"LAUNCH PRICE\" card live 57 days.",
+     "text": "Prices: one image prints \"78 Slots Left At ₹499\" while its ad text says ₹199 (was ₹499), the same count as a ₹199 image five weeks older; a December scale video says ₹949, eight scale ads ₹999, the old price ₹5,000 or ₹4,999.",
      "ads": [
-      "2148142946075233",
-      "29321645884190090",
-      "2166915778033433",
-      "1635294828221300",
+      "2363923857729146",
       "1474654654512585",
-      "1897587587888527"
+      "4625697561053252",
+      "2941541369549817",
+      "2008324226545509"
      ]
     },
     {
-     "text": "The scale: \"At its lowest price ever\" for the ₹999 a scale ad has shown since 14 July; \"Only 50 Scales Left\" in one ad, \"Only 200 scales left\" in two; 18 metrics in one ad, 25 in others; the old price ₹5,000 or ₹4,999.",
+     "text": "Ad text against video: four December videos that sell ₹60 a day and one at ₹1800 a month carry \"Get 10X CASHBACK\" ad text the videos never say; older cashback videos say 10X over cheques stamped \"100 % CASHBACK OFFER\".",
      "ads": [
-      "1159228533346956",
-      "2210709843657576",
-      "925451983928233",
-      "926250147231507",
-      "1033007776294158",
-      "2941541369549817"
+      "1270368415447987",
+      "1174228541777322",
+      "1657016806438803",
+      "1135138142616004",
+      "1134654099604572",
+      "1912200749756133"
      ]
     },
     {
-     "text": "Image against its own ad: five images show plans at a flat ₹1800 a month while the headline or ad text sells up to 30% off or 10X cashback; three add a \"5-Year Weight Loss Warranty\", where the site's terms say Fitelo claims no guarantee of results.",
+     "text": "Trust figures: the dietitian videos caption \"99.3% customers\" with visible results, three Body Map images print \"99.8% SATISFACTION RATE\", the site says 99.3% satisfaction; and \"FOR FIRST 100 CUSTOMERS\" ran 57 days on a ₹199 image.",
      "ads": [
-      "1957678058971268",
-      "2561524504335040",
-      "1136777495913811",
-      "1442141964187437",
-      "1688068659708606"
+      "1174228541777322",
+      "1657016806438803",
+      "1635294828221300",
+      "1112624054963332",
+      "1160151093359538"
      ]
     }
    ]
