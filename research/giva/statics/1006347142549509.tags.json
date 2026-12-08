@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Kuch Kuch hota hai...",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c72",
+    "product": "Silver and rose-gold jewellery, wedding film moment",
+    "one_line": "A couple's hands in a stone arcade under a Hindi film-title line and \"When your shine finds its match\"; no offer, button to Instagram.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook",
+      "language"
+    ],
+    "human_checked": false
+  }
+}

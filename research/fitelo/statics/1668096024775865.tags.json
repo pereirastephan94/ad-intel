@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "hook": "question",
+    "hook_text": "How much can you lose in 90 days?",
+    "offer": "discount",
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c43",
+    "product": "Body Map Review, 50+ factors, Rs 199",
+    "one_line": "A man in a pink polo beside \"How much can you lose in 90 days?\", a pill saying \"Dhruv lost 20 kgs in 90 Days\" and Rs 199 struck from Rs 499; nothing ties the man to the name.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

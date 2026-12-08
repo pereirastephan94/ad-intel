@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Own Our Franchise Today!",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c75",
+    "product": "GIVA franchise, 18% annual return",
+    "one_line": "A franchise card headed \"Own Our Franchise Today!\" with an ₹80L to ₹2Cr investment, an 18% annual return and 270+ stores.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

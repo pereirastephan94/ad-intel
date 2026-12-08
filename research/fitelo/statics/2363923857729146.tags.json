@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "hook": "offer",
+    "hook_text": "78 Slots Left At ₹499",
+    "offer": "price_from",
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c44",
+    "product": "Body Map Review, 50+ factors, image Rs 499, text Rs 199",
+    "one_line": "The c26 layout with \"78 Slots Left At ₹499\" in the headline while the ad text says Rs 199 (was Rs 499) for the first 100 customers; WhatsApp button.",
+    "offer_also": [
+      "discount"
+    ],
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

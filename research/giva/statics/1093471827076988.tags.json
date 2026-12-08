@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c70",
+    "product": "Solitaire stud earrings, flat 20% off code STEAL",
+    "one_line": "A bare solitaire stud packshot; the text offers FLAT 20% off orders of ₹1,999 and above with code STEAL in the Bling Out Season Sale.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ],
+    "ad_text_missing": false
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

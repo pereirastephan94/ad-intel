@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "hook": "question",
+    "hook_text": "WEIGHT LOSS Blockers in PCOS?",
+    "offer": "discount",
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c42",
+    "product": "Body Map Review, 50+ factors, Rs 199",
+    "one_line": "A glowing female wireframe under \"WEIGHT LOSS Blockers in PCOS?\", Rs 199 struck from Rs 499, Book now; the ad text never mentions PCOS.",
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "THE BRIDE'S GIRL GANG DESERVE TO SHINE TOO",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c74",
+    "product": "Bridesmaid gift jewellery",
+    "one_line": "A laughing bride in red with a friend, headed \"The bride's girl gang deserve to shine too\" and \"Gifts that beat the lifafa\"; no offer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

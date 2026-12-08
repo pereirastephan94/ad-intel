@@ -47,7 +47,7 @@ No offer or call to action in the video. The ad is a catalogue-style ad with two
 May help:
 - Distinctive grey, white and orange colour blocking is visible from 3 s.
 - Hand shots show the closures and pockets without a word.
-- Long-running: 124 days since 2026-08-06 for the oldest of its 2 ads.
+- Long-running: both ads have been live since 2026-08-06 (124 days).
 
 Weak:
 - No price, name, benefit or end card, so the viewer learns nothing the product page does not.

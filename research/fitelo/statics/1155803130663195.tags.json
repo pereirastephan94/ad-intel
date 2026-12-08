@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "customer",
+    "hook": "story_open",
+    "hook_text": "How samarth went from this to this",
+    "offer": "none",
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c40",
+    "product": "Weight-loss coaching, diet plan",
+    "one_line": "A before and after of a named man, 113 kg to 88 kg, \"25 KG LOST!\", with no timeframe, price or small print; the ad text lists coaches, recipes and cheat meals.",
+    "ad_text_missing": false,
+    "founder_evidence": "",
+    "deadline": false,
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}
