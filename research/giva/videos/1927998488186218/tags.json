@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Okay, I'm at this a few shots on the code [?], but there's one thing I'm definitely not missing this year and that's gifting.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "GV-c60",
+    "product": "925 silver gifting, bracelet for him, discount code",
+    "one_line": "A woman plays pickleball with her partner and gives him a silver chain bracelet as a thank-you for the coaching; a voiceover gives a code and a flat percentage off (unclear).",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "offer",
+      "angle",
+      "hook",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

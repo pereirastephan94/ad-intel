@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "My friend's wedding has a filmy theme night.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "GV-c56",
+    "product": "Wedding jewellery (earrings, rings, necklace)",
+    "one_line": "A woman gets ready for a friend's filmy-theme wedding in a mirror and sari with voiceover and captions about elevating an outfit and posing for photos; #AD, no offer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "angle",
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

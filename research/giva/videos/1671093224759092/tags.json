@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "POV: - WHO SAID HALDI CAN'T BE THE SHINIEST CELEBRATION?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "GV-c59",
+    "product": "Wedding jewellery, pure 925 silver claim",
+    "one_line": "A Haldi ceremony film with turmeric, laughter and jewellery close-ups under the caption \"Who said Haldi can't be the shiniest celebration?\"; no offer, button to Instagram.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

@@ -3,14 +3,26 @@
     "items": [
       [
         "Everyday 925 silver jewellery (mixed pieces)",
-        57
+        66
+      ],
+      [
+        "Price-drop bestsellers and the BOSS sale, silver up to 50% off",
+        13
       ],
       [
         "Black Friday sale, silver up to 30% off",
         8
       ],
       [
-        "Price-drop bestsellers, silver up to 50% off",
+        "Bling Out Season Sale, flat 20% (STEAL) or 15% (NEW15)",
+        4
+      ],
+      [
+        "GIVA franchise (store ownership, not jewellery)",
+        4
+      ],
+      [
+        "Thalassa summer collection",
         3
       ],
       [
@@ -22,15 +34,15 @@
         2
       ],
       [
-        "Thalassa summer collection",
+        "Boxed gift set, Buy 2 Get 15% off",
         1
       ],
       [
-        "Boxed gift set, Buy 2 Get 15% off",
+        "GIVA Wrapped title card (no product)",
         1
       ]
     ],
-    "note": "Fifty-seven of 74 ads sell the everyday silver range, eight carry the Black Friday sale, three the price-drop bestsellers, two GIVA Men, two Heer gold with lab-grown diamonds, one the Thalassa collection and one a boxed gift set; no ad states a price for a piece and all 74 ads are written up."
+    "note": "Sixty-six of 104 ads sell the everyday silver range, thirteen carry the up-to-50% price-drop and BOSS sale messages, eight the Black Friday sale, four the Bling Out Season Sale codes, four a franchise opportunity, three the Thalassa collection, two GIVA Men, two Heer gold with lab-grown diamonds, one a boxed gift set and one a year-in-review card; no ad states a price for a piece and all 104 ads are written up."
   },
   "series": [
     {
@@ -38,9 +50,9 @@
       "ads": [
         "1131794193178758",
         "1247021461306981",
-        "1044702731949010"
+        "1177318801472404"
       ],
-      "note": "Forty of 74 ads carry the code; 15 ad texts say first order or purchase, 12 say 999 or above and 10 say neither."
+      "note": "Forty-two of 104 ads carry the code (38 in the ad text, 4 on a video card); 14 ad texts say first order, first purchase or new customer, 13 say 999 or above and 11 say neither."
     },
     {
       "name": "Black Friday, up to 30% off from 25th November",
@@ -58,7 +70,7 @@
         "4478219495729119",
         "1645445383702495"
       ],
-      "note": "Seven ads built on lower prices through a code or an up to claim, with no price shown; started 2026-10-12 to 2026-11-23."
+      "note": "Seven ads built on lower prices through a code or an up to claim, with no price shown, started 2026-10-12 to 2026-11-23; the December BOSS sale cards repeat the device."
     },
     {
       "name": "One packshot, several ad texts",
@@ -110,7 +122,7 @@
         "39690423243905854",
         "1125336073326009"
       ],
-      "note": "Two first-person Wishlink ads and one that credits a handle in the ad text; no name is given on screen."
+      "note": "Two first-person Wishlink ads and one that credits a handle in the ad text, plus two December films (#AD or a spoken code) with no handle; no name is given on screen."
     },
     {
       "name": "Store-count end card",
@@ -119,7 +131,7 @@
         "1641202894463916",
         "2121373598516440"
       ],
-      "note": "Ten ads on nine films end on 3000+ Fresh Styles, a store count and Lifetime Plating; three say 350+ Stores and seven say 400 Stores."
+      "note": "Ten ads on nine films end on 3000+ Fresh Styles, a store count and Lifetime Plating (three say 350+ Stores, seven 400 Stores); five films from 2026-12-06 end on a returns-tile card with 400+Stores, and the franchise ads say 270+."
     },
     {
       "name": "Four-platform catalogue set",
@@ -137,17 +149,62 @@
         "1392592016276824",
         "1375837511426625"
       ],
-      "note": "Twenty-seven ads carry a product-name placeholder headline and five carry a placeholder as the whole ad text; all five were tagged from the creative alone."
+      "note": "Twenty-nine ads carry a product-name placeholder headline and five carry a placeholder as the whole ad text; all five were tagged from the creative alone."
+    },
+    {
+      "name": "GIVA BOSS (Bling Out Season) sale, December",
+      "ads": [
+        "1785816762978457",
+        "1097749866583674",
+        "2213905342844096"
+      ],
+      "note": "Fourteen ads on nine ideas started 2026-12-05 to 2026-12-07: ten up-to-50% cards in five tall and square pairs, and four ads with flat 20% (STEAL, above 1,999) or flat 15% (NEW15, above 999); no price is stated."
+    },
+    {
+      "name": "GIVA franchise ads",
+      "ads": [
+        "1141463245405595",
+        "1513672277336560",
+        "29940887492163851"
+      ],
+      "note": "Four lead-form ads started 2026-12-07 with an 80 lakh to 2 crore investment, an 18% annual return claim and 270+ stores; no jewellery is advertised."
+    },
+    {
+      "name": "Instagram-only wedding and wrap-up set",
+      "ads": [
+        "1146927924607637",
+        "1006347142549509",
+        "2105211943514700"
+      ],
+      "note": "Six Instagram-only ads started 2026-12-06 to 2026-12-08 with no offer; four send people to the GIVA Instagram profile."
+    },
+    {
+      "name": "Christmas gifting films",
+      "ads": [
+        "1527923665854475",
+        "29254750320850382",
+        "1177318801472404"
+      ],
+      "note": "Three December films; only the Secret Santa film gives a code in the ad text, and the pickleball film speaks a code the machine text does not resolve."
+    },
+    {
+      "name": "Thalassa and the Pantone aqua shade",
+      "ads": [
+        "1125336073326009",
+        "1141630508648449",
+        "1684410146371490"
+      ],
+      "note": "Three ads name the aqua shade; only the silent turquoise film shows it."
     }
   ],
   "contradictions": [
     {
-      "text": "The end cards say 350+ Stores in three films and 400 Stores in six, and ten catalogue ad texts say 400+ stores; a 350+ card started three days after a 400 card.",
+      "text": "The end cards say 350+ Stores in three films and 400 Stores in six, five newer films say 400+Stores, ten catalogue ad texts say 400+ stores, and the four franchise ads say 270+ stores in the same week.",
       "ads": [
         "3361006940750709",
         "1519936816608280",
-        "1641202894463916",
-        "2121373598516440"
+        "1141463245405595",
+        "1177318801472404"
       ]
     },
     {
@@ -159,7 +216,7 @@
       ]
     },
     {
-      "text": "NEW15 is a first-order code in 15 ad texts, needs 999 or more in 12, states no condition in 10, and shows only star T&C apply on two silent clips.",
+      "text": "NEW15 is a first-order code in 14 ad texts, needs 999 or more in 13, states no condition in 11, and shows only star T&C apply on two silent clips; one December film says first purchase aloud while its text gives no condition.",
       "ads": [
         "1655569609248443",
         "1401649552159470",
@@ -176,7 +233,7 @@
       ]
     },
     {
-      "text": "Silver is the headline claim over pieces that are gold-toned or rose-gold in seven ads.",
+      "text": "Silver is the headline claim over pieces that are gold-toned or rose-gold in twelve ads.",
       "ads": [
         "1796770731264473",
         "1140822805300303",
@@ -184,7 +241,12 @@
         "1655569609248443",
         "1392592016276824",
         "2511514862590783",
-        "1145626634506584"
+        "1145626634506584",
+        "1785816762978457",
+        "1861026401891907",
+        "1013686591258762",
+        "1146927924607637",
+        "1678983720332799"
       ]
     },
     {
@@ -201,6 +263,46 @@
       "ads": [
         "2313116952778069",
         "3084999575164828"
+      ]
+    },
+    {
+      "text": "The franchise ads claim an 18% annual return for a partner with no period, basis or source beside an 80 lakh to 2 crore investment.",
+      "ads": [
+        "1141463245405595",
+        "2223236565291178",
+        "1513672277336560",
+        "29940887492163851"
+      ]
+    },
+    {
+      "text": "One December sale runs flat 20% off above 1,999 (STEAL), flat 15% off above 999 (NEW15) and up to 50% off on another collection at once; the same bare studs image carries the 20% text and the 15% text.",
+      "ads": [
+        "1097749866583674",
+        "1093471827076988",
+        "2213905342844096",
+        "1785816762978457"
+      ]
+    },
+    {
+      "text": "Silver prices are said to be down or dropped in the BOSS cards while no card or text states a price before or after.",
+      "ads": [
+        "1785816762978457",
+        "1776152550828048",
+        "1013686591258762"
+      ]
+    },
+    {
+      "text": "Three films about women's styling, a Christmas set and an aqua shade land on the gifts-for-him collection.",
+      "ads": [
+        "1141630508648449",
+        "1527923665854475",
+        "1684410146371490"
+      ]
+    },
+    {
+      "text": "The pickleball film speaks a percentage off and a code once; the machine text resolves neither, the ad text has no code and the end card has no offer.",
+      "ads": [
+        "29254750320850382"
       ]
     }
   ]

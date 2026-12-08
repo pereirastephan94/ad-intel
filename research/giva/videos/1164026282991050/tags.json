@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "What's this?!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "GV-c58",
+    "product": "Christmas jewellery (earring, necklace, rings)",
+    "one_line": "A woman in red finds a light switch, a GIVA bag and a Christmas tree set, with close-ups of a bauble earring, necklace and rings; no offer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "face",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

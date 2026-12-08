@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Not to sound demanding but if you're gifting me something this Christmas, I'd really appreciate a little silver.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "GV-c62",
+    "product": "925 silver gifting for Christmas, NEW15 15% off",
+    "one_line": "A woman in red walks a restaurant and unwraps GIVA gifts while a voiceover asks for a little silver this Christmas and gives NEW15 for 15% off the first purchase.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook",
+      "row",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

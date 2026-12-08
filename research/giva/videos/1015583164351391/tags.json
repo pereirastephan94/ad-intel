@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "The experts pick the shade, GIVA helps me style it right",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "GV-c55",
+    "product": "925 silver jewellery, Pantone aqua shade styling",
+    "one_line": "A woman in a robe by a pool is styled with GIVA pieces under the caption \"The experts pick the shade, GIVA helps me style it right\"; no offer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook",
+      "angle",
+      "row"
+    ],
+    "human_checked": false
+  }
+}
