@@ -5,7 +5,7 @@
   "rules_version": "rows-v1",
   "sample_rule": "Meta ads in India, pulled from the Ad Library on 22 to 23 Nov and 8 Dec 2026 (UTC). Mokobara: 59 of about 73 live ads, from two views. On 22 Nov its all-ads view, in the Library's own default order, gave its first 30 (after two empty tries) and its image-only view one more on 23 Nov; on 8 Dec its all-ads view sorted by total impressions, high to low, gave 30 (it reported about 54), 28 of them new. Its video-only view returned no ads twice (reporting about 61, then 33), its meme view twice, its all-ads view sorted by relevancy twice and sorted by impressions low to high once, so about 14 live Mokobara ads are unseen. DailyObjects: the first 30 of about 63 live ads, all from its video-only view on 23 Nov in default order (it reported about 51); its all-ads view returned no ads three times, and once each on 8 Dec when sorted by relevancy (reporting about 66) and by impressions, and its image-only view returned none seven times, so its sample is 29 videos and one dynamic-creative ad with no write-up. Days live are counted to the day each ad was pulled: 22 to 23 Nov for Mokobara's first 31 and DailyObjects' 30, 8 Dec for Mokobara's 28 new ads. Half of Mokobara's sample is ranked by impressions and none of DailyObjects' is: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "x",
+  "sample_short": "Mokobara's first 30 in the Library's default order (22 Nov) plus 30 sorted by impressions (8 Dec), 28 of them new; DailyObjects' first 30 in default order (23 Nov)",
   "brands": {
    "A": {
     "name": "Mokobara",
@@ -743,7 +743,7 @@
    "artist_case": "Artist-collection phone cases",
    "node": "Node wireless chargers",
    "site_moko_other": "Slings, travel accessories, tracker",
-   "site_do_other": "Watch bands, sleeves, chargers, stationery",
+   "site_do_other": "Watch bands, chargers, stationery",
    "accessories": "Laptop sleeves and a toiletry bag"
   },
   "site": {
@@ -766,9 +766,9 @@
     },
     {
      "key": "accessories",
-     "claim": "Laptop sleeves and the toiletry bag: their pages were not among those read on 3 Dec",
-     "url": "https://mokobara.com/",
-     "status": "not_read"
+     "claim": "The product pages the ads link to (the Aisle Laptop Sleeve, the Hanging Toiletry Bag) were not among the pages read on 3 Dec",
+     "url": "https://mokobara.com/products/the-aisle-laptop-sleeve",
+     "status": "unclear"
     },
     {
      "key": "sale_no_product",
@@ -825,7 +825,12 @@
     },
     {
      "key": "site_do_other",
-     "claim": "Watch bands, laptop sleeves, totes, crossbody and duffle bags, wireless chargers, stationery",
+     "claim": "Watch bands, totes, crossbody and duffle bags, wireless chargers, stationery",
+     "url": "https://www.dailyobjects.com/"
+    },
+    {
+     "key": "accessories",
+     "claim": "Laptop sleeves are in the site's menu, in none of the sampled ads; no sleeve page was read",
      "url": "https://www.dailyobjects.com/"
     }
    ]
@@ -3876,10 +3881,9 @@
    "B": {
     "actor_model": 7,
     "none": 7,
+    "presenter": 7,
     "creator": 6,
-    "presenter": 6,
-    "customer": 2,
-    "celebrity_named": 1
+    "customer": 2
    }
   },
   "destination": {
@@ -8554,7 +8558,7 @@
    "row": "V2",
    "tags": {
     "row": "V2",
-    "face": "celebrity_named",
+    "face": "presenter",
     "founder_evidence": "",
     "hook": "story_open",
     "hook_text": "Hum Hindustan mein paida hue, aankhein kholi Hindustan mein.",

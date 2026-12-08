@@ -7,6 +7,9 @@
 2. compute.py counts "launched in the last 30 days" against one snapshot date, but the ads were pulled on two dates
    (22 to 23 Nov and 8 Dec). Here an ad is recent when it had run 30 days or fewer on the day it was pulled
    (its days_running), so DailyObjects and Mokobara's first 31 are read as of 23 Nov and Mokobara's 28 new as of 8 Dec.
+3. DailyObjects' artist film (DO-c16) is tagged face "celebrity_named" because its ad text names the artist it is about;
+   nothing on the page should call him a celebrity, so the face is set to "presenter" (one person speaking on camera)
+   in comparison.json only, as research/compare/cult-fit-vs-fitelo/face_note.py does for its pair.
 Usage: python3 post_compute.py <comparison.json>"""
 import datetime as dt
 import json
@@ -36,5 +39,10 @@ for k in ("A", "B"):
     recent = [l for l, a in ads.items() if a["brand"] == k and a["days"] is not None and int(a["days"]) <= C["meta"]["thresholds"]["now_days"]]
     recent.sort(key=lambda l: ads[l]["start_date"], reverse=True)
     C["now"][k] = {"n": len(recent), "ad_ids": recent, "by_row": dict(Counter(ads[l]["row"] or "unclear" for l in recent))}
+art = [l for l, a in ads.items() if a["brand"] == "B" and a["tags"].get("face") == "celebrity_named"]
+assert [ads[l]["tags"]["concept_id"] for l in art] == ["DO-c16"]
+for l in art:
+    ads[l]["tags"]["face"] = "presenter"
+C["breakdowns"]["face"]["B"] = dict(Counter(a["tags"].get("face") for a in ads.values() if a["brand"] == "B" and a["tags"].get("face")).most_common())
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
 print("post_compute: A top30", C["meta"]["brands"]["A"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"])

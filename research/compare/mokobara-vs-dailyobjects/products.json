@@ -11,7 +11,7 @@
   "artist_case": "Artist-collection phone cases",
   "node": "Node wireless chargers",
   "site_moko_other": "Slings, travel accessories, tracker",
-  "site_do_other": "Watch bands, sleeves, chargers, stationery",
+  "site_do_other": "Watch bands, chargers, stationery",
   "accessories": "Laptop sleeves and a toiletry bag"
  },
  "site": {
@@ -34,9 +34,9 @@
    },
    {
     "key": "accessories",
-    "claim": "Laptop sleeves and the toiletry bag: their pages were not among those read on 3 Dec",
-    "url": "https://mokobara.com/",
-    "status": "not_read"
+    "claim": "The product pages the ads link to (the Aisle Laptop Sleeve, the Hanging Toiletry Bag) were not among the pages read on 3 Dec",
+    "url": "https://mokobara.com/products/the-aisle-laptop-sleeve",
+    "status": "unclear"
    },
    {
     "key": "sale_no_product",
@@ -93,7 +93,12 @@
    },
    {
     "key": "site_do_other",
-    "claim": "Watch bands, laptop sleeves, totes, crossbody and duffle bags, wireless chargers, stationery",
+    "claim": "Watch bands, totes, crossbody and duffle bags, wireless chargers, stationery",
+    "url": "https://www.dailyobjects.com/"
+   },
+   {
+    "key": "accessories",
+    "claim": "Laptop sleeves are in the site's menu, in none of the sampled ads; no sleeve page was read",
     "url": "https://www.dailyobjects.com/"
    }
   ]

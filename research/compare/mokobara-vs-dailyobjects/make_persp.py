@@ -1,14 +1,14 @@
 """Writes research/compare/mokobara-vs-dailyobjects/perspectives.json (v4 schema: plan + scripts, shared product).
+Second version, 8 Dec 2026: Mokobara 59 ads (34 ideas, written up), DailyObjects 30 (unchanged).
 
 Usage: python3 make_persp.py <out perspectives.json>
-A = Mokobara, B = DailyObjects. Focus product: bags (backpacks, totes, briefcase), the only product both advertise
-and both sites sell (Mokobara's Toggle backpacks, totes and Transit Briefcase against DailyObjects' Pivot backpacks).
-Mokobara's wallets are leather wallets and card cases; DailyObjects' sampled "wallets" are Stack phone-case add-ons
-(its own card wallets are on its site but in no sampled ad), so they go in "What is comparable", not in the map.
+A = Mokobara, B = DailyObjects. Focus product: bags (backpacks, totes, handbag, briefcase), the only product both
+advertise and both sites sell: Mokobara 26 of 59 ads, DailyObjects 5 of 30. Mokobara's wallets are leather wallets
+and card cases; DailyObjects' sampled "wallets" are Stack phone-case add-ons, so they go in "What is comparable".
 Every figure was checked against comparison.json, research/<brand>/concepts.md, series.json or site.md
-(COMPARE_RUNBOOK.md step 6; check_figures.py in this folder). Scripts use only facts from the brand's own ads or site;
-anything that varies or is unknown is a [placeholder]. No founder appears in any ad of either brand, and no person
-is named: people on screen are described by role only.
+(COMPARE_RUNBOOK.md step 6; check_figures.py in this folder). Scripts use only facts from the brand's own ads or site
+(site.md, read 3 Dec 2026); anything that varies or is unknown is a [placeholder]. No founder appears in any ad of
+either brand, and no person is named: people on screen are described by role only.
 """
 import json
 import sys
@@ -20,26 +20,38 @@ COMP = json.loads((HERE / "comparison.json").read_text())
 
 
 def ids(k, idea):
-    return [l for l, a in COMP["ads"].items() if a["brand"] == k and a["tags"].get("concept_id") == idea]
+    return sorted(l for l, a in COMP["ads"].items() if a["brand"] == k and a["tags"].get("concept_id") == idea)
 
 
 def many(k, *ideas):
     return [l for i in ideas for l in ids(k, i)]
 
 
+# ---------------------------------------------------------------- Mokobara (A) ad groups
+HOLIDAY_A = many("A", "MK-c33")                            # 14 Holiday Sale cards, UP TO 50% OFF sticker
+HOLIDAY_OVER = ["1607457968072305", "1834502880967923", "1393915119319373", "1159010787013015", "1780944676320269"]  # 55.5 to 58.2%
+HOLIDAY_BF_TEXT = ["2028656561121967", "1132468756231544", "1618360656272129"]  # Black Friday, up to 60% in the ad text
+PRICE_PAIRS = ["1607457968072305", "2447533589388378", "1780944676320269", "1890081169096371", "2028656561121967", "29016083868062139"]
 RECEIPTS_A = many("A", "MK-c20", "MK-c21")                 # 9 receipt ads, every one under "up to 60% OFF"
 CARDS_A = many("A", "MK-c06", "MK-c07", "MK-c08", "MK-c09", "MK-c10")   # model cards with a struck price
 VOICE_A = many("A", "MK-c01", "MK-c02", "MK-c03", "MK-c04", "MK-c05")   # Black Friday voice reviews
-TRUNK_A = ids("A", "MK-c01")                               # pack-with-me for the Aisle Trunk
-ASTRID_A = ids("A", "MK-c05")                              # three reasons, Astrid tote
+WORK_A = ids("A", "MK-c29")                                # Work Backpack film, 2 ads, 124 days
+ASTRID_GP_A = ids("A", "MK-c27")                           # Astrid tote film, Going Places, 124 days
+GOING_A = many("A", "MK-c29", "MK-c27", "MK-c23")          # Going Places sale ads, 6 Aug
+BELLE_A = many("A", "MK-c32", "MK-c22", "MK-c26", "MK-c28")
+TELEPORTER_DEMO = ids("A", "MK-c30")                       # counts pockets in captions
+BEETLE_CREATOR = many("A", "MK-c24", "MK-c31")
 TERRA_A = ids("A", "MK-c10")                               # "TRY IT FOR 30 DAYS", 200 days
-CATALOGUE_A = many("A", "MK-c09", "MK-c10", "MK-c11")
+CATALOGUE_A = many("A", "MK-c10", "MK-c09", "MK-c11", "MK-c23", "MK-c34")
+SET_CROSSED = ["1393915119319373", "1780944676320269"]
 BEETLE_RECEIPT = "1482740150489154"
 ROGUE_RECEIPT = "1407990971415347"
 BEETLE_CARD = "1771069263997569"
 ROGUE_CARD = "1850971816029084"
+BOXER_CARD = "1163239279410812"
 WALLET_A = many("A", "MK-c12", "MK-c13", "MK-c14", "MK-c15", "MK-c16", "MK-c17")
-PIVOT_B = many("B", "DO-c01", "DO-c02")                    # silent studio pack-ups, 125 and 91 days
+# ---------------------------------------------------------------- DailyObjects (B) ad groups
+PIVOT_B = many("B", "DO-c01", "DO-c02")                    # silent studio pack-ups, 125 and 91 days, open on the bag's name
 CREATOR_BAG_B = ids("B", "DO-c03")                         # creator packs his shoot kit
 OTHER_BAG_B = many("B", "DO-c04", "DO-c05")                # outfit montage, calendar clip: bags category page
 LOOP_TEST_B = ids("B", "DO-c17")                           # creator tests three Loop sizes, Hinglish
@@ -48,23 +60,24 @@ STACK_WALLET_B = many("B", "DO-c12", "DO-c13", "DO-c14")   # Stack page ads (wal
 
 # ---------------------------------------------------------------- compliance and measures
 COMPLIANCE_A = [
-    "Price and MRP exactly as the product page shows them on the day the ad runs, with \"Incl. of all taxes\"; never a struck price the page does not show.",
-    "\"Up to X% off\" only when an item in the same ad reaches X; otherwise print each item's own cut.",
-    "Name the sale's last day whenever a sale is named; none of your 17 Black Friday ads gives one.",
+    "Price and MRP exactly as the product page shows them on the day the ad runs, with \"Incl. of all taxes\"; check a sale price against the last sale's before calling it a deal (three Holiday prices sit ₹200 to ₹800 above the Black Friday receipts).",
+    "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; four Holiday luggage cards cut more than their sticker's 50%.",
+    "One sale name per ad, with its last day: three Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
+    "Retire a sale's text when the sale ends; an August line ran 124 days.",
     "Warranty and trial as the bag page words them: \"12 Months Warranty\", \"Order and try mokobara for 30 days\"; the trial page excludes wallets, personalised items and marketplace purchases.",
-    "Laptop size and capacity as the page states (Beetle fits a 14'' Mac and expands by up to 5 litres; Rogue 16\", 32 litres).",
-    "Every creator or voice review carries a paid-partnership label; two of your five voice reviews say ad and three do not.",
+    "Every creator-style post carries a paid-partnership label; 3 of your 13 posts under a creator page category carry one (ad, #ad, #collab).",
+    "Name, picture and link must match: the Aisle Trunk Set of 2 and Set of 3 cards open each other's pages.",
 ]
 COMPLIANCE_B = [
     "Price and MRP exactly as the product page shows them on the day the ad runs (\"MRP Inclusive of all taxes\"); a struck MRP only if the page shows it.",
-    "\"Marine Weave\", \"recycled\" and \"ocean waste\" only in the page's own words, with the supplier's proof on file; \"water-repellent\", never \"waterproof\".",
+    "\"Marine Weave\", \"recycled\" and \"ocean waste\" only in the page's own words, with the supplier's proof on file.",
     "Returns as the page states: \"30-day return or replacement\" for unused items in brand packaging; \"6-month replacement\" for defects. No \"lifetime\" claim.",
-    "Laptop fit as the page lists it (Taiga and Lunar: padded 14 inch sleeve).",
+    "Laptop fit and capacity as the page lists them (Taiga: padded 14 inch sleeve, 16.20 litres).",
     "Every creator video carries #ad or a paid-partnership label, as your creator pack-up does; a discount code states what it takes off and when it ends.",
     "People on screen give written consent; no names unless they agree in writing.",
 ]
 MEASURE_A = [
-    "Hold to 3 seconds and to 15 seconds, against the Astrid tote review (your only bag video longer than 6 seconds)",
+    "Hold to 3 seconds and to 15 seconds, against the Work Backpack film (124 days live)",
     "Clicks to the named bag's product page, not the home page, and add-to-cart there",
     "Saves and comments asking about laptop fit or capacity",
     "Trial claims in the 30 days after, against the month before",
@@ -85,71 +98,70 @@ def beats(rows, names):
 A_SCRIPTS = []
 
 rows = [
-    {"t": "0-3 s", "voice": "Packing for a workday that ends in a different city.",
-     "screen": "Overhead: an empty Beetle open on a bed, a laptop, charger, bottle and a jacket beside it.", "note": "The bag in frame from second 1."},
-    {"t": "3-10 s", "voice": "Laptop first. The Beetle fits my 14 inch Mac in its own compartment.",
-     "screen": "Laptop slides into the tech compartment. Caption: \"Fits a 14'' Mac\".", "note": "The page's own fit line."},
-    {"t": "10-17 s", "voice": "Four quick pockets outside: phone, earphones, cards, keys.",
-     "screen": "Each pocket opened once. Caption: \"4 quick-access pockets\".", "note": "A count the viewer can follow."},
-    {"t": "17-25 s", "voice": "Then the jacket. And when it doesn't fit, I expand it.",
-     "screen": "Zip opens the expansion; jacket goes in. Caption: \"Expands by up to 5 litres\".", "note": "The one move a studio pack-up never shows."},
+    {"t": "0-3 s", "voice": "This is my entire work life, spread across a table.",
+     "screen": "Overhead: laptop, charger, notebook, bottle and a jacket on a table, the Beetle beside them. Caption: \"Beetle Toggle Backpack\".",
+     "note": "Your 124-day film's opening, with the bag named in second 1."},
+    {"t": "3-10 s", "voice": "Laptop first. The Beetle fits my 14 inch Mac.",
+     "screen": "Laptop slides into its sleeve. Caption: \"Fits a 14 inch Mac\".", "note": "The page's own fit line."},
+    {"t": "10-17 s", "voice": "Charger, notebook, bottle. [pocket line from the Beetle page].",
+     "screen": "Each item into its place, hands only. Caption: \"[pocket count from the page]\".", "note": "A count the viewer can follow."},
+    {"t": "17-25 s", "voice": "Then the jacket. It expands by up to 5 litres.",
+     "screen": "Zip opens the expansion; the jacket goes in. Caption: \"25 litres, 30 expanded\".", "note": "The one move a studio pack-up never shows."},
     {"t": "25-31 s", "voice": "Twelve months warranty, and thirty days to try it.",
-     "screen": "Caption: \"12 Months Warranty / Try it for 30 days\".", "note": "Terms as the page words them."},
-    {"t": "31-35 s", "voice": "The Beetle, from Mokobara.",
+     "screen": "Caption: \"12 Months Warranty / Try it for 30 days\".", "note": "Terms as the page words them; no sale line."},
+    {"t": "31-36 s", "voice": "The Beetle, from Mokobara.",
      "screen": "End card.", "note": "Brand and product named aloud."},
 ]
 A_SCRIPTS.append({
-    "title": "Pack the Beetle for a workday, then expand it by 5 litres",
-    "persona": "25 to 35, spends workdays in offices, cafes and trains, buys one good backpack for work and short trips.",
-    "why": "DailyObjects' Pivot pack-ups, 2 ads live 125 and 91 days, load a backpack on camera, and its creator pack-up names the Pivot aloud. Your Aisle Trunk pack-with-me does this for luggage; your 4 bag videos are a tote review and three 5-second receipts.",
-    "evidence_ads": PIVOT_B + TRUNK_A + [BEETLE_RECEIPT],
-    "format": "First-person pack-with-me, phone footage, overhead shots and hands, vertical 9:16, captions on",
-    "length": "35 seconds", "language": "English",
-    "openings": ["Packing for a workday that ends in a different city.",
-                 "Everything I carry on a work trip, in one backpack.",
+    "title": "My work life on a table, into the Beetle",
+    "persona": "25 to 35, spends workdays in offices, cafes and on shoots, buys one good backpack for work and short trips.",
+    "why": "Your Work Backpack film, 2 ads in 3 versions, has run 124 days, as long as any bag video of yours; its ad text still sells an August sale. DailyObjects' two Pivot pack-ups, live 125 and 91 days, open on the bag's name.",
+    "evidence_ads": WORK_A + PIVOT_B,
+    "format": "First-person table layout to pack-up, phone footage, overhead and hands, vertical 9:16, captions on",
+    "length": "36 seconds", "language": "English",
+    "openings": ["This is my entire work life, spread across a table.",
+                 "Everything I carry on a work day, into one backpack.",
                  "Can a 25 litre backpack take a jacket too? Watch."],
     "beats": beats(rows, ["Hook", "Laptop", "Pockets", "Expansion", "Terms", "End card"]), "script": rows,
-    "on_screen": "Bag in frame from second 1; one caption per feature in the page's wording; no price unless it is the page's price that day.",
-    "end_card": "Mokobara Beetle Toggle Backpack, \"Expands by up to 5 litres\", [price] (MRP [MRP]), mokobara.com.",
+    "on_screen": "The bag's name in the first second; one caption per feature in the page's wording; no sale line unless the sale is running that day and its last day is shown.",
+    "end_card": "Mokobara Beetle Toggle Backpack, \"Expandable capacity of up to 5 litres\", [price] (MRP [MRP]), mokobara.com.",
 })
 
 rows = [
-    {"t": "0-3 s", "voice": "Three reasons the Rogue is my work bag.",
-     "screen": "A woman to camera, the Rogue on one shoulder. Caption: \"3 reasons\".", "note": "Your tote review's shape, on a backpack."},
-    {"t": "3-11 s", "voice": "One: it takes my 16 inch laptop and still closes flat.",
-     "screen": "Laptop into the compartment. Caption: \"16 inch laptop compartment\".", "note": "Page fact."},
-    {"t": "11-19 s", "voice": "Two: 32 litres, so the gym kit comes too.",
-     "screen": "Kit goes in. Caption: \"32 litres\".", "note": "Page fact."},
-    {"t": "19-27 s", "voice": "Three: it looks like it belongs at a meeting, not a trek.",
-     "screen": "Walk into an office; the bag on a chair.", "note": "The look, which the model card already sells."},
-    {"t": "27-33 s", "voice": "Twelve months warranty. Thirty days to try it.",
-     "screen": "Caption with the page's two lines.", "note": "Terms."},
-    {"t": "33-38 s", "voice": "The Rogue, by Mokobara. Link below.",
-     "screen": "End card.", "note": "Spoken ask."},
+    {"t": "0-2 s", "voice": "(no voice; music)",
+     "screen": "A woman walks into frame with the olive tote. Lower third: \"The Belle Tote / Croquette edition\".", "note": "Named in the first 2 seconds, as both Pivot pack-ups do."},
+    {"t": "2-9 s", "voice": "(music)",
+     "screen": "Close-up of the embossed texture. Caption: \"[material line from the Belle page]\".", "note": "Your films' texture shots, now with words."},
+    {"t": "9-17 s", "voice": "(music)",
+     "screen": "She opens it at a cafe table: laptop, diary, bottle go in. Caption: \"[what fits, from the page]\".", "note": "One practical frame."},
+    {"t": "17-24 s", "voice": "(music)",
+     "screen": "City walk; the brown tote on a second woman. Caption: \"In olive and brown\".", "note": "The two colours your four films show."},
+    {"t": "24-30 s", "voice": "(music)",
+     "screen": "Caption: \"[price]\" and \"[warranty as the Belle page states it]\".", "note": "Terms only as the page has them."},
+    {"t": "30-33 s", "voice": "(music)",
+     "screen": "End card: mokobara logo and \"The Belle Tote\".", "note": "Logo and name together."},
 ]
 A_SCRIPTS.append({
-    "title": "Three reasons I carry the Rogue: the tote review, on a backpack",
-    "persona": "Working woman or man, 25 to 40, who wants one bag from desk to gym; watches short reviews before buying.",
-    "why": "Your 5 voice reviews, 26 to 37 seconds, sell four luggage pieces and the Astrid tote; none sells a backpack. The Astrid review gives three numbered reasons. DailyObjects' only bag ad with a voice is its creator pack-up.",
-    "evidence_ads": ASTRID_A + VOICE_A[:2] + CREATOR_BAG_B,
-    "format": "Creator review to camera, three numbered reasons, phone footage, vertical, captions",
-    "length": "38 seconds", "language": "English",
-    "openings": ["Three reasons the Rogue is my work bag.",
-                 "I tried to find a backpack that doesn't look like a trek bag. Found it.",
-                 "This backpack takes a 16 inch laptop and my gym kit."],
-    "beats": beats(rows, ["Hook", "Reason 1", "Reason 2", "Reason 3", "Terms", "Ask"]), "script": rows,
-    "on_screen": "Reasons numbered on screen; each figure as the Rogue page states it; spell it Rogue, as the page does.",
-    "end_card": "Mokobara Rogue Toggle Backpack, \"16 inch laptop, 32 litres\", [price], mokobara.com.",
-    "label": "A recommendation: name the paid partnership in the ad text and on screen, as two of your five voice reviews do.",
+    "title": "The Belle Tote film, with its name on screen",
+    "persona": "Working woman, 25 to 40, who buys a statement tote for office and evenings and wants to know what it is called.",
+    "why": "DailyObjects' two Pivot pack-ups put the bag's name on screen in their first 3 seconds and run 125 and 91 days. Your four Belle Tote films end on the logo alone, with no name or caption on screen.",
+    "evidence_ads": PIVOT_B + BELLE_A,
+    "format": "Silent fashion film from your existing Belle footage, plus one practical scene, captions, vertical",
+    "length": "33 seconds", "language": "English (on-screen only)",
+    "openings": ["The Belle Tote / Croquette edition.", "The Belle Tote, in olive and brown.", "Meet the Belle Tote."],
+    "beats": beats(rows, ["Name", "Material", "What fits", "Colours", "Terms", "End card"]), "script": rows,
+    "on_screen": "The name within 2 seconds and again on the end card; every claim in the Belle page's words, which were not read for this comparison; label the post if it runs as a creator's.",
+    "end_card": "Mokobara, The Belle Tote, Croquette edition, [price], mokobara.com.",
+    "label": "A recommendation: the Belle Tote page was not read for this comparison, so every claim stays a placeholder until it is.",
 })
 
 rows = [
     {"t": "0-4 s", "voice": "Day one with the Boxer Studio. Thirty days to decide.",
      "screen": "A man unboxes the Boxer Studio at a desk. Caption: \"Day 1 of 30\".", "note": "The trial is the story."},
-    {"t": "4-12 s", "voice": "It fits my 16 inch Mac, and the charger has its own pocket.",
-     "screen": "Laptop in; charger pocket. Caption: \"Fits a 16'' Mac\".", "note": "Ad text and page facts."},
-    {"t": "12-20 s", "voice": "Day 9: a late night, so it expands for the extra kit.",
-     "screen": "Caption \"Day 9\"; expansion zip, a jumper goes in. Caption: \"Up to 5 litres more\".", "note": "A second feature, on a real day."},
+    {"t": "4-12 s", "voice": "22 litres for a normal day: laptop, charger, lunch.",
+     "screen": "Items go in. Caption: \"22 litres\".", "note": "Page fact."},
+    {"t": "12-20 s", "voice": "Day 9: a late night, so it expands to 27.",
+     "screen": "Caption \"Day 9\"; expansion zip, a jumper goes in. Caption: \"27 litres expanded\".", "note": "Your card's \"expandable capacity for overtime\", shown."},
     {"t": "20-28 s", "voice": "Day 30. I'm keeping it.",
      "screen": "Caption \"Day 30\"; the bag on his back leaving the office.", "note": "The payoff."},
     {"t": "28-34 s", "voice": "Order it, try it for thirty days. No strings attached.",
@@ -160,45 +172,72 @@ rows = [
 A_SCRIPTS.append({
     "title": "Thirty days with the Boxer Studio: the trial as the story",
     "persona": "First-time buyer of a ₹9,000-class backpack who is unsure it is worth it.",
-    "why": "Your Terra card with \"TRY IT FOR 30 DAYS\" is your oldest ad, live 200 days, and every bag page offers the trial; no other bag ad says so. DailyObjects' bag ads give no terms at all.",
-    "evidence_ads": TERRA_A + ["1163239279410812"],
+    "why": "Your Terra card with \"TRY IT FOR 30 DAYS\" is your oldest ad, live 200 days, and every bag page offers the trial; none of your other 25 bag ads says so. DailyObjects' bag ads give no terms at all.",
+    "evidence_ads": TERRA_A + [BOXER_CARD],
     "format": "Diary across 30 days, three short scenes, one man, phone footage, vertical, day counter on screen",
     "length": "38 seconds", "language": "English",
     "openings": ["Day one with the Boxer Studio. Thirty days to decide.",
                  "I had thirty days to send this backpack back.",
                  "Would you pay for a backpack you can return in a month?"],
-    "beats": beats(rows, ["Trial hook", "Fit", "Expansion", "Decision", "Trial line", "End card"]), "script": rows,
+    "beats": beats(rows, ["Trial hook", "Capacity", "Expansion", "Decision", "Trial line", "End card"]), "script": rows,
     "on_screen": "Day counter; the trial line exactly as the page has it; say that personalised items are not covered if the bag shown is personalised.",
     "end_card": "Mokobara Boxer Studio Backpack, \"Try it for 30 days\", \"12 Months Warranty\", [price], mokobara.com.",
 })
 
 rows = [
-    {"t": "0-4 s", "voice": "(no voice; printer sound)",
-     "screen": "The yellow-tile receipt printer starts. Caption: \"[Sale name]: [first day] to [last day]\".", "note": "Your receipt template, with a last day."},
+    {"t": "0-4 s", "voice": "(no voice; music)",
+     "screen": "Your green argyle card. Sticker: \"[Sale name]: [first day] to [last day]\".", "note": "One sale name, with its last day."},
     {"t": "4-12 s", "voice": "(no voice)",
-     "screen": "Receipt 1: [product 1], MRP [MRP 1], sale price [price 1], \"You save [rupees 1], [cut 1]%\".", "note": "The cut printed, not only the price."},
+     "screen": "Card 1: [product 1], [price 1] from [MRP 1], \"You save [rupees 1], [cut 1]%\".", "note": "The cut printed, not only the price."},
     {"t": "12-20 s", "voice": "(no voice)",
-     "screen": "Receipt 2: [product 2], same layout.", "note": "A bag, so the bag cut is visible."},
+     "screen": "Card 2: [product 2], same layout.", "note": "A bag, so the bag cut is visible."},
     {"t": "20-28 s", "voice": "(no voice)",
-     "screen": "Receipt 3: [product 3], same layout.", "note": "The item with the largest cut last."},
+     "screen": "Card 3: [product 3], same layout.", "note": "The item with the largest cut last."},
     {"t": "28-33 s", "voice": "(no voice)",
-     "screen": "Total line: \"Cuts from [lowest]% to [highest]%\".", "note": "The range, true to what is shown."},
+     "screen": "Line: \"Cuts from [lowest]% to [highest]%\".", "note": "The range, true to what is shown."},
     {"t": "33-36 s", "voice": "(no voice)",
      "screen": "End card: \"Ends [last day]\".", "note": "Deadline."},
 ]
 A_SCRIPTS.append({
-    "title": "One receipt, one true cut: the printer prints the saving",
-    "persona": "Sale shopper comparing a Mokobara backpack with others during a sale week.",
-    "why": "Your receipt series is your largest set, 9 of 31 ads on eight products, all under up to 60% OFF; the cuts run 28.6% to 59.1%, and the Beetle and Rogue receipts repeat their 13 Nov launch prices. DailyObjects names no price at all.",
-    "evidence_ads": RECEIPTS_A[:4] + [BEETLE_CARD, ROGUE_CARD],
-    "format": "Animated receipt, your existing template, silent with printer sound, vertical, three products",
+    "title": "One sale, one sticker, each card's own cut",
+    "persona": "Sale shopper comparing a Mokobara bag or suitcase with others during a sale week.",
+    "why": "Your Holiday Sale cards are your largest set, 14 of 59 ads on thirteen products, under one UP TO 50% OFF sticker; their cuts run 26.7% to 58.2%, and three carry Black Friday text saying up to 60%. DailyObjects names no price.",
+    "evidence_ads": HOLIDAY_OVER[:1] + HOLIDAY_BF_TEXT[:1] + HOLIDAY_A[:2],
+    "format": "Animated card sequence on your existing Holiday template, silent with music, vertical, three products",
     "length": "36 seconds", "language": "English (on-screen only)",
     "openings": ["[Sale name]: [first day] to [last day].",
-                 "Your receipt: [product 1], you save [rupees 1].",
-                 "Three receipts. Three real cuts."],
-    "beats": beats(rows, ["Dates", "Receipt 1", "Receipt 2", "Receipt 3", "Range", "Deadline"]), "script": rows,
-    "on_screen": "Each cut worked out from the MRP and sale price the page shows that day; a headline figure only if a receipt in the ad reaches it; the last day on the first and last frame.",
+                 "[product 1]: you save [rupees 1].",
+                 "Three cards. Three real cuts."],
+    "beats": beats(rows, ["Dates", "Card 1", "Card 2", "Card 3", "Range", "Deadline"]), "script": rows,
+    "on_screen": "Each cut worked out from the MRP and sale price the page shows that day; the sticker's figure only if a card in the ad reaches it and none passes it; the same sale name in the card and the ad text; the last day on the first and last frame.",
     "end_card": "Mokobara [Sale name], \"Cuts from [lowest]% to [highest]%\", \"Ends [last day]\", mokobara.com.",
+})
+
+rows = [
+    {"t": "0-3 s", "voice": "(no voice; zip sounds)",
+     "screen": "White studio, square frame: the Beetle closed. Caption: \"BEETLE TOGGLE BACKPACK\".", "note": "The Teleporter demo's set, named at once."},
+    {"t": "3-10 s", "voice": "(zip sounds)",
+     "screen": "Laptop slides in. Caption: \"FITS A 14 INCH MAC\".", "note": "Page fact."},
+    {"t": "10-18 s", "voice": "(zip sounds)",
+     "screen": "Pockets opened one by one. Caption: \"[POCKET TYPE] x[count]\" for each, as the Teleporter film counts.", "note": "Counts from the Beetle page."},
+    {"t": "18-25 s", "voice": "(zip sounds)",
+     "screen": "Expansion zip opens. Caption: \"25 L, 30 L EXPANDED\".", "note": "Page fact."},
+    {"t": "25-30 s", "voice": "(zip sounds)",
+     "screen": "Back view on a shoulder outdoors. Caption: \"12 MONTHS WARRANTY\".", "note": "Your hands-only film's outdoor shot."},
+    {"t": "30-32 s", "voice": "(no voice)",
+     "screen": "End card: \"[price]\", mokobara.", "note": "Price as the page shows it that day."},
+]
+A_SCRIPTS.append({
+    "title": "Count the Beetle on screen, as the Teleporter demo does",
+    "persona": "Buyer comparing work backpacks on features, often with the sound off.",
+    "why": "Demos are 8 of your 17 bag videos, a row DailyObjects fills once; your Teleporter film counts its pockets in captions (x2, x3, x6) and names a 15.6 inch sleeve. Your two Beetle creator videos name no laptop size and no litres.",
+    "evidence_ads": TELEPORTER_DEMO + BEETLE_CREATOR,
+    "format": "Silent white-studio demo, square or vertical, one caption per feature, zip and fabric sounds",
+    "length": "32 seconds", "language": "English (on-screen only)",
+    "openings": ["BEETLE TOGGLE BACKPACK.", "Fits a 14 inch Mac. Watch the rest.", "Every pocket on the Beetle, counted."],
+    "beats": beats(rows, ["Name", "Laptop", "Pockets", "Expansion", "Warranty", "Price"]), "script": rows,
+    "on_screen": "Every figure as the Beetle page states it; counts only from the page; the price only as the page shows it on the day.",
+    "end_card": "Mokobara Beetle Toggle Backpack, [price], mokobara.com.",
 })
 for s in A_SCRIPTS:
     s.setdefault("compliance", COMPLIANCE_A)
@@ -207,15 +246,15 @@ for s in A_SCRIPTS:
 # ---------------------------------------------------------------- scripts: DailyObjects (B)
 B_SCRIPTS = []
 rows = [
-    {"t": "0-3 s", "voice": "This backpack used to be ocean waste.",
+    {"t": "0-3 s", "voice": "This backpack's fabric is engineered from ocean waste.",
      "screen": "Your studio: the Taiga swung on. Caption: \"PIVOT / TAIGA BACKPACK\".", "note": "Your opening shot, with a line."},
-    {"t": "3-10 s", "voice": "The fabric is Marine Weave: recycled nylon ripstop, made from ocean waste.",
+    {"t": "3-10 s", "voice": "It's called Marine Weave: recycled nylon ripstop.",
      "screen": "Close-up of the weave. Caption in the page's words.", "note": "The page's lead claim, said."},
-    {"t": "10-18 s", "voice": "A padded 14 inch laptop sleeve. A slot for the iPad.",
-     "screen": "Laptop and iPad go in. Caption: \"Padded 14 inch laptop sleeve\".", "note": "Fit."},
-    {"t": "18-25 s", "voice": "Bottle pockets that fold flat when they're empty.",
-     "screen": "Bottle in; pocket flattened.", "note": "A detail the film shows but never names."},
-    {"t": "25-31 s", "voice": "And a strap that slides it onto your suitcase.",
+    {"t": "10-18 s", "voice": "A padded 14 inch laptop sleeve.",
+     "screen": "Laptop goes in. Caption: \"Padded 14 inch laptop sleeve\".", "note": "Fit."},
+    {"t": "18-25 s", "voice": "16 litres, for the whole working week.",
+     "screen": "The rest of the pack-up from your film. Caption: \"16.20 litres\".", "note": "Capacity, which the film never says."},
+    {"t": "25-31 s", "voice": "And a trolley strap that slides it over your suitcase.",
      "screen": "Trolley strap over a suitcase handle.", "note": "Travel."},
     {"t": "31-35 s", "voice": "Pivot Taiga. Always somewhere.",
      "screen": "End card.", "note": "Your ad-text line, said."},
@@ -223,52 +262,50 @@ rows = [
 B_SCRIPTS.append({
     "title": "The Pivot pack-up, with its claims said out loud",
     "persona": "28 to 40, city professional who prefers recycled materials and a quiet design.",
-    "why": "Your two silent studio pack-ups run 125 and 91 days, your oldest bag ads; their only words are the product names, with \"Marine Weave\" in ad-text tags. The Taiga page leads on Marine Weave, a 14 inch sleeve and a trolley strap.",
+    "why": "Your two silent studio pack-ups run 125 and 91 days, your oldest bag ads; their only words on screen are the product names, with \"Marine Weave\" in ad-text tags. The Taiga page leads on Marine Weave, a 14 inch sleeve and a trolley strap.",
     "evidence_ads": PIVOT_B,
     "format": "Re-cut of the existing studio footage plus three new close-ups, voiceover, captions, vertical",
     "length": "35 seconds", "language": "English",
-    "openings": ["This backpack used to be ocean waste.",
+    "openings": ["This backpack's fabric is engineered from ocean waste.",
                  "What the Pivot carries, and what it's made of.",
                  "Meetings to errands, in one backpack."],
-    "beats": beats(rows, ["Material hook", "Material", "Fit", "Detail", "Travel", "End card"]), "script": rows,
-    "on_screen": "Every claim in the Taiga page's wording; the recycled claim only with proof on file; capacity 16.2 litres if shown.",
+    "beats": beats(rows, ["Material hook", "Material", "Fit", "Capacity", "Travel", "End card"]), "script": rows,
+    "on_screen": "Every claim in the Taiga page's wording; the recycled claim only with proof on file; capacity as \"16.20 Litres\".",
     "end_card": "DailyObjects Pivot Taiga Backpack, \"Marine Weave\", [price], dailyobjects.com.",
 })
 
 rows = [
-    {"t": "0-4 s", "voice": "Desk at nine, airport at six. Same bag.",
-     "screen": "A woman closes a laptop at a desk and zips the Taiga.", "note": "The day, in one line."},
-    {"t": "4-12 s", "voice": "Laptop in its padded sleeve, charger, a book, the bottle.",
-     "screen": "Fast pack, hands only.", "note": "What goes in."},
-    {"t": "12-20 s", "voice": "Out of the cab, onto the suitcase.",
-     "screen": "Trolley strap slides over a suitcase handle at a terminal kerb.", "note": "The trolley strap, which no ad of yours shows."},
-    {"t": "20-28 s", "voice": "Water-repellent, so a little rain is fine.",
-     "screen": "Rain drops bead on the fabric. Caption: \"Water-repellent\".", "note": "The page's word, not waterproof."},
-    {"t": "28-34 s", "voice": "Carry-on for a week away.",
-     "screen": "Bag under an airline seat.", "note": "The backpacks page's own line."},
-    {"t": "34-38 s", "voice": "Pivot, by DailyObjects.",
-     "screen": "End card.", "note": "Ask."},
+    {"t": "0-3 s", "voice": "(no voice; studio sound)",
+     "screen": "Your studio, the Taiga closed on a plinth. Caption: \"PIVOT / TAIGA BACKPACK\".", "note": "Your opening, kept."},
+    {"t": "3-9 s", "voice": "(studio sound)",
+     "screen": "Close-up of the fabric. Caption: \"MARINE WEAVE: RECYCLED NYLON RIPSTOP\".", "note": "Material, in the page's words."},
+    {"t": "9-16 s", "voice": "(studio sound)",
+     "screen": "Laptop slides in. Caption: \"PADDED 14 INCH LAPTOP SLEEVE\".", "note": "Fit."},
+    {"t": "16-23 s", "voice": "(studio sound)",
+     "screen": "Pack-up from your film. Caption: \"16.20 LITRES\".", "note": "Capacity."},
+    {"t": "23-29 s", "voice": "(studio sound)",
+     "screen": "Strap over a suitcase handle. Caption: \"TROLLEY STRAP\".", "note": "Travel."},
+    {"t": "29-32 s", "voice": "(no voice)",
+     "screen": "Caption: \"30-DAY RETURN OR REPLACEMENT\", then the DO logo.", "note": "The page's return line."},
 ]
 B_SCRIPTS.append({
-    "title": "Desk to departures: the Taiga rides the suitcase",
-    "persona": "Frequent work traveller, 28 to 45, who wants one backpack for office days and short flights.",
-    "why": "Mokobara's 5 voice reviews, live 2 to 4 days, sell luggage and a tote on travel. Your backpacks page says \"Carry-on travel backpack for week-long trips\" and the Taiga has a trolley strap; none of your 5 bag ads shows travel beyond a calendar clip.",
-    "evidence_ads": VOICE_A[:3] + OTHER_BAG_B[1:],
-    "format": "Persona story, office then airport, phone footage, vertical, voiceover",
-    "length": "38 seconds", "language": "English",
-    "openings": ["Desk at nine, airport at six. Same bag.",
-                 "One backpack for the office and the flight.",
-                 "The strap on the back is for your suitcase."],
-    "beats": beats(rows, ["Day hook", "Pack", "Trolley strap", "Weather", "Carry-on", "End card"]), "script": rows,
-    "on_screen": "\"Water-repellent\" as the page says; airline size rules not claimed unless the page states them.",
+    "title": "Caption every Taiga feature, as Mokobara's demos do",
+    "persona": "Backpack buyer comparing features with the sound off.",
+    "why": "Demos are 8 of Mokobara's 17 bag videos; its Teleporter film counts pockets in captions (x2, x3, x6) and names a 15.6 inch sleeve. One of your 5 bag videos is a demo, and it gives no figure.",
+    "evidence_ads": TELEPORTER_DEMO + CREATOR_BAG_B,
+    "format": "Silent studio demo from your Pivot set, one caption per feature, vertical",
+    "length": "32 seconds", "language": "English (on-screen only)",
+    "openings": ["PIVOT / TAIGA BACKPACK.", "Marine Weave: recycled nylon ripstop.", "Padded 14 inch laptop sleeve."],
+    "beats": beats(rows, ["Name", "Material", "Fit", "Capacity", "Travel", "Returns"]), "script": rows,
+    "on_screen": "Every caption in the Taiga page's words; no figure the page does not state.",
     "end_card": "DailyObjects Pivot Taiga Backpack, [price], dailyobjects.com.",
 })
 
 rows = [
-    {"t": "0-3 s", "voice": "(no voice)",
-     "screen": "The Taiga on the studio desk. Large text: \"[price]\" with \"[MRP]\" struck through.", "note": "Price as the hook, which Mokobara puts on 9 of 11 bag ads."},
-    {"t": "3-10 s", "voice": "(music) ",
-     "screen": "Five colours in a row: Basalt, Coral, Lagoon, Sand, Seagrass.", "note": "The five sea tones the page lists."},
+    {"t": "0-3 s", "voice": "(no voice; music)",
+     "screen": "The Taiga on the studio desk. Large text: \"[price]\" with \"[MRP]\" struck through.", "note": "Price as the hook, which Mokobara puts on 5 bag cards."},
+    {"t": "3-10 s", "voice": "(music)",
+     "screen": "The Taiga in [colours the page lists], one after another.", "note": "Colours only as the page lists them."},
     {"t": "10-18 s", "voice": "(music)",
      "screen": "Caption: \"Marine Weave: recycled nylon ripstop\" over the fabric.", "note": "Material."},
     {"t": "18-25 s", "voice": "(music)",
@@ -279,27 +316,27 @@ rows = [
      "screen": "End card with the price again.", "note": "Price twice."},
 ]
 B_SCRIPTS.append({
-    "title": "Price first: the Taiga at [price], five colours, 33 seconds",
+    "title": "Price first: the Taiga at [price] in 33 seconds",
     "persona": "Shopper comparing backpacks on price in a sale season who scrolls past films with no price.",
-    "why": "Mokobara's model cards, 5 bag ads live up to 200 days, show a backpack and a struck price, and 9 of its 11 bag ads show a price. None of your 30 ads shows one, though every product page read does.",
-    "evidence_ads": CARDS_A[:3] + RECEIPTS_A[:1],
+    "why": "Mokobara's model cards, 5 of its 26 bag ads, live up to 200 days, show a backpack and a struck price. None of your 30 ads shows a price, though every product page read does.",
+    "evidence_ads": CARDS_A[:3],
     "format": "Silent text-and-product film from studio footage, vertical, plus four image cards cut from its frames",
     "length": "33 seconds", "language": "English (on-screen only)",
-    "openings": ["[price]. Pivot Taiga.", "The Taiga, now [price].", "Five sea tones. One price: [price]."],
+    "openings": ["[price]. Pivot Taiga.", "The Taiga, now [price].", "Marine Weave, 14 inch sleeve, [price]."],
     "beats": beats(rows, ["Price hook", "Colours", "Material", "Fit", "Returns", "End card"]), "script": rows,
-    "on_screen": "Price and struck MRP as the page shows them on the day; the five colour names as the page lists them; no \"sale\" without an end date.",
+    "on_screen": "Price and struck MRP as the page shows them on the day; colour names as the page lists them; no \"sale\" without an end date.",
     "end_card": "DailyObjects Pivot Taiga Backpack, [price] (MRP [MRP]), \"30-day return or replacement\", dailyobjects.com.",
 })
 
 rows = [
     {"t": "0-4 s", "voice": "Guys, yeh Pivot backpack sach mein meri poori shoot kit utha sakta hai?",
      "screen": "A creator to camera, the Pivot on a table with a camera, iPad and lights around it.", "note": "Your Loop test's opening, on the bag."},
-    {"t": "4-12 s", "voice": "Pehle laptop: 14 inch ki padded sleeve. Phir iPad, alag slot mein.",
-     "screen": "Each item in; caption with the page's fit line.", "note": "Test 1, fit."},
-    {"t": "12-20 s", "voice": "Camera, charger, bottle. Bottle pockets khaali ho toh flat ho jaate hain.",
-     "screen": "Items in; pocket flattened.", "note": "Test 2, load."},
-    {"t": "20-28 s", "voice": "Paani? Yeh water-repellent hai. Thoda paani, koi tension nahi.",
-     "screen": "Water splashed on the fabric; it beads. Caption: \"Water-repellent\".", "note": "Test 3, as the page words it."},
+    {"t": "4-12 s", "voice": "Pehle laptop: 14 inch ki padded sleeve.",
+     "screen": "Laptop in; caption with the page's fit line.", "note": "Test 1, fit."},
+    {"t": "12-20 s", "voice": "Phir camera, charger, iPad aur bottle. Sab andar.",
+     "screen": "Items in, one by one.", "note": "Test 2, load."},
+    {"t": "20-28 s", "voice": "Capacity? 16 litre. Poore din ke liye kaafi.",
+     "screen": "Caption: \"16.20 litres\".", "note": "Test 3, as the page states it."},
     {"t": "28-35 s", "voice": "Aur suitcase pe slide ho jaata hai. Verdict: haan, kit fit.",
      "screen": "Trolley strap on a suitcase.", "note": "Test 4, travel."},
     {"t": "35-40 s", "voice": "Pivot, DailyObjects pe. Link neeche.",
@@ -315,89 +352,118 @@ B_SCRIPTS.append({
     "openings": ["Guys, yeh Pivot backpack sach mein meri poori shoot kit utha sakta hai?",
                  "Chaar test, ek backpack. Dekhte hain.",
                  "Shoot kit, laptop aur bottle: sab ek bag mein?"],
-    "beats": beats(rows, ["Question hook", "Fit test", "Load test", "Water test", "Travel test", "Ask"]), "script": rows,
+    "beats": beats(rows, ["Question hook", "Fit test", "Load test", "Capacity test", "Travel test", "Ask"]), "script": rows,
     "on_screen": "Each test's claim in the page's words; #ad on screen and in the ad text; if a code is given, its amount and last day.",
     "end_card": "DailyObjects Pivot [model], [price], dailyobjects.com.",
     "label": "A recommendation: the Hinglish lines are a non-native draft; have a native writer check them before the shoot.",
+})
+
+rows = [
+    {"t": "0-4 s", "voice": "Desk at nine, airport at six. Same bag.",
+     "screen": "A woman closes a laptop at a desk and zips the Taiga.", "note": "The day, in one line."},
+    {"t": "4-12 s", "voice": "Laptop in its padded sleeve, charger, a book, the bottle.",
+     "screen": "Fast pack, hands only.", "note": "What goes in."},
+    {"t": "12-20 s", "voice": "Out of the cab, onto the suitcase.",
+     "screen": "Trolley strap slides over a suitcase handle at a terminal kerb.", "note": "The trolley strap, which no ad of yours shows."},
+    {"t": "20-28 s", "voice": "Made from Marine Weave, recycled from ocean waste.",
+     "screen": "Close-up of the fabric. Caption: \"Marine Weave\".", "note": "The page's words."},
+    {"t": "28-34 s", "voice": "A carry-on for week-long trips.",
+     "screen": "Bag under an airline seat.", "note": "The backpacks page's own line."},
+    {"t": "34-38 s", "voice": "Pivot, by DailyObjects.",
+     "screen": "End card.", "note": "Ask."},
+]
+B_SCRIPTS.append({
+    "title": "Desk to departures: the Taiga rides the suitcase",
+    "persona": "Frequent work traveller, 28 to 45, who wants one backpack for office days and short flights.",
+    "why": "Mokobara's 5 voice reviews, live 2 to 4 days, sell luggage and a tote on travel. Your backpacks page says \"Carry-on travel backpack for week-long trips\" and the Taiga has a trolley strap; none of your 5 bag ads shows travel beyond a calendar clip.",
+    "evidence_ads": VOICE_A[:3] + OTHER_BAG_B[1:],
+    "format": "Persona story, office then airport, phone footage, vertical, voiceover",
+    "length": "38 seconds", "language": "English",
+    "openings": ["Desk at nine, airport at six. Same bag.",
+                 "One backpack for the office and the flight.",
+                 "The strap on the back is for your suitcase."],
+    "beats": beats(rows, ["Day hook", "Pack", "Trolley strap", "Material", "Carry-on", "End card"]), "script": rows,
+    "on_screen": "Claims in the page's words; airline size rules not claimed unless the page states them.",
+    "end_card": "DailyObjects Pivot Taiga Backpack, [price], dailyobjects.com.",
 })
 for s in B_SCRIPTS:
     s.setdefault("compliance", COMPLIANCE_B)
     s.setdefault("measure", MEASURE_B)
 
 SER_A_CARDS = "series:A:Model cards with a struck price"
-SER_A_VOICE = "series:A:Black Friday voice reviews"
 SER_B_PIVOT = "series:B:Pivot studio pack-ups"
 SER_B_LOOP = "series:B:Loop power banks"
 
 persp = {
     "A": {
-        "verdict": "Bags: DailyObjects puts its bags in scenes in 3 of its 5 bag videos; you show none. Your edge: a price on 9 of your 11 bag ads.",
+        "verdict": "Bags: 2 of DailyObjects' 5 bag ads open on the bag's name; none of your 6 scene films shows it. Your edge: demos, 8 of your 17 bag videos.",
         "plan": {
-            "focus": {"title": "Film the Beetle packed for a workday.",
-                      "why": "DailyObjects' Pivot pack-ups, 2 of its 5 bag ads, live 125 and 91 days, load a backpack on camera. No bag video of yours shows a backpack being packed.",
-                      "basis": SER_B_PIVOT, "evidence": "strong", "effort": "Low",
-                      "first_test": "One person, 35 seconds, English captions: pack the Beetle for work, a 14 inch Mac, four quick pockets, then expand it by 5 litres.",
+            "focus": {"title": "Re-cut the 124-day Work Backpack film for the Beetle.",
+                      "why": "Your Work Backpack film, 2 ads in 3 versions, has run 124 days, as long as any bag video of yours, and its ad text still says \"Before August slips away\" and sells the Going Places sale.",
+                      "basis": "idea:A:MK-c29", "evidence": "strong", "effort": "Low",
+                      "first_test": "Same table-to-backpack shape, 36 seconds, the Beetle named in second 1: 14 inch Mac, up to 5 litres more, no expired sale line.",
                       "script": 1},
             "start": [
-                {"title": "Give backpacks the voice review luggage gets.",
-                 "why": "Your voice reviews, 5 of your 12 videos, 26 to 37 seconds, sell four luggage pieces and the Astrid tote; none sells a backpack. DailyObjects' creator names his Pivot aloud.",
-                 "basis": SER_A_VOICE, "evidence": "strong", "effort": "Low",
-                 "first_test": "One reviewer, 38 seconds: three numbered reasons for the Rogue (16 inch laptop, 32 litres, the look), with a paid-partnership label.",
+                {"title": "Name the Belle Tote on screen, as the Pivot films do.",
+                 "why": "DailyObjects' Pivot pack-ups, 2 of its 5 bag ads, live 125 and 91 days, print the bag's name in their first 3 seconds. None of your Belle Tote films shows a name; each ends on the logo.",
+                 "basis": SER_B_PIVOT, "evidence": "strong", "effort": "Low",
+                 "first_test": "Add \"The Belle Tote / Croquette edition\" at 1 second and on the end card of the olive and brown edits.",
                  "script": 2},
                 {"title": "Put the 30-day trial back on a backpack.",
-                 "why": "Your Terra card with \"TRY IT FOR 30 DAYS\", 1 of your 11 bag ads, is your oldest ad at 200 days. Every bag page offers the trial; no other bag ad says so.",
+                 "why": "Your Terra card with \"TRY IT FOR 30 DAYS\", 1 of your 26 bag ads, is your oldest ad at 200 days. Every bag page offers the trial; no other bag ad says so.",
                  "basis": "idea:A:MK-c10", "evidence": "moderate", "effort": "Low",
                  "first_test": "A 38-second diary of 30 days with the Boxer Studio, ending on the page's line \"Order and try mokobara for 30 days\".",
                  "script": 3},
-                {"title": "Add one feature line to each model card.",
-                 "why": "Your model cards, 5 of your 11 bag ads in 7 versions, show a model and a struck price; the features sit in the ad text, none on the image. DailyObjects has no written-up image ad.",
-                 "basis": SER_A_CARDS, "evidence": "strong", "effort": "Low",
-                 "first_test": "Beetle and Rogue cards with one line each from the page: \"Expands by up to 5 litres\", \"16 inch laptop, 32 litres\"."},
+                {"title": "Caption the page's figures in every bag demo.",
+                 "why": "Demos are 8 of your 17 bag videos against DailyObjects' 1 of 5. Your Teleporter film counts pockets on screen (x2, x3, x6); your two Beetle creator videos name no laptop size or litres.",
+                 "basis": "row:V3", "evidence": "moderate", "effort": "Low",
+                 "first_test": "Add three captions to the Beetle unboxing: \"Fits a 14 inch Mac\", \"25 L, 30 L expanded\", \"12 Months Warranty\".",
+                 "script": 5},
             ],
             "stop": [
-                {"title": "Print each card's real cut; drop \"up to 60%\".",
-                 "why": "Your 9 receipts cut 28.6% to 59.1% under one up to 60% OFF tag. The Beetle and Rogue receipts repeat their 13 Nov launch prices, still the prices on 3 Dec.",
-                 "basis": "ads:" + ",".join(RECEIPTS_A + [BEETLE_CARD, ROGUE_CARD]), "effort": "Low",
-                 "first_test": "Next sale: each card prints its own cut (Beetle: ₹4,000, 31%) and the last day; a headline figure only if a card reaches it.",
+                {"title": "Make each sale sticker match its card's own cut.",
+                 "why": "Four Holiday luggage cards cut 55.5% to 58.2% under UP TO 50% OFF; three Holiday cards' ad text says up to 60% and Black Friday; three Holiday prices sit ₹200 to ₹800 above the Black Friday receipts.",
+                 "basis": "ads:" + ",".join(HOLIDAY_OVER + HOLIDAY_BF_TEXT + ["2447533589388378", "1890081169096371", "29016083868062139"]), "effort": "Low",
+                 "first_test": "Next card set: one sale name, each card's own cut, a last day, and each price checked against the last sale's.",
                  "script": 4},
-                {"title": "Fill catalogue names; fix Rouge and the Beetle link.",
-                 "why": "Three catalogue cards ran 189 to 200 days with an unfilled product-name headline. One card spells Rogue as Rouge; the Beetle receipt video opens the Teleporter page.",
-                 "basis": "ads:" + ",".join(CATALOGUE_A + [ROGUE_CARD, BEETLE_RECEIPT]), "effort": "Low",
-                 "first_test": "Today: fill the product name in the catalogue feed, correct the Rogue image, point the Beetle video at the Beetle page."},
+                {"title": "Uncross the Aisle Trunk set links; fill the catalogue names.",
+                 "why": "The Aisle Trunk Set of 3 card opens the Set of 2 page and the Set of 2 card the Set of 3 page. Six catalogue ads show an unfilled product-name headline, three of them 189 to 200 days.",
+                 "basis": "ads:" + ",".join(SET_CROSSED + CATALOGUE_A + [BEETLE_RECEIPT]), "effort": "Low",
+                 "first_test": "Today: swap the two set links, fill the product name in the catalogue feed, point the Beetle receipt video at the Beetle page."},
             ],
         },
-        "workhorse_read": "Your largest set is the Black Friday receipt series, 9 of 31 ads on eight products, live 3 to 4 days; in bags you lean on model cards with a struck price, 5 ads up to 200 days. DailyObjects spreads 30 ads over 30 ideas; its longest bag idea is the Taiga pack-up, 125 days.",
-        "now_read": "28 of your 31 started in the last 30 days, 17 of them on 19 to 21 Nov for Black Friday, with prices on 9 receipts and no last day. DailyObjects started 21 of 30 in that time, 6 on 4 Nov, none with a price or a sale.",
+        "workhorse_read": "Your largest set is now the Holiday Sale cards, 14 of 59 ads on thirteen products, started 3 to 5 Dec; with the receipts, two sale templates carry 23 of 59. In bags, 26 ads spread over 22 ideas; the longest run are three catalogue cards (189 to 200 days) and the Work Backpack, Astrid and Teriyaki films (124 days). DailyObjects spreads 30 ads over 30 ideas; its longest bag idea is the Taiga pack-up, 125 days.",
+        "now_read": "48 of your 59 had run 30 days or fewer when pulled: 17 Black Friday ads from 19 to 21 Nov and 14 Holiday Sale cards from 3 to 5 Dec among them, every one naming a sale and none a last day. DailyObjects' figure is 21 of 30, 6 of them started on 4 Nov, none with a price or a sale.",
         "india_read": [
-            "Language: video, your 12 are English, 7 of them silent with English text; DailyObjects' 29 are 15 silent, 11 English, 2 Hinglish (a Loop test and a case review) and 1 Hindi. Image: your 19 are English; DailyObjects has none written up. Bags: English or silent on both sides.",
-            "Timing: your 17 Black Friday ads started 19 to 21 Nov, 6 to 8 days before Black Friday (27 Nov 2026), and none names a last day; your 6 wallet cards started 24 Oct, 15 days before Diwali (8 Nov 2026). DailyObjects' busiest day was 4 Nov, 4 days before Diwali, with two gifting ads on 4 and 5 Nov.",
-            "Destination: all 31 of yours go to mokobara.com, 4 to the home page; all 30 of DailyObjects' to dailyobjects.com, 5 to the home page. Your bag ads land on product pages except the grey catalogue card (home page) and the Beetle video (the Teleporter page).",
+            "Language: video, your 25 are English, on 23 videos of which 15 are silent with English text or none; DailyObjects' 29 are 15 silent, 11 English, 2 Hinglish (a Loop test and a case review) and 1 Hindi. Image: your 34 are English; DailyObjects has none written up. Bags: English or silent on both sides.",
+            "Timing: your 17 Black Friday ads started 19 to 21 Nov, 6 to 8 days before Black Friday (27 Nov 2026); your 14 Holiday Sale cards started 3 to 5 Dec, 6 to 8 days after it, three still naming Black Friday; your 6 wallet cards started 24 Oct, 15 days before Diwali (8 Nov 2026). DailyObjects' busiest day was 4 Nov, 4 days before Diwali, with two gifting ads on 4 and 5 Nov.",
+            "Destination: all 59 of yours go to mokobara.com, 4 to the home page and 1 to the totes collection; all 30 of DailyObjects' go to dailyobjects.com, 5 to the home page. Two Holiday cards and the Beetle receipt video open another product's page.",
         ],
         "scripts": A_SCRIPTS,
     },
     "B": {
-        "verdict": "Bags: Mokobara puts prices on 9 of its 11 bag ads; none of your 30 ads shows one. Your edge: scenes, 3 of your 5 bag videos; Mokobara has none.",
+        "verdict": "Bags: Mokobara prices 10 of its 26 bag ads; you, 0 of 30. Your edge: 2 of your 5 open on the bag's name; Mokobara's scene films never do.",
         "plan": {
             "focus": {"title": "Run Pivot image cards with the price on them.",
-                      "why": "Mokobara's model cards, 5 of its 11 bag ads, live up to 200 days, show a backpack and its struck price. No ad of yours shows a price.",
+                      "why": "Mokobara's model cards, 5 of its 26 bag ads, live up to 200 days, show a backpack and its struck price. No ad of yours shows a price.",
                       "basis": SER_A_CARDS, "evidence": "strong", "effort": "Low",
-                      "first_test": "Four Taiga cards, one colour each: [price] from [MRP], Marine Weave, padded 14 inch sleeve, trolley strap.",
+                      "first_test": "Four Taiga cards: [price] from [MRP], Marine Weave, padded 14 inch sleeve, trolley strap, one line each.",
                       "script": 3},
             "start": [
                 {"title": "Say the Taiga's claims in your Pivot pack-up.",
                  "why": "Your silent pack-ups, 2 of your 5 bag ads, run 125 and 91 days with only the product names on screen. The Taiga page leads on Marine Weave, a 14 inch sleeve and a trolley strap.",
                  "basis": SER_B_PIVOT, "evidence": "strong", "effort": "Low",
-                 "first_test": "Re-cut the Taiga film to 35 seconds with a voiceover: Marine Weave from ocean waste, the 14 inch sleeve, the trolley strap.",
+                 "first_test": "Re-cut the Taiga film to 35 seconds with a voiceover: Marine Weave from ocean waste, the 14 inch sleeve, 16 litres, the trolley strap.",
                  "script": 1},
                 {"title": "Test the Pivot on camera, as you tested the Loop.",
                  "why": "Your Loop set runs 6 of your 30 ads; in one a creator tests three sizes on camera in Hinglish. No bag ad of yours tests the bag; your creator says only that his kit fits.",
                  "basis": SER_B_LOOP, "evidence": "strong", "effort": "Low",
-                 "first_test": "One creator, 40 seconds, Hinglish: four checks (laptop, load, water, suitcase strap), #ad on screen.",
+                 "first_test": "One creator, 40 seconds, Hinglish: four checks (laptop, load, capacity, suitcase strap), #ad on screen.",
                  "script": 4},
-                {"title": "Show the Taiga on a suitcase, desk to airport.",
-                 "why": "Mokobara's voice reviews, 5 of its 12 videos, sell luggage and a tote on travel. Your backpacks page calls the Pivot a carry-on for week-long trips; no bag ad shows its trolley strap.",
-                 "basis": SER_A_VOICE, "evidence": "strong", "effort": "Medium",
-                 "first_test": "One woman, 38 seconds: office, cab, the strap over a suitcase handle, the bag under a seat.",
+                {"title": "Caption every Taiga feature, as Mokobara's demos do.",
+                 "why": "Demos are 8 of Mokobara's 17 bag videos and 1 of your 5. Its Teleporter film counts pockets on screen (x2, x3, x6) and names a 15.6 inch sleeve.",
+                 "basis": "row:V3", "evidence": "moderate", "effort": "Low",
+                 "first_test": "A silent 32-second studio cut of the Taiga: Marine Weave, padded 14 inch sleeve, 16.20 litres, trolley strap, one caption each.",
                  "script": 2},
             ],
             "stop": [
@@ -411,29 +477,29 @@ persp = {
                  "first_test": "Today: add \"[amount] off until [last day]\" beside the code in both ads, or remove it."},
             ],
         },
-        "workhorse_read": "You spread 30 ads over 30 ideas; your largest sets are the iPhone 18 cases and the Loop, 6 ads each, and your longest bag idea is the Taiga pack-up, 125 days. Mokobara leans on its receipt series, 9 of 31, and in bags on model cards with a price, 5 ads up to 200 days.",
-        "now_read": "21 of your 30 started in the last 30 days, 6 of them on 4 Nov; two bag ads, none with a price. Mokobara started 28 of 31 in that time, 17 on 19 to 21 Nov for Black Friday, 9 of them receipts with a price.",
+        "workhorse_read": "You spread 30 ads over 30 ideas; your largest sets are the iPhone 18 cases and the Loop, 6 ads each, and your longest bag idea is the Taiga pack-up, 125 days. Mokobara now leans on sale templates: 14 Holiday Sale cards and 9 receipts, 23 of 59 ads; in bags, its catalogue cards run up to 200 days and two Going Places films 124.",
+        "now_read": "21 of your 30 had run 30 days or fewer when pulled on 23 Nov, 6 of them started on 4 Nov; two are bag ads, none with a price. Mokobara's figure is 48 of 59, among them 17 Black Friday ads from 19 to 21 Nov and 14 Holiday Sale cards from 3 to 5 Dec, all naming a sale.",
         "india_read": [
-            "Language: video, your 29 are 15 silent, 11 English, 2 Hinglish (a Loop test and a case review) and 1 Hindi; Mokobara's 12 are English, 7 silent with English text. Image: Mokobara's 19 are English; you have none written up. Bags: English or silent on both sides.",
-            "Timing: your busiest day was 4 Nov (6 ads), 4 days before Diwali (8 Nov 2026), with two gifting ads on 4 and 5 Nov; Mokobara's 17 Black Friday ads started 19 to 21 Nov, 6 to 8 days before Black Friday (27 Nov 2026), and name no last day.",
-            "Destination: all 30 of yours go to dailyobjects.com, 5 to the home page; 3 bag ads land on the backpacks list and 2 on the bags category. All 31 of Mokobara's go to mokobara.com, its bag ads mostly to product pages.",
+            "Language: video, your 29 are 15 silent, 11 English, 2 Hinglish (a Loop test and a case review) and 1 Hindi; Mokobara's 25 are English, on 23 videos of which 15 are silent. Image: Mokobara's 34 are English; you have none written up. Bags: English or silent on both sides.",
+            "Timing: your busiest day was 4 Nov (6 ads), 4 days before Diwali (8 Nov 2026), with two gifting ads on 4 and 5 Nov; Mokobara's 17 Black Friday ads started 19 to 21 Nov, 6 to 8 days before Black Friday (27 Nov 2026), and its 14 Holiday Sale cards 3 to 5 Dec; none names a last day.",
+            "Destination: all 30 of yours go to dailyobjects.com, 5 to the home page; 3 bag ads land on the backpacks list and 2 on the bags category. All 59 of Mokobara's go to mokobara.com, its bag ads mostly to product pages.",
         ],
         "scripts": B_SCRIPTS,
     },
     "extras": {
-        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md) and from each brand's website (research/<brand>/site.md, both read 3 Dec 2026, after Black Friday). Mokobara's sample is 31 of about 73 live ads; DailyObjects' is 30 of about 63, all but one video. Compare shares, not counts.",
+        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md) and from each brand's website (research/<brand>/site.md, both read 3 Dec 2026, after Black Friday). Mokobara's sample is 59 of about 73 live ads, half of them from a view sorted by impressions; DailyObjects' is 30 of about 63, all but one video, in default order. Compare shares, not counts.",
         "contradictions": {
             "A": [
-                {"text": "Nine receipts sit under one up to 60% OFF tag but cut 28.6% to 59.1%; none reaches 60, and the two headed Up to 60% off cut 40.0% and 33.3%.",
-                 "ads": ["1890081169096371", "2013639655972253", "29016083868062139", ROGUE_RECEIPT]},
-                {"text": "The Beetle and Rogue receipts show the prices of the 13 Nov launch cards (₹8,999 from ₹12,999; ₹9,999 from ₹13,999), and the site lists the same prices on 3 Dec, after the sale.",
-                 "ads": [BEETLE_CARD, BEETLE_RECEIPT, ROGUE_CARD, ROGUE_RECEIPT]},
-                {"text": "The Sunflower Tote receipt reads MRP ₹10,000 at half a second and ₹10,999 from one second, over the same ₹5,999 sale price.",
-                 "ads": ["29041923218770272"]},
-                {"text": "The Beetle receipt video lands on the Teleporter backpack page, with a link description written for another bag.",
-                 "ads": [BEETLE_RECEIPT, "29041923218770272"]},
-                {"text": "The 24k cards price the Stash Bifold at ₹2,499 and the Card Case at ₹1,999; the receipts say ₹1,999 and ₹1,799. The site shows these are different colours, which no ad says.",
-                 "ads": ["1021945340935116", "1683853953096506", "29016083868062139", "2013639655972253"]},
+                {"text": "Four Holiday luggage cards cut 55.5% to 58.2% under a sticker that says UP TO 50% OFF; the other nine Holiday cards cut 26.7% to 50.0%.",
+                 "ads": HOLIDAY_OVER[1:] + HOLIDAY_OVER[:1]},
+                {"text": "Three Holiday cards started 3 Dec carry ad text that says up to 60% off and names Black Friday, under the card's UP TO 50% OFF sticker.",
+                 "ads": HOLIDAY_BF_TEXT},
+                {"text": "The same item and MRP cost more on the Holiday cards than on the Black Friday receipts: Transit Set of 3 ₹16,299 against ₹15,999, Aisle Trunk Set of 2 ₹9,799 against ₹8,999, Stash Bifold ₹2,199 against ₹1,999.",
+                 "ads": PRICE_PAIRS},
+                {"text": "Nine receipts sit under one up to 60% OFF tag but cut 28.6% to 59.1%; the Beetle and Rogue receipts repeat their 13 Nov launch prices (₹8,999 from ₹12,999; ₹9,999 from ₹13,999).",
+                 "ads": ["1890081169096371", BEETLE_CARD, BEETLE_RECEIPT, ROGUE_CARD, ROGUE_RECEIPT]},
+                {"text": "Five ads started 6 Aug ran 124 days; three say Up to 50% off at the Going Places sale and two of them \"Before August slips away\".",
+                 "ads": WORK_A + ASTRID_GP_A},
             ],
             "B": [
                 {"text": "One discount code sits in two ads for two products, a Loop test and a Stack case video, and neither says what it takes off.",
@@ -453,34 +519,33 @@ persp = {
             "lede": "Mokobara's wallets are leather wallets and card cases; the wallets in DailyObjects' ads are Stack add-ons that clip to a phone case, and its own card wallets appear in no sampled ad. They are different products, so neither is in the bag map above. These are the things the two samples can fairly be set side by side on.",
             "rows": [
                 {"label": "The wallet each one advertises",
-                 "A": {"text": "Leather Stash wallets: 10 of 31 ads, 8 of them the 24k Mokogram set, six cards started together on 24 Oct.",
-                       "ads": WALLET_A[:6]},
+                 "A": {"text": "Leather Stash wallets: 14 of 59 ads, 8 of them the 24k Mokogram set, 2 Black Friday receipts and 4 Holiday Sale cards.",
+                       "ads": WALLET_A[:4] + ["29016083868062139", "2028656561121967"]},
                  "B": {"text": "No wallet on its own; the Stack wallet stand appears inside Stack and gift ads. The site sells RFID MagSafe card wallets in no ad.",
                        "ads": STACK_WALLET_B + ids("B", "DO-c28")}},
                 {"label": "A price in the ad",
-                 "A": {"text": "19 of 31 ads show a price: the 9 receipts, 5 model cards and 5 wallet cards.",
-                       "ads": RECEIPTS_A[:3] + CARDS_A[:2] + WALLET_A[2:4]},
+                 "A": {"text": "33 of 59 ads show a price: 14 Holiday Sale cards, 9 receipts, 5 model cards and 5 wallet cards.",
+                       "ads": HOLIDAY_A[:2] + RECEIPTS_A[:2] + CARDS_A[:2] + WALLET_A[2:4]},
                  "B": {"text": "None of 30 ads shows or says a price; two give a discount code with no amount.",
                        "ads": CODE_B}},
                 {"label": "A sale and its last day",
-                 "A": {"text": "17 ads name Black Friday or up to 60% off; none gives a last day.",
-                       "ads": RECEIPTS_A[:2] + VOICE_A[:2]},
+                 "A": {"text": "34 ads name a sale (Black Friday, Holiday or Going Places); none gives a last day.",
+                       "ads": HOLIDAY_A[:2] + RECEIPTS_A[:2] + WORK_A[:1]},
                  "B": {"text": "No ad names a sale; one gifting ad names Diwali.",
                        "ads": ids("B", "DO-c28")}},
                 {"label": "A voice on camera",
-                 "A": {"text": "5 of 12 videos have a voice, all Black Friday reviews: 4 on luggage, 1 on a tote, none on a backpack.",
-                       "ads": VOICE_A},
+                 "A": {"text": "9 of 25 video ads have a voice: the 5 Black Friday reviews and 4 bag films (Work Backpack twice, Astrid, Transit Autopilot).",
+                       "ads": VOICE_A[:2] + WORK_A[:1] + ASTRID_GP_A + ids("A", "MK-c25")},
                  "B": {"text": "14 of 29 videos have a voice; 8 are a person to camera, among them creators on cases, the Loop, a desk and gifts.",
                        "ads": LOOP_TEST_B + ids("B", "DO-c14") + ids("B", "DO-c28")}},
                 {"label": "Made against sent",
-                 "A": {"text": "12 videos and 15 distinct images behind 31 ads and 40 versions; one receipt template carries 9 ads.",
-                       "ads": RECEIPTS_A[:2] + many("A", "MK-c14")}},
+                 "A": {"text": "23 videos and 29 distinct images behind 59 ads and 72 versions; one Holiday template carries 14 ads.",
+                       "ads": HOLIDAY_A[:3]},
+                 "B": {"text": "29 videos behind 30 ads and 30 versions, no video re-sent; one ad's creative was not saved.",
+                       "ads": ["3068383610032307"]}},
             ],
         },
     },
 }
-persp["extras"]["comparable"]["rows"][-1]["B"] = {
-    "text": "29 videos behind 30 ads and 30 versions, no video re-sent; one ad's creative was not saved.",
-    "ads": ["3068383610032307"]}
 OUT.write_text(json.dumps(persp, indent=1, ensure_ascii=False))
 print("wrote", OUT)
