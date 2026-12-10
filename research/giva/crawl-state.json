@@ -66,6 +66,11 @@
    "media": "video",
    "sort": "total_impressions",
    "dir": "asc"
+  },
+  {
+   "media": "image",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
   }
  ],
  "total": 349,
@@ -152,15 +157,13 @@
   "2026-12-10T17:06:19.474Z   video 1152236527518192 ok (35.7s, 16 stills)",
   "2026-12-10T17:06:19.474Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 30 ads (window total 41), 6 new, 114 unique of ~349",
   "2026-12-10T17:06:19.476Z stopping after 1 view(s) as asked",
-  "2026-12-10T17:06:19.476Z PAUSED: 114 unique ads of ~349"
+  "2026-12-10T17:06:19.476Z PAUSED: 114 unique ads of ~349",
+  "2026-12-10T18:59:57.403Z view {\"media\":\"image\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 27), 0 new, 114 unique of ~349",
+  "2026-12-10T18:59:57.407Z stopping after 1 view(s) as asked",
+  "2026-12-10T18:59:57.407Z PAUSED: 114 unique ads of ~349"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "image",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
   {
    "media": "image",
    "sort": "total_impressions",
