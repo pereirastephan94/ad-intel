@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Kabhi socha hai, silbatte par pisi hui chutney ka taste, mixer wali chutney se itna alag kyu hota hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c50",
+    "product": "Zenova BLDC mixer grinder, Coarse Mode",
+    "one_line": "The same showroom pitch, opening on why stone and mixer chutney taste different, then Coarse Mode, a 550 W BLDC motor and lock detection.",
+    "script_twin": "1534608708517744",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

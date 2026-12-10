@@ -69,6 +69,82 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass)",
+  "text": "Dimaag lagana nao pade. Minerals mein kuch options? Hahahaha Batav kya lehna hai? Aro, UV, US Aisa kuch hai, jisme Dimaag lagana nao pade. Hahahaha Are sir, Dimaag ka kya hai? Dimaag nahi lagana, to yeh sab chalo. Aur sida Atomberg Intellon laga ho. Intellon? Intelligent adaptive water purifier Paani ka source dekha kudi decide karta hai ki kaunsa penetration chahi hai. Kab aro use karna hai aur kab UV.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.0,
+    "text": "Dimaag lagana nao pade."
+   },
+   {
+    "start": 2.0,
+    "end": 4.0,
+    "text": "Minerals mein kuch options?"
+   },
+   {
+    "start": 4.0,
+    "end": 6.0,
+    "text": "Hahahaha"
+   },
+   {
+    "start": 6.0,
+    "end": 8.0,
+    "text": "Batav kya lehna hai? Aro, UV, US"
+   },
+   {
+    "start": 8.0,
+    "end": 10.0,
+    "text": "Aisa kuch hai, jisme"
+   },
+   {
+    "start": 10.0,
+    "end": 12.0,
+    "text": "Dimaag lagana nao pade."
+   },
+   {
+    "start": 12.0,
+    "end": 14.0,
+    "text": "Hahahaha"
+   },
+   {
+    "start": 14.0,
+    "end": 16.0,
+    "text": "Are sir, Dimaag ka kya hai?"
+   },
+   {
+    "start": 16.0,
+    "end": 18.0,
+    "text": "Dimaag nahi lagana, to yeh sab chalo."
+   },
+   {
+    "start": 18.0,
+    "end": 20.0,
+    "text": "Aur sida Atomberg Intellon laga ho."
+   },
+   {
+    "start": 20.0,
+    "end": 22.0,
+    "text": "Intellon? Intelligent adaptive water purifier"
+   },
+   {
+    "start": 22.0,
+    "end": 24.0,
+    "text": "Paani ka source dekha kudi decide karta hai ki"
+   },
+   {
+    "start": 24.0,
+    "end": 26.0,
+    "text": "kaunsa penetration chahi hai."
+   },
+   {
+    "start": 26.0,
+    "end": 28.0,
+    "text": "Kab aro use karna hai aur kab UV."
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "دیماغனہ نہ پڑے منجرنز میں کچھ آبشنز بتا ہو کہا لے نا ہے آرو UV UV ایسا کچھ ہے جس میں دیماغனہ نہ پڑے ایسا دیماغ دیماغ نہیں لگا نا تو یہ سب چلو اور سیدہ اٹباغ انتلان لگو انتلان انتلان انتلانجی وٹھ دیماغ وٹھ پیری فیری پانی کا سوز دے کر کھو دیسائٹ کرتے ہیں کہ کون سا پیلٹریشن چی ہے کبارو",
   "segments": [

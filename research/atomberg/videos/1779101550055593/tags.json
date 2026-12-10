@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "India cities ranked, based on where you get the purest water.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "AT-c44",
+    "product": "Intellon adaptive RO water purifier",
+    "one_line": "An animated tier list ranks Indian cities by water, shows how TDS varies inside one city, then sells the Intellon as choosing UV+UF or RO itself with two years no-cost service.",
+    "script_twin": "2109381033017732",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "language",
+      "hook_text",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

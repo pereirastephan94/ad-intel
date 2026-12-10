@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Most of us have at least one of these heaters at home, right?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "QB-c32",
+    "product": "Qubo Sunny 2000W and 1200W smart room heaters",
+    "one_line": "A presenter on a lit set names three problems with old heaters, then tests the Sunny for heating time, app and voice control and says it used about 30% less electricity than a blower.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "angle",
+      "language"
+    ],
+    "human_checked": false
+  }
+}

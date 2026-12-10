@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Dimaag lagana na pade!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "AT-c51",
+    "product": "Intellon adaptive RO water purifier",
+    "one_line": "In a restaurant skit a diner wants a water option that needs no thinking, and a waiter points to the Intellon, which picks RO or UV by itself.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

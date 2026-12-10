@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "To bhai, ye kaam kariye aap log: apne RO water ka drain pipe ek bucket mein daalo.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c53",
+    "product": "Intellon adaptive RO, TDS 300 rule, water saving",
+    "one_line": "A selfie presenter says your RO wastes 2-3 glasses per glass, then explains the Intellon uses RO only above 300 TDS and shows water saved in the app.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}
