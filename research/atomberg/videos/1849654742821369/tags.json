@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Think juicing means a messy cleanup?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "AT-c47",
+    "product": "Althea cold-press juicer",
+    "one_line": "A voiceover over kitchen footage says the Althea rinses clean in 30 seconds and the carrot pulp becomes gajar ka halwa.",
+    "script_twin": "1927594341941055",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

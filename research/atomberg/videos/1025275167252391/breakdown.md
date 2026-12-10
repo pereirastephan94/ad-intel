@@ -4,8 +4,9 @@
 - Length, shape: 65.3 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: family skit with voiceover, unboxing and install
-- Ads using it: 1, earliest start 2026-11-05, total copies 1; Instagram only; links:
+- Ads using it: 2, earliest start 2026-11-05, total copies 2; Instagram (1821826982190361) and Facebook (1657983009011783, headline "Upgrade To Atomberg", added 2026-11-06 with the same ad text); links:
   - https://www.facebook.com/ads/library/?id=1821826982190361
+  - https://www.facebook.com/ads/library/?id=1657983009011783
 
 ## Script (verbatim)
 Roman-script pass as it stands; the machine text is poor and the first line is unclear. From 27 s the main transcript was in Devanagari, so I romanised it myself [?]. Speech stops at 46.1 s; the last 19 s have no speech.

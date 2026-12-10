@@ -4,8 +4,9 @@
 - Length, shape: 36.7 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: street skit turning into an unboxing and explainer
-- Ads using it: 1, earliest start 2026-09-17, total copies 2; links:
+- Ads using it: 2, earliest start 2026-05-27, total copies 3; links:
   - https://www.facebook.com/ads/library/?id=985790447890966
+  - https://www.facebook.com/ads/library/?id=2103045740590870 (started 2026-05-27, same headline and ad text, Facebook, Instagram, Messenger and Threads)
 
 ## Script (verbatim)
 Roman pass as it stands to 26 s; 26 to 33 s was Devanagari and is romanised by me [?]. Speakers not assigned.

@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Buy Once. Breathe Easy for 2 Years.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c34",
+    "product": "Qubo Q450 air purifier plus extra filter combo",
+    "one_line": "A dark card pairs a purifier with an extra filter under Buy Once. Breathe Easy for 2 Years. and says save up to ₹3,000 when you buy both.",
+    "script_twin": null,
+    "offer_also": ["emi_or_bundle"]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "15K on a juicer or keep buying juice outside.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "AT-c48",
+    "product": "Althea cold-press juicer; 15K is the debated price",
+    "one_line": "A couple debate 15K for a juicer in a supermarket, a voiceover then sells the Althea as fresh juice with no chopping and a 30 second clean.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "face",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

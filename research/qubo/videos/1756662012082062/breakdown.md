@@ -4,12 +4,13 @@
 - Length, shape: 71.7 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: expert-style talking head opening, then product demo b-roll with voiceover
-- Ads using it: 5, earliest start 2026-10-30, total copies 8; links:
+- Ads using it: 6, earliest start 2026-10-30, total copies 9; links:
   - https://www.facebook.com/ads/library/?id=1859211195067641
   - https://www.facebook.com/ads/library/?id=3010177869346117
   - https://www.facebook.com/ads/library/?id=2326755088112721
   - https://www.facebook.com/ads/library/?id=1688019089779159
   - https://www.facebook.com/ads/library/?id=1128142260039107
+  - https://www.facebook.com/ads/library/?id=1835657900908613 (added 2026-12-03, Indian-air ad text)
 
 ## Script (verbatim)
 Speakers not assigned. Burned-in captions trusted over the machine text; 29-47 s was Devanagari or garbled and is romanised by me from captions and the first-pass English, so [?].
