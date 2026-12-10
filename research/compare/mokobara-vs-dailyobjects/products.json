@@ -11,8 +11,9 @@
   "artist_case": "Artist-collection phone cases",
   "node": "Node wireless chargers",
   "site_moko_other": "Slings, travel accessories, tracker",
-  "site_do_other": "Watch bands, chargers, stationery",
-  "accessories": "Laptop sleeves and a toiletry bag"
+  "site_do_other": "Chargers, cables, stationery",
+  "accessories": "Laptop sleeves and a toiletry bag",
+  "watch_strap": "Apple Watch straps"
  },
  "site": {
   "fetched": "2026-12-03",
@@ -53,17 +54,17 @@
   "B": [
    {
     "key": "bags",
-    "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499). Lunar Daypack ₹3,999",
+    "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499) on 3 and 10 Dec. Lunar Daypack ₹3,999. Puft Oversized Tote ₹3,999 (₹5,799) on 10 Dec",
     "url": "https://www.dailyobjects.com/pivot-taiga-backpack-basalt/dp?f=pid~BSLT-PVOT-TAIGA-BACKPACK"
    },
    {
     "key": "phone_case",
-    "claim": "Stack: \"a modular system of phone accessories\"; Red Dot 2026, iF Design 2026 and European Product Design Award 2025 named; Leatherette for iPhone 18 Pro ₹2,499",
+    "claim": "Stack: \"a modular system of phone accessories\"; Red Dot 2026, iF Design 2026 and European Product Design Award 2025 named; Leatherette for iPhone 18 Pro ₹2,499. On 10 Dec the Stack Clear page says \"6-month replacement for manufacturing or functionality defects\" and \"Free shipping on orders above ₹1199\"; the warranty policy says \"valid for upto six months\"",
     "url": "https://www.dailyobjects.com/collection?f=cname~stackecosystem,page~collection"
    },
    {
     "key": "power_bank",
-    "claim": "The Loop: \"Qi2-Certified MagSafe-Compatible\" in 5,000, 10,000 and 20,000 mAh; 10,000 mAh ₹5,999 (₹8,499), 4.6 from 553 reviews",
+    "claim": "The Loop: \"Qi2-Certified MagSafe-Compatible\" in 5,000, 10,000 and 20,000 mAh; 10,000 mAh ₹5,999 (₹8,499), 4.6 from 553 reviews, \"1-year replacement\" for defects on 10 Dec; no \"India's 1st\" line on the page",
     "url": "https://www.dailyobjects.com/wireless-charger/lp?f=cid~1809,type~powerbank"
    },
    {
@@ -87,13 +88,18 @@
     "url": "https://www.dailyobjects.com/"
    },
    {
+    "key": "watch_strap",
+    "claim": "The Apple Watch bands come in leather, nylon and steel; Natural Link Steel band ₹7,999 (₹9,999) on 10 Dec",
+    "url": "https://www.dailyobjects.com/watch-bands/apple/lp?f=b~apple,cid~1801"
+   },
+   {
     "key": "wallet",
     "claim": "The Analog RFID MagSafe card wallets, ₹2,499 and ₹2,999, plus men's and women's wallets; no sampled ad sells one",
     "url": "https://www.dailyobjects.com/card-wallets/lp?f=cid~1302"
    },
    {
     "key": "site_do_other",
-    "claim": "Watch bands, totes, crossbody and duffle bags, wireless chargers, stationery",
+    "claim": "Crossbody and duffle bags, wireless chargers, cables, stationery",
     "url": "https://www.dailyobjects.com/"
    },
    {
@@ -192,6 +198,36 @@
   "1664136018471636": "artist_case",
   "1145242458447678": "phone_case",
   "1136260058896288": "desk_organiser",
-  "2006853093331617": "power_bank"
+  "2006853093331617": "power_bank",
+  "1203842235922311": "bags",
+  "1157361287017297": "desk_organiser",
+  "1482953206505228": "phone_case",
+  "1967940064183987": "artist_case",
+  "29359608183690799": "bags",
+  "1416376058236916": "watch_strap",
+  "1157196883366959": "phone_case",
+  "1207373804952054": "phone_case",
+  "1138584999068622": "artist_case",
+  "1195972496127433": "artist_case",
+  "1525205849420475": "artist_case",
+  "4890818714471120": "artist_case",
+  "2299886357608339": "artist_case",
+  "1811992903406807": "artist_case",
+  "1831613031454110": "artist_case",
+  "29598784016449694": "power_bank",
+  "2432682180834425": "bags",
+  "2324256495020351": "power_bank",
+  "1698319615219893": "artist_case",
+  "3106605029683317": "artist_case",
+  "1333639465556099": "artist_case",
+  "2341225386422911": "phone_case",
+  "29439633295687811": "power_bank",
+  "1174513285102858": "phone_case",
+  "2877016102682128": "bags",
+  "1179699004400812": "node",
+  "2054484165508748": "bags",
+  "1562400939045335": "phone_case",
+  "1140280008918369": "bags",
+  "1494738322539368": "node"
  }
 }

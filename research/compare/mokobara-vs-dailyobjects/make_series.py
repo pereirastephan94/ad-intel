@@ -3,7 +3,8 @@ Every series follows research/<brand>/concepts.md "Series and recurring devices"
 (extras.json lists only three examples each), and each count is checked against the figure concepts.md gives
 (the script stops if one differs). DailyObjects' c22 has no write-up, so its one ad is added by library id.
 Shared devices that cut across ideas are read in lines on the page and kept out of the leaning score:
-Mokobara's "Fridayest of Fridays" ad text (12 ads), DailyObjects' silent films (15) and creator-style ad text (13).
+Mokobara's "Fridayest of Fridays" ad text (12 ads), DailyObjects' silent films (32 of 60), creator-style ad text (34)
+and re-listed ads (3 pairs). Third version, 10 Dec 2026: DailyObjects 60 ads, 57 ideas.
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -32,10 +33,6 @@ def by_c(c, prefix, nums):
 
 fridayest = [k for k in sorted(A) if "Fridayest of Fridays" in (A[k].get("body") or "")]
 assert len(fridayest) == 12  # shared ad text across three ideas: read in a line, not scored
-silent_b = ["1587769119420000", "28604292765855047", "1436336131960853", "2551011332075229", "1737526587462512",
-            "2147362132562237", "1145242458447678", "2118286432127187", "1486987706827415", "2515782665895946",
-            "2219639381939147", "2006853093331617", "1015591378165168", "1045706445147837", "1136260058896288"]
-assert len(silent_b) == 15 and all(k in B for k in silent_b)
 C22 = "3068383610032307"  # DailyObjects DCO ad with no video asset and no write-up (concepts.md c22)
 assert C22 in B and cb[C22] is None
 
@@ -64,32 +61,39 @@ series = {
          "note": "A warehouse animation and two fake content-warning cards that name no product and no price, only up to 60% off."},
     ],
     "B": [
-        {"name": "iPhone 18 case set", "ads": by_c(cb, "DO", [6, 7, 8, 9, 10, 11]),
-         "note": "Six ads to the iPhone 18 collection, started 14 Sep to 4 Nov 2026: two silent brand films live 70 days and four creator-style ads."},
-        {"name": "Loop power banks", "ads": by_c(cb, "DO", [17, 18, 19, 20, 21]) + [C22],
-         "note": "Six ads for one power bank, from an 81-second creator test to a silent climbing film, started 30 Sep to 5 Nov 2026; one has no write-up."},
-        {"name": "Array desk organiser", "ads": by_c(cb, "DO", [24, 25, 26, 27]),
-         "note": "Three films for one organiser in three colours, plus a desk build that uses it, started 16 Oct to 13 Nov 2026."},
-        {"name": "Stack ecosystem collection", "ads": by_c(cb, "DO", [12, 13, 14]),
-         "note": "Three ads to the Stack page, started 4 and 12 Nov 2026: a silent unboxing, a presenter and a creator's day."},
+        {"name": "Artist collections", "ads": by_c(cb, "DO", [15, 16, 31, 32, 33, 35, 37, 39, 40, 43, 45, 52, 56]),
+         "note": "Thirteen ads to five artists' case pages under The Art. The Artist. The Object.; eleven started 7 to 9 Dec 2026. Two artists speak on screen, one film is in Hindi, the rest are creator-style or silent."},
+        {"name": "Loop power banks", "ads": by_c(cb, "DO", [17, 18, 19, 20, 21, 44, 47]) + [C22],
+         "note": "Nine ads for one power bank, started 30 Sep to 9 Dec 2026: an 81-second creator test (re-listed on 8 Dec), a silent launch film that says India's 1st Qi2 Power Bank, monologues and silent demos; one has no write-up."},
+        {"name": "Stack ecosystem", "ads": by_c(cb, "DO", [12, 13, 14, 34, 36, 46, 48, 50]),
+         "note": "Eight ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days and silent films; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty."},
+        {"name": "iPhone 18 case set", "ads": by_c(cb, "DO", [6, 7, 8, 9, 10, 11, 55]),
+         "note": "Seven ads to the iPhone 18 collection, started 14 Sep to 8 Dec 2026: three brand films with no speech and four creator-style ads."},
+        {"name": "Array desk organiser", "ads": by_c(cb, "DO", [24, 25, 26, 27, 38]),
+         "note": "Four films for one organiser in red, slate grey, Sand and charcoal, plus a desk build that uses it, started 16 Oct to 9 Dec 2026."},
         {"name": "Pivot studio pack-ups", "ads": by_c(cb, "DO", [1, 2]),
-         "note": "Two silent studio films of a person packing a named Pivot backpack, one ad-text line, live 125 and 91 days: the two oldest bag ads."},
+         "note": "Two silent studio films of a person packing a named Pivot backpack, live 125 and 91 days, the two oldest bag ads; the Taiga film was re-listed as a new ad on 7 Dec."},
+        {"name": "Backpack creator films", "ads": by_c(cb, "DO", [41, 42, 53]),
+         "note": "Three silent creator-style backpack clips for the backpacks page, a red Taiga, a black Taiga and an unnamed brown bag, started 7 and 8 Dec 2026."},
+        {"name": "Node ecosystem", "ads": by_c(cb, "DO", [23, 49, 57]),
+         "note": "Three ads to the Node pages: a silent launch film live 70 days, a presenter explainer and a creator review from December."},
+        {"name": "Split-screen case clips", "ads": by_c(cb, "DO", [10, 36, 52]),
+         "note": "Three silent clips that set a case flat-lay beside outfit or travel footage, 2.5 to 15.8 seconds."},
         {"name": "Discount code", "ads": by_c(cb, "DO", [8, 17]),
-         "note": "One creator code in the ad text of a Loop test and a Stack case video, with no amount and no end date."},
+         "note": "One creator code in the ad text of three ads for two products (a Loop test, its re-list and a Stack case video), with no amount and no end date."},
         {"name": "What's in my bag", "ads": by_c(cb, "DO", [21, 30]),
          "note": "Two bag-reveal talking heads that link to the home page and name the brand little or never."},
         {"name": "Gifting pair", "ads": by_c(cb, "DO", [28, 29]),
          "note": "Two gifting ads started 4 and 5 Nov 2026, days before Diwali (8 Nov); only one says Diwali."},
-        {"name": "Artist-collection pair", "ads": by_c(cb, "DO", [15, 16]),
-         "note": "A silent Halloween scene and a 68-second Hindi film about a hand-painting artist, each to an artist's case page."},
     ],
 }
 
 expect = {"Holiday Sale cards": 14, "Going Places sale ads": 5, "Belle Tote films": 4, "Beetle Toggle creator videos": 2,
           "Black Friday receipt series": 9, "24k Mokogram collection": 8, "Black Friday voice reviews": 5,
           "Model cards with a struck price": 5, "Catalogue placeholders": 6, "Whole-store sale, no product": 3,
-          "iPhone 18 case set": 6, "Loop power banks": 6, "Array desk organiser": 4, "Stack ecosystem collection": 3,
-          "Pivot studio pack-ups": 2, "Discount code": 2, "What's in my bag": 2, "Gifting pair": 2, "Artist-collection pair": 2}
+          "Artist collections": 13, "Loop power banks": 9, "Stack ecosystem": 8, "iPhone 18 case set": 7,
+          "Array desk organiser": 5, "Pivot studio pack-ups": 3, "Backpack creator films": 3, "Node ecosystem": 3,
+          "Split-screen case clips": 3, "Discount code": 3, "What's in my bag": 2, "Gifting pair": 2}
 for side in ("A", "B"):
     for s in series[side]:
         n = len(s["ads"])

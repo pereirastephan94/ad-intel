@@ -6,7 +6,8 @@
    what build.py's wording ("first 30 in the Library's all-ads view") says.
 2. compute.py counts "launched in the last 30 days" against one snapshot date, but the ads were pulled on two dates
    (22 to 23 Nov and 8 Dec). Here an ad is recent when it had run 30 days or fewer on the day it was pulled
-   (its days_running), so DailyObjects and Mokobara's first 31 are read as of 23 Nov and Mokobara's 28 new as of 8 Dec.
+   (its days_running), so the first 30 or 31 of each brand are read as of 23 Nov, Mokobara's 28 new as of 8 Dec and
+   DailyObjects' 30 new (relevancy-sorted video view) as of 10 Dec.
 3. DailyObjects' artist film (DO-c16) is tagged face "celebrity_named" because its ad text names the artist it is about;
    nothing on the page should call him a celebrity, so the face is set to "presenter" (one person speaking on camera)
    in comparison.json only, as research/compare/cult-fit-vs-fitelo/face_note.py does for its pair.

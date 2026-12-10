@@ -125,16 +125,23 @@
  ],
  "B": [
   {
-   "name": "iPhone 18 case set",
+   "name": "Artist collections",
    "ads": [
-    "1082503661262265",
-    "1145242458447678",
-    "1737526587462512",
-    "2118286432127187",
-    "2147362132562237",
-    "4594272790820701"
+    "1138584999068622",
+    "1195972496127433",
+    "1333639465556099",
+    "1525205849420475",
+    "1664136018471636",
+    "1698319615219893",
+    "1811992903406807",
+    "1831613031454110",
+    "1967940064183987",
+    "2299886357608339",
+    "2515782665895946",
+    "3106605029683317",
+    "4890818714471120"
    ],
-   "note": "Six ads to the iPhone 18 collection, started 14 Sep to 4 Nov 2026: two silent brand films live 70 days and four creator-style ads."
+   "note": "Thirteen ads to five artists' case pages under The Art. The Artist. The Object.; eleven started 7 to 9 Dec 2026. Two artists speak on screen, one film is in Hindi, the rest are creator-style or silent."
   },
   {
    "name": "Loop power banks",
@@ -143,45 +150,96 @@
     "1788239835589553",
     "2006853093331617",
     "2219639381939147",
+    "2324256495020351",
     "28858961853760943",
+    "29439633295687811",
+    "29598784016449694",
     "3068383610032307"
    ],
-   "note": "Six ads for one power bank, from an 81-second creator test to a silent climbing film, started 30 Sep to 5 Nov 2026; one has no write-up."
+   "note": "Nine ads for one power bank, started 30 Sep to 9 Dec 2026: an 81-second creator test (re-listed on 8 Dec), a silent launch film that says India's 1st Qi2 Power Bank, monologues and silent demos; one has no write-up."
+  },
+  {
+   "name": "Stack ecosystem",
+   "ads": [
+    "1157196883366959",
+    "1174513285102858",
+    "1482953206505228",
+    "1486987706827415",
+    "1562400939045335",
+    "1668887338277124",
+    "2341225386422911",
+    "40409194465345644"
+   ],
+   "note": "Eight ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days and silent films; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty."
+  },
+  {
+   "name": "iPhone 18 case set",
+   "ads": [
+    "1082503661262265",
+    "1145242458447678",
+    "1207373804952054",
+    "1737526587462512",
+    "2118286432127187",
+    "2147362132562237",
+    "4594272790820701"
+   ],
+   "note": "Seven ads to the iPhone 18 collection, started 14 Sep to 8 Dec 2026: three brand films with no speech and four creator-style ads."
   },
   {
    "name": "Array desk organiser",
    "ads": [
     "1045706445147837",
     "1136260058896288",
+    "1157361287017297",
     "1626584954996932",
     "28976750415325681"
    ],
-   "note": "Three films for one organiser in three colours, plus a desk build that uses it, started 16 Oct to 13 Nov 2026."
-  },
-  {
-   "name": "Stack ecosystem collection",
-   "ads": [
-    "1486987706827415",
-    "1668887338277124",
-    "40409194465345644"
-   ],
-   "note": "Three ads to the Stack page, started 4 and 12 Nov 2026: a silent unboxing, a presenter and a creator's day."
+   "note": "Four films for one organiser in red, slate grey, Sand and charcoal, plus a desk build that uses it, started 16 Oct to 9 Dec 2026."
   },
   {
    "name": "Pivot studio pack-ups",
    "ads": [
     "1587769119420000",
+    "2054484165508748",
     "28604292765855047"
    ],
-   "note": "Two silent studio films of a person packing a named Pivot backpack, one ad-text line, live 125 and 91 days: the two oldest bag ads."
+   "note": "Two silent studio films of a person packing a named Pivot backpack, live 125 and 91 days, the two oldest bag ads; the Taiga film was re-listed as a new ad on 7 Dec."
+  },
+  {
+   "name": "Backpack creator films",
+   "ads": [
+    "1140280008918369",
+    "2432682180834425",
+    "2877016102682128"
+   ],
+   "note": "Three silent creator-style backpack clips for the backpacks page, a red Taiga, a black Taiga and an unnamed brown bag, started 7 and 8 Dec 2026."
+  },
+  {
+   "name": "Node ecosystem",
+   "ads": [
+    "1015591378165168",
+    "1179699004400812",
+    "1494738322539368"
+   ],
+   "note": "Three ads to the Node pages: a silent launch film live 70 days, a presenter explainer and a creator review from December."
+  },
+  {
+   "name": "Split-screen case clips",
+   "ads": [
+    "1145242458447678",
+    "1174513285102858",
+    "1831613031454110"
+   ],
+   "note": "Three silent clips that set a case flat-lay beside outfit or travel footage, 2.5 to 15.8 seconds."
   },
   {
    "name": "Discount code",
    "ads": [
     "1082503661262265",
+    "2324256495020351",
     "28858961853760943"
    ],
-   "note": "One creator code in the ad text of a Loop test and a Stack case video, with no amount and no end date."
+   "note": "One creator code in the ad text of three ads for two products (a Loop test, its re-list and a Stack case video), with no amount and no end date."
   },
   {
    "name": "What's in my bag",
@@ -198,14 +256,6 @@
     "1140221508518281"
    ],
    "note": "Two gifting ads started 4 and 5 Nov 2026, days before Diwali (8 Nov); only one says Diwali."
-  },
-  {
-   "name": "Artist-collection pair",
-   "ads": [
-    "1664136018471636",
-    "2515782665895946"
-   ],
-   "note": "A silent Halloween scene and a 68-second Hindi film about a hand-painting artist, each to an artist's case page."
   }
  ]
 }
