@@ -1,5 +1,5 @@
 """Checks every figure used in perspectives.json against comparison.json, series.json, the ads and their
-write-ups (runbook step 6). Refresh of 8 Dec 2026 (Atomberg 60 ads, Qubo 42).
+write-ups (runbook step 6). Refresh of 10 Dec 2026 (Atomberg 77 ads on 54 ideas, Qubo 55 on 34).
 Usage: python3 check_figures.py   (prints each check; exits non-zero if any fails)"""
 import datetime as dt
 import json
@@ -48,137 +48,179 @@ def ser(k, name):
     return next(s for s in S[k] if s["name"] == name)["ads"]
 
 
-new = [l for l in sel("A") if ads[l]["start_date"] >= "2026-12-01"]
-# ---- sample
-ok("Sample sizes", (C["meta"]["brands"]["A"]["n"], C["meta"]["brands"]["A"]["n_video"], C["meta"]["brands"]["A"]["n_image"],
-                    C["meta"]["brands"]["B"]["n"]), (60, 54, 6, 42))
-ok("Atomberg ideas, max ads per idea", (len({ads[l]["tags"]["concept_id"] for l in sel("A")}),
-                                        max(Counter(ads[l]["tags"]["concept_id"] for l in sel("A")).values())), (45, 4))
-ok("Atomberg new ads, ideas, dates", (len(new), len({ads[l]["tags"]["concept_id"] for l in new}),
-                                      min(ads[l]["start_date"] for l in new), max(ads[l]["start_date"] for l in new),
-                                      sorted({int(ads[l]["days"]) for l in new})), (30, 19, "2026-12-03", "2026-12-08", [1, 4, 5]))
-first = [l for l in sel("A") if dt.date.fromisoformat(ads[l]["start_date"]) + dt.timedelta(days=int(ads[l]["days"])) == dt.date(2026, 11, 20)]
-ok("Atomberg first view: 30 ads, 29 video 1 image", (len(first), Counter(ads[l]["medium"] for l in first)), (30, Counter(video=29, image=1)))
-ok("Top 30 line A", C["meta"]["brands"]["A"]["top30_all"], {"video": 29, "image": 1, "n": 30})
-ok("Qubo newest start", max(ads[l]["start_date"] for l in sel("B")), "2026-11-17")
-# ---- locks
+def read_on(a):
+    return dt.date.fromisoformat(a["start_date"]) + dt.timedelta(days=int(a["days"]))
+
+
+def ser_ids(k, name):
+    return next(s for s in S[k] if s["name"] == name)["ads"]
+
+
+P = json.loads((H / "perspectives.json").read_text())
+ptxt = json.dumps(P, ensure_ascii=False)
+# ---- sample and views
+ok("Sample sizes", tuple(C["meta"]["brands"][k][f] for k in "AB" for f in ("n", "n_video", "n_image")), (77, 71, 6, 55, 42, 13))
+ok("Ideas", (len({ads[l]["tags"]["concept_id"] for l in sel("A")}), len({ads[l]["tags"]["concept_id"] for l in sel("B")})), (54, 34))
+ok("Max ads per idea", (max(Counter(ads[l]["tags"]["concept_id"] for l in sel("A")).values()),
+                        max(Counter(ads[l]["tags"]["concept_id"] for l in sel("B")).values())), (4, 9))
+ok("Read dates A", Counter(str(read_on(ads[l])) for l in sel("A")),
+   Counter({"2026-11-20": 30, "2026-12-08": 20, "2026-12-09": 10 + 0, "2026-12-10": 16, "2026-12-11": 1}))
+ok("Read dates B", Counter(str(read_on(ads[l])) for l in sel("B")), Counter({"2026-11-20": 42, "2026-12-10": 13}))
+asc_A = [l for l in sel("A") if read_on(ads[l]) == dt.date(2026, 12, 10) and "video" not in ads[l]["sample_views"]]
+vid_A = [l for l in sel("A") if set(ads[l]["sample_views"]) == {"video"}]
+ok("Atomberg 10 Dec: 7 lowest-impressions, 10 video relevancy", (len(asc_A), len(vid_A)), (7, 10))
+ok("Atomberg video relevancy ads started 9 or 10 Dec", {ads[l]["start_date"] for l in vid_A}, {"2026-12-09", "2026-12-10"})
+cs = {b: json.loads((R / b / "crawl-state.json").read_text()) for b in ("atomberg", "qubo")}
+ok("Crawl log: Atomberg asc 7 new, video relevancy 10 new; Qubo asc 13 new, video relevancy 0",
+   (any("total_impressions\",\"dir\":\"asc\"} -> 30 ads (window total 288), 7 new" in l for l in cs["atomberg"]["log"]),
+    any("relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 30 ads (window total 221), 10 new" in l for l in cs["atomberg"]["log"]),
+    any("\"dir\":\"asc\"} -> 30 ads (window total 98), 13 new" in l for l in cs["qubo"]["log"]),
+    any("\"media\":\"video\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads" in l for l in cs["qubo"]["log"])),
+   (True, True, True, True))
+ok("Image-only tries: Atomberg 9, Qubo 10", (sum(1 for d in cs["atomberg"]["done"] if d.get("media") == "image" and not d.get("sort")),
+                                              sum(1 for d in cs["qubo"]["done"] if d.get("media") == "image" and not d.get("sort"))), (9, 10))
+ok("Totals 308 and 98, unseen 231", (cs["atomberg"]["total"], cs["qubo"]["total"], 308 - 77), (308, 98, 231))
+ok("Top 30 lines", (C["meta"]["brands"]["A"]["top30_all"], C["meta"]["brands"]["B"]["top30_all"]),
+   ({"video": 29, "image": 1, "n": 30}, {"video": 18, "image": 12, "n": 30}))
+ok("Creatives (made against sent)", (C["creatives"]["A"], C["creatives"]["B"]),
+   ({"ads": 77, "versions": 92, "video_ads": 71, "videos": 66, "image_ads": 6, "images": 6},
+    {"ads": 55, "versions": 80, "video_ads": 42, "videos": 25, "image_ads": 13, "images": 9}))
+ok("New ads on old videos: AT-c01 and AT-c17 two ads each on one video; QB-c27 six on one",
+   (len({ads[l]["asset"] for l in sel("A", cid="AT-c01")}), len({ads[l]["asset"] for l in sel("A", cid="AT-c17")}),
+    len(sel("B", cid="QB-c27")), len({ads[l]["asset"] for l in sel("B", cid="QB-c27")})), (1, 1, 6, 1))
+# ---- products
+ok("Products A", Counter(ads[l]["product_key"] for l in sel("A")),
+   Counter(mixer_grinder=24, water_purifier=16, pedestal_fan=8, ceiling_fan=7, hand_blender=6, wall_fan=4, nutri_blender=3,
+           cold_press_juicer=3, smart_lock=2, exhaust_fan=2, catalogue_card=2))
+ok("Products B", Counter(ads[l]["product_key"] for l in sel("B")),
+   Counter(air_purifier=13, smart_lock=13, security_camera=10, room_heater=9, dashcam=6, video_doorbell=3, security_bundle=1))
+ok("Every idea maps to one product", max(len({ads[l]["product_key"] for l in sel(k) if ads[l]["tags"]["concept_id"] == c})
+                                         for k in "AB" for c in {ads[l]["tags"]["concept_id"] for l in sel(k)}), 1)
+# ---- locks (focus)
 lockA, lockB = sel("A", product_key="smart_lock"), sel("B", product_key="smart_lock")
-ok("Atomberg lock ads, versions, language, start", (len(lockA), sum(int(ads[l]["versions"]) for l in lockA),
-                                                   {ads[l]["tags"]["language"] for l in lockA}, {ads[l]["start_date"] for l in lockA}),
-   (2, 3, {"hinglish"}, {"2026-09-08"}))
-ok("No lock ad among Atomberg's 30 newest", [l for l in new if ads[l]["product_key"] == "smart_lock"], [])
-ok("Qubo lock ads, all English", (len(lockB), {ads[l]["tags"]["language"] for l in lockB}), (13, {"english"}))
+ok("Atomberg lock ads, versions, language", (len(lockA), sum(int(ads[l]["versions"]) for l in lockA), {ads[l]["tags"]["language"] for l in lockA}), (2, 3, {"hinglish"}))
+ok("Qubo lock ads, all English, none new", (len(lockB), {ads[l]["tags"]["language"] for l in lockB}, max(ads[l]["start_date"] for l in lockB) < "2026-11"), (13, {"english"}, True))
 ok("Lock ads with a person to camera, both", sum(1 for l in lockA + lockB if ads[l]["row"] == "V1"), 0)
 ok("Qubo lock ads with unfilled brand", sum(1 for l in lockB if "{{product.brand}}" in ads[l]["body"]), 10)
 ok("Qubo lock ads started in 2025", sum(1 for l in lockB if ads[l]["start_date"].startswith("2025")), 11)
-cards = ser("B", "Smart lock catalogue cards")
+cards = ser_ids("B", "Smart lock catalogue cards")
 ok("Lock catalogue set", (len(cards), sum(1 for l in cards if ads[l]["medium"] == "image"),
-                          min(int(ads[l]["days"]) for l in cards), max(int(ads[l]["days"]) for l in cards),
-                          {ads[l]["start_date"][:4] for l in cards}), (10, 8, 373, 605, {"2025"}))
+                          min(int(ads[l]["days"]) for l in cards), max(int(ads[l]["days"]) for l in cards)), (10, 8, 373, 605))
 ok("Atomberg image ads by product, none a lock", Counter(ads[l]["product_key"] for l in sel("A", medium="image")),
    Counter(hand_blender=3, catalogue_card=2, water_purifier=1))
 bdA = bd("1768856481309545")
 ok("Lock film: product at 25 s of 71.5, no end card", ("71.5 s" in bdA, "product at 25 s" in bdA, "no end card" in bdA), (True, True, True))
-ok("Lock text says 6 ways; four named, five icons", (all("6 ways" in ads[l]["body"] for l in lockA), "the voice names four" in bdA), (True, True))
+ok("Lock text says 6 ways; four named", (all("6 ways" in ads[l]["body"] for l in lockA), "the voice names four" in bdA), (True, True))
 ok("Warranty 3 Years and 2+ Years card pairs", (len(sel("B", cid="QB-c08")), len(sel("B", cid="QB-c09"))), (2, 2))
-# ---- series and ideas
-dont = ser("B", "Don't buy X reverse-psychology lists")
-ok("Don't buy series", (len(dont), max(int(ads[l]["days"]) for l in dont), sorted({ads[l]["product_key"] for l in dont})),
-   (4, 154, ["air_purifier", "dashcam", "security_camera"]))
+# ---- series, ideas, leaning
+dont = ser_ids("B", "Don't buy X reverse-psychology lists")
+ok("Don't buy series", (len(dont), max(int(ads[l]["days"]) for l in dont)), (4, 154))
 c04 = sel("B", cid="QB-c04")
 ok("Four-customer film days", int(ads[c04[0]]["days"]), 620)
 for q in ["The installation process was very easy", "We are able to kind of provide remote access to maids",
           "Same goes with the gardener", "And it has different logs so that's definitely makes it more secure",
           "the rose gold finish was very premium"]:
     ok(f"quote in customer film: {q[:30]}", q in ads[c04[0]]["transcript"], True)
-tech = ser("A", "Technician and AMC trust (Intellon)")
-ok("Technician series", (len(tech), max(int(ads[l]["days"]) for l in tech)), (4, 242))
-gag = ser("A", "Gag box, then the real product")
-ok("Gag series", (len(gag), max(int(ads[l]["days"]) for l in gag), len({ads[l]["product_key"] for l in gag})), (2, 178, 2))
+tech = ser_ids("A", "Technician and AMC trust (Intellon)")
+ok("Technician series: ads, longest, to camera", (len(tech), max(int(ads[l]["days"]) for l in tech), sum(1 for l in tech if ads[l]["row"] == "V1")), (5, 242, 3))
+gag = ser_ids("A", "Gag box, then the real product")
+ok("Gag series", (len(gag), max(int(ads[l]["days"]) for l in gag), len({ads[l]["product_key"] for l in gag})), (3, 197, 2))
+ok("AutoMatka ad from 27 May", ads["2103045740590870"]["start_date"], "2026-05-27")
 nani = sel("A", cid="AT-c34")
 ok("Nani review: ads, versions, cuts, start", (len(nani), sum(int(ads[l]["versions"]) for l in nani), len({ads[l]["asset"] for l in nani}),
-                                              {ads[l]["start_date"] for l in nani}, ads["1486010713665550"]["headline"]),
-   (4, 5, 3, {"2026-12-04"}, "Nani Approves Of Atomberg!"))
-ok("Person to camera among 30 newest", sum(1 for l in new if ads[l]["row"] == "V1"), 9)
-lean = C["lean"]["A"]["all"]["series"]
-ok("Leaning: first two series", [s["name"] for s in lean[:2]], ["Saving line on pedestal and wall fans", "Technician and AMC trust (Intellon)"])
-ok("Saving line series size and products", (len(ser("A", "Saving line on pedestal and wall fans")),
-                                            Counter(ads[l]["product_key"] for l in ser("A", "Saving line on pedestal and wall fans"))),
-   (11, Counter(pedestal_fan=8, wall_fan=3)))
-ok("₹400 in every saving-line ad", all("400" in txt(ads[l]) + json.dumps(ads[l]["tags"], ensure_ascii=False) for l in ser("A", "Saving line on pedestal and wall fans")), True)
-zen = ser("A", "Zenova regional demo set")
-langA_v = Counter(ads[l]["tags"]["language"] for l in sel("A", medium="video"))
-ok("Zenova regional set: 4 Tamil or Telugu", sum(1 for l in zen if ads[l]["tags"]["language"].startswith("regional")), 4)
-ok("Atomberg video languages", dict(langA_v), {"hinglish": 38, "regional:tamil": 5, "regional:telugu": 3, "english": 6, "unclear": 2})
-ok("Atomberg regional ads all before December", max(ads[l]["start_date"] for l in sel("A") if ads[l]["tags"]["language"].startswith("regional")) < "2026-12", True)
-ok("Qubo video languages", dict(Counter(ads[l]["tags"]["language"] for l in sel("B", medium="video"))), {"hinglish": 19, "english": 11})
-ok("Image ad languages", (Counter(ads[l]["tags"]["language"] for l in sel("A", medium="image")),
-                          Counter(ads[l]["tags"]["language"] for l in sel("B", medium="image"))), (Counter(english=6), Counter(english=12)))
-# ---- now and timing
-nowA, nowB = C["now"]["A"]["ad_ids"], C["now"]["B"]["ad_ids"]
-ok("Atomberg now: the 30 newest", sorted(nowA), sorted(new))
-ok("Atomberg newest by product", Counter(ads[l]["product_key"] for l in new),
-   Counter(mixer_grinder=9, hand_blender=6, pedestal_fan=5, nutri_blender=3, wall_fan=3, catalogue_card=2, exhaust_fan=1, water_purifier=1))
-ok("Atomberg newest on 4 Dec", sum(1 for l in new if ads[l]["start_date"] == "2026-12-04"), 14)
-ok("Kitchen among newest", sum(1 for l in new if ads[l]["product_key"] in {"mixer_grinder", "hand_blender", "nutri_blender", "catalogue_card"}), 20)
-ok("Qubo now", sorted((ads[l]["tags"]["concept_id"], ads[l]["start_date"]) for l in nowB),
-   [("QB-c02", "2026-11-11"), ("QB-c03", "2026-11-11"), ("QB-c12", "2026-11-17"), ("QB-c25", "2026-11-16"), ("QB-c26", "2026-11-16")])
-ok("Diwali skit: 3 ads, 4 Dec, says Diwali", (len(DI := sel("A", cid="AT-c36")), {ads[l]["start_date"] for l in DI},
-                                             sum(1 for l in DI if re.search("diwali", txt(ads[l]), re.I))), (3, {"2026-12-04"}, 2))
-ok("Diwali to 4 Dec, days", (dt.date(2026, 12, 4) - dt.date(2026, 11, 8)).days, 26)
-nov = [l for l in sel("A") if "2026-11-04" <= ads[l]["start_date"] <= "2026-11-06"]
-ok("Atomberg 4 to 6 Nov ads", len(nov), 5)
-cl = [c for c in C["clusters"]["B"] if c["from"] == "2026-10-27"][0]
-ok("Qubo 27 Oct to 3 Nov cluster", (cl["to"], cl["n"], cl["products"].get("air_purifier")), ("2026-11-03", 9, 7))
-ok("27 Oct and 3 Nov, days before Diwali", ((dt.date(2026, 11, 8) - dt.date(2026, 11, 3)).days, (dt.date(2026, 11, 8) - dt.date(2026, 10, 27)).days), (5, 12))
-pur = ser("B", "Purifier winter push")
-ok("Purifier push size, earliest", (len(pur), min(ads[l]["start_date"] for l in pur)), (6, "2026-10-16"))
-# ---- destinations
-host = lambda u: "amazon.in" if "amazon.in" in u else "home" if u.split("?")[0].rstrip("/").endswith("atomberg.com") else "atomberg.com" if "atomberg.com" in u else "other"
-ok("Atomberg destinations", Counter(host(a["landing_url"]) for a in RA.values()), Counter({"atomberg.com": 57, "home": 2, "amazon.in": 1}))
-ok("Zenova ad on the Zenova Fresh page", [k for k, a in RA.items() if "zenova-fresh" in a["landing_url"]], ["1698370861801140"])
-ok("Qubo destinations", Counter("quboworld.com" if "quboworld.com" in a["landing_url"] else "other" for a in RB.values()), Counter({"quboworld.com": 42}))
-ok("Qubo lock landing pages", Counter(RB[l]["landing_url"].split("?")[0].rsplit("/", 1)[-1] for l in lockB), Counter({"smart-locks": 11, "smart-door-lock-select-black": 2}))
-ok("Atomberg lock landing", {RA[l]["landing_url"] for l in lockA}, {"https://atomberg.com/smart-lock-sl-1"})
-# ---- contradictions and stop items (Atomberg)
+                                              {ads[l]["start_date"] for l in nani}), (4, 5, 3, {"2026-12-04"}))
+ok("Atomberg person to camera, video", (len(sel("A", row="V1")), len(sel("A", medium="video"))), (18, 71))
+leanA = C["lean"]["A"]["all"]["series"]
+ok("Atomberg leaning: first three series", [(s["name"], s["n"], s["longest_days"]) for s in leanA[:3]],
+   [("Saving line on pedestal and wall fans", 12, 168), ("Technician and AMC trust (Intellon)", 5, 242), ("Gag box, then the real product", 3, 197)])
+zd, rs = ser_ids("A", "Zenova December set"), ser_ids("A", "Rishta skit and showroom presenter (Zenova)")
+ok("December mixer sets: 8 and 6 ads, one headline, longest days", (len(zd), len(rs), {ads[l]["headline"] for l in zd + rs},
+                                                                    max(int(ads[l]["days"]) for l in zd), max(int(ads[l]["days"]) for l in rs), min(int(ads[l]["days"]) for l in zd + rs)),
+   (8, 6, {"Upgrade to Atomberg's BLDC Mixer Grinder"}, 4, 1, 1))
+ok("Largest series is the highest-scoring one (page says biggest)", max(s["n"] for s in leanA) == leanA[0]["n"], True)
+ok("Saving line series size and products", Counter(ads[l]["product_key"] for l in ser_ids("A", "Saving line on pedestal and wall fans")),
+   Counter(pedestal_fan=8, wall_fan=4))
+ok("₹400 in every saving-line ad", all("400" in txt(ads[l]) + json.dumps(ads[l]["tags"], ensure_ascii=False) + bd(ads[l]["asset"]) for l in ser_ids("A", "Saving line on pedestal and wall fans")), True)
+ok("Qubo leaning: first series", (C["lean"]["B"]["all"]["series"][0]["name"], C["lean"]["B"]["all"]["series"][0]["n"]), ("Smart lock catalogue cards", 10))
+heat = sel("B", cid="QB-c32")
+ok("Heater test: ads, versions, assets, dates, days, row", (len(heat), sum(int(ads[l]["versions"]) for l in heat), len({ads[l]["asset"] for l in heat}),
+                                                           sorted({ads[l]["start_date"] for l in heat}), sorted({int(ads[l]["days"]) for l in heat}), {ads[l]["row"] for l in heat}),
+   (9, 21, 1, ["2026-12-08", "2026-12-09"], [1, 2], {"V1"}))
+ok("Heater idea not in the listed five (scores below older ideas)", "QB-c32" in [x["idea"] for x in C["lean"]["B"]["all"]["top"]], False)
+hb = (R / "qubo" / "videos" / "1005232735533523" / "breakdown.md").read_text()
+ok("Heater 30% and smart plug in the write-up (not in the machine transcript)",
+   ("approximately 30% less electricity" in hb, "smart plug" in hb, "no readable kWh" in hb, "30%" in (ads[heat[0]]["transcript"] or "")), (True, True, True, False))
+ok("Heater ad text lists the four unsaid features", all(all(f in ads[l]["body"] for f in ("70° swing", "4 heating modes", "12-hour timer", "Tip-over")) for l in heat), True)
+ok("Q450: 330 CADR text, compact link, two Q450 landing pages", (all("330 CADR" in ads[l]["body"] for l in sel("B", cid="QB-c33")),
+                                                                 "compact" in ads["1573380394818838"]["link_description"],
+                                                                 {RB[l]["landing_url"].split("/")[-1] for l in sel("B", cid={"QB-c33", "QB-c34"})}),
+   (True, True, {"q450-smart-air-purifier", "q450-air-purifier-q450-filter-combo"}))
+ok("Combo card: ₹3,000 and 2 years", ("₹3,000" in ads["1573380394818838"]["body"], "2 years" in ads["1573380394818838"]["body"]), (True, True))
+sq = (R / "qubo" / "site.md").read_text()
+ok("Qubo site.md: Q450 300 m3/h, heater no saving figure", ('"300 m3/h CADR"' in sq, "No electricity-saving figure" in sq), (True, True))
+sa = (R / "atomberg" / "site.md").read_text()
+ok("Atomberg site.md: Althea ₹14,999", "₹14,999 (₹21,999)" in sa, True)
+ok("Althea 15K in the couple's ad", "15K" in bd(ads[sel("A", cid="AT-c48")[0]]["asset"]), True)
+# ---- Atomberg contradictions and stops
+for l in ["1494601506115953", "1754539192680425", "2156801711636525", "2647846785717110", "1589347576554298", "3692540840911606"]:
+    a = ads[l]
+    ok(f"c49/c50 {l}: text has 3-Year Warranty and jar lock, voice no 3 years",
+       ("3-Year Warranty" in a["body"], bool(re.search("jar.?lock", a["body"], re.I)), bool(re.search(r"saal|year", a["transcript"] or "", re.I))), (True, True, False))
+ok("Rishta: 750 to 1000 watt, scam, 550", all(x in bd("1214815787879004") for x in ("750 se 1000 watt", "scam", "550 watt")), True)
+ok("Lock detection spoken in the 3 showroom cuts, in no rishta cut", [l for l in ["2647846785717110", "1589347576554298", "3692540840911606"] + ["1494601506115953", "1754539192680425", "2156801711636525"]
+                                                     if "lock detection" in bd(ads[l]["asset"]).split("## ")[1]], ["2647846785717110", "1589347576554298", "3692540840911606"])
 for a_ in ["1177977108496049", "1806935250594030", "1837495070515641"]:
     b = bd(a_)
     ok(f"c32 {a_}: 1000W* and 2+1* captures, 3 saal spoken", ('"Grinds every ingredient that a 1000W* mixer can"' in b, '"2+1* Year Warranty"' in b, "3 saal ki warranty" in b), (True, True, True))
-ok("c32 asset of first stop ad", ads["1164191323007732"]["asset"], "1177977108496049")
-for a_ in ["1519715590023471", "1612363910647058"]:
-    b = bd(a_)
-    ok(f"c35 {a_}: 550 watt, 750 ya 1000 watt, 3 saal", ("550 watt" in b, "750 ya 1000 watt" in b, "3 saal ki warranty" in b), (True, True, True))
-ok("c35 order screen ₹7,399", all(re.search(r"7,399", txt(ads[l]) + json.dumps(ads[l]["tags"], ensure_ascii=False)) for l in sel("A", cid="AT-c35")), True)
-ok("c36 says 550 W", all("550" in txt(ads[l]) or "550 watt" in bd(ads[l]["asset"]) for l in sel("A", cid="AT-c36")[:1]), True)
-ok("Shared Zenova ad text says 3-Year Warranty", all("3-Year Warranty" in ads[l]["body"] for l in sel("A", cid={"AT-c32", "AT-c35", "AT-c36"})), True)
-ok("Velza 20 s: reviewer says cut off after 20 seconds", "cut off after 20 seconds" in ads["1691521475936945"]["transcript"], True)
-ok("Velza 20 s: presenter line", "20 sec auto cut-off" in bd("1673614004351449"), True)
-st = json.loads((R / "atomberg" / "statics" / "1460767229368871.tags.json").read_text())
-ok("Velza image: 20-sec auto cut-off", bool(re.search(r"20.?sec", json.dumps(st), re.I)), True)
-ok("Zephyr 1 minute: c37 and c38", ("1 minute auto cut off" in ads["1515037817397216"]["transcript"], "after a minute it automatically shuts down" in ads["1092527247145312"]["transcript"]), (True, True))
+ok("TDS 300 rule in one ad only", [l for l in sel("A") if re.search(r"TDS 300|300 se", bd(ads[l]["asset"]) if ads[l]["asset"] else "")], ["1443134857996098"])
 ok("Intellon by TDS in ad text", "based on your water's TDS" in ads["1687402423176618"]["body"], True)
 ok("Telugu voice: TDS alone", "TDS okkate water quality ni decide" in ads["1393478602160610"]["transcript"], True)
-ok("₹1,500 ceiling ads", sorted(ser("A", "₹1,500 a year on ceiling fans")), sorted(["903369339373221", "1322308182660958", "1707854647238748"]))
-# ---- Qubo side (unchanged sample)
+w = bd("2312509616168619")
+ok("Wall fan c54: summer in voice, season in text", ("summer ke liye 400" in w, "every season" in ads["982554518140882"]["body"]), (True, True))
+ok("Velza 20 s and Zephyr 1 minute", ("cut off after 20 seconds" in ads["1691521475936945"]["transcript"], "1 minute auto cut off" in ads["1515037817397216"]["transcript"]), (True, True))
+ok("No price in the 17 Atomberg ads read 10 Dec (ad text)", [l for l in asc_A + vid_A if re.search(r"(?<!up to )(₹\s?\d|Rs\.?\s?\d)", txt(ads[l]))], [])
+ok("₹1,500 ceiling ads", sorted(ser_ids("A", "₹1,500 a year on ceiling fans")), sorted(["903369339373221", "1322308182660958", "1707854647238748"]))
+# ---- Qubo other
 ok("AI Guard free said aloud", "free" in ads["1140748798813160"]["transcript"].lower(), True)
 freeB = [l for l in sel("B") if re.search(r"free install", txt(ads[l]) + json.dumps(ads[l]["tags"]), re.I)]
-ok("Qubo ads saying free installation", Counter(ads[l]["tags"]["concept_id"] for l in freeB),
-   Counter({"QB-c08": 2, "QB-c09": 2, "QB-c10": 1, "QB-c11": 1, "QB-c02": 1, "QB-c03": 1}))
+ok("Qubo ads saying free installation", len(freeB), 8)
 ok("Atomberg ads saying free installation", [l for l in sel("A") if re.search(r"free install", txt(ads[l]), re.I)], [])
-ok("Qubo prices shown or said", sorted(["1088717086222561", "1011962618598558", "1828691691913803", "1068646366168711", "1158325139855724"]),
-   sorted(sel("B", cid={"QB-c18", "QB-c10", "QB-c01", "QB-c24", "QB-c31"})))
-ok("25,000 over 8 years spoken", bool(re.search(r"25,?000|pachchis hazaar|25 thousand|पच्छिस हजार", ads["1100991832415673"]["transcript"], re.I)), True)
-ok("filter saste line", "फिल्टर सबस्ते" in ads["1397233215855053"]["transcript"], True)
 intel = sel("A", product_key="water_purifier")
-ok("Intellon ads, ideas, person to camera", (len(intel), len({ads[l]["tags"]["concept_id"] for l in intel}), sum(1 for l in intel if ads[l]["row"] == "V1")), (11, 10, 4))
+ok("Intellon ads, ideas, person to camera", (len(intel), len({ads[l]["tags"]["concept_id"] for l in intel}), sum(1 for l in intel if ads[l]["row"] == "V1")), (16, 13, 5))
 airp = sel("B", product_key="air_purifier")
 ok("Qubo purifier ads, ideas, presenters, smoke demo", (len(airp), len({ads[l]["tags"]["concept_id"] for l in airp}),
-                                                        sum(1 for l in airp if ads[l]["row"] == "V1"), len(sel("B", cid="QB-c27"))), (9, 5, 3, 5))
-ok("Creatives", (C["creatives"]["A"], C["creatives"]["B"]),
-   ({"ads": 60, "versions": 74, "video_ads": 54, "videos": 51, "image_ads": 6, "images": 6},
-    {"ads": 42, "versions": 54, "video_ads": 30, "videos": 23, "image_ads": 12, "images": 8}))
-# ---- rendered page: every number in the plans appears where the basis points
-P = json.loads((H / "perspectives.json").read_text())
+                                                        sum(1 for l in airp if ads[l]["row"] == "V1"), len(sel("B", cid="QB-c27"))), (13, 7, 3, 6))
+ok("Purifier push", (len(ser_ids("B", "Purifier winter push")), min(ads[l]["start_date"] for l in ser_ids("B", "Purifier winter push"))), (7, "2026-10-16"))
+# ---- language, timing, destination, now
+ok("Atomberg video languages", dict(Counter(ads[l]["tags"]["language"] for l in sel("A", medium="video"))),
+   {"hinglish": 51, "english": 10, "regional:tamil": 5, "regional:telugu": 3, "unclear": 2})
+ok("Qubo video languages", dict(Counter(ads[l]["tags"]["language"] for l in sel("B", medium="video"))), {"hinglish": 31, "english": 11})
+ok("Image ad languages", (Counter(ads[l]["tags"]["language"] for l in sel("A", medium="image")), Counter(ads[l]["tags"]["language"] for l in sel("B", medium="image"))),
+   (Counter(english=6), Counter(english=13)))
+ok("Atomberg regional ads all before December", max(ads[l]["start_date"] for l in sel("A") if ads[l]["tags"]["language"].startswith("regional")) < "2026-12", True)
+nowA, nowB = C["now"]["A"]["ad_ids"], C["now"]["B"]["ad_ids"]
+ok("Atomberg now: 42 from 26 Nov, by product", (len(nowA), min(ads[l]["start_date"] for l in nowA), Counter(ads[l]["product_key"] for l in nowA)),
+   (42, "2026-11-26", Counter(mixer_grinder=15, hand_blender=6, pedestal_fan=5, water_purifier=4, cold_press_juicer=3, wall_fan=3, nutri_blender=3, catalogue_card=2, exhaust_fan=1)))
+ok("Kitchen among Atomberg now", sum(1 for l in nowA if ads[l]["product_key"] in {"mixer_grinder", "hand_blender", "nutri_blender", "cold_press_juicer", "catalogue_card"}), 29)
+ok("Qubo now: 17 from 11 Nov, by product", (len(nowB), min(ads[l]["start_date"] for l in nowB), Counter(ads[l]["product_key"] for l in nowB)),
+   (17, "2026-11-11", Counter(room_heater=9, air_purifier=3, dashcam=2, video_doorbell=2, security_camera=1)))
+ok("Diwali skit: 3 ads, 4 Dec, 2 say Diwali", (len(DI := sel("A", cid="AT-c36")), {ads[l]["start_date"] for l in DI},
+                                              sum(1 for l in DI if re.search("diwali", txt(ads[l]), re.I))), (3, {"2026-12-04"}, 2))
+ok("Diwali to 4 Dec, days", (dt.date(2026, 12, 4) - dt.date(2026, 11, 8)).days, 26)
+ok("Atomberg 4 to 6 Nov ads", len([l for l in sel("A") if "2026-11-04" <= ads[l]["start_date"] <= "2026-11-06"]), 7)
+cl = [c for c in C["clusters"]["B"] if c["to"] == "2026-11-03"][0]
+ok("Qubo 26 Oct to 3 Nov cluster", (cl["from"], cl["n"], cl["products"].get("air_purifier")), ("2026-10-26", 10, 8))
+ok("26 Oct and 3 Nov, days before Diwali", ((dt.date(2026, 11, 8) - dt.date(2026, 11, 3)).days, (dt.date(2026, 11, 8) - dt.date(2026, 10, 26)).days), (5, 13))
+host = lambda u: "amazon.in" if "amazon.in" in u else "home" if u.split("?")[0].rstrip("/").endswith("atomberg.com") else "atomberg.com" if "atomberg.com" in u else "other"
+ok("Atomberg destinations", Counter(host(a["landing_url"]) for a in RA.values()), Counter({"atomberg.com": 74, "home": 2, "amazon.in": 1}))
+ok("Qubo destinations", Counter("quboworld.com" if "quboworld.com" in a["landing_url"] else "other" for a in RB.values()), Counter({"quboworld.com": 55}))
+ok("Qubo lock landing pages", Counter(RB[l]["landing_url"].split("?")[0].rsplit("/", 1)[-1] for l in lockB), Counter({"smart-locks": 11, "smart-door-lock-select-black": 2}))
+ok("Qubo prices shown or said", sorted(["1088717086222561", "1011962618598558", "1828691691913803", "1068646366168711", "1158325139855724"]),
+   sorted(sel("B", cid={"QB-c18", "QB-c10", "QB-c01", "QB-c24", "QB-c31"})))
+save = sel("A", cid={"AT-c03", "AT-c05", "AT-c06", "AT-c07", "AT-c08", "AT-c09", "AT-c34", "AT-c43", "AT-c45", "AT-c54"})
+ok("Fan ads with a rupee saving", len(save), 15)
+# ---- page text
 ok("Verdicts at most 30 words", [len(P[k]["verdict"].split()) <= 30 for k in "AB"], [True, True])
+ok("No old sample figures left in the plans", [w for w in ("of 60", "of 42 ads", "42 ads,", "30 newest", "of 54 video") if w in ptxt], [])
 print("failures:", fails)
 sys.exit(1 if fails else 0)

@@ -70,3 +70,12 @@ Site only, in no sampled ad: table fans, a personal fan, the Althea cold press j
 - **Intellon by TDS**: the site's title says "TDS-Based Filtration" and the page says it picks its mode from input TDS, which matches one ad's text ("based on your water's TDS", 1687402423176618) and contradicts the voice of 1393478602160610 ("TDS alone doesn't determine water quality").
 - **Landing page**: 1698370861801140 sells the Zenova's safety features and lands on the Zenova Fresh juicer mixer grinder page, a different product.
 - Earlier findings (23 Nov) still stand: SL 1 six ways in the text against four said in the film; no ad offers the lock's free installation or EMI; "India's 1st Adaptive" carries an asterisk only on the site; the Intellon's "Save up to ₹13,000*" is on no page read.
+
+## Added 10 Dec 2026: the Althea page, now in the sample
+Fetched 10 Dec 2026 with curl through the session proxy (the 8 Dec list above put the Althea under site only; three sampled ads now land on it).
+- https://atomberg.com/products/althea-cold-press-juicer and its `.js`: "Atomberg Althea Cold Press Juicer", ₹14,999 (₹21,999), "40 RPM", 200 W, "2 + 1 Year Warranty" ("3-year warranty on the product (including a 1-year additional warranty upon registration)"), "Easy To Use & Clean". The FAQ says parts are "designed for quick rinsing"; no 30-second figure appears in the page text.
+
+### How the new ads differ from the site
+- **"15K"**: the c48 couple debate spending 15K on a juicer; the Althea lists at ₹14,999, so the figure matches its price, though the ad never says so.
+- **"Clean in 30 seconds"**: in the voice of all three Althea ads (once "under 30 seconds"); not on the page read.
+- **Watts**: the rishta and showroom ads (c49, c50) say the Zenova's motor is 550 W and that wattage is not what matters; the site lists the Zenova at 550 W, as on 8 Dec.

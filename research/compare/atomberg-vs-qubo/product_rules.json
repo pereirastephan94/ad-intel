@@ -1,17 +1,73 @@
 {
- "security_bundle": ["bundle"],
- "video_doorbell": ["doorbell"],
- "dashcam": ["dashcam", "dashcams"],
- "security_camera": ["camera", "cameras"],
- "catalogue_card": ["blender set", "four jars"],
- "hand_blender": ["velza", "hand blender"],
- "nutri_blender": ["zephyr", "nutri blender"],
- "smart_lock": ["smart lock", "door lock", "door locks", "lock", "locks"],
- "water_purifier": ["intellon", "water purifier", "ro purifier"],
- "air_purifier": ["air purifier", "air purifiers", "q1000"],
- "mixer_grinder": ["mixer", "zenova"],
- "pedestal_fan": ["pedestal"],
- "wall_fan": ["wall fan", "wall fans"],
- "exhaust_fan": ["exhaust"],
- "ceiling_fan": ["ceiling fan"]
+ "security_bundle": [
+  "bundle"
+ ],
+ "video_doorbell": [
+  "doorbell"
+ ],
+ "dashcam": [
+  "dashcam",
+  "dashcams"
+ ],
+ "security_camera": [
+  "camera",
+  "cameras"
+ ],
+ "catalogue_card": [
+  "blender set",
+  "four jars"
+ ],
+ "room_heater": [
+  "room heater",
+  "room heaters",
+  "heater",
+  "heaters"
+ ],
+ "cold_press_juicer": [
+  "althea",
+  "cold-press juicer",
+  "cold press juicer"
+ ],
+ "hand_blender": [
+  "velza",
+  "hand blender"
+ ],
+ "nutri_blender": [
+  "zephyr",
+  "nutri blender"
+ ],
+ "smart_lock": [
+  "smart lock",
+  "door lock",
+  "door locks",
+  "lock",
+  "locks"
+ ],
+ "water_purifier": [
+  "intellon",
+  "water purifier",
+  "ro purifier"
+ ],
+ "air_purifier": [
+  "air purifier",
+  "air purifiers",
+  "q1000"
+ ],
+ "mixer_grinder": [
+  "mixer",
+  "zenova"
+ ],
+ "pedestal_fan": [
+  "pedestal"
+ ],
+ "wall_fan": [
+  "wall fan",
+  "wall fans"
+ ],
+ "exhaust_fan": [
+  "exhaust"
+ ],
+ "ceiling_fan": [
+  "ceiling fan"
+ ]
 }

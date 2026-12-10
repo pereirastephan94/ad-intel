@@ -16,10 +16,12 @@
   "nutri_blender": "Nutri blender (Zephyr)",
   "wall_fan": "Wall fans",
   "catalogue_card": "Catalogue cards, product not named",
-  "kitchen_other": "Juicers, other mixers, other fans"
+  "kitchen_other": "Other mixers and fans",
+  "room_heater": "Room heaters (Sunny)",
+  "cold_press_juicer": "Cold-press juicer (Althea)"
  },
  "site": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-10",
   "A": [
    {
     "key": "smart_lock",
@@ -67,8 +69,13 @@
     "url": "https://atomberg.com/exhaust-fans"
    },
    {
+    "key": "cold_press_juicer",
+    "claim": "The Althea: \"40 RPM\", 200 W, \"2 + 1 Year Warranty\" (the third year on registration); ₹14,999 (list ₹21,999)",
+    "url": "https://atomberg.com/products/althea-cold-press-juicer"
+   },
+   {
     "key": "kitchen_other",
-    "claim": "Juicers, the Zenova Fresh juicer mixer, the Yulia and Tavi mixer grinders, table and personal fans",
+    "claim": "The Zenova Fresh juicer mixer, the Yulia and Tavi mixer grinders, table and personal fans",
     "url": "https://atomberg.com/"
    }
   ],
@@ -85,7 +92,7 @@
    },
    {
     "key": "air_purifier",
-    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990, 1 year warranty; Q200 ₹6,990",
+    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\", up to 450 sq ft, ₹9,990, 1 year warranty",
     "url": "https://www.quboworld.com/products/q1000-smart-air-purifier"
    },
    {
@@ -102,6 +109,11 @@
     "key": "security_bundle",
     "claim": "Camera and doorbell bundles that include an AI Guard plan; no single bundle price read",
     "url": "https://www.quboworld.com/pages/security-bundles"
+   },
+   {
+    "key": "room_heater",
+    "claim": "Sunny 2000W ₹5,490 (list ₹11,990) and Sunny 1200W ₹2,990: \"PTC Technology\", \"Up to 200 Sq. Ft.\", a 12-hour timer, tip-over and overheat protection; no saving figure",
+    "url": "https://www.quboworld.com/products/smart-heater-2000w"
    },
    {
     "key": "auto_other",
@@ -171,6 +183,23 @@
   "2227837814497192": "pedestal_fan",
   "1486010713665550": "pedestal_fan",
   "1716525729972457": "exhaust_fan",
+  "2103045740590870": "water_purifier",
+  "2857852751252677": "water_purifier",
+  "1657983009011783": "ceiling_fan",
+  "2412974019530909": "water_purifier",
+  "3985465295083487": "mixer_grinder",
+  "1443134857996098": "water_purifier",
+  "982554518140882": "wall_fan",
+  "29342897338735811": "water_purifier",
+  "1754539192680425": "mixer_grinder",
+  "2156801711636525": "mixer_grinder",
+  "1494601506115953": "mixer_grinder",
+  "1740918924118283": "cold_press_juicer",
+  "1697685665383179": "cold_press_juicer",
+  "1032060503305551": "cold_press_juicer",
+  "2647846785717110": "mixer_grinder",
+  "1589347576554298": "mixer_grinder",
+  "3692540840911606": "mixer_grinder",
   "1859211195067641": "air_purifier",
   "3010177869346117": "air_purifier",
   "2326755088112721": "air_purifier",
@@ -212,6 +241,19 @@
   "1068646366168711": "dashcam",
   "1697443892164420": "dashcam",
   "1457136399076624": "dashcam",
-  "1669828470973849": "dashcam"
+  "1669828470973849": "dashcam",
+  "1835657900908613": "air_purifier",
+  "2286946752251084": "room_heater",
+  "1194500326289965": "room_heater",
+  "2390377878396506": "room_heater",
+  "2351431918947557": "room_heater",
+  "1522839056371623": "room_heater",
+  "2341160676679009": "room_heater",
+  "1761073355592463": "room_heater",
+  "1529681152424643": "room_heater",
+  "1852509459418276": "room_heater",
+  "1573380394818838": "air_purifier",
+  "1375728744637449": "air_purifier",
+  "4450301535194720": "air_purifier"
  }
 }

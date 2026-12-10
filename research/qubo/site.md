@@ -56,3 +56,16 @@ Site only, in no sampled ad: smart bulbs and plugs, tyre pressure inflators and 
 - **AI Guard "free"**: one ad's voice says AI Guard is built in free in all Qubo cameras; the cameras page says its features need an active AI Guard plan, and AI Guard Pro is sold at ₹1,490.
 - **"India's #1 brand of dashcams"**: the same unsourced line is on the dashcam collection and on all six dashcam ads.
 - **Brand placeholder**: 11 catalogue ads show unfilled `{{product.brand}}` text and "by Hero Group" headlines; the site says Qubo is "Backed by the Hero Group".
+
+## Added 10 Dec 2026: pages of the 13 new sampled ads
+Fetched 10 Dec 2026 the same way (curl through the session proxy; Shopify `.js` for price and list price).
+- https://www.quboworld.com/products/smart-heater-2000w and its `.js` (landing page of the 9 Sunny heater ads): "Smart Room Heater Sunny 2000W", ₹5,490 (MRP ₹11,990), "PTC Technology", "App Control", "Temperature Control", "Up to 200 Sq. Ft.", a 12-hour timer, heating modes and "Tip-over & Overheat Protection + Flame Retardant Body". No electricity-saving figure (no "30%") on the page.
+- https://www.quboworld.com/products/smart-heater-1200w.js: "Room Heater Sunny 1200W", ₹2,990 (₹5,990). The video sells both models; the ads link only the 2000W.
+- https://www.quboworld.com/products/q450-smart-air-purifier and `.js` (landing page of the c33 skit): "Smart Air Purifier Q450 for Home [Upto 450 SqFt]", ₹9,990 (₹19,990), "300 m3/h CADR", "1 Year" warranty.
+- https://www.quboworld.com/products/q450-air-purifier-q450-filter-combo and `.js` (landing page of the c34 combo card): "Q450 Air Purifier & Q450 Filter Combo", "450 sq. ft. Coverage Area", "300 m3/h CADR"; the served page reads ₹11,389.60 (MRP ₹25,980) while the `.js` gives ₹9,990 (₹19,990), so no single combo price is recorded here. No "2 years" filter or warranty term on the page; the Q450 warranty reads "1 Year".
+
+### How the new ads differ from the site
+- **Q450 CADR**: the c33 skit says CADR 330 against a rival's 250; the Q450 page, which both c33 ads link to, says 300 m3/h. Its 10,000 matches the Q450's price (₹9,990) to the nearest thousand.
+- **"2 Years" on the combo card**: the card and its ad text promise 2 years; the Q450 pages give a 1-year warranty and state no filter life in years.
+- **Heater saving**: "about 30% less electricity" is in the video only; the heater page gives no saving figure.
+- **Heater price**: no ad states one; the page lists ₹5,490 for the 2000W and ₹2,990 for the 1200W on 10 Dec.

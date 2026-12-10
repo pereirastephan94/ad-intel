@@ -40,12 +40,14 @@ series = {
     "A": [
         {"name": "Zenova December set", "ads": by_c(ca, "AT", [32, 35, 36]),
          "note": "Eight mixer ads on one ad text and one headline, started 4 and 8 December 2026: a chutney film in three cuts, a man and his old 1000 W mixer in two, a Diwali clean-up skit in three."},
+        {"name": "Rishta skit and showroom presenter (Zenova)", "ads": by_c(ca, "AT", [49, 50]),
+         "note": "Six mixer ads started 9 December 2026 under the same headline and collection page: a rishta skit and a showroom presenter, three cuts each, both saying 550 W and that watts are not what matters."},
         {"name": "Velza hand blender launch", "ads": by_c(ca, "AT", [29, 30, 40, 41, 42]),
          "note": "Six ads in five ideas, started 7 and 8 December 2026 on one ad text and the Velza page: three videos and three image ads on safety, the chopper and gifting."},
-        {"name": "Saving line on pedestal and wall fans", "ads": by_c(ca, "AT", [7, 8, 9, 34, 43, 45]),
-         "note": "Eleven fan ads (eight pedestal, three wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400."},
-        {"name": "Technician and AMC trust (Intellon)", "ads": by_c(ca, "AT", [11, 12, 18]),
-         "note": "Four Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; live 14 to 242 days on 20 November."},
+        {"name": "Saving line on pedestal and wall fans", "ads": by_c(ca, "AT", [7, 8, 9, 34, 43, 45, 54]),
+         "note": "Twelve fan ads (eight pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026."},
+        {"name": "Technician and AMC trust (Intellon)", "ads": by_c(ca, "AT", [11, 12, 18, 52]),
+         "note": "Five Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; the newest (2 December 2026) plays the technician as a comic ex."},
         {"name": "Zenova regional demo set", "ads": by_c(ca, "AT", [21, 22, 23, 24]),
          "note": "Five mixer ads with one headline and one long ad text, started 2 to 10 August 2026; four in Tamil or Telugu, none with a price."},
         {"name": "Zephyr nutri blender set", "ads": by_c(ca, "AT", [37, 38, 39]),
@@ -53,7 +55,9 @@ series = {
         {"name": "₹1,500 a year on ceiling fans", "ads": by_c(ca, "AT", [3, 5, 6]),
          "note": "Three ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box and headline."},
         {"name": "Gag box, then the real product", "ads": by_c(ca, "AT", [17, 25]),
-         "note": "A fake product box is pitched as a joke (AutoMatka for the purifier, AutoSilbatta for the mixer) before the real Atomberg product appears."},
+         "note": "A fake product box is pitched as a joke (AutoMatka for the purifier, AutoSilbatta for the mixer) before the real Atomberg product appears; the AutoMatka video runs as two ads."},
+        {"name": "Althea cold-press juicer launch", "ads": by_c(ca, "AT", [47, 48]),
+         "note": "Three English voiceover ads started 9 December 2026 on one ad text and the Althea page: two cuts of a clean-up film and a couple debating 15K for a juicer."},
     ],
     "B": [
         {"name": "Doesn't just record. It protects.", "ads": by_c(cb, "QB", [12, 13, 14, 15, 17]),
@@ -65,7 +69,9 @@ series = {
         {"name": "India's #1 brand of dashcams end line", "ads": by_c(cb, "QB", [21, 22, 23, 24, 25, 26]),
          "note": "All six dashcam ads end on the same rank line, with no source or year; four are presenters, two silent road clips."},
         {"name": "Purifier winter push", "ads": by_c(cb, "QB", [27, 28]),
-         "note": "Six purifier ads with the See details button and one collection page, started 16 October to 3 November 2026; five run the smoke demo."},
+         "note": "Seven purifier ads with the See details button and one collection page, started 16 October to 3 December 2026; six run the smoke demo."},
+        {"name": "Q450 pair", "ads": by_c(cb, "QB", [33, 34]),
+         "note": "Three ads link to Q450 pages and promise more for the money: a banter skit in two ads (330 CADR for 10,000) and a combo card (save up to ₹3,000)."},
         {"name": "October 2026 lock and camera images", "ads": by_c(cb, "QB", [10, 11, 19, 20]),
          "note": "Four plain image ads started 16 to 21 October 2026, the only image ads outside the catalogue: two lock cards and two camera cards."},
         {"name": "November doorbell pair", "ads": by_c(cb, "QB", [2, 3]),
@@ -75,11 +81,11 @@ series = {
     ],
 }
 
-expect = {"Zenova December set": 8, "Velza hand blender launch": 6, "Saving line on pedestal and wall fans": 11,
-          "Technician and AMC trust (Intellon)": 4, "Zenova regional demo set": 5, "Zephyr nutri blender set": 3,
-          "₹1,500 a year on ceiling fans": 3, "Gag box, then the real product": 2,
+expect = {"Zenova December set": 8, "Rishta skit and showroom presenter (Zenova)": 6, "Velza hand blender launch": 6, "Saving line on pedestal and wall fans": 12,
+          "Technician and AMC trust (Intellon)": 5, "Althea cold-press juicer launch": 3, "Zenova regional demo set": 5, "Zephyr nutri blender set": 3,
+          "₹1,500 a year on ceiling fans": 3, "Gag box, then the real product": 3,
           "Doesn't just record. It protects.": 6, "Smart lock catalogue cards": 10, "Don't buy X reverse-psychology lists": 4,
-          "India's #1 brand of dashcams end line": 6, "Purifier winter push": 6, "October 2026 lock and camera images": 4,
+          "India's #1 brand of dashcams end line": 6, "Purifier winter push": 7, "Q450 pair": 3, "October 2026 lock and camera images": 4,
           "November doorbell pair": 2, "Q1000 living-room pair": 2}
 for side in ("A", "B"):
     for s in series[side]:
