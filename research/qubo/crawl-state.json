@@ -87,6 +87,11 @@
    "media": "image",
    "sort": "relevancy_monthly_grouped",
    "dir": "desc"
+  },
+  {
+   "media": "image",
+   "sort": "total_impressions",
+   "dir": "desc"
   }
  ],
  "total": 98,
@@ -178,15 +183,13 @@
   "2026-12-10T17:12:28.736Z PAUSED: 55 unique ads of ~98",
   "2026-12-10T19:20:03.694Z view {\"media\":\"image\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 55 unique of ~98",
   "2026-12-10T19:20:03.697Z stopping after 1 view(s) as asked",
-  "2026-12-10T19:20:03.697Z PAUSED: 55 unique ads of ~98"
+  "2026-12-10T19:20:03.697Z PAUSED: 55 unique ads of ~98",
+  "2026-12-10T21:08:15.608Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 55 unique of ~98",
+  "2026-12-10T21:08:15.610Z stopping after 1 view(s) as asked",
+  "2026-12-10T21:08:15.610Z PAUSED: 55 unique ads of ~98"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "image",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
   {
    "media": "image",
    "sort": "total_impressions",
@@ -237,6 +240,12 @@
   {
    "media": "image",
    "sort": "relevancy_monthly_grouped",
+   "dir": "desc",
+   "retry": 1
+  },
+  {
+   "media": "image",
+   "sort": "total_impressions",
    "dir": "desc",
    "retry": 1
   }
