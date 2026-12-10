@@ -58,6 +58,8 @@ Found on Mokobara vs DailyObjects: "26 Black Friday ads" when 17 name the sale (
 
 Found on Cult.fit vs Fitelo on 88 ads: a crawler view sorted by relevance recorded under the same `all` key as the default all-ads view, which mixed two views in the top 30 line (take the first view's ads by their other keys); a v3 "you run no scene" that the new December skits made false (5 of 50); a "Ten images show the man" that became twelve once duplicates joined (recount after every pull); a series note "four of eight carry the 10X text" that a grep made five; a spoken figure the small-model transcript only half hears ("saath months" read as seven): say "the transcript hears" or quote the caption.
 
+Found on GIVA vs CaratLane (10 Dec 2026): opening lines taken from machine text over music (a Tamil-script word, an invented Hinglish sentence) and from an unfilled catalogue headline ("{{product.name}}") printed in quotes on cards and standouts; words a minute counting song lyrics on silent films (a silent grid measured 537); concepts.md counts that a regrep moved ("39" lifetime plating texts were 43, "six" ads on 8 Dec or later were 5). Pair-local post_compute.py fixes the first three; recount every concepts.md figure you quote.
+
 ## 7. Build, lint, look
 ```
 python3 teardown/compare/build.py $P/comparison.json $P/perspectives.json research/<a> research/<b> <scratchpad>/pages/<pair>/

@@ -1,0 +1,261 @@
+{
+ "labels": {
+  "silver_everyday": "Everyday 925 silver",
+  "price_drop": "Silver price drop, up to 50% off",
+  "black_friday": "Black Friday silver, up to 30% off",
+  "bling_out": "Bling Out Season Sale, 20% or 15%",
+  "thalassa": "Thalassa summer collection",
+  "giva_men": "GIVA Men",
+  "heer_lab_diamond": "Heer: gold with lab-grown diamonds",
+  "gift_set": "Boxed gift set, buy 2",
+  "franchise": "Franchise (store ownership)",
+  "wrapped_card": "GIVA Wrapped card, no product",
+  "diamond_50_making": "Diamond jewellery, 50% off making",
+  "brand_film": "Brand films, no offer",
+  "shaya_silver_diamond": "Shaya: diamonds in silver, 20% off",
+  "unstudded_gold": "Unstudded 14 and 18 KT gold, 15% off making",
+  "gold_22kt": "22 KT gold, 10% off making",
+  "gold_9kt": "9 KT gold without diamonds",
+  "kids": "Kids' silver jewellery",
+  "gift_cards": "Gift cards and the Smart Purchase Plan",
+  "egold_chest": "eGold and the Treasure Chest savings plan",
+  "try_at_home": "Try at Home"
+ },
+ "site": {
+  "fetched": "2026-12-10",
+  "A": [
+   {
+    "key": "silver_everyday",
+    "claim": "\"Certified 925 sterling silver, genuine silver, across every piece.\" First 20 pieces on 10 Dec: ₹999 to ₹4,499, each 27% to 72% below a struck price; banner \"New here? Flat 15% off with code NEW15\"",
+    "url": "https://www.giva.co/collections/all-1"
+   },
+   {
+    "key": "price_drop",
+    "claim": "\"Price Drop: Bestsellers\", 322 pieces; the first 20 run 36% to 72% below their struck price, 7 of them more than 50%",
+    "url": "https://www.giva.co/collections/price-drop-bestsellers"
+   },
+   {
+    "key": "black_friday",
+    "claim": "The page title on 10 Dec reads \"Black Friday Jewellery Sale 2026 | Buy 2 Get 1 Free\", not up to 30% off",
+    "url": "https://www.giva.co/collections/black-friday-sale-silver-jewellery-2026"
+   },
+   {
+    "key": "bling_out",
+    "claim": "\"Bling Out Season Sale\", 3,506 pieces, the same first 20 as the all-jewellery page; no 20% STEAL code on the page",
+    "url": "https://www.giva.co/collections/bling-out-season-sale"
+   },
+   {
+    "key": "thalassa",
+    "claim": "\"Thalassa Collection: Elegant Ocean Jewellery\", 65 pieces, ₹1,499 to ₹4,499, all of the first 20 more than 50% below a struck price",
+    "url": "https://www.giva.co/collections/thalassa-collection"
+   },
+   {
+    "key": "giva_men",
+    "claim": "\"Gifts for Him\", 273 pieces, ₹999 to ₹11,999 on the first 20",
+    "url": "https://www.giva.co/collections/gifts-for-him"
+   },
+   {
+    "key": "heer_lab_diamond",
+    "claim": "\"Prices Starting at ₹6,000\" and \"0% Making charges\" under every listed piece; 9K, 14K or 18K gold; first 20 from ₹5,126 to ₹21,000; 15-day returns",
+    "url": "https://www.giva.co/collections/lab-grown-diamonds"
+   },
+   {
+    "key": "gift_set",
+    "claim": "Buy 2 Get 15% off with COMBO15 is on none of the pages read",
+    "url": "https://www.giva.co/collections/giva-silver-hustle",
+    "status": "unclear"
+   },
+   {
+    "key": "franchise",
+    "claim": "\"Franchise\" sits in the menu; its page is on a host the session could not reach, so no terms were read",
+    "url": "https://web.giva.co/pages/franchise",
+    "status": "not_read"
+   },
+   {
+    "key": "gold_9kt",
+    "claim": "9 KT gold pieces, first 20 from ₹4,716 to ₹23,625",
+    "url": "https://www.giva.co/collections/9kt-gold"
+   },
+   {
+    "key": "kids",
+    "claim": "177 pieces from ₹499",
+    "url": "https://www.giva.co/collections/kids-collection"
+   },
+   {
+    "key": "gift_cards",
+    "claim": "GIVA Gift Cards, a gift store and a \"Smart Purchase Plan\" in the menu; the app gives \"5% cashback on every order\"",
+    "url": "https://www.giva.co/collections/all-1"
+   }
+  ],
+  "B": [
+   {
+    "key": "diamond_50_making",
+    "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072",
+    "url": "https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html"
+   },
+   {
+    "key": "brand_film",
+    "claim": "The brand films land on a Facebook canvas page and an Instagram profile, not read; the home page says \"CaratLane.com began in 2008\"",
+    "url": "https://www.caratlane.com/",
+    "status": "unclear"
+   },
+   {
+    "key": "shaya_silver_diamond",
+    "claim": "\"Shaya Diamonds | Natural Diamonds set in 925 Silver\"; \"Flat 20% on MRP\" to 16 Dec, exactly 20% off on all first 20 pieces",
+    "url": "https://www.caratlane.com/jewellery/silver+diamond.html"
+   },
+   {
+    "key": "silver_everyday",
+    "claim": "No plain silver line was read; CaratLane's silver is Shaya, natural diamonds set in 925 silver (685 designs)",
+    "url": "https://www.caratlane.com/jewellery/silver+diamond.html",
+    "status": "unclear"
+   },
+   {
+    "key": "unstudded_gold",
+    "claim": "\"Flat 15% off on Making Charges\" to 27 Dec; the first 20 pieces are 5.0% to 7.9% below list",
+    "url": "https://www.caratlane.com/jewellery/plain+gold-14kt+yellow-18kt+yellow.html"
+   },
+   {
+    "key": "gold_22kt",
+    "claim": "\"Flat 10% off on Making Charges\" to 27 Dec; the first 20 pieces are 1.6% to 1.9% below list",
+    "url": "https://www.caratlane.com/jewellery/22kt+gold.html"
+   },
+   {
+    "key": "egold_chest",
+    "claim": "eGold and the Treasure Chest \"9+1\" gold savings plan in the header",
+    "url": "https://www.caratlane.com/"
+   },
+   {
+    "key": "try_at_home",
+    "claim": "\"Try Best Jewellery @ Home\", \"15 Days Return (Online Only)\", \"Lifetime Exchange\", \"1 Year Warranty\"",
+    "url": "https://www.caratlane.com/"
+   }
+  ]
+ },
+ "ads": {
+  "1896588741746373": "gift_set",
+  "1118339297245197": "silver_everyday",
+  "1581706486594228": "silver_everyday",
+  "28639760969013348": "silver_everyday",
+  "1675768864338221": "silver_everyday",
+  "1044702731949010": "silver_everyday",
+  "1796770731264473": "silver_everyday",
+  "1792767265096075": "silver_everyday",
+  "1122352380239464": "silver_everyday",
+  "3084999575164828": "heer_lab_diamond",
+  "4257822174509499": "silver_everyday",
+  "1604527324285873": "silver_everyday",
+  "1493495769311124": "silver_everyday",
+  "1645445383702495": "price_drop",
+  "1136782745781660": "silver_everyday",
+  "2355454198624112": "silver_everyday",
+  "1787765645751100": "silver_everyday",
+  "1375837511426625": "silver_everyday",
+  "1500820461952633": "silver_everyday",
+  "1807360307129799": "price_drop",
+  "1474387269085606": "silver_everyday",
+  "1722129616005913": "silver_everyday",
+  "2372106740210752": "silver_everyday",
+  "1001314102450378": "silver_everyday",
+  "2184648058837460": "silver_everyday",
+  "1401649552159470": "silver_everyday",
+  "2313116952778069": "heer_lab_diamond",
+  "4478219495729119": "silver_everyday",
+  "1085821631122982": "silver_everyday",
+  "29384831454466431": "silver_everyday",
+  "1805374843985588": "silver_everyday",
+  "39690423243905854": "silver_everyday",
+  "1519936816608280": "silver_everyday",
+  "1618294676370194": "silver_everyday",
+  "1144931334940298": "silver_everyday",
+  "1140822805300303": "silver_everyday",
+  "1382365270334356": "silver_everyday",
+  "1247021461306981": "silver_everyday",
+  "1181938367564348": "silver_everyday",
+  "1641202894463916": "giva_men",
+  "1695791128841991": "giva_men",
+  "1125336073326009": "thalassa",
+  "2338917666965850": "black_friday",
+  "4582498505399694": "black_friday",
+  "2121373598516440": "black_friday",
+  "3361006940750709": "silver_everyday",
+  "1132227376365400": "silver_everyday",
+  "1607038831146627": "silver_everyday",
+  "1131794193178758": "silver_everyday",
+  "1801625404293475": "silver_everyday",
+  "1956267245777911": "silver_everyday",
+  "1392592016276824": "silver_everyday",
+  "2218022492390541": "silver_everyday",
+  "1457780296455244": "silver_everyday",
+  "29568214479481422": "black_friday",
+  "1139674745449811": "black_friday",
+  "1655569609248443": "silver_everyday",
+  "983502558166526": "silver_everyday",
+  "4774264762858697": "silver_everyday",
+  "1856842939067918": "silver_everyday",
+  "1179572957954311": "silver_everyday",
+  "1826911091946733": "silver_everyday",
+  "1152901630618189": "silver_everyday",
+  "1179136494647124": "silver_everyday",
+  "2798408870577970": "silver_everyday",
+  "1129714790039248": "silver_everyday",
+  "1859051648456377": "silver_everyday",
+  "1785047006039991": "silver_everyday",
+  "1919395042743834": "silver_everyday",
+  "1145626634506584": "silver_everyday",
+  "1918847275968250": "black_friday",
+  "2511514862590783": "price_drop",
+  "1117935044402182": "black_friday",
+  "2341363709739416": "black_friday",
+  "1006347142549509": "silver_everyday",
+  "2052078698820380": "silver_everyday",
+  "1785816762978457": "price_drop",
+  "1385021503594157": "price_drop",
+  "1776152550828048": "price_drop",
+  "1013686591258762": "price_drop",
+  "1706570171150261": "price_drop",
+  "29940887492163851": "franchise",
+  "1513672277336560": "franchise",
+  "1141463245405595": "franchise",
+  "2223236565291178": "franchise",
+  "1146927924607637": "silver_everyday",
+  "1167843592879291": "silver_everyday",
+  "1499248732329373": "silver_everyday",
+  "1195398919584834": "price_drop",
+  "2065150067508047": "price_drop",
+  "1861026401891907": "price_drop",
+  "2484789092048980": "price_drop",
+  "1641425060503427": "price_drop",
+  "1684410146371490": "thalassa",
+  "1527923665854475": "silver_everyday",
+  "1141630508648449": "thalassa",
+  "29254750320850382": "silver_everyday",
+  "1177318801472404": "silver_everyday",
+  "2105211943514700": "wrapped_card",
+  "1678983720332799": "silver_everyday",
+  "1093471827076988": "bling_out",
+  "2213905342844096": "bling_out",
+  "1097749866583674": "bling_out",
+  "1181115631099755": "bling_out",
+  "1472795650906779": "price_drop",
+  "40239187042395436": "silver_everyday",
+  "1610483950161269": "silver_everyday",
+  "933997239574786": "silver_everyday",
+  "1032357245781607": "silver_everyday",
+  "1799050587814614": "silver_everyday",
+  "1468476385471717": "silver_everyday",
+  "2190944584828299": "silver_everyday",
+  "2230506757843046": "silver_everyday",
+  "1200329775767002": "thalassa",
+  "1617652059568448": "unstudded_gold",
+  "2016240772378404": "gold_22kt",
+  "29717509097914887": "diamond_50_making",
+  "1136132985712913": "brand_film",
+  "1780986442970547": "shaya_silver_diamond",
+  "1985191039531895": "diamond_50_making",
+  "1140734635439378": "diamond_50_making",
+  "2116935985607297": "brand_film",
+  "1075102452284633": "diamond_50_making",
+  "1242555411427878": "diamond_50_making"
+ }
+}
