@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "my desk ecosystem",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c38",
+    "product": "Array desk organiser, charcoal",
+    "one_line": "A silent desk reset in which a charcoal Array organiser is unpacked, filled with pens, glasses and a watch and used to stand a phone.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

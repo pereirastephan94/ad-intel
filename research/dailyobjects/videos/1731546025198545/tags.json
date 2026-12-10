@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "expert_or_staff",
+    "founder_evidence": "spoken: 'Hi, I am Maddie. I am an illustrator based here in the Philippines' (self-labelled role)",
+    "hook": "story_open",
+    "hook_text": "Inspiration can come from anywhere",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c39",
+    "product": "Around the World artist phone cases",
+    "one_line": "An illustrator in the Philippines talks about her black-and-white city drawings in a subtitled film that ends on her artwork as a phone case.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

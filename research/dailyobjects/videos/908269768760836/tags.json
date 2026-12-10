@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c55",
+    "product": "Stack Leatherette cases, 4 colours, iPhone 18 Pro",
+    "one_line": "A wordless studio film of a woman on a black sofa using burgundy, tan and navy Stack Leatherette cases, ending on a ring of cases.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

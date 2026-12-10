@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "If you thought that was some home decor, well, it's not, and honestly that's kind of what makes it special.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c57",
+    "product": "Node ecosystem: disc, watch charger, lamp",
+    "one_line": "A man says the Node is not home decor but a one-cable charging setup with a 25 W disc, a watch charger and an 8-hour lamp, and sends viewers to the website.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

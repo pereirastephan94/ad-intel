@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "going around the world",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c52",
+    "product": "Hey Mady Around the World artist cases",
+    "one_line": "A silent split screen of case flat-lays beside travel clips of Seoul, Paris and Tokyo under the line \"going around the world\".",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "expert_or_staff",
+    "founder_evidence": "spoken: 'I'm a visual artist and 3D illustrator' (self-labelled role); ad text names the artist",
+    "hook": "story_open",
+    "hook_text": "I realised I should stop overthinking it and just do what comes naturally to me.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c37",
+    "product": "Once Upon A Toy artist phone cases",
+    "one_line": "A turbaned artist talks over studio and 3D toy-face footage about his Once Upon A Toy collection, ending on a case.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "pov: my phone matches my outfit",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c36",
+    "product": "Stack phone cases in colours matched to outfits",
+    "one_line": "A silent split screen of a woman in three outfits beside a flat-lay of a phone case in the matching colour.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

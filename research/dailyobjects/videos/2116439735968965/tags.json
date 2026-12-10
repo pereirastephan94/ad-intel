@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "free",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c46",
+    "product": "Stack Clear phone case, free delivery and 30-day returns in link text",
+    "one_line": "A wordless 63 s film from red macro beads to a woman using a clear red Stack case and a magnetic add-on, with delivery and returns terms only in the link description.",
+    "script_twin": null,
+    "offer_also": [
+      "other"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

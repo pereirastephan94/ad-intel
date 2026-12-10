@@ -4,8 +4,9 @@
 - Length, shape: 81.1 s, vertical 9:16 (360 x 640, low resolution)
 - Language: Hinglish
 - Format: creator review, talking head with demo footage cut in
-- Ads using it: 1, earliest start 2026-10-28, total copies 1; links:
+- Ads using it: 2, earliest start 2026-10-28, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=28858961853760943
+  - https://www.facebook.com/ads/library/?id=2324256495020351 (same text, link and video, started 2026-12-08)
 
 ## Script (verbatim)
 The main transcript has no text from 27.8 to 57.8 s and is in Devanagari after 57.8 s. I romanised those parts from the first-pass transcript and the sound sense; all of it is marked [?]. The machine text says "max safe"; the caption says MAGSAFE, so I read "MagSafe".

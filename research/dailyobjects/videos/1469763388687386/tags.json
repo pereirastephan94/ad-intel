@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "creator",
+    "founder_evidence": "ad text: '#pr ... art by @yashpradhan' (paid-partnership style tag; no creator handle for the person on screen)",
+    "hook": "story_open",
+    "hook_text": "The maneki neko brings people together.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "regional:japanese",
+    "production": "high_film",
+    "concept_id": "DO-c35",
+    "product": "Yash Pradhan artist cases (maneki neko, nazar battu)",
+    "one_line": "A subtitled scene at a Japanese shrine where one person gives another a maneki neko case and a nazar battu case.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "language",
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

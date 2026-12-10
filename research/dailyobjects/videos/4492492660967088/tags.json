@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "New Semester, New Carry",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c53",
+    "product": "Brown canvas backpack (model not named)",
+    "one_line": "A silent pack-up of a dark brown backpack with a flask, notebooks and a case, titled \"New Semester, New Carry\".",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "product"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "DOING MORE WITH STACK BY DAILYOBJECTS",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c48",
+    "product": "Stack case in cobalt blue with lanyard",
+    "one_line": "A silent graded film of a man using a blue Stack case and lanyard from table to sunset, titled \"Doing more with Stack\".",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

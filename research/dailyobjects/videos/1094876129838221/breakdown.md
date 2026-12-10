@@ -4,8 +4,9 @@
 - Length, shape: 25.1 s, vertical 9:16 (720 x 1280)
 - Language: no speech; on-screen text English
 - Format: outfit-of-the-day style creator video, phone-shot, no voice
-- Ads using it: 1, earliest start 2026-10-12, total copies 1; links:
+- Ads using it: 2, earliest start 2026-10-12, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=1436336131960853
+  - https://www.facebook.com/ads/library/?id=29359608183690799 (same text, link and video, started 2026-12-09)
 
 ## Script (verbatim)
 No speech (0 words measured). The only words are one static caption.

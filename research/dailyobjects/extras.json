@@ -3,98 +3,170 @@
     "items": [
       [
         "Phone cases and Stack add-ons",
-        9
+        15
       ],
       [
-        "Loop power banks",
-        6
+        "Artist-collection phone cases",
+        13
       ],
       [
         "Backpacks and bags",
-        5
+        11
+      ],
+      [
+        "Loop power banks",
+        9
       ],
       [
         "Desk organisers",
-        4
+        5
       ],
       [
         "Gifting and work-bag mixes",
         3
       ],
       [
-        "Artist-collection phone cases",
-        2
+        "Node ecosystem",
+        3
       ],
       [
-        "Node ecosystem",
+        "Apple Watch straps",
         1
       ]
     ],
-    "note": "Nine of 30 ads sell phone cases and Stack add-ons, six sell the Loop power bank, five sell bags, four sell desk organisers, three mix gifts, two sell artist cases and one launches Node; no ad shows or states a price."
+    "note": "Fifteen of 60 ads sell phone cases and Stack add-ons, thirteen sell artist-collection cases, eleven sell bags, nine sell the Loop power bank, five sell desk organisers, three mix gifts, three sell the Node and one sells Apple Watch straps; no ad shows or states a price."
   },
   "series": [
     {
-      "name": "Pivot studio pack-ups",
+      "name": "Pivot and Taiga bag films",
       "ads": [
         "1587769119420000",
+        "2054484165508748",
         "28604292765855047",
-        "2312384699609513"
+        "2312384699609513",
+        "1140280008918369",
+        "2877016102682128",
+        "2432682180834425"
       ],
-      "note": "Two silent studio films of a person packing a named backpack, with one ad-text line, run 125 and 91 days; a creator ad for the same range shares their landing page."
+      "note": "Seven ads land on the backpacks page: two silent studio pack-ups (one listed twice, 125 days for the first copy), a creator ad that names the Pivot range and three silent creator-style Taiga films that started 2026-12-07 or 2026-12-08."
     },
     {
       "name": "iPhone 18 case set",
       "ads": [
         "1737526587462512",
         "2147362132562237",
-        "1082503661262265"
+        "1082503661262265",
+        "4594272790820701",
+        "2118286432127187",
+        "1145242458447678",
+        "1207373804952054"
       ],
-      "note": "Six ads link to the iPhone 18 collection, two silent brand films (70 days) and four creator-style ads (19 to 57 days), started 2026-09-14 to 2026-11-04."
+      "note": "Seven ads link to the iPhone 18 collection, three brand films and four creator-style ads, started 2026-09-14 to 2026-12-08."
+    },
+    {
+      "name": "Stack ecosystem",
+      "ads": [
+        "1486987706827415",
+        "40409194465345644",
+        "1668887338277124",
+        "2341225386422911",
+        "1174513285102858",
+        "1482953206505228",
+        "1157196883366959",
+        "1562400939045335"
+      ],
+      "note": "Eight ads land on the Stack pages, from silent unboxings and colour films to a presenter pitch and a 2-card ad whose link text is the only mention of free delivery, 30-day returns and a 1-year warranty."
     },
     {
       "name": "Loop power banks",
       "ads": [
         "28858961853760943",
+        "2324256495020351",
+        "1788239835589553",
         "2219639381939147",
-        "1788239835589553"
+        "2006853093331617",
+        "1757183232006825",
+        "3068383610032307",
+        "29598784016449694",
+        "29439633295687811"
       ],
-      "note": "Six ads for one power bank, from a creator test to a silent climbing film; started 2026-09-30 to 2026-11-05, with sizes and certification wording that vary between them."
+      "note": "Nine ads for one power bank, from a creator test to a launch film and a dead-phone monologue; started 2026-09-30 to 2026-12-09, with sizes and certification wording that vary between them."
     },
     {
       "name": "Array desk organiser",
       "ads": [
         "1045706445147837",
         "1136260058896288",
-        "28976750415325681"
+        "28976750415325681",
+        "1157361287017297"
       ],
-      "note": "Three films for one organiser (two silent unboxings, one voiceover) plus a desk build that also uses it; started 2026-10-16 to 2026-11-13."
+      "note": "Four films for one organiser (three silent, one voiceover) plus a desk build that also uses it; started 2026-10-16 to 2026-12-09."
+    },
+    {
+      "name": "Artist collections",
+      "ads": [
+        "2515782665895946",
+        "4890818714471120",
+        "1525205849420475",
+        "1664136018471636",
+        "1195972496127433",
+        "1138584999068622",
+        "2299886357608339",
+        "1811992903406807",
+        "1831613031454110",
+        "1333639465556099",
+        "1967940064183987",
+        "1698319615219893",
+        "3106605029683317"
+      ],
+      "note": "Thirteen ads land on five artist pages; eleven were added on 2026-12-07 to 2026-12-09, two artists speak on screen and the rest are creator-style or silent films."
+    },
+    {
+      "name": "Re-listed ads",
+      "ads": [
+        "1587769119420000",
+        "2054484165508748",
+        "1436336131960853",
+        "29359608183690799",
+        "28858961853760943",
+        "2324256495020351"
+      ],
+      "note": "Three older videos went into a second ad on 2026-12-07 to 2026-12-09 with the same text and link, so the oldest idea is also among the newest ads."
     },
     {
       "name": "Silent films",
       "ads": [
         "1587769119420000",
         "1737526587462512",
-        "1136260058896288"
+        "1136260058896288",
+        "1157361287017297",
+        "29598784016449694",
+        "1482953206505228"
       ],
-      "note": "Fifteen of 30 ads have no speech and rely on on-screen text or ad text, including the five oldest ads."
+      "note": "Thirty-two of 60 ads have no speech and rely on on-screen text or ad text, including the five oldest ads and fifteen of the thirty added in December (six examples listed)."
     },
     {
       "name": "Creator-style ad text",
       "ads": [
         "1668887338277124",
         "28976750415325681",
-        "2118286432127187"
+        "1138584999068622",
+        "1333639465556099",
+        "1967940064183987",
+        "2324256495020351"
       ],
-      "note": "Thirteen ads tag the brand handle in the ad text and six carry a paid-partnership tag; no creator name or handle appears on screen."
+      "note": "Thirty-four ads tag the brand handle in the ad text and nine carry a partnership tag; no creator name or handle appears on screen (six examples listed)."
     }
   ],
   "contradictions": [
     {
-      "text": "Loop capacity and wording differ: three sizes from 5,000 to 20,000 mAh and 'true MagSafe' in one ad, '10000 mAh' printed on the unit and 'Qi2-certified' in the ad text of others, and '20,000' by voice in a bag reveal.",
+      "text": "Loop capacity and wording differ: three sizes from 5,000 to 20,000 mAh and 'true MagSafe' in one ad, '10000 mAh' printed on the unit and 'Qi2-certified' in the ad text of others, \"India's 1st Qi2 Power Bank\" in a launch film with no ad text, and 10,000 and 20,000 mAh said aloud in two other ads.",
       "ads": [
         "28858961853760943",
         "2219639381939147",
         "2006853093331617",
+        "29598784016449694",
+        "29439633295687811",
         "1757183232006825"
       ]
     },
@@ -106,29 +178,30 @@
       ]
     },
     {
-      "text": "One discount code appears in two ads for two different products and neither states what it takes off.",
+      "text": "One discount code appears in three ads for two different products and none states what it takes off.",
       "ads": [
         "28858961853760943",
+        "2324256495020351",
         "1082503661262265"
       ]
     },
     {
-      "text": "A Loop monologue spends about half its script on Stack while its ad text and link name only the Loop.",
+      "text": "The product shown does not match the link or the text: a Loop monologue spends half its script on Stack, the Node launch text says 'Power that moves when you do' over a film with no battery or charger, and a bag pack-up links to the backpacks page without naming a bag.",
       "ads": [
-        "1788239835589553"
+        "1788239835589553",
+        "1015591378165168",
+        "2432682180834425"
       ]
     },
     {
-      "text": "The Node launch text says 'Power that moves when you do' over a film that shows no battery, charger or phone.",
-      "ads": [
-        "1015591378165168"
-      ]
-    },
-    {
-      "text": "Claims with nothing on screen to back them: design awards for Stack, seven expressions and a 70 year-old artist, and 'our biggest case collection yet' over six named colours.",
+      "text": "Claims with nothing on screen to back them: an awards line for Stack in three ads, seven expressions and a 70 year-old artist, eight cities promised in text, 'Just in time for October' on an ad that started on 2026-12-08, and 'our biggest case collection yet' over six named colours.",
       "ads": [
         "1668887338277124",
+        "1482953206505228",
+        "1207373804952054",
         "1664136018471636",
+        "2299886357608339",
+        "4890818714471120",
         "2147362132562237"
       ]
     }

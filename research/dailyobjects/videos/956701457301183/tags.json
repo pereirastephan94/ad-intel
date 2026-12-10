@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Chandni Chowk ki sawari!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hindi",
+    "production": "high_film",
+    "concept_id": "DO-c56",
+    "product": "Kafeel Ji artist phone case, Old Delhi design",
+    "one_line": "A silent Old Delhi film in a vintage border, from a rickshaw sign to a woman holding a sign-painting case, ending on \"Dilli-6, carry your heart with you. Everywhere.\"",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "language",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

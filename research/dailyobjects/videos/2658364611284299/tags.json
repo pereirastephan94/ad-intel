@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "I was scrolling through my camera roll and I realised something, I've changed my outfits,",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c51",
+    "product": "Apple Watch nylon strap and steel Natural Link strap",
+    "one_line": "A man realises he changed outfits but not his watch strap in three months and shows a nylon strap and a steel link strap as a watch wardrobe.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

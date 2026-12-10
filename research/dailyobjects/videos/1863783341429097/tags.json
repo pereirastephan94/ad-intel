@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Pack light. Go far.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c42",
+    "product": "Taiga Backpack, black",
+    "one_line": "A silent snow-mountain clip of a walker with a black Taiga backpack under the slogan \"Pack light. Go far.\"",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}
