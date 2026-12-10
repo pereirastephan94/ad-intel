@@ -52,18 +52,17 @@ Measured by software, not heard, so genre and track cannot be named: 25 cuts in 
 - The juice made is described as carrot; the glass poured at 28 s is bright red. The jar at 8.6 s holds red fruit (beetroot or similar), so the picture and the line do not match.
 
 ## Offer and call to action
-No spoken CTA, no price, discount or deadline. Button "Shop now". Ad text (the same on all three Althea ads): "Why is everyone switching to this cold press juicer? / Because it finally solves the daily struggle: / ✅ No prep – drop in whole fruits, no chopping needed / ✅ Easy assembly – ready in seconds, no fuss / ✅ Rinses clean in seconds / ✅ High quality juice – more nutrition, better taste". Headline "Meet Atomberg Althea Cold Press Juicer". Button "Shop now"; links to atomberg.com/products/althea-cold-press-juicer (own site).
+No spoken CTA, no price, discount or deadline. Button "Shop now". Ad text (the same on all three Althea ads): "Why is everyone switching to this cold press juicer? / Because it finally solves the daily struggle: / ✅ No prep - drop in whole fruits, no chopping needed / ✅ Easy assembly - ready in seconds, no fuss / ✅ Rinses clean in seconds / ✅ High quality juice - more nutrition, better taste". Headline "Meet Atomberg Althea Cold Press Juicer". Button "Shop now"; links to atomberg.com/products/althea-cold-press-juicer (own site).
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - Opens on the exact pain (mess), so the product is the relief.
 - The halwa cut-in turns waste into a second use, which is memorable.
 - Short, 6.3 cuts per 10 s, plays muted.
 
 Weak:
-- No price, offer or capacity on a product the sister ad frames as a 15K purchase.
+- No price, offer or capacity on a product whose sister ad (2718200932023087) builds its story on a 15K price debate.
 - Voice names carrot, pictures show red juice.
 - No CTA line; the tagline "Clean up made easier" is the close.
-- The ad text promises "No prep" and "high quality juice" that the video never shows.
 
 Same script, another cut: 1927594341941055 (opens "Juicing before work?" over a spilling mixer). The two share every line from "I made fresh carrot juice" on.

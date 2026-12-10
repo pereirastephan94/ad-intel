@@ -54,10 +54,10 @@ Measured by software, not heard, so genre and track cannot be named: 25 cuts in 
 - "track how much water you've saved" in the app: said and in the ad text; no app screen in the sampled frames.
 
 ## Offer and call to action
-No spoken CTA, price or deadline. Button "Learn more" to atomberg.com/products/intellon-waterpurifier. Ad text, verbatim: "Did you know your RO could be wasting 2–3 glasses of water for every glass of drinking water it purifies? 😳💧 / Most traditional RO purifiers use reverse osmosis even when your incoming water has low TDS and doesn't need RO treatment. / That means litres of water potentially going down the drain unnecessarily, every single day! / Introducing Atomberg Intellon Adaptive RO. / It automatically checks your incoming water's TDS and adapts its purification process. / ✅ Low TDS? UV + UF purification with zero RO water wastage. / ✅ High TDS? RO + UV purification when needed. / Plus, track how much water you've saved directly through the Atomberg app. / Why waste water when your RO can be smarter?" Headline "Is Your RO Wasting Water Unnecessarily?".
+No spoken CTA, price or deadline. Button "Learn more" to atomberg.com/products/intellon-waterpurifier. Ad text, verbatim: "Did you know your RO could be wasting 2-3 glasses of water for every glass of drinking water it purifies? 😳💧 / Most traditional RO purifiers use reverse osmosis even when your incoming water has low TDS and doesn't need RO treatment. / That means litres of water potentially going down the drain unnecessarily, every single day! / Introducing Atomberg Intellon Adaptive RO. / It automatically checks your incoming water's TDS and adapts its purification process. / ✅ Low TDS? UV + UF purification with zero RO water wastage. / ✅ High TDS? RO + UV purification when needed. / Plus, track how much water you've saved directly through the Atomberg app. / Why waste water when your RO can be smarter?" Headline "Is Your RO Wasting Water Unnecessarily?".
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - A do-it-yourself test the viewer can try tonight turns a hidden cost into something they can see.
 - The 300 TDS rule is concrete and easy to repeat.
 - Personal "I did not know either" tone before the product.
@@ -66,4 +66,3 @@ Weak:
 - The product appears at 17 s, after a long set-up.
 - "Zero Water Waste?" and "ZERO Wastage" overstate what the voice says for high-TDS water.
 - The bucket test is not shown on a real RO unit, and the insert looks generated.
-- No price, warranty or maintenance claim, so it leaves cost to the landing page.

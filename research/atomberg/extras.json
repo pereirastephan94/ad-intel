@@ -1,231 +1,317 @@
 {
-  "product_mix": {
-    "items": [
-      [
-        "Intellon adaptive RO water purifier",
-        11
-      ],
-      [
-        "Smart BLDC ceiling fans",
-        6
-      ],
-      [
-        "Zenova BLDC mixer grinder",
-        17
-      ],
-      [
-        "Renesa BLDC pedestal fan",
-        8
-      ],
-      [
-        "BLDC wall fans",
-        3
-      ],
-      [
-        "BLDC exhaust fans",
-        2
-      ],
-      [
-        "SL 1 smart lock",
-        2
-      ],
-      [
-        "Zephyr nutri blender",
-        3
-      ],
-      [
-        "Velza hand blender",
-        6
-      ],
-      [
-        "Catalogue cards, product not named",
-        2
-      ]
-    ],
-    "note": "Zenova mixer grinders carry 17 of 60 ads, the Intellon 11, pedestal fans 8 and the Velza hand blender 6; fans together are 19 and kitchen appliances (Zenova, Zephyr, Velza, catalogue cards) 28. Only two ads show a price, on a phone order screen (Zenova, ₹7,399, 38% off)."
-  },
-  "series": [
-    {
-      "name": "Zenova regional demo set",
-      "ads": [
-        "1042770985156535",
-        "1985720855406501",
-        "2233034374286141"
-      ],
-      "note": "Five ads share one headline and one long ad text, started between 2026-08-02 and 2026-08-10 and have run 102 to 110 days, in Tamil, Telugu or unreadable speech."
-    },
-    {
-      "name": "Gag box, then the real product",
-      "ads": [
-        "985790447890966",
-        "1024253483886747"
-      ],
-      "note": "A fake AutoMatka box (water purifier) and a fake AutoSilbatta box (mixer) are pitched as jokes before the real Atomberg product appears."
-    },
-    {
-      "name": "Technician and AMC trust",
-      "ads": [
-        "28649458564750381",
-        "1820644579124274",
-        "962040276504976"
-      ],
-      "note": "Four Intellon ads, from 14 to 242 days live, are built on distrust of RO service bills and the filter-health app."
-    },
-    {
-      "name": "Rupee saving line on fans",
-      "ads": [
-        "1707854647238748",
-        "903369339373221",
-        "1090290693943316"
-      ],
-      "note": "Six of ten fan ads carry a ₹1,500 a year or ₹400 a summer saving, each worded differently between speech, card and ad text."
-    },
-    {
-      "name": "Same footage, many openings",
-      "ads": [
-        "1164191323007732",
-        "1486010713665550",
-        "29528257043534372",
-        "1153564520868595",
-        "1480962217329995"
-      ],
-      "note": "Five shoots are cut into 14 video assets and 15 ads that reorder the same lines: Zenova chutney (3), grandmother pedestal fan review (4 ads), man and his 1000 W mixer (2), Diwali mixer-sale skit (3) and wall fan after work (3)."
-    },
-    {
-      "name": "Zenova December set",
-      "ads": [
-        "1164191323007732",
-        "2489411161591082",
-        "4724666681137937",
-        "29528257043534372",
-        "1204283752273376",
-        "1153564520868595",
-        "1795840945050719",
-        "1056682517458166"
-      ],
-      "note": "Eight ads share one ad text and one headline; five started on 2026-12-04 and three on 2026-12-08."
-    },
-    {
-      "name": "Velza hand blender launch",
-      "ads": [
-        "1162320943053798",
-        "1460767229368871",
-        "1838588890592279",
-        "1473547564253001",
-        "1691521475936945",
-        "1559234352715591"
-      ],
-      "note": "Six ads in five concepts started on 2026-12-07 and 2026-12-08, three videos and two statics with the same safety ad text; the 20-second auto cut-off is on the image and in two videos, not in the ad text."
-    },
-    {
-      "name": "Zephyr nutri blender set",
-      "ads": [
-        "1515037817397216",
-        "1092527247145312",
-        "4159987167465028"
-      ],
-      "note": "Three creator-style videos, all started 2026-12-08; auto cut-off is 1 minute and peak power 1200 W, against 20 seconds and 900 W for the Velza."
-    },
-    {
-      "name": "Saving line on pedestal and wall fans",
-      "ads": [
-        "1486010713665550",
-        "2227837814497192",
-        "2620132648428677",
-        "2440848363118987"
-      ],
-      "note": "Up to ₹400 appears in 11 fan ads, worded every season, every summer or almost 400 across voice, card and ad text; one end card adds Zepto, Instamart and Blinkit."
-    }
+ "product_mix": {
+  "items": [
+   [
+    "Intellon adaptive RO water purifier",
+    16
+   ],
+   [
+    "Smart BLDC ceiling fans",
+    7
+   ],
+   [
+    "Zenova BLDC mixer grinder (incl. Zenova Fresh)",
+    24
+   ],
+   [
+    "Renesa BLDC pedestal fan",
+    8
+   ],
+   [
+    "BLDC wall fans",
+    4
+   ],
+   [
+    "BLDC exhaust fans",
+    2
+   ],
+   [
+    "SL 1 smart lock",
+    2
+   ],
+   [
+    "Zephyr nutri blender",
+    3
+   ],
+   [
+    "Velza hand blender",
+    6
+   ],
+   [
+    "Althea cold-press juicer",
+    3
+   ],
+   [
+    "Catalogue cards, product not named",
+    2
+   ]
   ],
-  "contradictions": [
-    {
-      "text": "The ₹1,500 fan saving is 'every season' in one caption, 'per year' on the box and in the ad text, 'every year' in a headline over a video that never says it, and no period in the speech.",
-      "ads": [
-        "903369339373221",
-        "1322308182660958",
-        "1707854647238748"
-      ]
-    },
-    {
-      "text": "The pedestal saving is 'every season' in the ad text and 'every summer' on the card, and the voice drops 'up to' and says a flat ₹400.",
-      "ads": [
-        "1090290693943316",
-        "1324690546431376",
-        "1087130470664197"
-      ]
-    },
-    {
-      "text": "The Intellon promises a 2-year unconditional warranty, 2 years with no service cost, no AMC, zero maintenance and the lowest maintenance costs, in different ads and with no terms shown.",
-      "ads": [
-        "1393478602160610",
-        "1100991832415673",
-        "962040276504976",
-        "1753637709267652"
-      ]
-    },
-    {
-      "text": "The Intellon's saving is 2X more water saving in one ad, about 25,000 rupees over 8 years in another, a litres-a-day usage chart in a third and up to ₹13,000 on the static.",
-      "ads": [
-        "1393478602160610",
-        "1100991832415673",
-        "962040276504976",
-        "981664110853974"
-      ]
-    },
-    {
-      "text": "The smart lock ad text says 6 ways of unlocking; the box shows five icons and the voice names four.",
-      "ads": [
-        "2607900756305385",
-        "1847305846649162"
-      ]
-    },
-    {
-      "text": "The Zenova page capture reads Grinds every ingredient that a 1000W* mixer can, while the man in c35 and the skit in c36 say the motor is 550 W BLDC and c35 tells viewers not to buy by watts.",
-      "ads": [
-        "1164191323007732",
-        "29528257043534372",
-        "1153564520868595"
-      ]
-    },
-    {
-      "text": "The Zenova voice and ad text say a 3 year warranty, while the website capture in the same c32 videos reads 2+1* Year Warranty with no terms.",
-      "ads": [
-        "1164191323007732",
-        "2489411161591082",
-        "4724666681137937",
-        "29528257043534372"
-      ]
-    },
-    {
-      "text": "The Velza hand blender has a 20 second auto cut-off while the Zephyr nutri blender has a 1 minute one, and peak power is 900 W against 1200 W; no test is shown for either.",
-      "ads": [
-        "1473547564253001",
-        "1559234352715591",
-        "1092527247145312",
-        "1515037817397216"
-      ]
-    },
-    {
-      "text": "The Intellon ad text says it adapts based on your water's TDS, while another Intellon video says TDS alone does not decide water quality.",
-      "ads": [
-        "1687402423176618",
-        "1393478602160610"
-      ]
-    },
-    {
-      "text": "One wall fan ad is headlined India's No. 1 BLDC fans with no source and gives up to 400 rupees every summer, while its voice says almost 400 rupees per season; the other two promise near-silent operation and a fit for a study corner, gym or dining nook that the video never says.",
-      "ads": [
-        "2620132648428677",
-        "1480962217329995",
-        "1110042225397916"
-      ]
-    },
-    {
-      "text": "The exhaust fan video says 20 W and shows a white fan with a black fan on its end card; the earlier Studio exhaust fan says 6.8 W, and the new headline promises odour removal that is never spoken.",
-      "ads": [
-        "1716525729972457",
-        "2196136394504676"
-      ]
-    }
-  ]
+  "note": "Zenova mixer grinders (including the Zenova Fresh juicer model) carry 24 of 77 ads, the Intellon 16, pedestal fans 8 and the Velza hand blender 6; fans together are 21 and kitchen appliances (Zenova, Zephyr, Velza, Althea, catalogue cards: 38) lead. The Althea cold-press juicer (3 ads, 2026-12-09) is new. Only two ads show a price, on a phone order screen (Zenova, ₹7,399, 38% off); the only other figure near a price is the 15K a couple debate in an Althea ad."
+ },
+ "series": [
+  {
+   "name": "Zenova regional demo set",
+   "ads": [
+    "1042770985156535",
+    "1985720855406501",
+    "2233034374286141"
+   ],
+   "note": "Five ads share one headline and one long ad text, started between 2026-08-02 and 2026-08-10 and have run 102 to 110 days, in Tamil, Telugu or unreadable speech."
+  },
+  {
+   "name": "Gag box, then the real product",
+   "ads": [
+    "985790447890966",
+    "1024253483886747"
+   ],
+   "note": "A fake AutoMatka box (water purifier) and a fake AutoSilbatta box (mixer) are pitched as jokes before the real Atomberg product appears."
+  },
+  {
+   "name": "Technician and AMC trust",
+   "ads": [
+    "28649458564750381",
+    "1820644579124274",
+    "962040276504976",
+    "2857852751252677"
+   ],
+   "note": "Five Intellon ads, from 8 to 242 days live, are built on distrust of RO service bills and the filter-health app; the newest (2026-12-02) plays the technician as a jilted ex."
+  },
+  {
+   "name": "Rupee saving line on fans",
+   "ads": [
+    "1707854647238748",
+    "903369339373221",
+    "1090290693943316"
+   ],
+   "note": "Six of ten fan ads carry a ₹1,500 a year or ₹400 a summer saving, each worded differently between speech, card and ad text."
+  },
+  {
+   "name": "Same footage, many openings",
+   "ads": [
+    "1164191323007732",
+    "1486010713665550",
+    "29528257043534372",
+    "1153564520868595",
+    "1480962217329995",
+    "1494601506115953",
+    "1754539192680425",
+    "2156801711636525",
+    "2647846785717110",
+    "1589347576554298",
+    "3692540840911606",
+    "1032060503305551",
+    "1697685665383179",
+    "2412974019530909"
+   ],
+   "note": "Eight shoots are cut into 24 video assets and 25 ads that reorder the same lines: Zenova chutney (3), grandmother pedestal fan review (4 ads), man and his 1000 W mixer (2), Diwali mixer-sale skit (3), wall fan after work (3), rishta skit (3 assets, 3 ads), showroom chutney presenter (3, 3) and Althea clean-up (2, 2), plus the city tier list (2 cuts of one script)."
+  },
+  {
+   "name": "Zenova December set",
+   "ads": [
+    "1164191323007732",
+    "2489411161591082",
+    "4724666681137937",
+    "29528257043534372",
+    "1204283752273376",
+    "1153564520868595",
+    "1795840945050719",
+    "1056682517458166"
+   ],
+   "note": "Eight ads share one ad text and one headline; five started on 2026-12-04 and three on 2026-12-08."
+  },
+  {
+   "name": "Velza hand blender launch",
+   "ads": [
+    "1162320943053798",
+    "1460767229368871",
+    "1838588890592279",
+    "1473547564253001",
+    "1691521475936945",
+    "1559234352715591"
+   ],
+   "note": "Six ads in five concepts started on 2026-12-07 and 2026-12-08, three videos and two statics with the same safety ad text; the 20-second auto cut-off is on the image and in two videos, not in the ad text."
+  },
+  {
+   "name": "Zephyr nutri blender set",
+   "ads": [
+    "1515037817397216",
+    "1092527247145312",
+    "4159987167465028"
+   ],
+   "note": "Three creator-style videos, all started 2026-12-08; auto cut-off is 1 minute and peak power 1200 W, against 20 seconds and 900 W for the Velza."
+  },
+  {
+   "name": "Saving line on pedestal and wall fans",
+   "ads": [
+    "1486010713665550",
+    "2227837814497192",
+    "2620132648428677",
+    "2440848363118987"
+   ],
+   "note": "Up to ₹400 appears in 11 fan ads, worded every season, every summer or almost 400 across voice, card and ad text; one end card adds Zepto, Instamart and Blinkit."
+  },
+  {
+   "name": "Rishta skit and showroom chutney set",
+   "ads": [
+    "1494601506115953",
+    "2156801711636525",
+    "2647846785717110",
+    "3692540840911606"
+   ],
+   "note": "Six Zenova ads started 2026-12-09 on the mixer-grinder collection page: three cuts of an arranged-marriage skit about watts and three cuts of a showroom presenter on Coarse Mode. Both ad texts repeat jar-lock and 3-year warranty lines that no video says."
+  },
+  {
+   "name": "Althea cold-press juicer launch",
+   "ads": [
+    "1032060503305551",
+    "1697685665383179",
+    "1740918924118283"
+   ],
+   "note": "Three English ads started 2026-12-09 share one ad text and headline; the 30 second clean is the shared claim and no price is given."
+  },
+  {
+   "name": "Intellon third-batch ads",
+   "ads": [
+    "29342897338735811",
+    "2857852751252677",
+    "1443134857996098",
+    "2412974019530909"
+   ],
+   "note": "Four Intellon ads lead with different promises: no thinking, zero maintenance for two years, less drain water with a 300 TDS rule, and city water quality."
+  }
+ ],
+ "contradictions": [
+  {
+   "text": "The ₹1,500 fan saving is 'every season' in one caption, 'per year' on the box and in the ad text, 'every year' in a headline over a video that never says it, and no period in the speech.",
+   "ads": [
+    "903369339373221",
+    "1322308182660958",
+    "1707854647238748"
+   ]
+  },
+  {
+   "text": "The pedestal saving is 'every season' in the ad text and 'every summer' on the card, and the voice drops 'up to' and says a flat ₹400.",
+   "ads": [
+    "1090290693943316",
+    "1324690546431376",
+    "1087130470664197"
+   ]
+  },
+  {
+   "text": "The Intellon promises a 2-year unconditional warranty, 2 years with no service cost, no AMC, zero maintenance and the lowest maintenance costs, in different ads and with no terms shown.",
+   "ads": [
+    "1393478602160610",
+    "1100991832415673",
+    "962040276504976",
+    "1753637709267652"
+   ]
+  },
+  {
+   "text": "The Intellon's saving is 2X more water saving in one ad, about 25,000 rupees over 8 years in another, a litres-a-day usage chart in a third and up to ₹13,000 on the static.",
+   "ads": [
+    "1393478602160610",
+    "1100991832415673",
+    "962040276504976",
+    "981664110853974"
+   ]
+  },
+  {
+   "text": "The smart lock ad text says 6 ways of unlocking; the box shows five icons and the voice names four.",
+   "ads": [
+    "2607900756305385",
+    "1847305846649162"
+   ]
+  },
+  {
+   "text": "The Zenova page capture reads Grinds every ingredient that a 1000W* mixer can, while the man in c35 and the skit in c36 say the motor is 550 W BLDC and c35 tells viewers not to buy by watts.",
+   "ads": [
+    "1164191323007732",
+    "29528257043534372",
+    "1153564520868595"
+   ]
+  },
+  {
+   "text": "The Zenova voice and ad text say a 3 year warranty, while the website capture in the same c32 videos reads 2+1* Year Warranty with no terms.",
+   "ads": [
+    "1164191323007732",
+    "2489411161591082",
+    "4724666681137937",
+    "29528257043534372"
+   ]
+  },
+  {
+   "text": "The Velza hand blender has a 20 second auto cut-off while the Zephyr nutri blender has a 1 minute one, and peak power is 900 W against 1200 W; no test is shown for either.",
+   "ads": [
+    "1473547564253001",
+    "1559234352715591",
+    "1092527247145312",
+    "1515037817397216"
+   ]
+  },
+  {
+   "text": "The Intellon ad text says it adapts based on your water's TDS, while another Intellon video says TDS alone does not decide water quality.",
+   "ads": [
+    "1687402423176618",
+    "1393478602160610"
+   ]
+  },
+  {
+   "text": "One wall fan ad is headlined India's No. 1 BLDC fans with no source and gives up to 400 rupees every summer, while its voice says almost 400 rupees per season; the other two promise near-silent operation and a fit for a study corner, gym or dining nook that the video never says.",
+   "ads": [
+    "2620132648428677",
+    "1480962217329995",
+    "1110042225397916"
+   ]
+  },
+  {
+   "text": "The exhaust fan video says 20 W and shows a white fan with a black fan on its end card; the earlier Studio exhaust fan says 6.8 W, and the new headline promises odour removal that is never spoken.",
+   "ads": [
+    "1716525729972457",
+    "2196136394504676"
+   ]
+  },
+  {
+   "text": "The Intellon skips RO below 300 TDS in one ad, adapts 'based on TDS' in ad text and 'TDS alone does not decide water quality' in another; the opening card says Zero Water Waste while the voice says 50% of the water is recovered at high TDS.",
+   "ads": [
+    "4789643877933024",
+    "29342897338735811",
+    "1393478602160610"
+   ]
+  },
+  {
+   "text": "The rishta and showroom videos say 750 to 1000 W mixers are a scam and the Zenova has 550 W, while the Zenova page capture reads 'grinds every ingredient that a 1000W* mixer can' and their ad text promises jar-lock detection and a 3-year warranty that the videos do not say.",
+   "ads": [
+    "1494601506115953",
+    "2647846785717110",
+    "1164191323007732"
+   ]
+  },
+  {
+   "text": "The wall fan saving is 'summer' in the voice and end card but 'every season' in the ad text and link description.",
+   "ads": [
+    "982554518140882"
+   ]
+  },
+  {
+   "text": "The Althea couple debate 15K but the juicer's price is never stated; the clean-up is 30 seconds in two ads and under 30 seconds in the third, and the voice says carrot while the juice shown is red.",
+   "ads": [
+    "2718200932023087",
+    "1849654742821369",
+    "1927594341941055"
+   ]
+  },
+  {
+   "text": "The Zenova Fresh ad says over 2 lakh families and among the highest rated with no source, shown or in the ad text.",
+   "ads": [
+    "3985465295083487"
+   ]
+  },
+  {
+   "text": "The Intellon promises zero maintenance cost for two years with no AMC after that in one ad, and a two-year no-cost service and warranty in another, with no terms in either.",
+   "ads": [
+    "2857852751252677",
+    "2412974019530909"
+   ]
+  }
+ ]
 }

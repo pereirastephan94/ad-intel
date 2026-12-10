@@ -62,10 +62,10 @@ Measured by software, not heard, so genre and track cannot be named: 17 cuts in 
 - Another Zenova page capture in the same set reads "Grinds every ingredient that a 1000W* mixer can"; this video says watts do not matter.
 
 ## Offer and call to action
-Character line "Main aaj hi order karti hoon", no viewer CTA, price or discount. Button "Shop now" to the mixer-grinder collection page. Ad text: "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai? / Meet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better. / 🥣 Coarse Mode™ for silbatta-like chutneys / ⚡ Powerful BLDC Technology for everyday grinding / 🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart / 🛡️ 3-Year Warranty for added peace of mind / Iss baar mixer grinder sirf badlo nahi, upgrade karo!" Headline "Upgrade to Atomberg's BLDC Mixer Grinder".
+Character line "Main aaj hi order karti hoon", no viewer CTA, price or discount. Button "Shop now" to the mixer-grinder collection page. Ad text: "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai? / Meet Atomberg Zenova - a BLDC Mixer Grinder designed to make everyday cooking better. / 🥣 Coarse Mode™ for silbatta-like chutneys / ⚡ Powerful BLDC Technology for everyday grinding / 🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart / 🛡️ 3-Year Warranty for added peace of mind / Iss baar mixer grinder sirf badlo nahi, upgrade karo!" Headline "Upgrade to Atomberg's BLDC Mixer Grinder".
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - A familiar family scene gets the viewer in before they know it is an ad.
 - The punchline reverses the rishta set-up: the mother cares more about the mixer than the groom.
 - Turns "watts" into a distrust story, the same angle as the man's story ad (1519715590023471).
@@ -74,6 +74,5 @@ Weak:
 - The product is absent from the picture for 74 s.
 - The first 17 s run on the marriage joke, not the mixer.
 - Three of the four ad-text claims (jar lock, no auto-restart, 3-year warranty) never appear.
-- "Mixers on watts are a scam" is an attack with no evidence, which may read as an unfair jab at shops and brands.
 
 Same footage, other openings: 1472503251025555 and 1572344771414933 (the body from "achha, kahan tak padhe hain aap dono" is the same).

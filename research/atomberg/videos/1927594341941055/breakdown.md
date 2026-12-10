@@ -53,7 +53,7 @@ Same as 1849654742821369: "clean in 30 seconds" is shown once with no timer; the
 No spoken CTA, no price or deadline. Button "Shop now". Ad text and headline identical to the other two Althea ads (see 1849654742821369).
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - The splash opener is a visual hook that needs no sound.
 - A relatable morning-rush frame ("before work").
 - Same proven body as its sister cut, so it can be tested as an opener swap.

@@ -27,7 +27,7 @@ Second-pass transcript is Roman script but its timings are even 2 s blocks, so t
 0 s: a man in a plum shirt and black glasses, in profile, mid-gesture in a dim restaurant; a small yellow caption. 1 to 2 s: the caption grows to "Dimaag lagana naa pade!" in yellow, bold. 3 s: cut to a waiter in a black waistcoat and bow tie with a red and white check scarf over one shoulder, speaking. Spoken: "Dimaag lagana na pade." Hook: story_open (a diner's complaint, no product yet).
 
 ## Person on screen
-Unlabelled actors; nobody is named by caption or speech. A man, apparent 40s, plum shirt and black glasses with red tips; a waiter, apparent 40s, black waistcoat, white shirt, bow tie, check scarf; a woman, apparent 30s, long dark hair, cream top and drop earrings, who says "Intellon?"; a second man in a cream jumper at the table. They talk to each other, not the lens.
+Unlabelled actors; nobody is named by caption or speech. A man, apparent 40s, plum shirt and black glasses with red tips; a waiter, apparent 40s, black waistcoat, white shirt, bow tie, check scarf; a woman, apparent 30s, long dark hair, cream blouse and drop earrings, who says "Intellon?"; a second man in a cream jumper at the table. They talk to each other, not the lens.
 
 ## Setting, framing and look
 A fine-dining restaurant with tall windows and a dark wood table, graded warm and moody, shallow focus, medium close-ups. Product cuts: macro of the Intellon's round display (085, then 061 and 085 again), a hand filling a glass at the spout, and the unit on a kitchen wall. Several set-ups and a graded look: high_film.
@@ -55,7 +55,7 @@ Measured by software, not heard, so genre and track cannot be named: 29 cuts in 
 No spoken CTA, price, discount or deadline. Button "See details" to atomberg.com/products/intellon-waterpurifier. Ad text, verbatim: "Since when did buying a water purifier become so complicated? / RO or UV? How many purification stages? Which technology does your home's water actually need? / With so many options and technical claims, it's easy to feel confused about what's right for your family. / But what if your water purifier could make the most important decision for you? / Meet Atomberg Intellon Adaptive RO! / It automatically checks incoming water TDS and adapts its purification process, using RO only when required. / You choose the purifier. Intellon chooses the purification. / Learn More : https://atomberg.com/products/intellon-waterpurifier". Headline "Skip the Confusion. Choose Atomberg Intellon!", link description "India's 1st Adaptive Water Purifier".
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - Plays the jargon fatigue buyers feel (RO, UV, UF) for a laugh, then offers "no thinking" as the benefit.
 - A restaurant waiter as the "adviser" is a fresh setting for a purifier.
 - The English subtitles make it work muted and for non-Hindi viewers.
@@ -64,4 +64,3 @@ Weak:
 - The product appears at about 20 s and the proof is a number on a display.
 - No price, warranty, maintenance or save-water claim, which the other Intellon ads lead with.
 - Low resolution (480 x 848) and a flat orange end card with no site or CTA.
-- The line "dimaag nahi lagana" may read as "don't think", which can undercut a trust sell.

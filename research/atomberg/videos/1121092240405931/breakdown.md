@@ -29,7 +29,7 @@ Main transcript is English but garbled in places; I fixed lines from the burned-
 0 to 3 s: a woman stands behind a wooden table holding her hands open, four jars and the mixer base in front of her; a caption pill reads "This juicer-mixer grinder" at 0 s. Atomberg logo is not visible yet. Spoken: "This juicer mixer grinder is the perfect purchase for modern households." Hook: a claim about the product ("perfect purchase"); tagged callout.
 
 ## Person on screen
-No caption, lower-third or speech names her. A woman, apparent 30s, long dark hair, maroon short-sleeve knit top, small pendant. She speaks to the lens with open-hand gestures and a warm, quick delivery.
+No caption, lower-third or speech names her. A woman, apparent 30s, long dark hair, maroon short-sleeve knit tee, small pendant. She speaks to the lens with open-hand gestures and a warm, quick delivery.
 
 ## Setting, framing and look
 A lit set: white panelled wall, hanging lamps, plants and a wooden counter. Medium shot at the start, then close-ups of the dial, chutney in a spoon, salsa, a hand wiping the base, a juice blending in the tall jar. Natural-looking grade, steady camera, studio-level lighting.
@@ -60,17 +60,14 @@ Measured by software, not heard, so genre and track cannot be named: 31 cuts in 
 Spoken CTA: "This festive season upgrade to the Atomberg Zenova Fresh juicer mixer grinder." No price, discount or deadline. Button "Shop now"; links to the Zenova Fresh product page on atomberg.com. Ad text: "The Atomberg Zenova Fresh Juicer Mixer Grinder helps you prepare juices, chutneys, masalas and more with ease." followed by four tick lines (juicer jar, BLDC motor, Coarse Mode, 4 jars). Headline "Upgrade To The Powerful And Intelligent: Atomberg Zenova BLDC", the same headline as the Zenova regional demo set.
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - A numbered list is easy to follow and easy to copy: five claims, one close-up each.
 - Names the motor as the cause of every benefit, which ties the BLDC story to kitchen outcomes.
 - Presenter speaks to the lens with captions, so it plays muted.
-- Mentions two things a buyer fears: safety (locks) and cleaning.
 
 Weak:
 - Opens on a bare claim with no problem or picture of the chore.
 - Social proof ("2 lakh", "highest rated") has no source.
 - No price, offer or model comparison, in a festive-season ad.
-- 7 s tail after the last word with no CTA graphic.
-- It says "Zenova Fresh" in the video but the headline says "Zenova BLDC".
 
 Same script as another video of this brand: none found; the Zenova list format is not used elsewhere in the sample.

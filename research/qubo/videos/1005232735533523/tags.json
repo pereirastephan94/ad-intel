@@ -8,7 +8,7 @@
     "offer": "none",
     "deadline": false,
     "angle": "outcome",
-    "language": "english",
+    "language": "hinglish",
     "production": "studio",
     "concept_id": "QB-c32",
     "product": "Qubo Sunny 2000W and 1200W smart room heaters",
@@ -21,8 +21,7 @@
     "unsure": [
       "row",
       "face",
-      "angle",
-      "language"
+      "angle"
     ],
     "human_checked": false
   }

@@ -35,13 +35,13 @@ Second-pass transcript came out in Devanagari; I romanised it from the captions 
 0 s: a blurred close-up of a man in a pink shirt with arms crossed (a still-in-motion cut, no caption). 0.5 s: the sofa scene with a caption "beta tumhari". 1 to 3 s: captions "shadi ke liye ye do ladke", "pasand kar lo tum." Spoken: "Beta, tumhari shaadi ke liye ye do ladke decide kiye hain, pasand kar lo tum." Hook: story_open (the match set-up). The other two cuts open on a scolding line or on "ye do ladke hain".
 
 ## Person on screen
-Four unlabelled actors; nobody is named in a caption or in speech (only "mummy" and "aunty" as roles). Two men, apparent late 20s: one in a light pink shirt, one in a white shirt and navy trousers; two women, an older one in a teal and pink saree, a younger one in an orange kurta with a hair clip. They look at each other, not the lens.
+Same four unlabelled actors as 1214815787879004; nobody is named.
 
 ## Setting, framing and look
-One cosy home living room: cream curtains, a glass coffee table with black cups. Wide two-shot, then medium close-ups of the men and the older woman in a pale grey frame at 35.1 s. Warm natural grade, steady camera, a staged set with real furniture; no product shot until the end.
+Same living-room set, framing and grade as 1214815787879004.
 
 ## On-screen text, captions, logos, graphics
-Karaoke-style captions: yellow pill with dark text in the lower third, words highlighted as spoken. A pink-white wash transition at 57 s, a black frame with the caption "grinder." at 75 s, then an end card (79.1 s): "atomberg" logo, "www.atomberg.com", "Also available on Amazon, Flipkart" and a burgundy four-jar mixer on white. No price.
+Same yellow karaoke captions, wash transition and end card as 1214815787879004 (Amazon, Flipkart, www.atomberg.com, no price).
 
 ## Sound and pacing
 Measured by software, not heard, so genre and track cannot be named: 16 cuts in 79.1 s (2.02 per 10 s), first cut 5.33 s, 0 in the first 5 s, 226 words per minute, speech share 0.95, tempo 117 bpm; gaps are near silent: little or no music. The dialogue is continuous.
@@ -62,10 +62,10 @@ Measured by software, not heard, so genre and track cannot be named: 16 cuts in 
 - Another Zenova page capture in the same set reads "Grinds every ingredient that a 1000W* mixer can"; this video says watts do not matter.
 
 ## Offer and call to action
-Character line "Main aaj hi order karti hoon", no viewer CTA, price or discount. Button "Shop now" to the mixer-grinder collection page. Ad text: "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai? / Meet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better. / 🥣 Coarse Mode™ for silbatta-like chutneys / ⚡ Powerful BLDC Technology for everyday grinding / 🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart / 🛡️ 3-Year Warranty for added peace of mind / Iss baar mixer grinder sirf badlo nahi, upgrade karo!" Headline "Upgrade to Atomberg's BLDC Mixer Grinder".
+Character line "Main aaj hi order karti hoon", no viewer CTA, price or discount. Button "Shop now" to the mixer-grinder collection page. Ad text and headline are the same as in 1214815787879004 ("Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai? ... Iss baar mixer grinder sirf badlo nahi, upgrade karo!"; headline "Upgrade to Atomberg's BLDC Mixer Grinder").
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - A familiar family scene gets the viewer in before they know it is an ad.
 - The punchline reverses the rishta set-up: the mother cares more about the mixer than the groom.
 - Turns "watts" into a distrust story, the same angle as the man's story ad (1519715590023471).
@@ -74,6 +74,5 @@ Weak:
 - The product is absent from the picture for about 74.5 s.
 - The first 17.5 s run on the marriage joke, not the mixer.
 - Three of the four ad-text claims (jar lock, no auto-restart, 3-year warranty) never appear.
-- "Mixers on watts are a scam" is an attack with no evidence, which may read as an unfair jab at shops and brands.
 
 Same footage, other openings: 1214815787879004 (opens "Beta, ye do ladke hain") and 1472503251025555 (opens "Beta, ab main tere ko nahi jhel paungi"). From "Achha, toh kahan tak padhe hain" the script is the same, about 0.5 s later here than in 1214815787879004. Unlike the other two, the last frames hold a faded mixer collage before the end card (57 to 76 s).

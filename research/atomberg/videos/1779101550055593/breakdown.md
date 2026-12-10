@@ -23,7 +23,7 @@ Middle (30 to 75 s), summarised: Pune's Baner has TDS of only 42 (S-tier levels)
 
 | Time | Line | Gloss |
 |---|---|---|
-| 75-77.9 | Aur toh aur, iske saath mil jaata hai do saal ka no cost service aur warranty. [?] | On top you get a two-year no-cost service and warranty. |
+| 75-77.9 | Aur toh aur, iske saath mil jaata hai do saal ka no cost service aur warranty. [?] | In addition you get a two-year no-cost service and warranty. |
 | 77.9-79.9 | Long story short, | |
 | 79.9-89.9 | chahe aapka paani S tier ho ya D tier, Intellon water purifier lagao taaki wo dimaag lagaye aur aap nahi. [?] | whether your water is S tier or D tier, fit an Intellon so it uses its brain, not you. |
 
@@ -60,7 +60,7 @@ Measured by software, not heard, so genre and track cannot be named: 10 cuts in 
 No price, discount or deadline; the closing line is "fit an Intellon so it uses its brain". Button "See details" to atomberg.com/products/intellon-waterpurifier. Ad text is the same as 1687402423176618's: "Which city has the best water quality? The answer might surprise you! ... Because your water purifier should understand your water, not just your city."
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - A city ranking invites a reaction and a comment ("my city is not C tier").
 - The jump from the city average to one's own area makes the adaptive claim feel needed.
 - Ties the product to a simple "it thinks, you don't" line.

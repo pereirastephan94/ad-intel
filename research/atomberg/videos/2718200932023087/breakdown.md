@@ -27,10 +27,10 @@ Voiceover in the first person; the couple on screen do not speak on camera. Mach
 0 s: the juicer, full of fruit, centred, a woman blurred behind. 0.5 s: green text "₹15000" appears (first with an oversized zero). 2 to 3 s: a supermarket aisle of juice cartons, a hand lifts one; text "OR KEEP BUYING" then "JUICE OUTSIDE" in red. Spoken: "15K on a juicer or keep buying juice outside." Hook: a price figure framed as a choice.
 
 ## Person on screen
-Unlabelled actors: a woman, apparent late 20s, dark hair centre-parted, green embroidered top, bindi; a man, apparent 30s, short dark hair, navy shirt over a grey tee. They look at each other and the shelf, silent. Nobody is named. The speaker is a voiceover.
+Unlabelled actors: a woman, apparent late 20s, dark hair centre-parted, green embroidered blouse, bindi; a man, apparent 30s, short dark hair, navy shirt over a grey tee. They look at each other and the shelf, silent. Nobody is named. The speaker is a voiceover.
 
 ## Setting, framing and look
-Supermarket aisle in a graded, filmic look (shallow focus, close-ups on faces), then a bright dining-table scene with a red juice garnished with lime, a top-down sink shot (parts rinsed), a dishwasher, a macerated fruit pour. Several set-ups, polished; high_film.
+Supermarket aisle in a graded, filmic look (shallow focus, close-ups on faces), then a bright dining-table scene with a red juice garnished with lime, a overhead sink shot (parts rinsed), a dishwasher, a macerated fruit pour. Several set-ups, polished; high_film.
 
 ## On-screen text, captions, logos, graphics
 Bold sans text for the price and "OR KEEP BUYING JUICE OUTSIDE"; white caption pills from 4 s; "100% FRESH JUICE" orange pill at 35.8 s; end card (40 s): "atomberg", "Althea Cold Press Juicer", a search bar "www.atomberg.com", "Also available on Amazon, Flipkart" and a red juicer with fruit.
@@ -55,10 +55,10 @@ Measured by software, not heard, so genre and track cannot be named: 20 cuts in 
 - "closest thing to eating a whole food", "100% fresh juice, 0% effort": no proof.
 
 ## Offer and call to action
-Spoken CTA: "Skip the outside juice. Make it fresh at home." No price, discount or deadline. Button "Shop now". Ad text (the same on all three Althea ads): "Why is everyone switching to this cold press juicer? / Because it finally solves the daily struggle: / ✅ No prep – drop in whole fruits, no chopping needed / ✅ Easy assembly – ready in seconds, no fuss / ✅ Rinses clean in seconds / ✅ High quality juice – more nutrition, better taste". Headline "Meet Atomberg Althea Cold Press Juicer". Button "Shop now"; links to atomberg.com/products/althea-cold-press-juicer (own site).
+Spoken CTA: "Skip the outside juice. Make it fresh at home." No price, discount or deadline. Button "Shop now". Ad text, headline, button and link are the same as in 1849654742821369 (the "Why is everyone switching to this cold press juicer?" text).
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - Raises the price objection itself, then answers it with a cost-of-habit story.
 - A supermarket scene and a couple make it feel like a decision, not a demo.
 - Names a feature set (no chopping, 30 s clean, dishwasher safe) in under 10 s.
@@ -67,6 +67,5 @@ Weak:
 - Never says what the juicer costs, so the 15K debate is unresolved.
 - Fast speech (181 words per minute) and many claims.
 - The sugar claim has no source.
-- The 30-second figure is worded differently from the two sister videos.
 
 Same product, different script: 1849654742821369 and 1927594341941055 (messy-cleanup story).

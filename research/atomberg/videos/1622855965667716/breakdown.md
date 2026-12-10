@@ -23,10 +23,10 @@ Second-pass transcript was in Devanagari; I romanised it and checked it against 
 | 34-45 | Jao na! / Chalo! [?] (comic exit, no clear words) | Go away! / Come on! |
 
 ## First 3 seconds
-0 s: a close-up of a white doorbell with a gold button and a finger approaching. 0.5 s: the finger presses it. 1 to 3 s: a woman in a red top opens the door and frowns. 4 s: a man in a blue polo beams, holding a gift wrapped in floral paper, caption "Anniversary gift." Spoken: "Ji?" then "Anniversary gift!" Hook: story_open (a sitcom door scene, no product yet).
+0 s: a close-up of a white doorbell with a gold button and a finger approaching. 0.5 s: the finger presses it. 1 to 3 s: a woman in a red blouse opens the door and frowns. 4 s: a man in a blue polo beams, holding a gift wrapped in floral paper, caption "Anniversary gift." Spoken: "Ji?" then "Anniversary gift!" Hook: story_open (a sitcom door scene, no product yet).
 
 ## Person on screen
-Unlabelled actors; nobody is named by speech or caption. One role is labelled on his clothes: the man in the blue polo has a patch reading "RO SERVICE TECHNICIAN" (partly visible). He is apparent 40s with a moustache, plays a heartbroken "ex" and ends in tears. The woman: apparent 30s, long wavy brown hair, red V-neck top (grey pyjamas in the bed scenes). The husband: heavy-set, apparent 40s, black glasses with red temple tips, brown polo. They look at each other, never at the lens.
+Unlabelled actors; nobody is named by speech or caption. One role is labelled on his clothes: the man in the blue polo has a patch reading "RO SERVICE TECHNICIAN" (partly visible). He is apparent 40s with a moustache, plays a heartbroken "ex" and ends in tears. The woman: apparent 30s, long wavy brown hair, red V-neck blouse (grey pyjamas in the bed scenes). The husband: heavy-set, apparent 40s, black glasses with red temple tips, brown polo. They look at each other, never at the lens.
 
 ## Setting, framing and look
 A tidy flat (front door, then a bedroom at night in teal light). Medium close-ups with shallow focus, a graded cinematic look, several set-ups; a macro of the Intellon's round display "085" in a blue ring at 26.5 s. High film production for a skit.
@@ -51,10 +51,10 @@ Measured by software, not heard, so genre and track cannot be named: 18 cuts in 
 - The product is on screen for about 3 s; nothing shows the adaptive path.
 
 ## Offer and call to action
-No spoken CTA, price or deadline. Button "Learn more" to atomberg.com/products/intellon-waterpurifier. Ad text, verbatim: "Your water purifier technician shouldn't be a regular visitor at your home. 😅 / Frequent filter changes, unexpected maintenance costs and AMC renewals — traditional ROs can come with more baggage than you signed up for. / Meet Atomberg Intellon Adaptive Water Purifier. / ✅ Zero maintenance cost for 2 years / ✅ No AMC required / Because some relationships are better left behind. 😉 / Shop Now - https://atomberg.com/products/intellon-waterpurifier". Headline "Why Keep Paying for RO Maintenance?".
+No spoken CTA, price or deadline. Button "Learn more" to atomberg.com/products/intellon-waterpurifier. Ad text, verbatim: "Your water purifier technician shouldn't be a regular visitor at your home. 😅 / Frequent filter changes, unexpected maintenance costs and AMC renewals - traditional ROs can come with more baggage than you signed up for. / Meet Atomberg Intellon Adaptive Water Purifier. / ✅ Zero maintenance cost for 2 years / ✅ No AMC required / Because some relationships are better left behind. 😉 / Shop Now - https://atomberg.com/products/intellon-waterpurifier". Headline "Why Keep Paying for RO Maintenance?".
 
 ## Why it may work, and where it is weak
-Works:
+Strengths:
 - The "ex-lover technician" joke dramatises the annoyance of repeat service visits, and the ad text carries the joke ("some relationships are better left behind").
 - The claim is plain and sits in a caption, so it survives muting.
 - Captions make it watchable muted.
@@ -63,4 +63,3 @@ Weak:
 - The product shows up late and briefly; the brand is barely visible.
 - No end card, site or logo in the frames.
 - The skit needs the viewer to know what an RO technician and an AMC are.
-- "Zero maintenance" has no terms, and the ad copy elsewhere uses other wording for the same promise.

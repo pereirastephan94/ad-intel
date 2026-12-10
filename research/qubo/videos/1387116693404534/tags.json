@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Air purifier khareed liya hai tere bhai ne 10,000 ka.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "QB-c33",
+    "product": "Qubo air purifier, 330 CADR, 5 layers, AI mode",
+    "one_line": "Two men one-up each other over 10,000 purifiers: CADR 330 against 250, 5 layers, True HEPA and an AI mode that switches on by itself, ending on same budget, smarter purification.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "offer",
+      "angle",
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}
