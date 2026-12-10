@@ -6,8 +6,9 @@ You are the lead session. Your job is to keep the pipeline moving and report to 
 ## COS status (updated 10 Dec UTC, late evening)
 - Puller: fixed 8 Dec (empty views were retried forever; now max 2 tries, then fresh views; slow-crawl.mjs, commit aaee5db). First run after the fix gave 118 new ads. Restarted 10 Dec after a container restart (idle since 8 Dec 21:40). Restarts keep killing it: check it first on every wake. scratch = /tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad, log sample.log.
 - Written up 8 Dec (Sonnet): GIVA 104 ads / 75 ideas; Mokobara 59 / 34; Atomberg 60 / 45; Fitelo 88 / 62. Atomberg and Fitelo Hinglish scripts partly first-pass or small-model, marked [?]: re-run retranscribe.py when the machine is quiet.
-- Rebuilt (Opus), committed, NOT yet republished: Mokobara vs DailyObjects 10 Dec (47 of 48, 59 v 60 ads, 9abb0a8); Atomberg vs Qubo 10 Dec (46 of 48, 77 v 55, a413fdd); Cult.fit vs Fitelo 8 Dec (60 v 88, 3b6087b). Pages in scratch pages/<pair>/index.html. Republish at the existing links was denied by the owner on 10 Dec: do not retry until he says so.
-- Next: GIVA vs CaratLane once CaratLane has ads (2 of ~14 seen, no files yet); refresh page 1 (Stable Money vs Wint Wealth) on new ads.
+- Rebuilt (Opus), committed, NOT yet republished: Mokobara vs DailyObjects 10 Dec (47 of 48, 59 v 60 ads, 9abb0a8); Atomberg vs Qubo 10 Dec (46 of 48, 77 v 55, a413fdd); Cult.fit vs Fitelo 8 Dec (60 v 88, 3b6087b); GIVA vs CaratLane 10 Dec, NEW page never published (47 of 48, 114 v 10 ads, f141d03, also deliverables/giva-vs-caratlane.html). Pages in scratch pages/<pair>/index.html. Republish at the existing links was denied by the owner on 10 Dec: do not retry until he says so.
+- Written up 10 Dec: CaratLane 10 ads / 8 ideas (2caa44c); GIVA 114 / 84 (b62983b).
+- Next: refresh GIVA vs CaratLane as CaratLane grows past 10 (~14 live); refresh page 1 (Stable Money vs Wint Wealth) on new ads.
 - Blocked: send_message to the original session (trusted device) and to SSB PG COS2 (denied). SSB vs Mesa publish denied earlier; file at deliverables/ssb-vs-mesa.html.
 - Published by COS: Mokobara vs DailyObjects https://claude.ai/artifact/2Fd8U57xS5jh1yTHHw4Jnq (3 Dec version); Atomberg vs Qubo https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h; Cult.fit vs Fitelo (3 Dec version, 60 v 58). Mesa teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Prompt doc for others: Google Doc "Competitor ad teardown: prompt for Claude".
 
@@ -43,7 +44,7 @@ Never read sub-agent transcripts or `list_events` of other sessions: they flood 
 2. Cult.fit vs Fitelo: PUBLISHED https://claude.ai/artifact/5sZG7mWZYjdFsbQarkXo5V
 3. Atomberg vs Qubo: PUBLISHED https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h
 4. Mokobara vs DailyObjects: PUBLISHED https://claude.ai/artifact/2Fd8U57xS5jh1yTHHw4Jnq
-5. GIVA vs CaratLane: nothing pulled yet.
+5. GIVA vs CaratLane: built 10 Dec (47 of 48), held for owner go-ahead before publishing.
 6. Scaler School of Business (the owner's own school) vs Mesa: SSB 30 of 36 ads pulled 04:26 UTC; Mesa has 249 ads, video tags done, image tags in progress. The owner wants "what Mesa does that we do not".
 Mesa's own full teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Google Doc sent earlier.
 
