@@ -1,0 +1,37 @@
+{
+ "asset": "1164403229314723",
+ "first_seen_in": "1075102452284633",
+ "duration_s": 16,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 12.1,
+   "why": "scene change"
+  },
+  {
+   "t": 15.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": null,
+ "transcript_error": "This video has no audio track."
+}

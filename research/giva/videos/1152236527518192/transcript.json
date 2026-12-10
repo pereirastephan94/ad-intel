@@ -1,0 +1,87 @@
+{
+ "asset": "1152236527518192",
+ "first_seen_in": "2230506757843046",
+ "duration_s": 35.7,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 7.4,
+   "why": "scene change"
+  },
+  {
+   "t": 9.4,
+   "why": "scene change"
+  },
+  {
+   "t": 12.4,
+   "why": "scene change"
+  },
+  {
+   "t": 15.8,
+   "why": "scene change"
+  },
+  {
+   "t": 18.1,
+   "why": "scene change"
+  },
+  {
+   "t": 19.6,
+   "why": "scene change"
+  },
+  {
+   "t": 21.7,
+   "why": "scene change"
+  },
+  {
+   "t": 23.2,
+   "why": "scene change"
+  },
+  {
+   "t": 25,
+   "why": "scene change"
+  },
+  {
+   "t": 27.1,
+   "why": "scene change"
+  },
+  {
+   "t": 35.4,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "We all know ODD but have you heard about JOTD? Here are my top 3 GVPicks and how I am going to style them.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.8,
+    "text": "We all know ODD but have you heard about JOTD?"
+   },
+   {
+    "start": 4.8,
+    "end": 7.4,
+    "text": "Here are my top 3 GVPicks and how I am going to style them."
+   }
+  ]
+ }
+}

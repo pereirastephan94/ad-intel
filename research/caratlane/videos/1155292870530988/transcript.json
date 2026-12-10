@@ -1,0 +1,64 @@
+{
+ "asset": "1155292870530988",
+ "first_seen_in": "1136132985712913",
+ "duration_s": 10.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.5,
+   "why": "scene change"
+  },
+  {
+   "t": 5.8,
+   "why": "scene change"
+  },
+  {
+   "t": 7.7,
+   "why": "scene change"
+  },
+  {
+   "t": 9.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "dzięki hirosebe ke semthi lampe de GOT",
+  "segments": [
+   {
+    "start": 1,
+    "end": 2.8,
+    "text": "dzięki"
+   },
+   {
+    "start": 3.7,
+    "end": 5.2,
+    "text": "hirosebe ke semthi lampe de"
+   },
+   {
+    "start": 7.6,
+    "end": 9.8,
+    "text": "GOT"
+   }
+  ]
+ }
+}

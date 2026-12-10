@@ -1,0 +1,50 @@
+{
+ "asset": "2613292512500522",
+ "first_seen_in": "1780986442970547",
+ "duration_s": 21,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 7.1,
+   "why": "scene change"
+  },
+  {
+   "t": 9.3,
+   "why": "scene change"
+  },
+  {
+   "t": 20.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Thank you.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 13.5,
+    "text": "Thank you."
+   }
+  ]
+ }
+}
