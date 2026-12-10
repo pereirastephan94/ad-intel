@@ -1,0 +1,113 @@
+{
+ "asset": "1158880499937796",
+ "first_seen_in": "1195972496127433",
+ "duration_s": 41.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 13.9,
+   "why": "scene change"
+  },
+  {
+   "t": 25.5,
+   "why": "scene change"
+  },
+  {
+   "t": 26.3,
+   "why": "scene change"
+  },
+  {
+   "t": 36.9,
+   "why": "scene change"
+  },
+  {
+   "t": 41.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "I'm usually the least expressive person in any room. I'm sure you can tell with this voice over only. But this man here is the opposite for about half a century. A few famous famous painters, Kaffir has been put in his feelings out there for the world to see on public display. No matter where you're from, you've seen his work somewhere. Everything about his work makes you feel something. But good for all first non expressive people. He's now collaborated with daily objects to make his work a little more handy, literally. So the next time you want to say I love you, or I'm a proud of you, or I'm simply here for you, you could just give some on the phone cover.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.2,
+    "text": "I'm usually the least expressive person in any room."
+   },
+   {
+    "start": 4.2,
+    "end": 6.9,
+    "text": "I'm sure you can tell with this voice over only."
+   },
+   {
+    "start": 6.9,
+    "end": 10.2,
+    "text": "But this man here is the opposite for about half a century."
+   },
+   {
+    "start": 10.2,
+    "end": 12.3,
+    "text": "A few famous famous painters,"
+   },
+   {
+    "start": 12.3,
+    "end": 17.4,
+    "text": "Kaffir has been put in his feelings out there for the world to see on public display."
+   },
+   {
+    "start": 17.4,
+    "end": 20.8,
+    "text": "No matter where you're from, you've seen his work somewhere."
+   },
+   {
+    "start": 20.8,
+    "end": 24.4,
+    "text": "Everything about his work makes you feel something."
+   },
+   {
+    "start": 26.4,
+    "end": 29.2,
+    "text": "But good for all first non expressive people."
+   },
+   {
+    "start": 29.2,
+    "end": 34.4,
+    "text": "He's now collaborated with daily objects to make his work a little more handy, literally."
+   },
+   {
+    "start": 34.4,
+    "end": 36.7,
+    "text": "So the next time you want to say I love you,"
+   },
+   {
+    "start": 36.7,
+    "end": 39.4,
+    "text": "or I'm a proud of you, or I'm simply here for you,"
+   },
+   {
+    "start": 39.4,
+    "end": 41.6,
+    "text": "you could just give some on the phone cover."
+   }
+  ]
+ }
+}

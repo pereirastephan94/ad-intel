@@ -1,0 +1,142 @@
+{
+ "asset": "2183496545575815",
+ "first_seen_in": "1179699004400812",
+ "duration_s": 42.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 13.2,
+   "why": "scene change"
+  },
+  {
+   "t": 14.5,
+   "why": "scene change"
+  },
+  {
+   "t": 15.2,
+   "why": "scene change"
+  },
+  {
+   "t": 18.7,
+   "why": "scene change"
+  },
+  {
+   "t": 20.3,
+   "why": "scene change"
+  },
+  {
+   "t": 33.1,
+   "why": "scene change"
+  },
+  {
+   "t": 34,
+   "why": "scene change"
+  },
+  {
+   "t": 34.6,
+   "why": "scene change"
+  },
+  {
+   "t": 35.3,
+   "why": "scene change"
+  },
+  {
+   "t": 39,
+   "why": "scene change"
+  },
+  {
+   "t": 42.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Why does a wireless charging dock have a lamp? Alien objects are basically like, what if the dock was in a charger at all? What if it's just power and then you decide what snaps into it? Like a phone stand, an Apple Watch charger, a wireless charging puck, or a portable lamp. Lift the stand off the dock and it's a 7,800mAh power pack that also happens to be a stand, same object, two jobs. And that's the part worth noticing. If a phone stand can be two things and a lamp can sit on a charger, then the product isn't the dock, the slot is. Just think about it, what else lives on a desk that needs power that could also fit in a slot? Perhaps a speaker, a fan, a clock? That's what daily objects is doing because nothing in this design is stopping them. And that's what makes it an ecosystem, and not just a product.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.3,
+    "text": "Why does a wireless charging dock have a lamp?"
+   },
+   {
+    "start": 2.3,
+    "end": 5.6,
+    "text": "Alien objects are basically like, what if the dock was in a charger at all?"
+   },
+   {
+    "start": 5.6,
+    "end": 8.7,
+    "text": "What if it's just power and then you decide what snaps into it?"
+   },
+   {
+    "start": 8.7,
+    "end": 13.2,
+    "text": "Like a phone stand, an Apple Watch charger, a wireless charging puck, or a portable lamp."
+   },
+   {
+    "start": 13.2,
+    "end": 18.7,
+    "text": "Lift the stand off the dock and it's a 7,800mAh power pack that also happens to be a stand,"
+   },
+   {
+    "start": 18.7,
+    "end": 20.3,
+    "text": "same object, two jobs."
+   },
+   {
+    "start": 20.3,
+    "end": 22,
+    "text": "And that's the part worth noticing."
+   },
+   {
+    "start": 22,
+    "end": 26,
+    "text": "If a phone stand can be two things and a lamp can sit on a charger,"
+   },
+   {
+    "start": 26,
+    "end": 29.2,
+    "text": "then the product isn't the dock, the slot is."
+   },
+   {
+    "start": 29.2,
+    "end": 33.2,
+    "text": "Just think about it, what else lives on a desk that needs power that could also fit in a slot?"
+   },
+   {
+    "start": 33.2,
+    "end": 35.6,
+    "text": "Perhaps a speaker, a fan, a clock?"
+   },
+   {
+    "start": 35.6,
+    "end": 39.3,
+    "text": "That's what daily objects is doing because nothing in this design is stopping them."
+   },
+   {
+    "start": 39.3,
+    "end": 42.4,
+    "text": "And that's what makes it an ecosystem, and not just a product."
+   }
+  ]
+ }
+}

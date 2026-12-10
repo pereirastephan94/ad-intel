@@ -1,0 +1,82 @@
+{
+ "asset": "2586662478475494",
+ "first_seen_in": "1562400939045335",
+ "duration_s": 22,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 9.1,
+   "why": "scene change"
+  },
+  {
+   "t": 9.9,
+   "why": "scene change"
+  },
+  {
+   "t": 10.6,
+   "why": "scene change"
+  },
+  {
+   "t": 11.3,
+   "why": "scene change"
+  },
+  {
+   "t": 12.1,
+   "why": "scene change"
+  },
+  {
+   "t": 14,
+   "why": "scene change"
+  },
+  {
+   "t": 15,
+   "why": "scene change"
+  },
+  {
+   "t": 16.2,
+   "why": "scene change"
+  },
+  {
+   "t": 18.7,
+   "why": "scene change"
+  },
+  {
+   "t": 19.8,
+   "why": "scene change"
+  },
+  {
+   "t": 21.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Effort Cat",
+  "segments": [
+   {
+    "start": 0,
+    "end": 20.4,
+    "text": "Effort Cat"
+   }
+  ]
+ }
+}

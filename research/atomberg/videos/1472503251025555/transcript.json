@@ -1,0 +1,312 @@
+{
+ "asset": "1472503251025555",
+ "first_seen_in": "1754539192680425",
+ "duration_s": 80.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 6.5,
+   "why": "scene change"
+  },
+  {
+   "t": 9,
+   "why": "scene change"
+  },
+  {
+   "t": 11.1,
+   "why": "scene change"
+  },
+  {
+   "t": 13.5,
+   "why": "scene change"
+  },
+  {
+   "t": 18.3,
+   "why": "scene change"
+  },
+  {
+   "t": 31.3,
+   "why": "scene change"
+  },
+  {
+   "t": 36.4,
+   "why": "scene change"
+  },
+  {
+   "t": 51.2,
+   "why": "scene change"
+  },
+  {
+   "t": 58.3,
+   "why": "scene change"
+  },
+  {
+   "t": 76.3,
+   "why": "scene change"
+  },
+  {
+   "t": 79.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Beta, I am not going to jail you now These two girls are for marriage Let them see So where are you guys? I have taken a betek I have taken a betek And what do you do? Stop it And you guys are doing the same thing I have taken a betek I have taken a betek I have taken a betek I have taken a betek And how much is the money? 50 rupees Mummy Everything is just the same What are you doing? But son, it is only 50,000 rupees But you two tell us one thing Veera is a pure and mixed grinder So when will you get a betek Or what is the answer? Aunty, the mixer is the best All the 7,000 is worth of 1000 The market is also good Buy it Beta, this old mixer is worth of 1000 But 6 months have passed Aunty, you have bought the one-time bar of the Zenova mixer grinder Now the shopkeeper makes this on the name of the mixer And aunty, you will get a betek That the mixer is very powerful But this mixer is a bad example It gets broken, it gets overflowing Or it gets damaged And aunty, this is the game It is the Zenova mixer grinder It has a 505W BLDC motor used in this It gives a damsel and a damsel And it gives a damsel Wow This is a big work thing I order today It is the Zenova mixer grinder",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2,
+    "text": "Beta, I am not going to jail you now"
+   },
+   {
+    "start": 2,
+    "end": 3.8,
+    "text": "These two girls are for marriage"
+   },
+   {
+    "start": 3.8,
+    "end": 4.8,
+    "text": "Let them see"
+   },
+   {
+    "start": 4.8,
+    "end": 6.4,
+    "text": "So where are you guys?"
+   },
+   {
+    "start": 6.4,
+    "end": 7.6,
+    "text": "I have taken a betek"
+   },
+   {
+    "start": 7.6,
+    "end": 8.9,
+    "text": "I have taken a betek"
+   },
+   {
+    "start": 8.9,
+    "end": 10,
+    "text": "And what do you do?"
+   },
+   {
+    "start": 10,
+    "end": 11,
+    "text": "Stop it"
+   },
+   {
+    "start": 11,
+    "end": 13.4,
+    "text": "And you guys are doing the same thing"
+   },
+   {
+    "start": 13.4,
+    "end": 14.4,
+    "text": "I have taken a betek"
+   },
+   {
+    "start": 14.4,
+    "end": 15,
+    "text": "I have taken a betek"
+   },
+   {
+    "start": 15,
+    "end": 16,
+    "text": "I have taken a betek"
+   },
+   {
+    "start": 16,
+    "end": 16.8,
+    "text": "I have taken a betek"
+   },
+   {
+    "start": 16.8,
+    "end": 18.2,
+    "text": "And how much is the money?"
+   },
+   {
+    "start": 18.2,
+    "end": 19,
+    "text": "50 rupees"
+   },
+   {
+    "start": 19,
+    "end": 20,
+    "text": "Mummy"
+   },
+   {
+    "start": 20,
+    "end": 21.6,
+    "text": "Everything is just the same"
+   },
+   {
+    "start": 21.6,
+    "end": 22.4,
+    "text": "What are you doing?"
+   },
+   {
+    "start": 22.4,
+    "end": 25,
+    "text": "But son, it is only 50,000 rupees"
+   },
+   {
+    "start": 25,
+    "end": 26.4,
+    "text": "But you two tell us one thing"
+   },
+   {
+    "start": 26.4,
+    "end": 28.4,
+    "text": "Veera is a pure and mixed grinder"
+   },
+   {
+    "start": 28.5,
+    "end": 30,
+    "text": "So when will you get a betek"
+   },
+   {
+    "start": 30,
+    "end": 31.3,
+    "text": "Or what is the answer?"
+   },
+   {
+    "start": 31.3,
+    "end": 32.4,
+    "text": "Aunty, the mixer is the best"
+   },
+   {
+    "start": 32.4,
+    "end": 34.2,
+    "text": "All the 7,000 is worth of 1000"
+   },
+   {
+    "start": 34.2,
+    "end": 35.8,
+    "text": "The market is also good"
+   },
+   {
+    "start": 35.8,
+    "end": 36.4,
+    "text": "Buy it"
+   },
+   {
+    "start": 36.4,
+    "end": 39.3,
+    "text": "Beta, this old mixer is worth of 1000"
+   },
+   {
+    "start": 39.3,
+    "end": 40.9,
+    "text": "But 6 months have passed"
+   },
+   {
+    "start": 40.9,
+    "end": 43,
+    "text": "Aunty, you have bought the one-time bar"
+   },
+   {
+    "start": 43,
+    "end": 44.5,
+    "text": "of the Zenova mixer grinder"
+   },
+   {
+    "start": 44.5,
+    "end": 46.4,
+    "text": "Now the shopkeeper makes this"
+   },
+   {
+    "start": 46.4,
+    "end": 48,
+    "text": "on the name of the mixer"
+   },
+   {
+    "start": 48,
+    "end": 51.2,
+    "text": "And aunty, you will get a betek"
+   },
+   {
+    "start": 51.2,
+    "end": 52.6,
+    "text": "That the mixer is very powerful"
+   },
+   {
+    "start": 52.6,
+    "end": 55.1,
+    "text": "But this mixer is a bad example"
+   },
+   {
+    "start": 55.1,
+    "end": 56.8,
+    "text": "It gets broken, it gets overflowing"
+   },
+   {
+    "start": 56.8,
+    "end": 58.4,
+    "text": "Or it gets damaged"
+   },
+   {
+    "start": 58.4,
+    "end": 60.4,
+    "text": "And aunty, this is the game"
+   },
+   {
+    "start": 60.4,
+    "end": 62.4,
+    "text": "It is the Zenova mixer grinder"
+   },
+   {
+    "start": 62.4,
+    "end": 66.1,
+    "text": "It has a 505W BLDC motor used in this"
+   },
+   {
+    "start": 66.1,
+    "end": 68.7,
+    "text": "It gives a damsel and a damsel"
+   },
+   {
+    "start": 68.7,
+    "end": 70,
+    "text": "And it gives a damsel"
+   },
+   {
+    "start": 70,
+    "end": 71,
+    "text": "Wow"
+   },
+   {
+    "start": 71,
+    "end": 72.6,
+    "text": "This is a big work thing"
+   },
+   {
+    "start": 72.6,
+    "end": 74.4,
+    "text": "I order today"
+   },
+   {
+    "start": 74.4,
+    "end": 76.6,
+    "text": "It is the Zenova mixer grinder"
+   }
+  ]
+ }
+}

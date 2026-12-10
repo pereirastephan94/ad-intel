@@ -1,0 +1,82 @@
+{
+ "asset": "2133186257333615",
+ "first_seen_in": "1157196883366959",
+ "duration_s": 26.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.4,
+   "why": "scene change"
+  },
+  {
+   "t": 4.5,
+   "why": "scene change"
+  },
+  {
+   "t": 7.3,
+   "why": "scene change"
+  },
+  {
+   "t": 10.8,
+   "why": "scene change"
+  },
+  {
+   "t": 13.5,
+   "why": "scene change"
+  },
+  {
+   "t": 16,
+   "why": "scene change"
+  },
+  {
+   "t": 17.1,
+   "why": "scene change"
+  },
+  {
+   "t": 18.1,
+   "why": "scene change"
+  },
+  {
+   "t": 20.8,
+   "why": "scene change"
+  },
+  {
+   "t": 22.7,
+   "why": "scene change"
+  },
+  {
+   "t": 26.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "tonight",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2,
+    "text": "tonight"
+   }
+  ]
+ }
+}

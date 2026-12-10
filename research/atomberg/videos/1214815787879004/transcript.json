@@ -1,0 +1,332 @@
+{
+ "asset": "1214815787879004",
+ "first_seen_in": "1494601506115953",
+ "duration_s": 78.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.7,
+   "why": "scene change"
+  },
+  {
+   "t": 7.3,
+   "why": "scene change"
+  },
+  {
+   "t": 9.3,
+   "why": "scene change"
+  },
+  {
+   "t": 11.8,
+   "why": "scene change"
+  },
+  {
+   "t": 16.5,
+   "why": "scene change"
+  },
+  {
+   "t": 29.5,
+   "why": "scene change"
+  },
+  {
+   "t": 34.6,
+   "why": "scene change"
+  },
+  {
+   "t": 49.5,
+   "why": "scene change"
+  },
+  {
+   "t": 56.5,
+   "why": "scene change"
+  },
+  {
+   "t": 74.5,
+   "why": "scene change"
+  },
+  {
+   "t": 78.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Beta, یہ 2 lads, hai, in me se kisi ek ko pashan kar na Akshayat, ho, kaha tak pa re aagoon Ji me ne bete kye hai Ji me ne bete kye hai Aur job na kirti? Soft hai hai hai hai hai hai hai Aur abh la ko pa khutka khar hai ya kirei kye khar pa rei kirti Ji me ne kutka kye hai Sao gacha ka Ji me re bhi kutka kye hai Sao gacha ka Aur, kamaati ki t na aagoon Pachata hai Mammi Sao ka kuch tu bilko leek ja hai sa hai Aap kya tari Aur beta 50,000 rupe maina tu tki hai Aur tu mdonu ek baat baat baat baat baat baat Veera ek porana mixer grinder hai Du baar baar khara bhoja ta hai Na yaa kohan saar le na cha hai Anti mixer tu bae saar i saar sear 1000 vod ka hota hai Mark it maa jo vi aachadi ke Kari do Beta E ju porana mixer hai E vii haa 1000 vod ka hai hai Aur 6 maine bhi ni jala dhan kse Anti Aap ek baar atom burk ka Zenova mixer grinder kheri di Abh dukan dar tu bev ko bha na tha iye vod ka nam paar mixer bejke Aur anti Aap ko 750,000 vod sun kaar lagega Ki ii mixer tu kaafi powerfull hai Likini ye yei mixer kaalak masal pizte saar Tuo saar toer jaa te hai Overflow jaa te hai Ya firin ki motor khara bhoja tai Aur anti Isis scams hai aap ko bhaja tha hai Atem burk ka Zenova mixer grinder Isis mein aane hai 550 vod ki BLDC motor use ki Du chattini ko silvat te ki tara ek dam dhan edar Aur dhar dara pizde tha hai Aar e wa Iy to bade kaam ki chi chi bata hai Mee aajhi order kaat di hum Atem bur ka Zenova mixer grinder",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "Beta, یہ 2 lads, hai, in me se kisi ek ko pashan kar na"
+   },
+   {
+    "start": 3,
+    "end": 4.7,
+    "text": "Akshayat, ho, kaha tak pa re aagoon"
+   },
+   {
+    "start": 4.7,
+    "end": 5.9,
+    "text": "Ji me ne bete kye hai"
+   },
+   {
+    "start": 5.9,
+    "end": 7.2,
+    "text": "Ji me ne bete kye hai"
+   },
+   {
+    "start": 7.2,
+    "end": 8.3,
+    "text": "Aur job na kirti?"
+   },
+   {
+    "start": 8.3,
+    "end": 9.3,
+    "text": "Soft hai hai hai hai hai hai hai"
+   },
+   {
+    "start": 9.3,
+    "end": 11.7,
+    "text": "Aur abh la ko pa khutka khar hai ya kirei kye khar pa rei kirti"
+   },
+   {
+    "start": 11.7,
+    "end": 12.6,
+    "text": "Ji me ne kutka kye hai"
+   },
+   {
+    "start": 12.6,
+    "end": 13.2,
+    "text": "Sao gacha ka"
+   },
+   {
+    "start": 13.2,
+    "end": 14.3,
+    "text": "Ji me re bhi kutka kye hai"
+   },
+   {
+    "start": 14.3,
+    "end": 15,
+    "text": "Sao gacha ka"
+   },
+   {
+    "start": 15,
+    "end": 16.5,
+    "text": "Aur, kamaati ki t na aagoon"
+   },
+   {
+    "start": 16.5,
+    "end": 17.2,
+    "text": "Pachata hai"
+   },
+   {
+    "start": 17.2,
+    "end": 18.2,
+    "text": "Mammi"
+   },
+   {
+    "start": 18.3,
+    "end": 20,
+    "text": "Sao ka kuch tu bilko leek ja hai sa hai"
+   },
+   {
+    "start": 20,
+    "end": 20.8,
+    "text": "Aap kya tari"
+   },
+   {
+    "start": 20.8,
+    "end": 21.6,
+    "text": "Aur beta"
+   },
+   {
+    "start": 21.6,
+    "end": 23.3,
+    "text": "50,000 rupe maina tu tki hai"
+   },
+   {
+    "start": 23.3,
+    "end": 24.9,
+    "text": "Aur tu mdonu ek baat baat baat baat baat baat"
+   },
+   {
+    "start": 24.9,
+    "end": 26.7,
+    "text": "Veera ek porana mixer grinder hai"
+   },
+   {
+    "start": 26.7,
+    "end": 28.2,
+    "text": "Du baar baar khara bhoja ta hai"
+   },
+   {
+    "start": 28.2,
+    "end": 29.5,
+    "text": "Na yaa kohan saar le na cha hai"
+   },
+   {
+    "start": 29.5,
+    "end": 32.6,
+    "text": "Anti mixer tu bae saar i saar sear 1000 vod ka hota hai"
+   },
+   {
+    "start": 32.6,
+    "end": 34,
+    "text": "Mark it maa jo vi aachadi ke"
+   },
+   {
+    "start": 34,
+    "end": 34.6,
+    "text": "Kari do"
+   },
+   {
+    "start": 34.6,
+    "end": 35.2,
+    "text": "Beta"
+   },
+   {
+    "start": 35.2,
+    "end": 36.3,
+    "text": "E ju porana mixer hai"
+   },
+   {
+    "start": 36.3,
+    "end": 37.6,
+    "text": "E vii haa 1000 vod ka hai hai"
+   },
+   {
+    "start": 37.6,
+    "end": 39.1,
+    "text": "Aur 6 maine bhi ni jala dhan kse"
+   },
+   {
+    "start": 39.1,
+    "end": 39.8,
+    "text": "Anti"
+   },
+   {
+    "start": 39.8,
+    "end": 41.2,
+    "text": "Aap ek baar atom burk ka"
+   },
+   {
+    "start": 41.2,
+    "end": 42.8,
+    "text": "Zenova mixer grinder kheri di"
+   },
+   {
+    "start": 42.8,
+    "end": 46.3,
+    "text": "Abh dukan dar tu bev ko bha na tha iye vod ka nam paar mixer bejke"
+   },
+   {
+    "start": 46.3,
+    "end": 47,
+    "text": "Aur anti"
+   },
+   {
+    "start": 47,
+    "end": 49.5,
+    "text": "Aap ko 750,000 vod sun kaar lagega"
+   },
+   {
+    "start": 49.5,
+    "end": 50.9,
+    "text": "Ki ii mixer tu kaafi powerfull hai"
+   },
+   {
+    "start": 50.9,
+    "end": 53.3,
+    "text": "Likini ye yei mixer kaalak masal pizte saar"
+   },
+   {
+    "start": 53.3,
+    "end": 54.1,
+    "text": "Tuo saar toer jaa te hai"
+   },
+   {
+    "start": 54.1,
+    "end": 55.1,
+    "text": "Overflow jaa te hai"
+   },
+   {
+    "start": 55.1,
+    "end": 56.6,
+    "text": "Ya firin ki motor khara bhoja tai"
+   },
+   {
+    "start": 56.6,
+    "end": 57.4,
+    "text": "Aur anti"
+   },
+   {
+    "start": 57.4,
+    "end": 58.8,
+    "text": "Isis scams hai aap ko bhaja tha hai"
+   },
+   {
+    "start": 58.8,
+    "end": 60.7,
+    "text": "Atem burk ka Zenova mixer grinder"
+   },
+   {
+    "start": 60.7,
+    "end": 61.6,
+    "text": "Isis mein aane hai"
+   },
+   {
+    "start": 61.6,
+    "end": 64.3,
+    "text": "550 vod ki BLDC motor use ki"
+   },
+   {
+    "start": 64.3,
+    "end": 66.9,
+    "text": "Du chattini ko silvat te ki tara ek dam dhan edar"
+   },
+   {
+    "start": 66.9,
+    "end": 68.2,
+    "text": "Aur dhar dara pizde tha hai"
+   },
+   {
+    "start": 68.2,
+    "end": 69,
+    "text": "Aar e wa"
+   },
+   {
+    "start": 69,
+    "end": 70.8,
+    "text": "Iy to bade kaam ki chi chi bata hai"
+   },
+   {
+    "start": 71,
+    "end": 72.6,
+    "text": "Mee aajhi order kaat di hum"
+   },
+   {
+    "start": 72.6,
+    "end": 74.6,
+    "text": "Atem bur ka Zenova mixer grinder"
+   }
+  ]
+ }
+}

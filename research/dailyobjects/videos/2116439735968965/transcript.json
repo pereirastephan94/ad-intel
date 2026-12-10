@@ -1,0 +1,82 @@
+{
+ "asset": "2116439735968965",
+ "first_seen_in": "1482953206505228",
+ "duration_s": 63.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 9,
+   "why": "scene change"
+  },
+  {
+   "t": 12.8,
+   "why": "scene change"
+  },
+  {
+   "t": 14.2,
+   "why": "scene change"
+  },
+  {
+   "t": 16.2,
+   "why": "scene change"
+  },
+  {
+   "t": 18.2,
+   "why": "scene change"
+  },
+  {
+   "t": 27.9,
+   "why": "scene change"
+  },
+  {
+   "t": 28.9,
+   "why": "scene change"
+  },
+  {
+   "t": 33.4,
+   "why": "scene change"
+  },
+  {
+   "t": 37.2,
+   "why": "scene change"
+  },
+  {
+   "t": 39.2,
+   "why": "scene change"
+  },
+  {
+   "t": 63.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Take the",
+  "segments": [
+   {
+    "start": 0,
+    "end": 26.9,
+    "text": "Take the"
+   }
+  ]
+ }
+}

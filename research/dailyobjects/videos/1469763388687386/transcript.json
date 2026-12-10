@@ -1,0 +1,57 @@
+{
+ "asset": "1469763388687386",
+ "first_seen_in": "1967940064183987",
+ "duration_s": 31.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 30.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "且ی مpr teenagepectу inter울 Kin Сегодня gagnmir",
+  "segments": [
+   {
+    "start": 0.2,
+    "end": 2.2,
+    "text": "且ی مpr teenagepectу"
+   },
+   {
+    "start": 3.2,
+    "end": 12.7,
+    "text": "inter울"
+   },
+   {
+    "start": 16.9,
+    "end": 19.2,
+    "text": "Kin Сегодня"
+   },
+   {
+    "start": 19.2,
+    "end": 23.2,
+    "text": "gagnmir"
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "asset": "1849654742821369",
+ "first_seen_in": "1032060503305551",
+ "duration_s": 39.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.1,
+   "why": "scene change"
+  },
+  {
+   "t": 8.6,
+   "why": "scene change"
+  },
+  {
+   "t": 12.5,
+   "why": "scene change"
+  },
+  {
+   "t": 14.7,
+   "why": "scene change"
+  },
+  {
+   "t": 20.6,
+   "why": "scene change"
+  },
+  {
+   "t": 23.4,
+   "why": "scene change"
+  },
+  {
+   "t": 24.5,
+   "why": "scene change"
+  },
+  {
+   "t": 26,
+   "why": "scene change"
+  },
+  {
+   "t": 28.3,
+   "why": "scene change"
+  },
+  {
+   "t": 31.5,
+   "why": "scene change"
+  },
+  {
+   "t": 39.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Think juicing means a messy cleanup? Think again. I made fresh carrot juice with my Atomberg Althea cold-pressed juicer before heading to work. And the best part? I don't have to spend ages cleaning up. Thanks to its vertical design, split filters and detachable pulp outlet, I can just rinse it under running water and it's clean in 30 seconds. And I'm not throwing away the leftover carrot pulp either. I can turn it into a quick gajar kahalva. So fresh juice without the mess and nothing goes to waste. Juicing made easy. Clean up made easier.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Think juicing means a messy cleanup?"
+   },
+   {
+    "start": 3.2,
+    "end": 3.9,
+    "text": "Think again."
+   },
+   {
+    "start": 4.2,
+    "end": 8.9,
+    "text": "I made fresh carrot juice with my Atomberg Althea cold-pressed juicer before heading to work."
+   },
+   {
+    "start": 9.1,
+    "end": 10.2,
+    "text": "And the best part?"
+   },
+   {
+    "start": 10.3,
+    "end": 12.4,
+    "text": "I don't have to spend ages cleaning up."
+   },
+   {
+    "start": 12.5,
+    "end": 16.6,
+    "text": "Thanks to its vertical design, split filters and detachable pulp outlet,"
+   },
+   {
+    "start": 16.7,
+    "end": 20.7,
+    "text": "I can just rinse it under running water and it's clean in 30 seconds."
+   },
+   {
+    "start": 20.9,
+    "end": 23.5,
+    "text": "And I'm not throwing away the leftover carrot pulp either."
+   },
+   {
+    "start": 23.7,
+    "end": 25.9,
+    "text": "I can turn it into a quick gajar kahalva."
+   },
+   {
+    "start": 26.1,
+    "end": 29.8,
+    "text": "So fresh juice without the mess and nothing goes to waste."
+   },
+   {
+    "start": 30,
+    "end": 31.3,
+    "text": "Juicing made easy."
+   },
+   {
+    "start": 31.4,
+    "end": 32.8,
+    "text": "Clean up made easier."
+   }
+  ]
+ }
+}

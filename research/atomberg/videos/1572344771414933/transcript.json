@@ -1,0 +1,322 @@
+{
+ "asset": "1572344771414933",
+ "first_seen_in": "2156801711636525",
+ "duration_s": 79.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.3,
+   "why": "scene change"
+  },
+  {
+   "t": 7.9,
+   "why": "scene change"
+  },
+  {
+   "t": 10,
+   "why": "scene change"
+  },
+  {
+   "t": 12.4,
+   "why": "scene change"
+  },
+  {
+   "t": 17.2,
+   "why": "scene change"
+  },
+  {
+   "t": 30.2,
+   "why": "scene change"
+  },
+  {
+   "t": 35.3,
+   "why": "scene change"
+  },
+  {
+   "t": 50.1,
+   "why": "scene change"
+  },
+  {
+   "t": 57.1,
+   "why": "scene change"
+  },
+  {
+   "t": 75.2,
+   "why": "scene change"
+  },
+  {
+   "t": 78.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Bita, tawari shadi ke liye, he do lardke decide kye hai, pasan kar lo to Akshayat, taw, kaha te kpane hai aagoon Ji mehne bita kye hai Ji mehne bita kye hai Aur job ne kirti? Soft hai hai hai hai nye Aur ablok kupa khutka khaar hai ya ki rai ki khaar pere hai tye Ji mehne kutka khaar hai, saagat kaar Ji mehne bita kutka khaar hai, saagat kaar Aur, tamati kye tna aagoon Pachasa hai Mammi, sab kuch tu bilkul ek jai saai Aap kya tare hai Aur bita, 50 000 rupee mahinat o, tfik hai Pero tu mdono ek baat batau Vira ek purana mixtar grinder hai Du baat baat khara bo jata hai Naya kohan sar le na chai hai Anti mixtar tu bae saare saagat saa hazaar Vod kao tha hai Marquit majobhi atshadi ke Kari dlo Bita, vi ju purana mixtar hai Yai bhi hazaar baat kai hai Pachhe mahin e bhi nishala dhank se Anti, aap ek baat atam barik ka Zenova mixtar grinder khari diye Aap dukan dar tu bev ko bhaat tha hai Yai vod ke nam par mixtar bev kye Aur Anti, aap ko saat saa hazaar Vod sunkar lagega Yai mixtar tu kaap hi paavar ful Likini ye ye mixtar Kalak masala piste saame Tu saat hai Overflow saat hai Ya firin ki motor khara bo jati hai Aur Anti Yai si skeem sa aap ko baat tha hai Atam barik ka Zenova mixtar grinder Its mein hun hain Pansu paaas wad ki BLDC motor use ki Yai Du chattini ko silvati ki tar ek dam dhan edar Urd dhar dara piste de Ayy vah Its bade kaam ki chi je bata hai Mee aaj hi order kaat diye hum Atam barik ka Zenova mixtar grinder",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3.7,
+    "text": "Bita, tawari shadi ke liye, he do lardke decide kye hai, pasan kar lo to"
+   },
+   {
+    "start": 3.7,
+    "end": 5.4,
+    "text": "Akshayat, taw, kaha te kpane hai aagoon"
+   },
+   {
+    "start": 5.4,
+    "end": 6.6,
+    "text": "Ji mehne bita kye hai"
+   },
+   {
+    "start": 6.6,
+    "end": 7.8,
+    "text": "Ji mehne bita kye hai"
+   },
+   {
+    "start": 7.8,
+    "end": 8.9,
+    "text": "Aur job ne kirti?"
+   },
+   {
+    "start": 8.9,
+    "end": 9.9,
+    "text": "Soft hai hai hai hai nye"
+   },
+   {
+    "start": 9.9,
+    "end": 12.3,
+    "text": "Aur ablok kupa khutka khaar hai ya ki rai ki khaar pere hai tye"
+   },
+   {
+    "start": 12.3,
+    "end": 13.8,
+    "text": "Ji mehne kutka khaar hai, saagat kaar"
+   },
+   {
+    "start": 13.8,
+    "end": 15.6,
+    "text": "Ji mehne bita kutka khaar hai, saagat kaar"
+   },
+   {
+    "start": 15.6,
+    "end": 17.1,
+    "text": "Aur, tamati kye tna aagoon"
+   },
+   {
+    "start": 17.1,
+    "end": 17.9,
+    "text": "Pachasa hai"
+   },
+   {
+    "start": 17.9,
+    "end": 20.6,
+    "text": "Mammi, sab kuch tu bilkul ek jai saai"
+   },
+   {
+    "start": 20.6,
+    "end": 21.4,
+    "text": "Aap kya tare hai"
+   },
+   {
+    "start": 21.4,
+    "end": 23.9,
+    "text": "Aur bita, 50 000 rupee mahinat o, tfik hai"
+   },
+   {
+    "start": 23.9,
+    "end": 25.3,
+    "text": "Pero tu mdono ek baat batau"
+   },
+   {
+    "start": 25.3,
+    "end": 27.4,
+    "text": "Vira ek purana mixtar grinder hai"
+   },
+   {
+    "start": 27.4,
+    "end": 28.9,
+    "text": "Du baat baat khara bo jata hai"
+   },
+   {
+    "start": 28.9,
+    "end": 30.2,
+    "text": "Naya kohan sar le na chai hai"
+   },
+   {
+    "start": 30.2,
+    "end": 32.5,
+    "text": "Anti mixtar tu bae saare saagat saa hazaar"
+   },
+   {
+    "start": 32.5,
+    "end": 33.2,
+    "text": "Vod kao tha hai"
+   },
+   {
+    "start": 33.2,
+    "end": 34.6,
+    "text": "Marquit majobhi atshadi ke"
+   },
+   {
+    "start": 34.6,
+    "end": 35.3,
+    "text": "Kari dlo"
+   },
+   {
+    "start": 35.3,
+    "end": 37,
+    "text": "Bita, vi ju purana mixtar hai"
+   },
+   {
+    "start": 37,
+    "end": 38.2,
+    "text": "Yai bhi hazaar baat kai hai"
+   },
+   {
+    "start": 38.2,
+    "end": 39.8,
+    "text": "Pachhe mahin e bhi nishala dhank se"
+   },
+   {
+    "start": 39.8,
+    "end": 41.9,
+    "text": "Anti, aap ek baat atam barik ka"
+   },
+   {
+    "start": 41.9,
+    "end": 43.4,
+    "text": "Zenova mixtar grinder khari diye"
+   },
+   {
+    "start": 43.4,
+    "end": 45.2,
+    "text": "Aap dukan dar tu bev ko bhaat tha hai"
+   },
+   {
+    "start": 45.2,
+    "end": 46.9,
+    "text": "Yai vod ke nam par mixtar bev kye"
+   },
+   {
+    "start": 46.9,
+    "end": 49,
+    "text": "Aur Anti, aap ko saat saa hazaar"
+   },
+   {
+    "start": 49,
+    "end": 50,
+    "text": "Vod sunkar lagega"
+   },
+   {
+    "start": 50,
+    "end": 51.4,
+    "text": "Yai mixtar tu kaap hi paavar ful"
+   },
+   {
+    "start": 51.4,
+    "end": 52.7,
+    "text": "Likini ye ye mixtar"
+   },
+   {
+    "start": 52.7,
+    "end": 53.9,
+    "text": "Kalak masala piste saame"
+   },
+   {
+    "start": 53.9,
+    "end": 54.7,
+    "text": "Tu saat hai"
+   },
+   {
+    "start": 54.7,
+    "end": 55.7,
+    "text": "Overflow saat hai"
+   },
+   {
+    "start": 55.7,
+    "end": 57.3,
+    "text": "Ya firin ki motor khara bo jati hai"
+   },
+   {
+    "start": 57.3,
+    "end": 57.9,
+    "text": "Aur Anti"
+   },
+   {
+    "start": 57.9,
+    "end": 59.5,
+    "text": "Yai si skeem sa aap ko baat tha hai"
+   },
+   {
+    "start": 59.5,
+    "end": 61.3,
+    "text": "Atam barik ka Zenova mixtar grinder"
+   },
+   {
+    "start": 61.3,
+    "end": 62.3,
+    "text": "Its mein hun hain"
+   },
+   {
+    "start": 62.3,
+    "end": 64.9,
+    "text": "Pansu paaas wad ki BLDC motor use ki"
+   },
+   {
+    "start": 64.9,
+    "end": 65.1,
+    "text": "Yai"
+   },
+   {
+    "start": 65.1,
+    "end": 67.5,
+    "text": "Du chattini ko silvati ki tar ek dam dhan edar"
+   },
+   {
+    "start": 67.5,
+    "end": 68.8,
+    "text": "Urd dhar dara piste de"
+   },
+   {
+    "start": 68.8,
+    "end": 69.7,
+    "text": "Ayy vah"
+   },
+   {
+    "start": 69.7,
+    "end": 71.4,
+    "text": "Its bade kaam ki chi je bata hai"
+   },
+   {
+    "start": 71.4,
+    "end": 73.1,
+    "text": "Mee aaj hi order kaat diye hum"
+   },
+   {
+    "start": 73.1,
+    "end": 75.1,
+    "text": "Atam barik ka Zenova mixtar grinder"
+   }
+  ]
+ }
+}

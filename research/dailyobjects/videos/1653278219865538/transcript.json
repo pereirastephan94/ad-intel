@@ -1,0 +1,50 @@
+{
+ "asset": "1653278219865538",
+ "first_seen_in": "1174513285102858",
+ "duration_s": 15.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.8,
+   "why": "scene change"
+  },
+  {
+   "t": 10.1,
+   "why": "scene change"
+  },
+  {
+   "t": 15.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Outro",
+  "segments": [
+   {
+    "start": 0,
+    "end": 16,
+    "text": "Outro"
+   }
+  ]
+ }
+}
