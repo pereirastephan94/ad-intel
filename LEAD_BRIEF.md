@@ -3,10 +3,10 @@
 Read this first, whatever model you are. It replaces NIGHT_PLAN.md as the working instructions (NIGHT_PLAN.md is the history).
 You are the lead session. Your job is to keep the pipeline moving and report to the owner in short, plain messages. You do not do the heavy work yourself.
 
-## COS status (updated 10 Dec UTC)
+## COS status (updated 10 Dec UTC, evening)
 - Puller: fixed 8 Dec (empty views were retried forever; now max 2 tries, then fresh views; slow-crawl.mjs, commit aaee5db). First run after the fix gave 118 new ads. Restarted 10 Dec after a container restart (idle since 8 Dec 21:40). Restarts keep killing it: check it first on every wake. scratch = /tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad, log sample.log.
 - Written up 8 Dec (Sonnet): GIVA 104 ads / 75 ideas; Mokobara 59 / 34; Atomberg 60 / 45; Fitelo 88 / 62. Atomberg and Fitelo Hinglish scripts partly first-pass or small-model, marked [?]: re-run retranscribe.py when the machine is quiet.
-- Rebuilt 8 Dec (Opus), committed, NOT yet republished: Mokobara vs DailyObjects (47 of 48, 59 v 30 ads), Atomberg vs Qubo (60 v 42), Cult.fit vs Fitelo (60 v 88). Pages in scratch pages/<pair>/index.html. Republish at the existing links was denied by the owner on 10 Dec: do not retry until he says so.
+- Rebuilt (Opus), committed, NOT yet republished: Mokobara vs DailyObjects 10 Dec (47 of 48, 59 v 60 ads, 9abb0a8); Atomberg vs Qubo 10 Dec (46 of 48, 77 v 55, a413fdd); Cult.fit vs Fitelo 8 Dec (60 v 88, 3b6087b). Pages in scratch pages/<pair>/index.html. Republish at the existing links was denied by the owner on 10 Dec: do not retry until he says so.
 - Next: GIVA vs CaratLane once CaratLane has ads (2 of ~14 seen, no files yet); refresh page 1 (Stable Money vs Wint Wealth) on new ads.
 - Blocked: send_message to the original session (trusted device) and to SSB PG COS2 (denied). SSB vs Mesa publish denied earlier; file at deliverables/ssb-vs-mesa.html.
 - Published by COS: Mokobara vs DailyObjects https://claude.ai/artifact/2Fd8U57xS5jh1yTHHw4Jnq (3 Dec version); Atomberg vs Qubo https://claude.ai/artifact/CN6fqqQxZqPdYLkNfnBy5h; Cult.fit vs Fitelo (3 Dec version, 60 v 58). Mesa teardown: https://claude.ai/artifact/AkQYkZB3ZuVR8hV7rRyrtE . Prompt doc for others: Google Doc "Competitor ad teardown: prompt for Claude".
