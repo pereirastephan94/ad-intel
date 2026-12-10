@@ -1,0 +1,277 @@
+{
+ "asset": "1005232735533523",
+ "first_seen_in": "2286946752251084",
+ "duration_s": 83.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.7,
+   "why": "scene change"
+  },
+  {
+   "t": 9.3,
+   "why": "scene change"
+  },
+  {
+   "t": 20.9,
+   "why": "scene change"
+  },
+  {
+   "t": 26.5,
+   "why": "scene change"
+  },
+  {
+   "t": 33,
+   "why": "scene change"
+  },
+  {
+   "t": 40.7,
+   "why": "scene change"
+  },
+  {
+   "t": 47.9,
+   "why": "scene change"
+  },
+  {
+   "t": 56.7,
+   "why": "scene change"
+  },
+  {
+   "t": 65.9,
+   "why": "scene change"
+  },
+  {
+   "t": 71.3,
+   "why": "scene change"
+  },
+  {
+   "t": 82.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Most of us have at least one of these heaters at home, right? For him, there are three very big problems. Number one, it is uncomfortable heat. It is just a raw heater that will warm up when you put it in the past. Number two, Midnight Struggle. Zara Garmio, get out of your warm blanket to switch the heater off. Zara Garmio, get out again. You will have to switch on again. But three, the electricity bill. And if you are going to get the heaters, your electricity bill will be seriously... Shoot it up. Cubeo claims that new Sunny Room Series heaters can solve all three problems. Let's test it. The first one is heating performance. Sunny uses the PTC ceramic heating and starts glowing hot air in just two seconds. I have got some innovation. And it took these many minutes. Test number two. Can I control the heater without leaving my sofa? Sunny 2000WJ comes with an app and voice control. Hey, Lexa. Can I have the heater please? And even in bed, I can set my preferred temperature here. Just like we do with our AC. And Sunny 1200W comes with this remote. But what happened to the electricity bill? We have done a regular blow and Sunny for over an hour. Tested with a smart plug. You can see that Sunny has used approximately 30% less electricity in our tests. Sunny 2000WJ has been a smart presence. And if you forget to switch off your heater before leaving home, you will get a reminder. And even in a very short time, the heaters are coming back home in a cold evening. You can switch on the heater remotely before you even get inside your house. Now tell me. Are you switching to smart heaters this winter? Or are you sticking with these?",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.5,
+    "text": "Most of us have at least one of these heaters at home, right?"
+   },
+   {
+    "start": 2.5,
+    "end": 4.2,
+    "text": "For him, there are three very big problems."
+   },
+   {
+    "start": 4.2,
+    "end": 5.9,
+    "text": "Number one, it is uncomfortable heat."
+   },
+   {
+    "start": 5.9,
+    "end": 8.3,
+    "text": "It is just a raw heater that will warm up when you put it in the past."
+   },
+   {
+    "start": 8.3,
+    "end": 9.4,
+    "text": "Number two, Midnight Struggle."
+   },
+   {
+    "start": 9.4,
+    "end": 12.3,
+    "text": "Zara Garmio, get out of your warm blanket to switch the heater off."
+   },
+   {
+    "start": 12.3,
+    "end": 13.6,
+    "text": "Zara Garmio, get out again."
+   },
+   {
+    "start": 13.6,
+    "end": 14.8,
+    "text": "You will have to switch on again."
+   },
+   {
+    "start": 14.8,
+    "end": 16.3,
+    "text": "But three, the electricity bill."
+   },
+   {
+    "start": 16.3,
+    "end": 17.2,
+    "text": "And if you are going to get the heaters,"
+   },
+   {
+    "start": 17.2,
+    "end": 19.7,
+    "text": "your electricity bill will be seriously..."
+   },
+   {
+    "start": 19.7,
+    "end": 20.7,
+    "text": "Shoot it up."
+   },
+   {
+    "start": 21.3,
+    "end": 25.7,
+    "text": "Cubeo claims that new Sunny Room Series heaters can solve all three problems."
+   },
+   {
+    "start": 25.7,
+    "end": 26.4,
+    "text": "Let's test it."
+   },
+   {
+    "start": 26.4,
+    "end": 27.6,
+    "text": "The first one is heating performance."
+   },
+   {
+    "start": 27.6,
+    "end": 29.6,
+    "text": "Sunny uses the PTC ceramic heating"
+   },
+   {
+    "start": 29.7,
+    "end": 31.9,
+    "text": "and starts glowing hot air in just two seconds."
+   },
+   {
+    "start": 31.9,
+    "end": 33,
+    "text": "I have got some innovation."
+   },
+   {
+    "start": 33,
+    "end": 35.1,
+    "text": "And it took these many minutes."
+   },
+   {
+    "start": 35.1,
+    "end": 35.9,
+    "text": "Test number two."
+   },
+   {
+    "start": 35.9,
+    "end": 38.2,
+    "text": "Can I control the heater without leaving my sofa?"
+   },
+   {
+    "start": 38.2,
+    "end": 41.4,
+    "text": "Sunny 2000WJ comes with an app and voice control."
+   },
+   {
+    "start": 41.4,
+    "end": 42.1,
+    "text": "Hey, Lexa."
+   },
+   {
+    "start": 42.1,
+    "end": 43.1,
+    "text": "Can I have the heater please?"
+   },
+   {
+    "start": 44.1,
+    "end": 46.5,
+    "text": "And even in bed, I can set my preferred temperature here."
+   },
+   {
+    "start": 46.5,
+    "end": 47.8,
+    "text": "Just like we do with our AC."
+   },
+   {
+    "start": 47.8,
+    "end": 50.3,
+    "text": "And Sunny 1200W comes with this remote."
+   },
+   {
+    "start": 50.3,
+    "end": 52,
+    "text": "But what happened to the electricity bill?"
+   },
+   {
+    "start": 52,
+    "end": 55.4,
+    "text": "We have done a regular blow and Sunny for over an hour."
+   },
+   {
+    "start": 55.4,
+    "end": 56.8,
+    "text": "Tested with a smart plug."
+   },
+   {
+    "start": 57,
+    "end": 61.9,
+    "text": "You can see that Sunny has used approximately 30% less electricity in our tests."
+   },
+   {
+    "start": 61.9,
+    "end": 64,
+    "text": "Sunny 2000WJ has been a smart presence."
+   },
+   {
+    "start": 64,
+    "end": 66.6,
+    "text": "And if you forget to switch off your heater before leaving home,"
+   },
+   {
+    "start": 66.6,
+    "end": 67.9,
+    "text": "you will get a reminder."
+   },
+   {
+    "start": 67.9,
+    "end": 69,
+    "text": "And even in a very short time,"
+   },
+   {
+    "start": 69,
+    "end": 71.1,
+    "text": "the heaters are coming back home in a cold evening."
+   },
+   {
+    "start": 71.1,
+    "end": 74.6,
+    "text": "You can switch on the heater remotely before you even get inside your house."
+   },
+   {
+    "start": 74.6,
+    "end": 75.3,
+    "text": "Now tell me."
+   },
+   {
+    "start": 75.3,
+    "end": 77.5,
+    "text": "Are you switching to smart heaters this winter?"
+   },
+   {
+    "start": 77.5,
+    "end": 79.8,
+    "text": "Or are you sticking with these?"
+   }
+  ]
+ }
+}

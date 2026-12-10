@@ -54,6 +54,11 @@
    "media": "all",
    "sort": "total_impressions",
    "dir": "asc"
+  },
+  {
+   "media": "video",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
   }
  ],
  "total": 73,
@@ -119,15 +124,13 @@
   "2026-12-08T18:15:25.403Z PAUSED: 59 unique ads of ~73",
   "2026-12-08T20:04:10.718Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
   "2026-12-08T20:04:10.732Z stopping after 1 view(s) as asked",
-  "2026-12-08T20:04:10.732Z PAUSED: 59 unique ads of ~73"
+  "2026-12-08T20:04:10.732Z PAUSED: 59 unique ads of ~73",
+  "2026-12-10T10:35:41.613Z view {\"media\":\"video\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 10), 0 new, 59 unique of ~73",
+  "2026-12-10T10:35:41.616Z stopping after 1 view(s) as asked",
+  "2026-12-10T10:35:41.616Z PAUSED: 59 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "video",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
   {
    "media": "video",
    "sort": "total_impressions",

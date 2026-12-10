@@ -1,0 +1,247 @@
+{
+ "asset": "1387116693404534",
+ "first_seen_in": "1375728744637449",
+ "duration_s": 52.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.1,
+   "why": "scene change"
+  },
+  {
+   "t": 6.9,
+   "why": "scene change"
+  },
+  {
+   "t": 10.2,
+   "why": "scene change"
+  },
+  {
+   "t": 14.2,
+   "why": "scene change"
+  },
+  {
+   "t": 19.5,
+   "why": "scene change"
+  },
+  {
+   "t": 28,
+   "why": "scene change"
+  },
+  {
+   "t": 30.3,
+   "why": "scene change"
+  },
+  {
+   "t": 34.6,
+   "why": "scene change"
+  },
+  {
+   "t": 39.5,
+   "why": "scene change"
+  },
+  {
+   "t": 41.9,
+   "why": "scene change"
+  },
+  {
+   "t": 52.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Air purifar khairi liya hai tere bhai ne 10000 ru pega O same! Mee nha vida 10000 kali hai Kaaay Mee nha kyu po kaaay Aacha Mee nha bhoch shong e bro 250 CA DR Zoo CA DR janta bhi hai ki hao taha hai Mee nha matlapp cleaning kapacati Aa to mee nha teein sa p CA DR kaaay 330 Mee nha mee nha 3 layer filtration hai 3 layers Mee nha 5 layers filtration hai Mee nha mee 2 hepa bhi hai Mee nha hai ki hao True hepa to hai ye Uppur se 2 pre filters bhi hai Aar ek mooshibal bhi hai Haa aur aap se control bhi ho jata Tere mee hai ki haa Aa hai to sab ki ho tee hai Par aayi to nee ho gana tere mee Mee nha kyu po pollution ho teein kudon ho jata hai Aur air clean ho teein kudon ho jata hai Aayi to nee hai Aacha ek baat baat ka 10000 kali hai na tune hai Mee nha mee nha jata ho yaan Mee nha mee nha jata ho yaan Mee nha mee nha jata ho yaan Aayi aayi aayi bhi tain hai retern kardhe Aur aap loglie hai ek kyu po air purified series Smeam budget smart purification",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "Air purifar khairi liya hai tere bhai ne 10000 ru pega"
+   },
+   {
+    "start": 3,
+    "end": 4,
+    "text": "O same!"
+   },
+   {
+    "start": 4,
+    "end": 5.2,
+    "text": "Mee nha vida 10000 kali hai"
+   },
+   {
+    "start": 5.2,
+    "end": 6,
+    "text": "Kaaay"
+   },
+   {
+    "start": 6,
+    "end": 6.9,
+    "text": "Mee nha kyu po kaaay"
+   },
+   {
+    "start": 6.9,
+    "end": 7.4,
+    "text": "Aacha"
+   },
+   {
+    "start": 7.4,
+    "end": 10,
+    "text": "Mee nha bhoch shong e bro 250 CA DR"
+   },
+   {
+    "start": 10,
+    "end": 12.4,
+    "text": "Zoo CA DR janta bhi hai ki hao taha hai"
+   },
+   {
+    "start": 12.4,
+    "end": 14,
+    "text": "Mee nha matlapp cleaning kapacati"
+   },
+   {
+    "start": 14,
+    "end": 16.7,
+    "text": "Aa to mee nha teein sa p CA DR kaaay"
+   },
+   {
+    "start": 16.7,
+    "end": 17.4,
+    "text": "330"
+   },
+   {
+    "start": 17.4,
+    "end": 19.5,
+    "text": "Mee nha mee nha 3 layer filtration hai"
+   },
+   {
+    "start": 19.5,
+    "end": 20.2,
+    "text": "3 layers"
+   },
+   {
+    "start": 20.2,
+    "end": 21.8,
+    "text": "Mee nha 5 layers filtration hai"
+   },
+   {
+    "start": 21.8,
+    "end": 23.4,
+    "text": "Mee nha mee 2 hepa bhi hai"
+   },
+   {
+    "start": 23.4,
+    "end": 24.1,
+    "text": "Mee nha hai ki hao"
+   },
+   {
+    "start": 24.1,
+    "end": 25.3,
+    "text": "True hepa to hai ye"
+   },
+   {
+    "start": 25.3,
+    "end": 26.9,
+    "text": "Uppur se 2 pre filters bhi hai"
+   },
+   {
+    "start": 26.9,
+    "end": 28,
+    "text": "Aar ek mooshibal bhi hai"
+   },
+   {
+    "start": 28,
+    "end": 29.8,
+    "text": "Haa aur aap se control bhi ho jata"
+   },
+   {
+    "start": 29.8,
+    "end": 30.6,
+    "text": "Tere mee hai ki haa"
+   },
+   {
+    "start": 30.6,
+    "end": 32.2,
+    "text": "Aa hai to sab ki ho tee hai"
+   },
+   {
+    "start": 32.2,
+    "end": 33.8,
+    "text": "Par aayi to nee ho gana tere mee"
+   },
+   {
+    "start": 33.8,
+    "end": 36.4,
+    "text": "Mee nha kyu po pollution ho teein kudon ho jata hai"
+   },
+   {
+    "start": 36.4,
+    "end": 38.4,
+    "text": "Aur air clean ho teein kudon ho jata hai"
+   },
+   {
+    "start": 38.4,
+    "end": 39.7,
+    "text": "Aayi to nee hai"
+   },
+   {
+    "start": 39.7,
+    "end": 40.6,
+    "text": "Aacha ek baat baat ka"
+   },
+   {
+    "start": 40.6,
+    "end": 42.2,
+    "text": "10000 kali hai na tune hai"
+   },
+   {
+    "start": 42.2,
+    "end": 43.6,
+    "text": "Mee nha mee nha jata ho yaan"
+   },
+   {
+    "start": 43.6,
+    "end": 44.6,
+    "text": "Mee nha mee nha jata ho yaan"
+   },
+   {
+    "start": 44.6,
+    "end": 45.6,
+    "text": "Mee nha mee nha jata ho yaan"
+   },
+   {
+    "start": 45.6,
+    "end": 47.2,
+    "text": "Aayi aayi aayi bhi tain hai retern kardhe"
+   },
+   {
+    "start": 47.2,
+    "end": 50,
+    "text": "Aur aap loglie hai ek kyu po air purified series"
+   },
+   {
+    "start": 50,
+    "end": 52,
+    "text": "Smeam budget smart purification"
+   }
+  ]
+ }
+}

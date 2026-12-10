@@ -1,0 +1,102 @@
+{
+ "asset": "1622855965667716",
+ "first_seen_in": "2857852751252677",
+ "duration_s": 44.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4,
+   "why": "scene change"
+  },
+  {
+   "t": 5.3,
+   "why": "scene change"
+  },
+  {
+   "t": 7.6,
+   "why": "scene change"
+  },
+  {
+   "t": 9,
+   "why": "scene change"
+  },
+  {
+   "t": 11.8,
+   "why": "scene change"
+  },
+  {
+   "t": 20.1,
+   "why": "scene change"
+  },
+  {
+   "t": 21.8,
+   "why": "scene change"
+  },
+  {
+   "t": 26.5,
+   "why": "scene change"
+  },
+  {
+   "t": 28,
+   "why": "scene change"
+  },
+  {
+   "t": 32.6,
+   "why": "scene change"
+  },
+  {
+   "t": 44.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "mble GMC angry Bye Listen Hello",
+  "segments": [
+   {
+    "start": 0,
+    "end": 30,
+    "text": "mble"
+   },
+   {
+    "start": 30,
+    "end": 32.4,
+    "text": "GMC angry"
+   },
+   {
+    "start": 34.5,
+    "end": 35.5,
+    "text": "Bye"
+   },
+   {
+    "start": 40.2,
+    "end": 41.1,
+    "text": "Listen"
+   },
+   {
+    "start": 41.9,
+    "end": 45.7,
+    "text": "Hello"
+   }
+  ]
+ }
+}
