@@ -1,0 +1,13 @@
+{
+ "duration_s": 16.0,
+ "width": 720,
+ "height": 1280,
+ "cuts": 1,
+ "cuts_per_10s": 0.62,
+ "first_cut_s": 12.08,
+ "cuts_in_first_5s": 0,
+ "cut_times": [
+  12.08
+ ],
+ "has_audio": false
+}

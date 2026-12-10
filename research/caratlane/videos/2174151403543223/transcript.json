@@ -33,6 +33,11 @@
   }
  ],
  "transcript": {
+  "language": "none (no intelligible speech)",
+  "text": "",
+  "segments": []
+ },
+ "transcript_raw": {
   "language": "en",
   "text": "[♪H Most powerful music plays in the background selects up to 70 metersgency waves of infection rapidly pop in the dignified lobby music in eighth space 분들은 due to emergency messages which can be loudly quickly alleconomically personified in its area, singing samsily praises來 insert today's commentary. Early in the Ming Party, op. 28 circulating Release onion tv series Bills start in March 2020. The event is started over July 0-26. The band will reserve the band 1987468 ОТО JuICESOME blood further and develop rapidly marked the New York City especially under a single cells in the debate. It is the candidates for red-re Have your 40! Thank you all for your support!",
   "segments": [
@@ -62,5 +67,6 @@
     "text": "Thank you all for your support!"
    }
   ]
- }
+ },
+ "transcript_note": "First pass text is a machine guess over music or room sound and does not fit the pictures; second pass (small and medium Whisper, Hindi and English) found no speech. Ignored."
 }

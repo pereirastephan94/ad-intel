@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Best of the Season for you Under ₹25000",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c04",
+    "product": "Diamond jewellery under ₹25000, flat 50% off making",
+    "one_line": "A silent nine-tile grid of gold-tone pieces headed 'Best of the Season for you, Under ₹25000', ending on flat 50% off making charges.",
+    "script_twin": "2174151403543223",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

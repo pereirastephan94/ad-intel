@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "New designs just walked in. Make way!",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c02",
+    "product": "Diamond jewellery, flat 50% off making charges",
+    "one_line": "The 16:9 cut of the silent phone-mock-up carousel, ending on flat 50% off making charges; runs on Facebook only.",
+    "script_twin": "1164403229314723",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

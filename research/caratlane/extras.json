@@ -1,0 +1,135 @@
+{
+ "product_mix": {
+  "items": [
+   [
+    "Diamond jewellery, flat 50% off making charges",
+    5
+   ],
+   [
+    "Brand and mood films, no offer (Yami film, cat film)",
+    2
+   ],
+   [
+    "Shaya Diamonds in silver, flat 20% off",
+    1
+   ],
+   [
+    "Unstudded gold, 15% off making charges",
+    1
+   ],
+   [
+    "22KT gold, flat 10% off making charges",
+    1
+   ]
+  ],
+  "note": "Five of 10 ads carry the flat 50% off making charges diamond offer, two are brand or mood films with no offer, and one each sells Shaya silver diamond (20% off), unstudded gold (15% off making) and 22KT gold (10% off making); no ad states a price for a piece and all 10 ads are written up."
+ },
+ "series": [
+  {
+   "name": "Flat 50% off making charges",
+   "ads": [
+    "1985191039531895",
+    "1140734635439378",
+    "29717509097914887"
+   ],
+   "note": "Five video ads on three ideas started 2026-12-04 to 2026-12-09 and land on one page; four of the five also promise an extra 25% on a bill of ₹1 lakh and above, in the text and headline only."
+  },
+  {
+   "name": "Same film, two shapes",
+   "ads": [
+    "1075102452284633",
+    "1985191039531895",
+    "1242555411427878"
+   ],
+   "note": "The phone-mock-up carousel runs in 9:16 (1075102452284633) and 16:9 (1985191039531895) and the nine-tile grid in 9:16 (1242555411427878) and square (29717509097914887), four ads on two ideas; the headline differs inside the first pair."
+  },
+  {
+   "name": "Silent product films",
+   "ads": [
+    "1140734635439378",
+    "1242555411427878",
+    "1075102452284633"
+   ],
+   "note": "Seven of eight videos carry no speech (two have no audio track at all) and show no face; the offer sits on an end card or only in the ad text."
+  },
+  {
+   "name": "Catalogue pair on making charges",
+   "ads": [
+    "1617652059568448",
+    "2016240772378404"
+   ],
+   "note": "Two placeholder-headline catalogue ads share a campaign tag and a template, with 15% off making on unstudded gold and 10% on 22KT gold."
+  },
+  {
+   "name": "Named-person and brand-joke films",
+   "ads": [
+    "1136132985712913",
+    "2116935985607297"
+   ],
+   "note": "A Hinglish voiceover film built on a name in the ad text and a cat in jewellery with the line approved by the feline council; neither carries an offer and neither links to a shop page."
+  },
+  {
+   "name": "Acq and Rem campaign tags",
+   "ads": [
+    "1075102452284633",
+    "1242555411427878",
+    "1985191039531895"
+   ],
+   "note": "Two ads sit under Rem_DecOfferCamp and three under Acq_ tags for the same offer page; the prefixes are read as remarketing and acquisition, which the Library does not state."
+  }
+ ],
+ "contradictions": [
+  {
+   "text": "Four ad texts and the same four headlines promise an extra 25% on bills of ₹1 lakh and above; no film or end card shows it, one sibling ad (1985191039531895) leaves it out, and no CaratLane page read on 10 Dec shows it.",
+   "ads": [
+    "1140734635439378",
+    "1075102452284633",
+    "1242555411427878",
+    "29717509097914887"
+   ]
+  },
+  {
+   "text": "The 50%, 15% and 10% offers are cuts of the making charge only; on 10 Dec the first 20 pieces on those pages were priced 1.6 to 15.6 percent (50%), 5.0 to 7.9 percent (15%) and 1.6 to 1.9 percent (10%) below list, while the Shaya 20% is a cut of the full price (exactly 20.0%).",
+   "ads": [
+    "1985191039531895",
+    "1617652059568448",
+    "2016240772378404",
+    "1780986442970547"
+   ]
+  },
+  {
+   "text": "The Shaya ad sells flat 20% off Shaya Diamonds, but the film shows silver flower rings and a coffee cup with no diamond, Shaya name or percentage.",
+   "ads": [
+    "1780986442970547"
+   ]
+  },
+  {
+   "text": "The nine-tile grid says Under ₹25000 but shows no price, and only 3 of the first 20 pieces on its 50% landing page are under ₹25,000 at list.",
+   "ads": [
+    "1242555411427878",
+    "29717509097914887"
+   ]
+  },
+  {
+   "text": "One offer page carries three headlines: Making Charges? HALF!, Making Charges? HALF + EXTRA 25% and Sparkle at half the making & EXTRA 25%.",
+   "ads": [
+    "1985191039531895",
+    "29717509097914887",
+    "1075102452284633"
+   ]
+  },
+  {
+   "text": "The Yami film names a person in the ad text and end card but no caption ties the name to the woman shown, and its landing page is a Facebook canvas page, not the shop.",
+   "ads": [
+    "1136132985712913"
+   ]
+  },
+  {
+   "text": "Ads say A TATA Product; the site's own about text says part of Titan Company; the film line about 18 years fits the site's began in 2008, though the same home page still says after 13 glorious years.",
+   "ads": [
+    "1136132985712913",
+    "1780986442970547"
+   ]
+  }
+ ]
+}

@@ -41,6 +41,27 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, medium model, language fixed to Hindi)",
+  "text": "In 18 saalon mein maine heere nahin, heeron se bhi keemti lamhe batore hain. Heera har [?] ke [?]. CaratLane, a Tata product.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 6.0,
+    "text": "In 18 saalon mein maine heere nahin, heeron se bhi keemti lamhe batore hain."
+   },
+   {
+    "start": 6.0,
+    "end": 8.0,
+    "text": "Heera har [?] ke [?]."
+   },
+   {
+    "start": 8.0,
+    "end": 10.1,
+    "text": "CaratLane, a Tata product."
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "dzięki hirosebe ke semthi lampe de GOT",
   "segments": [
@@ -60,5 +81,6 @@
     "text": "GOT"
    }
   ]
- }
+ },
+ "transcript_note": "Second pass used the medium model (small gave junk) with language fixed to Hindi. Machine text; the middle line is unsure."
 }

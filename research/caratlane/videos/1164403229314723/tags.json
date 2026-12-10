@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "New designs just walked in. Make way!",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c02",
+    "product": "Diamond jewellery, flat 50% off making charges",
+    "one_line": "A silent phone-mock-up carousel of new designs, ending at 12 s on a card for flat 50% off making charges on all diamond designs.",
+    "script_twin": "1605355778010269",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

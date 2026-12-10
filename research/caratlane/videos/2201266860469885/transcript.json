@@ -45,6 +45,11 @@
   }
  ],
  "transcript": {
+  "language": "none (no intelligible speech)",
+  "text": "",
+  "segments": []
+ },
+ "transcript_raw": {
   "language": "en",
   "text": "Oh",
   "segments": [
@@ -54,5 +59,6 @@
     "text": "Oh"
    }
   ]
- }
+ },
+ "transcript_note": "First pass text is a machine guess over music or room sound and does not fit the pictures; second pass (small and medium Whisper, Hindi and English) found no speech. Ignored."
 }

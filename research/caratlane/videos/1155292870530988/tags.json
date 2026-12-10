@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "celebrity_named",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "In 18 saalon mein maine heere nahin, heeron se bhi keemti lamhe batore hain.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "CL-c01",
+    "product": "Diamond jewellery, 'Yami's favourites' wishlist",
+    "one_line": "A soft-lit film of a woman in diamond jewellery with an 18-years voiceover; the ad text names Yami and the end card says 'Yami's Favourites Are Here'; no offer or price.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}
