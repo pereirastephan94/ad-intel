@@ -4,8 +4,9 @@
 - Length, shape: 34.1 s, vertical 9:16 (720 x 1280)
 - Language: none spoken; no on-screen text (the ad text is English)
 - Format: high-concept brand film, no speech, no captions
-- Ads using it: 1, earliest start 2026-12-06, total copies 1; links:
+- Ads using it: 2, earliest start 2026-12-06, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=1684410146371490
+  - https://www.facebook.com/ads/library/?id=1200329775767002 (started 2026-12-09, Facebook and Instagram, same ad text, button "Visit Instagram profile" to a personal Instagram handle, instagram.com/jini_sundarraj, instead of the shop)
 
 ## Script (verbatim)
 Silent film. No speech was detected and no word appears in the frames. The picture ends on black from about 33.8 s.
@@ -41,7 +42,7 @@ Measured by software, not heard, so genre and track cannot be named. 35 cuts in 
 - Pieces look silver-toned with teal stones; no hallmark shown. Nothing in the film mentions Pantone, which the tags do.
 
 ## Offer and call to action
-No offer, code or price. Button "Shop now" to the gifts-for-him collection on the checkout host, which does not match a film of a woman in turquoise. Ad text, verbatim: "A little love affair with Aqua Splash and silver waves.🩵 A refreshing shade, beautifully paired with layers of silver that shine with every wave. (GIVA,Pantone color of the year, Pantone color of the year 2027, aqua splash, trending color, 925 silver jewellery, Fine silver jewellery, Trendy silver jewellery, jewellery for vacation, beach vacation) #giva #thalassacollection #pantonecoloroftheyear #stylesealedinsilver".
+No offer, code or price. Button "Shop now" to the gifts-for-him collection on the checkout host, which does not match a film of a woman in turquoise; the second ad (1200329775767002) uses the same text with the button "Visit Instagram profile" and a personal handle as the landing, so the same film is sent both to a shop page and to an individual's profile. Ad text, verbatim: "A little love affair with Aqua Splash and silver waves.🩵 A refreshing shade, beautifully paired with layers of silver that shine with every wave. (GIVA,Pantone color of the year, Pantone color of the year 2027, aqua splash, trending color, 925 silver jewellery, Fine silver jewellery, Trendy silver jewellery, jewellery for vacation, beach vacation) #giva #thalassacollection #pantonecoloroftheyear #stylesealedinsilver".
 
 ## Why it may work, and where it is weak
 May help:

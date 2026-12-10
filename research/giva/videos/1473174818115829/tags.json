@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Kab tak chook baithe, ab toh bas bolna hai",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "GV-c76",
+    "product": "Silver wedding gift, no offer",
+    "one_line": "A couple dance and argue about an undecided wedding gift; GIVA is named as the shop where she always buys jewellery, and a gift box is opened.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle",
+      "production",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

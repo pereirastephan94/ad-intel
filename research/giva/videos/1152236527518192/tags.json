@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "We all know OOTD, but have you heard about JOTD?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "GV-c80",
+    "product": "Jewellery of the Day looks, NEW15 15% off in text",
+    "one_line": "A woman on a red sofa introduces JOTD (jewellery of the day) and 'top 3 GVPicks', then a captioned montage of morning, afternoon and night looks; code NEW15 only in the ad text.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "angle",
+      "production",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

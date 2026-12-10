@@ -69,6 +69,72 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, hand-romanised from the medium-model Hindi pass)",
+  "text": "Kab tak chook baithe, ab toh bas bolna hai [?]. [?] tumko laga. [?] tumse nahi ho paayega. Ab kya hua, itni tension kyun le rahi ho [?]? Arre humne abhi tak [name?] ki shaadi ke liye gift bhi decide nahi kiya hai. Tumhara husband hai na, sab sorted hai. Dance toh [?], sab sorted hai. Thoda trust rakho apne husband pe. GIVA mein, wahin se jahan se tum hamesha apni jewellery leti ho. Achha, ab itna bhi khush mat ho, sangeet ki steps abhi bhi seekhne hain. Mera gift bhi sorted aur wife bhi khush hai. Ab aapki baari GIVA ke saath.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "Kab tak chook baithe, ab toh bas bolna hai [?]."
+   },
+   {
+    "start": 5.0,
+    "end": 6.0,
+    "text": "[?] tumko laga."
+   },
+   {
+    "start": 6.0,
+    "end": 8.0,
+    "text": "[?] tumse nahi ho paayega."
+   },
+   {
+    "start": 9.0,
+    "end": 11.0,
+    "text": "Ab kya hua, itni tension kyun le rahi ho [?]?"
+   },
+   {
+    "start": 11.0,
+    "end": 14.0,
+    "text": "Arre humne abhi tak [name?] ki shaadi ke liye gift bhi decide nahi kiya hai."
+   },
+   {
+    "start": 14.0,
+    "end": 16.0,
+    "text": "Tumhara husband hai na, sab sorted hai."
+   },
+   {
+    "start": 16.0,
+    "end": 19.0,
+    "text": "Dance toh [?], sab sorted hai."
+   },
+   {
+    "start": 19.0,
+    "end": 21.0,
+    "text": "Thoda trust rakho apne husband pe."
+   },
+   {
+    "start": 21.0,
+    "end": 22.0,
+    "text": "GIVA mein,"
+   },
+   {
+    "start": 22.0,
+    "end": 25.0,
+    "text": "wahin se jahan se tum hamesha apni jewellery leti ho."
+   },
+   {
+    "start": 25.0,
+    "end": 28.0,
+    "text": "Achha, ab itna bhi khush mat ho, sangeet ki steps abhi bhi seekhne hain."
+   },
+   {
+    "start": 28.0,
+    "end": 32.0,
+    "text": "Mera gift bhi sorted aur wife bhi khush hai. Ab aapki baari GIVA ke saath."
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "opia auf dschaften apki hai ware t şimdi keoy materials airi ham ya para dloupie tam Learning accord son uda bachae shorter bahimising at nahin کو變得 very nice I am taller Its going to live",
   "segments": [
@@ -148,5 +214,6 @@
     "text": "Its going to live"
    }
   ]
- }
+ },
+ "transcript_note": "Machine Hindi text (medium model) romanised by hand from sound sense; doubtful words marked [?]."
 }

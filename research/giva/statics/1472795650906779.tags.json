@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c81",
+    "product": "Silver pieces, up to 50% off 'price drop'",
+    "one_line": "A rose-gold toned flower pendant and ring on pink under UP TO 50% OFF and 'Silver Price Drop! Everyday sparkle, now for less'.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

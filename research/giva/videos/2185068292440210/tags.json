@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Looking back, congratulations. Thank you so much for this and I'll see you soon.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "GV-c77",
+    "product": "Silver jewellery as a wedding return gift",
+    "one_line": "A woman in a car talks about Indian wedding traditions, shows a GIVA return gift and tells hosts to give GIVA to guests; #AD in the text, no offer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook",
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

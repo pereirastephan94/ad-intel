@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 15% OFF on purchase of ₹999",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c84",
+    "product": "Hustle Collection rings, 15% off with NEW15",
+    "one_line": "A hand stacked with about ten rose-gold toned rings on a metro pole under 'Why pick one look when silver lets you have them all?' and a 15% code box.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

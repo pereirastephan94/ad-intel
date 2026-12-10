@@ -69,6 +69,22 @@
   }
  ],
  "transcript": {
+  "language": "en (medium model, second pass)",
+  "text": "We all know OOTD, but have you heard about JOTD? Here are my top 3 GIVA picks and how I am gonna style them.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 5.0,
+    "text": "We all know OOTD, but have you heard about JOTD?"
+   },
+   {
+    "start": 5.0,
+    "end": 7.5,
+    "text": "Here are my top 3 GIVA picks and how I am gonna style them."
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "en",
   "text": "We all know ODD but have you heard about JOTD? Here are my top 3 GVPicks and how I am going to style them.",
   "segments": [
@@ -83,5 +99,6 @@
     "text": "Here are my top 3 GVPicks and how I am going to style them."
    }
   ]
- }
+ },
+ "transcript_note": "Second pass with the medium model; \"Jiva picks\" is GVPicks as in the ad text."
 }

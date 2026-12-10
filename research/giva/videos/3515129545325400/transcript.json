@@ -69,8 +69,14 @@
   }
  ],
  "transcript": {
+  "language": "none (no intelligible speech)",
+  "text": "",
+  "segments": []
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "",
   "segments": []
- }
+ },
+ "transcript_note": "First-pass and medium-model text is a machine guess over music and does not fit the pictures; ignored."
 }

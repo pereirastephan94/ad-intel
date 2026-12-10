@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "creator",
+    "founder_evidence": "ad text credit: 'Video credits - @zal__sh Editing - @hariiyeeee_'",
+    "hook": "callout",
+    "hook_text": "Ladki Wale VS Ladke Wale",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "GV-c78",
+    "product": "Silver jewellery, wedding sides film",
+    "one_line": "A silent film of two women in sarees at a chai stall under a Ladki Wale VS Ladke Wale title, wearing GIVA pieces; no offer, ends on a store-count card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook",
+      "language",
+      "production"
+    ],
+    "human_checked": false
+  }
+}
