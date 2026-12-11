@@ -931,7 +931,7 @@
   "cta": "Shop now",
   "landing_url": "https://www.amazon.in/Atomberg-Intellon-Alkaliser-TDS-Based-Filtration/dp/B0F6CXR97M",
   "video_url": null,
-  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/625117639_2763297840679933_4462835488142596236_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LiNkrMT_35IQ7kNvwEtpsVs&_nc_oc=AdqQSGWGyRQ63zmYebEaFNFtWDVGH8CJStKUCWZfUUg8n2EsHtfFHvd_vdBTYkfmoNo&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=8QbPuiIh0K0roEunlW0AcQ&_nc_ss=7b389&oh=00_AQUCkX0aHVvid1GVJQ8A9MIhc4jlXXwLBYZ4blGIxESyOA&oe=6B207660",
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/625117639_2763297840679933_4462835488142596236_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BuHAPpieu_EQ7kNvwFE9nFx&_nc_oc=Adq0VLTFzq3-9NcxL2YPqBE3XBC6SXSoiIEoT4io2LCc4bWxA2MKYFG71Njej-lf3Wo&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQVZdc6pQ1YldP6rfcmvERcTIbWBCuN6htDUxjPfiemB1Q&oe=6B215760",
   "copies": 1,
   "platforms": [
    "FACEBOOK",
@@ -946,7 +946,8 @@
    ]
   },
   "sample_views": {
-   "all": 28
+   "all": 28,
+   "meme": 1
   }
  },
  "1324690546431376": {
@@ -2656,5 +2657,963 @@
    "video": 10
   },
   "video_asset": "1890306429089782"
+ },
+ "3826703214143772": {
+  "library_id": "3826703214143772",
+  "link": "https://www.facebook.com/ads/library/?id=3826703214143772",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-06-11",
+  "days_running": 183,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "https://atomberg.com/mixer-grinder",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/720177936_985040191026075_6023297596617476636_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Vn1pFrBYjNUQ7kNvwEMXsq1&_nc_oc=AdoKIq6VsT9CmiWZt5wIej1_taqRp7BpCctapPQZGy-nqD3qHu-DWM4FK8KENf8ITGU&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQW9U_FezaBpoFXXlyCyE5VfbVkNlEKymylESPnmrj8z4w&oe=6B215C08",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 2
+  }
+ },
+ "2229400957872551": {
+  "library_id": "2229400957872551",
+  "link": "https://www.facebook.com/ads/library/?id=2229400957872551",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-06-11",
+  "days_running": 183,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "https://atomberg.com/mixer-grinder",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/722638442_1441037201075409_385923905609326521_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mh1eVwRh7owQ7kNvwFt0ZWU&_nc_oc=Ado49dgi8tfdSgQIJPIAR4gPCyhbPedUEZzr9pGIAXuxf0OF7cmzcI_yOiLdbhXwzhU&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXvvIvjdWN5V0euL7WXm8_5DA11MwNrCNhVOs2sHj17wA&oe=6B217230",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 4,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 3
+  }
+ },
+ "28098474333186217": {
+  "library_id": "28098474333186217",
+  "link": "https://www.facebook.com/ads/library/?id=28098474333186217",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-09-25",
+  "days_running": 77,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Order now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/546161166_1298840255283425_789891221857849713_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=IvdZdWJHckQQ7kNvwELfHf3&_nc_oc=Adqw4_J1qg1E2XUmIoU9tyqXsyV9W6JsO1KVgZ7T25d_i4jRI56TL0tfJzMv-pKn2YI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQUHshs3nbjz4nFpbA5nxZWTxeR9v9l_IloTNbw7BYoUwA&oe=6B214EA3",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 4,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 4
+  }
+ },
+ "1062084809957046": {
+  "library_id": "1062084809957046",
+  "link": "https://www.facebook.com/ads/library/?id=1062084809957046",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-09-17",
+  "days_running": 85,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Order now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/546161166_1298840255283425_789891221857849713_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=IvdZdWJHckQQ7kNvwELfHf3&_nc_oc=Adqw4_J1qg1E2XUmIoU9tyqXsyV9W6JsO1KVgZ7T25d_i4jRI56TL0tfJzMv-pKn2YI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQUHshs3nbjz4nFpbA5nxZWTxeR9v9l_IloTNbw7BYoUwA&oe=6B214EA3",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 4,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 5
+  }
+ },
+ "1815499553189360": {
+  "library_id": "1815499553189360",
+  "link": "https://www.facebook.com/ads/library/?id=1815499553189360",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-04-22",
+  "days_running": 233,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/675515038_1286211523619252_5389601887504905946_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qKsrTwuMxaYQ7kNvwHs1Vch&_nc_oc=AdrlJjeDEbCCWqssdExW4Q8RJACk5UR6IAI9Lr5TxUnBXuTVLU6uxbuiY-uozjI0t3g&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQWHy8Xr4jOPgL4Da5x9YdKMfBqstIPzcoEG6tmV7HkihQ&oe=6B2168FA",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 15,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 6
+  }
+ },
+ "1078778181562285": {
+  "library_id": "1078778181562285",
+  "link": "https://www.facebook.com/ads/library/?id=1078778181562285",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-09-25",
+  "days_running": 77,
+  "media_type": "CAROUSEL",
+  "body": "Not all water needs RO purification. Atomberg Intellon checks your water’s TDS levels and activates RO only when required - saving water, preserving essential minerals, and extending filter life.",
+  "headline": "Atomberg Technologies",
+  "link_description": "2-year warranty. No AMC. Only pay for what you need",
+  "cta": "Order now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/636875740_1448697296862224_2754759301013842524_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1eM6MOCiAmoQ7kNvwEsPoFJ&_nc_oc=AdpbqJtkLp62K7p-YFekwRPlMTscqO0gM-9v5tcRhsZz1W9LbbGjo2faorD3LOqcKYk&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQVJ77oR6XxKYumbIHP_TN5g9iqIBeu4i1Ov33gLk1ddLQ&oe=6B216B84",
+  "copies": 3,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 6,
+   "display_format": "CAROUSEL",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 7
+  }
+ },
+ "1231545602386215": {
+  "library_id": "1231545602386215",
+  "link": "https://www.facebook.com/ads/library/?id=1231545602386215",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-03-23",
+  "days_running": 263,
+  "media_type": "CAROUSEL",
+  "body": "Not all water needs RO purification. Atomberg Intellon checks your water’s TDS levels and activates RO only when required - saving water, preserving essential minerals, and extending filter life.",
+  "headline": "Atomberg Technologies",
+  "link_description": "2-year warranty. No AMC. Only pay for what you need",
+  "cta": "Order now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/636682482_25854133310876651_1630225544669260571_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sua1K-OtAI0Q7kNvwHEoqwK&_nc_oc=AdqE4ITneE1z_OeYOFX7kiQTnmlIxOvcv5ekLJzC74zfR-Hivtl7xkfPCmwqwryq2Bc&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXjoEqURrYK-146_ikUge8cEyzJjizBF7C_KyptASDtcg&oe=6B2154FE",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "extra": {
+   "cards": 6,
+   "display_format": "CAROUSEL",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 8
+  }
+ },
+ "1658006098825217": {
+  "library_id": "1658006098825217",
+  "link": "https://www.facebook.com/ads/library/?id=1658006098825217",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-06-11",
+  "days_running": 183,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/720457478_2511716572616346_4201993307735595444_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HsiUtGcx0GcQ7kNvwH3Qt-k&_nc_oc=AdrgMh2j2FmsAUrMLXPHqpACM17-3AESwZTOVTB9Al4RWAPIREbBVLFO-twUVFFKmAo&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXpf_7XbcupinbzJYwOvouKXIdOYMtmsKXYaLi1Cz3_gw&oe=6B215501",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 9
+  }
+ },
+ "1290968476423703": {
+  "library_id": "1290968476423703",
+  "link": "https://www.facebook.com/ads/library/?id=1290968476423703",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-03-03",
+  "days_running": 283,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/571347671_1194970035834496_926056521834332634_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=x-oHjMQPCh8Q7kNvwEjp27x&_nc_oc=AdoEgRZoKBuWNvbTBkrcuiypAcD6mGcxAyDejw77BMRhmTpT2JOYMDwvdqIlpO_NYy0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQV89kj41V7LMqQN2IIqNVJKNEe434x472ZWdgY3AdUZww&oe=6B21769B",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 10
+  }
+ },
+ "1155894097412500": {
+  "library_id": "1155894097412500",
+  "link": "https://www.facebook.com/ads/library/?id=1155894097412500",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-11-30",
+  "days_running": 11,
+  "media_type": "DPA",
+  "body": "Make the ceiling of your home more unique with Atomberg Fans, a perfect complement to your home.\n\nBring home a 5-star rated fan and save up to 65% on electricity.",
+  "headline": "{{product.name}}",
+  "link_description": "",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/atomberg-ceiling-fans?utm_source=fb&utm_medium=paid&utm_campaign=ET-Fans-007-TOF-ASC-Broad-Purchase&utm_term=ET-Fans-007-A01-TOF-ASC-Broad-Purchase&utm_content=ET-Fans-007-16-TOF-ASC-Broad-Carousel-Product-Feed-Fans",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/932250097_1487270200024979_5983164137678870053_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BFP91f-EobEQ7kNvwGcmUJQ&_nc_oc=AdqfjdbERQ2s-KEm0vXB6Z6xkq_oE0KM3A1RWSPbMPE2OqgNRqozmGFTKOJHImCoClo&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQWQ3T8ejK9BpF8OjP2UXfv_CrIYymnDvbg59DU8AJjKOg&oe=6B21754B",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 6,
+   "display_format": "DPA",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 11
+  }
+ },
+ "1655388552953989": {
+  "library_id": "1655388552953989",
+  "link": "https://www.facebook.com/ads/library/?id=1655388552953989",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-11-17",
+  "days_running": 24,
+  "media_type": "IMAGE",
+  "body": "If you use your nutriblender often, the difference shows up in the little things.\nBetter blending control. Better jars. Better everyday convenience.\nThat’s what makes Atomberg Zephyr a smarter choice than a basic nutriblender.",
+  "headline": "Durable Jars Made for Daily Use",
+  "link_description": "More control over every blend, with jars designed to fit your everyday routine.",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/products/atomberg-zephyr-nutri-blender",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/905135688_1014924118338127_1279071032693874208_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=su0si83E1cYQ7kNvwHbRkMq&_nc_oc=AdoQdlbhQs1mV40gMUCqoIMOexCgMjrCjsja7MdGJxaIWQ9iREEmIPA5xu8CZEz-x80&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQUzyJErLIDIBCJ_Q8iRHv4F47GYicY9-hWHR_56RF8gng&oe=6B2167B3",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 12
+  }
+ },
+ "1851882092899427": {
+  "library_id": "1851882092899427",
+  "link": "https://www.facebook.com/ads/library/?id=1851882092899427",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-11-25",
+  "days_running": 16,
+  "media_type": "IMAGE",
+  "body": "🥤 Juicing made so easy, you’ll actually do it daily!\nWith Atomberg Althea Cold Press Juicer, enjoy:\n✔️ ⏱️ Low prep time with XL hopper – no chopping required\n✔️ 🙌 Hands-free juicing with Intelli Rev™\n✔️ 🧼 Easy cleaning for everyday convenience",
+  "headline": "Upgrade to Effortless Juicing with Atomberg",
+  "link_description": "Buy Atomberg Althea Cold Press Juicer in Midnight Black for nutrient-rich juice. Enjoy quiet performance, 3-year warranty & free shipping.",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/althea-cold-press-juicer",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/915351750_1165166563136934_7863520985879677121_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wqhMHD1SrkUQ7kNvwG8ZhFI&_nc_oc=Ado063m0R24uXzievOnE88HNShlVgrqSFMLJdJWJmrFFEn7YzWKDxHpdmEZ4VckYCBQ&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQUIsyi_VTT2qnElEufRTFyVhMuvqWEw_AfElLa89pt8Gw&oe=6B2168AF",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 13
+  }
+ },
+ "981592724989437": {
+  "library_id": "981592724989437",
+  "link": "https://www.facebook.com/ads/library/?id=981592724989437",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-10-22",
+  "days_running": 50,
+  "media_type": "IMAGE",
+  "body": "Your tap water quality isn't always in your control. But choosing the right purifier is. 💧\nAtomberg Intellon analyses changing source water conditions and adapts its purification process, helping retain essential minerals when RO isn't required.\nMake the smarter switch today!",
+  "headline": "Why Settle for Regular RO?",
+  "link_description": "Shop Atomberg Intellon, India's first adaptive water purifier online. Experience RO, UV systems to ensure clean, safe drinking water. Get fast delivery & great prices!",
+  "cta": "Learn more",
+  "landing_url": "https://atomberg.com/products/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/845505492_1739299537156778_4420084901526996630_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HEUhNtwPUVsQ7kNvwFnDYps&_nc_oc=AdogJm3pi8vdnzcAQ0EycHIzya-ARlMa-ndK1wRvIrpe3Gzprw20dGnS8WZvun1iUpw&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXqUuWdLmLi2PoXR1bDyBzd1Vv8n-857v3IWPN9tSznPw&oe=6B215404",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 14
+  }
+ },
+ "1626222615635906": {
+  "library_id": "1626222615635906",
+  "link": "https://www.facebook.com/ads/library/?id=1626222615635906",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-10-22",
+  "days_running": 50,
+  "media_type": "IMAGE",
+  "body": "Your tap water quality isn't always in your control. But choosing the right purifier is. 💧\nAtomberg Intellon analyses changing source water conditions and adapts its purification process, helping retain essential minerals when RO isn't required.\nMake the smarter switch today!",
+  "headline": "Why Settle for Regular RO?",
+  "link_description": "Shop Atomberg Intellon, India's first adaptive water purifier online. Experience RO, UV systems to ensure clean, safe drinking water. Get fast delivery & great prices!",
+  "cta": "Learn more",
+  "landing_url": "https://atomberg.com/products/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/845505492_1739299537156778_4420084901526996630_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HEUhNtwPUVsQ7kNvwFnDYps&_nc_oc=AdogJm3pi8vdnzcAQ0EycHIzya-ARlMa-ndK1wRvIrpe3Gzprw20dGnS8WZvun1iUpw&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXqUuWdLmLi2PoXR1bDyBzd1Vv8n-857v3IWPN9tSznPw&oe=6B215404",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 15
+  }
+ },
+ "1969923633722485": {
+  "library_id": "1969923633722485",
+  "link": "https://www.facebook.com/ads/library/?id=1969923633722485",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-08-17",
+  "days_running": 116,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/776627947_2018011845493368_3091146370876271509_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Y4hEn-jczm8Q7kNvwH6yv5G&_nc_oc=AdoxNsTZ6wumtUqlPzhIW8EftM24clu15LQLUY_i8z6ib5Cb3MfxDHHQ_pG40vl-j9U&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQUGZzQlMv7UjPoTPacCmpKH03wdFS8tvh8nrMNfbMwzOg&oe=6B216CC3",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 16
+  }
+ },
+ "3437176126420787": {
+  "library_id": "3437176126420787",
+  "link": "https://www.facebook.com/ads/library/?id=3437176126420787",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-04-14",
+  "days_running": 241,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/670873872_1611044060109393_8448349367717248793_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=lDpXw5ZL5psQ7kNvwGsn83G&_nc_oc=Adr5KM44W1pqyA0tISv17GsJYGD1PTyXnq9ahoMW3XCwgn-wXbK3LuxVyxvGSIwvHp0&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQWcwle8HbbwxACyK_I98gnRNtP-p2XYkWojZSAGe1eynw&oe=6B216A0C",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "extra": {
+   "cards": 30,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 17
+  }
+ },
+ "1748723459716297": {
+  "library_id": "1748723459716297",
+  "link": "https://www.facebook.com/ads/library/?id=1748723459716297",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-09-17",
+  "days_running": 85,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/753241808_1041457025510084_5076811869617719507_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LQovhm3XsRUQ7kNvwFroLg8&_nc_oc=AdpSqW6DBgRukSwFEXGoU3Y5pD8X8Zgr0uvR2xoCjGQMwOuk_zoSOc7frqNM_nyEOBw&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXv7sCX_qs_3PYEdZyi7fnnlczOH-3zB2ZsWRCW4eSzsA&oe=6B2165D3",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 30,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 18
+  }
+ },
+ "2416326155874013": {
+  "library_id": "2416326155874013",
+  "link": "https://www.facebook.com/ads/library/?id=2416326155874013",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-10-08",
+  "days_running": 64,
+  "media_type": "DCO",
+  "body": "Atomberg Smart Lock uses 5 deadbolts that lock deep into the frame, giving your home a level of protection a regular lock can't match.",
+  "headline": "Maximize security with 5 deadbolts",
+  "link_description": "",
+  "cta": "See details",
+  "landing_url": "https://atomberg.com/collections/smart-locks",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/832706826_1640690000900932_1014494044894692976_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9-qZYoWBVfsQ7kNvwEf6nQf&_nc_oc=Adow_ioz-cyr5NoljKrn4orkCMPA6VkmZwZq1G-Gv3CJ83Lh_QncNqRWNaaPm_gOlrE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQURxlNUVSt2nX8_X7bN3Q6X7QIQR1Br6HlS88VSs0uvjA&oe=6B21701D",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 19
+  }
+ },
+ "1812135203416995": {
+  "library_id": "1812135203416995",
+  "link": "https://www.facebook.com/ads/library/?id=1812135203416995",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-10-08",
+  "days_running": 64,
+  "media_type": "DCO",
+  "body": "Atomberg Smart Lock uses 5 deadbolts that lock deep into the frame, giving your home a level of protection a regular lock can't match.",
+  "headline": "Maximize security with 5 deadbolts",
+  "link_description": "",
+  "cta": "See details",
+  "landing_url": "https://atomberg.com/collections/smart-locks",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/840882589_1518576646788346_552330090905510806_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xVv5E6QQ7SsQ7kNvwHseq6E&_nc_oc=AdpJif6KZAJfcvP61lcO4p1uSOJWjJvuu56sSWjtLqUwwIpKoHukDmBbRZ8xPfs-H5s&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQUIsrvFK59lFakZ6Fj_q4_bOfJX0UBKVqTpEKiLRzosQg&oe=6B21761C",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 20
+  }
+ },
+ "1027665253528422": {
+  "library_id": "1027665253528422",
+  "link": "https://www.facebook.com/ads/library/?id=1027665253528422",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-07-16",
+  "days_running": 148,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/althea-cold-press-juicer",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/690641369_2095861260979540_1952184448591558591_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yZ3LXxiHk5EQ7kNvwErNGoV&_nc_oc=Adpe3Gts6o0HbsYxonJXGZMnOlMUfm1GGwBfw39HjHOmBeNX9s1Ni8IAkeGF8ZyPqk0&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXxiS9mOSnH1S8hWb1N90_OLx-erNeBHInh-73Dy6i-8Q&oe=6B215B5D",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 21
+  }
+ },
+ "1098587432759678": {
+  "library_id": "1098587432759678",
+  "link": "https://www.facebook.com/ads/library/?id=1098587432759678",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-10-04",
+  "days_running": 68,
+  "media_type": "IMAGE",
+  "body": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures, enhanced safety, and a sleek, modern look!\n\n✨ Coarse Mode™ – Perfect textures for chutneys, masalas & dips\n🛡 Advanced Safety Features – No accidental spills, no auto-restarts after power cuts\n💨 Sleek & Ventless Design – Compact, easy to clean & fits any kitchen\n⚡ Powerful BLDC Motor – Energy-efficient yet high-performance grinding\n\nElevate your cooking game today! Shop Now.",
+  "headline": "Get Silbatta like texture with Coarse Mode™ on Atomberg",
+  "link_description": "Grind turmeric, masalas & coffee beans effortlessly with a 550W mixer grinder. Unique coarse mode for silbatta-like texture, 4 jars, BLDC motor. Order online.",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/821486938_2326209748141777_4073767832784203906_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=evp5iUYaqZcQ7kNvwGsnIya&_nc_oc=Adpd9h_-onUYKfBtZz1IHfWnEJGRsWUKMOQohUHNw7C8Zc5dVdJJQ2_EAwtol-fTO1Q&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQVElyUrwkxOgvmMDlqcOs-0psBwiPmrtcBYaRG2K48r2w&oe=6B214371",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 22
+  }
+ },
+ "4508923849437151": {
+  "library_id": "4508923849437151",
+  "link": "https://www.facebook.com/ads/library/?id=4508923849437151",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-11-17",
+  "days_running": 24,
+  "media_type": "IMAGE",
+  "body": "If you use your nutriblender often, the difference shows up in the little things.\nBetter blending control. Better jars. Better everyday convenience.\nThat’s what makes Atomberg Zephyr a smarter choice than a basic nutriblender.",
+  "headline": "Durable Jars Made for Daily Use",
+  "link_description": "More control over every blend, with jars designed to fit your everyday routine.",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/products/atomberg-zephyr-nutri-blender",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/910779245_2101297770512314_5509878018514602333_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ITPdO5G2hvQQ7kNvwFrnaYJ&_nc_oc=AdrnAqYMsIOrDsanx2mlzkQbZHp9ghltNLUw_sfVWtAafDqPEpvoiy8uHAZmAjDvfQM&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQW8e1lg6a6Cl4YmaTunuraprnoVmg3DT0bgzY2oEyYaDw&oe=6B2158D2",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 23
+  }
+ },
+ "1106418838551921": {
+  "library_id": "1106418838551921",
+  "link": "https://www.facebook.com/ads/library/?id=1106418838551921",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-09-30",
+  "days_running": 72,
+  "media_type": "IMAGE",
+  "body": "🥤 Juicing made so easy, you’ll actually do it daily!\nWith Atomberg Althea Cold Press Juicer, enjoy:\n✔️ ⏱️ Low prep time with XL hopper – no chopping required\n✔️ 🙌 Hands-free juicing with Intelli Rev™\n✔️ 🧼 Easy cleaning for everyday convenience",
+  "headline": "Upgrade to Effortless Juicing with Atomberg",
+  "link_description": "Buy Atomberg Althea Cold Press Juicer in Midnight Black for nutrient-rich juice. Enjoy quiet performance, 3-year warranty & free shipping.",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/althea-cold-press-juicer",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/828443934_2634981230272683_5503986802519760480_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8QYYFfw4JUoQ7kNvwGNBrRT&_nc_oc=Adq2s9zGRJ4_sbi3Fwb2kHseHDZ0RHy__7KOqQ9CGd5b7pdWExs927ccWD3ovqW1A2E&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQVZ9B87s-84aUo60CVuL8q94IQg0c0U4rewA29JYhcsAg&oe=6B2155F0",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 24
+  }
+ },
+ "1129489633324731": {
+  "library_id": "1129489633324731",
+  "link": "https://www.facebook.com/ads/library/?id=1129489633324731",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-11-17",
+  "days_running": 24,
+  "media_type": "DCO",
+  "body": "Blend with more confidence every day.\nAtomberg Zephyr combines versatile blending with thoughtful safety features like Jar-lock Detection, 1-minute Auto Cut-off and No Auto-Restart.",
+  "headline": "Durable Jars Made for Daily Use",
+  "link_description": "Multiple built-in safety features for more confident everyday use.",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/products/atomberg-zephyr-nutri-blender",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/881850860_2346873059482184_2282322824886252222_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dUH3rnPSSe0Q7kNvwF6o-VE&_nc_oc=AdqnEQoV9JqzxCEykOzPV2jAugahNld47IEij1oZRggZxaeZqMqr27FM0jlrM9fUIe4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQU04IHjWbXRMVR3V0bcppZ6ZwbD5JT1UwFmYq-8P9k_Eg&oe=6B216422",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 6,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 25
+  }
+ },
+ "3306463139525661": {
+  "library_id": "3306463139525661",
+  "link": "https://www.facebook.com/ads/library/?id=3306463139525661",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-06-12",
+  "days_running": 182,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/723161921_869329332315538_7413352705285035941_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PlWVlpUhqZkQ7kNvwHjj0hW&_nc_oc=AdokcBPXyYpsj5LZ6DY8CAuNmuW0lypVp6Cd75VGw9SBosVemSwX-2uhGov4ins39t4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXkHbUL2Qzc6L1OF64PlQu61poHd1usC6bmn2AkV-opfA&oe=6B21485F",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 26
+  }
+ },
+ "2571147786638285": {
+  "library_id": "2571147786638285",
+  "link": "https://www.facebook.com/ads/library/?id=2571147786638285",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-09-10",
+  "days_running": 92,
+  "media_type": "IMAGE",
+  "body": "Worried about service after buying? Atomberg service is available across 12,000+ pincodes, so support is never too far away.",
+  "headline": "Reliable Service, Wherever You Are",
+  "link_description": "Shop Atomberg Intellon, India's first adaptive water purifier online. Experience RO, UV systems to ensure clean, safe drinking water. Get fast delivery & great prices!",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/products/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/802561596_28314791334854753_1930911085868974320_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3YiMiDc1l0AQ7kNvwG2rZt0&_nc_oc=AdpDAISGa6BWA6xXJ3BsGkZQ6HurG9FzqLmxGvgA7jerxZhbO8Ed-CLm-DN_AHq4TPE&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQWnrVgOAL0Fx0Hrac-kR5k0icjXgaHkYF0hUrxQVRYLyg&oe=6B2170A3",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 27
+  }
+ },
+ "4512475462348435": {
+  "library_id": "4512475462348435",
+  "link": "https://www.facebook.com/ads/library/?id=4512475462348435",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-11-25",
+  "days_running": 16,
+  "media_type": "IMAGE",
+  "body": "Why is everyone switching to this cold press juicer?\nBecause it finally solves the daily struggle:\n✅ No prep — drop in whole fruits, no chopping needed\n✅ Easy assembly — ready in seconds, no fuss\n✅ Rinses clean in seconds\n✅ High quality juice — more nutrition, better taste",
+  "headline": "Upgrade to Cold Press Juicing",
+  "link_description": "",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/althea-cold-press-juicer",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/925846420_1788102646652876_5030616045088265156_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Yvxn7Oxw91EQ7kNvwFqST_w&_nc_oc=AdoqLMehVFvLvC4TqEp4irTINQW_pPeJn2b9f_Vezc7uTRhg-1ueDg248THKMmvH-iA&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQV5V6ep2u-4AtQTP3nF8eZ4eq40d0nGskmKpO0NT1Pm5A&oe=6B214BB8",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 0,
+   "display_format": "IMAGE",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 28
+  }
+ },
+ "4505043589707988": {
+  "library_id": "4505043589707988",
+  "link": "https://www.facebook.com/ads/library/?id=4505043589707988",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-08-14",
+  "days_running": 119,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/intellon-waterpurifier",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/772538613_952519081192203_3740301735524627253_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JpHyhvqI2R8Q7kNvwF1bxZ5&_nc_oc=Adq1xhCC9XEQ4gKaj1m10bDuNVQjlWZsnm6n6GUk0oiXqhw39RxA7RaNReb1FfBMVeg&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQUUqgks0wHu611XmAtud7S8N5luWrSdlhXh4gI5eZLQOA&oe=6B215851",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 29
+  }
+ },
+ "1700453278334466": {
+  "library_id": "1700453278334466",
+  "link": "https://www.facebook.com/ads/library/?id=1700453278334466",
+  "page_id": "761127860687721",
+  "page_name": "Atomberg Technologies",
+  "is_active": true,
+  "start_date": "2026-11-30",
+  "days_running": 11,
+  "media_type": "DPA",
+  "body": "Make the ceiling of your home more unique with Atomberg Fans, a perfect complement to your home.\nBring home a 5-star rated fan and save up to 65% on electricity.\n✅ 𝐒𝐚𝐯𝐞𝐬 𝐮𝐩 𝐭𝐨 ₹𝟏𝟓𝟎𝟎 𝐩𝐞𝐫 𝐘𝐞𝐚𝐫\n✅ 𝐋𝐨𝐧𝐠𝐞𝐫 𝐁𝐥𝐚𝐝𝐞 𝐒𝐩𝐚𝐧\n✅ 𝐑𝐮𝐧𝐬 𝟑 𝐭𝐢𝐦𝐞𝐬 𝐥𝐨𝐧𝐠𝐞𝐫 𝐨𝐧 𝐚𝐧 𝐢𝐧𝐯𝐞𝐫𝐭𝐞𝐫\n\nOrder yours Today.",
+  "headline": "{{product.name}}",
+  "link_description": "",
+  "cta": "Shop now",
+  "landing_url": "https://atomberg.com/atomberg-ceiling-fans?utm_source=fb&utm_medium=paid&utm_campaign=ET-Fans-007-TOF-ASC-Broad-Purchase&utm_term=ET-Fans-007-A01-TOF-ASC-Broad-Purchase&utm_content=ET-Fans-007-73-TOF-ASC-Broad-Carousel-BestSeller-Frame-Product-Feed-Fans",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/928262057_1153039433875454_4791184187297686673_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=XaVq-j93SrEQ7kNvwF4W1qu&_nc_oc=AdqVYKpjOJxN6fKaL528njmuvEzC_n0XBuJBqK2McU8Xt9T36oVG7fznDqnQj1kwgB8&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=uXIUU9rjamfryv5zpN3UhQ&_nc_ss=7b389&oh=00_AQXA-EXLoOVX_EuzSU5xcaF2vBDS6UY-basGfhj4Q7NUwQ&oe=6B2171CC",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 1,
+   "display_format": "DPA",
+   "categories": [
+    "Brand"
+   ]
+  },
+  "sample_views": {
+   "meme": 30
+  }
  }
 }
