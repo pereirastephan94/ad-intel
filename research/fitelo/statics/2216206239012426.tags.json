@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "celebrity_named",
+    "founder_evidence": "image text: a possessive name in the first line (not repeated here); no frame ties it to the man pictured",
+    "hook": "offer",
+    "hook_text": "At its lowest price ever",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c31",
+    "product": "Fitelo Smart Scale 2.0, 999 rupees",
+    "one_line": "A man holds the Smart Scale 2.0 under a printed possessive name and \"At its lowest price ever\", 999 rupees, was 4999, only 200 left.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

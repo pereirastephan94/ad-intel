@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "founder_evidence": "image text: a possessive name in a gold pill above the headline (not repeated here); no frame ties it to the man pictured",
+    "deadline": false,
+    "language": "english",
+    "production": "designed_static",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ],
+    "row": "I1",
+    "face": "celebrity_named",
+    "hook": "offer",
+    "hook_text": "Smart Scale at its Lowest Price Ever",
+    "offer": "discount",
+    "angle": "price_value",
+    "concept_id": "FT-c65",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A man holds the Smart Scale 2.0 under a printed possessive name and 'Smart Scale at its Lowest Price Ever', 949 rupees, was 4999, only 200 scales left."
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

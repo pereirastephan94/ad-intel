@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "founder_evidence": "",
+    "deadline": false,
+    "language": "english",
+    "production": "designed_static",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ],
+    "row": "I1",
+    "face": "actor_model",
+    "hook": "offer",
+    "hook_text": "Biggest Price Drop Ever",
+    "offer": "discount",
+    "angle": "price_value",
+    "concept_id": "FT-c63",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A man holds the Smart Scale 2.0 beside 'Biggest Price Drop Ever' in an end-of-year sale, 949 rupees from 4999, first 100 customers only, with a Shop now button."
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

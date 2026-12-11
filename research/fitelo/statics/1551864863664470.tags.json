@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "founder_evidence": "",
+    "deadline": false,
+    "language": "english",
+    "production": "designed_static",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ],
+    "row": "I1",
+    "face": "actor_model",
+    "hook": "offer",
+    "hook_text": "END-OF-YEAR SALE",
+    "offer": "discount",
+    "angle": "price_value",
+    "concept_id": "FT-c66",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A man holds the Smart Scale 2.0 beside a gold 'END-OF-YEAR SALE', 949 rupees from 4999, 'Sale ends this week!' with no date."
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

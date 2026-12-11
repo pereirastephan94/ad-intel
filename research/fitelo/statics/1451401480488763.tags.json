@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "founder_evidence": "",
+    "deadline": false,
+    "language": "english",
+    "production": "designed_static",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ],
+    "row": "I2",
+    "face": "actor_model",
+    "hook": "story_open",
+    "hook_text": "Your scale shows less weight.",
+    "offer": "discount",
+    "angle": "feature",
+    "concept_id": "FT-c64",
+    "product": "Fitelo Smart Scale, 25 metrics, 949 rupees",
+    "one_line": "A woman in sportswear holds the scale under 'Your scale shows less weight. But is it fat or muscle?', 25 metrics, 949 rupees, was 4999, with an Order now button."
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}
