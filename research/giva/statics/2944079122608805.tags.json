@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Your silver pieces, now for less",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c87",
+    "product": "Tree pendant and studs, 15% off ₹999",
+    "one_line": "A tree pendant and studs on maroon under \"Your silver pieces, now for less\" and FLAT 15% OFF on purchase of ₹999, code NEW15.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

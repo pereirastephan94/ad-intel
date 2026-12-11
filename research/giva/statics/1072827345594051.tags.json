@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Less price Same silver sparkle",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c85",
+    "product": "Rose-gold toned rings, Buy 2 Get 15% off",
+    "one_line": "A hand out of a car window wears three rings under \"Less price, Same silver sparkle\" and BUY 2 GET 15% OFF, code COMBO15.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

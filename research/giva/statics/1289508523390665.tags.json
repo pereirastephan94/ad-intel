@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Make gifting special with silver",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c86",
+    "product": "Silver pendants, 15% off with NEW15",
+    "one_line": "Three silver pendants hang from a maroon gift-box bow under \"Make gifting special with silver\" and FLAT 15% OFF, code NEW15; the link goes to the app.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

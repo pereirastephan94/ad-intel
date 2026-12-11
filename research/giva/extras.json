@@ -3,11 +3,11 @@
   "items": [
    [
     "Everyday 925 silver jewellery (mixed pieces)",
-    74
+    82
    ],
    [
     "Price-drop bestsellers and the BOSS sale, silver up to 50% off",
-    14
+    17
    ],
    [
     "Black Friday sale, silver up to 30% off",
@@ -42,7 +42,7 @@
     1
    ]
   ],
-  "note": "Seventy-four of 114 ads sell the everyday silver range, fourteen carry the up-to-50% price-drop and BOSS sale messages, eight the Black Friday sale, four the Bling Out Season Sale codes, four a franchise opportunity, four the Thalassa collection, two GIVA Men, two Heer gold with lab-grown diamonds, one a boxed gift set and one a year-in-review card; no ad states a price for a piece and all 114 ads are written up."
+  "note": "Eighty-two of 125 ads sell the everyday silver range, seventeen carry the up-to-50% price-drop and BOSS sale messages, eight the Black Friday sale, four the Bling Out Season Sale codes, four a franchise opportunity, four the Thalassa collection, two GIVA Men, two Heer gold with lab-grown diamonds, one a boxed gift set and one a year-in-review card; no ad states a price for a piece and all 125 ads are written up."
  },
  "series": [
   {
@@ -52,7 +52,7 @@
     "1247021461306981",
     "1177318801472404"
    ],
-   "note": "Forty-seven of 114 ads carry the code (43 in the ad text or headline, 4 on a video card); 17 ad texts say first order, first purchase or new customer, 15 say 999 or above and 11 say neither."
+   "note": "Fifty-five of 125 ads carry the code (49 in the ad text or headline, 6 on a card only); 18 ad texts say first order, first purchase or new customer, 19 say 999 or above and 12 say neither."
   },
   {
    "name": "Black Friday, up to 30% off from 25th November",
@@ -68,9 +68,9 @@
    "ads": [
     "28639760969013348",
     "4478219495729119",
-    "1472795650906779"
+    "1072827345594051"
    ],
-   "note": "Eight ads built on lower prices through a code or an up to claim, with no price shown, started 2026-10-12 to 2026-11-23; the December BOSS sale cards repeat the device."
+   "note": "Fourteen ads built on lower prices through a code or an up to claim, with no price shown, started 2026-10-12 to 2026-11-24; the car-window card carries two offers (15% on 999 and Buy 2 Get 15%) over one photo, and the December BOSS sale cards repeat the device."
   },
   {
    "name": "One packshot, several ad texts",
@@ -79,7 +79,7 @@
     "2184648058837460",
     "29384831454466431"
    ],
-   "note": "The same plain ball studs sit under six ads and five different messages; pearl-style studs (five ads, five messages), a rose-gold heart pendant (seven ads, six messages), solitaire studs (four, four), a flower pendant, a leaf necklace and a teal ring repeat the pattern."
+   "note": "The same plain ball studs sit under six ads and five different messages; pearl-style studs (five ads, five messages), a rose-gold heart pendant (seven ads, six messages), solitaire studs (four, four), a flower pendant, a leaf necklace and a teal ring repeat the pattern. Gifting texts over bare packshots now include a plain chain (c36), a heart pendant (c42) and a leaf necklace (c52)."
   },
   {
    "name": "Police and evidence skits",
@@ -140,7 +140,7 @@
     "1129714790039248",
     "1918847275968250"
    ],
-   "note": "Ten catalogue ads add WhatsApp to Facebook, Instagram and Threads, started 2026-11-11 to 2026-11-24; all ten are written up."
+   "note": "Twelve ads add WhatsApp to Facebook, Instagram and Threads: ten catalogue ads started 2026-11-11 to 2026-11-24, then a catalogue ad (2317257935508162, 2026-12-03) and a creative ad (1289508523390665, 2026-12-05); all are written up."
   },
   {
    "name": "Unfilled catalogue placeholders",
@@ -149,7 +149,7 @@
     "1392592016276824",
     "1375837511426625"
    ],
-   "note": "Twenty-nine ads carry a product-name placeholder headline and five carry a placeholder as the whole ad text; all five were tagged from the creative alone."
+   "note": "Thirty-three ads carry a product-name placeholder headline and six carry a placeholder as the whole ad text; all six were tagged from the creative alone."
   },
   {
    "name": "GIVA BOSS (Bling Out Season) sale, December",
@@ -316,6 +316,22 @@
    "text": "The pickleball film speaks a percentage off and a code once; the machine text resolves neither, the ad text has no code and the end card has no offer.",
    "ads": [
     "29254750320850382"
+   ]
+  },
+  {
+   "text": "The car-window card with 'Less price, same silver sparkle' carries FLAT 15% OFF on purchase of 999 with NEW15 in two ads and BUY 2 GET 15% OFF with COMBO15 in a third, all started 2026-10-14 to 10-15; the Buy 2 card does not say what the 15% applies to and the site pages read do not show COMBO15.",
+   "ads": [
+    "4478219495729119",
+    "1588198005699112",
+    "1072827345594051"
+   ]
+  },
+  {
+   "text": "Two gifting ads say 'Pure Silver' where the rest of the catalogue texts say '925 Silver', and the gifting ads 1289508523390665 and 2317257935508162 send the click to the Google Play app page rather than a gifts collection.",
+   "ads": [
+    "1162369756488054",
+    "1289508523390665",
+    "2317257935508162"
    ]
   }
  ]
