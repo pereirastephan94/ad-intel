@@ -151,9 +151,15 @@
    "sort": "total_impressions",
    "dir": "desc",
    "retry": 1
+  },
+  {
+   "media": "all",
+   "sort": "total_impressions",
+   "dir": "desc",
+   "retry": 2
   }
  ],
- "total": 66,
+ "total": 70,
  "log": [
   "2026-11-20T02:07:03.073Z view {\"media\":\"all\"} -> 0 ads (window total 0), 0 new, 0 unique of ~null",
   "2026-11-20T02:07:03.078Z stopping after 1 view(s) as asked",
@@ -306,16 +312,28 @@
   "2026-12-11T18:20:22.282Z DONE: 68 unique ads of ~66",
   "2026-12-11T20:07:38.241Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"desc\",\"retry\":1} -> 0 ads (window total 8), 0 new, 68 unique of ~66",
   "2026-12-11T20:07:38.247Z all reported ads collected",
-  "2026-12-11T20:07:38.247Z DONE: 68 unique ads of ~66"
+  "2026-12-11T20:07:38.247Z DONE: 68 unique ads of ~66",
+  "2026-12-11T23:24:52.197Z   video 18566312812021790 ok (36.7s, 16 stills)",
+  "2026-12-11T23:25:02.432Z   video 1825347975382019 ok (17.7s, 14 stills)",
+  "2026-12-11T23:25:15.139Z   video 17944821048104136 ok (58.3s, 16 stills)",
+  "2026-12-11T23:25:22.423Z   video 1131761466241919 ok (27.8s, 8 stills)",
+  "2026-12-11T23:25:31.329Z   video 4736348893315153 ok (41.3s, 16 stills)",
+  "2026-12-11T23:25:47.184Z   video 1402671905273567 ok (36.1s, 16 stills)",
+  "2026-12-11T23:25:59.118Z   video 1463022599319351 ok (57.7s, 16 stills)",
+  "2026-12-11T23:26:08.708Z   video 1465332635727024 ok (29.9s, 16 stills)",
+  "2026-12-11T23:26:18.213Z   video 1916125166035527 ok (16.2s, 14 stills)",
+  "2026-12-11T23:26:26.362Z   video 1465381061593811 ok (20.7s, 16 stills)",
+  "2026-12-11T23:26:37.164Z   video 2324292268153698 ok (45.1s, 15 stills)",
+  "2026-12-11T23:26:50.755Z   video 1512492287471052 ok (17.7s, 11 stills)",
+  "2026-12-11T23:27:06.059Z   video 1610407751101218 ok (34.9s, 16 stills)",
+  "2026-12-11T23:27:15.544Z   video 1819586825758081 ok (26.4s, 16 stills)",
+  "2026-12-11T23:27:25.867Z   video 1313497853875379 ok (19.9s, 9 stills)",
+  "2026-12-11T23:27:25.868Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"desc\",\"retry\":2} -> 29 ads (window total 70), 15 new, 83 unique of ~70",
+  "2026-12-11T23:27:25.871Z all reported ads collected",
+  "2026-12-11T23:27:25.871Z DONE: 83 unique ads of ~70"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "all",
-   "sort": "total_impressions",
-   "dir": "desc",
-   "retry": 2
-  },
   {
    "media": "all",
    "sort": "total_impressions",

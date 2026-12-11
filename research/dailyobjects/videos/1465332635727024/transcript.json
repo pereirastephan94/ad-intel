@@ -1,0 +1,132 @@
+{
+ "asset": "1465332635727024",
+ "first_seen_in": "1151320140575336",
+ "duration_s": 29.9,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.3,
+   "why": "scene change"
+  },
+  {
+   "t": 4.3,
+   "why": "scene change"
+  },
+  {
+   "t": 5.1,
+   "why": "scene change"
+  },
+  {
+   "t": 6.1,
+   "why": "scene change"
+  },
+  {
+   "t": 9.3,
+   "why": "scene change"
+  },
+  {
+   "t": 18.2,
+   "why": "scene change"
+  },
+  {
+   "t": 20.5,
+   "why": "scene change"
+  },
+  {
+   "t": 23.7,
+   "why": "scene change"
+  },
+  {
+   "t": 26.2,
+   "why": "scene change"
+  },
+  {
+   "t": 28.3,
+   "why": "scene change"
+  },
+  {
+   "t": 29.6,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Your watch might be organized, but what about all the tech accessories you carry everyday? This is the Vault tech organizer from daily objects and it's a pretty useful addition to my everyday carry. From charging cables and adapters to earbuds, power banks and memory cards, it keeps all the tech essential in one place. With multiple compartments, everything stays neatly organized so you don't have to dig through your backpack every time. The RIP Stop Metal gives it a premium look while the compact design makes it easy to carry wherever you go. If you are someone who loves keeping your everyday carry organized, this one is definitely worth checking out.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.4,
+    "text": "Your watch might be organized, but what about all the tech accessories you carry everyday?"
+   },
+   {
+    "start": 4.4,
+    "end": 8.4,
+    "text": "This is the Vault tech organizer from daily objects and it's a pretty useful addition to"
+   },
+   {
+    "start": 8.4,
+    "end": 9.4,
+    "text": "my everyday carry."
+   },
+   {
+    "start": 9.4,
+    "end": 13.4,
+    "text": "From charging cables and adapters to earbuds, power banks and memory cards, it keeps"
+   },
+   {
+    "start": 13.4,
+    "end": 15.3,
+    "text": "all the tech essential in one place."
+   },
+   {
+    "start": 15.3,
+    "end": 19,
+    "text": "With multiple compartments, everything stays neatly organized so you don't have to dig"
+   },
+   {
+    "start": 19,
+    "end": 20.5,
+    "text": "through your backpack every time."
+   },
+   {
+    "start": 20.5,
+    "end": 24.8,
+    "text": "The RIP Stop Metal gives it a premium look while the compact design makes it easy to carry"
+   },
+   {
+    "start": 24.8,
+    "end": 25.8,
+    "text": "wherever you go."
+   },
+   {
+    "start": 25.8,
+    "end": 29.1,
+    "text": "If you are someone who loves keeping your everyday carry organized, this one is definitely"
+   },
+   {
+    "start": 29.1,
+    "end": 30.1,
+    "text": "worth checking out."
+   }
+  ]
+ }
+}

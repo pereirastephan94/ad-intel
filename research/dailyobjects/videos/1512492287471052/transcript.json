@@ -1,0 +1,62 @@
+{
+ "asset": "1512492287471052",
+ "first_seen_in": "1122942750577487",
+ "duration_s": 17.7,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.5,
+   "why": "scene change"
+  },
+  {
+   "t": 6,
+   "why": "scene change"
+  },
+  {
+   "t": 8.3,
+   "why": "scene change"
+  },
+  {
+   "t": 11.3,
+   "why": "scene change"
+  },
+  {
+   "t": 14.1,
+   "why": "scene change"
+  },
+  {
+   "t": 17.4,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "juice.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 15.5,
+    "text": "juice."
+   }
+  ]
+ }
+}

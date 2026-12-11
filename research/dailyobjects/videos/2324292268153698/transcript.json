@@ -1,0 +1,123 @@
+{
+ "asset": "2324292268153698",
+ "first_seen_in": "1459892455740458",
+ "duration_s": 45.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 11.8,
+   "why": "scene change"
+  },
+  {
+   "t": 17.6,
+   "why": "scene change"
+  },
+  {
+   "t": 20.3,
+   "why": "scene change"
+  },
+  {
+   "t": 24.9,
+   "why": "scene change"
+  },
+  {
+   "t": 26.7,
+   "why": "scene change"
+  },
+  {
+   "t": 28.6,
+   "why": "scene change"
+  },
+  {
+   "t": 32.7,
+   "why": "scene change"
+  },
+  {
+   "t": 34.8,
+   "why": "scene change"
+  },
+  {
+   "t": 38.7,
+   "why": "scene change"
+  },
+  {
+   "t": 44.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "guys, you know, I did a thing. I have managed to somehow obliterate my phone's charging port and instead of doing the financially irresponsible thing of buying a new phone, I have now decided that I will only charge my phone wirelessly. Now obviously I need a MagCive compatible phone case and it also has to be pretty because I have my priority straight. Enter the stack ecosystem from daily objects and just when I thought that I ordered a new phone case turns out it comes with an entire personality. There's a flex stand that supervises me when I rage right my scripts. A MagCive wallet for when I'm feeling sad, sharp and drop, obviously. And these interchangeable colour plates? You're telling me I can give my phone a makeover without buying an entirely new case. As someone who considers changing a hair colour as a solution to most of her life's problems, this is revolutionary. Bye!",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.6,
+    "text": "guys, you know, I did a thing. I have managed to somehow obliterate my phone's charging"
+   },
+   {
+    "start": 4.6,
+    "end": 9.2,
+    "text": "port and instead of doing the financially irresponsible thing of buying a new phone, I have now decided"
+   },
+   {
+    "start": 9.2,
+    "end": 13.9,
+    "text": "that I will only charge my phone wirelessly. Now obviously I need a MagCive compatible"
+   },
+   {
+    "start": 13.9,
+    "end": 18.5,
+    "text": "phone case and it also has to be pretty because I have my priority straight. Enter the stack"
+   },
+   {
+    "start": 18.5,
+    "end": 22.6,
+    "text": "ecosystem from daily objects and just when I thought that I ordered a new phone case"
+   },
+   {
+    "start": 22.6,
+    "end": 27.2,
+    "text": "turns out it comes with an entire personality. There's a flex stand that supervises me when"
+   },
+   {
+    "start": 27.2,
+    "end": 32.9,
+    "text": "I rage right my scripts. A MagCive wallet for when I'm feeling sad, sharp and drop, obviously."
+   },
+   {
+    "start": 32.9,
+    "end": 36.8,
+    "text": "And these interchangeable colour plates? You're telling me I can give my phone a makeover"
+   },
+   {
+    "start": 36.8,
+    "end": 40.9,
+    "text": "without buying an entirely new case. As someone who considers changing a hair colour as"
+   },
+   {
+    "start": 40.9,
+    "end": 45,
+    "text": "a solution to most of her life's problems, this is revolutionary. Bye!"
+   }
+  ]
+ }
+}

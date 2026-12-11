@@ -1,0 +1,142 @@
+{
+ "asset": "1402671905273567",
+ "first_seen_in": "2384128955749962",
+ "duration_s": 36.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4,
+   "why": "scene change"
+  },
+  {
+   "t": 7.3,
+   "why": "scene change"
+  },
+  {
+   "t": 11.6,
+   "why": "scene change"
+  },
+  {
+   "t": 14.2,
+   "why": "scene change"
+  },
+  {
+   "t": 16.8,
+   "why": "scene change"
+  },
+  {
+   "t": 21.2,
+   "why": "scene change"
+  },
+  {
+   "t": 24.6,
+   "why": "scene change"
+  },
+  {
+   "t": 27.4,
+   "why": "scene change"
+  },
+  {
+   "t": 30.9,
+   "why": "scene change"
+  },
+  {
+   "t": 32.5,
+   "why": "scene change"
+  },
+  {
+   "t": 35.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Hi I'm Madly and you've probably heard me introduce myself as a software engineer about 100 times. And being one means struggling quite a few devices. But my toughest job you ask is actually keeping everything charged. My phone, Apple Watch, AirPods, Power Bank, everything. And for this I've recently recruited the No-Dego System by Daisy Objects. It's essentially a modular wireless charging setup. There's a phone stand, a charging disc and a watch stand that you can add onto this talk in everything just click. You can move the modules around, customize the arrangement, even detach and go, and the whole thing works with just one par cable. And as if you're an Apple user this is basically a neat test Lego set. Let me know in the comments if you want the link. Okay, Ciao.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.9,
+    "text": "Hi I'm Madly and you've probably heard me introduce myself as a software engineer about 100 times."
+   },
+   {
+    "start": 4.9,
+    "end": 7.3,
+    "text": "And being one means struggling quite a few devices."
+   },
+   {
+    "start": 7.3,
+    "end": 10.5,
+    "text": "But my toughest job you ask is actually keeping everything charged."
+   },
+   {
+    "start": 10.5,
+    "end": 13.3,
+    "text": "My phone, Apple Watch, AirPods, Power Bank, everything."
+   },
+   {
+    "start": 13.3,
+    "end": 16.6,
+    "text": "And for this I've recently recruited the No-Dego System by Daisy Objects."
+   },
+   {
+    "start": 16.6,
+    "end": 19,
+    "text": "It's essentially a modular wireless charging setup."
+   },
+   {
+    "start": 19,
+    "end": 21.6,
+    "text": "There's a phone stand, a charging disc and a watch stand"
+   },
+   {
+    "start": 21.6,
+    "end": 24.2,
+    "text": "that you can add onto this talk in everything just click."
+   },
+   {
+    "start": 24.2,
+    "end": 27.9,
+    "text": "You can move the modules around, customize the arrangement, even detach and go,"
+   },
+   {
+    "start": 27.9,
+    "end": 30,
+    "text": "and the whole thing works with just one par cable."
+   },
+   {
+    "start": 30,
+    "end": 33.5,
+    "text": "And as if you're an Apple user this is basically a neat test Lego set."
+   },
+   {
+    "start": 33.5,
+    "end": 35.2,
+    "text": "Let me know in the comments if you want the link."
+   },
+   {
+    "start": 35.2,
+    "end": 36,
+    "text": "Okay, Ciao."
+   }
+  ]
+ }
+}

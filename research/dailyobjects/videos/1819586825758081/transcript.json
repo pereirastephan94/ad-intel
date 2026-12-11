@@ -1,0 +1,122 @@
+{
+ "asset": "1819586825758081",
+ "first_seen_in": "1134908429504092",
+ "duration_s": 26.4,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.5,
+   "why": "scene change"
+  },
+  {
+   "t": 5,
+   "why": "scene change"
+  },
+  {
+   "t": 8,
+   "why": "scene change"
+  },
+  {
+   "t": 9.7,
+   "why": "scene change"
+  },
+  {
+   "t": 10.9,
+   "why": "scene change"
+  },
+  {
+   "t": 13.2,
+   "why": "scene change"
+  },
+  {
+   "t": 13.9,
+   "why": "scene change"
+  },
+  {
+   "t": 17.3,
+   "why": "scene change"
+  },
+  {
+   "t": 19.2,
+   "why": "scene change"
+  },
+  {
+   "t": 22.5,
+   "why": "scene change"
+  },
+  {
+   "t": 26.1,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "I have been using this daily object store so honestly become my everyday bag. I have carried it to work, coffee runs and pretty much everywhere. I love how much it fits especially because I am someone who tends to carry weight to many things. It has separate compartments for my laptops, smaller essentials and even water bottles so I don't have to dig around for everything. The material feels really durable and it's water repellent too which makes it perfect for everyday use. It's practical, spacious and goes with pretty much everything.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3.7,
+    "text": "I have been using this daily object store so honestly become my everyday bag."
+   },
+   {
+    "start": 3.7,
+    "end": 7.3,
+    "text": "I have carried it to work, coffee runs and pretty much everywhere."
+   },
+   {
+    "start": 7.3,
+    "end": 11.1,
+    "text": "I love how much it fits especially because I am someone who tends to carry weight to many"
+   },
+   {
+    "start": 11.1,
+    "end": 12.1,
+    "text": "things."
+   },
+   {
+    "start": 12.1,
+    "end": 15.9,
+    "text": "It has separate compartments for my laptops, smaller essentials and even water bottles so"
+   },
+   {
+    "start": 15.9,
+    "end": 18.1,
+    "text": "I don't have to dig around for everything."
+   },
+   {
+    "start": 18.1,
+    "end": 22.2,
+    "text": "The material feels really durable and it's water repellent too which makes it perfect for"
+   },
+   {
+    "start": 22.2,
+    "end": 23.2,
+    "text": "everyday use."
+   },
+   {
+    "start": 23.2,
+    "end": 26.3,
+    "text": "It's practical, spacious and goes with pretty much everything."
+   }
+  ]
+ }
+}

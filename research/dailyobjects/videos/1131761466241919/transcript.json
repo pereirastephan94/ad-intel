@@ -1,0 +1,70 @@
+{
+ "asset": "1131761466241919",
+ "first_seen_in": "30407627875504575",
+ "duration_s": 27.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5,
+   "why": "scene change"
+  },
+  {
+   "t": 16.2,
+   "why": "scene change"
+  },
+  {
+   "t": 27.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "I'm not a fan of you, I'm not a fan of you I'm not a fan of you, I'm not a fan of you Why you waking up is nothing, I know it's something All ain't your persona, can tell when you're bluffing We been down and I...",
+  "segments": [
+   {
+    "start": 0,
+    "end": 10,
+    "text": "I'm not a fan of you, I'm not a fan of you"
+   },
+   {
+    "start": 10,
+    "end": 19,
+    "text": "I'm not a fan of you, I'm not a fan of you"
+   },
+   {
+    "start": 19,
+    "end": 22,
+    "text": "Why you waking up is nothing, I know it's something"
+   },
+   {
+    "start": 22,
+    "end": 26,
+    "text": "All ain't your persona, can tell when you're bluffing"
+   },
+   {
+    "start": 26,
+    "end": 28,
+    "text": "We been down and I..."
+   }
+  ]
+ }
+}

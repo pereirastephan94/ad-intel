@@ -1,0 +1,54 @@
+{
+ "asset": "1313497853875379",
+ "first_seen_in": "2675989416182885",
+ "duration_s": 19.9,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.4,
+   "why": "scene change"
+  },
+  {
+   "t": 15.4,
+   "why": "scene change"
+  },
+  {
+   "t": 18.2,
+   "why": "scene change"
+  },
+  {
+   "t": 19.6,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Im啥",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.7,
+    "text": "Im啥"
+   }
+  ]
+ }
+}
