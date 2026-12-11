@@ -141,6 +141,9 @@
    "sort": "total_impressions",
    "dir": "asc",
    "retry": 2
+  },
+  {
+   "q": "Ascend"
   }
  ],
  "total": 73,
@@ -262,13 +265,13 @@
   "2026-12-11T12:26:40.405Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":2} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
   "2026-12-11T12:26:40.408Z queue was empty: added 72 new view(s), first {\"q\":\"Ascend\"}",
   "2026-12-11T12:26:40.411Z all reported ads collected",
-  "2026-12-11T12:26:40.411Z DONE: 75 unique ads of ~73"
+  "2026-12-11T12:26:40.411Z DONE: 75 unique ads of ~73",
+  "2026-12-11T14:25:32.076Z view {\"q\":\"Ascend\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+  "2026-12-11T14:25:32.081Z all reported ads collected",
+  "2026-12-11T14:25:32.081Z DONE: 75 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "Ascend"
-  },
   {
    "q": "PGP"
   },
@@ -481,6 +484,10 @@
   },
   {
    "q": "today"
+  },
+  {
+   "q": "Ascend",
+   "retry": 1
   }
  ],
  "stage": 2

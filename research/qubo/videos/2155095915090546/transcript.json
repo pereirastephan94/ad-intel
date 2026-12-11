@@ -1,0 +1,367 @@
+{
+ "asset": "2155095915090546",
+ "first_seen_in": "1153634123796001",
+ "duration_s": 65.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 6.2,
+   "why": "scene change"
+  },
+  {
+   "t": 6.3,
+   "why": "scene change"
+  },
+  {
+   "t": 10.8,
+   "why": "scene change"
+  },
+  {
+   "t": 17.9,
+   "why": "scene change"
+  },
+  {
+   "t": 18,
+   "why": "scene change"
+  },
+  {
+   "t": 25.4,
+   "why": "scene change"
+  },
+  {
+   "t": 28.7,
+   "why": "scene change"
+  },
+  {
+   "t": 31.7,
+   "why": "scene change"
+  },
+  {
+   "t": 41.4,
+   "why": "scene change"
+  },
+  {
+   "t": 59.4,
+   "why": "scene change"
+  },
+  {
+   "t": 64.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "کیا؟ اب 50% کی security camera کے ساتh 50% کا SD card پڑے گا یہ تو پڑا مہیں گا پڑے گیا ایک ٹائن پیچھا 128GB کا SD card 1200 رپے کا ہوا کرتا تھا اب کبھی 50% کا کبھی 3,000 یا کبھی 4,000 ہوتا جا رہا ہے اور پتا بھی نہیں ہیں کی یہ رہٹ کہاں تک جائے گا پڑھڑ اس کا سلیوشن ہے کیوبو کا Cloud Backup جس میں آپ کی security camera کی ساری رکوڑنگز دیکھی کلوڑ پڑ سےیو ہوتی ہیں بھی نہ کسی SD card کے اور آپ in recordings کو کهی سے بھی کبھی بھی دیکھ سکتے ہیں اور یہ ملتا ہے in just rupees 149 اگر آپ کیوبو smart security camera کا بندل لتے ہو تو اس میں آپ کو ایک سال کا AI GARD PACK بھی انگلوڑٹ ملتا ہے جو کافی COS bénевیشیل ہوتا ہے اگر آپ 5 کیوبو smart security camera کے ساتh 5 SD card لوگے تو آپ کو گریبن ستائز ہزار تکھ کر کرنا پڑ ستت بھی اگر آپ 5 smart security camera کا بندل لتے ہو in AI GARD تو آپ کو 17000 یہ ساری چیزے من جائیں گی ملتا ہے storage بھی اگرم safe اور آپ کے گھر کا ہر کونہ secure",
+  "segments": [
+   {
+    "start": 0,
+    "end": 0.5,
+    "text": "کیا؟"
+   },
+   {
+    "start": 0.5,
+    "end": 2.4,
+    "text": "اب 50% کی security camera"
+   },
+   {
+    "start": 2.4,
+    "end": 3.9,
+    "text": "کے ساتh 50% کا SD card"
+   },
+   {
+    "start": 3.9,
+    "end": 4.7,
+    "text": "پڑے گا"
+   },
+   {
+    "start": 4.7,
+    "end": 6.2,
+    "text": "یہ تو پڑا مہیں گا پڑے گیا"
+   },
+   {
+    "start": 6.2,
+    "end": 8.2,
+    "text": "ایک ٹائن پیچھا 128GB کا"
+   },
+   {
+    "start": 8.2,
+    "end": 8.8,
+    "text": "SD card"
+   },
+   {
+    "start": 8.8,
+    "end": 10.5,
+    "text": "1200 رپے کا ہوا کرتا تھا"
+   },
+   {
+    "start": 10.5,
+    "end": 12.3,
+    "text": "اب کبھی 50% کا"
+   },
+   {
+    "start": 12.3,
+    "end": 13.5,
+    "text": "کبھی 3,000"
+   },
+   {
+    "start": 13.5,
+    "end": 14.5,
+    "text": "یا کبھی 4,000"
+   },
+   {
+    "start": 14.5,
+    "end": 15.4,
+    "text": "ہوتا جا رہا ہے"
+   },
+   {
+    "start": 15.4,
+    "end": 16.3,
+    "text": "اور پتا بھی نہیں ہیں"
+   },
+   {
+    "start": 16.3,
+    "end": 17.9,
+    "text": "کی یہ رہٹ کہاں تک جائے گا"
+   },
+   {
+    "start": 17.9,
+    "end": 18.9,
+    "text": "پڑھڑ اس کا سلیوشن ہے"
+   },
+   {
+    "start": 18.9,
+    "end": 20.1,
+    "text": "کیوبو کا Cloud Backup"
+   },
+   {
+    "start": 20.1,
+    "end": 21.5,
+    "text": "جس میں آپ کی security camera"
+   },
+   {
+    "start": 21.5,
+    "end": 22.5,
+    "text": "کی ساری رکوڑنگز"
+   },
+   {
+    "start": 22.5,
+    "end": 23,
+    "text": "دیکھی"
+   },
+   {
+    "start": 23,
+    "end": 24,
+    "text": "کلوڑ پڑ سےیو ہوتی ہیں"
+   },
+   {
+    "start": 24.1,
+    "end": 25.3,
+    "text": "بھی نہ کسی SD card کے"
+   },
+   {
+    "start": 25.3,
+    "end": 26.3,
+    "text": "اور آپ in recordings"
+   },
+   {
+    "start": 26.3,
+    "end": 27.4,
+    "text": "کو کهی سے بھی"
+   },
+   {
+    "start": 27.4,
+    "end": 28.5,
+    "text": "کبھی بھی دیکھ سکتے ہیں"
+   },
+   {
+    "start": 28.5,
+    "end": 29.7,
+    "text": "اور یہ ملتا ہے"
+   },
+   {
+    "start": 29.7,
+    "end": 31.5,
+    "text": "in just rupees 149"
+   },
+   {
+    "start": 31.5,
+    "end": 33.1,
+    "text": "اگر آپ کیوبو smart"
+   },
+   {
+    "start": 33.1,
+    "end": 34,
+    "text": "security camera کا"
+   },
+   {
+    "start": 34,
+    "end": 35,
+    "text": "بندل لتے ہو"
+   },
+   {
+    "start": 35,
+    "end": 36,
+    "text": "تو اس میں آپ کو"
+   },
+   {
+    "start": 36,
+    "end": 37,
+    "text": "ایک سال کا AI"
+   },
+   {
+    "start": 37,
+    "end": 37.8,
+    "text": "GARD PACK"
+   },
+   {
+    "start": 37.8,
+    "end": 39,
+    "text": "بھی انگلوڑٹ ملتا ہے"
+   },
+   {
+    "start": 39,
+    "end": 39.9,
+    "text": "جو کافی"
+   },
+   {
+    "start": 39.9,
+    "end": 40.2,
+    "text": "COS"
+   },
+   {
+    "start": 40.2,
+    "end": 41,
+    "text": "bénевیشیل ہوتا ہے"
+   },
+   {
+    "start": 41,
+    "end": 41.9,
+    "text": "اگر آپ 5"
+   },
+   {
+    "start": 41.9,
+    "end": 42.6,
+    "text": "کیوبو smart"
+   },
+   {
+    "start": 42.6,
+    "end": 43.2,
+    "text": "security camera"
+   },
+   {
+    "start": 43.2,
+    "end": 44.7,
+    "text": "کے ساتh 5 SD card"
+   },
+   {
+    "start": 44.7,
+    "end": 45.2,
+    "text": "لوگے"
+   },
+   {
+    "start": 45.2,
+    "end": 46,
+    "text": "تو آپ کو"
+   },
+   {
+    "start": 46,
+    "end": 46.7,
+    "text": "گریبن"
+   },
+   {
+    "start": 46.7,
+    "end": 47.5,
+    "text": "ستائز"
+   },
+   {
+    "start": 47.5,
+    "end": 49.5,
+    "text": "ہزار تکھ کر کرنا پڑ ستت"
+   },
+   {
+    "start": 49.5,
+    "end": 50.5,
+    "text": "بھی اگر آپ 5 smart"
+   },
+   {
+    "start": 50.5,
+    "end": 51.5,
+    "text": "security camera کا"
+   },
+   {
+    "start": 51.5,
+    "end": 52.5,
+    "text": "بندل لتے ہو"
+   },
+   {
+    "start": 52.5,
+    "end": 53.5,
+    "text": "in AI GARD"
+   },
+   {
+    "start": 53.5,
+    "end": 54.5,
+    "text": "تو آپ کو"
+   },
+   {
+    "start": 54.5,
+    "end": 55.5,
+    "text": "17000"
+   },
+   {
+    "start": 55.5,
+    "end": 56.5,
+    "text": "یہ ساری چیزے"
+   },
+   {
+    "start": 56.5,
+    "end": 57.5,
+    "text": "من جائیں گی"
+   },
+   {
+    "start": 57.5,
+    "end": 58.5,
+    "text": "ملتا ہے"
+   },
+   {
+    "start": 58.5,
+    "end": 59.5,
+    "text": "storage بھی اگرم"
+   },
+   {
+    "start": 59.5,
+    "end": 60.5,
+    "text": "safe اور آپ کے"
+   },
+   {
+    "start": 60.5,
+    "end": 61.5,
+    "text": "گھر کا ہر"
+   },
+   {
+    "start": 61.5,
+    "end": 62.5,
+    "text": "کونہ secure"
+   }
+  ]
+ }
+}

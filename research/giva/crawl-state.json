@@ -111,6 +111,9 @@
   },
   {
    "q": "MBA"
+  },
+  {
+   "q": "undergraduate"
   }
  ],
  "total": 349,
@@ -228,13 +231,13 @@
   "2026-12-11T10:38:47.366Z PAUSED: 125 unique ads of ~349",
   "2026-12-11T13:07:37.788Z view {\"q\":\"MBA\"} -> 0 ads (window total 0), 0 new, 125 unique of ~349",
   "2026-12-11T13:07:37.796Z stopping after 1 view(s) as asked",
-  "2026-12-11T13:07:37.797Z PAUSED: 125 unique ads of ~349"
+  "2026-12-11T13:07:37.797Z PAUSED: 125 unique ads of ~349",
+  "2026-12-11T15:04:06.063Z view {\"q\":\"undergraduate\"} -> 0 ads (window total 0), 0 new, 125 unique of ~349",
+  "2026-12-11T15:04:06.069Z stopping after 1 view(s) as asked",
+  "2026-12-11T15:04:06.069Z PAUSED: 125 unique ads of ~349"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "undergraduate"
-  },
   {
    "q": "CAT"
   },
@@ -449,6 +452,10 @@
   },
   {
    "q": "MBA",
+   "retry": 1
+  },
+  {
+   "q": "undergraduate",
    "retry": 1
   }
  ],
