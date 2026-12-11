@@ -12,9 +12,11 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    FT-c14, FT-c22) have their transcript and frame lines blanked and count 0 words a minute. Two Fitelo films with a
    short spoken end (FT-c46, FT-c50) keep it but lose the machine's "Music" label. The 11 Dec pull adds three silent
    films (FT-c72 and FT-c73, text over music; FT-c83, a song under photos).
-4. Names printed inside stills (11 Dec rebuild, RUBRIC.md line 17). 33 Fitelo stills (29, plus four from the 138-ad pull: c89's lower-third,
-   the payees on c90's and c93's cheques with c90's lower-third, and c91's coat and desk plate) print a name beside a face (caption,
+4. Names printed inside stills (11 Dec rebuild, RUBRIC.md line 17). 35 Fitelo stills (29, plus four from the 138-ad pull: c89's lower-third,
+   the payees on c90's and c93's cheques with c90's lower-third, and c91's coat and desk plate; plus two from the 149-ad pull: the
+   payee on c103's cheque and the lettering on c98's coat) print a name, or text that may be one, beside a face (caption,
    lower-third, review card, a public figure's possessive line over the man holding the scale, payees on prop cheques).
+   The 149-ad pull also adds three first names in ad texts (c96, c100, c102) and the payee on c103's cheque to the name list.
    make_redacted.py writes copies with that band blurred to redacted/ in this folder; every ad still and standout frame
    that uses one of those files is pointed at the copy.
 5. Roman-script readings (Stable Money vs Wint Wealth rebuild, COMPARE_RUNBOOK.md step 6). 31 video assets' machine
@@ -67,8 +69,10 @@ def clean(txt):
     txt = re.sub(r"\s*\((?:caption|captions|machine text|first-pass)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
     txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt)
     txt = txt.replace("[Name]", "[name]")
+    txt = txt.replace("[unclear]", "...")  # an unheard stretch inside a line (FT-c101) reads as a gap, not a stray full stop
     txt = re.sub(r"\[(?!\?\]|name\])[^\]]*\]\s*", "", txt)  # write-up notes in brackets; keep [?] and [name]
     txt = re.sub(r"End card, no speech\.?", "", txt)
+    txt = re.sub(r"(?<=\w)\s+(,|\.(?!\.))", r"\1", txt)  # a space left before punctuation by a dropped note ("78 kgs [tha], abhi")
     return re.sub(r"\s{2,}", " ", txt.replace('"', "")).strip()
 
 
@@ -81,7 +85,7 @@ def reading(asset_dir):
     for line in (m.group(1) if m else "").splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")] if line.startswith("|") else []
         tm = TIME.match(cells[0]) if len(cells) >= 2 else None
-        if tm and cells[1] and cells[1].lower() not in ("english",) and not cells[1].startswith(("[caption", "(", "[unclear")):
+        if tm and cells[1] and cells[1].lower() not in ("english",) and not cells[1].startswith(("[caption", "(", "[unclear", "No speech")):
             line = clean(cells[1])
             if line.count("]") > line.count("["):  # a note's closing bracket left behind
                 line = re.sub(r"\s*\](?!.*\])", "", line).strip()
@@ -143,7 +147,7 @@ NAME = re.compile(
     r"\b(?:Milind Soman|Amanpreet Kaur|Amanpreet|Harpreet Kaur|Harpet Kaur|Harpreet|Harpet|Gurmeet Kaur|Gurmeet|"
     r"Ankita Chaturvedi|Ankita|Rupam Singh|Rupam|Kajal Shrougi|Kajal|Neha Tiwari|Gaurav Sharma|Gaurav|Divya Singh|Divya|"
     r"Jasminder|Sharmila Das|Sharmila|Aarshdeep|Arshdeep|Dhruv Mahajan|Mahajan|Malika|Mallika|Nistha|Nishtha|Ummi|Vishal|Simran|Bhawana|Samarth|Dhruv|Satinder|Abir|Kanika|Sunita|Meera|Tekkal|"
-    r"(?<=Meet )Bright|Rashi|Neha|Mac Singh|Ajay Pal Singh|Ajay|Santoor Mumma|Dhruv|Bhawana|Kanika|Amanpreet)\b", re.I)
+    r"(?<=Meet )Bright|Rashi|Neha|Mac Singh|Ajay Pal Singh|Ajay|Santoor Mumma|Dhruv|Bhawana|Bhawna|Bhavna|Charu|Anushka|Deepali|Kanika|Amanpreet)\b", re.I)
 
 
 def unname(o, key=""):

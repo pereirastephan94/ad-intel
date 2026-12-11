@@ -6,7 +6,7 @@ The page never identifies anyone from a face, and RUBRIC.md line 17 asks that no
 These stills print a customer's, presenter's or public figure's name next to a person (a caption, a lower-third, a
 review card, a possessive line over a man holding the scale, the payee line on prop cheques). Each copy blurs only
 that band; boxes are fractions of the image (x0, y0, x1, y1), read from a gridded view of every Fitelo still the page
-uses (11 Dec 2026; the four new ones from the 138-ad pull the same day). Output: research/compare/cult-fit-vs-fitelo/redacted/<still path with / as _>. research/fitelo is not changed.
+uses (11 Dec 2026; four new ones from the 138-ad pull the same day, two from the 149-ad pull). Output: research/compare/cult-fit-vs-fitelo/redacted/<still path with / as _>. research/fitelo is not changed.
 """
 from pathlib import Path
 
@@ -49,6 +49,9 @@ BOX = {
     "videos/2229149434646904/still02_1s.jpg": [(0.27, 0.38, 0.62, 0.435)],  # c93 payee on the cheque
     "videos/1821874905746760/still02_1s.jpg": [(0.35, 0.27, 0.62, 0.32), (0.03, 0.76, 0.45, 0.825)],  # c90 payee and lower-third
     "videos/2086251065372691/still02_1s.jpg": [(0.70, 0.65, 0.92, 0.70), (0.30, 0.865, 0.90, 0.945)],  # c91 name on the coat and on the desk plate
+    # 11 Dec third pass (149 ads, a search for "and"): two new stills print text beside a face
+    "videos/4768310853496064/still02_1s.jpg": [(0.29, 0.29, 0.62, 0.34)],  # c103 payee handwritten on the cheque the two women hold
+    "videos/1595371225168699/still02_1s.jpg": [(0.09, 0.855, 0.34, 0.925)],  # c98 mirrored lettering on the white coat (may be a name)
 }
 
 

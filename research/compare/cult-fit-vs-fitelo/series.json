@@ -1,5 +1,5 @@
 {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 138-ad concepts.md (all written up, 11 Dec 2026, second pass); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 149-ad concepts.md (all written up; the 11 ads of the late 11 Dec search for \"and\" joined on the third pass); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
  "A": [
   {
    "name": "Fitstart Days sale card",
@@ -166,9 +166,11 @@
     "1711257340655176",
     "2193363178212994",
     "1666542261852259",
-    "944394641687812"
+    "944394641687812",
+    "3087798818278235",
+    "1664895198719786"
    ],
-   "note": "Twenty-eight ads in nineteen ideas sell a ₹199 Body Map Review, struck from ₹499 on all but two (one shows no was-price, one prints ₹499 as the price while its ad text says ₹199); 23 are images and 5 are videos. On 11 December an image adds a \"30-Min 1:1 Expert Review\" to the ₹199, a doctor links men's belly fat to hormones and a skit hands over to a presenter; the three share one ad text. Thirteen of the 23 images show the same grey-haired man in a Fitelo polo."
+   "note": "Thirty ads in twenty-one ideas sell a ₹199 Body Map Review, struck from ₹499 on all but two (one shows no was-price, one prints ₹499 as the price while its ad text says ₹199); 23 are images and 7 are videos. On 11 December an image adds a \"30-Min 1:1 Expert Review\" to the ₹199, a doctor links men's belly fat to hormones and a skit hands over to a presenter; the late 11 December search adds a 62-second video of a woman in a white coat on BMI 30+ (started 28 October) and an 85-second costume skit (8 December), both closing on the same ₹499 to ₹199 card. Thirteen of the 23 images show the same grey-haired man in a Fitelo polo."
   },
   {
    "name": "Customer story, same cashback end card",
@@ -197,9 +199,10 @@
     "1918956622616399",
     "1707353754160665",
     "3358973224311193",
-    "2973283006377132"
+    "2973283006377132",
+    "2003910090996121"
    ],
-   "note": "Twelve customer-story videos (25 ads) hand over to the same man in a Fitelo polo pointing at \"Lose weight, win 10X cashback\" or \"win upto ₹5,00,000/-\" and \"first 100 customers only\"; the ads do not name him. Since 9 December two older videos gained a second ad each, a cut of the nursing officer story ends on a prize card with no 10X, and the 11 December pull adds a man's 102 kg to 79 kg story under the same \"Want to lose 20kg?\" opener."
+   "note": "Thirteen customer-story videos (26 ads) hand over to the same man in a Fitelo polo pointing at \"Lose weight, win 10X cashback\" or \"win upto ₹5,00,000/-\" and \"first 100 customers only\"; the ads do not name him. Since 9 December two older videos gained a second ad each, a cut of the nursing officer story ends on a prize card with no 10X, and the 11 December pulls add a man's 102 kg to 79 kg story under the same \"Want to lose 20kg?\" opener and a man who says he is a doctor (body fat 30% to 24%, no kilos, started 19 October)."
   },
   {
    "name": "Cashback cheque prop",
@@ -225,9 +228,10 @@
     "1918956622616399",
     "1707353754160665",
     "3358973224311193",
-    "2973283006377132"
+    "2973283006377132",
+    "2003910090996121"
    ],
-   "note": "A collage of cheques stamped \"100 % CASHBACK OFFER\" (about ₹4,250 to ₹16,000) in ten videos and 22 ads, while the voice in all but one promises 10X or a prize. Three customer videos of the 11 December pull show their own cheque photo instead (below)."
+   "note": "A collage of cheques stamped \"100 % CASHBACK OFFER\" (about ₹4,250 to ₹16,000) in eleven videos and 23 ads, while the voice in all but one promises 10X or a prize. Three customer videos of the 11 December pull show their own cheque photo instead (below), and a fourth from the late search opens on one (\"10X CASHBACK OFFER\") while its customer says her money came back."
   },
   {
    "name": "₹1800 a month image set",
@@ -252,9 +256,11 @@
     "1135138142616004",
     "1134654099604572",
     "5070494383177886",
-    "1479177427728865"
+    "1479177427728865",
+    "1188447830788348",
+    "1455235972939855"
    ],
-   "note": "Eight videos (nine ads) end on one card, \"India's No. 1 Weight loss plan, NOW STARTS @ ₹60 /DAY\", with the grey-haired man pointing, and a ninth video on the same card at ₹1800 a month; none shows a was-price or a plan length. The 9 December one is a silent photo story, \"SHE LOST 25 KG IN 90 DAYS\", under 10X cashback ad text that the card does not show."
+   "note": "Eight videos (eleven ads) end on one card, \"India's No. 1 Weight loss plan, NOW STARTS @ ₹60 /DAY\", with the grey-haired man pointing, and a ninth video on the same card at ₹1800 a month; none shows a was-price or a plan length. The 9 December one is a silent photo story, \"SHE LOST 25 KG IN 90 DAYS\", under 10X cashback ad text that the card does not show."
   },
   {
    "name": "Guaranteed weight loss or 100% money back",
@@ -273,9 +279,10 @@
     "1174228541777322",
     "1657016806438803",
     "1135138142616004",
-    "1479177427728865"
+    "1479177427728865",
+    "1455235972939855"
    ],
-   "note": "Three December videos (four ads) put one dietitian, labelled on screen as a founding member of Fitelo, to camera; two are the same footage with a different first line, both saying 60 rupees a day and captioned \"99.3% customers\" with visible results."
+   "note": "Three December videos (five ads) put one dietitian, labelled on screen as a founding member of Fitelo, to camera; two are the same footage with a different first line, both saying 60 rupees a day and captioned \"99.3% customers\" with visible results. A second ad on the objection cut started 9 December under 10X cashback text."
   },
   {
    "name": "Named customer with a starting weight",
@@ -294,9 +301,10 @@
     "1205162661843867",
     "1094818710232952",
     "2662469660845342",
-    "1469878795317774"
+    "1469878795317774",
+    "2685987351863777"
    ],
-   "note": "Four videos (six ads) end on a charcoal \"NEW YEAR, NEW ME PLAN\" card: up to 5 kg by New Year, from ₹1800 a month. An aunty skit and a crash-dieting list (9 December), then five customers giving 4 to 6 kg in a first month and a medical officer's 15 kg in 90 days (8 to 11 December), the testimonials larger than the card's promise. All but the skit keep the 2-3 kg in 4 weeks small print on the same frames."
+   "note": "Five videos (seven ads) end on a charcoal \"NEW YEAR, NEW ME PLAN\" card: up to 5 kg by New Year, from ₹1800 a month. An aunty skit and a crash-dieting list (9 December), then five customers giving 4 to 6 kg in a first month, a medical officer's 15 kg in 90 days and a narrator's student story of 7.4 kg in 25 days (8 to 11 December), the testimonials larger than the card's promise. All but the skit keep the 2-3 kg in 4 weeks small print on the story frames; the student story drops it from its end cards."
   },
   {
    "name": "Scale \"version 2.0\", 18 to 25 metrics",
@@ -317,13 +325,33 @@
    "note": "Three customer videos (four ads, 23 November to 9 December) share a lower-third with the customer's role, a family photo holding a cashback cheque and a shot of a Fitelo staffer on a call; one says money back, two show cashback and end on a ₹1800 a month card."
   },
   {
-   "name": "Same Body Map text, three creatives",
+   "name": "Same Body Map text, five creatives",
    "ads": [
     "2193363178212994",
     "1666542261852259",
-    "944394641687812"
+    "944394641687812",
+    "3087798818278235",
+    "1664895198719786"
    ],
-   "note": "One \"Struggling to Lose Weight? ... Book Now for ₹199\" ad text runs over an image, a doctor video on men's belly fat and a skit; only the skit says first 100."
+   "note": "One \"Struggling to Lose Weight? ... Book Now for ₹199\" ad text runs over an image, a doctor video on men's belly fat, a skit, a BMI 30+ video and a costume skit; the text never says first 100, while three of the four videos do."
+  },
+  {
+   "name": "Narrator story over photos, 25 days",
+   "ads": [
+    "1931934337774472",
+    "2685987351863777"
+   ],
+   "note": "A narrator names a customer, gives a start weight or size, a plan built around her schedule and a result in 25 days (7.1 kg and 7.4 kg), over photos and stock clips with no one speaking; the small print beside both says a typical user loses 2-3 kg in 4 weeks."
+  },
+  {
+   "name": "Presenter, customer, pointing man",
+   "ads": [
+    "1815313633133387",
+    "1845183466629488",
+    "2003910090996121",
+    "1513844857309096"
+   ],
+   "note": "A presenter opens, a customer gives a result with no unit or no timeframe in the middle (78 to 62; around 20 kg; body fat 30% to 24%; waist 37 to 32), and the grey-haired man closes on a button or a price card; two end on the same ₹1800 a month card while their ad text sells 10X cashback."
   }
  ]
 }
