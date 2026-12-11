@@ -97,6 +97,9 @@
    "media": "image",
    "sort": "total_impressions",
    "dir": "asc"
+  },
+  {
+   "media": "meme"
   }
  ],
  "total": 98,
@@ -194,13 +197,13 @@
   "2026-12-10T21:08:15.610Z PAUSED: 55 unique ads of ~98",
   "2026-12-10T23:09:39.187Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 55 unique of ~98",
   "2026-12-10T23:09:39.190Z stopping after 1 view(s) as asked",
-  "2026-12-10T23:09:39.190Z PAUSED: 55 unique ads of ~98"
+  "2026-12-10T23:09:39.190Z PAUSED: 55 unique ads of ~98",
+  "2026-12-11T01:38:50.565Z view {\"media\":\"meme\"} -> 0 ads (window total 0), 0 new, 55 unique of ~98",
+  "2026-12-11T01:38:50.568Z stopping after 1 view(s) as asked",
+  "2026-12-11T01:38:50.568Z PAUSED: 55 unique ads of ~98"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "meme"
-  },
   {
    "media": "meme",
    "sort": "relevancy_monthly_grouped",
@@ -256,6 +259,10 @@
    "media": "image",
    "sort": "total_impressions",
    "dir": "asc",
+   "retry": 1
+  },
+  {
+   "media": "meme",
    "retry": 1
   }
  ],
