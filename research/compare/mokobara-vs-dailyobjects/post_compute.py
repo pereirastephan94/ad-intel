@@ -68,7 +68,14 @@ cm = (R / "dailyobjects" / "concepts.md").read_text()
 sil_line = next(x for x in cm.splitlines() if x.startswith("- **Silent films**"))
 SILENT_B = {f"DO-{c}" for c in re.findall(r"c\d\d", sil_line.split("c43 has")[0])}
 silent = {k for k, a in ads.items() if a["brand"] == "B" and a["tags"].get("concept_id") in SILENT_B}
+# 11 Dec (83 ads): concepts.md 'Added on 11 Dec' lists 8 more videos with no speech (two carry a sung pop track the
+# machine read as lyrics, one a single garbled word in Chinese script), so 40 of DailyObjects' 74 video ads are silent.
+new_line = next(x for x in cm.splitlines() if x.startswith("- **Silent or music-only**"))
+SILENT_NEW = {f"DO-{c}" for c in re.findall(r"c\d\d", new_line.split("have no speech")[1].split(";")[0])}
+assert len(SILENT_NEW) == 8, SILENT_NEW
 assert len(silent) == 32, len(silent)
+silent |= {k for k, a in ads.items() if a["brand"] == "B" and a["tags"].get("concept_id") in SILENT_NEW}
+assert len(silent) == 40, len(silent)
 spoke_a = {a["asset"] for a in ads.values() if a["brand"] == "A" and a["medium"] == "video" and len((a.get("transcript") or "").split()) >= 20}
 vid_a = {a["asset"] for a in ads.values() if a["brand"] == "A" and a["medium"] == "video"}
 assert (len(vid_a), len(spoke_a)) == (30, 9)
@@ -105,15 +112,19 @@ TIME = re.compile(r"^\s*(about\s+)?\d+(\.\d+)?(\s*-\s*\d+(\.\d+)?)?\s*s?\s*$")
 
 def clean(t):
     t = re.sub(r"\((?:caption|captions|japanese|hindi|english caption|machine text)[^()]*\)", "", t, flags=re.I)
-    t = re.sub(r"\[(?!\?\])[^\]]*\]", "", t)
+    t = re.sub(r"\[(?!\?\]|name\])[^\]]*\]", "", t)
     t = re.sub(r"^\s*caption only:\s*", "", t, flags=re.I)
     t = t.replace('"', "").replace(" / ", " ")
     return re.sub(r"\s{2,}", " ", t).strip(" ;")
 
 
+# 11 Dec (83 ads): the six new English videos with a voice (DO-c70, c71, c72, c75, c77, c78) also take their breakdown's
+# reading, which the write-up checked against the burned-in captions; the machine text misheard the product and brand
+# ("No-Dego System by Daisy Objects", "RIP Stop Metal", "the TV that daily objects loft") and the Node creator's name.
+READ_NEW = {"DO-c70", "DO-c71", "DO-c72", "DO-c75", "DO-c77", "DO-c78"}
 romanised = 0
 for k, a in ads.items():
-    if a["medium"] != "video" or not NONLATIN.search(a.get("transcript") or ""):
+    if a["medium"] != "video" or not (NONLATIN.search(a.get("transcript") or "") or a["tags"].get("concept_id") in READ_NEW):
         continue
     bd = (R / ("mokobara" if a["brand"] == "A" else "dailyobjects") / "videos" / a["asset"] / "breakdown.md").read_text()
     sec = re.search(r"^## Script[^\n]*\n(.*?)(?=^## )", bd, re.S | re.M).group(1)
@@ -128,7 +139,14 @@ for k, a in ads.items():
     a["transcript"] = " ".join(lines)
     assert not NONLATIN.search(a["transcript"]), k
     romanised += 1
-assert romanised == 6, romanised
+# 11 Dec (83 ads): the Hinglish Link Steel film (DO-c67) is the seventh non-Latin one (13 with the six above). Its machine text turned to Devanagari from 28 s and
+# the write-up romanised that half by hand, marking every such line [?]. The page keeps each [?] and says so first, so
+# the half reads as doubtful, not as clean script (brief of the 83-ad rebuild).
+assert romanised == 13, romanised
+c67 = next(k for k, a in ads.items() if a["tags"].get("concept_id") == "DO-c67")
+assert ads[c67]["transcript"].count("[?]") >= 10, ads[c67]["transcript"].count("[?]")
+ads[c67]["transcript"] = ("(Doubtful reading: from 28 s the machine text came back in another script and was romanised by hand; "
+                          "every line marked [?] is uncertain.) " + ads[c67]["transcript"])
 assert not any(NONLATIN.search(a.get("transcript") or "") or NONLATIN.search(a.get("hook_text") or "") for a in ads.values())
 
 # 6. Names beside faces. DailyObjects' artist-collection ads name the artists in their ad text, handles and product
@@ -136,7 +154,7 @@ assert not any(NONLATIN.search(a.get("transcript") or "") or NONLATIN.search(a.g
 #    first name. The page never identifies a person from a face, so every such name is shown as [name] in the texts the
 #    page prints (link URLs are left as they are, so the links still open).
 NAME = re.compile(r"@painterkafeelartist|Kafeel Ahmed Ansari|\bKafeel\b|\bKaffir\b|Amrit Pal Singh|Amrit Pal|Amrit Bal|"
-                  r"\bAmrit\b|Amit Balsing|\bBalsing\b|Hey Mady!?|@yashpradhan|Yash Pradhan|@mechibaz|(?<=DOX)NABEEL|\bkaito\b|\brashi\b", re.I)
+                  r"\bAmrit\b|Amit Balsing|\bBalsing\b|Hey Mady!?|@yashpradhan|Yash Pradhan|@mechibaz|(?<=DOX)NABEEL|\bkaito\b|\brashi\b|\bManvi\b|\bMadly\b", re.I)  # last two: the Node creator's captioned first name and its machine mishearing (DO-c70)
 
 
 def unname(o, key=""):
@@ -154,5 +172,26 @@ ads = C["ads"]
 left = [m.group(0) for a in ads.values() for f in ("body", "headline", "hook_text", "transcript", "link_description")
         for m in [NAME.search(a.get(f) or "")] if m]
 assert not left, left
+# 8. Stills that print a name beside a face (11 Dec, 83 ads): make_redacted.py writes blurred copies to redacted/ in this
+#    folder; every ad still and standout frame that uses one of those stills is pointed at the copy (the builder reads
+#    stills relative to the brand folder). The Hinglish Link Steel opening line keeps the [?] its write-up gives it.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from make_redacted import BOX, out_name  # noqa: E402
+red = 0
+for still in BOX:
+    assert (Path(__file__).resolve().parent / "redacted" / out_name(still)).exists(), still
+    new = "../compare/mokobara-vs-dailyobjects/redacted/" + out_name(still)
+    for a in ads.values():
+        if a["brand"] == "B" and a.get("still") == still:
+            a["still"] = new
+            red += 1
+    for st in C["standouts"]["B"]:
+        for f in st["frames"]:
+            if f.get("still") == still:
+                f["still"] = new
+                red += 1
+assert red >= 1, red
+if not ads[c67]["hook_text"].endswith("[?]"):
+    ads[c67]["hook_text"] += " [?]"
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: A top30", C["meta"]["brands"]["A"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"])
+print("post_compute: redacted", red, "A top30", C["meta"]["brands"]["A"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"])

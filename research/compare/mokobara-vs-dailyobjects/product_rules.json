@@ -16,6 +16,10 @@
   "artist",
   "signs of fortune"
  ],
+ "tech_organiser": [
+  "vault",
+  "tech organiser"
+ ],
  "desk_organiser": [
   "desk organiser",
   "array"
@@ -64,6 +68,7 @@
   "bags",
   "daypack",
   "crossbody",
-  "lunch bag"
+  "lunch bag",
+  "fanny"
  ]
 }

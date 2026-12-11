@@ -1,4 +1,4 @@
-"""Fifth version, 11 Dec 2026 (Mokobara 75 ads in 42 ideas, DailyObjects 67 in 64). Checks every figure used in perspectives.json against comparison.json, series.json, the ads and site.md (runbook step 6).
+"""Sixth version, 11 Dec 2026 (Mokobara 75 ads in 42 ideas, DailyObjects 83 in 79). Checks every figure used in perspectives.json against comparison.json, series.json, the ads and site.md (runbook step 6).
 Usage: python3 check_figures.py   (prints each check; exits non-zero if any fails)"""
 import json
 import re
@@ -57,22 +57,26 @@ def _unused(l):  # receipts, model cards and the 24k cards with a price (concept
 bagA, bagB = sel("A", product_key="bags"), sel("B", product_key="bags")
 dur = lambda k, l: json.loads((R / ("mokobara" if k == "A" else "dailyobjects") / "videos" / (rawA if k == "A" else rawB)[l]["video_asset"] / "metrics.json").read_text())["duration_s"]
 # sample and products (against concepts.md "Products advertised")
-ok("Sample sizes", (len(sel("A")), len(sel("B"))), (75, 67))
+ok("Sample sizes", (len(sel("A")), len(sel("B"))), (75, 83))
 ok("Mokobara ideas", C["lean"]["A"]["all"]["ideas_total"], 42)
 ok("Mokobara products", Counter(ads[l]["product_key"] for l in sel("A")), Counter(bags=36, wallet=16, luggage=16, accessories=4, sale_no_product=3))
-ok("DailyObjects products", Counter(ads[l]["product_key"] for l in sel("B")), Counter(phone_case=17, artist_case=13, bags=14, power_bank=9, desk_organiser=5, gift_mix=4, node=3, watch_strap=1, charging_station=1))
-want_b = {"phone_case": [6, 7, 8, 9, 10, 11, 12, 13, 14, 34, 36, 46, 48, 50, 55, 60, 61], "charging_station": [62], "artist_case": [15, 16, 31, 32, 33, 35, 37, 39, 40, 43, 45, 52, 56],
-          "bags": [1, 2, 3, 4, 5, 41, 42, 53, 54, 59, 63, 64], "power_bank": [17, 18, 19, 20, 21, 44, 47], "desk_organiser": [24, 25, 26, 27, 38],
-          "gift_mix": [28, 29, 30, 58], "node": [23, 49, 57], "watch_strap": [51]}
+ok("DailyObjects products", Counter(ads[l]["product_key"] for l in sel("B")), Counter(phone_case=20, artist_case=13, bags=17, power_bank=10, node=7, desk_organiser=5, gift_mix=4, watch_strap=3, charging_station=3, tech_organiser=1))
+want_b = {"phone_case": [6, 7, 8, 9, 10, 11, 12, 13, 14, 34, 36, 46, 48, 50, 55, 60, 61, 69, 74, 75], "charging_station": [62, 77], "artist_case": [15, 16, 31, 32, 33, 35, 37, 39, 40, 43, 45, 52, 56],
+          "bags": [1, 2, 3, 4, 5, 41, 42, 53, 54, 59, 63, 64, 66, 68, 78], "power_bank": [17, 18, 19, 20, 21, 44, 47, 76], "desk_organiser": [24, 25, 26, 27, 38],
+          "gift_mix": [28, 29, 30, 58], "node": [23, 49, 57, 70, 71, 73, 79], "watch_strap": [51, 65, 67], "tech_organiser": [72]}
 inv_b = {f"DO-c{n:02d}": k for k, v in want_b.items() for n in v}
 ok("Every DailyObjects idea maps to its concepts.md product", [l for l in sel("B") if l != "3068383610032307" and inv_b.get(ads[l]["tags"].get("concept_id")) != ads[l]["product_key"]], [])
-ok("DailyObjects ideas and the unwritten DCO ad", (C["lean"]["B"]["all"]["ideas_total"], ads["3068383610032307"]["product_key"]), (64, "power_bank"))
+ok("DailyObjects ideas and the unwritten DCO ad", (C["lean"]["B"]["all"]["ideas_total"], ads["3068383610032307"]["product_key"]), (79, "power_bank"))
+ok("DCO ad c22 has no creative to read (no video asset, no still)", (rawB["3068383610032307"].get("video_asset"), ads["3068383610032307"]["tags"].get("concept_id")), (None, None))
 cm = (R / "dailyobjects" / "concepts.md").read_text()
 sil_line = next(x for x in cm.splitlines() if x.startswith("- **Silent films**"))
 silent_c = set(re.findall(r"c\d\d", sil_line.split("c43 has")[0]))
+new_line = next(x for x in cm.splitlines() if x.startswith("- **Silent or music-only**"))
+silent_c |= set(re.findall(r"c\d\d", new_line.split("have no speech")[1].split(";")[0]))
 silentB = [l for l in sel("B") if (ads[l]["tags"] or {}).get("concept_id", "x")[3:] in silent_c]
-ok("DailyObjects silent ads (concepts.md)", len(silentB), 32)
-ok("Speech languages of the other 27 videos", Counter(ads[l]["tags"]["language"] for l in sel("B", medium="video") if l not in silentB), Counter(english=22, hinglish=3, hindi=1, **{"regional:japanese": 1}))
+ok("DailyObjects silent ads (concepts.md, 32 + 8 new)", len(silentB), 40)
+ok("Silent ads print no script", [l for l in silentB if (ads[l].get("transcript") or "").strip()], [])
+ok("Speech languages of the other 34 videos", Counter(ads[l]["tags"]["language"] for l in sel("B", medium="video") if l not in silentB), Counter(english=28, hinglish=4, hindi=1, **{"regional:japanese": 1}))
 want_a = {"bags": [6, 7, 8, 9, 10, 11, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 40, 41, 42], "luggage": [1, 2, 3, 4],
           "wallet": [12, 13, 14, 15, 16, 17, 39], "sale_no_product": [18, 19]}
 inv_a = {f"MK-c{n:02d}": k for k, v in want_a.items() for n in v}
@@ -81,13 +85,31 @@ ok("c05 tote voice review is a bag ad", ads["1945273759767684"]["product_key"], 
 ok("Every Mokobara ad has an idea", [l for l in sel("A") if not (ads[l]["tags"] or {}).get("concept_id")], [])
 ok("Impressions view: 28 new on 8 Dec", sum(1 for a in rawA.values() if (__import__("datetime").date.fromisoformat(a["start_date"]) + __import__("datetime").timedelta(days=a["days_running"])).isoformat() == "2026-12-08"), 28)
 ok("11 Dec: 16 new (8 video view, 8 meme view); 22 in the video view, 15 in the meme view", (sum(1 for a in rawA.values() if (__import__("datetime").date.fromisoformat(a["start_date"]) + __import__("datetime").timedelta(days=a["days_running"])).isoformat() == "2026-12-11"), sum(1 for a in rawA.values() if "video" in (a.get("sample_views") or {})), sum(1 for a in rawA.values() if "meme" in (a.get("sample_views") or {}))), (16, 22, 15))
-ok("DailyObjects meme view: 7 image ads, 20 Jul to 9 Dec", (len([l for l, a in rawB.items() if "meme" in (a.get("sample_views") or {})]), min(a["start_date"] for a in rawB.values() if "meme" in (a.get("sample_views") or {})), max(a["start_date"] for a in rawB.values() if "meme" in (a.get("sample_views") or {}))), (7, "2026-07-20", "2026-12-09"))
+ok("DailyObjects meme views: 7 image ads started 20 Jul to 9 Dec, plus the Loft re-run of 11 Dec", (len([l for l, a in rawB.items() if "meme" in (a.get("sample_views") or {})]), min(a["start_date"] for a in rawB.values() if "meme" in (a.get("sample_views") or {})), sorted(a["start_date"] for a in rawB.values() if "meme" in (a.get("sample_views") or {}))[-2:]), (8, "2026-07-20", ["2026-12-09", "2026-12-11"]))
 ok("Default-view top 30 split", C["meta"]["brands"]["A"]["top30_all"], {"video": 12, "image": 18, "n": 30})
+impB = sorted((a["sample_views"]["all"], l) for l, a in rawB.items() if "all" in (a.get("sample_views") or {}))
+ok("DailyObjects impressions view: 29 ranked, 1 to 29, 15 new videos", ([r for r, _ in impB], sum(1 for _, l in impB if "video" not in rawB[l]["sample_views"] and "meme" not in rawB[l]["sample_views"])), (list(range(1, 30)), 15))
+ok("Impressions view split and first ads", (C["meta"]["brands"]["B"]["top30_all"], [ads[l]["tags"].get("concept_id") for _, l in impB[:2]], impB[6][1]), ({"video": 24, "image": 5, "n": 29}, ["DO-c64", "DO-c63"], "1121538427365932"))
+new16 = [l for l, a in rawB.items() if (__import__("datetime").date.fromisoformat(a["start_date"]) + __import__("datetime").timedelta(days=a["days_running"])).isoformat() == "2026-12-12"]
+nv16 = [l for l in new16 if rawB[l].get("video_asset")]
+ok("16 added late 11 Dec: 15 videos started 21 Aug to 7 Dec, plus the Loft re-run", (len(new16), len(nv16), min(rawB[l]["start_date"] for l in nv16), max(rawB[l]["start_date"] for l in nv16), sorted(set(new16) - set(nv16))), (16, 15, "2026-08-21", "2026-12-07", ["1138848682392949"]))
+CREATOR_NEW = cids("B", 66, 68, 70, 71, 72, 73, 74, 75, 76, 77, 78)
+ok("Brief: 11 of 15 new videos creator-style (concepts.md list)", (len(CREATOR_NEW), all(ads[l]["tags"]["concept_id"] in cids("B", *range(65, 80)) for l in nv16)), (11, True))
+ok("Brief: 8 of 15 new videos have no speech", sum(l in silentB for l in nv16), 8)
+node = sel("B", product_key="node")
+ok("Brief: Node 7 ads, 4 new, four lines", (len(node), sorted(ads[l]["start_date"] for l in node if l in nv16)), (7, ["2026-11-19", "2026-11-30", "2026-12-04", "2026-12-05"]))
+lines4 = {"2384128955749962": "Lego", "1162483513309310": "built around your life", "2224674031788838": "the smartest charger", "2675989416182885": "Power No Longer Has A Fixed Address"}
+ok("Node lines in the ads", all(w in (ads[l]["transcript"] or "") + (ads[l]["hook_text"] or "") for l, w in lines4.items() if l != "2224674031788838") and "smartest charger" in ads["2224674031788838"]["hook_text"], True)
+UNN = ["30407627875504575", "2224674031788838", "1122942750577487", "1134908429504092", "2675989416182885"]
+ok("Brief: 5 new videos never name the product on screen (DO-c68, c73, c76, c78, c79)", sorted(ads[l]["tags"]["concept_id"] for l in UNN), ["DO-c68", "DO-c73", "DO-c76", "DO-c78", "DO-c79"])
+ok("c79 has no ad text; c78 names no bag", (rawB["2675989416182885"]["body"], bool(re.search(r"idyll", rawB["1134908429504092"]["body"] + (ads["1134908429504092"]["transcript"] or ""), re.I))), ("", False))
+ok("c71 shows a reviewer's ₹8,05,000 tech spend, not a product price", ("TOTAL SPENT ON TECH ₹8,05,000" in (R / "dailyobjects" / "videos" / "1463022599319351" / "breakdown.md").read_text(), "8,05,000" in json.dumps(PJ, ensure_ascii=False)), (True, True))
+ok("Pivot note says oldest bag videos, not oldest bag ads", "oldest bag ads" in json.dumps(S, ensure_ascii=False), False)
 # verdicts
 ok("Mokobara bag ads, video, image", (len(bagA), len(sel("A", product_key="bags", medium="video")), len(sel("A", product_key="bags", medium="image"))), (36, 24, 12))
-ok("DailyObjects bag ads, video, silent", (len(bagB), len(sel("B", product_key="bags", medium="video")), sum(l in silentB for l in bagB)), (14, 11, 10))
-ok("Bag demos (V3)", (len(sel("A", product_key="bags", row="V3")), len(sel("B", product_key="bags", row="V3"))), (11, 3))
-ok("Bag scene films (V2)", (len(sel("A", product_key="bags", row="V2")), len(sel("B", product_key="bags", row="V2"))), (10, 7))
+ok("DailyObjects bag ads, video, silent", (len(bagB), len(sel("B", product_key="bags", medium="video")), sum(l in silentB for l in bagB)), (17, 14, 12))
+ok("Bag demos (V3)", (len(sel("A", product_key="bags", row="V3")), len(sel("B", product_key="bags", row="V3"))), (11, 4))
+ok("Bag scene films (V2)", (len(sel("A", product_key="bags", row="V2")), len(sel("B", product_key="bags", row="V2"))), (10, 8))
 priced = cids("A", 6, 7, 8, 9, 10, 14, 15, 17, 20, 21, 33)  # concepts.md "Price is shown in 40 of 75"
 ok("Mokobara ads with a price", sum((ads[l]["tags"] or {}).get("concept_id") in priced for l in sel("A")), 40)
 ok("Mokobara bag ads with a price", sum((ads[l]["tags"] or {}).get("concept_id") in priced for l in bagA), 12)
@@ -108,8 +130,10 @@ def onscreen(l):
     bd = (R / "dailyobjects" / "videos" / rawB[l]["video_asset"] / "breakdown.md").read_text()
     return bd.split("On-screen text")[1][:600]
 named = [l for l in bagB if (not rawB[l].get("video_asset") and re.search(r"IDYLL TOTE", onscreen(l))) or re.search(r"\|\s*0(\.5)?-[0-3](\.\d)?\s*\|[^\n]*(TAIGA|Taiga Backpack)", onscreen(l)) or re.search(r"\"PIVOT\" and \"(TAIGA BACKPACK|LUNAR DAYPACK)\"[^.]*0\.5 to (3|about 2) s", onscreen(l))]
-ok("DO bag ads with the bag name on screen in 3 s", sorted(ads[l]["tags"]["concept_id"] for l in named), ["DO-c01", "DO-c01", "DO-c02", "DO-c41", "DO-c42", "DO-c63"])
-ok("Other DO bag ads", sorted(ads[l]["tags"]["concept_id"] for l in bagB if l not in named), ["DO-c03", "DO-c04", "DO-c04", "DO-c05", "DO-c53", "DO-c54", "DO-c59", "DO-c64"])
+named += [l for l in bagB if re.search(r"\| 0-3 \| Morning walk with DailyObjects\. Ft\. Sand Pivot Orbit Fanny", (R / "dailyobjects" / "videos" / (rawB[l].get("video_asset") or "x") / "breakdown.md").read_text() if rawB[l].get("video_asset") else "")]
+ok("DO bag ads with the bag name on screen in 3 s", sorted(ads[l]["tags"]["concept_id"] for l in named), ["DO-c01", "DO-c01", "DO-c02", "DO-c41", "DO-c42", "DO-c63", "DO-c66"])
+ok("Other DO bag ads (c03 names it aloud only)", sorted(ads[l]["tags"]["concept_id"] for l in bagB if l not in named), ["DO-c03", "DO-c04", "DO-c04", "DO-c05", "DO-c53", "DO-c54", "DO-c59", "DO-c64", "DO-c68", "DO-c78"])
+ok("Plan B stop 1 lists the 9 unnamed bag ads", sorted(PJ["B"]["plan"]["stop"][0]["basis"][4:].split(",")), sorted(l for l in bagB if l not in named and ads[l]["tags"]["concept_id"] != "DO-c03"))
 ok("Briefcase cards: no words on the image, placeholder headline, home page", [(onscreen(l).strip(), rawB[l]["headline"], rawB[l]["landing_url"].rstrip("/").split("//")[1]) for l in ["1121538427365932", "2186526818902668"]], [("None.", "{{product.name}}", "www.dailyobjects.com")] * 2)
 ok("Idyll image: 144 days, oldest DO ad, no body, a day before the Taiga", (int(ads["2043223553225748"]["days"]), max(int(a["days"] or 0) for a in ads.values() if a["brand"] == "B"), rawB["2043223553225748"]["body"], rawB["2043223553225748"]["start_date"], rawB["1587769119420000"]["start_date"]), (144, 144, "", "2026-07-20", "2026-07-21"))
 ok("Idyll site price (11 Dec)", "Space Blue, Carbon Black and Slate Gray Idyll Tote ₹3,499 (₹4,499)" in siteB, True)
@@ -194,7 +218,8 @@ ok("Voice reviews by product, days", (Counter(ads[l]["product_key"] for l in voi
 ok("Pivot films silent (concepts.md)", all(l in silentB for l in piv), True)
 ok("Marine Weave in Pivot ad-text tags", all("Marine Weave" in rawB[l]["body"] for l in piv), True)
 ok("DO creator pack names the Pivot aloud", "pivot backpack" in ads[sel("B", cid="DO-c03")[0]]["transcript"].lower(), True)
-ok("DO bag videos with speech", [ads[l]["tags"]["concept_id"] for l in bagB if ads[l]["medium"] == "video" and l not in silentB], ["DO-c03"])
+ok("DO bag videos with speech", sorted(ads[l]["tags"]["concept_id"] for l in bagB if ads[l]["medium"] == "video" and l not in silentB), ["DO-c03", "DO-c78"])
+ok("c78 says what fits: laptop and bottles", all(w in ads["1134908429504092"]["transcript"] for w in ["laptop", "water bottles"]), True)
 loop = ser("B", "Loop power banks")
 lt = sel("B", cid="DO-c17")[0]
 ok("Loop set 9; test Hinglish, three sizes, 81 s, re-listed 8 Dec", (len(loop), ads[lt]["tags"]["language"], all(x in ads[lt]["transcript"] for x in ["5000", "10000", "20000"]), round(dur("B", lt)), ads["2324256495020351"]["start_date"]), (9, "hinglish", True, 81, "2026-12-08"))
@@ -214,7 +239,7 @@ ok("India's 1st Qi2 film has no ad text; sister ad says Qi2-certified", (rawB["2
 ok("Just in time for October, started 8 Dec", (rawB["4890818714471120"]["body"].startswith("Just in time for October"), ads["4890818714471120"]["start_date"]), (True, "2026-12-08"))
 tagged = [l for l in sel("B") if "@dailyobjects_official" in rawB[l]["body"]]
 part = [l for l in sel("B") if re.search(r"#ad\b|#collaboration|#pr\b", rawB[l]["body"], re.I)]
-ok("Creator-style ad texts and partnership tags", (len(tagged), len(part)), (34, 9))
+ok("Creator-style ad texts and partnership tags", (len(tagged), len(part)), (43, 9))
 relist = {"1587769119420000": "2054484165508748", "1436336131960853": "29359608183690799", "28858961853760943": "2324256495020351"}
 ok("Three re-lists share asset and link", all(rawB[a]["video_asset"] == rawB[b]["video_asset"] and rawB[a]["landing_url"] == rawB[b]["landing_url"] for a, b in relist.items()), True)
 ok("Code in all, no amount", (all("DOXNABEEL5" in rawB[l]["body"] for l in code), [l for l in code if re.search(r"\d+\s?%|₹|off\b", rawB[l]["body"], re.I)]), (True, []))
@@ -222,16 +247,15 @@ ok("Taiga site facts", all(w in siteB for w in ["Marine Weave", "Padded 14 inch 
 ok("Beetle site facts", all(w in siteA for w in ["Fits a 14'' Mac", "up to 5 litres", "Beetle is 25 L, 30 L expanded", "Boxer Studio 22 L, 27 L expanded", "Order and try mokobara for 30 days"]), True)
 # reads
 nowA, nowB = C["now"]["A"]["ad_ids"], C["now"]["B"]["ad_ids"]
-ok("Ran 30 days or fewer when pulled", (len(nowA), len(nowB)), (61, 55))
-decB = [l for l in sel("B") if ads[l]["start_date"] >= "2026-12-07"]
-ok("DO ads started 7 to 9 Dec, bag ads among them", (len(decB), Counter(ads[l]["start_date"] for l in decB), sum(ads[l]["product_key"] == "bags" for l in decB), all(int(ads[l]["days"]) <= 3 for l in decB)),
-   (32, Counter({"2026-12-07": 12, "2026-12-08": 11, "2026-12-09": 9}), 6, True))
+ok("Ran 30 days or fewer when pulled", (len(nowA), len(nowB)), (61, 68))
+decB = [l for l in sel("B") if ads[l]["start_date"] >= "2026-11-30"]
+ok("DO ads started 30 Nov to 11 Dec, bag ads among them", (len(decB), max(ads[l]["start_date"] for l in decB), sum(ads[l]["product_key"] == "bags" for l in decB)), (45, "2026-12-11", 10))
 newA = [l for l, a in rawA.items() if (__import__("datetime").date.fromisoformat(a["start_date"]) + __import__("datetime").timedelta(days=a["days_running"])).isoformat() == "2026-12-11"]
 newV = [l for l in newA if ads[l]["medium"] == "video"]
 newI = [l for l in newA if ads[l]["medium"] == "image"]
 ok("11 Dec Mokobara: 8 videos (7 bags, none priced), 8 images (7 priced Holiday cards)", (len(newV), sum(ads[l]["product_key"] == "bags" for l in newV), sum((ads[l]["tags"] or {}).get("concept_id") in priced for l in newV), len(newI), sorted(l for l in newI if (ads[l]["tags"] or {}).get("concept_id") == "MK-c33") == sorted(NEW_HOL)), (8, 7, 0, 8, True))
 ok("Of those, Black Friday 19 to 21 Nov and Holiday cards", (sum(1 for l in nowA if l in bf), sum(1 for l in nowA if l in hol)), (17, 21))
-ok("DO busiest day", max((c["peak"] for c in C["clusters"]["B"]), key=lambda x: x[1]), ["2026-12-07", 12])
+ok("DO busiest day", max((c["peak"] for c in C["clusters"]["B"]), key=lambda x: x[1]), ["2026-12-07", 13])
 ok("Gifting pair dates", sorted(ads[l]["start_date"] for l in sel("B") if ads[l]["tags"].get("concept_id") in cids("B", 28, 29)), ["2026-11-04", "2026-11-05"])
 ok("Wallet cards 24 Oct", next(c["peak"] for c in C["clusters"]["A"] if c["from"] == "2026-10-24"), ["2026-10-24", 6])
 langA = Counter((ads[l]["medium"], ads[l]["tags"]["language"]) for l in sel("A"))
@@ -242,24 +266,24 @@ ok("Mokobara video ads with a voice", sorted(ads[l]["tags"]["concept_id"] for l 
 ok("Wallet clip: Diwali gift line, started 13 Nov (Diwali 8 Nov)", ("Diwali" in (R / "mokobara" / "videos" / "1112298828467690" / "breakdown.md").read_text(), ads["1440812274696524"]["start_date"]), (True, "2026-11-13"))
 imgB = sel("B", medium="image")
 wordsB = {l: onscreen(l).strip() for l in imgB if l != "3068383610032307"}
-ok("DO image ads written up: 7, English words on 3, none on 4", (len(wordsB), sum(v != "None." for v in wordsB.values()), sum(v == "None." for v in wordsB.values())), (7, 3, 4))
+ok("DO image ads written up: 8, English words on 3, none on 5", (len(wordsB), sum(v != "None." for v in wordsB.values()), sum(v == "None." for v in wordsB.values())), (8, 3, 5))
 
 homeA = [l for l, a in rawA.items() if a["landing_url"].rstrip("/") == "https://mokobara.com"]
 homeB = [l for l, a in rawB.items() if a["landing_url"].rstrip("/").split("//")[1] == "www.dailyobjects.com"]
 ok("Home-page destinations", (len(homeA), len(homeB)), (4, 7))
 ok("Mokobara collection-page destination", [ads[l]["tags"]["concept_id"] for l, a in rawA.items() if "/collections/" in a["landing_url"] and "/products/" not in a["landing_url"]], ["MK-c34", "MK-c42"])
-ok("DO bag landing pages", Counter(rawB[l]["landing_url"].split("/")[3] for l in bagB), Counter(backpacks=7, bags=3, puft=1, **{"": 2, "tote-bags": 1}))
-ok("DO destinations all dailyobjects.com, 2 via Instagram", (sum("dailyobjects.com" in a["landing_url"] for a in rawB.values()), sum("instagram" in a["landing_url"] for a in rawB.values())), (67, 2))
+ok("DO bag landing pages", Counter(rawB[l]["landing_url"].split("/")[3] for l in bagB), Counter(backpacks=8, bags=3, puft=1, **{"": 2, "tote-bags": 2, "crossbody-bags": 1}))
+ok("DO destinations all dailyobjects.com, 2 via Instagram", (sum("dailyobjects.com" in a["landing_url"] for a in rawB.values()), sum("instagram" in a["landing_url"] for a in rawB.values())), (83, 2))
 lean = C["lean"]
 ok("Holiday cards 21 of 75; two templates 30", (lean["A"]["all"]["series"][0]["name"], lean["A"]["all"]["series"][0]["n"], len(hol) + len(rec)), ("Holiday Sale cards", 21, 30))
-ok("Bag ideas", (C["focus"]["brands"]["A"]["ideas"], C["focus"]["brands"]["B"]["ideas"]), (29, 12))
-ok("DO ideas, largest sets, ideas run twice", (lean["B"]["all"]["ideas_total"], sorted((s["n"], s["name"]) for s in lean["B"]["all"]["series"])[-3:],
+ok("Bag ideas", (C["focus"]["brands"]["A"]["ideas"], C["focus"]["brands"]["B"]["ideas"]), (29, 15))
+ok("DO ideas, largest sets, ideas run twice", (lean["B"]["all"]["ideas_total"], sorted((s["n"], s["name"]) for s in lean["B"]["all"]["series"])[-5:],
    sorted(c for c, n in Counter(ads[l]["tags"].get("concept_id") for l in sel("B")).items() if n > 1 and c)),
-   (64, [(9, "Loop power banks"), (9, "iPhone 18 case set"), (13, "Artist collections")], ["DO-c01", "DO-c04", "DO-c17"]))
-ok("DO person to camera, video ads", C["rows_all"][0]["B"]["n"] if C["rows_all"][0]["id"] == "V1" else None, 13)
+   (79, [(7, "Node ecosystem"), (9, "Loop power banks"), (10, "Stack ecosystem"), (10, "iPhone 18 case set"), (13, "Artist collections")], ["DO-c01", "DO-c04", "DO-c17", "DO-c62"]))
+ok("DO person to camera, video ads; video ads with speech", (C["rows_all"][0]["B"]["n"] if C["rows_all"][0]["id"] == "V1" else None, len(sel("B", medium="video")) - len(silentB)), (16, 34))
 ok("Creatives", (C["creatives"]["A"], C["creatives"]["B"]),
    ({"ads": 75, "versions": 88, "video_ads": 33, "videos": 30, "image_ads": 42, "images": 37},
-    {"ads": 67, "versions": 67, "video_ads": 59, "videos": 56, "image_ads": 8, "images": 7}))
+    {"ads": 83, "versions": 83, "video_ads": 74, "videos": 71, "image_ads": 9, "images": 7}))
 ok("Wallet ads", (len(sel("A", product_key="wallet")), len(ser("A", "24k Mokogram collection")), len([l for l in hol if ads[l]["product_key"] == "wallet"])), (16, 8, 5))
 ok("Stack awards on the site", "Red Dot 2026, iF Design 2026" in siteB, True)
 ok("No face tagged as a named celebrity", [l for l, a in ads.items() if (a["tags"] or {}).get("face") == "celebrity_named"], [])
@@ -274,7 +298,11 @@ for k in ("A", "B"):
         bad += [x for x in s["evidence_ads"] if x not in allids]
 ok("All ad ids resolve", bad, [])
 ok("No template token in perspectives", "{{" in json.dumps(PJ, ensure_ascii=False), False)
-ok("Stop items with ads: the first ad holds the figure", [PJ["A"]["plan"]["stop"][0]["basis"].split(":")[1].split(",")[0], PJ["B"]["plan"]["stop"][1]["basis"]], ["1461974075608543", "ads:1482953206505228"])
+ok("Stop items with ads: the first ad holds the figure", [PJ["A"]["plan"]["stop"][0]["basis"].split(":")[1].split(",")[0], PJ["B"]["plan"]["stop"][0]["basis"].split(":")[1].split(",")[0], PJ["B"]["plan"]["stop"][1]["basis"]], ["1461974075608543", "1134908429504092", "ads:1482953206505228"])
+ok("Loft: power strip, 4 devices caption, site 65W, re-run 11 Dec", ("4 devices at once" in (R / "dailyobjects" / "videos" / "1610407751101218" / "breakdown.md").read_text(), "Loft Charging Station 65W" in siteB, ads["1138848682392949"]["start_date"], rawB["1138848682392949"]["body"] == rawB["1564852298753483"]["body"]), (True, True, "2026-12-11", True))
+ok("c67 Hinglish reading shown as doubtful", (ads["1616192873303098"]["transcript"].startswith("(Doubtful reading"), ads["1616192873303098"]["hook_text"].endswith("[?]")), (True, True))
+ok("c70 still blurred, name never printed", (ads["2384128955749962"]["still"].startswith("../compare/mokobara-vs-dailyobjects/redacted/"), bool(re.search(r"Manvi|Madly", json.dumps(C, ensure_ascii=False)))), (True, False))
+ok("New site prices (11 Dec)", all(w in siteB for w in ["Ellipse Leather Apple Watch Band, ₹2,999 (MRP ₹3,799)", "Link Steel Apple Watch Band, ₹7,999 (MRP ₹9,999)", "Sand Pivot Orbit Fanny ₹1,999 (MRP ₹2,599)", "Carbon Black Idyll Tote ₹3,499 (MRP ₹4,499)", "₹4,999 (MRP ₹5,999)"]), True)
 ok("No em or en dash in perspectives", bool(re.search("[–—]", json.dumps(PJ, ensure_ascii=False))), False)
 ok("Green catalogue card: 6 Aug, 127 days, Going Places line, bags collection", (ads["1033935466087608"]["start_date"], int(ads["1033935466087608"]["days"]), "Going Places sale" in rawA["1033935466087608"]["body"], "bags-backpacks" in rawA["1033935466087608"]["landing_url"]), ("2026-08-06", 127, True, True))
 # the built page (rubric line 17 and the runbook's known defects)
@@ -285,7 +313,24 @@ if page.exists():
     vis = _h.unescape(re.sub(r"<[^>]+>", " ", vis))
     ok("Page: template tokens", [t for t in ("{{", "product.name", "product.brand") if t in page.read_text()], [])
     ok("Page: em or en dashes", len(re.findall("[–—]", vis)), 0)
-    ok("Page: names beside faces", re.findall(r"Kafeel|Amrit|Balsing|Yash Pradhan|NABEEL|Hey Mady|\[celebrity|\[named person", vis, re.I), [])
+    ok("Page: names beside faces", re.findall(r"Kafeel|Amrit|Balsing|Yash Pradhan|NABEEL|Hey Mady|Manvi|Madly|\[celebrity|\[named person", vis, re.I), [])
+    import base64, io
+    from PIL import Image
+
+    def rendered(path, w):  # as build.py's image store encodes a still at width w
+        im = Image.open(path).convert("RGB")
+        if im.width > w:
+            im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=70, optimize=True, progressive=True)
+        return base64.b64encode(buf.getvalue()).decode()
+    raw_html = page.read_text()
+    W = (120, 160, 200, 240, 320, 480)
+    orig = R / "dailyobjects" / "videos" / "1402671905273567" / "still02_1s.jpg"
+    blur = H / "redacted" / "videos_1402671905273567_still02_1s.jpg"
+    ok("Page: c70 original still not embedded at any builder width, blurred copy embedded", (sum(rendered(orig, w) in raw_html for w in W), sum(rendered(blur, w) in raw_html for w in W) > 0), (0, True))
+    ok("Page: no machine lyrics of silent films", [w for w in ["I'm not a fan of you", "walking in a soil", "Im啥", "open that", "juice."] if w in vis], [])
+    ok("Page: no reading notes printed as script", [w for w in ["No speech detected", "[unclear", "not recovered"] if w in vis], [])
     ok("Page: non-Latin script", re.findall(r"[\u0900-\u097F\u0600-\u06FF\u3040-\u30FF\u4E00-\u9FFF]+", vis), [])
     BANW = r"\b(works|winning|winner|effective|best-performing|top-performing|converts|successful|profitable|scaling)\b"
     ok("Our text (perspectives): banned words", sorted(set(m.lower() for m in re.findall(BANW, json.dumps(PJ, ensure_ascii=False), re.I))), [])

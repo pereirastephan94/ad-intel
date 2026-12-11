@@ -14,7 +14,8 @@
   "site_do_other": "Chargers, cables, stationery",
   "accessories": "Laptop sleeves, toiletry bag, tracker",
   "watch_strap": "Apple Watch straps",
-  "charging_station": "Loft charging station"
+  "charging_station": "Loft charging station",
+  "tech_organiser": "Vault tech organiser"
  },
  "site": {
   "fetched": "2026-12-03",
@@ -55,7 +56,7 @@
   "B": [
    {
     "key": "bags",
-    "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499) on 3 and 10 Dec. Puft Oversized Tote ₹3,999 (₹5,799) on 10 Dec; Idyll Tote ₹3,499 (₹4,499) on 11 Dec",
+    "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499) on 3 and 10 Dec. Puft Oversized Tote ₹3,999 (₹5,799) on 10 Dec; Idyll Tote ₹3,499 (₹4,499) on 11 Dec; Sand Pivot Orbit Fanny ₹1,999 (₹2,599) and Carbon Black Idyll Tote ₹3,499 (₹4,499) on 11 Dec, the list page making no water claim",
     "url": "https://www.dailyobjects.com/pivot-taiga-backpack-basalt/dp?f=pid~BSLT-PVOT-TAIGA-BACKPACK"
    },
    {
@@ -70,7 +71,7 @@
    },
    {
     "key": "charging_station",
-    "claim": "The Loft Charging Station 65W in four colours, ₹4,999 (₹5,999) each on 11 Dec",
+    "claim": "The Loft Charging Station 65W in four colours, ₹4,999 (₹5,999) each on 11 Dec; no device count on the list page, and no \"power strip\"",
     "url": "https://www.dailyobjects.com/wireless-charger/lp?f=cid~1809,type~charging-stations"
    },
    {
@@ -85,7 +86,7 @@
    },
    {
     "key": "node",
-    "claim": "\"Meet Node. Modular wireless power, wherever you need it.\" Qi2.2 stand and 25W disc; no price in the served page",
+    "claim": "\"Meet Node. Modular wireless power, wherever you need it.\" Qi2.2 stand and 25W disc; no price in the served page; the four new Node films' lines (one power cable, a lamp with its own battery) were not checked on the site",
     "url": "https://www.dailyobjects.com/collection?f=cname~nodeecosystem,page~collection"
    },
    {
@@ -95,8 +96,13 @@
    },
    {
     "key": "watch_strap",
-    "claim": "The Apple Watch bands come in leather, nylon and steel; Natural Link Steel band ₹7,999 (₹9,999) on 10 Dec",
+    "claim": "The Apple Watch bands come in leather, nylon and steel; on 11 Dec the Ellipse Leather band ₹2,999 (₹3,799) and the Link Steel band ₹7,999 (₹9,999), \"316L stainless steel links for durability\"; no 3000-adjustment test on the list page",
     "url": "https://www.dailyobjects.com/watch-bands/apple/lp?f=b~apple,cid~1801"
+   },
+   {
+    "key": "tech_organiser",
+    "claim": "\"Blue Ripstop Vault Tech Organiser\" Small ₹1,499 (₹1,999) and Medium ₹1,999 (₹2,499) on 11 Dec; ripstop is a fabric, so the ad's \"ripstop metal\" is probably misheard",
+    "url": "https://www.dailyobjects.com/mobile-accessories-organisers/lp?f=cid~1703,type~tech"
    },
    {
     "key": "wallet",
@@ -257,6 +263,22 @@
   "2186526818902668": "bags",
   "1112398714597669": "gift_mix",
   "1564852298753483": "charging_station",
-  "2043223553225748": "bags"
+  "2043223553225748": "bags",
+  "1138848682392949": "charging_station",
+  "2200317523864578": "watch_strap",
+  "1572375814656028": "bags",
+  "1616192873303098": "watch_strap",
+  "30407627875504575": "bags",
+  "1151825213860714": "phone_case",
+  "2384128955749962": "node",
+  "1162483513309310": "node",
+  "1151320140575336": "tech_organiser",
+  "2224674031788838": "node",
+  "2364917174244152": "phone_case",
+  "1459892455740458": "phone_case",
+  "1122942750577487": "power_bank",
+  "2223798238516182": "charging_station",
+  "1134908429504092": "bags",
+  "2675989416182885": "node"
  }
 }

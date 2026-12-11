@@ -3,9 +3,9 @@
   "snapshot_date": "2026-12-11",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, pulled from the Ad Library on 22 to 23 Nov, 8 Dec, 10 Dec and 11 Dec 2026 (UTC). Mokobara: 75 ads, from five views, against about 73 live in the Library's header. On 22 Nov its all-ads view, in the Library's own default order, gave its first 30 (after two empty tries) and its image-only view one more on 23 Nov; on 8 Dec its all-ads view sorted by total impressions, high to low, gave 30 (it reported about 54), 28 of them new; on 11 Dec its video-only view sorted by impressions, high to low, gave 22 (it reported 22), 8 of them new and 14 already seen, and its meme view sorted by impressions, high to low, gave 15 (it reported 15), 8 of them new: all image ads, seven Holiday Sale cards started 3 to 8 Dec and one catalogue card started 6 Aug. Its video-only view returned no ads twice in default order (reporting about 61, then 33), once sorted by relevancy and twice by impressions low to high, and a first try sorted high to low also gave none; its meme view returned none five times before 11 Dec, its all-ads view none sorted by relevancy twice and by impressions low to high twice, and seven more image-only tries and two keyword searches gave nothing new. The views returned two more ads than the header's count, so the header lags or counts differently, and some live Mokobara ads may still be unseen. DailyObjects: 67 ads, from three views, against about 66 live in the Library's header. On 23 Nov its video-only view, in the Library's default order, gave its first 30 (it reported about 51); on 10 Dec the same video-only view sorted by relevancy gave 30 more (it reported about 70), all new and all started 7 to 9 Dec, three of them re-listed older videos; on 11 Dec its meme view sorted by relevancy gave 7 image ads (it reported about 8), all new, started 20 Jul to 9 Dec. Its all-ads view returned no ads three times in default order and once each sorted by relevancy, by impressions high to low and low to high; its image-only view returned none ten times; its video view sorted by impressions returned none twice; its meme view returned none in default order and sorted by impressions. So its sample is 59 video ads on 56 videos, 7 image ads and one dynamic-creative ad with no write-up. Days live are counted to the day each ad was pulled: 22 to 23 Nov for Mokobara's first 31 and DailyObjects' first 30, 8 Dec for Mokobara's 28, 10 Dec for DailyObjects' 30, and 11 Dec for Mokobara's 8 new videos and 8 new image ads and DailyObjects' 7 image ads. Much of Mokobara's sample is ranked by impressions, a lifetime count that favours older ads, and most of DailyObjects' newer ads come from relevancy views, which the Library does not explain: shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, pulled from the Ad Library on 22 to 23 Nov, 8 Dec, 10 Dec and 11 Dec 2026 (UTC). Mokobara: 75 ads, from five views, against about 73 live in the Library's header. On 22 Nov its all-ads view, in the Library's own default order, gave its first 30 (after two empty tries) and its image-only view one more on 23 Nov; on 8 Dec its all-ads view sorted by total impressions, high to low, gave 30 (it reported about 54), 28 of them new; on 11 Dec its video-only view sorted by impressions, high to low, gave 22 (it reported 22), 8 of them new and 14 already seen, and its meme view sorted by impressions, high to low, gave 15 (it reported 15), 8 of them new: all image ads, seven Holiday Sale cards started 3 to 8 Dec and one catalogue card started 6 Aug. Its video-only view returned no ads twice in default order (reporting about 61, then 33), once sorted by relevancy and twice by impressions low to high, and a first try sorted high to low also gave none; its meme view returned none five times before 11 Dec, its all-ads view none sorted by relevancy twice and by impressions low to high twice, and seven more image-only tries and two keyword searches gave nothing new. The views returned two more ads than the header's count, so the header lags or counts differently, and some live Mokobara ads may still be unseen. DailyObjects: 83 ads, from five views, against about 70 live in the Library's header. On 23 Nov its video-only view, in the Library's default order, gave its first 30 (it reported about 51); on 10 Dec the same video-only view sorted by relevancy gave 30 more (it reported about 70), all new and all started 7 to 9 Dec, three of them re-listed older videos; on 11 Dec its meme view sorted by relevancy gave 7 image ads (it reported about 8), all new, started 20 Jul to 9 Dec, the same view sorted by impressions, low to high, gave the same 7, and in default order it gave 7, one of them new (the Loft carousel re-run that day); late on 11 Dec (UTC) its all-ads view sorted by impressions, high to low, gave 29 (it reported about 70), 15 of them new videos started 21 Aug to 7 Dec. Before that its all-ads view had returned no ads three times in default order, once sorted by relevancy and four times sorted by impressions (twice each way); its image-only view returned none thirteen times; its video view sorted by impressions returned none three times; its meme view returned none once in default order and twice sorted by impressions, high to low. So its sample is 74 video ads on 71 videos, 8 image ads (one a re-run of another) and one dynamic-creative ad with no creative to read. The views returned 13 more ads than the header's count, so the header lags or counts differently. Days live are counted to the day each ad was pulled: 22 to 23 Nov for Mokobara's first 31 and DailyObjects' first 30, 8 Dec for Mokobara's 28, 10 Dec for DailyObjects' 30, 11 Dec for Mokobara's 8 new videos and 8 new image ads and DailyObjects' 7 image ads, and 12 Dec (India time) for DailyObjects' 16 added late on 11 Dec. Much of Mokobara's sample is ranked by impressions, a lifetime count that favours older ads, most of DailyObjects' newer ads come from relevancy views, which the Library does not explain, and its last 15 from a view ranked by impressions: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "Mokobara's first 30 in the Library's default order (22 Nov) plus views sorted by impressions (8 and 11 Dec); DailyObjects' first 30 in default order (23 Nov) plus views sorted by relevancy (10 and 11 Dec)",
+  "sample_short": "Mokobara's first 30 in the Library's default order (22 Nov) plus views sorted by impressions (8 and 11 Dec); DailyObjects' first 30 in default order (23 Nov) plus views sorted by relevancy (10 and 11 Dec) and by impressions (11 Dec)",
   "brands": {
    "A": {
     "name": "Mokobara",
@@ -27,15 +27,19 @@
    "B": {
     "name": "DailyObjects",
     "dir": "research/dailyobjects",
-    "n": 67,
-    "n_video": 59,
-    "n_image": 8,
-    "unique_videos": 56,
+    "n": 83,
+    "n_video": 74,
+    "n_image": 9,
+    "unique_videos": 71,
     "unclear": {
      "video": 0,
      "image": 1
     },
-    "top30_all": null
+    "top30_all": {
+     "video": 24,
+     "image": 5,
+     "n": 29
+    }
    }
   },
   "tag_check": {
@@ -110,16 +114,17 @@
     ]
    },
    "B": {
-    "n": 7,
-    "share": 0.6364,
-    "ideas": 5,
-    "median_days": 3,
-    "versions": 7,
+    "n": 8,
+    "share": 0.5714,
+    "ideas": 6,
+    "median_days": 13.5,
+    "versions": 8,
     "founder": 0,
     "ad_ids": [
      "1587769119420000",
      "28604292765855047",
      "1436336131960853",
+     "1572375814656028",
      "2877016102682128",
      "2054484165508748",
      "1203842235922311",
@@ -128,7 +133,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.53,
+   "ratio": 1.37,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -168,21 +173,22 @@
     ]
    },
    "B": {
-    "n": 3,
-    "share": 0.2727,
-    "ideas": 3,
-    "median_days": 3,
-    "versions": 3,
+    "n": 4,
+    "share": 0.2857,
+    "ideas": 4,
+    "median_days": 5.0,
+    "versions": 4,
     "founder": 0,
     "ad_ids": [
      "2312384699609513",
+     "1134908429504092",
      "1140280008918369",
      "2432682180834425"
     ]
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.68,
+   "ratio": 1.6,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -192,7 +198,7 @@
     ],
     "B": [
      "2312384699609513",
-     "1140280008918369"
+     "1134908429504092"
     ]
    }
   },
@@ -214,14 +220,15 @@
     ]
    },
    "B": {
-    "n": 1,
-    "share": 0.0909,
-    "ideas": 1,
-    "median_days": 27,
-    "versions": 1,
+    "n": 2,
+    "share": 0.1429,
+    "ideas": 2,
+    "median_days": 17.5,
+    "versions": 2,
     "founder": 0,
     "ad_ids": [
-     "2551011332075229"
+     "2551011332075229",
+     "30407627875504575"
     ]
    },
    "status": "only_A",
@@ -234,7 +241,8 @@
      "1482740150489154"
     ],
     "B": [
-     "2551011332075229"
+     "2551011332075229",
+     "30407627875504575"
     ]
    }
   },
@@ -379,21 +387,24 @@
     ]
    },
    "B": {
-    "n": 13,
-    "share": 0.2203,
-    "ideas": 13,
-    "median_days": 19,
-    "versions": 13,
+    "n": 16,
+    "share": 0.2162,
+    "ideas": 16,
+    "median_days": 19.0,
+    "versions": 16,
     "founder": 0,
     "ad_ids": [
      "1082503661262265",
+     "1616192873303098",
      "1788239835589553",
      "1757183232006825",
+     "2384128955749962",
      "1626584954996932",
      "973511655827179",
      "4594272790820701",
      "1668887338277124",
      "1115933941189997",
+     "1459892455740458",
      "1333639465556099",
      "29439633295687811",
      "1494738322539368",
@@ -412,7 +423,7 @@
     ],
     "B": [
      "1082503661262265",
-     "1788239835589553"
+     "1616192873303098"
     ]
    }
   },
@@ -443,20 +454,22 @@
     ]
    },
    "B": {
-    "n": 23,
-    "share": 0.3898,
-    "ideas": 21,
+    "n": 25,
+    "share": 0.3378,
+    "ideas": 23,
     "median_days": 3,
-    "versions": 23,
+    "versions": 25,
     "founder": 0,
     "ad_ids": [
      "1587769119420000",
      "28604292765855047",
      "2219639381939147",
      "1436336131960853",
+     "1572375814656028",
      "2515782665895946",
      "2118286432127187",
      "1664136018471636",
+     "2364917174244152",
      "1698319615219893",
      "3106605029683317",
      "2341225386422911",
@@ -477,7 +490,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.07,
+   "ratio": 1.08,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -521,13 +534,14 @@
     ]
    },
    "B": {
-    "n": 16,
-    "share": 0.2712,
-    "ideas": 15,
+    "n": 24,
+    "share": 0.3243,
+    "ideas": 23,
     "median_days": 10.5,
-    "versions": 16,
+    "versions": 24,
     "founder": 0,
     "ad_ids": [
+     "2200317523864578",
      "1045706445147837",
      "28858961853760943",
      "2312384699609513",
@@ -535,8 +549,15 @@
      "1140221508518281",
      "2006853093331617",
      "28976750415325681",
+     "1162483513309310",
+     "2223798238516182",
      "1486987706827415",
+     "1122942750577487",
      "1136260058896288",
+     "2675989416182885",
+     "1151320140575336",
+     "2224674031788838",
+     "1134908429504092",
      "1179699004400812",
      "1562400939045335",
      "1140280008918369",
@@ -548,7 +569,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.68,
+   "ratio": 1.4,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -557,8 +578,8 @@
      "1358325136280432"
     ],
     "B": [
-     "1045706445147837",
-     "28858961853760943"
+     "2200317523864578",
+     "1045706445147837"
     ]
    }
   },
@@ -582,26 +603,28 @@
     ]
    },
    "B": {
-    "n": 7,
-    "share": 0.1186,
-    "ideas": 7,
+    "n": 9,
+    "share": 0.1216,
+    "ideas": 9,
     "median_days": 27,
-    "versions": 7,
+    "versions": 9,
     "founder": 0,
     "ad_ids": [
      "1015591378165168",
      "1737526587462512",
      "2147362132562237",
+     "1151825213860714",
      "2551011332075229",
      "1145242458447678",
+     "30407627875504575",
      "1138584999068622",
      "1811992903406807"
     ]
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.28,
-   "evidence": "moderate",
+   "ratio": 1.25,
+   "evidence": "strong",
    "small_base": false,
    "cards": {
     "A": [
@@ -707,11 +730,11 @@
     ]
    },
    "B": {
-    "n": 7,
-    "share": 0.875,
+    "n": 8,
+    "share": 0.8889,
     "ideas": 7,
-    "median_days": 8,
-    "versions": 7,
+    "median_days": 8.0,
+    "versions": 8,
     "founder": 0,
     "ad_ids": [
      "2043223553225748",
@@ -720,7 +743,8 @@
      "1121538427365932",
      "2186526818902668",
      "1186568893916292",
-     "1157798546652972"
+     "1157798546652972",
+     "1138848682392949"
     ]
    },
    "status": "B_lead",
@@ -786,10 +810,10 @@
     "ideas": 29
    },
    "B": {
-    "n": 14,
-    "n_video": 11,
+    "n": 17,
+    "n_video": 14,
     "n_image": 3,
-    "ideas": 12
+    "ideas": 15
    }
   }
  },
@@ -803,15 +827,16 @@
     "sale_no_product": 3
    },
    "B": {
-    "phone_case": 17,
-    "bags": 14,
+    "phone_case": 20,
+    "bags": 17,
     "artist_case": 13,
-    "power_bank": 9,
+    "power_bank": 10,
+    "node": 7,
     "desk_organiser": 5,
     "gift_mix": 4,
-    "node": 3,
-    "watch_strap": 1,
-    "charging_station": 1
+    "watch_strap": 3,
+    "charging_station": 3,
+    "tech_organiser": 1
    }
   },
   "labels": {
@@ -829,7 +854,8 @@
    "site_do_other": "Chargers, cables, stationery",
    "accessories": "Laptop sleeves, toiletry bag, tracker",
    "watch_strap": "Apple Watch straps",
-   "charging_station": "Loft charging station"
+   "charging_station": "Loft charging station",
+   "tech_organiser": "Vault tech organiser"
   },
   "site": {
    "fetched": "2026-12-03",
@@ -870,7 +896,7 @@
    "B": [
     {
      "key": "bags",
-     "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499) on 3 and 10 Dec. Puft Oversized Tote ₹3,999 (₹5,799) on 10 Dec; Idyll Tote ₹3,499 (₹4,499) on 11 Dec",
+     "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499) on 3 and 10 Dec. Puft Oversized Tote ₹3,999 (₹5,799) on 10 Dec; Idyll Tote ₹3,499 (₹4,499) on 11 Dec; Sand Pivot Orbit Fanny ₹1,999 (₹2,599) and Carbon Black Idyll Tote ₹3,499 (₹4,499) on 11 Dec, the list page making no water claim",
      "url": "https://www.dailyobjects.com/pivot-taiga-backpack-basalt/dp?f=pid~BSLT-PVOT-TAIGA-BACKPACK"
     },
     {
@@ -885,7 +911,7 @@
     },
     {
      "key": "charging_station",
-     "claim": "The Loft Charging Station 65W in four colours, ₹4,999 (₹5,999) each on 11 Dec",
+     "claim": "The Loft Charging Station 65W in four colours, ₹4,999 (₹5,999) each on 11 Dec; no device count on the list page, and no \"power strip\"",
      "url": "https://www.dailyobjects.com/wireless-charger/lp?f=cid~1809,type~charging-stations"
     },
     {
@@ -900,7 +926,7 @@
     },
     {
      "key": "node",
-     "claim": "\"Meet Node. Modular wireless power, wherever you need it.\" Qi2.2 stand and 25W disc; no price in the served page",
+     "claim": "\"Meet Node. Modular wireless power, wherever you need it.\" Qi2.2 stand and 25W disc; no price in the served page; the four new Node films' lines (one power cable, a lamp with its own battery) were not checked on the site",
      "url": "https://www.dailyobjects.com/collection?f=cname~nodeecosystem,page~collection"
     },
     {
@@ -910,8 +936,13 @@
     },
     {
      "key": "watch_strap",
-     "claim": "The Apple Watch bands come in leather, nylon and steel; Natural Link Steel band ₹7,999 (₹9,999) on 10 Dec",
+     "claim": "The Apple Watch bands come in leather, nylon and steel; on 11 Dec the Ellipse Leather band ₹2,999 (₹3,799) and the Link Steel band ₹7,999 (₹9,999), \"316L stainless steel links for durability\"; no 3000-adjustment test on the list page",
      "url": "https://www.dailyobjects.com/watch-bands/apple/lp?f=b~apple,cid~1801"
+    },
+    {
+     "key": "tech_organiser",
+     "claim": "\"Blue Ripstop Vault Tech Organiser\" Small ₹1,499 (₹1,999) and Medium ₹1,999 (₹2,499) on 11 Dec; ripstop is a fabric, so the ad's \"ripstop metal\" is probably misheard",
+     "url": "https://www.dailyobjects.com/mobile-accessories-organisers/lp?f=cid~1703,type~tech"
     },
     {
      "key": "wallet",
@@ -2332,8 +2363,8 @@
   },
   "B": {
    "all": {
-    "n": 67,
-    "ideas_total": 64,
+    "n": 83,
+    "ideas_total": 79,
     "top": [
      {
       "n": 2,
@@ -2381,25 +2412,48 @@
       ]
      },
      {
-      "n": 1,
-      "versions": 1,
+      "n": 2,
+      "versions": 2,
       "longest_days": 107,
       "products": [
        "charging_station"
       ],
       "cities": 0,
       "ideas": 1,
-      "score": 4.57,
+      "score": 5.57,
       "lead_ad": "1564852298753483",
       "rows": {
-       "I2": 1
+       "I2": 2
       },
       "media": {
-       "image": 1
+       "image": 2
       },
       "idea": "DO-c62",
       "ad_ids": [
-       "1564852298753483"
+       "1564852298753483",
+       "1138848682392949"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 113,
+      "products": [
+       "watch_strap"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 4.77,
+      "lead_ad": "2200317523864578",
+      "rows": {
+       "V3": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "DO-c65",
+      "ad_ids": [
+       "2200317523864578"
       ]
      },
      {
@@ -2423,35 +2477,13 @@
       "ad_ids": [
        "1015591378165168"
       ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 91,
-      "products": [
-       "bags"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 4.03,
-      "lead_ad": "28604292765855047",
-      "rows": {
-       "V2": 1
-      },
-      "media": {
-       "video": 1
-      },
-      "idea": "DO-c02",
-      "ad_ids": [
-       "28604292765855047"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.0299,
-     "top3": 0.0597,
+     "top1": 0.0241,
+     "top3": 0.0602,
      "top1_n": 2,
-     "top3_n": 4
+     "top3_n": 5
     },
     "series": [
      {
@@ -2490,34 +2522,35 @@
        "3106605029683317",
        "4890818714471120"
       ],
-      "share": 0.194
+      "share": 0.1566
      },
      {
-      "n": 9,
-      "versions": 9,
+      "n": 10,
+      "versions": 10,
       "longest_days": 70,
       "products": [
        "phone_case"
       ],
       "cities": 0,
-      "ideas": 9,
-      "score": 11.33,
+      "ideas": 10,
+      "score": 12.33,
       "lead_ad": "1737526587462512",
       "rows": {
        "V1": 2,
-       "V4": 3,
+       "V4": 4,
        "I2": 2,
        "V2": 2
       },
       "media": {
-       "video": 7,
+       "video": 8,
        "image": 2
       },
       "name": "iPhone 18 case set",
-      "note": "Nine ads to the iPhone 18 collection, started 14 Sep to 9 Dec 2026: three brand films with no speech, four creator-style ads and two Stack Leatherette image carousels from 9 Dec.",
+      "note": "Ten ads to the iPhone 18 collection, started 14 Sep to 9 Dec 2026: four brand films with no speech (one a wordless 3D case film), four creator-style ads and two Stack Leatherette image carousels from 9 Dec.",
       "ad_ids": [
        "1082503661262265",
        "1145242458447678",
+       "1151825213860714",
        "1157798546652972",
        "1186568893916292",
        "1207373804952054",
@@ -2526,7 +2559,7 @@
        "2147362132562237",
        "4594272790820701"
       ],
-      "share": 0.1343
+      "share": 0.1205
      },
      {
       "n": 9,
@@ -2562,40 +2595,74 @@
        "29598784016449694",
        "3068383610032307"
       ],
-      "share": 0.1343
+      "share": 0.1084
      },
      {
-      "n": 8,
-      "versions": 8,
+      "n": 10,
+      "versions": 10,
       "longest_days": 19,
       "products": [
        "phone_case"
       ],
       "cities": 0,
-      "ideas": 8,
-      "score": 8.63,
+      "ideas": 10,
+      "score": 10.63,
       "lead_ad": "1668887338277124",
       "rows": {
-       "V2": 4,
-       "V3": 3,
-       "V1": 1
+       "V2": 5,
+       "V1": 2,
+       "V3": 3
       },
       "media": {
-       "video": 8
+       "video": 10
       },
       "name": "Stack ecosystem",
-      "note": "Eight ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days and silent films; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty.",
+      "note": "Ten ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days, silent films, a silent day recap and a creator who broke her charging port; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty.",
       "ad_ids": [
        "1157196883366959",
        "1174513285102858",
+       "1459892455740458",
        "1482953206505228",
        "1486987706827415",
        "1562400939045335",
        "1668887338277124",
        "2341225386422911",
+       "2364917174244152",
        "40409194465345644"
       ],
-      "share": 0.1194
+      "share": 0.1205
+     },
+     {
+      "n": 7,
+      "versions": 7,
+      "longest_days": 94,
+      "products": [
+       "node"
+      ],
+      "cities": 0,
+      "ideas": 7,
+      "score": 10.13,
+      "lead_ad": "1015591378165168",
+      "rows": {
+       "V4": 1,
+       "V3": 4,
+       "V1": 2
+      },
+      "media": {
+       "video": 7
+      },
+      "name": "Node ecosystem",
+      "note": "Seven ads to the Node pages: a silent launch film live 94 days, a presenter explainer and a creator review, then four new films started 19 Nov to 5 Dec, each on a different line (a tech Lego set, built around your life, the smartest charger, power with no fixed address); none states a price, a wattage or a battery size.",
+      "ad_ids": [
+       "1015591378165168",
+       "1162483513309310",
+       "1179699004400812",
+       "1494738322539368",
+       "2224674031788838",
+       "2384128955749962",
+       "2675989416182885"
+      ],
+      "share": 0.0843
      },
      {
       "n": 3,
@@ -2615,13 +2682,13 @@
        "video": 3
       },
       "name": "Pivot studio pack-ups",
-      "note": "Two silent studio films of a person packing a named Pivot backpack, live 125 and 91 days, the two oldest bag ads; the Taiga film was re-listed as a new ad on 7 Dec.",
+      "note": "Two silent studio films of a person packing a named Pivot backpack, live 125 and 91 days, the two oldest bag videos (an Idyll Tote image, 144 days, is older); the Taiga film was re-listed as a new ad on 7 Dec.",
       "ad_ids": [
        "1587769119420000",
        "2054484165508748",
        "28604292765855047"
       ],
-      "share": 0.0448
+      "share": 0.0361
      },
      {
       "n": 3,
@@ -2649,7 +2716,62 @@
        "2324256495020351",
        "28858961853760943"
       ],
-      "share": 0.0448
+      "share": 0.0361
+     },
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 113,
+      "products": [
+       "watch_strap"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 6.77,
+      "lead_ad": "2200317523864578",
+      "rows": {
+       "V1": 2,
+       "V3": 1
+      },
+      "media": {
+       "video": 3
+      },
+      "name": "Apple Watch bands",
+      "note": "Three ads to the watch-band pages: the earlier strap ad, a silent Ellipse leather unboxing live 113 days and a Hinglish Link Steel presenter live 45 days; none shows a price.",
+      "ad_ids": [
+       "1416376058236916",
+       "1616192873303098",
+       "2200317523864578"
+      ],
+      "share": 0.0361
+     },
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 107,
+      "products": [
+       "charging_station"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 6.57,
+      "lead_ad": "1564852298753483",
+      "rows": {
+       "I2": 2,
+       "V3": 1
+      },
+      "media": {
+       "image": 2,
+       "video": 1
+      },
+      "name": "Loft charging station",
+      "note": "The Loft image carousel (107 days) re-run unchanged as a new ad on 11 Dec, and a creator video that calls it a power strip and captions 4 devices at once; the site names it a Loft Charging Station 65W.",
+      "ad_ids": [
+       "1138848682392949",
+       "1564852298753483",
+       "2223798238516182"
+      ],
+      "share": 0.0361
      },
      {
       "n": 5,
@@ -2678,35 +2800,7 @@
        "1626584954996932",
        "28976750415325681"
       ],
-      "share": 0.0746
-     },
-     {
-      "n": 3,
-      "versions": 3,
-      "longest_days": 94,
-      "products": [
-       "node"
-      ],
-      "cities": 0,
-      "ideas": 3,
-      "score": 6.13,
-      "lead_ad": "1015591378165168",
-      "rows": {
-       "V4": 1,
-       "V3": 1,
-       "V1": 1
-      },
-      "media": {
-       "video": 3
-      },
-      "name": "Node ecosystem",
-      "note": "Three ads to the Node pages: a silent launch film live 70 days, a presenter explainer and a creator review from December.",
-      "ad_ids": [
-       "1015591378165168",
-       "1179699004400812",
-       "1494738322539368"
-      ],
-      "share": 0.0448
+      "share": 0.0602
      },
      {
       "n": 3,
@@ -2734,7 +2828,7 @@
        "1174513285102858",
        "1831613031454110"
       ],
-      "share": 0.0448
+      "share": 0.0361
      },
      {
       "n": 2,
@@ -2760,7 +2854,7 @@
        "1757183232006825",
        "973511655827179"
       ],
-      "share": 0.0299
+      "share": 0.0241
      },
      {
       "n": 3,
@@ -2787,7 +2881,7 @@
        "2432682180834425",
        "2877016102682128"
       ],
-      "share": 0.0448
+      "share": 0.0361
      },
      {
       "n": 2,
@@ -2813,7 +2907,7 @@
        "1115933941189997",
        "1140221508518281"
       ],
-      "share": 0.0299
+      "share": 0.0241
      },
      {
       "n": 2,
@@ -2838,13 +2932,13 @@
        "1121538427365932",
        "2186526818902668"
       ],
-      "share": 0.0299
+      "share": 0.0241
      }
     ]
    },
    "focus": {
-    "n": 14,
-    "ideas_total": 12,
+    "n": 17,
+    "ideas_total": 15,
     "top": [
      {
       "n": 2,
@@ -2960,8 +3054,8 @@
      }
     ],
     "concentration": {
-     "top1": 0.1429,
-     "top3": 0.2857,
+     "top1": 0.1176,
+     "top3": 0.2353,
      "top1_n": 2,
      "top3_n": 4
     },
@@ -2984,13 +3078,13 @@
        "video": 3
       },
       "name": "Pivot studio pack-ups",
-      "note": "Two silent studio films of a person packing a named Pivot backpack, live 125 and 91 days, the two oldest bag ads; the Taiga film was re-listed as a new ad on 7 Dec.",
+      "note": "Two silent studio films of a person packing a named Pivot backpack, live 125 and 91 days, the two oldest bag videos (an Idyll Tote image, 144 days, is older); the Taiga film was re-listed as a new ad on 7 Dec.",
       "ad_ids": [
        "1587769119420000",
        "2054484165508748",
        "28604292765855047"
       ],
-      "share": 0.2143
+      "share": 0.1765
      },
      {
       "n": 3,
@@ -3017,7 +3111,7 @@
        "2432682180834425",
        "2877016102682128"
       ],
-      "share": 0.2143
+      "share": 0.1765
      },
      {
       "n": 2,
@@ -3042,14 +3136,14 @@
        "1121538427365932",
        "2186526818902668"
       ],
-      "share": 0.1429
+      "share": 0.1176
      }
     ]
    },
    "by_product": {
     "phone_case": {
-     "n": 17,
-     "ideas_total": 17,
+     "n": 20,
+     "ideas_total": 20,
      "top": [
       {
        "n": 1,
@@ -3120,6 +3214,28 @@
       {
        "n": 1,
        "versions": 1,
+       "longest_days": 38,
+       "products": [
+        "phone_case"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.27,
+       "lead_ad": "1151825213860714",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c69",
+       "ad_ids": [
+        "1151825213860714"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
        "longest_days": 19,
        "products": [
         "phone_case"
@@ -3138,63 +3254,42 @@
        "ad_ids": [
         "4594272790820701"
        ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 19,
-       "products": [
-        "phone_case"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 1.63,
-       "lead_ad": "1668887338277124",
-       "rows": {
-        "V1": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "DO-c14",
-       "ad_ids": [
-        "1668887338277124"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.0588,
-      "top3": 0.1765,
+      "top1": 0.05,
+      "top3": 0.15,
       "top1_n": 1,
       "top3_n": 3
      },
      "series": [
       {
-       "n": 9,
-       "versions": 9,
+       "n": 10,
+       "versions": 10,
        "longest_days": 70,
        "products": [
         "phone_case"
        ],
        "cities": 0,
-       "ideas": 9,
-       "score": 11.33,
+       "ideas": 10,
+       "score": 12.33,
        "lead_ad": "1737526587462512",
        "rows": {
         "V1": 2,
-        "V4": 3,
+        "V4": 4,
         "I2": 2,
         "V2": 2
        },
        "media": {
-        "video": 7,
+        "video": 8,
         "image": 2
        },
        "name": "iPhone 18 case set",
-       "note": "Nine ads to the iPhone 18 collection, started 14 Sep to 9 Dec 2026: three brand films with no speech, four creator-style ads and two Stack Leatherette image carousels from 9 Dec.",
+       "note": "Ten ads to the iPhone 18 collection, started 14 Sep to 9 Dec 2026: four brand films with no speech (one a wordless 3D case film), four creator-style ads and two Stack Leatherette image carousels from 9 Dec.",
        "ad_ids": [
         "1082503661262265",
         "1145242458447678",
+        "1151825213860714",
         "1157798546652972",
         "1186568893916292",
         "1207373804952054",
@@ -3203,40 +3298,42 @@
         "2147362132562237",
         "4594272790820701"
        ],
-       "share": 0.5294
+       "share": 0.5
       },
       {
-       "n": 8,
-       "versions": 8,
+       "n": 10,
+       "versions": 10,
        "longest_days": 19,
        "products": [
         "phone_case"
        ],
        "cities": 0,
-       "ideas": 8,
-       "score": 8.63,
+       "ideas": 10,
+       "score": 10.63,
        "lead_ad": "1668887338277124",
        "rows": {
-        "V2": 4,
-        "V3": 3,
-        "V1": 1
+        "V2": 5,
+        "V1": 2,
+        "V3": 3
        },
        "media": {
-        "video": 8
+        "video": 10
        },
        "name": "Stack ecosystem",
-       "note": "Eight ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days and silent films; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty.",
+       "note": "Ten ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days, silent films, a silent day recap and a creator who broke her charging port; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty.",
        "ad_ids": [
         "1157196883366959",
         "1174513285102858",
+        "1459892455740458",
         "1482953206505228",
         "1486987706827415",
         "1562400939045335",
         "1668887338277124",
         "2341225386422911",
+        "2364917174244152",
         "40409194465345644"
        ],
-       "share": 0.4706
+       "share": 0.5
       },
       {
        "n": 2,
@@ -3262,7 +3359,7 @@
         "1145242458447678",
         "1174513285102858"
        ],
-       "share": 0.1176
+       "share": 0.1
       }
      ]
     },
@@ -3429,8 +3526,8 @@
      ]
     },
     "power_bank": {
-     "n": 9,
-     "ideas_total": 8,
+     "n": 10,
+     "ideas_total": 9,
      "top": [
       {
        "n": 2,
@@ -3545,8 +3642,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.2222,
-      "top3": 0.4444,
+      "top1": 0.2,
+      "top3": 0.4,
       "top1_n": 2,
       "top3_n": 4
      },
@@ -3585,7 +3682,7 @@
         "29598784016449694",
         "3068383610032307"
        ],
-       "share": 1.0
+       "share": 0.9
       },
       {
        "n": 2,
@@ -3610,7 +3707,163 @@
         "2324256495020351",
         "28858961853760943"
        ],
-       "share": 0.2222
+       "share": 0.2
+      }
+     ]
+    },
+    "node": {
+     "n": 7,
+     "ideas_total": 7,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 94,
+       "products": [
+        "node"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.13,
+       "lead_ad": "1015591378165168",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c23",
+       "ad_ids": [
+        "1015591378165168"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 23,
+       "products": [
+        "node"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.77,
+       "lead_ad": "2384128955749962",
+       "rows": {
+        "V1": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c70",
+       "ad_ids": [
+        "2384128955749962"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 12,
+       "products": [
+        "node"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.4,
+       "lead_ad": "1162483513309310",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c71",
+       "ad_ids": [
+        "1162483513309310"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 8,
+       "products": [
+        "node"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.27,
+       "lead_ad": "2675989416182885",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c79",
+       "ad_ids": [
+        "2675989416182885"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 7,
+       "products": [
+        "node"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.23,
+       "lead_ad": "2224674031788838",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c73",
+       "ad_ids": [
+        "2224674031788838"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.1429,
+      "top3": 0.4286,
+      "top1_n": 1,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 7,
+       "versions": 7,
+       "longest_days": 94,
+       "products": [
+        "node"
+       ],
+       "cities": 0,
+       "ideas": 7,
+       "score": 10.13,
+       "lead_ad": "1015591378165168",
+       "rows": {
+        "V4": 1,
+        "V3": 4,
+        "V1": 2
+       },
+       "media": {
+        "video": 7
+       },
+       "name": "Node ecosystem",
+       "note": "Seven ads to the Node pages: a silent launch film live 94 days, a presenter explainer and a creator review, then four new films started 19 Nov to 5 Dec, each on a different line (a tech Lego set, built around your life, the smartest charger, power with no fixed address); none states a price, a wattage or a battery size.",
+       "ad_ids": [
+        "1015591378165168",
+        "1162483513309310",
+        "1179699004400812",
+        "1494738322539368",
+        "2224674031788838",
+        "2384128955749962",
+        "2675989416182885"
+       ],
+       "share": 1.0
       }
      ]
     },
@@ -3895,118 +4148,54 @@
       }
      ]
     },
-    "node": {
+    "watch_strap": {
      "n": 3,
      "ideas_total": 3,
      "top": [
       {
        "n": 1,
        "versions": 1,
-       "longest_days": 94,
+       "longest_days": 113,
        "products": [
-        "node"
+        "watch_strap"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 4.13,
-       "lead_ad": "1015591378165168",
-       "rows": {
-        "V4": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "DO-c23",
-       "ad_ids": [
-        "1015591378165168"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 3,
-       "products": [
-        "node"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 1.1,
-       "lead_ad": "1179699004400812",
+       "score": 4.77,
+       "lead_ad": "2200317523864578",
        "rows": {
         "V3": 1
        },
        "media": {
         "video": 1
        },
-       "idea": "DO-c49",
+       "idea": "DO-c65",
        "ad_ids": [
-        "1179699004400812"
+        "2200317523864578"
        ]
       },
       {
        "n": 1,
        "versions": 1,
-       "longest_days": 3,
+       "longest_days": 45,
        "products": [
-        "node"
+        "watch_strap"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 1.1,
-       "lead_ad": "1494738322539368",
+       "score": 2.5,
+       "lead_ad": "1616192873303098",
        "rows": {
         "V1": 1
        },
        "media": {
         "video": 1
        },
-       "idea": "DO-c57",
+       "idea": "DO-c67",
        "ad_ids": [
-        "1494738322539368"
+        "1616192873303098"
        ]
-      }
-     ],
-     "concentration": {
-      "top1": 0.3333,
-      "top3": 1.0,
-      "top1_n": 1,
-      "top3_n": 3
-     },
-     "series": [
-      {
-       "n": 3,
-       "versions": 3,
-       "longest_days": 94,
-       "products": [
-        "node"
-       ],
-       "cities": 0,
-       "ideas": 3,
-       "score": 6.13,
-       "lead_ad": "1015591378165168",
-       "rows": {
-        "V4": 1,
-        "V3": 1,
-        "V1": 1
-       },
-       "media": {
-        "video": 3
-       },
-       "name": "Node ecosystem",
-       "note": "Three ads to the Node pages: a silent launch film live 70 days, a presenter explainer and a creator review from December.",
-       "ad_ids": [
-        "1015591378165168",
-        "1179699004400812",
-        "1494738322539368"
-       ],
-       "share": 1.0
-      }
-     ]
-    },
-    "watch_strap": {
-     "n": 1,
-     "ideas_total": 1,
-     "top": [
+      },
       {
        "n": 1,
        "versions": 1,
@@ -4031,37 +4220,152 @@
       }
      ],
      "concentration": {
-      "top1": 1.0,
+      "top1": 0.3333,
       "top3": 1.0,
       "top1_n": 1,
-      "top3_n": 1
+      "top3_n": 3
      },
-     "series": []
+     "series": [
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 113,
+       "products": [
+        "watch_strap"
+       ],
+       "cities": 0,
+       "ideas": 3,
+       "score": 6.77,
+       "lead_ad": "2200317523864578",
+       "rows": {
+        "V1": 2,
+        "V3": 1
+       },
+       "media": {
+        "video": 3
+       },
+       "name": "Apple Watch bands",
+       "note": "Three ads to the watch-band pages: the earlier strap ad, a silent Ellipse leather unboxing live 113 days and a Hinglish Link Steel presenter live 45 days; none shows a price.",
+       "ad_ids": [
+        "1416376058236916",
+        "1616192873303098",
+        "2200317523864578"
+       ],
+       "share": 1.0
+      }
+     ]
     },
     "charging_station": {
-     "n": 1,
-     "ideas_total": 1,
+     "n": 3,
+     "ideas_total": 2,
      "top": [
       {
-       "n": 1,
-       "versions": 1,
+       "n": 2,
+       "versions": 2,
        "longest_days": 107,
        "products": [
         "charging_station"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 4.57,
+       "score": 5.57,
        "lead_ad": "1564852298753483",
        "rows": {
-        "I2": 1
+        "I2": 2
        },
        "media": {
-        "image": 1
+        "image": 2
        },
        "idea": "DO-c62",
        "ad_ids": [
-        "1564852298753483"
+        "1564852298753483",
+        "1138848682392949"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 12,
+       "products": [
+        "charging_station"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.4,
+       "lead_ad": "2223798238516182",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c77",
+       "ad_ids": [
+        "2223798238516182"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.6667,
+      "top3": 1.0,
+      "top1_n": 2,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 107,
+       "products": [
+        "charging_station"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 6.57,
+       "lead_ad": "1564852298753483",
+       "rows": {
+        "I2": 2,
+        "V3": 1
+       },
+       "media": {
+        "image": 2,
+        "video": 1
+       },
+       "name": "Loft charging station",
+       "note": "The Loft image carousel (107 days) re-run unchanged as a new ad on 11 Dec, and a creator video that calls it a power strip and captions 4 devices at once; the site names it a Loft Charging Station 65W.",
+       "ad_ids": [
+        "1138848682392949",
+        "1564852298753483",
+        "2223798238516182"
+       ],
+       "share": 1.0
+      }
+     ]
+    },
+    "tech_organiser": {
+     "n": 1,
+     "ideas_total": 1,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 7,
+       "products": [
+        "tech_organiser"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.23,
+       "lead_ad": "1151320140575336",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "DO-c72",
+       "ad_ids": [
+        "1151320140575336"
        ]
       }
      ],
@@ -4185,7 +4489,22 @@
    "DO-c61": "Woman on a sofa with a red Stack Leatherette case",
    "DO-c62": "Orange Loft charging station in a colour-blocked room",
    "DO-c63": "\"Idyll Tote: Carry with comfort\"",
-   "DO-c64": "Catalogue card, navy briefcase, \"Lifestyle & Tech accessories\""
+   "DO-c64": "Catalogue card, navy briefcase, \"Lifestyle & Tech accessories\"",
+   "DO-c65": "Silent Ellipse leather watch-band unboxing",
+   "DO-c66": "\"Morning walk with DailyObjects\", Sand Pivot Orbit Fanny",
+   "DO-c67": "\"Gym band\" put-down, Link Steel Apple Watch band",
+   "DO-c68": "Stop-motion outfits, \"Bag that checks all\"",
+   "DO-c69": "\"So many Stacks\" 3D case film",
+   "DO-c70": "Engineer explains Node as a \"tech Lego set\"",
+   "DO-c71": "\"Best wireless charging system I have used\" Node review",
+   "DO-c72": "Vault tech organiser, \"your watch might be organised\"",
+   "DO-c73": "\"The smartest charger I've ever seen\" Node desk scene",
+   "DO-c74": "\"Slow Day Recap ft Stack\" red case with lanyard",
+   "DO-c75": "\"I obliterated my charging port\" Stack ecosystem",
+   "DO-c76": "\"A day in my life\" with a beige magnetic power bank",
+   "DO-c77": "\"The power strip doesn't have to hide\" Loft",
+   "DO-c78": "\"My current favourite\" black quilted tote",
+   "DO-c79": "\"Power No Longer Has A Fixed Address\" Node film"
   }
  },
  "lean_rule": {
@@ -4274,8 +4593,9 @@
    }
   },
   "B": {
-   "n": 55,
+   "n": 68,
    "ad_ids": [
+    "1138848682392949",
     "1203842235922311",
     "1157361287017297",
     "1482953206505228",
@@ -4308,8 +4628,20 @@
     "1562400939045335",
     "1140280008918369",
     "1494738322539368",
+    "1459892455740458",
+    "1151320140575336",
+    "2224674031788838",
+    "1134908429504092",
+    "30407627875504575",
+    "2675989416182885",
     "1121538427365932",
     "2186526818902668",
+    "2364917174244152",
+    "1122942750577487",
+    "1162483513309310",
+    "2223798238516182",
+    "2384128955749962",
+    "1572375814656028",
     "1136260058896288",
     "1486987706827415",
     "28976750415325681",
@@ -4333,11 +4665,11 @@
     "2551011332075229"
    ],
    "by_row": {
-    "V2": 19,
-    "V3": 15,
-    "V1": 12,
-    "I2": 4,
-    "V4": 4,
+    "I2": 5,
+    "V2": 21,
+    "V3": 22,
+    "V1": 14,
+    "V4": 5,
     "unclear": 1
    }
   }
@@ -4352,11 +4684,11 @@
   },
   "B": {
    "2026-07": 2,
-   "2026-08": 3,
+   "2026-08": 4,
    "2026-09": 4,
-   "2026-10": 9,
-   "2026-11": 15,
-   "2026-12": 34
+   "2026-10": 10,
+   "2026-11": 20,
+   "2026-12": 43
   }
  },
  "creatives": {
@@ -4369,11 +4701,11 @@
    "images": 37
   },
   "B": {
-   "ads": 67,
-   "versions": 67,
-   "video_ads": 59,
-   "videos": 56,
-   "image_ads": 8,
+   "ads": 83,
+   "versions": 83,
+   "video_ads": 74,
+   "videos": 71,
+   "image_ads": 9,
    "images": 7
   }
  },
@@ -4528,18 +4860,20 @@
    {
     "from": "2026-08-21",
     "to": "2026-08-26",
-    "n": 3,
+    "n": 4,
     "ad_ids": [
      "1015591378165168",
+     "2200317523864578",
      "28604292765855047",
      "1564852298753483"
     ],
     "peak": [
      "2026-08-21",
-     1
+     2
     ],
     "products": {
      "node": 1,
+     "watch_strap": 1,
      "bags": 1,
      "charging_station": 1
     }
@@ -4547,9 +4881,10 @@
    {
     "from": "2026-10-27",
     "to": "2026-11-05",
-    "n": 17,
+    "n": 19,
     "ad_ids": [
      "2551011332075229",
+     "1616192873303098",
      "1788239835589553",
      "28858961853760943",
      "3068383610032307",
@@ -4560,6 +4895,7 @@
      "973511655827179",
      "1115933941189997",
      "1145242458447678",
+     "1151825213860714",
      "1668887338277124",
      "2118286432127187",
      "40409194465345644",
@@ -4569,13 +4905,14 @@
     ],
     "peak": [
      "2026-11-04",
-     6
+     7
     ],
     "products": {
+     "phone_case": 6,
      "power_bank": 5,
-     "phone_case": 5,
      "gift_mix": 3,
      "bags": 2,
+     "watch_strap": 1,
      "artist_case": 1,
      "desk_organiser": 1
     }
@@ -4601,14 +4938,26 @@
     }
    },
    {
-    "from": "2026-12-07",
-    "to": "2026-12-09",
-    "n": 32,
+    "from": "2026-11-30",
+    "to": "2026-12-11",
+    "n": 45,
     "ad_ids": [
+     "1162483513309310",
+     "2223798238516182",
+     "1122942750577487",
+     "2364917174244152",
+     "1121538427365932",
+     "2186526818902668",
+     "2675989416182885",
+     "30407627875504575",
+     "1134908429504092",
+     "1151320140575336",
+     "2224674031788838",
      "1140280008918369",
      "1174513285102858",
      "1179699004400812",
      "1333639465556099",
+     "1459892455740458",
      "1494738322539368",
      "1562400939045335",
      "1698319615219893",
@@ -4636,18 +4985,21 @@
      "1416376058236916",
      "1482953206505228",
      "1967940064183987",
-     "29359608183690799"
+     "29359608183690799",
+     "1138848682392949"
     ],
     "peak": [
      "2026-12-07",
-     12
+     13
     ],
     "products": {
      "artist_case": 11,
-     "phone_case": 8,
-     "bags": 6,
-     "power_bank": 3,
-     "node": 2,
+     "phone_case": 10,
+     "bags": 10,
+     "node": 5,
+     "power_bank": 4,
+     "charging_station": 2,
+     "tech_organiser": 1,
      "desk_organiser": 1,
      "watch_strap": 1
     }
@@ -4675,14 +5027,15 @@
    },
    "B": {
     "video": {
-     "callout": 29,
-     "story_open": 20,
-     "visual_only": 5,
-     "question": 4,
-     "problem": 1
+     "callout": 34,
+     "story_open": 26,
+     "visual_only": 7,
+     "question": 5,
+     "problem": 1,
+     "number_claim": 1
     },
     "image": {
-     "visual_only": 4,
+     "visual_only": 5,
      "callout": 3
     }
    }
@@ -4695,7 +5048,7 @@
     "free": 1
    },
    "B": {
-    "none": 62,
+    "none": 78,
     "discount": 3,
     "free": 1
    }
@@ -4709,9 +5062,9 @@
     "convenience_speed": 1
    },
    "B": {
-    "identity": 21,
-    "feature": 15,
-    "quality_design": 15,
+    "feature": 23,
+    "identity": 22,
+    "quality_design": 22,
     "convenience_speed": 11,
     "outcome": 3,
     "popularity": 1
@@ -4723,8 +5076,8 @@
     "hinglish": 1
    },
    "B": {
-    "english": 60,
-    "hinglish": 3,
+    "english": 75,
+    "hinglish": 4,
     "hindi": 2,
     "regional:japanese": 1
    }
@@ -4739,10 +5092,11 @@
     "ai_or_stock": 1
    },
    "B": {
-    "phone_lofi": 39,
-    "high_film": 15,
-    "designed_static": 7,
-    "studio": 5
+    "phone_lofi": 48,
+    "high_film": 17,
+    "designed_static": 8,
+    "studio": 7,
+    "ai_or_stock": 2
    }
   },
   "face": {
@@ -4753,10 +5107,10 @@
     "creator": 3
    },
    "B": {
-    "none": 21,
-    "actor_model": 18,
-    "presenter": 14,
-    "creator": 9,
+    "none": 27,
+    "actor_model": 21,
+    "presenter": 20,
+    "creator": 10,
     "customer": 2,
     "expert_or_staff": 2
    }
@@ -4766,7 +5120,7 @@
     "web": 75
    },
    "B": {
-    "web": 67
+    "web": 83
    }
   },
   "deadline": {
@@ -4820,40 +5174,40 @@
   },
   "B": {
    "all": {
-    "videos": 56,
-    "duration_s": 30.95,
-    "cuts_per_10s": 4.33,
-    "wpm": 0.0,
-    "first_cut_s": 2.22
+    "videos": 71,
+    "duration_s": 30.8,
+    "cuts_per_10s": 4.35,
+    "wpm": 0,
+    "first_cut_s": 2.33
    },
    "by_row": {
     "V1": {
-     "videos": 13,
-     "duration_s": 38.7,
-     "cuts_per_10s": 3.5,
-     "wpm": 226,
-     "first_cut_s": 3.57
+     "videos": 16,
+     "duration_s": 39.6,
+     "cuts_per_10s": 3.94,
+     "wpm": 225.5,
+     "first_cut_s": 3.79
     },
     "V2": {
-     "videos": 21,
-     "duration_s": 25.1,
-     "cuts_per_10s": 4.26,
+     "videos": 23,
+     "duration_s": 24.6,
+     "cuts_per_10s": 5.08,
      "wpm": 0,
-     "first_cut_s": 2.25
+     "first_cut_s": 2.34
     },
     "V3": {
-     "videos": 15,
-     "duration_s": 24.8,
-     "cuts_per_10s": 6.71,
+     "videos": 23,
+     "duration_s": 26.0,
+     "cuts_per_10s": 5.94,
      "wpm": 0,
-     "first_cut_s": 1.23
+     "first_cut_s": 1.83
     },
     "V4": {
-     "videos": 7,
-     "duration_s": 13.8,
-     "cuts_per_10s": 4.23,
+     "videos": 9,
+     "duration_s": 26.7,
+     "cuts_per_10s": 3.87,
      "wpm": 0,
-     "first_cut_s": 1.42
+     "first_cut_s": 1.75
     }
    }
   }
@@ -9243,7 +9597,8 @@
    "transcript": "",
    "asset": "1227982752591644",
    "sample_views": {
-    "video": 5
+    "video": 5,
+    "all": 3
    },
    "product_key": "node",
    "city": null
@@ -9293,7 +9648,8 @@
    "transcript": "",
    "asset": "1106169092411103",
    "sample_views": {
-    "video": 6
+    "video": 6,
+    "all": 4
    },
    "product_key": "phone_case",
    "city": null
@@ -9493,7 +9849,8 @@
    "transcript": "Apne naya iPhone 18 Pro mein sim dalne ke pehle yeh karo Original design flex karna hai? Yeh hai Stack Clear Case Anti-yellowing UV coating aur scratch proof body ke saath aapka phone hamesha naya lagega Premium feel ke liye [?] try karo Stack Leatherette Advanced vegan leather se bana hai. Sweat aur fingerprint resistant hai. Aur isme dedicated camera control button bhi milta hai Case ko aur smart banate hain Stack Wallet Stand ke saath Isme aata hai 3 cards holder. Aur iska precision hinge, portrait aur landscape dono views ko support karta hai Hands free jaana hai? Stack Lanyard attach karo Iska stack and lock mechanism aur adjustable cord aapko deta hai effortless aur stylish look Apne iPhone 18 Pro ko do ek ultimate wardrobe, DailyObjects se [?]. Aaj hi apna stack build karo",
    "asset": "3645451588962112",
    "sample_views": {
-    "video": 10
+    "video": 10,
+    "all": 5
    },
    "product_key": "phone_case",
    "city": null
@@ -10014,7 +10371,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "video": 21
+    "video": 21,
+    "all": 12
    },
    "product_key": "power_bank",
    "city": null
@@ -10063,7 +10421,8 @@
    "transcript": "",
    "asset": "1020831964388700",
    "sample_views": {
-    "video": 22
+    "video": 22,
+    "all": 9
    },
    "product_key": "phone_case",
    "city": null
@@ -10415,7 +10774,8 @@
    "transcript": "",
    "asset": "1442842164628257",
    "sample_views": {
-    "video": 29
+    "video": 29,
+    "all": 8
    },
    "product_key": "desk_organiser",
    "city": null
@@ -10464,7 +10824,8 @@
    "transcript": "",
    "asset": "1325260706458710",
    "sample_views": {
-    "video": 30
+    "video": 30,
+    "all": 16
    },
    "product_key": "power_bank",
    "city": null
@@ -11591,7 +11952,8 @@
    "transcript": "I have to get out the work and my phone is at 15%. I have to scan the menu at the cafe and my phone's almost there. And I'm sitting in the back of the car trying to figure out how to tell my auto driver that my phone gave up 10 minutes ago. So I recently got something to get me out of this school. My new look, it's the look for a bank by Jaili Optek. This one's 10,000 image capacity actually keeps me covered throughout the day. But but but, that's not the best part. If your clumsy like me, check this out. It's magnetic and it doesn't fall off. I can also watch my TV shows while my phone's charging to become the built-in stand. And with all those features, they even manage to give it looks. Like look how pretty. So now it goes wherever I go. And if you're like me, I'm looking you in.",
    "asset": "2124812691503179",
    "sample_views": {
-    "video": 23
+    "video": 23,
+    "all": 28
    },
    "product_key": "power_bank",
    "city": null
@@ -11738,7 +12100,8 @@
    "transcript": "Why does a wireless charging dock have a lamp? Alien objects are basically like, what if the dock was in a charger at all? What if it's just power and then you decide what snaps into it? Like a phone stand, an Apple Watch charger, a wireless charging puck, or a portable lamp. Lift the stand off the dock and it's a 7,800mAh power pack that also happens to be a stand, same object, two jobs. And that's the part worth noticing. If a phone stand can be two things and a lamp can sit on a charger, then the product isn't the dock, the slot is. Just think about it, what else lives on a desk that needs power that could also fit in a slot? Perhaps a speaker, a fan, a clock? That's what daily objects is doing because nothing in this design is stopping them. And that's what makes it an ecosystem, and not just a product.",
    "asset": "2183496545575815",
    "sample_views": {
-    "video": 26
+    "video": 26,
+    "all": 29
    },
    "product_key": "node",
    "city": null
@@ -11884,7 +12247,8 @@
    "transcript": "",
    "asset": "1813758996569275",
    "sample_views": {
-    "video": 29
+    "video": 29,
+    "all": 23
    },
    "product_key": "bags",
    "city": null
@@ -12079,7 +12443,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 3
+    "meme": 3,
+    "all": 7
    },
    "product_key": "bags",
    "city": null
@@ -12128,7 +12493,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 4
+    "meme": 4,
+    "all": 1
    },
    "product_key": "bags",
    "city": null
@@ -12177,7 +12543,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 5
+    "meme": 5,
+    "all": 10
    },
    "product_key": "gift_mix",
    "city": null
@@ -12275,9 +12642,796 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 7
+    "meme": 7,
+    "all": 2
    },
    "product_key": "bags",
+   "city": null
+  },
+  "1138848682392949": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "DO-c62",
+    "product": "Loft Charging Station, desk and table charger",
+    "one_line": "A colourful room set with an orange socket unit on a table and a woman with headphones on her phone, no words; the ad text says power can be part of your space.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1138848682392949",
+   "still": "images/1138848682392949.jpg",
+   "hook_text": "(no text on the image)",
+   "headline": "DailyObjects",
+   "body": "Power, made part of your space.\nCharge everything you need, without changing the way your space feels.\n\n[Loft Charging Station, DailyObjects, Design Essentials, Everyday Tech]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 7
+   },
+   "product_key": "charging_station",
+   "city": null
+  },
+  "2200317523864578": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Meet Ellipse. Leather Apple Watch Band",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c65",
+    "product": "Ellipse leather Apple Watch band",
+    "one_line": "A silent unboxing and wrist shots of the Ellipse leather Apple Watch band, one feature line at a time, ending on the logo.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 113,
+   "versions": 1,
+   "start_date": "2026-08-21",
+   "link": "https://www.facebook.com/ads/library/?id=2200317523864578",
+   "still": "videos/18566312812021790/still02_1s.jpg",
+   "hook_text": "Meet Ellipse. Leather Apple Watch Band",
+   "headline": "",
+   "body": "A classic, reimagined.\nBrings together the comfort of familiar and the edge of subtle elevations. \nThe Ellipse Leather Watch Band has an active fusion of hybrid materials, leather and silicone. It is designed for a gender-fluid fit with breathable comfort and a signature elliptical buckle.\n\nShop now on www.dailyobjects.com \n\n#EllipsebyDailyObjects #Applewatchband",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "18566312812021790",
+   "sample_views": {
+    "all": 6
+   },
+   "product_key": "watch_strap",
+   "city": null
+  },
+  "1572375814656028": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Morning walk with DailyObjects. Ft. Sand Pivot Orbit Fanny",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c66",
+    "product": "Pivot Orbit Fanny belt bag in Sand",
+    "one_line": "A silent hill-town morning walk and cafe stop with a sand belt bag, under a title card; the ad text is a first-person post.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 24,
+   "versions": 1,
+   "start_date": "2026-11-18",
+   "link": "https://www.facebook.com/ads/library/?id=1572375814656028",
+   "still": "videos/1825347975382019/still02_1s.jpg",
+   "hook_text": "Morning walk with DailyObjects. Ft. Sand Pivot Orbit Fanny",
+   "headline": "",
+   "body": "From morning walks to coffee dates ☕🤎 My everyday companion “the Pivot Orbit Fanny in Sand” by @dailyobjects_official . Love its minimal design and lightweight feel.\n.\nPerfect for carrying my everyday essentials 🤧\n.\n#dailyobjects #dailyobject #fanny",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1825347975382019",
+   "sample_views": {
+    "all": 11
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1616192873303098": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Apple Watch pe ab bhi gym band lagayi hai? Yeh gym band jaisi to stop right there.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "DO-c67",
+    "product": "Link Steel Apple Watch band",
+    "one_line": "A bearded presenter tells viewers to drop the gym band and shows the Link Steel band: 316L steel, no-tool sizing, magnetic clasp, 3000-plus adjustment test.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 45,
+   "versions": 1,
+   "start_date": "2026-10-28",
+   "link": "https://www.facebook.com/ads/library/?id=1616192873303098",
+   "still": "videos/17944821048104136/still02_1s.jpg",
+   "hook_text": "Apple Watch pe ab bhi gym band lagayi hai? Yeh gym band jaisi to stop right there. [?]",
+   "headline": "",
+   "body": "Your Apple Watch deserves better than a gym band.\nClean. Sharp. Timeless.\nThis is how a smartwatch turns into a style statement.\nLink Steel Apple Watch Band by DailyObjects.\nSteel Watch Band, Metal Watch Band, Apple Watch, New\r\nLaunch, Link\r\n#DailyObjects #LinkAppleWatchBand",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: from 28 s the machine text came back in another script and was romanised by hand; every line marked [?] is uncertain.) Apple Watch pe ab bhi gym band lagayi hai? Yeh gym band jaisi to stop right there. [?] Yeh hai DailyObjects ka Link Steel Apple Watch Band, aur yeh sirf band nahi, upgrade hai. [?] 316L stainless steel se bana, yeh tough bhi hai aur classy bhi. Yeh daily wear, long hours sab handle karta hai bina uncomfortable hue. [?] Iske elliptical links wrist ke saath move karte hain. Isliye jab aap move karte ho to yeh band aapke wrist se fight nahi karta. Aur result, light, smooth aur premium finish all day. Adjust karna, no tools, no drama. Bas slide karo, release karo, aur perfect fit ready. Magnetic clasp itna satisfying hai ki ek hi click mein lock ho jaata hai. [?] Aur lock hone ke baad aapki ghadi poora din secure rehti hai. [?] Aur haan, yeh band 3000 plus adjustments ke liye tested hai. [?] Matlab daily use ke liye bana hai, showpiece nahi hai. [?] Design iska sporty nahi hai, flashy nahi hai. [?] Yeh clean, sharp aur timeless hai. Office ho, meeting ho ya casual styling, with minimum jewellery. [?] Kisi occasion ya outfit se yeh limited nahi hota. [?] Agar aap chahte ho log aapki Apple Watch dekhein aur unka pehla reaction ho [?] Yeh band kaunsa hai? Toh yeh wahi band hai, Link Steel Apple Watch Band. [?] Once you switch, there is no going back.",
+   "asset": "17944821048104136",
+   "sample_views": {
+    "all": 13
+   },
+   "product_key": "watch_strap",
+   "city": null
+  },
+  "30407627875504575": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "BAG THAT CHECKS ALL",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "DO-c68",
+    "product": "Green backpack (unnamed)",
+    "one_line": "A stop-motion collage of one woman in many outfits with a green backpack, with the words BAG THAT CHECKS ALL; the song is not speech.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "production",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 8,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=30407627875504575",
+   "still": "videos/1131761466241919/still02_1s.jpg",
+   "hook_text": "BAG THAT CHECKS ALL",
+   "headline": "",
+   "body": "using this bag daily ft. @dailyobjects_official 😝🍏⭐️\n.\n.\n.\n.\n.\n#dailyobjects #backpack #outfitinspo #stopmotion #coolgirls [Backpack, outfits, inspo, cool, bandana, stop motion animation, mixed media]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1131761466241919",
+   "sample_views": {
+    "all": 14
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1151825213860714": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words; a burgundy Stack case spins in)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "DO-c69",
+    "product": "Stack cases for iPhone 18 Pro",
+    "one_line": "A wordless 3D film of ridged Stack cases in many colours; the ad text names Leatherette, Clear and new shades Fig and Lagoon.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 38,
+   "versions": 1,
+   "start_date": "2026-11-04",
+   "link": "https://www.facebook.com/ads/library/?id=1151825213860714",
+   "still": "videos/4736348893315153/still02_1s.jpg",
+   "hook_text": "(no words; a burgundy Stack case spins in)",
+   "headline": "",
+   "body": "So many Stacks.\nSo many ways to make it yours.\n\nRich Leatherette.\nClear, with a little colour.\nSignature in new shades you’ll love: Fig and Lagoon.\n\nPick one. Mix a few.\nOr Stack them all.\n\nShop on DailyObjects.com\n\n[ DailyObjects, iPhone 18 Pro,  Stack Leatherette, Stack Clear, Stack Ecosystem ]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "4736348893315153",
+   "sample_views": {
+    "all": 15
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "2384128955749962": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "creator",
+    "founder_evidence": "ad text: \"I promised @dailyobjects_official my firstborn after using the tech kit and the puft bag\" (first-person post crediting the brand handle; no partnership label)",
+    "hook": "story_open",
+    "hook_text": "Hi, I'm [name], and you've probably heard me introduce myself as a software engineer about 100 times.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c70",
+    "product": "Node modular wireless charging",
+    "one_line": "A software engineer describes the Node base with a phone stand, charging disc and watch stand as a tech Lego set and asks for comments to get the link.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 23,
+   "versions": 1,
+   "start_date": "2026-11-19",
+   "link": "https://www.facebook.com/ads/library/?id=2384128955749962",
+   "still": "../compare/mokobara-vs-dailyobjects/redacted/videos_1402671905273567_still02_1s.jpg",
+   "hook_text": "Hi, I'm [name], and you've probably heard me introduce myself as a software engineer about 100 times.",
+   "headline": "",
+   "body": "I promised @dailyobjects_official my firstborn after using the tech kit and the puft bag. Now they’ve got me sorted on charging too. At this point, I think we’re legally family😭💌 \n\nComment \"Link\" to get this!😋",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Hi, I'm [name], and you've probably heard me introduce myself as a software engineer about 100 times. And being one means struggling with quite a few devices. But my toughest job, you ask, is actually keeping everything charged. My phone, Apple Watch, AirPods, power bank, everything. And for this I've recently recruited the Node system by DailyObjects. It's essentially a modular wireless charging setup. There's a phone stand, a charging disc and a watch stand that you can add onto this base, everything just clicks. You can move the modules around, customise the arrangement, even detach and go, and the whole thing works with just one power cable. And if you're an Apple user, this is basically a neat tech Lego set. Let me know in the comments if you want the link. Okay, ciao.",
+   "asset": "1402671905273567",
+   "sample_views": {
+    "all": 17
+   },
+   "product_key": "node",
+   "city": null
+  },
+  "1162483513309310": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "After spending this much money on tech in 2026 alone, I can tell you that the best tech product you can buy is the one that is built around your life.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c71",
+    "product": "Node base, disc and lamp",
+    "one_line": "A reviewer opens on a spreadsheet of his tech spend, calls Node the best wireless charging system he has used, and says each module works alone; comment \"built\" for the link.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 12,
+   "versions": 1,
+   "start_date": "2026-11-30",
+   "link": "https://www.facebook.com/ads/library/?id=1162483513309310",
+   "still": "videos/1463022599319351/still02_1s.jpg",
+   "hook_text": "After spending this much money on tech in 2026 alone, I can tell you that the best tech product you can buy is the one that is built around your life.",
+   "headline": "",
+   "body": "You know, after spending a boat load of money on tech this year, here’s my tip: The best tech products are always the ones that can be built around your life. This wireless charging ecosystem from @dailyobjects_official is built on that principle. The video breaks down how it does that.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "After spending this much money on tech in 2026 alone, I can tell you that the best tech product you can buy is the one that's built around your life. And that's exactly why this is the best wireless charging system I have used so far. It achieves that by doing three things right. The third one is what ties it all together. This is the base, the block that everything fits onto. For now I needed something that sits on my bedside, so I built a setup that charges my phone while also giving me soft, cosy light while [?] But the second thing is I can build this out as my tech changes. If I buy an Apple Watch I can get the node to charge that Apple Watch and it will be charging right alongside my phone every night. Then what happens to the lamp? That's the third and the most beautiful thing. All these nodes are designed to work without the base as well. All of them come with a USB-C port, so the charging disc does not remain a part of the setup. I can just take it, connect it to another USB-C cable and use it [?], plus the lamp has its own battery along with the USB-C port. This is the Node charging ecosystem. If you want to build yours, just comment built and I will DM you the link.",
+   "asset": "1463022599319351",
+   "sample_views": {
+    "all": 18
+   },
+   "product_key": "node",
+   "city": null
+  },
+  "1151320140575336": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Your watch might be organised, but what about all the tech accessories you carry every day?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "DO-c72",
+    "product": "Vault Tech Organiser",
+    "one_line": "A reviewer asks about tech accessories, then shows the Vault pouch holding cables, adapters and earbuds, and calls it worth checking out.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 7,
+   "versions": 1,
+   "start_date": "2026-12-05",
+   "link": "https://www.facebook.com/ads/library/?id=1151320140575336",
+   "still": "videos/1465332635727024/still02_1s.jpg",
+   "hook_text": "Your watch might be organised, but what about all the tech accessories you carry every day?",
+   "headline": "",
+   "body": "A good watch completes the wrist. A well-organised EDC completes the setup. 🎒\n\nKeeping my everyday tech essentials organised with the DailyObjects Vault Tech Organiser. From cables and chargers to all those little accessories, everything finally has its place.\n\nClean, compact, and practical. Just how I like my everyday carry.\n\n#DailyObjects #TechOrganiser #EverydayCarry #EDCEssentials #TechAccessories GadgetEssentials DeskSetup TechLifestyle",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Your watch might be organised, but what about all the tech accessories you carry every day? This is the Vault tech organiser from DailyObjects and it's a pretty useful addition to my everyday carry. From charging cables and adapters to earbuds, power banks and memory cards, it keeps all the tech essentials in one place. With multiple compartments, everything stays neatly organised so you don't have to dig through your backpack every time. The ripstop metal [?] gives it a premium look while the compact design makes it easy to carry wherever you go. If you are someone who loves keeping your everyday carry organised, this one is definitely worth checking out.",
+   "asset": "1465332635727024",
+   "sample_views": {
+    "all": 19
+   },
+   "product_key": "tech_organiser",
+   "city": null
+  },
+  "2224674031788838": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "the smartest charger I've ever seen",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c73",
+    "product": "Node modular charger",
+    "one_line": "A silent aesthetic desk scene where a phone, watch and earbuds charge on one modular Node base under the caption \"the smartest charger I've ever seen\".",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 7,
+   "versions": 1,
+   "start_date": "2026-12-05",
+   "link": "https://www.facebook.com/ads/library/?id=2224674031788838",
+   "still": "videos/1916125166035527/still02_1s.jpg",
+   "hook_text": "the smartest charger I've ever seen",
+   "headline": "",
+   "body": "how is nobody talking about this? \nthis is actually proof that good design makes \nlife so much easier 🩶\n\nNode by @dailyobjects_official 🌟\n\n.\n\n.\n🏷️ \n#deskupgrade #charger #wirelesscharger #ugc #techvideos tech ugc wireless charger node smart charging for ios daily objects",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1916125166035527",
+   "sample_views": {
+    "all": 20
+   },
+   "product_key": "node",
+   "city": null
+  },
+  "2364917174244152": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Slow Day Recap ft Stack by DailyObjects",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c74",
+    "product": "Stack case with lanyard and stand, red",
+    "one_line": "A silent split-screen day recap in which a woman uses a red Stack case with a lanyard and a stand at a cafe, a desk and a garden.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 11,
+   "versions": 1,
+   "start_date": "2026-12-01",
+   "link": "https://www.facebook.com/ads/library/?id=2364917174244152",
+   "still": "videos/1465381061593811/still02_1s.jpg",
+   "hook_text": "Slow Day Recap ft Stack by DailyObjects",
+   "headline": "",
+   "body": "Stacks by @dailyobjects_official \n\nI love anything that makes everyday life a little easier, and this phone case with its strings and clever attachments does exactly that. Practical, functional and thoughtfully designed to keep up with everyday life, without having to compromise on style. Because practical is good, but practical AND stylish? That’s more like it. If it ain’t stylish, it ain’t coming with me! 😝🙈 \n\n#phonecase #iphone17 #dailyobjects #gadget #digital",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1465381061593811",
+   "sample_views": {
+    "all": 21
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "1459892455740458": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Guys, you know, I did a thing. I have managed to somehow obliterate my phone's charging port.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c75",
+    "product": "Stack ecosystem (Flex Stand, wallet, colour plates)",
+    "one_line": "A woman says she broke her charging port, so she needs a wireless case, then lists the Flex Stand, MagSafe wallet and colour plates.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-07",
+   "link": "https://www.facebook.com/ads/library/?id=1459892455740458",
+   "still": "videos/2324292268153698/still02_1s.jpg",
+   "hook_text": "Guys, you know, I did a thing. I have managed to somehow obliterate my phone's charging port.",
+   "headline": "",
+   "body": "Am I even sad about obliterating my charging port anymore? 🫠\n@dailyobjects_official",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "Guys, you know, I did a thing. I have managed to somehow obliterate my phone's charging port, and instead of doing the financially irresponsible thing of buying a new phone, I have now decided that I will only charge my phone wirelessly. Now obviously I need a MagSafe-compatible phone case and it also has to be pretty because I have my priorities straight. Enter the Stack ecosystem from DailyObjects, and just when I thought that I ordered a new phone case, turns out it comes with an entire personality. There's a Flex Stand that supervises me when I rage-write my scripts. A MagSafe wallet for when I'm feeling sad, sharp and broke, obviously. And these interchangeable colour plates? You're telling me I can give my phone a makeover without buying an entirely new case. As someone who considers changing her hair colour as a solution to most of her life's problems, this is revolutionary. Bye!",
+   "asset": "2324292268153698",
+   "sample_views": {
+    "all": 22
+   },
+   "product_key": "phone_case",
+   "city": null
+  },
+  "1122942750577487": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "ft. DailyObjects (no spoken words)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c76",
+    "product": "Beige magnetic power bank (not named in the video)",
+    "one_line": "A silent time-stamped day in my life with a beige magnetic power bank beside a watch and phone; the ad text tags a loop powerbank.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "product"
+    ],
+    "human_checked": false
+   },
+   "days": 11,
+   "versions": 1,
+   "start_date": "2026-12-01",
+   "link": "https://www.facebook.com/ads/library/?id=1122942750577487",
+   "still": "videos/1512492287471052/still02_1s.jpg",
+   "hook_text": "ft. DailyObjects (no spoken words)",
+   "headline": "",
+   "body": "just me doing all my favourite things, on a loop 🤍\n.\n.\n[a day in my life, loop powerbank, dailyobjects]",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1512492287471052",
+   "sample_views": {
+    "all": 24
+   },
+   "product_key": "power_bank",
+   "city": null
+  },
+  "2223798238516182": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "The more I learn about design, the harder it is to live with bad design.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c77",
+    "product": "Loft power strip, orange",
+    "one_line": "A woman says bad design is hard to live with, shows the orange Loft power strip replacing a cable tangle, and says it looks like home decor.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 12,
+   "versions": 1,
+   "start_date": "2026-11-30",
+   "link": "https://www.facebook.com/ads/library/?id=2223798238516182",
+   "still": "videos/1610407751101218/still02_1s.jpg",
+   "hook_text": "The more I learn about design, the harder it is to live with bad design.",
+   "headline": "",
+   "body": "plugging into better design w @dailyobjects_official 🔌⭐️‼️",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "The more I learn about design, the harder it is to live with bad design. My cluttered side table [?] ... had one thing that really bothered me [?]: The power strip. So this is the DailyObjects Loft power strip, which felt like the perfect update. It adds the perfect pop of colour, charges four devices at once [?] and genuinely looks like a piece of home decor rather than something that I need to hide, and I think that's what good design should do. So, [?] without destructing the space around it. So, little miss designer approves.",
+   "asset": "1610407751101218",
+   "sample_views": {
+    "all": 25
+   },
+   "product_key": "charging_station",
+   "city": null
+  },
+  "1134908429504092": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "I have been using this DailyObjects tote and honestly it has become my everyday bag.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c78",
+    "product": "Idyll tote, black quilted",
+    "one_line": "A woman voices over a pack-the-tote montage, saying it fits her laptop and essentials, is durable and water repellent.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 7,
+   "versions": 1,
+   "start_date": "2026-12-05",
+   "link": "https://www.facebook.com/ads/library/?id=1134908429504092",
+   "still": "videos/1819586825758081/still02_1s.jpg",
+   "hook_text": "I have been using this DailyObjects tote and honestly it has become my everyday bag.",
+   "headline": "",
+   "body": "my current favourite @dailyobjects_official \n\n#explore #fyp #bag #workbag #dailyobjects",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "I have been using this DailyObjects [?] tote and honestly it has become my everyday bag. I have carried it to work, coffee runs and pretty much everywhere. I love how much it fits, especially because I am someone who tends to carry many things. It has separate compartments for my laptop, smaller essentials and even water bottles, so I don't have to dig around for everything. The material feels really durable and it's water repellent too, which makes it perfect for everyday use. It's practical, spacious and goes with pretty much everything.",
+   "asset": "1819586825758081",
+   "sample_views": {
+    "all": 26
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "2675989416182885": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Power No Longer Has A Fixed Address.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c79",
+    "product": "Node base with swappable modules",
+    "one_line": "A silent studio film where a lamp is lifted off the Node base under the line \"Power No Longer Has A Fixed Address\" and modules are swapped.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 8,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=2675989416182885",
+   "still": "videos/1313497853875379/still02_1s.jpg",
+   "hook_text": "Power No Longer Has A Fixed Address.",
+   "headline": "",
+   "body": "",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1313497853875379",
+   "sample_views": {
+    "all": 27
+   },
+   "product_key": "node",
    "city": null
   }
  },

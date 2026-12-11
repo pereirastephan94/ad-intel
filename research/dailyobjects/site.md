@@ -89,3 +89,6 @@ Fetched 11 Dec 2026 with `curl -sS -L -A "Mozilla/5.0"`, tags stripped in Python
 
 Not checked: the Node ads (c70, c71, c73, c79; "one power cable", "the lamp has its own battery", "USB-C port" are spoken or shown only), the Stack ecosystem ads (c69, c74, c75; "Fig and Lagoon" shades, "colour plates"), the green backpack (c68, not named) and the beige power bank (c76, not named). Earlier checks in this file (Node, Stack, Loop) still stand; their prices were read on 3 Dec.
 
+
+## Re-read at the 83-ad build (11 Dec 2026, late)
+Same curl method, two pages the comparison plan quotes (200 each): the Idyll tote list (/tote-bags/lp?f=cid~1204,type~idyll-tote) still shows Idyll Tote ₹3,499 (₹4,499) and the Cardinal Love Idyll Tote Bag ₹3,499 (₹4,699); the Pivot Taiga page (/pivot-taiga-backpack-basalt/dp?f=pid~BSLT-PVOT-TAIGA-BACKPACK) still shows ₹4,499 (₹5,499). No change from the earlier 11 Dec reads.

@@ -4,7 +4,11 @@ Every series follows research/<brand>/concepts.md "Series and recurring devices"
 (the script stops if one differs). DailyObjects' c22 has no write-up, so its one ad is added by library id.
 Shared devices that cut across ideas are read in lines on the page and kept out of the leaning score:
 Mokobara's "Fridayest of Fridays" ad text (12 ads), DailyObjects' silent films, creator-style ad text
-and re-listed ads (3 pairs). Fifth version, 11 Dec 2026: Mokobara 75 ads in 42 ideas (8 image ads added from a meme view sorted by impressions), DailyObjects 67 ads in 64 ideas.
+and re-listed ads (3 pairs). Sixth version, 11 Dec 2026: Mokobara 75 ads in 42 ideas (8 image ads added from a meme view sorted by impressions), DailyObjects 83 ads
+in 79 ideas (15 new videos from an all-ads view sorted by impressions late on 11 Dec, and a re-run of the Loft carousel). The
+new DailyObjects sets follow concepts.md 'Added on 11 Dec' and extras.json: Node 7, watch bands 3, Loft 3; c69 joins the
+iPhone 18 set and c74 and c75 the Stack set by their landing pages. 'Product not named on screen' (5 new videos) cuts
+across products and is read in a line, not scored.
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -65,18 +69,22 @@ series = {
          "note": "Thirteen ads to five artists' case pages under The Art. The Artist. The Object.; eleven started 7 to 9 Dec 2026. Two artists speak on screen, one film is in Hindi, the rest are creator-style or silent."},
         {"name": "Loop power banks", "ads": by_c(cb, "DO", [17, 18, 19, 20, 21, 44, 47]) + [C22],
          "note": "Nine ads for one power bank, started 30 Sep to 9 Dec 2026: an 81-second creator test (re-listed on 8 Dec), a silent launch film that says India's 1st Qi2 Power Bank, monologues and silent demos; one has no write-up."},
-        {"name": "Stack ecosystem", "ads": by_c(cb, "DO", [12, 13, 14, 34, 36, 46, 48, 50]),
-         "note": "Eight ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days and silent films; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty."},
-        {"name": "iPhone 18 case set", "ads": by_c(cb, "DO", [6, 7, 8, 9, 10, 11, 55, 60, 61]),
-         "note": "Nine ads to the iPhone 18 collection, started 14 Sep to 9 Dec 2026: three brand films with no speech, four creator-style ads and two Stack Leatherette image carousels from 9 Dec."},
+        {"name": "Stack ecosystem", "ads": by_c(cb, "DO", [12, 13, 14, 34, 36, 46, 48, 50, 74, 75]),
+         "note": "Ten ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days, silent films, a silent day recap and a creator who broke her charging port; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty."},
+        {"name": "iPhone 18 case set", "ads": by_c(cb, "DO", [6, 7, 8, 9, 10, 11, 55, 60, 61, 69]),
+         "note": "Ten ads to the iPhone 18 collection, started 14 Sep to 9 Dec 2026: four brand films with no speech (one a wordless 3D case film), four creator-style ads and two Stack Leatherette image carousels from 9 Dec."},
         {"name": "Array desk organiser", "ads": by_c(cb, "DO", [24, 25, 26, 27, 38]),
          "note": "Four films for one organiser in red, slate grey, Sand and charcoal, plus a desk build that uses it, started 16 Oct to 9 Dec 2026."},
         {"name": "Pivot studio pack-ups", "ads": by_c(cb, "DO", [1, 2]),
-         "note": "Two silent studio films of a person packing a named Pivot backpack, live 125 and 91 days, the two oldest bag ads; the Taiga film was re-listed as a new ad on 7 Dec."},
+         "note": "Two silent studio films of a person packing a named Pivot backpack, live 125 and 91 days, the two oldest bag videos (an Idyll Tote image, 144 days, is older); the Taiga film was re-listed as a new ad on 7 Dec."},
         {"name": "Backpack creator films", "ads": by_c(cb, "DO", [41, 42, 53]),
          "note": "Three silent creator-style backpack clips for the backpacks page, a red Taiga, a black Taiga and an unnamed brown bag, started 7 and 8 Dec 2026."},
-        {"name": "Node ecosystem", "ads": by_c(cb, "DO", [23, 49, 57]),
-         "note": "Three ads to the Node pages: a silent launch film live 70 days, a presenter explainer and a creator review from December."},
+        {"name": "Node ecosystem", "ads": by_c(cb, "DO", [23, 49, 57, 70, 71, 73, 79]),
+         "note": "Seven ads to the Node pages: a silent launch film live 94 days, a presenter explainer and a creator review, then four new films started 19 Nov to 5 Dec, each on a different line (a tech Lego set, built around your life, the smartest charger, power with no fixed address); none states a price, a wattage or a battery size."},
+        {"name": "Apple Watch bands", "ads": by_c(cb, "DO", [51, 65, 67]),
+         "note": "Three ads to the watch-band pages: the earlier strap ad, a silent Ellipse leather unboxing live 113 days and a Hinglish Link Steel presenter live 45 days; none shows a price."},
+        {"name": "Loft charging station", "ads": by_c(cb, "DO", [62, 77]),
+         "note": "The Loft image carousel (107 days) re-run unchanged as a new ad on 11 Dec, and a creator video that calls it a power strip and captions 4 devices at once; the site names it a Loft Charging Station 65W."},
         {"name": "Split-screen case clips", "ads": by_c(cb, "DO", [10, 36, 52]),
          "note": "Three silent clips that set a case flat-lay beside outfit or travel footage, 2.5 to 15.8 seconds."},
         {"name": "Discount code", "ads": by_c(cb, "DO", [8, 17]),
@@ -93,8 +101,9 @@ series = {
 expect = {"Holiday Sale cards": 21, "Going Places sale ads": 7, "Belle Tote films": 4, "Beetle Toggle creator videos": 2,
           "Black Friday receipt series": 9, "24k Mokogram collection": 8, "Black Friday voice reviews": 5,
           "Model cards with a struck price": 5, "Catalogue placeholders": 8, "Whole-store sale, no product": 3,
-          "Artist collections": 13, "Loop power banks": 9, "Stack ecosystem": 8, "iPhone 18 case set": 9,
-          "Array desk organiser": 5, "Pivot studio pack-ups": 3, "Backpack creator films": 3, "Node ecosystem": 3,
+          "Artist collections": 13, "Loop power banks": 9, "Stack ecosystem": 10, "iPhone 18 case set": 10,
+          "Array desk organiser": 5, "Pivot studio pack-ups": 3, "Backpack creator films": 3, "Node ecosystem": 7,
+          "Apple Watch bands": 3, "Loft charging station": 3,
           "Split-screen case clips": 3, "Discount code": 3, "What's in my bag": 2, "Gifting pair": 2, "Briefcase catalogue cards": 2}
 for side in ("A", "B"):
     for s in series[side]:
