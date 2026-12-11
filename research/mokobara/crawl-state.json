@@ -105,6 +105,12 @@
    "sort": "total_impressions",
    "dir": "asc",
    "retry": 1
+  },
+  {
+   "media": "video",
+   "sort": "total_impressions",
+   "dir": "desc",
+   "retry": 1
   }
  ],
  "total": 73,
@@ -200,16 +206,20 @@
   "2026-12-11T00:17:03.287Z PAUSED: 59 unique ads of ~73",
   "2026-12-11T00:49:57.457Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":1} -> 0 ads (window total 23), 0 new, 59 unique of ~73",
   "2026-12-11T00:49:57.461Z stopping after 1 view(s) as asked",
-  "2026-12-11T00:49:57.461Z PAUSED: 59 unique ads of ~73"
+  "2026-12-11T00:49:57.461Z PAUSED: 59 unique ads of ~73",
+  "2026-12-11T02:56:29.932Z   video 2345251759622906 ok (16.6s, 8 stills)",
+  "2026-12-11T02:56:38.101Z   video 3546245215554315 ok (31.8s, 16 stills)",
+  "2026-12-11T02:56:50.063Z   video 2769144623485100 ok (26.6s, 16 stills)",
+  "2026-12-11T02:56:58.966Z   video 1138125292560004 ok (21.6s, 16 stills)",
+  "2026-12-11T02:57:07.236Z   video 1112298828467690 ok (35.2s, 16 stills)",
+  "2026-12-11T02:57:17.725Z   video 1174351468325328 ok (35.2s, 16 stills)",
+  "2026-12-11T02:57:25.883Z   video 1923300101546785 ok (16s, 10 stills)",
+  "2026-12-11T02:57:25.884Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"desc\",\"retry\":1} -> 22 ads (window total 22), 8 new, 67 unique of ~73",
+  "2026-12-11T02:57:25.886Z stopping after 1 view(s) as asked",
+  "2026-12-11T02:57:25.886Z PAUSED: 67 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "video",
-   "sort": "total_impressions",
-   "dir": "desc",
-   "retry": 1
-  },
   {
    "media": "video",
    "sort": "total_impressions",
