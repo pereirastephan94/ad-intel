@@ -1,179 +1,83 @@
 {
  "A": {
-  "verdict": "In bonds, Wint Wealth runs 30 of 30 ads, 11 on one promise, second income; you run 8 of 33. Your edge: Papa Explaining, 200 days live across three products.",
+  "verdict": "On bonds, Wint Wealth runs 11 of its 30 ads as images; you run none. Your edge: one idle-money script carries 8 of your 11 bond ads.",
   "plan": {
    "focus": {
-    "title": "Make Papa Explaining your bond workhorse.",
-    "why": "The series is 6 of your 33 ads, re-cut for bonds, FDs and RD; its bond episode is your longest-running ad at 200 days. Wint Wealth runs no titled character series in its 30.",
-    "basis": "series:A:Papa Explaining",
+    "title": "Shoot a fourth take of your idle-money bond script, led by 9 to 12%.",
+    "why": "8 of your 11 bond ads use this one script, three performers since 5 Aug. The 9 Dec take says \"up to 12%\" aloud; its own strip says 9-12%.",
+    "basis": "series:A:Idle-money bonds script, three performers",
     "evidence": "strong",
-    "effort": "Medium",
-    "first_test": "Two new bond episodes, 45 seconds each: \"what if the company cannot pay\" and \"what is a 3 month bond\".",
+    "effort": "Low",
+    "first_test": "Same script, new presenter, 45 s: say \"9 se 12 percent tak\" with tenure, and that a sale needs a buyer.",
     "script": 1
    },
    "start": [
     {
-     "title": "Answer Wint Wealth's second-income video with a drawn bond explainer.",
-     "why": "Its \"second income from 10,000\" video runs as 6 ads with 11 versions, its most-used idea; the promise covers 11 of its 30 ads. Your idle-money script runs 5.",
-     "basis": "idea:B:WW-c10",
+     "title": "Answer Wint Wealth's Monthly Interest cards with bond image ads.",
+     "why": "9 of its 11 image ads say Monthly Interest, and its 30 ads ranked highest by impressions include 11 images. All 11 of your bond ads are video.",
+     "basis": "series:B:Earn Monthly Interest image set",
      "evidence": "strong",
      "effort": "Low",
-     "first_test": "A presenter draws one bond on paper: money out, interest back, principal at maturity; 40 seconds, Hinglish.",
+     "first_test": "Three cards: payout schedule as the largest text, 9-12% with tenure readable, broker line at the foot."
+    },
+    {
+     "title": "Shoot a Papa Explaining bond episode on the buyer question.",
+     "why": "Its bond film has run 200 days in 2 ads, the longest-running bond ad in either sample (Wint Wealth's longest: 193). The series is 7 of your 63 ads.",
+     "basis": "idea:A:SM-c14",
+     "evidence": "strong",
+     "effort": "Medium",
+     "first_test": "45 s episode: the son asks \"bech na paaye toh?\"; Papa explains the buyer rule and maturity.",
+     "script": 2
+    },
+    {
+     "title": "Answer second income with one bond's payout dates.",
+     "why": "Second income carries 11 of Wint Wealth's 30 ads in five ideas; none of your 11 bond ads promises it.",
+     "basis": "series:B:Second source of income",
+     "evidence": "strong",
+     "effort": "Low",
+     "first_test": "Presenter holds the app to camera: one bond's payout dates, tenure and rate, 40 s, Hinglish.",
      "script": 3
-    },
-    {
-     "title": "Put bonds into image ads.",
-     "why": "Wint Wealth runs 11 bond image ads, 9 of them product-or-people cards; all 8 of your bond ads are video.",
-     "basis": "row:I2",
-     "evidence": "moderate",
-     "effort": "Low",
-     "first_test": "Three cards: one promise as the largest text, [your rate range] with tenure in readable print, the broker line at the foot."
-    },
-    {
-     "title": "Try an app walkthrough, which neither of you runs.",
-     "why": "Product or app demo is 0 of your 8 bond videos and 0 of Wint Wealth's 19.",
-     "basis": "row:V3",
-     "evidence": "thin",
-     "effort": "Low",
-     "first_test": "Screen recording with voice: open Bonds, filter a tenure, read rate, rating and payout date; 30 seconds.",
-     "script": 4
     }
    ],
    "stop": [
     {
-     "title": "Fix the figures your ads disagree on.",
-     "why": "The lounge-card FD rate is 8.5%, 8.10% or 8%; users 50 or 60 lakh (site: 60 lakh); money invested 7,000 or 11,000 crore.",
-     "basis": "contradictions:A",
-     "first_test": "One fact sheet for every script ([your user count], [your FD rate]); recut the three lounge-card videos first."
+     "title": "Stop showing a senior-citizen rate as QTOPFD1Q.",
+     "why": "In 15 of your 63 ads the end-card small print says the 8.50% is a Senior Citizen rate; no voice says so, and five RD films end on an FD label.",
+     "basis": "ads:1905137347588517,1501556755168336,4656155021378284,1803160760774917,1862308931769531,1849296963075257,2326904344601231,1702488834906758,1422041222644076,2826793054387425,1696884795431012,1414345880897775,1019096030980624,1044985944652867,991125217069138",
+     "effort": "Low",
+     "first_test": "Say \"senior citizen, [bank], [tenure]\" beside the rate in voice and card; RD films get an RD rate card."
     },
     {
-     "title": "Stop quoting 9 to 12% over app screens that show less.",
-     "why": "The Papa bond episode says up to 9 to 12% while its own app screen lists 8.00% to 9.75%; your bond page title says \"Guaranteed Returns\".",
-     "basis": "ads:1359085176241049",
-     "first_test": "Quote the range from the live bond list on the day of the edit, with \"up to\", tenure and the disclaimer on screen."
+     "title": "Say \"after 7 days, with a penalty\" where the voice says any time.",
+     "why": "Six December RD films say pause or withdraw any time; your RD page says withdrawal is \"anytime after 7 days of booking\" minus a penalty, and never says pause.",
+     "basis": "ads:1905137347588517,2351990155577848,1501556755168336,2277528889485468,1100169983001085,1422473243018979",
+     "effort": "Low",
+     "first_test": "Re-voice the six lines: \"7 din baad kabhi bhi nikaal sakte ho, penalty ke saath\"; keep the small print."
     }
    ]
   },
-  "workhorse_read": "You spread 33 ads over 24 ideas and lean on a series, Papa Explaining. Wint Wealth leans on one promise: second income carries 11 of its 30, and one video carries 6.",
-  "now_read": "4 of your 8 bond ads launched since 20 October, all person to camera, and both Nani Tuitions ads on 2 November. Wint Wealth launched 20 of its 30 on 7 and 8 October and 1 in the last 30 days.",
+  "workhorse_read": "You spread 63 ads over 41 ideas and lean on series: RD as the SIP of FDs (13 ads), Papa Explaining (7) and the idle-money bond script (8). Wint Wealth leans on one promise: second income carries 11 of its 30, one film 6.",
+  "now_read": "30 of your 63 ads started 1 to 10 Dec: 13 RD, 8 card, 6 FD and 3 a new idle-money bond take. Wint Wealth's newest sampled ad started 5 Nov, and its views returned none on 11 Dec.",
   "india_read": [
-   "Language: you speak Hinglish in all 30 videos and Wint Wealth in 16 of 19; all 11 of its image ads are in English, as are your 3.",
-   "Timing: Wint Wealth launched 20 of 30 on 7 and 8 October, a month before Diwali; you launched 14 of 33 across October and still run 3 from May.",
-   "Destination: both send every sampled ad to the app store; neither uses WhatsApp, a lead form or a web page."
+   "Language: video, you speak Hinglish in all 60 and Wint Wealth in 16 of 19 (3 in English); image, all 3 of yours and all 11 of its are in English.",
+   "Timing: Wint Wealth started 20 of its 30 on 7 and 8 Oct 2026, a month before Diwali (8 Nov); you started 30 of 63 on 1 to 10 Dec, after it, and your oldest two started 4 May.",
+   "Destination: every sampled ad of both brands opens an app store listing (Google Play or the App Store); none uses a web page, WhatsApp or a form."
   ],
   "scripts": [
    {
-    "title": "A recurring character series: Papa Explaining, bond episodes",
-    "persona": "The 25 to 35 year old son or daughter who looks after the family's money questions and asks a parent what a bond really is.",
-    "why": "Papa Explaining is your workhorse: 6 ads, 8 versions, re-cut for bonds, FDs and RD, and its bond episode has run 200 days. Wint Wealth runs no titled character series in its 30 ads.",
+    "title": "The idle-money bond script, fourth take: same words, 9 to 12%, the buyer rule said aloud",
+    "persona": "Salaried, 28 to 40, keeps a few lakh in a savings account as an emergency fund and knows it earns little.",
+    "why": "This one script carries 8 of your 11 bond ads, told by three performers since 5 Aug; the 9 Dec take says \"up to 12% per annum fixed returns\" while its own strip says 9-12%.",
     "evidence_ads": [
-     "1359085176241049",
-     "1690045142234207",
-     "2029258324332952"
+     "1183267224436441",
+     "1318322580372486",
+     "3115844495284358"
     ],
-    "format": "Scene or story, vertical 9:16, same cast and sofa set, title card \"Papa Explaining\"",
+    "format": "Person to camera, phone, vertical, one presenter, captions on (your bond workhorse format)",
     "length": "45 seconds",
     "language": "Hinglish",
     "openings": [
-     "Papa, company ne paise wapas nahi diye toh?",
-     "Papa, yeh 3 mahine wala bond kya hota hai?",
-     "Papa, FD aur bond mein farak kya hai?"
-    ],
-    "beats": [
-     {
-      "t": "0-3 s",
-      "beat": "Hook",
-      "note": "Son asks one worried question, caption repeats it."
-     },
-     {
-      "t": "3-10 s",
-      "beat": "Problem",
-      "note": "Why the worry is fair: you are lending to a company."
-     },
-     {
-      "t": "10-22 s",
-      "beat": "Mechanism",
-      "note": "Papa explains rating, secured, and what happens at maturity, with a friend-loan analogy."
-     },
-     {
-      "t": "22-30 s",
-      "beat": "Proof",
-      "note": "App screen: rating, tenure and payout date shown for one real bond."
-     },
-     {
-      "t": "30-38 s",
-      "beat": "Offer",
-      "note": "Bonds from [your minimum], rates up to [your rate range], tenure on screen."
-     },
-     {
-      "t": "38-45 s",
-      "beat": "Call to action",
-      "note": "Download Stable Money, open Bonds. Disclaimer read and on screen."
-     }
-    ],
-    "script": [
-     {
-      "t": "0-3 s",
-      "voice": "Son: Papa, company ne paise wapas nahi diye toh?",
-      "screen": "Caption: \"Company ne paise wapas nahi diye toh?\" Title card: Papa Explaining."
-     },
-     {
-      "t": "3-10 s",
-      "voice": "Papa: Sahi sawaal hai. Bond mein tu company ko paise udhaar deta hai, toh pehle dekhna padta hai ki company kaisi hai.",
-      "screen": "Papa puts the newspaper down."
-     },
-     {
-      "t": "10-22 s",
-      "voice": "Papa: Har bond ki rating hoti hai. Secured bond mein company ki property ke against paisa hota hai. Tenure khatam, toh tera original paisa wapas.",
-      "screen": "Captions: \"Rating\" / \"Secured\" / \"Paisa wapas at maturity\"."
-     },
-     {
-      "t": "22-30 s",
-      "voice": "Papa: Yeh dekh, app pe har bond ke saath rating, tenure aur payment date pehle se likhi hai.",
-      "screen": "Phone screen: one bond with rating, tenure, payout date. Blur nothing the voice mentions."
-     },
-     {
-      "t": "30-38 s",
-      "voice": "Son: Aur shuru kitne se? Papa: [your minimum] se. Returns up to [your rate range], par risk samajh ke.",
-      "screen": "Text: \"Start from [your minimum]\" / \"Up to [your rate range] p.a. | Tenure [x] months\"."
-     },
-     {
-      "t": "38-45 s",
-      "voice": "Papa: Stable Money app download kar, Bonds section khol. Fixed returns guaranteed nahi hote, documents padh ke invest karna.",
-      "screen": "End card plus disclaimer and broker strip."
-     }
-    ],
-    "on_screen": "Keep the \"Papa Explaining\" title card and the son's question as a caption in the first frame, as in the running episodes.",
-    "end_card": "Stable Money logo, \"Bonds from [your minimum]\", \"Up to [your rate range] p.a.\" with tenure, broker name and SEBI number, risk line.",
-    "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
-     "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
-    ],
-    "measure": [
-     "Hold to 3 seconds and to 15 seconds against your current control ad",
-     "Click-through to the app store, and installs",
-     "First bond purchase within 7 days of install, and cost per first purchase",
-     "Comments asking the question the script answers (a sign the hook landed on the right worry)"
-    ]
-   },
-   {
-    "title": "Persona-led scripts for the salaried saver with idle money in a savings account",
-    "persona": "Salaried, 28 to 40, keeps a few lakh in a savings account as an emergency fund and knows it is earning little.",
-    "why": "Your idle-money script already runs as 5 ads with two presenters, 107 days for the oldest; Wint Wealth's nearest promise, second income, carries 11 of its 30 ads.",
-    "evidence_ads": [
-     "1318322580372486",
-     "3115844495284358",
-     "1065702466447240"
-    ],
-    "format": "Person to camera, phone, vertical, one presenter, captions on",
-    "length": "40 seconds",
-    "language": "Hinglish",
-    "openings": [
-     "Aapke savings account mein jo paisa pada hai, woh kya kar raha hai?",
+     "Aapke account mein kuch idle paise pade hain, jo na invest ho rahe hain, na use ho rahe hain.",
      "Emergency fund savings mein rakha hai? Ek baar yeh dekh lo.",
      "Salary aayi, kharch hua, baaki paisa? Wahin pada hai na."
     ],
@@ -181,75 +85,75 @@
      {
       "t": "0-3 s",
       "beat": "Hook",
-      "note": "Call out the idle balance, presenter holds the phone with a banking app (no real balance)."
+      "note": "The idle-money line, as in all three takes; caption \"IDLE\"."
      },
      {
-      "t": "3-10 s",
+      "t": "3-12 s",
       "beat": "Problem",
-      "note": "Savings rate against what idle money could earn, no named bank."
+      "note": "Savings interest is low; keep the emergency part, look at the rest."
      },
      {
-      "t": "10-22 s",
+      "t": "12-24 s",
       "beat": "Mechanism",
-      "note": "Keep part as emergency money, move part into short-term bonds; what a bond is in one line."
+      "note": "What a bond is in one line; payout schedule and tenure as the app shows them."
      },
      {
-      "t": "22-30 s",
-      "beat": "Proof",
-      "note": "SEBI registered broker strip; tenure options shown on the app."
-     },
-     {
-      "t": "30-36 s",
+      "t": "24-34 s",
       "beat": "Offer",
-      "note": "From [your minimum], up to [your rate range], [your tenure options]."
+      "note": "From [your minimum], 9 to 12% range said in full, with tenure."
      },
      {
-      "t": "36-40 s",
+      "t": "34-40 s",
+      "beat": "Catch",
+      "note": "Sell before maturity only if a buyer is there, at the rate of the day."
+     },
+     {
+      "t": "40-45 s",
       "beat": "Call to action",
-      "note": "Download, open Bonds, disclaimer."
+      "note": "Download, open Bonds; disclaimer read."
      }
     ],
     "script": [
      {
       "t": "0-3 s",
-      "voice": "Aapke savings account mein jo paisa pada hai, woh kya kar raha hai?",
-      "screen": "Caption: \"Idle paisa kya kar raha hai?\""
+      "voice": "Aapke account mein kuch idle paise pade hain, jo na invest ho rahe hain, na use ho rahe hain.",
+      "screen": "Caption: \"IDLE: not invested, not spent\"."
      },
      {
-      "t": "3-10 s",
-      "voice": "Emergency ke liye rakha hai, theek hai. Par uska ek hissa saalon se wahin pada hai, aur savings ka interest bahut kam hai.",
-      "screen": "Caption: \"Savings interest: [your bank's rate]\""
+      "t": "3-12 s",
+      "voice": "Emergency ke liye rakha hai, theek hai. Par us paise ka ek hissa saalon se wahin pada hai, aur savings ka interest kam hai.",
+      "screen": "Caption: \"Savings interest: [your bank's rate]\"."
      },
      {
-      "t": "10-22 s",
-      "voice": "Emergency wala paisa wahin rehne do. Baaki ka ek hissa short-term bonds mein socho. Bond matlab aap company ko udhaar dete ho, woh fixed interest deti hai aur tenure ke end pe paisa wapas.",
-      "screen": "Two blocks: \"Emergency fund\" / \"Short-term bonds\"."
+      "t": "12-24 s",
+      "voice": "Bond matlab aap company ko udhaar dete ho; woh aapko [payout schedule] interest deti hai, aur tenure ke end pe aapka paisa wapas.",
+      "screen": "App screen: one bond with rating, tenure, payout schedule."
      },
      {
-      "t": "22-30 s",
-      "voice": "Stable Money pe bonds SEBI registered broker ke through milte hain, aur tenure pehle se pata hota hai.",
-      "screen": "App screen: bond list with tenure. Broker strip at the foot."
+      "t": "24-34 s",
+      "voice": "Stable Money app pe bonds [your minimum] se shuru, 9 se 12 percent tak ke fixed returns, alag alag tenure ke saath.",
+      "screen": "Text: \"9-12% p.a. | [tenure] | from [your minimum]\". Broker strip."
      },
      {
-      "t": "30-36 s",
-      "voice": "Shuruaat [your minimum] se, returns up to [your rate range] per annum.",
-      "screen": "Text: \"From [your minimum] | Up to [your rate range] p.a. | [tenure]\""
+      "t": "34-40 s",
+      "voice": "Aur beech mein paise chahiye toh bech sakte ho, agar buyer mile, us din ke rate pe.",
+      "screen": "Caption: \"Sale before maturity: subject to a buyer\"."
      },
      {
-      "t": "36-40 s",
-      "voice": "Stable Money download karo, Bonds section dekho. Fixed returns guaranteed nahi hote.",
-      "screen": "End card plus disclaimer."
+      "t": "40-45 s",
+      "voice": "Stable Money download karo, Bonds section kholo. Fixed returns guaranteed nahi hote. Bonds mein credit risk hota hai; documents padh ke invest karein.",
+      "screen": "End card, disclaimer, SEBI strip."
      }
     ],
-    "on_screen": "Never show a real person's balance. One caption per line of speech.",
-    "end_card": "\"Idle paisa, ab bonds mein\", from [your minimum], up to [your rate range] p.a. with tenure, broker strip, risk line.",
+    "on_screen": "Keep the \"IDLE\" caption from the first take so the series reads as one; never show a real person's balance.",
+    "end_card": "\"stable bonds\", 9-12% p.a. with tenure, from [your minimum], broker name and SEBI number, risk line.",
     "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
      "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
     ],
     "measure": [
      "Hold to 3 seconds and to 15 seconds against your current control ad",
@@ -259,95 +163,95 @@
     ]
    },
    {
-    "title": "Your answer to Wint Wealth's workhorse: draw one bond on paper, to camera",
-    "persona": "A first-time bond buyer who has seen \"9 to 12%\" in feeds and wants to know where the money goes and when it comes back.",
-    "why": "Wint Wealth's \"second income from 10,000\" video, a woman drawing a bond in a notebook, runs as 6 ads with 11 versions, its most-used idea; you have no drawn explainer.",
+    "title": "Papa Explaining, bond episode: \"bech na paaye toh?\"",
+    "persona": "The 25 to 35 year old son or daughter who handles the family's money questions and asks a parent what a bond really is.",
+    "why": "Papa Explaining is 7 of your 63 ads across bonds, FDs and RD; its bond film has run 200 days, the longest-running bond ad in either sample. Its son already asks \"bonds mein paise atak to nahi jaate?\"",
     "evidence_ads": [
-     "1608750657392609",
-     "1065702466447240",
-     "2876298779421455"
+     "1359085176241049",
+     "1690045142234207",
+     "2029258324332952"
     ],
-    "format": "Person to camera with a notebook or whiteboard, phone, vertical",
-    "length": "40 seconds",
+    "format": "Scene or story, vertical 9:16, same cast and set, title card \"Papa Explaining\"",
+    "length": "45 seconds",
     "language": "Hinglish",
     "openings": [
-     "Bond mein paisa jaata kahan hai? Ek page pe samjhata hoon.",
-     "9 se 12 percent suna hai? Pehle yeh drawing dekho.",
-     "Ek bond, ek page, 40 second."
+     "Papa, bond beech mein bechna pada aur koi kharidne wala nahi mila toh?",
+     "Papa, yeh 12% wala bond hai na?",
+     "Papa, FD aur bond mein farak kya hai?"
     ],
     "beats": [
      {
       "t": "0-3 s",
       "beat": "Hook",
-      "note": "Pen on blank page, the question as caption."
+      "note": "Son asks one worried question; caption repeats it; title card."
      },
      {
       "t": "3-12 s",
+      "beat": "Answer",
+      "note": "Papa: a sale before maturity needs a buyer, at the day's rate."
+     },
+     {
+      "t": "12-24 s",
       "beat": "Mechanism",
-      "note": "Draw: you, the company, the money going, interest coming back, principal at maturity."
+      "note": "Hold to maturity and the money comes back; rating and secured tag on the app."
      },
      {
-      "t": "12-22 s",
-      "beat": "Problem",
-      "note": "What can go wrong: the company can delay or default, so read the rating and whether it is secured."
-     },
-     {
-      "t": "22-30 s",
+      "t": "24-34 s",
       "beat": "Proof",
-      "note": "Hold the phone to camera: one bond with rating, tenure and payout schedule."
+      "note": "App screen: one bond's rate, tenure and payout date, as shown that day."
      },
      {
-      "t": "30-36 s",
+      "t": "34-40 s",
       "beat": "Offer",
-      "note": "From [your minimum]; rates up to [your rate range]; one tenure stated."
+      "note": "From [your minimum]; 9 to 12% range with tenure."
      },
      {
-      "t": "36-40 s",
+      "t": "40-45 s",
       "beat": "Call to action",
-      "note": "Download, Bonds tab, disclaimer."
+      "note": "Download, Bonds section; disclaimer."
      }
     ],
     "script": [
      {
       "t": "0-3 s",
-      "voice": "Bond mein paisa jaata kahan hai? Ek page pe samjhata hoon.",
-      "screen": "Blank page, pen. Caption repeats the line."
+      "voice": "Son: Papa, bond beech mein bechna pada aur koi kharidne wala nahi mila toh?",
+      "screen": "Title card \"Papa Explaining\"; caption of the question."
      },
      {
       "t": "3-12 s",
-      "voice": "Yeh aap. Yeh company. Aap company ko paisa udhaar dete ho, company aapko har [payout period] interest deti hai, aur tenure ke end pe aapka paisa wapas.",
-      "screen": "Drawing: arrows for money out, interest back, principal back."
+      "voice": "Papa: Sahi sawaal. Maturity se pehle bechna ho toh buyer chahiye, aur us din ka rate lagta hai. Isliye utna hi daalo jitna tenure tak ruk sako.",
+      "screen": "Caption: \"Sale before maturity: subject to a buyer\"."
      },
      {
-      "t": "12-22 s",
-      "voice": "Risk kya hai? Company late kar sakti hai ya default kar sakti hai. Isliye do cheezein dekho: rating, aur bond secured hai ya nahi.",
-      "screen": "Write \"Rating\" and \"Secured?\" on the page."
+      "t": "12-24 s",
+      "voice": "Papa: Tenure tak ruke toh interest milta rehta hai aur end pe original paisa wapas. Rating aur secured hai ya nahi, yeh pehle dekho.",
+      "screen": "Captions: \"Rating\" / \"Secured?\" / \"Paisa wapas at maturity\"."
      },
      {
-      "t": "22-30 s",
-      "voice": "Stable Money app pe har bond ke saath rating, tenure aur payout schedule likha hota hai. Yeh dekho.",
-      "screen": "Phone to camera: one bond, rating, tenure, payout."
+      "t": "24-34 s",
+      "voice": "Papa: Yeh dekh, app pe har bond ke saath rate, tenure aur payment date likhi hai.",
+      "screen": "Phone: one bond, rate and tenure as listed on the day of the edit."
      },
      {
-      "t": "30-36 s",
-      "voice": "[your minimum] se shuru, returns up to [your rate range] per annum.",
-      "screen": "Text: \"From [your minimum] | Up to [your rate range] p.a. | [tenure]\""
+      "t": "34-40 s",
+      "voice": "Son: Aur shuru kitne se? Papa: [your minimum] se. Rates 9 se 12 percent tak, tenure ke hisaab se.",
+      "screen": "Text: \"9-12% p.a. | [tenure] | from [your minimum]\"."
      },
      {
-      "t": "36-40 s",
-      "voice": "Download Stable Money, Bonds section kholo. Fixed returns guaranteed nahi hote.",
-      "screen": "End card plus disclaimer and broker strip."
+      "t": "40-45 s",
+      "voice": "Papa: Stable Money app download kar, Bonds section khol. Fixed returns guaranteed nahi hote. Bonds mein credit risk hota hai; documents padh ke invest karein.",
+      "screen": "End card, disclaimer, SEBI strip."
      }
     ],
-    "on_screen": "Name the payout period you show on the app (monthly, quarterly, at maturity); do not say monthly over a bond that pays otherwise.",
-    "end_card": "Drawing still with the logo, from [your minimum], up to [your rate range] p.a. and tenure, risk line.",
+    "on_screen": "Keep the title card and the son's question as a caption in the first frame, as in the running episodes.",
+    "end_card": "Logo, \"Bonds from [your minimum]\", 9-12% p.a. with tenure, broker name and SEBI number, risk line.",
     "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
      "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
     ],
     "measure": [
      "Hold to 3 seconds and to 15 seconds against your current control ad",
@@ -357,11 +261,99 @@
     ]
    },
    {
-    "title": "App walkthrough scripts: pick a bond on screen in 30 seconds",
+    "title": "Answer \"second income\": one bond's payout dates, read off the app",
+    "persona": "Salaried, 26 to 40, who has seen Wint Wealth's \"second source of income\" ads and wants to know what lands in the account, and when.",
+    "why": "Second income carries 11 of Wint Wealth's 30 ads in five ideas; its lead film (6 ads, 11 versions) opens \"10,000 rs se kaise second source of income banate [?] hain?\" None of your 11 bond ads promises a second income.",
+    "evidence_ads": [
+     "1608750657392609",
+     "1065702466447240",
+     "1953272729391464"
+    ],
+    "format": "Person to camera holding the phone to the lens, vertical, captions",
+    "length": "40 seconds",
+    "language": "Hinglish",
+    "openings": [
+     "Second income ka matlab: kis date ko kitna aayega. Yeh dekho.",
+     "Har mahine interest? Pehle payout date dekho.",
+     "Bond se income kab aati hai? App pe likha hota hai."
+    ],
+    "beats": [
+     {
+      "t": "0-3 s",
+      "beat": "Hook",
+      "note": "The promise turned into a date: phone held up."
+     },
+     {
+      "t": "3-14 s",
+      "beat": "Mechanism",
+      "note": "Payout schedule differs by bond: monthly, quarterly or at maturity."
+     },
+     {
+      "t": "14-26 s",
+      "beat": "Proof",
+      "note": "One bond on screen: payout dates, tenure, rate."
+     },
+     {
+      "t": "26-34 s",
+      "beat": "Offer",
+      "note": "From [your minimum]; 9 to 12% range."
+     },
+     {
+      "t": "34-40 s",
+      "beat": "Call to action",
+      "note": "Download, Bonds; disclaimer."
+     }
+    ],
+    "script": [
+     {
+      "t": "0-3 s",
+      "voice": "Second income ka matlab: kis date ko kitna aayega. Yeh dekho.",
+      "screen": "Phone to lens; caption \"Kab aur kitna?\"."
+     },
+     {
+      "t": "3-14 s",
+      "voice": "Har bond alag hai. Kisi mein interest har mahine aata hai, kisi mein har teen mahine, kisi mein end pe.",
+      "screen": "Three tags: Monthly / Quarterly / At maturity."
+     },
+     {
+      "t": "14-26 s",
+      "voice": "Is bond mein [payout schedule] interest, tenure [tenure], aur rate [rate shown that day]. Dates pehle se likhi hain.",
+      "screen": "App: payout calendar of one bond."
+     },
+     {
+      "t": "26-34 s",
+      "voice": "Stable Money pe bonds [your minimum] se, 9 se 12 percent tak.",
+      "screen": "Text: \"9-12% p.a. | [tenure] | from [your minimum]\"."
+     },
+     {
+      "t": "34-40 s",
+      "voice": "Bonds section kholo, dates dekho, phir decide karo. Fixed returns guaranteed nahi hote. Bonds mein credit risk hota hai; documents padh ke invest karein.",
+      "screen": "End card, disclaimer, SEBI strip."
+     }
+    ],
+    "on_screen": "Say \"monthly\" only over a bond the app shows paying monthly; record on the day of the edit.",
+    "end_card": "\"Kab aur kitna, pehle se pata\", logo, 9-12% p.a. with tenure, risk line, broker strip.",
+    "compliance": [
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
+    ],
+    "measure": [
+     "Hold to 3 seconds and to 15 seconds against your current control ad",
+     "Click-through to the app store, and installs",
+     "First bond purchase within 7 days of install, and cost per first purchase",
+     "Comments asking the question the script answers (a sign the hook landed on the right worry)"
+    ]
+   },
+   {
+    "title": "App walkthrough: pick a bond on screen in 30 seconds",
     "persona": "Someone who already uses the app for an FD, RD or the card and has never opened the Bonds tab.",
-    "why": "Product or app demo is open ground: 0 of your 8 bond videos and 0 of Wint Wealth's 19 bond videos. 25 of your 33 ads sell FDs, the card or RD and send people into the same app.",
+    "why": "Product or app demo is open ground: 0 of your 11 bond videos and 0 of Wint Wealth's 19. 52 of your 63 ads sell FDs, RD or the card and send people into the same app.",
     "evidence_ads": [],
-    "format": "Screen recording with a voice-over and a thumb cursor, vertical",
+    "format": "Screen recording with voice-over and a thumb cursor, vertical",
     "length": "30 seconds",
     "language": "Hinglish",
     "openings": [
@@ -378,22 +370,22 @@
      {
       "t": "3-12 s",
       "beat": "Mechanism",
-      "note": "Filter by tenure; read three fields aloud: rate, rating, payout date."
+      "note": "Filter a tenure; read rate, rating and payout date aloud."
      },
      {
       "t": "12-20 s",
       "beat": "Proof",
-      "note": "Open one bond's detail: secured or not, issuer, maturity date."
+      "note": "One bond's detail: issuer, secured or not, maturity date."
      },
      {
       "t": "20-26 s",
       "beat": "Offer",
-      "note": "Minimum on the buy screen, as the app shows it that day."
+      "note": "The minimum as the buy screen shows it that day."
      },
      {
       "t": "26-30 s",
       "beat": "Call to action",
-      "note": "Open the app, disclaimer."
+      "note": "Open the app; disclaimer."
      }
     ],
     "script": [
@@ -409,29 +401,29 @@
      },
      {
       "t": "12-20 s",
-      "voice": "Bond kholo. Yahan likha hai company kaun hai, bond secured hai ya nahi, aur maturity kab hai.",
-      "screen": "Bond detail page, issuer, secured tag, maturity date."
+      "voice": "Bond kholo. Company kaun hai, bond secured hai ya nahi, aur maturity kab hai, sab yahan.",
+      "screen": "Bond detail page."
      },
      {
       "t": "20-26 s",
-      "voice": "Minimum [your minimum]. Returns up to [rate shown on that bond].",
+      "voice": "Minimum [your minimum]. Rate [rate shown on that bond].",
       "screen": "Buy screen with the minimum."
      },
      {
       "t": "26-30 s",
       "voice": "Stable Money app kholo, Bonds tab. Fixed returns guaranteed nahi hote.",
-      "screen": "End card plus disclaimer and broker strip."
+      "screen": "End card, disclaimer, SEBI strip."
      }
     ],
-    "on_screen": "Record on the day of the edit and keep every figure the voice reads visible on screen.",
+    "on_screen": "Every figure the voice reads must be visible on screen in the same frame.",
     "end_card": "\"Bonds tab, 3 cheezein dekho\", logo, risk line, broker strip.",
     "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
      "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
     ],
     "measure": [
      "Hold to 3 seconds and to 15 seconds against your current control ad",
@@ -441,18 +433,21 @@
     ]
    },
    {
-    "title": "Founder-to-camera scripts that answer \"is my money safe in a bond\"",
+    "title": "Founder to camera: what DICGC covers, and what a bond is not",
     "label": "Recommendation: neither brand's sampled ads show a declared founder, so this is untested in this sample.",
     "persona": "A cautious saver over 40 who trusts FDs and is weighing a bond for the first time.",
-    "why": "Your site leads with five promises (insured, regulated, direct, convenient, human) that are about FDs; no ad of either brand has its founder answer bond safety.",
-    "evidence_ads": [],
-    "format": "Person to camera, studio or office, one take, lower-third with name and \"Founder, Stable Money\"",
+    "why": "Your car film says DICGC cover is \"minimum 5 lakh\" and \"RBI ki guarantee\"; your own home page says DICGC \"insures up to ₹5 lakh per bank, per depositor\". A plain answer fixes the line and keeps bonds apart from deposits.",
+    "evidence_ads": [
+     "2326904344601231",
+     "1702488834906758"
+    ],
+    "format": "Person to camera, office, one take, lower-third with name and \"Founder, Stable Money\"",
     "length": "40 seconds",
     "language": "Hinglish",
     "openings": [
-     "Main [founder name], Stable Money ka founder. Bonds ke baare mein sabse zyada ek hi sawaal aata hai.",
-     "FD aur bond ek jaise nahi hain. Main batata hoon kyun.",
-     "Aapka paisa bond mein kahan jaata hai? Seedha jawab."
+     "Main [founder name], Stable Money ka founder. FD safe kyun hai, aur bond alag kyun hai?",
+     "DICGC ka cover 5 lakh tak hai. Minimum nahi, maximum.",
+     "Aapka paisa FD mein aur bond mein, do alag cheezein hain."
     ],
     "beats": [
      {
@@ -461,72 +456,60 @@
       "note": "Name, role, the question."
      },
      {
-      "t": "3-12 s",
-      "beat": "Problem",
-      "note": "FD and bond differ: DICGC covers bank FDs, a bond carries the company's credit risk."
+      "t": "3-14 s",
+      "beat": "Fact",
+      "note": "DICGC insures bank deposits up to ₹5 lakh per bank, per depositor."
      },
      {
-      "t": "12-24 s",
-      "beat": "Mechanism",
-      "note": "What you do to reduce the risk: ratings shown, secured tag, tenure up front, broker regulated by SEBI."
+      "t": "14-26 s",
+      "beat": "Contrast",
+      "note": "A bond is a loan to a company: no DICGC; rating, secured tag, tenure."
      },
      {
-      "t": "24-32 s",
-      "beat": "Proof",
-      "note": "One fact you can verify on the app or site."
-     },
-     {
-      "t": "32-37 s",
+      "t": "26-34 s",
       "beat": "Offer",
-      "note": "From [your minimum], up to [your rate range]."
+      "note": "FDs up to [your FD rate]; bonds 9 to 12% with tenure."
      },
      {
-      "t": "37-40 s",
+      "t": "34-40 s",
       "beat": "Call to action",
-      "note": "Read the documents, then decide; disclaimer."
+      "note": "Read, then decide; disclaimers."
      }
     ],
     "script": [
      {
       "t": "0-3 s",
-      "voice": "Main [founder name], Stable Money ka founder. Bonds pe sabse zyada ek sawaal aata hai: paisa safe hai?",
+      "voice": "Main [founder name], Stable Money ka founder. FD safe kyun hai, aur bond alag kyun hai?",
       "screen": "Lower-third: [founder name], Founder, Stable Money."
      },
      {
-      "t": "3-12 s",
-      "voice": "Seedhi baat: bond FD nahi hai. Bank FD pe DICGC ka cover hota hai, bond pe nahi. Bond mein risk company ka hota hai.",
-      "screen": "Caption: \"Bond is not an FD\"."
+      "t": "3-14 s",
+      "voice": "Bank FD pe DICGC ka insurance hota hai: ek bank mein, ek depositor ke, 5 lakh tak. Yeh limit hai, minimum nahi.",
+      "screen": "Caption: \"DICGC: up to ₹5 lakh per bank, per depositor\"."
      },
      {
-      "t": "12-24 s",
-      "voice": "Isliye app pe har bond ki rating dikhate hain, secured hai ya nahi likhte hain, aur tenure pehle se batate hain. Aur yeh sab SEBI registered broker ke through hota hai.",
-      "screen": "Three captions: Rating / Secured / Tenure."
+      "t": "14-26 s",
+      "voice": "Bond FD nahi hai. Bond mein aap company ko udhaar dete ho, DICGC wahan nahi hai. Isliye rating, secured hai ya nahi, aur tenure dekho.",
+      "screen": "Captions: \"Bond: no DICGC\" / Rating / Secured / Tenure."
      },
      {
-      "t": "24-32 s",
-      "voice": "Bond kharidne se pehle uska document kholo. Agar samajh na aaye, toh mat kharido.",
-      "screen": "App: document link on a bond page."
+      "t": "26-34 s",
+      "voice": "FDs up to [your FD rate], tenure ke saath. Bonds 9 se 12 percent tak.",
+      "screen": "Text with tenure for each."
      },
      {
-      "t": "32-37 s",
-      "voice": "[your minimum] se shuru, returns up to [your rate range] per annum.",
-      "screen": "Text with tenure."
-     },
-     {
-      "t": "37-40 s",
-      "voice": "Fixed returns guaranteed nahi hote. Padho, phir decide karo.",
-      "screen": "End card plus disclaimer and broker strip."
+      "t": "34-40 s",
+      "voice": "Padho, phir decide karo. Fixed returns guaranteed nahi hote. Bonds mein credit risk hota hai; documents padh ke invest karein.",
+      "screen": "End card, disclaimers, SEBI strip."
      }
     ],
     "on_screen": "The founder must be named in the ad itself; the page counts a founder only where the ad says so.",
-    "end_card": "Name and role, logo, from [your minimum], up to [your rate range] p.a. with tenure, risk line.",
+    "end_card": "Name and role, logo, the two products with their rates and tenures, risk lines.",
     "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
      "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
+     "DICGC insures up to ₹5 lakh per bank, per depositor; it is not an RBI guarantee and not a minimum."
     ],
     "measure": [
      "Hold to 3 seconds and to 15 seconds against your current control ad",
@@ -538,65 +521,173 @@
   ]
  },
  "B": {
-  "verdict": "Stable Money runs bonds in 8 of 33 ads and leans on Papa Explaining, 6 ads across three products. Your edge: bonds in 30 of 30, 11 on second income.",
+  "verdict": "On bonds, your edge is images: 11 of your 30 ads, Stable Money none. Your gap: its idle-money script, three performers, carries 8 of its 11.",
   "plan": {
    "focus": {
-    "title": "Build a recurring character series beside second income.",
-    "why": "Stable Money's Papa Explaining runs 6 ads across three products, its bond episode 200 days. You run no titled character series, and 28 of your 30 ads launched in October.",
-    "basis": "series:A:Papa Explaining",
+    "title": "Re-shoot your Rs 10,000 second-income film with a second presenter.",
+    "why": "Your highest-scoring idea: 6 of your 30 ads, 11 versions, one woman. Stable Money re-shot one bond script with three performers: 8 of its 11 bond ads.",
+    "basis": "idea:B:WW-c10",
     "evidence": "strong",
-    "effort": "Medium",
-    "first_test": "Two 45-second episodes with one parent and one adult child: \"what is a bond\" and \"can I get my money out\".",
+    "effort": "Low",
+    "first_test": "Same script and notebook, new presenter, 45 s; one tenure and one payout schedule, said and shown.",
     "script": 1
    },
    "start": [
     {
-     "title": "Keep the creator first-person line going.",
-     "why": "Your creator's \"first paid post\" is your longest-running ad, 193 days and 2 versions; Stable Money runs no creator-credited ad in 33.",
-     "basis": "idea:B:WW-c08",
-     "evidence": "moderate",
-     "effort": "Low",
-     "first_test": "Brief two creators on one question each: \"who should not buy bonds\" and \"what happens if I sell early\".",
+     "title": "Answer Papa Explaining with a parent-and-child series.",
+     "why": "Papa Explaining is 7 of Stable Money's 63 ads across three products; its bond film has run 200 days, longer than any of yours. Your first-salary skit runs once.",
+     "basis": "series:A:Papa Explaining",
+     "evidence": "strong",
+     "effort": "Medium",
+     "first_test": "Two 45 s episodes, one parent and one adult child: \"bond hota kya hai\" and \"paisa atak toh nahi jaayega\".",
      "script": 2
     },
     {
-     "title": "Try an app walkthrough, which neither of you runs.",
-     "why": "Product or app demo is 0 of your 19 bond videos and 0 of Stable Money's 8.",
+     "title": "Add a creator \"who should not buy\" episode.",
+     "why": "Your creator's first paid post has run 193 days, your longest-running ad; Stable Money runs no creator-credited ad in 63.",
+     "basis": "idea:B:WW-c08",
+     "evidence": "moderate",
+     "effort": "Low",
+     "first_test": "Same creator, 45 s: who should not buy a bond, then one bond on his own screen.",
+     "script": 3
+    },
+    {
+     "title": "Try an app walkthrough; neither of you runs one.",
+     "why": "Product or app demo is 0 of your 19 bond videos and 0 of Stable Money's 11.",
      "basis": "row:V3",
      "evidence": "thin",
      "effort": "Low",
-     "first_test": "Screen recording with voice: open the bond list, read rate, rating and tenure of one bond; 30 seconds.",
+     "first_test": "Screen recording: filter a tenure, read rate, rating and payout schedule; 30 s, Hinglish.",
      "script": 4
     }
    ],
    "stop": [
     {
-     "title": "Make every ad state one tenure, one minimum and one payout schedule.",
-     "why": "End cards say \"3 Month Tenure\" while app lists in the same ads show 18 and 20 months; ads say 10,000 and 1,000 (site: ₹1,000); monthly interest on a 3 month bond.",
-     "basis": "contradictions:B",
-     "first_test": "Recut \"Three reasons I chose this investment\" (2 ads) so voice, app list and end card name the same bond.",
-     "script": 3
+     "title": "Stop promising monthly interest over a 3-month card.",
+     "why": "9 of your 11 image ads say Monthly Interest over a card or foot line that says 3 months; one app screen shows \"Interest Quarterly\"; other cards and screens show 6, 18 and 20 months.",
+     "basis": "ads:1078474831621182,1637283661235770,1768821550864003,955959980393839,2292299894864285",
+     "effort": "Low",
+     "first_test": "One card per bond: payout schedule, tenure and rate exactly as that bond's page shows them."
     },
     {
-     "title": "Stop \"sell at any time, no questions asked\".",
-     "why": "Your own captions and site say a sale before maturity depends on a buyer and the rate that day.",
-     "basis": "ads:2556193758207208,1139217318446573",
-     "first_test": "Recut the helmet-rider video: \"sell before maturity if a buyer is available\" in voice and on screen."
+     "title": "Match \"sell any time\" and the minimum to your own small print.",
+     "why": "Two films say sell any time (\"No questions asked\" in one); your site says a sale is \"subject to availability of buyer\". Your ads give minimums of 1,000 and 10,000.",
+     "basis": "ads:2556193758207208,26996845726680317,1577736273613796,1608750657392609",
+     "effort": "Low",
+     "first_test": "Add \"buyer milne par\" to every sell line; one minimum per ad, the one on its app screen."
     }
    ]
   },
-  "workhorse_read": "You lean on one promise: second income carries 11 of your 30 ads and one video carries 6. Stable Money spreads 33 ads over 24 ideas and leans on a series, Papa Explaining.",
-  "now_read": "1 of your 30 ads launched in the last 30 days; 20 went live on 7 and 8 October. Stable Money launched 4 of its 8 bond ads since 20 October, all person to camera.",
+  "workhorse_read": "You lean on one promise: second income carries 11 of your 30 ads and one film 6. Stable Money spreads 63 ads over 41 ideas and leans on series: RD as the SIP of FDs, Papa Explaining and its idle-money bond script.",
+  "now_read": "Your newest sampled ad started 5 Nov and the Library returned none of yours on 11 Dec. Stable Money started 30 of its 63 on 1 to 10 Dec, 3 of them a new idle-money bond take on 9 Dec.",
   "india_read": [
-   "Language: you speak Hinglish in 16 of 19 videos and Stable Money in all 30; all 11 of your image ads are in English, as are its 3.",
-   "Timing: you launched 20 of 30 on 7 and 8 October, a month before Diwali; Stable Money launched 14 of 33 across October and still runs 3 from May.",
-   "Destination: both send every sampled ad to the app store; neither uses WhatsApp, a lead form or a web page."
+   "Language: video, you speak Hinglish in 16 of 19 (3 in English) and Stable Money in all 60; image, all 11 of yours and all 3 of its are in English.",
+   "Timing: you started 20 of your 30 on 7 and 8 Oct 2026, a month before Diwali (8 Nov); Stable Money started 30 of 63 on 1 to 10 Dec, after it.",
+   "Destination: every sampled ad of both brands opens an app store listing (Google Play or the App Store); none uses a web page, WhatsApp or a form."
   ],
   "scripts": [
    {
-    "title": "A recurring character series: a parent and an adult child on bonds",
-    "persona": "The first-jobber or young professional who helps a parent move savings, and the parent who saved all their life in FDs.",
-    "why": "Stable Money's Papa Explaining runs 6 ads, 8 versions, across three products, its bond episode 200 days. Your first-salary skit already has a son help his mother invest; it runs once.",
+    "title": "Your Rs 10,000 second-income film, a second presenter, one tenure and one payout",
+    "persona": "Salaried, 26 to 40, wants a side income without trading, has heard of bonds but not bought one.",
+    "why": "Your highest-scoring idea: 6 of your 30 ads, 11 versions, one woman drawing a bond. Stable Money re-shot one bond script with three performers (8 of its 11 bond ads).",
+    "evidence_ads": [
+     "1608750657392609",
+     "1065702466447240",
+     "2876298779421455"
+    ],
+    "format": "Person to camera with a notebook, phone, vertical (your workhorse format)",
+    "length": "45 seconds",
+    "language": "Hinglish",
+    "openings": [
+     "10,000 rs se kaise second source of income banate hain? Chalo woh sikhata hoon.",
+     "Salary ke alawa ek aur income? Pehle yeh drawing dekho.",
+     "Second income ke liye trading zaroori nahi."
+    ],
+    "beats": [
+     {
+      "t": "0-3 s",
+      "beat": "Hook",
+      "note": "The workhorse's opening line, new presenter, pen on the page."
+     },
+     {
+      "t": "3-15 s",
+      "beat": "Mechanism",
+      "note": "Draw: you lend, the company pays interest, principal back at maturity."
+     },
+     {
+      "t": "15-25 s",
+      "beat": "Proof",
+      "note": "One bond on the app: payout schedule, tenure and rate as listed."
+     },
+     {
+      "t": "25-35 s",
+      "beat": "Offer",
+      "note": "From ₹10,000 on that bond, or [your minimum]; 9 to 12% range."
+     },
+     {
+      "t": "35-40 s",
+      "beat": "Catch",
+      "note": "Credit risk; a sale before maturity needs a buyer."
+     },
+     {
+      "t": "40-45 s",
+      "beat": "Call to action",
+      "note": "Download Wint Wealth; disclaimer."
+     }
+    ],
+    "script": [
+     {
+      "t": "0-3 s",
+      "voice": "10,000 rs se kaise second source of income banate hain? Chalo woh sikhata hoon.",
+      "screen": "Notebook, pen; caption repeats the line."
+     },
+     {
+      "t": "3-15 s",
+      "voice": "Bond matlab aap company ko udhaar dete ho. Woh aapko [payout schedule] interest deti hai, aur tenure ke end pe paisa wapas.",
+      "screen": "Drawing: money out, interest back, principal back."
+     },
+     {
+      "t": "15-25 s",
+      "voice": "Yeh bond dekho: [payout schedule] interest, [tenure] tenure, [rate shown that day].",
+      "screen": "App screen of the same bond."
+     },
+     {
+      "t": "25-35 s",
+      "voice": "Wint Wealth pe bonds 9 se 12 percent tak, aur yeh wala [minimum on that bond] se.",
+      "screen": "Text: \"9-12% p.a. | [tenure] | from [minimum]\"."
+     },
+     {
+      "t": "35-40 s",
+      "voice": "Risk bhi samjho: company late kar sakti hai, aur beech mein bechna ho toh buyer chahiye.",
+      "screen": "Caption: \"Credit risk | Sale subject to a buyer\"."
+     },
+     {
+      "t": "40-45 s",
+      "voice": "Wint Wealth download karo. Fixed returns guaranteed nahi hote. Bonds mein credit risk hota hai; documents padh ke invest karein.",
+      "screen": "End card, disclaimer, SEBI strip."
+     }
+    ],
+    "on_screen": "The tenure, payout schedule and minimum must be the same in voice, app screen and end card; no \"3 Month\" card over a longer bond.",
+    "end_card": "One bond: rate, tenure and payout schedule as on the app that day; minimum; risk line; broker strip.",
+    "compliance": [
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
+    ],
+    "measure": [
+     "Hold to 3 seconds and to 15 seconds against your current control ad",
+     "Click-through to the app store, and installs",
+     "First bond purchase within 7 days of install, and cost per first purchase",
+     "Comments asking the question the script answers (a sign the hook landed on the right worry)"
+    ]
+   },
+   {
+    "title": "A parent and an adult child on bonds, every episode the same pair",
+    "persona": "The young professional who helps a parent move savings, and the parent who saved all their life in FDs.",
+    "why": "Stable Money's Papa Explaining runs 7 of its 63 ads across three products; its bond film has run 200 days, longer than any of yours (193). Your first-salary skit already has a son help his mother invest; it runs once.",
     "evidence_ads": [
      "1359085176241049",
      "2029258324332952",
@@ -614,75 +705,65 @@
      {
       "t": "0-3 s",
       "beat": "Hook",
-      "note": "Parent's worried question, caption on screen, title card."
+      "note": "The parent's worried question; title card."
      },
      {
-      "t": "3-10 s",
-      "beat": "Problem",
-      "note": "Parent's habit: everything in FDs; child's point: one part could be in bonds."
-     },
-     {
-      "t": "10-22 s",
+      "t": "3-14 s",
       "beat": "Mechanism",
-      "note": "Lending to a company, interest on a schedule, principal at maturity; one tenure."
+      "note": "Child explains lending to a company, interest, money back at maturity."
      },
      {
-      "t": "22-30 s",
+      "t": "14-26 s",
+      "beat": "Catch",
+      "note": "Risk and the buyer rule, said plainly."
+     },
+     {
+      "t": "26-36 s",
       "beat": "Proof",
-      "note": "Child shows the app: rating, tenure, payout schedule of one bond."
+      "note": "App screen of one bond, the same one the end card shows."
      },
      {
-      "t": "30-38 s",
-      "beat": "Offer",
-      "note": "From [your minimum]; rates up to [your rate range] for [tenure]."
-     },
-     {
-      "t": "38-45 s",
-      "beat": "Call to action",
-      "note": "Download Wint Wealth; disclaimer and liquidity line."
+      "t": "36-45 s",
+      "beat": "Offer and call to action",
+      "note": "Minimum, 9 to 12% range, disclaimer."
      }
     ],
     "script": [
      {
       "t": "0-3 s",
       "voice": "Maa: Beta, yeh bond mein paisa atak toh nahi jaayega?",
-      "screen": "Title card: [series name], episode 1. Caption repeats the question."
+      "screen": "Title card \"[series name]\"; caption of the question."
      },
      {
-      "t": "3-10 s",
-      "voice": "Beta: Maa, aapka sab kuch FD mein hai. Main bas keh raha hoon, ek hissa bond mein bhi ho sakta hai.",
-      "screen": "Kitchen table, FD receipts in a folder."
+      "t": "3-14 s",
+      "voice": "Beta: Maa, bond mein hum company ko udhaar dete hain. Woh interest deti hai, aur tenure ke end pe paisa wapas.",
+      "screen": "Captions: \"Udhaar\" / \"Interest\" / \"Paisa wapas\"."
      },
      {
-      "t": "10-22 s",
-      "voice": "Beta: Bond matlab aap company ko udhaar dete ho. Woh [payout period] interest deti hai, aur [tenure] ke baad aapka paisa wapas.",
-      "screen": "Captions: \"Udhaar\" / \"[payout period] interest\" / \"[tenure] baad paisa wapas\"."
+      "t": "14-26 s",
+      "voice": "Beta: Risk hai, company late kar sakti hai. Aur beech mein bechna ho toh buyer milna chahiye. Isliye rating dekhte hain.",
+      "screen": "Caption: \"Credit risk | Sale subject to a buyer\"."
      },
      {
-      "t": "22-30 s",
-      "voice": "Beta: Yeh dekho, app pe rating, tenure aur payment ki date pehle se likhi hai. Beech mein bechna ho toh buyer milne pe bech sakte ho.",
-      "screen": "App screen of one bond. Liquidity line on screen."
+      "t": "26-36 s",
+      "voice": "Beta: Yeh dekho, [tenure] ka bond, [payout schedule] interest, [rate shown that day].",
+      "screen": "App screen of that bond."
      },
      {
-      "t": "30-38 s",
-      "voice": "Maa: Kitne se shuru? Beta: [your minimum] se. Returns up to [your rate range].",
-      "screen": "Text: \"From [your minimum] | Up to [your rate range] p.a. | [tenure]\""
-     },
-     {
-      "t": "38-45 s",
-      "voice": "Beta: Wint Wealth download karo. Fixed returns guaranteed nahi hote, documents padh ke.",
-      "screen": "End card plus disclaimer and broker strip."
+      "t": "36-45 s",
+      "voice": "Maa: Aur shuru kitne se? Beta: [minimum]. Fixed returns guaranteed nahi hote. Bonds mein credit risk hota hai; documents padh ke invest karein.",
+      "screen": "End card, disclaimer, SEBI strip."
      }
     ],
     "on_screen": "Same title card, same cast and set every episode, so viewers know the series by the first frame.",
-    "end_card": "One bond's rate and the same tenure the voice says; no \"3 Month Tenure\" card over a longer bond.",
+    "end_card": "One bond's rate with its own tenure, the minimum, risk line, broker strip.",
     "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
      "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
     ],
     "measure": [
      "Hold to 3 seconds and to 15 seconds against your current control ad",
@@ -692,9 +773,9 @@
     ]
    },
    {
-    "title": "Creator first-person scripts: \"I invest in bonds on Wint Wealth, and here is who should not\"",
+    "title": "Creator first person: \"I buy bonds on Wint Wealth, and here is who should not\"",
     "persona": "25 to 35, follows finance creators, distrusts paid posts, wants to hear the catch.",
-    "why": "Your creator's \"first paid post\" is your longest-running ad, 193 days and 2 versions, and a creator skit carries the second-income promise. Stable Money runs no creator-credited ad.",
+    "why": "Your creator's \"first paid post\" has run 193 days, your longest-running ad, and a creator skit carries the second-income promise. Stable Money runs no creator-credited ad in 63.",
     "evidence_ads": [
      "1452959666055721",
      "1953272729391464"
@@ -711,75 +792,65 @@
      {
       "t": "0-3 s",
       "beat": "Hook",
-      "note": "Creator states they invest, and the catch."
+      "note": "The catch first; \"#ad\" on screen."
      },
      {
-      "t": "3-14 s",
-      "beat": "Problem",
-      "note": "Who should not buy: money needed next month, no emergency fund, cannot read a rating."
+      "t": "3-15 s",
+      "beat": "Who should not",
+      "note": "Money needed soon, no emergency fund, no time to read a rating."
      },
      {
-      "t": "14-26 s",
-      "beat": "Mechanism",
-      "note": "How the creator picks one bond: rating, secured, tenure, payout schedule."
+      "t": "15-27 s",
+      "beat": "Who might",
+      "note": "Wants a fixed payout schedule and will hold to maturity."
      },
      {
-      "t": "26-34 s",
+      "t": "27-37 s",
       "beat": "Proof",
-      "note": "Creator's own app screen, one bond, figures readable."
+      "note": "Creator's own app screen: one bond, tenure, payout schedule."
      },
      {
-      "t": "34-40 s",
-      "beat": "Offer",
-      "note": "From [your minimum]; up to [your rate range]."
-     },
-     {
-      "t": "40-45 s",
-      "beat": "Call to action",
-      "note": "Link in bio or button; disclaimer."
+      "t": "37-45 s",
+      "beat": "Offer and call to action",
+      "note": "Minimum, range, disclaimer."
      }
     ],
     "script": [
      {
       "t": "0-3 s",
-      "voice": "Main bonds mein invest karta hoon. Par yeh sabke liye nahi hai.",
-      "screen": "\"#ad\" and partnership label from the first frame."
+      "voice": "Main bonds mein invest karta hoon. Par sabke liye nahi hai.",
+      "screen": "\"#ad, paid partnership\" label."
      },
      {
-      "t": "3-14 s",
-      "voice": "Agar paisa agle mahine chahiye, emergency fund nahi hai, ya rating samajh nahi aati, toh abhi ruk jao.",
-      "screen": "Three captions, one per condition."
+      "t": "3-15 s",
+      "voice": "Agar paisa agle kuch mahine mein chahiye, ya emergency fund nahi hai, toh bond mat lo. Beech mein bechna ho toh buyer chahiye.",
+      "screen": "Captions: \"Paisa jaldi chahiye? Ruk jao.\""
      },
      {
-      "t": "14-26 s",
-      "voice": "Main kya dekhta hoon? Rating, bond secured hai ya nahi, tenure, aur interest kab aata hai. Bas.",
-      "screen": "Four ticks on screen."
+      "t": "15-27 s",
+      "voice": "Agar aapko fixed payout schedule chahiye aur aap maturity tak ruk sakte ho, toh bond dekho. Rating aur secured hai ya nahi, pehle padho.",
+      "screen": "Captions: \"Maturity tak ruk sakte ho?\" / Rating / Secured."
      },
      {
-      "t": "26-34 s",
-      "voice": "Yeh mera Wint Wealth app hai. Yeh bond, [tenure], [payout period] interest.",
-      "screen": "Creator's own screen, figures readable."
+      "t": "27-37 s",
+      "voice": "Main Wint Wealth pe yeh bond dekh raha hoon: [tenure], [payout schedule], [rate shown that day].",
+      "screen": "Creator's phone screen."
      },
      {
-      "t": "34-40 s",
-      "voice": "[your minimum] se shuru, returns up to [your rate range].",
-      "screen": "Text with tenure."
-     },
-     {
-      "t": "40-45 s",
-      "voice": "Link neeche hai. Fixed returns guaranteed nahi hote, khud padh ke decide karo.",
-      "screen": "End card plus disclaimer and broker strip."
+      "t": "37-45 s",
+      "voice": "[minimum] se shuru hota hai, rates 9 se 12 percent tak. Fixed returns guaranteed nahi hote. Bonds mein credit risk hota hai; documents padh ke invest karein.",
+      "screen": "End card, disclaimer, SEBI strip."
      }
     ],
-    "on_screen": "Keep the partnership label visible; the creator's own screen must show the same bond the voice names.",
-    "end_card": "Creator handle, logo, from [your minimum], up to [your rate range] p.a. with tenure, risk line.",
+    "on_screen": "Keep the partnership label visible; the creator's screen must show the same bond the voice names.",
+    "end_card": "Creator's own sign-off, logo, minimum, 9-12% p.a. with tenure, risk line.",
     "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
      "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
     ],
     "measure": [
      "Hold to 3 seconds and to 15 seconds against your current control ad",
@@ -789,108 +860,13 @@
     ]
    },
    {
-    "title": "Persona-led scripts for the salaried saver who wants a second income, with one tenure and one payout",
-    "persona": "Salaried, 26 to 40, wants a side income without trading, has heard of bonds but not bought one.",
-    "why": "Second income is your workhorse promise: 11 of your 30 ads across 5 ideas and 21 versions; its lead video alone runs as 6 ads with 11 versions. Its weak spot is a monthly promise over a \"3 Month Tenure\" card.",
-    "evidence_ads": [
-     "1608750657392609",
-     "26996845726680317",
-     "1122130514055415"
-    ],
-    "format": "Person to camera with a notebook, phone, vertical (your current workhorse format)",
-    "length": "40 seconds",
-    "language": "Hinglish",
-    "openings": [
-     "Salary ke alawa ek aur income? Pehle yeh samjho.",
-     "Second income ke liye trading zaroori nahi.",
-     "[your minimum] se second income kaise? Ek page pe."
-    ],
-    "beats": [
-     {
-      "t": "0-3 s",
-      "beat": "Hook",
-      "note": "The second-income question, as now."
-     },
-     {
-      "t": "3-12 s",
-      "beat": "Mechanism",
-      "note": "Lend to a company, interest on a stated schedule, principal at maturity."
-     },
-     {
-      "t": "12-20 s",
-      "beat": "Problem",
-      "note": "Name the risk once: delay or default; rating and secured tag."
-     },
-     {
-      "t": "20-30 s",
-      "beat": "Proof",
-      "note": "App screen of the one bond on the end card: same tenure, same payout schedule."
-     },
-     {
-      "t": "30-36 s",
-      "beat": "Offer",
-      "note": "From [your minimum]; up to [your rate range] for [tenure]."
-     },
-     {
-      "t": "36-40 s",
-      "beat": "Call to action",
-      "note": "Download; disclaimer and liquidity line."
-     }
-    ],
-    "script": [
-     {
-      "t": "0-3 s",
-      "voice": "Salary ke alawa ek aur income? Pehle yeh samjho.",
-      "screen": "Caption: \"Second income ka simple tareeka\"."
-     },
-     {
-      "t": "3-12 s",
-      "voice": "Bond matlab aap company ko udhaar dete ho. Is bond mein interest [payout period] aata hai, aur [tenure] ke baad paisa wapas.",
-      "screen": "Notebook drawing; tenure and payout written once."
-     },
-     {
-      "t": "12-20 s",
-      "voice": "Risk bhi hai: company late ya default kar sakti hai. Isliye rating aur secured dekho.",
-      "screen": "\"Rating\" and \"Secured\" circled."
-     },
-     {
-      "t": "20-30 s",
-      "voice": "Wint Wealth app pe yeh wahi bond hai: [tenure], [payout period] interest, rating likhi hai.",
-      "screen": "App screen showing the same tenure and payout as the voice and the end card."
-     },
-     {
-      "t": "30-36 s",
-      "voice": "Shuru [your minimum] se, returns up to [your rate range] per annum.",
-      "screen": "Text with tenure."
-     },
-     {
-      "t": "36-40 s",
-      "voice": "Wint Wealth download karo. Fixed returns guaranteed nahi hote.",
-      "screen": "End card plus disclaimer and broker strip."
-     }
-    ],
-    "on_screen": "The tenure, payout schedule and minimum must be the same in voice, app screen and end card.",
-    "end_card": "One bond: rate, tenure and payout schedule as on the app that day; from [your minimum]; risk line.",
-    "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
-     "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
-    ],
-    "measure": [
-     "Hold to 3 seconds and to 15 seconds against your current control ad",
-     "Click-through to the app store, and installs",
-     "First bond purchase within 7 days of install, and cost per first purchase",
-     "Comments asking the question the script answers (a sign the hook landed on the right worry)"
-    ]
-   },
-   {
-    "title": "App walkthrough scripts: pick a bond on screen in 30 seconds",
+    "title": "App walkthrough: your first bond in 30 seconds",
     "persona": "Someone who installed after a second-income ad and has not bought yet.",
-    "why": "Product or app demo is open ground: 0 of your 19 bond videos and 0 of Stable Money's 8. Your ads already flash app lists; a walkthrough makes the list the point.",
-    "evidence_ads": [],
+    "why": "Product or app demo is open ground: 0 of your 19 bond videos and 0 of Stable Money's 11. Your ads already flash app lists, with tenures from 55 days to 29 months.",
+    "evidence_ads": [
+     "1577736273613796",
+     "26996845726680317"
+    ],
     "format": "Screen recording with voice-over, vertical",
     "length": "30 seconds",
     "language": "Hinglish",
@@ -903,17 +879,17 @@
      {
       "t": "0-3 s",
       "beat": "Hook",
-      "note": "Bond list on screen."
+      "note": "The bond list."
      },
      {
       "t": "3-12 s",
       "beat": "Mechanism",
-      "note": "Read rate, rating and tenure aloud for one row."
+      "note": "Filter a tenure; read rate, rating and payout schedule."
      },
      {
       "t": "12-20 s",
       "beat": "Proof",
-      "note": "Open the bond: issuer, secured tag, payout schedule, maturity date."
+      "note": "One bond's page: issuer, secured, maturity."
      },
      {
       "t": "20-26 s",
@@ -934,34 +910,34 @@
      },
      {
       "t": "3-12 s",
-      "voice": "Har row pe teen cheezein: rate, rating, tenure. Yeh wala: [rate], [rating], [tenure].",
-      "screen": "One row highlighted."
+      "voice": "Tenure choose karo. Har bond pe teen cheezein: rate, rating, aur interest kab aata hai.",
+      "screen": "Filter tapped; three fields highlighted."
      },
      {
       "t": "12-20 s",
-      "voice": "Kholo. Company kaun hai, secured hai ya nahi, interest kab aata hai, maturity kab hai.",
-      "screen": "Detail page fields in turn."
+      "voice": "Bond kholo: company kaun hai, secured hai ya nahi, maturity kab hai.",
+      "screen": "Bond page."
      },
      {
       "t": "20-26 s",
-      "voice": "Minimum [your minimum].",
+      "voice": "Minimum [minimum on that bond]. Rate [rate shown].",
       "screen": "Buy screen."
      },
      {
       "t": "26-30 s",
-      "voice": "Wint Wealth kholo. Fixed returns guaranteed nahi hote.",
-      "screen": "End card plus disclaimer and broker strip."
+      "voice": "Wint Wealth kholo, pehla bond chuno. Fixed returns guaranteed nahi hote.",
+      "screen": "End card, disclaimer, SEBI strip."
      }
     ],
     "on_screen": "Record on the day of the edit; every figure spoken must be on screen.",
     "end_card": "\"Pehla bond, 3 cheezein dekho\", logo, risk line, broker strip.",
     "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
      "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
     ],
     "measure": [
      "Hold to 3 seconds and to 15 seconds against your current control ad",
@@ -971,10 +947,10 @@
     ]
    },
    {
-    "title": "Founder-to-camera scripts: \"why we put our own money into every bond\"",
+    "title": "Founder to camera: \"we put our own money into every bond\"",
     "label": "Recommendation: neither brand's sampled ads show a declared founder, so this is untested in this sample.",
     "persona": "A saver weighing whether a bond platform has anything at stake when a company does not pay.",
-    "why": "Your site says your initial investment in each bond is at least 2%, and one sofa-couple ad says it in passing; no ad of either brand has its founder say it.",
+    "why": "Your site says \"Our initial investment into a particular bond is minimum 2%\"; one sofa-couple ad says it in passing. No ad of either brand has its founder say it.",
     "evidence_ads": [
      "1122130514055415"
     ],
@@ -983,37 +959,32 @@
     "language": "Hinglish",
     "openings": [
      "Main [founder name], Wint Wealth ka founder. Har bond mein hamara bhi paisa hota hai.",
-     "Agar company paisa na de, toh humara bhi jaata hai.",
+     "Agar company paisa na de, toh hamara bhi jaata hai.",
      "Ek bond platform ka apna kya daav pe hai?"
     ],
     "beats": [
      {
       "t": "0-3 s",
       "beat": "Hook",
-      "note": "Name, role, the 2% fact."
+      "note": "Name, role, the claim."
      },
      {
       "t": "3-14 s",
-      "beat": "Mechanism",
-      "note": "What \"at least 2% at the start\" means, and that it can change during the bond's term."
+      "beat": "Fact",
+      "note": "The 2% line exactly as the site says it, and that it may vary."
      },
      {
-      "t": "14-24 s",
-      "beat": "Problem",
-      "note": "It does not remove risk: default and delay are possible; fixed is not guaranteed."
+      "t": "14-26 s",
+      "beat": "Catch",
+      "note": "Credit risk stays; the buyer rule."
      },
      {
-      "t": "24-32 s",
-      "beat": "Proof",
-      "note": "Where to read it: the site line and the bond document."
-     },
-     {
-      "t": "32-37 s",
+      "t": "26-34 s",
       "beat": "Offer",
-      "note": "From [your minimum], up to [your rate range]."
+      "note": "Minimum, 9 to 12% range with tenure."
      },
      {
-      "t": "37-40 s",
+      "t": "34-40 s",
       "beat": "Call to action",
       "note": "Read, then decide; disclaimer."
      }
@@ -1021,44 +992,39 @@
     "script": [
      {
       "t": "0-3 s",
-      "voice": "Main [founder name], Wint Wealth ka founder. Har bond mein shuru mein hamara bhi kam se kam 2% paisa hota hai.",
+      "voice": "Main [founder name], Wint Wealth ka founder. Har bond mein hamara bhi paisa hota hai.",
       "screen": "Lower-third: [founder name], Founder, Wint Wealth."
      },
      {
       "t": "3-14 s",
-      "voice": "Matlab company ne paisa nahi diya, toh nuksaan humara bhi. Yeh hissa bond ke dauran badal bhi sakta hai, yeh bhi likha hai.",
-      "screen": "Caption: \"Initial investment: at least 2%\" with the site's wording."
+      "voice": "Kisi bond mein hamara shuruaati investment kam se kam 2% hota hai. Bond ke dauraan yeh badal sakta hai.",
+      "screen": "Caption: \"Minimum 2% initial investment, may vary\"."
      },
      {
-      "t": "14-24 s",
-      "voice": "Iska matlab risk zero nahi hai. Delay ya default ho sakta hai, aur fixed returns guaranteed nahi hote.",
-      "screen": "Risk line on screen."
+      "t": "14-26 s",
+      "voice": "Iska matlab risk khatam nahi hota. Company late kar sakti hai, aur beech mein bechna ho toh buyer chahiye.",
+      "screen": "Caption: \"Credit risk | Sale subject to a buyer\"."
      },
      {
-      "t": "24-32 s",
-      "voice": "Har bond ka document app pe hai. Rating, secured hai ya nahi, tenure, sab padh ke lo.",
-      "screen": "App: document link."
-     },
-     {
-      "t": "32-37 s",
-      "voice": "[your minimum] se shuru, returns up to [your rate range] per annum.",
+      "t": "26-34 s",
+      "voice": "[minimum] se shuru, 9 se 12 percent tak, har bond ka apna tenure.",
       "screen": "Text with tenure."
      },
      {
-      "t": "37-40 s",
-      "voice": "Padho, phir decide karo.",
-      "screen": "End card plus disclaimer and broker strip."
+      "t": "34-40 s",
+      "voice": "Padho, phir decide karo. Fixed returns guaranteed nahi hote. Bonds mein credit risk hota hai; documents padh ke invest karein.",
+      "screen": "End card, disclaimer, SEBI strip."
      }
     ],
     "on_screen": "Quote the 2% line exactly as the site states it, including that it may vary during the bond's term.",
-    "end_card": "Name and role, logo, from [your minimum], up to [your rate range] p.a. with tenure, risk line.",
+    "end_card": "Name and role, logo, minimum, 9-12% p.a. with tenure, risk line.",
     "compliance": [
-     "Say \"up to\" before any rate, and put the tenure next to it: a rate on a card with no tenure reads as a promise.",
-     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry the line \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
+     "Say \"9 to 12%\" (or the live range) with \"up to\", never \"up to 12%\" alone, and put the tenure next to every rate: a rate with no tenure reads as a promise.",
+     "Never \"guaranteed\", \"assured\" or plain \"safe\" for bonds. Both brands carry \"Fixed returns do not constitute guaranteed or assured returns\"; keep it on screen and in the voice-over tail.",
      "Keep the credit, market and default risk line and the broker name and SEBI registration strip on every frame, as both brands do now.",
-     "Selling before maturity depends on a buyer and the rate on the day; say so wherever \"sell any time\" or \"withdraw\" appears.",
-     "DICGC cover of ₹5 lakh is for bank FDs, not bonds. Do not let FD safety lines drift into a bond script.",
-     "The minimum, rate and tenure spoken must match the bond shown on the app screen in the same ad."
+     "Selling before maturity depends on a buyer and the rate on the day; say so in the voice wherever \"sell any time\" appears, not only in a strip.",
+     "DICGC cover of up to ₹5 lakh per bank, per depositor is for bank deposits, not bonds, and it is a ceiling, not a minimum; never call it an RBI guarantee.",
+     "The minimum, rate, tenure and payout schedule spoken must match the bond shown on the app screen in the same ad."
     ],
     "measure": [
      "Hold to 3 seconds and to 15 seconds against your current control ad",
@@ -1070,76 +1036,125 @@
   ]
  },
  "extras": {
-  "source": "Read from each brand's ads by hand: products from the ad itself, series from title cards and captions, figures from speech, screens and end cards.",
+  "source": "Read from each brand's ad text, transcripts, frames and end-card small print (research/<brand>/concepts.md and the breakdowns), and from each website, re-read 11 Dec 2026. The sample is uneven: 63 Stable Money ads (30 of them started 1 to 10 Dec) against 30 Wint Wealth ads read on 19 Nov; read shares, not counts.",
+  "product_mix": {
+   "A": {
+    "items": [
+     [
+      "Recurring deposit (RD)",
+      18
+     ],
+     [
+      "Fixed deposits",
+      17
+     ],
+     [
+      "FD-backed credit card",
+      17
+     ],
+     [
+      "Bonds",
+      11
+     ]
+    ],
+    "note": "13 of the 30 December ads sell the RD, 8 the card, 6 FDs and 3 bonds."
+   },
+   "B": {
+    "items": [
+     [
+      "Bonds",
+      30
+     ]
+    ],
+    "note": "Every ad sells bonds in the app; 11 frame them as second or monthly income on video, 11 as Earn Monthly Interest image ads."
+   }
+  },
   "contradictions": {
    "A": [
     {
-     "text": "Money invested: Nani Tuitions says \"11,000 crore\" over its own \"7,000 Cr+\" end card; six other videos say 7,000.",
+     "text": "Rate labels: 15 of 63 ads end on \"8.50%\" with QTOPFD1Q (or the same card) while the small print says it is a Senior Citizen rate (at select banks, or for 2Y and 2Y 3M at one small finance bank); no voice says so. Five RD films end on an FD label (8.30% or 8.50%).",
      "ads": [
-      "1115779077962422"
+      "1905137347588517",
+      "1501556755168336",
+      "4656155021378284",
+      "1155359334087790",
+      "1606041777962871"
      ]
     },
     {
-     "text": "Users: most end cards say 50 lakh; the podcast ad says 60 lakh in speech over a 50L+ end card.",
+     "text": "Withdraw any time: six December RD films say pause or withdraw \"kabhi bhi\", \"jab chaho\" or \"anytime\"; the legible small print on two of them says premature withdrawal may carry penalties, and the RD page says \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example), and speaks of stopping, not pausing.",
      "ads": [
-      "2826793054387425"
+      "1905137347588517",
+      "2351990155577848",
+      "1501556755168336",
+      "2277528889485468",
+      "1100169983001085",
+      "1422473243018979"
      ]
     },
     {
-     "text": "FD rate behind the lounge card: 8.5%, 8.10% and 8% across three presenter videos; one says 8% while its ad text says 8.5%.",
+     "text": "Card: the December card films say \"lifetime free\" and lounge access \"bina kisi minimum spend criteria ke\"; an October card film's small print says lifetime-free claims are \"subject to CC Limit Maintenance\", the site asks a minimum FD of ₹50,000, and one film says 0.5% cashback on every transaction where its ad text says UPI.",
      "ads": [
-      "1646669466828779",
-      "1684487993244481",
-      "1650915419954369"
+      "4072829226355530",
+      "1155704677294548",
+      "1646669466828779"
      ]
     },
     {
-     "text": "Lounge visits: 8 free in six videos and one image ad, 10 free in another image ad.",
+     "text": "Bonds: 6 of 11 bond ads carry the headline \"Upto 12% p.a. Fixed Returns with Bonds\", and the 9 Dec take says \"up to 12% per annum\" aloud, while the same ads' text and strips say 9-12%; the Papa bond film's app screen lists 9.75% and 8.50% YTM; \"kabhi bhi sell\" sits over a strip that says a sale is subject to a buyer.",
      "ads": [
-      "948406311403969"
-     ]
-    },
-    {
-     "text": "Bonds: \"9 to 12%\" in speech, while the app screen in the same Papa ad lists bonds at 8.00% to 9.75%.",
-     "ads": [
+      "1183267224436441",
+      "1094477860035639",
       "1359085176241049"
+     ]
+    },
+    {
+     "text": "Deposit cover: the car film says DICGC pays \"minimum 5 lakh\" per depositor and \"woh RBI ki guarantee hai\"; the site says DICGC, \"owned by RBI\", \"insures up to ₹5 lakh per bank, per depositor\", a ceiling, not a minimum.",
+     "ads": [
+      "2326904344601231",
+      "1702488834906758"
      ]
     }
    ],
    "B": [
     {
-     "text": "Tenure: every end card says \"3 Month Tenure Bond\"; app lists in the same ads show 20 months and 18 months.",
-     "ads": [
-      "26996845726680317",
-      "1577736273613796",
-      "2292299894864285"
-     ]
-    },
-    {
-     "text": "Minimum: \"sirf 1000 rupay se\" spoken over an app list showing Min. 10k; other ads say 10,000.",
-     "ads": [
-      "1577736273613796"
-     ]
-    },
-    {
-     "text": "Payout: \"monthly interest\" on nine image ads and in three video ideas, on a 3 month bond; one app screen says interest quarterly.",
-     "ads": [
-      "1078474831621182",
-      "2292299894864285"
-     ]
-    },
-    {
-     "text": "Rate: 11% on the card, 11.75% on one image ad, and 9 to 12% in speech and in every disclaimer.",
+     "text": "Tenure: every video end card and nine image ads say 3 months; one image ad shows \"Maturity: 6 months\" over print saying 12 months, another says 6 months, and app screens show 18, 20 and 24 months.",
      "ads": [
       "1375574504560912",
-      "1042794292127507"
+      "1819131125779645",
+      "2292299894864285"
      ]
     },
     {
-     "text": "Exit: \"sell at any time, no questions asked\" against captions that a sale depends on a buyer.",
+     "text": "Payout: \"monthly\" or \"har mahine\" in three films and nine image ads, over a card that says \"Maturity: 3 months\"; one app screen shows \"Interest Quarterly\".",
      "ads": [
+      "1078474831621182",
+      "1122130514055415",
+      "2292299894864285"
+     ]
+    },
+    {
+     "text": "Minimum: \"sirf 1000 rupay se\" in one film whose own app list shows \"Min. 10k\" and \"Min. 90k\"; Rs 10,000 in the six-ad film and three image ads; the site says ₹1,000.",
+     "ads": [
+      "1577736273613796",
+      "1608750657392609",
+      "955959980393839"
+     ]
+    },
+    {
+     "text": "Rate: \"11% fixed\" on most ads and end cards, 11.75% on one image ad, \"upto 11%\" and \"11% ke aaspaas\" in films, 9 to 12% in disclaimers and two films; the 11% card is one 3-month bond, not the platform rate.",
+     "ads": [
+      "1375574504560912",
       "2556193758207208",
       "1139217318446573"
+     ]
+    },
+    {
+     "text": "Selling: \"you can sell the bonds at any time. No questions asked.\" and ad text \"No lock-in\", against captions and the site: a sale depends on a buyer.",
+     "ads": [
+      "2556193758207208",
+      "1139217318446573",
+      "1078474831621182"
      ]
     }
    ]

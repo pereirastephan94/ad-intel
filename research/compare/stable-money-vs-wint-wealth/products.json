@@ -4,30 +4,29 @@
   "fixed_deposit": "Fixed deposits",
   "recurring_deposit": "Recurring deposit",
   "fd_backed_card": "FD-backed credit card",
-  "mutual_funds": "Mutual funds",
-  "gold": "Gold"
+  "mutual_funds": "Mutual funds"
  },
  "site": {
-  "fetched": "2026-11-20",
+  "fetched": "2026-12-11",
   "A": [
    {
     "key": "fixed_deposit",
-    "claim": "Up to 8.60% p.a., 12 banks and 3 NBFCs, DICGC cover up to ₹5 lakh",
+    "claim": "\"Earn Up to 8.60% with High-Yield Fixed Deposits\"; QTOPFD3Q; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
     "url": "https://stablemoney.in/"
    },
    {
     "key": "recurring_deposit",
-    "claim": "Up to 8.50% p.a., no penalty for a missed instalment",
+    "claim": "\"Earn up to 8.50% p.a. guaranteed\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example)",
     "url": "https://stablemoney.in/rd"
    },
    {
     "key": "bonds",
-    "claim": "No rate on the page; title says \"Guaranteed Returns\"; tiles say SEBI-registered, senior secured",
+    "claim": "No rate on the page; the page title says \"Guaranteed Returns\"",
     "url": "https://stablemoney.in/bonds"
    },
    {
     "key": "fd_backed_card",
-    "claim": "Suryoday Bank card, minimum FD ₹50,000, lounge on the physical card only",
+    "claim": "\"Your lifetime free Travel card is ready\"; minimum FD ₹50,000; lounge on the physical card only; the terms PDF could not be read",
     "url": "https://stablemoney.in/credit-card"
    },
    {
@@ -40,12 +39,12 @@
   "B": [
    {
     "key": "bonds",
-    "claim": "9-12% fixed returns, start with ₹1,000, sell any time subject to a buyer",
+    "claim": "\"9-12% fixed returns: Start with ₹1000\"; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"",
     "url": "https://www.wintwealth.com/"
    },
    {
     "key": "fixed_deposit",
-    "claim": "Not in the navigation; the home page data counts about ₹196 crore of FDs sold, and the FD page returned a server error",
+    "claim": "Not in the navigation; the home page data counts about ₹196 crore of FDs sold (read 20 Nov), and the FD page returned a server error",
     "url": "https://www.wintwealth.com/",
     "status": "unclear"
    }
@@ -85,6 +84,36 @@
   "1022650000551778": "fd_backed_card",
   "948406311403969": "fd_backed_card",
   "2077379136540472": "fd_backed_card",
+  "2326904344601231": "fixed_deposit",
+  "1702488834906758": "fixed_deposit",
+  "1183267224436441": "bonds",
+  "1156951277035861": "bonds",
+  "1483893363699834": "bonds",
+  "1849296963075257": "fixed_deposit",
+  "1161043923066795": "fixed_deposit",
+  "1155704677294548": "fd_backed_card",
+  "29511846001758113": "fd_backed_card",
+  "1803160760774917": "fixed_deposit",
+  "1862308931769531": "fixed_deposit",
+  "4072829226355530": "fd_backed_card",
+  "3536792386490673": "fd_backed_card",
+  "2810997605969519": "fd_backed_card",
+  "2744739715986644": "fd_backed_card",
+  "1142860428729475": "fd_backed_card",
+  "29486914410918364": "fd_backed_card",
+  "4831036010375308": "recurring_deposit",
+  "1501334121973385": "recurring_deposit",
+  "1501556755168336": "recurring_deposit",
+  "2351990155577848": "recurring_deposit",
+  "1725541922234831": "recurring_deposit",
+  "1100169983001085": "recurring_deposit",
+  "1905137347588517": "recurring_deposit",
+  "1422473243018979": "recurring_deposit",
+  "1606041777962871": "recurring_deposit",
+  "4656155021378284": "recurring_deposit",
+  "4630467890564157": "recurring_deposit",
+  "2277528889485468": "recurring_deposit",
+  "1155359334087790": "recurring_deposit",
   "1953272729391464": "bonds",
   "1375574504560912": "bonds",
   "1608750657392609": "bonds",

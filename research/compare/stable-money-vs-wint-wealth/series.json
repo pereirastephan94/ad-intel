@@ -1,12 +1,143 @@
 {
- "_note": "Series and recurring scripts per brand, from research/<brand>/concepts.md ('Series and recurring devices'). Library ids. compute.py reads this with --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
  "A": [
-  {"name": "Papa Explaining", "ads": ["1359085176241049", "1690045142234207", "2029258324332952", "2952841455054370", "2057230121811704", "2894685200924911"], "note": "A son asks \"Papa, ...\"; Papa explains. Same cast, product swapped between FD, bonds and RD."},
-  {"name": "Idle money to bonds (one script, two presenters)", "ads": ["3115844495284358", "1158491436527705", "1780853883195705", "1318322580372486", "1094477860035639"], "note": "\"Account mein idle paisa ... bonds on Stable Money\", told by a man after a couple's row and by a man in a hoodie."},
-  {"name": "Nani Tuitions", "ads": ["1098949122752977", "1115779077962422"], "note": "A grandmother learns to book an FD in the app; both ads launched on 2 November."}
+  {
+   "name": "Papa Explaining",
+   "ads": [
+    "1359085176241049",
+    "1690045142234207",
+    "2029258324332952",
+    "2057230121811704",
+    "2894685200924911",
+    "2952841455054370",
+    "1161043923066795"
+   ],
+   "note": "A son asks \"Papa, ...\" and Papa explains; same cast, product swapped between monthly payout FD, FDs at up to 8.3%, bonds and RD. The third ad of the monthly payout film started 5 Dec 2026."
+  },
+  {
+   "name": "Idle-money bonds script, three performers",
+   "ads": [
+    "1318322580372486",
+    "1094477860035639",
+    "3115844495284358",
+    "1158491436527705",
+    "1780853883195705",
+    "1156951277035861",
+    "1183267224436441",
+    "1483893363699834"
+   ],
+   "note": "One script (\"account mein idle paisa ... bonds on Stable Money\") told by a man after a couple's row, a man in a hoodie and, from 9 Dec 2026, a woman in three ads."
+  },
+  {
+   "name": "RD as the SIP of fixed deposits",
+   "ads": [
+    "1294109162873838",
+    "991125217069138",
+    "1044985944652867",
+    "1462158732420553",
+    "2894685200924911",
+    "1155359334087790",
+    "1422473243018979",
+    "1501556755168336",
+    "1606041777962871",
+    "1725541922234831",
+    "1905137347588517",
+    "2351990155577848",
+    "4656155021378284"
+   ],
+   "note": "Eleven ideas explain the monthly RD as the fixed-deposit version of an SIP; eight of the 13 ads started 1 to 10 Dec 2026."
+  },
+  {
+   "name": "Savings rate against FD rate",
+   "ads": [
+    "2057230121811704",
+    "1414345880897775",
+    "1624124105890067",
+    "1696884795431012",
+    "2826793054387425"
+   ],
+   "note": "2 to 3% on savings, or 5 to 6% at your own bank, set against up to 8.5% (8.3% in one)."
+  },
+  {
+   "name": "RD end card with an FD label",
+   "ads": [
+    "1155359334087790",
+    "1422473243018979",
+    "1501556755168336",
+    "1606041777962871",
+    "1905137347588517"
+   ],
+   "note": "RD films that end on QTOPFD2Q with 8.30% or 8.50%; the small print on two of them says the rate is a Senior Citizen rate at one small finance bank."
+  },
+  {
+   "name": "Nani Tuitions",
+   "ads": [
+    "1098949122752977",
+    "1115779077962422"
+   ],
+   "note": "A grandmother learns to book an FD in the app; both ads started 2 Nov 2026."
+  }
  ],
  "B": [
-  {"name": "Second source of income", "ads": ["1953272729391464", "26996845726680317", "1768735924383603", "1139217318446573", "1065702466447240", "1608750657392609", "1868487757472978", "2876298779421455", "1822092442159366", "28133518736321882", "1122130514055415"], "note": "The promise in five ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa."},
-  {"name": "\"Only 10% of Indians know bonds\"", "ads": ["1577736273613796", "1139217318446573", "1065702466447240", "1608750657392609", "1868487757472978", "2876298779421455", "1822092442159366", "28133518736321882", "1122130514055415"], "note": "A recurring opening line, mostly captioned with a SEBI investor survey."}
+  {
+   "name": "Second source of income",
+   "ads": [
+    "1139217318446573",
+    "1953272729391464",
+    "26996845726680317",
+    "1768735924383603",
+    "1065702466447240",
+    "1608750657392609",
+    "1868487757472978",
+    "2876298779421455",
+    "1822092442159366",
+    "28133518736321882",
+    "1122130514055415"
+   ],
+   "note": "The promise in five ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa."
+  },
+  {
+   "name": "\"Only 10% of Indians know bonds\"",
+   "ads": [
+    "1139217318446573",
+    "1577736273613796",
+    "1065702466447240",
+    "1608750657392609",
+    "1868487757472978",
+    "2876298779421455",
+    "1822092442159366",
+    "28133518736321882",
+    "1122130514055415"
+   ],
+   "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in three ideas and spoken with no source in the fourth."
+  },
+  {
+   "name": "Earn Monthly Interest image set",
+   "ads": [
+    "1078474831621182",
+    "1375574504560912",
+    "1637283661235770",
+    "1653556886374383",
+    "1768821550864003",
+    "1819131125779645",
+    "2603917993354573",
+    "955959980393839",
+    "1642456104162744"
+   ],
+   "note": "Nine of the eleven image ads say Monthly Interest in the main text, over a card that says \"Maturity: 3 months\"."
+  },
+  {
+   "name": "Sell any time or easy exit",
+   "ads": [
+    "1010246932113130",
+    "1042794292127507",
+    "1139217318446573",
+    "2292299894864285",
+    "2556193758207208",
+    "26996845726680317",
+    "1768735924383603"
+   ],
+   "note": "Six ideas say the bond can be sold any time; one captions that a sale depends on a buyer."
+  }
  ]
 }

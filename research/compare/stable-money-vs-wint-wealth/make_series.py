@@ -1,0 +1,64 @@
+"""Writes series.json for Stable Money (A) vs Wint Wealth (B) from concept ids.
+Every series follows research/<brand>/concepts.md "Series and recurring devices"; ids are listed in full here,
+and each count is checked against the figure concepts.md gives (the script stops if one differs).
+Left out on purpose: the FD-backed card "largest run" (it is the whole card product, 17 ads, so it would only repeat
+the product row) and "A trip as the saving goal" (five films across the card and the RD; as a series the score would
+count the card film's six ads as a re-cut for a second product). Both are named in the text instead.
+Usage: python3 make_series.py <out series.json>"""
+import json
+import sys
+from pathlib import Path
+
+R = Path(__file__).resolve().parents[2]
+
+
+def load(b):
+    ads = json.loads((R / b / "ads.json").read_text())
+    cid = {}
+    for k, a in ads.items():
+        f = (R / b / "videos" / a["video_asset"] / "tags.json") if a.get("video_asset") else (R / b / "statics" / f"{k}.tags.json")
+        cid[k] = json.loads(f.read_text())["tags"].get("concept_id")
+    return ads, cid
+
+
+A, ca = load("stable-money")
+B, cb = load("wint-wealth")
+
+
+def by_c(c, prefix, nums, n):
+    want = {f"{prefix}-c{x:02d}" for x in nums}
+    ids = sorted((k for k in c if c[k] in want), key=lambda k: (-(A.get(k) or B.get(k))["days_running"], k))
+    assert len(ids) == n, (prefix, nums, len(ids), n)
+    return ids
+
+
+series = {
+    "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
+    "A": [
+        {"name": "Papa Explaining", "ads": by_c(ca, "SM", [4, 13, 14, 16], 7),
+         "note": "A son asks \"Papa, ...\" and Papa explains; same cast, product swapped between monthly payout FD, FDs at up to 8.3%, bonds and RD. The third ad of the monthly payout film started 5 Dec 2026."},
+        {"name": "Idle-money bonds script, three performers", "ads": by_c(ca, "SM", [10, 12, 31], 8),
+         "note": "One script (\"account mein idle paisa ... bonds on Stable Money\") told by a man after a couple's row, a man in a hoodie and, from 9 Dec 2026, a woman in three ads."},
+        {"name": "RD as the SIP of fixed deposits", "ads": by_c(ca, "SM", [5, 16, 21, 28, 30, 33, 34, 37, 38, 40, 41], 13),
+         "note": "Eleven ideas explain the monthly RD as the fixed-deposit version of an SIP; eight of the 13 ads started 1 to 10 Dec 2026."},
+        {"name": "Savings rate against FD rate", "ads": by_c(ca, "SM", [3, 7, 13, 17, 20], 5),
+         "note": "2 to 3% on savings, or 5 to 6% at your own bank, set against up to 8.5% (8.3% in one)."},
+        {"name": "RD end card with an FD label", "ads": by_c(ca, "SM", [30, 33, 34, 37, 41], 5),
+         "note": "RD films that end on QTOPFD2Q with 8.30% or 8.50%; the small print on two of them says the rate is a Senior Citizen rate at one small finance bank."},
+        {"name": "Nani Tuitions", "ads": by_c(ca, "SM", [2], 2),
+         "note": "A grandmother learns to book an FD in the app; both ads started 2 Nov 2026."},
+    ],
+    "B": [
+        {"name": "Second source of income", "ads": by_c(cb, "WW", [1, 5, 9, 10, 11], 11),
+         "note": "The promise in five ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa."},
+        {"name": "\"Only 10% of Indians know bonds\"", "ads": by_c(cb, "WW", [4, 9, 10, 11], 9),
+         "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in three ideas and spoken with no source in the fourth."},
+        {"name": "Earn Monthly Interest image set", "ads": [k for k in by_c(cb, "WW", list(range(13, 23)), 11) if cb[k] not in ("WW-c14", "WW-c20")],
+         "note": "Nine of the eleven image ads say Monthly Interest in the main text, over a card that says \"Maturity: 3 months\"."},
+        {"name": "Sell any time or easy exit", "ads": by_c(cb, "WW", [3, 5, 6, 7, 9, 12], 7),
+         "note": "Six ideas say the bond can be sold any time; one captions that a sale depends on a buyer."},
+    ],
+}
+assert len(series["B"][2]["ads"]) == 9
+Path(sys.argv[1]).write_text(json.dumps(series, indent=1, ensure_ascii=False))
+print({s: [(x["name"], len(x["ads"])) for x in series[s]] for s in "AB"})

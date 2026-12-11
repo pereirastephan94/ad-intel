@@ -1,0 +1,201 @@
+"""Pair-local fixes to comparison.json after compute.py (run by build.sh; no shared tool is changed).
+Rebuild of 11 Dec 2026: Stable Money 63 ads (33 read 19 Nov, 30 read 11 Dec), Wint Wealth 30 (read 19 Nov).
+1. Top 30 line. The crawler records two Stable Money views under the same "all" key: the all-ads view sorted by
+   impressions (19 Nov) and the all-ads view sorted by relevancy (11 Dec), so compute.py's top 30 mixes them. Here it is
+   taken from the 19 Nov view only (ads read on 20 Nov with an "all" rank): 30 ads for each brand.
+2. Recent ads. compute.py counts "launched in the last 30 days" against one snapshot date (11 Dec), but the first 33
+   Stable Money ads and all 30 Wint Wealth ads were read on 19 Nov (days counted to 20 Nov). An ad is recent here when it
+   had run 30 days or fewer on the day it was read (its days live).
+3. Unfilled catalogue fields. 11 ads (10 Stable Money, 1 Wint Wealth) carry "{{product.name}}" as headline and/or
+   "{{product.brand}}" as ad text. The field is blanked; an ad left with no text shows a bracketed note. Opening lines
+   come from the spoken first line or the words on the image, never from a placeholder.
+4. Names beside faces. Spoken or captioned first names of characters (a couple's row in SM-c10, a kitchen skit in
+   WW-c01 and WW-c06) and a creator's name and channel in WW-c01's ad text are shown as [name]; the page never identifies
+   a person from a face. SM-c38's still carries a captioned name under two faces, so the page shows a copy with the
+   caption band blurred (redacted/ in this folder).
+5. Scripts in Roman script. Many machine transcripts are in Devanagari or Urdu script, and the standout frame lines came
+   from those segments. Each video ad's script and each standout frame line is taken from the timed Roman-script reading
+   in its breakdown.md ("Script (verbatim)"), which was checked by hand; [?] marks a word the reading is unsure of. A frame
+   with no reading at its time shows no line. No film in this pair is silent (every breakdown reports speech).
+6. Words a minute. For nine Stable Money files the software count used a first-pass transcript that missed most words
+   (breakdown.md says so for six); their rate is the second-pass transcript's words over the film's length.
+7. Method lines for three read dates and two Library orders (days_note, snapshot_note, order_note, order_method).
+Usage: python3 post_compute.py <comparison.json>"""
+import datetime as dt
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+from statistics import median
+
+p = Path(sys.argv[1])
+C = json.loads(p.read_text())
+HERE = Path(__file__).resolve().parent
+R = HERE.parents[1]
+DIRS = {"A": R / "stable-money", "B": R / "wint-wealth"}
+raw = {k: json.loads((DIRS[k] / "ads.json").read_text()) for k in "AB"}
+ads = C["ads"]
+
+
+def read_on(a):
+    return dt.date.fromisoformat(a["start_date"]) + dt.timedelta(days=int(a["days_running"]))
+
+
+# 1. Top 30 line from the 19 Nov impressions view
+for k in "AB":
+    first = [l for l, a in raw[k].items() if (a.get("sample_views") or {}).get("all") and read_on(a) == dt.date(2026, 11, 20)]
+    assert len(first) == 30, (k, len(first))
+    C["meta"]["brands"][k]["top30_all"] = {"video": sum(ads[l]["medium"] == "video" for l in first),
+                                           "image": sum(ads[l]["medium"] == "image" for l in first), "n": 30}
+assert C["meta"]["brands"]["A"]["top30_all"] == {"video": 27, "image": 3, "n": 30}
+assert C["meta"]["brands"]["B"]["top30_all"] == {"video": 19, "image": 11, "n": 30}
+
+# 2. Recent ads by days live on the day read
+for k in "AB":
+    recent = [l for l, a in ads.items() if a["brand"] == k and int(raw[k][l]["days_running"]) <= C["meta"]["thresholds"]["now_days"]]
+    recent.sort(key=lambda l: ads[l]["start_date"], reverse=True)
+    C["now"][k] = {"n": len(recent), "ad_ids": recent, "by_row": dict(Counter(ads[l]["row"] or "unclear" for l in recent))}
+assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (38, 1), (C["now"]["A"]["n"], C["now"]["B"]["n"])
+
+# 3. Placeholders
+PH = re.compile(r"\{\{product\.\w+\}\}")
+NONE_TEXT = "(catalogue field left unfilled, no ad text)"
+fixed = []
+for l, a in ads.items():
+    touched = False
+    for f in ("headline", "body", "link_description"):
+        if "{{" in (a.get(f) or ""):
+            assert PH.fullmatch((a[f] or "").strip()), (l, f, a[f])
+            a[f] = ""
+            touched = True
+    if touched:
+        fixed.append(l)
+        if not (a["headline"] or "").strip() and not (a["body"] or "").strip():
+            a["body"] = NONE_TEXT
+assert len(fixed) == 11, len(fixed)
+assert not any("{{" in (a.get("hook_text") or "") for a in ads.values())
+
+
+# 5. Roman-script readings from breakdown.md
+TIME = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*s?\s*$")
+
+
+DISCLAIMER = "[risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]"
+
+
+def clean(txt):
+    """Drops the write-up's notes (caption and machine-text asides in brackets), stray quotation marks, and replaces a
+    read-out disclaimer whose machine text is garbled with a plain bracketed note."""
+    txt = re.sub(r"\s*\((?:caption|captions|machine text)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
+    txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt)
+    txt = txt.replace('"', "").strip()
+    if re.match(r"\W*fixed returns do not constitute", txt, re.I) and not re.search(r"guaranteed or assured returns", txt, re.I):
+        txt = DISCLAIMER
+    return txt
+
+
+def reading(asset_dir):
+    s = (asset_dir / "breakdown.md").read_text()
+    m = re.search(r"^## Script[^\n]*\n(.*?)(?=^## )", s, re.S | re.M)
+    rows = []
+    for line in (m.group(1) if m else "").splitlines():
+        if not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        t = TIME.match(cells[0]) if len(cells) >= 2 else None
+        if t:
+            txt = clean(cells[1])
+            rows.append((float(t.group(1)), float(t.group(2)), txt))
+    return rows
+
+
+NONLATIN = re.compile(r"[؀-ۿऀ-ॿ]")
+read_cache = {}
+for l, a in ads.items():
+    if a["medium"] != "video" or not a.get("asset"):
+        continue
+    d = DIRS[a["brand"]] / "videos" / a["asset"]
+    rows = read_cache.setdefault(a["asset"], reading(d))
+    assert len(rows) >= 5, (a["asset"], len(rows))
+    a["transcript"] = " ".join(r[2] for r in rows)
+    assert not NONLATIN.search(a["transcript"]), a["asset"]
+for side in "AB":
+    for s in C["standouts"][side]:
+        a = ads[s["ad_id"]]
+        rows = read_cache[a["asset"]]
+        first_line = None
+        prev = None
+        seen_t = set()
+        s["frames"] = [f for f in s["frames"] if not (f.get("t") in seen_t or seen_t.add(f.get("t")))]
+        for i, f in enumerate(s["frames"]):
+            t = f.get("t")
+            hit = [r[2] for r in rows if t is not None and r[0] <= t < r[1] + 0.05]
+            f["spoken"] = hit[0] if hit else ""
+            if i == 0:
+                first_line = f["spoken"]
+            f["spoken_repeat"] = i > 0 and t is not None and t <= 3 and f["spoken"] == first_line
+            if i > 0 and not f["spoken_repeat"] and f["spoken"] == prev:
+                f["spoken"] = ""  # the same line under the next still: shown once
+            prev = hit[0] if hit else ""
+        assert not any(NONLATIN.search(f["spoken"]) for f in s["frames"])
+
+# 4. Names beside faces
+NAME = re.compile(r"Anuj Paul|Finance Paulified|\bPaulified\b|\bAnuj\b|\bUrvesh\b|\bMohit\b|\bMoe\b|\bDivyanshu\b")
+
+
+def unname(o, key=""):
+    if isinstance(o, dict):
+        return {k: unname(v, k) for k, v in o.items()}
+    if isinstance(o, list):
+        return [unname(v, key) for v in o]
+    if isinstance(o, str) and not o.startswith(("http", "data:")) and "url" not in key and key not in ("link", "still", "thumb"):
+        return NAME.sub("[name]", o)
+    return o
+
+
+C = unname(C)
+ads = C["ads"]
+left = [m.group(0) for m in NAME.finditer(json.dumps(C, ensure_ascii=False))]
+assert not left, left
+red = HERE / "redacted" / "2823870934645524_still02_1s.jpg"
+assert red.exists()
+for l, a in ads.items():
+    if a.get("asset") == "2823870934645524":
+        assert a["still"] == "videos/2823870934645524/still02_1s.jpg"
+        a["still"] = "../compare/stable-money-vs-wint-wealth/redacted/2823870934645524_still02_1s.jpg"
+for side in "AB":
+    for s in C["standouts"][side]:
+        assert ads[s["ad_id"]].get("asset") != "2823870934645524"
+
+# 6. Words a minute
+LOW = {"1164032119285655", "1395729735988861", "1402156101838563", "1509941644220457", "2034608053871587",
+       "2234426874179593", "2411352102712369", "25255254630838230", "966609952841691"}
+for side in "AB":
+    vids = {}
+    for a in ads.values():
+        if a["brand"] == side and a["medium"] == "video" and a.get("asset"):
+            d = DIRS[side] / "videos" / a["asset"]
+            m = json.loads((d / "metrics.json").read_text())
+            w = m.get("words_per_min")
+            if a["asset"] in LOW:
+                tr = json.loads((d / "transcript.json").read_text())["transcript"]["text"]
+                w = round(len(tr.split()) / m["duration_s"] * 60)
+            vids[a["asset"]] = (a["row"], w)
+    pc = C["pacing"][side]
+    pc["all"]["wpm"] = round(median(v for _, v in vids.values()))
+    for r, dd in pc["by_row"].items():
+        dd["wpm"] = round(median(v for row_, v in vids.values() if row_ == r))
+
+# 7. Method lines
+m = C["meta"]
+m["days_note"] = ("counted to the day each ad was read: 20 Nov 2026 for all 30 Wint Wealth ads and Stable Money's first 33, "
+                  "11 Dec 2026 for Stable Money's 30 December videos.")
+m["snapshot_note"] = ("Ads were read live on 19 Nov (days counted to 20 Nov) and 11 Dec 2026; an ad read on 19 Nov was not "
+                      "checked again on 11 Dec, and Wint Wealth's views returned no new ads on 11 Dec.")
+m["order_note"] = ("Stable Money's 30 December videos come from a view sorted by relevancy, read 11 Dec; everything else "
+                   "comes from views sorted by impressions, highest first, read 19 Nov.")
+m["order_method"] = ""
+p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
+print("post_compute: top30", m["brands"]["A"]["top30_all"], m["brands"]["B"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"],
+      "placeholders", len(fixed), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
