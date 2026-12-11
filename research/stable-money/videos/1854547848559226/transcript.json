@@ -1,0 +1,299 @@
+{
+ "asset": "1854547848559226",
+ "first_seen_in": "2277528889485468",
+ "duration_s": 54,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 7,
+   "why": "scene change"
+  },
+  {
+   "t": 14.9,
+   "why": "scene change"
+  },
+  {
+   "t": 20.6,
+   "why": "scene change"
+  },
+  {
+   "t": 26.8,
+   "why": "scene change"
+  },
+  {
+   "t": 29.9,
+   "why": "scene change"
+  },
+  {
+   "t": 35.8,
+   "why": "scene change"
+  },
+  {
+   "t": 42,
+   "why": "scene change"
+  },
+  {
+   "t": 45.2,
+   "why": "scene change"
+  },
+  {
+   "t": 53.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Hi! He is an Americano And what do you have here? A code buffet What a code buffet So, Rajveer You were born in Toronto What happened? Yes, I have not But I started an ad on Deer N.Peg Where will the premium money come from? And you know What relationship is with me? Sir This is simple Do one ID, and do one table money One year only One year only What happens? Recaring deposit Every month Every month Automatically invests And does the same for FD Ok But you will get interest in coming No 8% is available And think You will get interest in this And your insurance premium will be discounted Ok And is safe Absolutely Your ID, RBI, Regulated Bank And the transfer is also available Understood? Yes And do you have an emergency between you? You can also install it Anytime you can drop it Full flexibility Yes, sir This is the case I will download the Abhis table money Tomorrow",
+  "segments": [
+   {
+    "start": 0,
+    "end": 0.5,
+    "text": "Hi!"
+   },
+   {
+    "start": 0.5,
+    "end": 1.5,
+    "text": "He is an Americano"
+   },
+   {
+    "start": 1.5,
+    "end": 2.3,
+    "text": "And what do you have here?"
+   },
+   {
+    "start": 2.3,
+    "end": 2.8,
+    "text": "A code buffet"
+   },
+   {
+    "start": 2.8,
+    "end": 3.8,
+    "text": "What a code buffet"
+   },
+   {
+    "start": 3.8,
+    "end": 4.9,
+    "text": "So, Rajveer"
+   },
+   {
+    "start": 4.9,
+    "end": 6.5,
+    "text": "You were born in Toronto"
+   },
+   {
+    "start": 6.5,
+    "end": 7,
+    "text": "What happened?"
+   },
+   {
+    "start": 7,
+    "end": 7.6,
+    "text": "Yes, I have not"
+   },
+   {
+    "start": 7.6,
+    "end": 9.3,
+    "text": "But I started an ad on Deer N.Peg"
+   },
+   {
+    "start": 9.3,
+    "end": 10.9,
+    "text": "Where will the premium money come from?"
+   },
+   {
+    "start": 10.9,
+    "end": 11.9,
+    "text": "And you know"
+   },
+   {
+    "start": 11.9,
+    "end": 13.4,
+    "text": "What relationship is with me?"
+   },
+   {
+    "start": 13.4,
+    "end": 14.3,
+    "text": "Sir"
+   },
+   {
+    "start": 15,
+    "end": 15.9,
+    "text": "This is simple"
+   },
+   {
+    "start": 16.4,
+    "end": 18.1,
+    "text": "Do one ID, and do one table money"
+   },
+   {
+    "start": 18.1,
+    "end": 19.2,
+    "text": "One year only"
+   },
+   {
+    "start": 19.2,
+    "end": 19.8,
+    "text": "One year only"
+   },
+   {
+    "start": 19.8,
+    "end": 20.6,
+    "text": "What happens?"
+   },
+   {
+    "start": 20.6,
+    "end": 21.6,
+    "text": "Recaring deposit"
+   },
+   {
+    "start": 21.6,
+    "end": 22.6,
+    "text": "Every month"
+   },
+   {
+    "start": 22.6,
+    "end": 23.6,
+    "text": "Every month"
+   },
+   {
+    "start": 23.6,
+    "end": 24.8,
+    "text": "Automatically invests"
+   },
+   {
+    "start": 24.8,
+    "end": 26.8,
+    "text": "And does the same for FD"
+   },
+   {
+    "start": 26.8,
+    "end": 27.8,
+    "text": "Ok"
+   },
+   {
+    "start": 27.8,
+    "end": 29.3,
+    "text": "But you will get interest in coming"
+   },
+   {
+    "start": 29.4,
+    "end": 29.9,
+    "text": "No"
+   },
+   {
+    "start": 29.9,
+    "end": 31.2,
+    "text": "8% is available"
+   },
+   {
+    "start": 31.2,
+    "end": 31.9,
+    "text": "And think"
+   },
+   {
+    "start": 31.9,
+    "end": 33.2,
+    "text": "You will get interest in this"
+   },
+   {
+    "start": 33.2,
+    "end": 35.9,
+    "text": "And your insurance premium will be discounted"
+   },
+   {
+    "start": 35.9,
+    "end": 36.4,
+    "text": "Ok"
+   },
+   {
+    "start": 36.4,
+    "end": 37.2,
+    "text": "And is safe"
+   },
+   {
+    "start": 37.2,
+    "end": 37.8,
+    "text": "Absolutely"
+   },
+   {
+    "start": 37.8,
+    "end": 40.4,
+    "text": "Your ID, RBI, Regulated Bank"
+   },
+   {
+    "start": 40.4,
+    "end": 42,
+    "text": "And the transfer is also available"
+   },
+   {
+    "start": 42,
+    "end": 42.7,
+    "text": "Understood?"
+   },
+   {
+    "start": 42.7,
+    "end": 43.7,
+    "text": "Yes"
+   },
+   {
+    "start": 43.7,
+    "end": 45.2,
+    "text": "And do you have an emergency between you?"
+   },
+   {
+    "start": 45.2,
+    "end": 47.6,
+    "text": "You can also install it"
+   },
+   {
+    "start": 47.6,
+    "end": 48.9,
+    "text": "Anytime you can drop it"
+   },
+   {
+    "start": 48.9,
+    "end": 50.1,
+    "text": "Full flexibility"
+   },
+   {
+    "start": 50.1,
+    "end": 50.7,
+    "text": "Yes, sir"
+   },
+   {
+    "start": 50.7,
+    "end": 51.7,
+    "text": "This is the case"
+   },
+   {
+    "start": 51.7,
+    "end": 53.2,
+    "text": "I will download the Abhis table money"
+   },
+   {
+    "start": 53.2,
+    "end": 53.7,
+    "text": "Tomorrow"
+   }
+  ]
+ }
+}

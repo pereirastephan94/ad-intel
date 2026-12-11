@@ -1,0 +1,96 @@
+{
+ "asset": "2034608053871587",
+ "first_seen_in": "2326904344601231",
+ "duration_s": 106.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 99.5,
+   "why": "scene change"
+  },
+  {
+   "t": 106.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "дues. m treadmill stable mode m یا Bank dissolved, یا Bank bhaag bhi ghiya تو bhi per depositor minimum 5 lakh rupee آپ کو milenge hihi milenge bu warbi ayki guarantee تو guys,agar آپ کو bhi 8.5% ke karib ka bank FD payagar interest chai ye,to up stable money ke thru karasak teo Bhojhe Bhojhei bhoj pavke",
+  "segments": [
+   {
+    "start": 0,
+    "end": 24.4,
+    "text": "дues."
+   },
+   {
+    "start": 24.5,
+    "end": 26.3,
+    "text": "m treadmill"
+   },
+   {
+    "start": 26.5,
+    "end": 45,
+    "text": "stable mode"
+   },
+   {
+    "start": 45,
+    "end": 51.2,
+    "text": "m"
+   },
+   {
+    "start": 81.2,
+    "end": 84.1,
+    "text": "یا Bank dissolved, یا Bank bhaag bhi ghiya"
+   },
+   {
+    "start": 84.1,
+    "end": 86.6,
+    "text": "تو bhi per depositor minimum 5 lakh rupee"
+   },
+   {
+    "start": 86.6,
+    "end": 89.1,
+    "text": "آپ کو milenge hihi milenge bu warbi ayki guarantee"
+   },
+   {
+    "start": 89.1,
+    "end": 93.3,
+    "text": "تو guys,agar آپ کو bhi 8.5% ke karib ka bank FD payagar interest"
+   },
+   {
+    "start": 93.3,
+    "end": 95.5,
+    "text": "chai ye,to up stable money ke thru karasak teo"
+   },
+   {
+    "start": 95.5,
+    "end": 96.6,
+    "text": "Bhojhe"
+   },
+   {
+    "start": 96.6,
+    "end": 99.1,
+    "text": "Bhojhei bhoj pavke"
+   }
+  ]
+ }
+}

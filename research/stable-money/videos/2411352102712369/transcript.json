@@ -1,0 +1,96 @@
+{
+ "asset": "2411352102712369",
+ "first_seen_in": "1501334121973385",
+ "duration_s": 42.3,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 14.5,
+   "why": "scene change"
+  },
+  {
+   "t": 17.7,
+   "why": "scene change"
+  },
+  {
+   "t": 25.2,
+   "why": "scene change"
+  },
+  {
+   "t": 29.2,
+   "why": "scene change"
+  },
+  {
+   "t": 38.3,
+   "why": "scene change"
+  },
+  {
+   "t": 41.5,
+   "why": "scene change"
+  },
+  {
+   "t": 42,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Mansdh End his dvts اب میں 10 000 ہر میں نے دالڑ رب اور یہ پہ سے 8% سے 8% پہ گرو بھی ہو رہے اور سپ سے بڑھا فائدہ اب میں خود سے پہ سے نہیں بچانے پڑھتے اعدی میری لیکھ دیسپلینсستمر گے یہ",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.2,
+    "text": "Mansdh End his"
+   },
+   {
+    "start": 3.7,
+    "end": 29.1,
+    "text": "dvts"
+   },
+   {
+    "start": 29.1,
+    "end": 31.3,
+    "text": "اب میں 10 000 ہر میں نے دالڑ رب"
+   },
+   {
+    "start": 31.3,
+    "end": 33.9,
+    "text": "اور یہ پہ سے 8% سے 8% پہ گرو بھی ہو رہے"
+   },
+   {
+    "start": 33.9,
+    "end": 35.5,
+    "text": "اور سپ سے بڑھا فائدہ"
+   },
+   {
+    "start": 35.5,
+    "end": 37.9,
+    "text": "اب میں خود سے پہ سے نہیں بچانے پڑھتے"
+   },
+   {
+    "start": 37.9,
+    "end": 40.7,
+    "text": "اعدی میری لیکھ دیسپلینсستمر گے یہ"
+   }
+  ]
+ }
+}
