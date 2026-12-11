@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "Maine 90 days mein 26 kg weight reduce kiya",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c84",
+    "product": "Diet plan, prize up to 5,00,000 rupees",
+    "one_line": "A nursing officer says she went from 87 to 60 kg (captioned 26 kg in 90 days), 4XL to small, then an end card: win up to 5,00,000 rupees for the first 100 customers.",
+    "script_twin": "2158128178114203",
+    "offer_also": [
+      "discount"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Worst thing women will do for weight loss is crash dieting aur khud ko bhuka rakhna.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c79",
+    "product": "Weight-loss plan from 1800 rupees a month",
+    "one_line": "A woman lists worst and best weight-loss habits (crash dieting against protein at every meal), ends on Fitelo as the right plan, then a card: up to 5 kg by New Year, from 1800 rupees a month.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

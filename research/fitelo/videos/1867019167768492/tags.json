@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Hi beta, kitni patli ho gayi tu? Kya karti hai? [?]",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c78",
+    "product": "Customised diet plan from 1800 rupees a month",
+    "one_line": "A skit where an older woman asks a younger one how she got thin, both talk diets, then Fitelo is offered as a customised plan; the card says up to 5 kg by New Year from 1800 rupees a month.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

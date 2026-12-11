@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "New Year mein weight loss ka resolution lene wale ho, to pehle ye smart scale dekh lo, kyunki abhi ye mil raha hai sirf 949 mein.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c67",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A woman on a sofa asks if you are making a New Year weight-loss resolution, shows the smart scale at 949 rupees (5000 in the voice, 4999 on the card) and lists its 25 parameters.",
+    "script_twin": "1466678554979536",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

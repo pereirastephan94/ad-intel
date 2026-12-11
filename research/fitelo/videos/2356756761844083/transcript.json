@@ -65,14 +65,9 @@
   }
  ],
  "transcript": {
-  "language": "en",
-  "text": "GRANT Mackleys",
-  "segments": [
-   {
-    "start": 0,
-    "end": 25.8,
-    "text": "GRANT Mackleys"
-   }
-  ]
+  "language": "none",
+  "text": "",
+  "segments": [],
+  "note": "no speech: music or sound bed with on-screen text only; the first-pass machine guess was dropped"
  }
 }

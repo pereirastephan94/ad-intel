@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "High protein diet follow kar rahe ho, but kya tumhari body ko us protein ki absolutely utni need hai?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c70",
+    "product": "Fitelo Smart Scale 2.0, 999 rupees",
+    "one_line": "A woman asks if your body needs the protein you take, shows how the scale reads protein, muscle and fat with an AI assistant, then says the 5000-rupee scale is 999 with a free dietitian call.",
+    "script_twin": "1163901865986122",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

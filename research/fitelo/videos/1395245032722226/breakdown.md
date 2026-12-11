@@ -4,8 +4,9 @@
 - Length, shape: 24.3 s, vertical 9:16 (720 x 1280)
 - Language: English (on-screen text only; almost no speech)
 - Format: customer transformation photo slideshow, ending on a presenter card
-- Ads using it: 1, earliest start 2026-09-17, total copies 1; links:
+- Ads using it: 2, earliest start 2026-09-17, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=1777858350163803
+  - https://www.facebook.com/ads/library/?id=1573410945852512 (added 11 Dec 2026, started 2026-12-09; same video, same diet-plan ad text naming the customer by first name as [name], headline "Book Now & Get upto 30% OFF", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/)
 
 ## Script (verbatim)
 The machine transcript holds only noise and one short phrase; the audio is probably music.

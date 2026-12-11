@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Sirf weight track karne ke liye weighing scale use kar rahe ho, to ye smart scale dekho.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c71",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A woman asks if you only use a weighing scale to track weight, says the Fitelo scale tracks 25 parameters and connects to an app ecosystem, and ends on 949 rupees for this week only.",
+    "script_twin": "1179817521217467",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

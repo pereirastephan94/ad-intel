@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "5000 ka Fitelo smart scale ab sirf 949 mein, lekin yeh sirf ek smart scale nahi hai.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c81",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A woman holds the scale and says the 5000-rupee smart scale is 949 but more than a scale, lists the ecosystem and 25 parameters, and ends on this week only.",
+    "script_twin": "5559048994321080",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

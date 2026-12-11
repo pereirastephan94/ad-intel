@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Weight loss kar rahe ho, to sirf weight nahi, apni poori progress track karo.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c80",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A woman in a leopard blouse says to track your whole progress, not only weight, shows the ecosystem and 25 parameters, then 5000 to 949 for this week only.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

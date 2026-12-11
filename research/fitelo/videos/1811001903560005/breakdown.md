@@ -4,7 +4,9 @@
 - Length, shape: 39.0 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish; the last 10 s is English
 - Format: customer testimonial (sofa to camera, photos, phone b-roll), then offer montage and end card
-- Ads using it: 1, earliest start 2026-10-27, total copies 1; link: https://www.facebook.com/ads/library/?id=1146824311226546
+- Ads using it: 2, earliest start 2026-10-27, total copies 2; links:
+  - https://www.facebook.com/ads/library/?id=1146824311226546
+  - https://www.facebook.com/ads/library/?id=1020780310493890 (added 11 Dec 2026, started 2026-12-09; same video, headline "Trusted by 2 Lakh+ Indians", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/, and a 10X cashback ad text that adds "10X CASHBACK is available for the first 100 customers only")
 
 ## Script (verbatim)
 The machine text is Urdu script and garbled. These lines are my Roman-script reading, checked against captions. One woman speaks until about 28 s; who speaks the last part is not shown.

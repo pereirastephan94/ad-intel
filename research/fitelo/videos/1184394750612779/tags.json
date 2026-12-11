@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "want to lose WEIGHT FAST?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "FT-c72",
+    "product": "Fitelo Smart Scale 2.0, protein rate and 25+ metrics",
+    "one_line": "A silent video asks \"want to lose WEIGHT FAST?\", says to fix protein rate first and shows the scale and app readings, then \"India's most trusted Smart Scale\" with no price; the ad text says 949 rupees.",
+    "script_twin": "2356756761844083",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

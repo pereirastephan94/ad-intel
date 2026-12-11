@@ -69,8 +69,79 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass)",
+  "text": "Mera naam [name] hai, my name is [name]. By profession I am a nursing officer. Daily junk food hota tha, night shifts mein, night duty hoti thi. Main 24 ki thi, to 28-29 ki lagti thi. Sabhi mujhe kehte the ki main ek bachche ki mother hoon. Main ek meal leti thi, to second meal skip kar deti thi, [?] dinner pe jaati thi. Pehle mera weight 87 kgs tha, uske baad maine Fitelo team se consult kiya. Jo mera ab weight hai, 60 kgs mera weight hai. Pehle jo mera size tha, mera 4XL tha. Ab small mujhe aata hai aur mujhe bahut saare compliments milte hain. Sabhi mujhe bolte hain ki aapka weight itna accha reduce hua, woh kaise hua? Thank you so much, team Fitelo.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.5,
+    "text": "Mera naam [name] hai, my name is [name]."
+   },
+   {
+    "start": 4.5,
+    "end": 6.2,
+    "text": "By profession I am a nursing officer."
+   },
+   {
+    "start": 6.2,
+    "end": 9.6,
+    "text": "Daily junk food hota tha, night shifts mein, night duty hoti thi."
+   },
+   {
+    "start": 9.6,
+    "end": 12.1,
+    "text": "Main 24 ki thi, to 28-29 ki lagti thi."
+   },
+   {
+    "start": 12.1,
+    "end": 15.4,
+    "text": "Sabhi mujhe kehte the ki main ek bachche ki mother hoon."
+   },
+   {
+    "start": 15.4,
+    "end": 18.0,
+    "text": "Main ek meal leti thi, to second meal skip kar deti thi,"
+   },
+   {
+    "start": 18.0,
+    "end": 19.3,
+    "text": "[?] dinner pe jaati thi."
+   },
+   {
+    "start": 19.3,
+    "end": 24.3,
+    "text": "Pehle mera weight 87 kgs tha, uske baad maine Fitelo team se consult kiya."
+   },
+   {
+    "start": 24.3,
+    "end": 26.8,
+    "text": "Jo mera ab weight hai, 60 kgs mera weight hai."
+   },
+   {
+    "start": 26.8,
+    "end": 29.5,
+    "text": "Pehle jo mera size tha, mera 4XL tha."
+   },
+   {
+    "start": 29.5,
+    "end": 32.6,
+    "text": "Ab small mujhe aata hai aur mujhe bahut saare compliments milte hain."
+   },
+   {
+    "start": 32.6,
+    "end": 35.8,
+    "text": "Sabhi mujhe bolte hain ki aapka weight itna accha reduce hua, woh kaise hua?"
+   },
+   {
+    "start": 35.8,
+    "end": 37.1,
+    "text": "Thank you so much, team Fitelo."
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
-  "text": "میں 90 days, 26kG waited to his ke, میرا name harpet kaar hai Biprofession, Amanarsing Officer Realeed junk food ohta, naight shifts, mein naight duty ote ji maari, tima 24kG, tuma 28-29kG, tuma sabi mujit, tay tay tay ki, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek,",
+  "text": "میں 90 days, 26kG waited to his ke, میرا name [name] hai Biprofession, Amanarsing Officer Realeed junk food ohta, naight shifts, mein naight duty ote ji maari, tima 24kG, tuma 28-29kG, tuma sabi mujit, tay tay tay ki, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek, mulla vee ek,",
   "segments": [
    {
     "start": 0,
@@ -80,7 +151,7 @@
    {
     "start": 3,
     "end": 4.6,
-    "text": "میرا name harpet kaar hai"
+    "text": "میرا name [name] hai"
    },
    {
     "start": 4.6,

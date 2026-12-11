@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Fat loss kar rahe ho, par scale pe number wahi ke wahi?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c77",
+    "product": "Fitelo Smart Scale 2.0, body fat tracking",
+    "one_line": "A woman asks why the scale number stays put during fat loss, lists health risks of high body fat, says the scale tracks body fat and 24-plus parameters, and cites 4.3 stars from 10,000-plus buyers.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

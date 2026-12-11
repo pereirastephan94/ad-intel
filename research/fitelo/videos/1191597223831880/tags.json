@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "celebrity_named",
+    "founder_evidence": "spoken and caption in the first line: a possessive-style name before \"Smart Scale\" (not repeated here)",
+    "hook": "offer",
+    "hook_text": "[celebrity name] wala smart scale, ab Fitelo end-of-year sale mein at its lowest price ever.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c74",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A woman in a striped sweater opens on a named public figure's smart scale at its lowest price ever, lists 25-plus parameters and app features, then 5000 to 949 in the year-end sale.",
+    "script_twin": "1744067380656850",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

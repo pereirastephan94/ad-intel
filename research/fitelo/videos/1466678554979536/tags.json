@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "5000 ka smart scale ab sirf 949 mein.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c76",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A woman on a sofa holds the scale and says the 5000-rupee smart scale is 949 in the year-end sale, lists 25 parameters and app features, and ends on \"order now\".",
+    "script_twin": "1157614210244612",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

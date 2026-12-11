@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Want to lose weight before New Year?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c69",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A woman asks \"Want to lose weight before New Year?\", says the scale is not a weighing scale but a gateway to step counter, AI food logger and challenges, then 5000 to 949.",
+    "script_twin": "1157956460180332",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "SHE LOST 25 KG IN 90 DAYS",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c83",
+    "product": "Weight-loss plan at 60 rupees a day",
+    "one_line": "A silent photo slideshow, \"SHE LOST 25 KG IN 90 DAYS\", start weight 101 kg, a cheque collage and an end card at 60 rupees a day; the ad text sells 10X cashback.",
+    "script_twin": null,
+    "offer_also": [
+      "cashback"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

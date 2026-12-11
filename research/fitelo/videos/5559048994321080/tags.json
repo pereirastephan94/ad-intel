@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Sirf 949 mein smart scale ke saath Fitelo ka poora weight loss ecosystem.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c82",
+    "product": "Fitelo Smart Scale 2.0, 949 rupees",
+    "one_line": "A woman holds the scale and opens on \"only 949\" for the smart scale plus the whole ecosystem, lists 25 parameters and app features, then 5000 to 949 and this week only.",
+    "script_twin": "2996795133987568",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

@@ -65,14 +65,9 @@
   }
  ],
  "transcript": {
-  "language": "en",
-  "text": "This would be, oh, BBC.",
-  "segments": [
-   {
-    "start": 0,
-    "end": 28.6,
-    "text": "This would be, oh, BBC."
-   }
-  ]
+  "language": "none",
+  "text": "",
+  "segments": [],
+  "note": "no speech: music or sound bed with on-screen text only; the first-pass machine guess was dropped"
  }
 }

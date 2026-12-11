@@ -69,6 +69,47 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass)",
+  "text": "5000 ka Fitelo smart scale ab sirf 949 mein, lekin yeh sirf ek smart scale nahi hai. Normally ek weight scale aapko sirf weight batata hai. Lekin fitelo smart scale is much more than that. Yeh aapko fitelo ecosystem se connect karta hai. Jahan aapko milti hai step counter, AI logger, challenges, rewards & 25 body parameters ki tracking bhi milti hai. Jaise body fat percentage, visceral fat, muscle mass, BMI aur more. Aur sabse badi baat, 5000 ka Fitelo smart scale ab sirf 949 mein, Offer is valid for this week only, so order your Fitelo smart scale now. [added from a second pass with the small model; the medium pass stopped at 32 s]",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 6.0,
+    "text": "5000 ka Fitelo smart scale ab sirf 949 mein, lekin yeh sirf ek smart scale nahi hai."
+   },
+   {
+    "start": 6.0,
+    "end": 9.0,
+    "text": "Normally ek weight scale aapko sirf weight batata hai."
+   },
+   {
+    "start": 9.0,
+    "end": 15.0,
+    "text": "Lekin fitelo smart scale is much more than that. Yeh aapko fitelo ecosystem se connect karta hai."
+   },
+   {
+    "start": 15.0,
+    "end": 22.0,
+    "text": "Jahan aapko milti hai step counter, AI logger, challenges, rewards & 25 body parameters ki tracking bhi milti hai."
+   },
+   {
+    "start": 22.0,
+    "end": 27.0,
+    "text": "Jaise body fat percentage, visceral fat, muscle mass, BMI aur more."
+   },
+   {
+    "start": 27.0,
+    "end": 32.0,
+    "text": "Aur sabse badi baat, 5000 ka Fitelo smart scale ab sirf 949 mein,"
+   },
+   {
+    "start": 32.0,
+    "end": 37.0,
+    "text": "Offer is valid for this week only, so order your Fitelo smart scale now. [added from a second pass with the small model; the medium pass stopped at 32 s]"
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "5.000 کا فیچھالو سمتسکل ابسس 949 میں لیکن یہ صرف ایک سمتسکل لئے نورم لی ایک ویمسکل آپ کو صرف بیٹ بات آتا ہے لیکن فیچھالو سمتسکل اس مچھ مورد انتا ہے یہ آپ کو فیچھالو ایکو سسٹن سے کنگ کرتا ہے جہاں آپ کو ملتے ہیں سٹیک پکٹر ایائی لگا چیلنجز روٹ and 25 بوری پیرانیٹرس کی ٹریکن بھی ملتے ہے جیسے بوری فات برسنٹش ویسکل فات مصل ماز بھی مائی اور مورد اور سبس بری بات 5.000 کا فیچھالو سمتسکل ابسس 949 میں افر بیلانک فات دیس بیگولی so order your فیچھالو سمتسکل نور",
   "segments": [
