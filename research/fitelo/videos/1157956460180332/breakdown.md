@@ -22,7 +22,7 @@ Roman-script reading of the second-pass Whisper (medium) transcript. Where the m
 | 31.3-35.3 | Aur sabse badi baat, 5000 ka smart scale ab sirf 949 mein. | And the biggest thing: the 5000-rupee smart scale is now only 949. |
 
 ## First 3 seconds
-0 s: a woman in a khaki shirt gasps with an open hand to the lens, "fitelo" upper left. 0.5 s: five fingers up, caption "₹ 5000 ka smart scale", gold "END-OF-YEAR SALE" appears upper right. 2 s: ₹5000 struck through and "₹ 949 mein" beneath. Spoken from 0 s. Hook: a price drop, shown as a struck number.
+0 s: a woman in a khaki shirt gasps with an open hand to the lens, "fitelo" upper right. 0.5 s: five fingers up, caption "₹ 5000 ka smart scale", the gold "END-OF-YEAR SALE" badge replaces the logo at the upper right. 2 s: ₹5000 struck through and "₹ 949 mein" beneath. Spoken from 0 s. Hook: a price drop, shown as a struck number.
 
 ## Person on screen
 Woman, apparent late 20s, dark hair pulled back with loose strands, khaki button shirt, small rings. Wide-eyed, big gestures; talks to the lens, then (3 s, 13 s, 23.5 s) in colour-washed or grey-tinted cuts. No name or role is given by a caption or by speech, so none is assumed.
