@@ -69,3 +69,17 @@ Fetched 10 Dec 2026 the same way (curl through the session proxy; Shopify `.js` 
 - **"2 Years" on the combo card**: the card and its ad text promise 2 years; the Q450 pages give a 1-year warranty and state no filter life in years.
 - **Heater saving**: "about 30% less electricity" is in the video only; the heater page gives no saving figure.
 - **Heater price**: no ad states one; the page lists ₹5,490 for the 2000W and ₹2,990 for the 1200W on 10 Dec.
+
+## Added 11 Dec 2026: pages read for the 5 new image ads
+Fetched 11 Dec 2026 with curl through the session proxy (text taken from the HTML; product data from the Shopify `.js`).
+- https://www.quboworld.com/products/ultra-wi-fi-smart-door-lock and its `.js` (landing page of 2613032559162528): "Smart Door Lock Ultra Wi-Fi", ₹19,990 (₹35,990), "3 Year Warranty", "COD Available", "Free Delivery", "Free Installation", "No. of Bolts 5", "Ways to Unlock 8", inbuilt Wi-Fi, electric mortise.
+- https://www.quboworld.com/video-door-bell (landing page of 2603090473538933 and 28995791390044388) and `/products/smart-video-doorbell-pro.js`: Smart Wi-Fi Video Doorbell Pro 2K, ₹8,990 (₹14,990); "Free Installation. 24x7 Support. Designed for Indian Homes.", "70+ Cities" with installation, "When the visitor rings the doorbell, you get a video call on your phone", a customer line "No tearing off your walls or damaging your walls". No "30 minutes" or "wiring" claim in the page text.
+- https://www.quboworld.com/products/q450-air-purifier-q450-filter-combo and its `.js` (landing page of 1803739257598711 and 1012873784508088): `.js` ₹9,990 (₹19,990); True HEPA 13; filter life "Up to 9,000 Hrs"; "Warranty 1 Year".
+
+### How the new ads differ from the site
+- **"2 Years" on three combo cards**: the Q450 pages give a 1-year warranty and a filter life of up to 9,000 hours, which is about 375 days of non-stop running, so two years of filters holds only if the unit runs under about 12 hours a day (an inference; the page does not say it). The card text does not define "covered for 2 years".
+- **"Save up to ₹3,000 when you buy both"**: the combo's product data shows ₹9,990 against a list price of ₹19,990 (a ₹10,000 gap); no ₹3,000 base price is stated by the ad or the page.
+- **Doorbell "in 30 minutes"**: not on the doorbell page; the page promises free installation in 70+ cities. "No Damage or Wiring" is echoed only by a customer line about walls.
+- **Doorbell "Free Installation*"**: the asterisk has no terms on the card; the page says the offer applies in listed cities.
+- **Ultra lock**: "free shipping, free installation, COD" match the page; "best price" has no figure (₹19,990 against ₹35,990 on 11 Dec). The headline says "Smart Door Locks by Hero Group"; the site says "Backed by the Hero Group".
+- **Prices in new ads**: none of the five states a price. Live prices on 11 Dec: Ultra lock ₹19,990, doorbell ₹8,990, Q450 combo ₹9,990 (`.js`).

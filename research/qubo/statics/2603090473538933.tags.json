@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Replace your existing doorbell in 30 minutes!",
+    "offer": "free",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c38",
+    "product": "Qubo video doorbell, 30-minute swap",
+    "one_line": "A black card shows a video doorbell and says replace your existing doorbell in 30 minutes, with free installation and no damage or wiring.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

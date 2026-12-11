@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Pollution Is Back.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c36",
+    "product": "Qubo Q450 air purifier plus extra filter combo",
+    "one_line": "A dark smoky card shows a purifier plus an extra filter under Pollution Is Back. You're Covered for 2 Years. and says save up to ₹3,000 when you buy both.",
+    "script_twin": null,
+    "offer_also": [
+      "emi_or_bundle"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

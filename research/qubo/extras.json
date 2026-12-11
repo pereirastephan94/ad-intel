@@ -3,11 +3,11 @@
   "items": [
    [
     "Smart door locks",
-    13
+    14
    ],
    [
     "Smart air purifiers",
-    13
+    15
    ],
    [
     "Smart security cameras",
@@ -23,14 +23,14 @@
    ],
    [
     "Video doorbell Pro",
-    3
+    5
    ],
    [
     "Security bundle (cameras and doorbell)",
     1
    ]
   ],
-  "note": "Thirteen of 55 ads sell smart door locks and thirteen sell air purifiers, ten sell security cameras, nine sell the new Sunny room heaters (one video, one ad text), six sell dashcams, three the video doorbell and one a camera and doorbell bundle; six ads show or state a price, plus a bundle saving of up to ₹3,000 on one card."
+  "note": "Fifteen of 60 ads sell air purifiers and fourteen sell smart door locks, ten sell security cameras, nine sell the Sunny room heaters (one video, one ad text), six sell dashcams, five the video doorbell and one a camera and doorbell bundle; the five image ads added on 11 Dec are two purifier combo cards, one lock card and two doorbell catalogue cards. Six ads show or state a price, plus a bundle saving of up to ₹3,000 on three cards; the new doorbell cards and lock card state no price."
  },
  "series": [
   {
@@ -118,6 +118,23 @@
     "1573380394818838"
    ],
    "note": "A comedy skit (330 CADR, 5 layers, same budget as 10,000) and a bundle card (extra filter, up to ₹3,000 saving) both link to Q450 pages; neither states the Q450's price."
+  },
+  {
+   "name": "Q450 combo picture triplet",
+   "ads": [
+    "1573380394818838",
+    "1803739257598711",
+    "1012873784508088"
+   ],
+   "note": "Three image ads, all started 2026-11-20, carry one body, one headline and one link description over three different pictures and lines (Buy Once. Breathe Easy for 2 Years.; 2 Years of Clean Air. Zero Worries.; Pollution Is Back. You're Covered for 2 Years.). All promise 2 years and up to ₹3,000 with neither defined."
+  },
+  {
+   "name": "Doorbell catalogue cards",
+   "ads": [
+    "2603090473538933",
+    "28995791390044388"
+   ],
+   "note": "Two catalogue ads with unfilled text link to the same black video-doorbell collection page; one sells a 30-minute swap with no damage or wiring, the other the instant visitor video call. Both state free installation, one with an asterisk and no terms."
   }
  ],
  "contradictions": [
@@ -188,6 +205,27 @@
    "ads": [
     "1375728744637449",
     "1573380394818838"
+   ]
+  },
+  {
+   "text": "The three Q450 combo cards promise 2 years while the Q450 pages give a 1-year warranty and a filter life of up to 9,000 hours (about 375 days of non-stop running), and the saving of up to ₹3,000 has no base price against a combo listed at ₹9,990 (₹19,990).",
+   "ads": [
+    "1573380394818838",
+    "1803739257598711",
+    "1012873784508088"
+   ]
+  },
+  {
+   "text": "The doorbell card promises replacement in 30 minutes and no wiring; the doorbell page read says free installation in 70+ cities and 24x7 support, with no 30 minute figure, and the second card's asterisk after Free Installation has no terms.",
+   "ads": [
+    "2603090473538933",
+    "28995791390044388"
+   ]
+  },
+  {
+   "text": "The Ultra lock ad text says free shipping, free installation and COD and a best price with no figure; the Ultra page lists free delivery, COD and free installation (60+ cities) with a price of ₹19,990 against ₹35,990, and the picture shows a man at the door, not remote unlocking.",
+   "ads": [
+    "2613032559162528"
    ]
   }
  ]
