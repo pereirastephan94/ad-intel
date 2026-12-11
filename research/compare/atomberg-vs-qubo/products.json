@@ -92,12 +92,12 @@
    },
    {
     "key": "air_purifier",
-    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\", up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec",
+    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec",
     "url": "https://www.quboworld.com/products/q1000-smart-air-purifier"
    },
    {
     "key": "dashcam",
-    "claim": "\"India's #1 Brand of Dashcams\", no source; Pro 2K front and rear ₹6,990, Pro 3K ₹12,990, 3-Channel Trio ₹10,990",
+    "claim": "\"India's #1 Brand of Dashcams\", no source; Pro 2K front and rear ₹6,990 (\"2K + 1080P\"), Pro 3K ₹12,990, 3-Channel Trio ₹10,990; the 4G Live ₹6,990 lists \"1920*1080 30fps\" and is sold with 1 or 3 years of CloudPlay",
     "url": "https://www.quboworld.com/collections/dashcams"
    },
    {
@@ -107,13 +107,13 @@
    },
    {
     "key": "security_bundle",
-    "claim": "Camera and doorbell bundles that include an AI Guard plan; no single bundle price read",
+    "claim": "Three bundles, each with an AI Guard plan, on 11 Dec: Indoor Duo ₹6,906.50 (27% off), Indoor Plus ₹13,066.50 (29% off), Home Max ₹12,701.50 (38% off); a calculator prices an SD card at Rs. 3,000; no five-camera bundle and no 44%",
     "url": "https://www.quboworld.com/pages/security-bundles"
    },
    {
     "key": "room_heater",
-    "claim": "Sunny 2000W ₹5,490 (list ₹11,990) and Sunny 1200W ₹2,990: \"PTC Technology\", \"Up to 200 Sq. Ft.\", a 12-hour timer, tip-over and overheat protection; no saving figure",
-    "url": "https://www.quboworld.com/products/smart-heater-2000w"
+    "claim": "Sunny 2000W ₹5,490 (list ₹11,990) and Sunny 1200W ₹2,990: \"PTC Technology\", \"Up to 200 Sq. Ft.\", tip-over and overheat protection; the heaters collection (11 Dec) says \"Save up to 30% in electricity bills with smart temperature control\" and calls Smart Presence a reminder",
+    "url": "https://www.quboworld.com/collections/smart-heaters"
    },
    {
     "key": "auto_other",
@@ -288,6 +288,18 @@
   "1012873784508088": "air_purifier",
   "2613032559162528": "smart_lock",
   "2603090473538933": "video_doorbell",
-  "28995791390044388": "video_doorbell"
+  "28995791390044388": "video_doorbell",
+  "4423214191287000": "room_heater",
+  "1132551212948874": "room_heater",
+  "2599744367513998": "room_heater",
+  "29579978265029346": "room_heater",
+  "1703514221352492": "dashcam",
+  "2391477248260016": "dashcam",
+  "1147619124411570": "dashcam",
+  "1153413214215290": "dashcam",
+  "1153634123796001": "security_bundle",
+  "2933754496992514": "dashcam",
+  "1909383953390863": "room_heater",
+  "2418312845648219": "air_purifier"
  }
 }

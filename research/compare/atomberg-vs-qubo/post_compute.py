@@ -7,7 +7,7 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    (AT-c62, AT-c77) had "{{product.name}}" as hook_text, which becomes the first line of their ad text.
 4. (11 Dec) A reviewer's handle printed beside a small photo inside one Atomberg card (AT-c70, 1098587432759678): the page
    shows a copy with that header blurred (redacted/1098587432759678.jpg in this folder), so no name sits beside a face.
-2. A person's name beside a face. Six Qubo air-purifier ads print a tech expert's name in their ad text, which tagged them
+2. A person's name beside a face. Seven Qubo air-purifier ads (six until the 72-ad pull added a seventh on the same video) print a tech expert's name in their ad text, which tagged them
    face "celebrity_named"; nothing on screen ties that name to the face shown and the page never identifies a person from
    a face, so they are set to "actor_model" and the name is shown as [name] everywhere. Two spoken first names (a skit's
    friend, a Hinglish line addressing "Kishore ji"), a jar's name spoken as if a person's, and two names machine text
@@ -18,6 +18,12 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    minute. Two Atomberg mixer films whose speech is unreadable (AT-c21, AT-c22; breakdown.md "No usable script") lose their
    transcript and bracketed opening line too, and the opening line becomes the first line of the ad text; their measured
    words a minute stay.
+5. (72-ad rebuild, 11 Dec) Roman-script readings, as on the Stable Money and Cult.fit rebuilds (COMPARE_RUNBOOK.md step 6).
+   16 Qubo and 47 Atomberg video assets' machine transcripts mix Devanagari or Urdu script with Roman text, and the 60-ad
+   page printed them as scripts. Each video ad's script and each standout frame line now comes from the timed
+   Roman-script reading in its breakdown.md ("Script (verbatim)"); [?] marks a word the reading is unsure of; write-up
+   notes in brackets or parentheses are dropped. Silent and unreadable films (step 3) stay blank. Runs before step 2, so
+   names in the readings become [name] too.
 Usage: python3 post_compute.py <comparison.json>"""
 import json
 import re
@@ -67,9 +73,89 @@ assert ads["1098587432759678"]["still"] == "images/1098587432759678.jpg"
 assert (Path(__file__).resolve().parent / "redacted" / "1098587432759678.jpg").exists()
 ads["1098587432759678"]["still"] = "../compare/atomberg-vs-qubo/redacted/1098587432759678.jpg"
 
+# 5. Roman-script readings from breakdown.md (before the name pass)
+TIME = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*s?\s*$")
+NONLATIN = re.compile(r"[\u0600-\u06ff\u0900-\u0dff]")
+DIRS = {"A": R / "atomberg", "B": R / "qubo"}
+SILENT = {"1319508746204797", "905488495942553", "1323906797467619", "1579443713377183", "1526726438372330",
+          "1434575702182418", "1460594576049356", "793609329730468"}  # QB-c25, QB-c26, QB-c18: text over road clips or a card, no voice
+UNREADABLE = {"1675193090238607", "4557774807878977", "29404366079252584"}  # AT-c24 Tamil cut: "No full script" in breakdown.md
+# Reading cells that mix a caption with a stage direction, and a bleeped brand name: the words heard or read, exactly.
+CELL_FIX = {("1371336388298948", '"Oh, it\'s so hot." The young man on the sofa scrolls his phone; she asks for the fan to be switched on. [?]'): "Oh, it's so hot. [?]",
+            ("29121706244188212", '"Oh, it\'s so hot." [Hinglish line unclear] Then: "Hey, switch on the fan." [?]'): "Oh, it's so hot. Hey, switch on the fan. [?]",
+            ("1387116693404534", "Oh, same, main bhi 10,000 ka liya hai. [Brand] ka hai?"): "Oh, same, main bhi 10,000 ka liya hai. (beep) brand ka hai?"}
+NOSPEECH = re.compile(r"^(no (spoken|clear|text|speech|usable)|none$|end card|on screen:|\(no |music)", re.I)
+
+
+GUESS = re.compile(r"\[([A-Za-z]+)\??\](?!\w)")
+
+
+def clean(txt):
+    txt = re.sub(r"\s*\((?:caption|captions|machine text|gasp|laughs?|music|sfx)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
+    txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt, flags=re.I)
+    txt = GUESS.sub(lambda m: m.group(1) + " [?]", txt)  # a guessed word, [stuffy?] or [Sensor]: the word, marked unsure
+    txt = re.sub(r"\[(?!\?\]|name\])[^\]]*\]\s*", "", txt)  # write-up notes in brackets; keep [?] and [name]
+    txt = re.sub(r"\s*\((?!\?\))[^()]*\)", "", txt)  # write-up notes in parentheses
+    txt = re.sub(r"^Caption:\s*", "", txt)
+    return re.sub(r"\s{2,}", " ", txt.replace('"', "")).strip(" ;")
+
+
+def reading(asset_dir):
+    f = asset_dir / "breakdown.md"
+    if not f.exists():
+        return []
+    m = re.search(r"^## Script[^\n]*\n(.*?)(?=^## )", f.read_text(), re.S | re.M)
+    rows = []
+    for line in (m.group(1) if m else "").splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")] if line.startswith("|") else []
+        tm = TIME.match(cells[0]) if len(cells) >= 2 else None
+        if tm and cells[1] and not NOSPEECH.match(cells[1]):
+            fix = CELL_FIX.get((asset_dir.name, cells[1]))
+            c = fix if fix else clean(cells[1])
+            if c and c != "[?]":
+                rows.append((float(tm.group(1)), float(tm.group(2)), c))
+    return rows
+
+
+read_cache = {}
+romanised = set()
+for k, a in ads.items():
+    if a["medium"] != "video" or not a.get("asset") or a["asset"] in SILENT | UNREADABLE:
+        continue
+    rows = read_cache.setdefault(a["asset"], reading(DIRS[a["brand"]] / "videos" / a["asset"]))
+    if len(rows) < 3:
+        assert not NONLATIN.search(a.get("transcript") or ""), (k, a["asset"])
+        continue
+    a["transcript"] = " ".join(r[2] for r in rows)
+    romanised.add(a["asset"])
+    assert not NONLATIN.search(a["transcript"]), a["asset"]
+for side in "AB":
+    for s in C["standouts"][side]:
+        a = ads[s["ad_id"]]
+        if a.get("asset") not in romanised:
+            continue
+        rows = read_cache[a["asset"]]
+        opening, prev = None, None
+        for i, f in enumerate(s["frames"]):
+            tt = f.get("t")
+            hit = [r[2] for r in rows if tt is not None and r[0] <= tt < r[1] + 0.05]
+            f["spoken"] = hit[0] if hit else ""
+            if i == 0:
+                opening = f["spoken"]
+            f["spoken_repeat"] = i > 0 and tt is not None and tt <= 3 and f["spoken"] == opening
+            if i > 0 and not f["spoken_repeat"] and f["spoken"] == prev:
+                f["spoken"] = ""
+            prev = hit[0] if hit else ""
+
+# Opening lines are quoted on the page: keep only words heard or read, as the transcripts above.
+for k, a in ads.items():
+    h = a.get("hook_text") or ""
+    if re.search(r"\[(?!\?\]|name\])|\(", h):
+        a["hook_text"] = clean(h)
+
 # 2. Names beside faces
 named = [k for k, a in ads.items() if a["tags"].get("face") == "celebrity_named"]
-assert len(named) == 6 and {ads[k]["tags"]["concept_id"] for k in named} == {"QB-c27"}, named
+assert len(named) == 7 and {ads[k]["tags"]["concept_id"] for k in named} == {"QB-c27"}, named
 for k in named:
     ads[k]["tags"]["face"] = "actor_model"
 for side in "AB":
@@ -91,9 +177,7 @@ def unname(o, key=""):
 C = unname(C)
 ads = C["ads"]
 
-# 3. Machine text without speech
-SILENT = {"1319508746204797", "905488495942553", "1323906797467619", "1579443713377183", "1526726438372330"}
-UNREADABLE = {"1675193090238607", "4557774807878977"}
+# 3. Machine text without speech (SILENT and UNREADABLE are defined in step 5)
 for k, a in ads.items():
     if a.get("asset") in SILENT | UNREADABLE:
         a["transcript"] = ""
@@ -123,5 +207,6 @@ for side, b in (("A", "atomberg"), ("B", "qubo")):
 left = [m.group(0) for m in NAME.finditer(json.dumps(C, ensure_ascii=False))]
 assert not left, left
 assert "{{" not in json.dumps(C, ensure_ascii=False)
+assert not NONLATIN.search(json.dumps(C["ads"], ensure_ascii=False) + json.dumps(C["standouts"], ensure_ascii=False))
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: placeholders", fixed_ph, "named-face ads", len(named), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
+print("post_compute: romanised assets", len(romanised), "placeholders", fixed_ph, "named-face ads", len(named), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])

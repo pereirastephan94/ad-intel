@@ -4,7 +4,7 @@ P=research/compare/atomberg-vs-qubo
 OUT=/tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad/pages/atomberg-vs-qubo
 SR="$(cat $P/sample_rule.txt)"
 python3 $P/make_series.py $P/series.json > /dev/null
-python3 teardown/compare/compute.py research/atomberg research/qubo $P/comparison.json --products $P/products.json --series $P/series.json --focus-product smart_lock --snapshot 2026-12-11 --sample-order default --sample-rule "$SR" --sample-short "Atomberg's are 106 of about 308 live ads, Qubo's 60 of about 98, read 20 Nov to 11 Dec; only the image ads read 11 Dec come from a view sorted by most impressions" --name-a "Atomberg" --name-b "Qubo"
+python3 teardown/compare/compute.py research/atomberg research/qubo $P/comparison.json --products $P/products.json --series $P/series.json --focus-product smart_lock --snapshot 2026-12-11 --sample-order default --sample-rule "$SR" --sample-short "Atomberg's are 106 of about 308 live ads, Qubo's 72 of about 110, read 20 Nov to 11 Dec; only the ads read 11 Dec come from views sorted by most impressions" --name-a "Atomberg" --name-b "Qubo"
 python3 $P/first_view.py $P/comparison.json
 python3 $P/post_compute.py $P/comparison.json
 python3 $P/make_persp.py $P/perspectives.json

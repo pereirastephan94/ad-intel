@@ -2,7 +2,7 @@
 The crawler records every all-ads view as sample_views {"all": rank}, whatever its sort: Atomberg's default view
 (20 Nov 2026), its relevancy view (8 Dec) and its impressions-ascending view (10 Dec); Qubo's default view (20 Nov)
 and its impressions-ascending view (10 Dec). So compute.py's "first 30 in the all-ads view" mixes ads from several
-orders. (The 11 Dec image-and-meme view is recorded under "meme", not "all", so it does not mix in.) The default view's ads are the ones read on 20 Nov (start date + days live = 2026-11-20) that carry an
+orders. (The 11 Dec image-and-meme view is recorded under "meme" and Qubo's 11 Dec video view sorted by impressions under "video", not "all", so neither mixes in.) The default view's ads are the ones read on 20 Nov (start date + days live = 2026-11-20) that carry an
 "all" rank. This sets meta.brands.{A,B}.top30_all from those 30 only, and the method lines build.py reads
 (snapshot_note, days_note, order_note, order_method), since days run to three read dates and the sample mixes
 three Library orders. Usage: python3 first_view.py <comparison.json>"""
@@ -27,15 +27,16 @@ for k in "AB":
                                            "image": sum(a["medium"] == "image" for a in first), "n": 30}
 C["meta"]["days_note"] = ("counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, "
                           "8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the next 17 of Atomberg and 13 of Qubo, "
-                          "and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view.")
+                          "and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view and the 12 Qubo videos from the "
+                          "video view sorted by impressions (an ad started that day counts as 1 day).")
 C["meta"]["snapshot_note"] = ("Ads were read live on 20 Nov, 8 Dec, 10 Dec and 11 Dec 2026; an ad read on an earlier day was not "
                               "checked again, even when a later view showed it.")
-C["meta"]["order_note"] = ("The videos come from the Library's default and relevancy orders and, for 7 Atomberg and 13 Qubo ads, "
-                           "impressions lowest first; only the 29 Atomberg and 5 Qubo image ads read 11 Dec come from a view "
-                           "sorted by impressions, highest first.")
+C["meta"]["order_note"] = ("Atomberg's videos come from the Library's default and relevancy orders and, for 7 Atomberg and 13 Qubo ads, "
+                           "impressions lowest first; three views read 11 Dec are sorted by impressions, highest first: "
+                           "Atomberg's 29 and Qubo's 5 new image ads, and Qubo's 12 new videos.")
 C["meta"]["order_method"] = ("The default and relevancy orders are the Library's own and are not documented, so neither is "
                              "a ranking by impressions or spend; the ads from the lowest-impressions view are among each "
-                             "brand's least shown, and the image-and-meme view ranks image ads by Library impressions, "
-                             "which is reach, not results.")
+                             "brand's least shown, and the 11 Dec image-and-meme views and Qubo's 11 Dec video view rank ads by Library "
+                             "impressions, which is reach, not results.")
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
 print("first views:", C["meta"]["brands"]["A"]["top30_all"], C["meta"]["brands"]["B"]["top30_all"])

@@ -70,10 +70,10 @@ series = {
          "note": "Ten lock ads from the product catalogue with an unfilled brand field and a Hero Group headline, live 373 to 605 days."},
         {"name": "Don't buy X reverse-psychology lists", "ads": by_c(cb, "QB", [16, 21, 29]),
          "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam or a purifier, in Hinglish; live 59 to 154 days."},
-        {"name": "India's #1 brand of dashcams end line", "ads": by_c(cb, "QB", [21, 22, 23, 24, 25, 26]),
-         "note": "All six dashcam ads end on the same rank line, with no source or year; four are presenters, two silent road clips."},
+        {"name": "India's #1 brand of dashcams end line", "ads": by_c(cb, "QB", [21, 22, 23, 24, 25, 26, 40, 42]),
+         "note": "All eleven dashcam ads end on the same rank line, with no source or year: four presenters, five silent road clips (three started 16 to 25 November 2026), a voiceover install film and a service-centre film."},
         {"name": "Purifier winter push", "ads": by_c(cb, "QB", [27, 28]),
-         "note": "Seven purifier ads with the See details button and one collection page, started 16 October to 3 December 2026; six run the smoke demo."},
+         "note": "Eight purifier ads started 16 October to 3 December 2026, seven of them the smoke demo; seven use the See details button and one collection page, and the eighth (27 November) sends a Smart Presence text to the Q450 page."},
         {"name": "Q450 pair", "ads": by_c(cb, "QB", [33, 34]),
          "note": "Three ads link to Q450 pages and promise more for the money: a banter skit in two ads (330 CADR for 10,000) and a combo card (save up to ₹3,000)."},
         {"name": "Q450 combo triplet", "ads": by_c(cb, "QB", [34, 35, 36]),
@@ -91,7 +91,7 @@ expect = {"Zenova December set": 8, "Rishta skit and showroom presenter (Zenova)
           "Technician and AMC trust (Intellon)": 5, "Althea cold-press juicer launch": 3, "Zenova regional demo set": 5, "Zephyr nutri blender set": 3,
           "₹1,500 a year on ceiling fans": 4, "No AMC and service cards (Intellon)": 8, "Live demo invitations": 4, "Gag box, then the real product": 3,
           "Doesn't just record. It protects.": 6, "Smart lock catalogue cards": 10, "Don't buy X reverse-psychology lists": 4,
-          "India's #1 brand of dashcams end line": 6, "Purifier winter push": 7, "Q450 pair": 3, "Q450 combo triplet": 3, "October 2026 lock and camera images": 5,
+          "India's #1 brand of dashcams end line": 11, "Purifier winter push": 8, "Q450 pair": 3, "Q450 combo triplet": 3, "October 2026 lock and camera images": 5,
           "November doorbell pair": 2, "Q1000 living-room pair": 2}
 for side in ("A", "B"):
     for s in series[side]:
