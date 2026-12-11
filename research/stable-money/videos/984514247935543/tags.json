@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "character",
+    "founder_evidence": "caption: \"Meet [name]\"",
+    "hook": "story_open",
+    "hook_text": "Meet [name]",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "SM-c41",
+    "product": "Recurring deposit, up to 8.5%",
+    "one_line": "A narrated payday story of a character named in the ad who spends on payday but sets up an RD, an SIP-like fixed monthly saving at up to 8.5%, with pause and withdraw.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

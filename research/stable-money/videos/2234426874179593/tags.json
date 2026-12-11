@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Paapji? Aap mere paise kahan invest karte ho?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c36",
+    "product": "Fixed deposits, around 8.5%",
+    "one_line": "A boy asks his father where his money is invested; the father says FDs, explains Stable Money, DICGC cover and a rate near 8.5% to the lens.",
+    "script_twin": "2034608053871587",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

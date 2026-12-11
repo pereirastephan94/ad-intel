@@ -1,0 +1,157 @@
+{
+ "product_mix": {
+  "items": [
+   [
+    "Fixed deposits (marketplace, monthly payout, small finance banks)",
+    17
+   ],
+   [
+    "Recurring deposit (RD), up to 8.3% to 8.5%",
+    18
+   ],
+   [
+    "FD-backed credit card (lounge access, 0 forex)",
+    17
+   ],
+   [
+    "Bonds, 9 to 12% fixed returns",
+    11
+   ]
+  ],
+  "note": "Eighteen of 63 ads sell the recurring deposit, seventeen sell fixed deposits, seventeen the FD-backed credit card and eleven bonds; 30 of the 63 started on 2026-12-01 to 2026-12-10, and 13 of those sell an RD, the biggest single push in the sample. The rate on offer differs by ad: RD ads state up to 8.3% in some and up to 8.5% in others, FD ads up to 8.5%, bonds 9 to 12%, and the card ads state no rate. All 63 ads are written up."
+ },
+ "series": [
+  {
+   "name": "Papa Explaining",
+   "ads": [
+    "2057230121811704",
+    "1690045142234207",
+    "1359085176241049"
+   ],
+   "note": "Seven ads in four concepts; a son asks, Papa explains; the product changes between monthly payout FD, market-fear FD, bonds and RD; the newest ad (2026-12-05) reuses the monthly payout film."
+  },
+  {
+   "name": "RD as the SIP of fixed deposits",
+   "ads": [
+    "2351990155577848",
+    "1155359334087790",
+    "4656155021378284"
+   ],
+   "note": "Thirteen ads in eleven concepts explain the monthly RD as the FD version of an SIP; eight of them started in the first ten days of December, and three set a trip against a credit card or a missed budget."
+  },
+  {
+   "name": "A trip as the saving goal",
+   "ads": [
+    "1501556755168336",
+    "1606041777962871",
+    "4656155021378284"
+   ],
+   "note": "Five December films use a trip as the goal: a Europe trip (two), a next trip or a new phone (two) and a Vietnam trip in the card film."
+  },
+  {
+   "name": "FD-backed credit card with lounge access and 0 forex",
+   "ads": [
+    "1155704677294548",
+    "4072829226355530",
+    "3536792386490673"
+   ],
+   "note": "Seven videos in all; the Vietnam forex film runs as a 19-cut vertical cut and a 3-cut square cut with six ads, the largest single idea in the sample."
+  },
+  {
+   "name": "Same footage, new shape or store link",
+   "ads": [
+    "1803160760774917",
+    "1862308931769531",
+    "2326904344601231"
+   ],
+   "note": "Four byte-identical re-uploads that differ only in the store link, two re-cuts of one script (Vietnam forex and the month-end RD story, the latter in three cuts)."
+  },
+  {
+   "name": "Idle-money bonds script, three performers",
+   "ads": [
+    "1183267224436441",
+    "1156951277035861",
+    "1483893363699834"
+   ],
+   "note": "The same script by a man in black, a man in a hoodie and now a woman; the woman's film carries the SEBI strip, a sale-subject-to-buyer strip and three ads."
+  },
+  {
+   "name": "End cards that label an FD rate under an RD pitch",
+   "ads": [
+    "1155359334087790",
+    "1606041777962871",
+    "1905137347588517"
+   ],
+   "note": "Five RD films end on India's Top FD Rates with 8.30% or 8.50%; the small print on three says the rate is a Senior Citizen rate for one tenure at one small finance bank."
+  },
+  {
+   "name": "RD features told in the voice only",
+   "ads": [
+    "2351990155577848",
+    "1905137347588517",
+    "1501556755168336"
+   ],
+   "note": "Top-up at the original rate, pause and withdraw any time are spoken in six films; none is on the site pages read, and the small print speaks of penalties and a minimum period."
+  },
+  {
+   "name": "Papa-style or labelled characters",
+   "ads": [
+    "1422473243018979",
+    "2326904344601231",
+    "1098949122752977"
+   ],
+   "note": "A named character is introduced by caption in c41 and a father is called Paapji in c36; both are tagged from the ad's own label or title."
+  },
+  {
+   "name": "Shared ad copy over different videos",
+   "ads": [
+    "1803160760774917",
+    "2326904344601231",
+    "1849296963075257"
+   ],
+   "note": "Fifteen ads carry the identical Earn Up to 8.5% p.a. on FD headline and body, six the Vietnam Calling headline, six Invest Monthly - Earn Steadily and eight an RD at Up to 8.5% headline."
+  }
+ ],
+ "contradictions": [
+  {
+   "text": "The RD ceiling is stated three ways in one week: up to 8.3% (ad text of three RD ads, speech in three), up to 8.5% (speech or text in five) and 8 to 8.5% (one); the site says up to 8.50%.",
+   "ads": [
+    "2351990155577848",
+    "1501556755168336",
+    "4831036010375308"
+   ]
+  },
+  {
+   "text": "Five RD ads end on an FD label (India's Top FD Rates, 8.30% or 8.50%) and the small print says the rate is a Senior Citizen rate for 2Y or 2Y 3M at one small finance bank.",
+   "ads": [
+    "1155359334087790",
+    "1905137347588517",
+    "1501556755168336"
+   ]
+  },
+  {
+   "text": "Withdraw or pause any time is said aloud in seven films, while the end-card small print says premature withdrawal may carry penalties, a minimum deposit period and reduced interest, and the site says RD withdrawal is after 7 days.",
+   "ads": [
+    "1803160760774917",
+    "1849296963075257",
+    "1905137347588517"
+   ]
+  },
+  {
+   "text": "The card films say lifetime free, no minimum spend and 0.5% cashback on every transaction; the small print ties lifetime free to credit-limit maintenance, the ad text says cashback on UPI, and the site says a minimum FD of Rs 50,000.",
+   "ads": [
+    "1155704677294548",
+    "4072829226355530",
+    "3536792386490673"
+   ]
+  },
+  {
+   "text": "The Vietnam forex film is captioned 0% forex markup in one cut and 3% forex markup in the square cut; the ad text says Vietnam and Thailand while the frames show Japanese-language print.",
+   "ads": [
+    "4072829226355530",
+    "3536792386490673",
+    "2810997605969519"
+   ]
+  }
+ ]
+}

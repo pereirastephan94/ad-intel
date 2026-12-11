@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Aapki salary kab aayi, kitni aayi, kahaan se aayi, yeh sab pata hoga.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "SM-c40",
+    "product": "Recurring deposit, up to 8.3%",
+    "one_line": "A woman says you know your salary but not where it went, so invest before spending with an RD, the SIP of fixed deposits, up to 8.3%.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

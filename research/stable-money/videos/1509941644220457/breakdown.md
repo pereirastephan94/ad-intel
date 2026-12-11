@@ -59,6 +59,8 @@ Measured by software, not heard, so genre and track cannot be named. 3 cuts in 4
 ## Offer and call to action
 Button "Install now"; headline "RD at Up to 8.5% p.a. returns"; landing play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Save monthly and earn up to 8.5% p.a. with a Stable Money RD / 📈 Start small, grow big / 🛡️ DICGC insured deposits / 📲 100% digital, no paperwork / 💰 Build wealth one month at a time". In the video no call to action is spoken; the ad button is "Install now".
 
+Related: 1775745803716717 and 2411352102712369 (same script and speaker in a cartoon-led cut and a square cut).
+
 ## Why it may work, and where it is weak
 Strengths:
 - A believable money-diary story told in the first person.

@@ -66,7 +66,7 @@ Measured by software, not heard, so genre and track cannot be named. 19 cuts in 
 - "Lifetime free": the small print on end cards of this series is too small to read here; the site gives no lifetime-free wording in the lines read.
 
 ## Offer and call to action
-Button "See details"; headline "Vietnam Calling? Enjoy 0% Forex"; landing play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Planning a Vietnam trip? 🇻🇳✈️ / Get ready to explore Thailand without worrying about forex charges! / 💳 Get a Stable Money FD-backed Credit Card: / ✈️ 8 free airport lounge visits / 🌍 0% forex markup on eligible international spends / 🆓 Lifetime free – zero joining fee / 💵 0.5% cashback on UPI spends". In the video: book an FD in the app, get the card, download the app. Both ads are "See details" buttons (one "Install now" on the square twin).
+Button "See details"; headline "Vietnam Calling? Enjoy 0% Forex"; landing play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Planning a Vietnam trip? 🇻🇳✈️ / Get ready to explore Thailand without worrying about forex charges! / 💳 Get a Stable Money FD-backed Credit Card: / ✈️ 8 free airport lounge visits / 🌍 0% forex markup on eligible international spends / 🆓 Lifetime free - zero joining fee / 💵 0.5% cashback on UPI spends". In the video: book an FD in the app, get the card, download the app. Both ads are "See details" buttons (one "Install now" on the square twin).
 
 ## Why it may work, and where it is weak
 Strengths:

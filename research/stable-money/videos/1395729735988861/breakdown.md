@@ -75,7 +75,7 @@ Measured by software, not heard, so genre and track cannot be named. 12 cuts in 
 - Ad text says "up to 8.3%" for the RD; the site says "up to 8.50%" and other RD ads from the same day say 8.5%.
 
 ## Offer and call to action
-Button "Install now"; headline "Invest Monthly - Earn Steadily"; landing play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Build your future fund effortlessly — earn up to 8.3% with Stable Money RD / 💰 Set once, grows automatically / 📲 Fully digital process / 🔒 DICGC insured / 📄 No paperwork, no branch visits". In the video: the second man books an RD in the app.
+Button "Install now"; headline "Invest Monthly - Earn Steadily"; landing play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Build your future fund effortlessly - earn up to 8.3% with Stable Money RD / 💰 Set once, grows automatically / 📲 Fully digital process / 🔒 DICGC insured / 📄 No paperwork, no branch visits". In the video: the second man books an RD in the app.
 
 ## Why it may work, and where it is weak
 Strengths:

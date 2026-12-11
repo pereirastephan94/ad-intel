@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Hi, one iced americano, aur aap kya piyenge? [?]",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c35",
+    "product": "Recurring deposit, up to 8%",
+    "one_line": "Two friends at a cafe: one cannot pay an insurance premium, the other says an RD pays interest that works like a premium discount, with RBI regulated banks and pause or withdraw.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

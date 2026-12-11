@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "[name], yeh dekh. Kaisa lagega mujhpe?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "SM-c38",
+    "product": "Recurring deposit for a trip, up to 8.5%",
+    "one_line": "Two friends in a clothes shop: one asks about a trip budget, recalls six months of credit card bills, and is told to start an RD, up to 8.5%.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

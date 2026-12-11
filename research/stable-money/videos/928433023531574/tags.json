@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Khali cup kabhi khud se nahi bharta, aur savings bhi waisi hi hoti hai.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c39",
+    "product": "Recurring deposit, up to 8.3%",
+    "one_line": "A man in a barista apron says savings never fill themselves, so use a recurring deposit to set money aside first, up to 8.3%, with pause and withdraw.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

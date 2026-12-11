@@ -55,7 +55,9 @@ Measured by software, not heard, so genre and track cannot be named. 8 cuts in 5
 - "Idle money loses value daily": an inflation claim with no figure.
 
 ## Offer and call to action
-Button "Install now"; headline "Upto 12% p.a. Fixed Returns with Bonds"; landing itunes.apple.com/app/id1663244497, play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Earn upto 9–12%* p.a. fixed returns with Bonds / 🛡️ SEBI-registered broker / 🔓 Start with just ₹1,000". In the video: download the app and explore the Bonds section.
+Button "Install now"; headline "Upto 12% p.a. Fixed Returns with Bonds"; landing itunes.apple.com/app/id1663244497, play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Earn upto 9-12%* p.a. fixed returns with Bonds / 🛡️ SEBI-registered broker / 🔓 Start with just ₹1,000". In the video: download the app and explore the Bonds section.
+
+Related: 1752268299241939 and 1768509427669435 (the same idle-money script performed by a different person).
 
 ## Why it may work, and where it is weak
 Strengths:

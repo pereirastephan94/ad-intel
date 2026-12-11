@@ -50,7 +50,7 @@ Two men, no names given in speech, captions or ad text. One: apparent age late 2
 A bank-branch set: a green moss wall with a partly visible bank wordmark, wood panelling, office desks. Medium shots, eye level, static or slightly handheld, cut between the two men; bright even light, warm grade; a scripted, well-lit production. Cutaway to a full-screen explainer (11.1 to 24 s) with a title card and a table.
 
 ## On-screen text, captions, logos, graphics
-Captions: white bold on a dark strip, lower middle, one sentence at a time, every spoken line. Title card "FD Laddering" (11.1 s) on black, then a dotted-grid whiteboard (11.2 s) that fills with a table at 25.8 s: "3 Lacs" splitting into three "1 Lac" FDs with tenures 1, 2 and 3 years, investing year 2026, maturity years 2027, 2028 and 2029, new tenure 3 years, next maturity 2030, 2031 and 2032 (read from the frame; small cells). Stable Money logo or wordmark is not on screen until the end card. End card (70.8 and 72.6 s): "stable money", "up to 8.50%* p.a.", "India's Top FD Rates", "Total FD Investments ₹7000 Cr+ and growing", "Trusted By 60 Lakh+ Customers", "Download now", small print unreadable.
+Captions: white bold on a dark strip, lower middle, one sentence at a time, every spoken line. Title card "FD Laddering" (11.1 s) on black, then a dotted-grid whiteboard (11.2 s) that fills with a table at 25.8 s: "3 Lacs" splitting into three "1 Lac" FDs with tenures 1, 2 and 3 years, investing year 2026, maturity years 2027, 2028 and 2029, new tenure 3 years, next maturity 2030, 2031 and 2032 (read from the frame; small cells). Stable Money logo or wordmark is not on screen until the end card. End card (70.8 and 72.6 s): "stable money", "up to 8.50%* p.a.", "India's Top FD Rates", "Total FD Investments ₹7000 Cr+ and growing", "Trusted By 60 Lakh+ Customers", "Download now", small print as in the other FD cards: small print (read from a zoomed frame, partly blurred): FDs are offered by partner banks and NBFCs; Stable Money is a distributor and does not accept deposits; the interest rate referred to is a Senior Citizen rate offered by select banks; premature withdrawal may be subject to the issuer's terms, including a minimum deposit period and reduced interest on early withdrawal; instant withdrawal is offered only on deposits with select banks; DICGC insurance is up to Rs 5 lakh per depositor per bank.
 
 ## Sound and pacing
 Measured by software, not heard, so genre and track cannot be named. 7 cuts in 72.9 s (0.96 per 10 s), first cut 11.12 s, 0 in the first 5 s. 154 words per minute, speech share 0.9, tempo 117 bpm; software reading of the gaps: likely music or sound bed under the voice. Speech runs most of the video with a music or sound bed under it.
@@ -65,7 +65,7 @@ Measured by software, not heard, so genre and track cannot be named. 7 cuts in 7
 | 65-72.8 | CTA | Download the app. |
 
 ## Claims and proof
-- "7% per year" from the banker against "8.5%" on Stable Money: the 7% bank is not named; the 8.5% carries an asterisk on the end card, and the small print is unreadable. Earlier Stable Money ads tie 8.5% to a Senior Citizen rate on one small finance bank. The site headline is "up to 8.60%" (site.md).
+- "7% per year" from the banker against "8.5%" on Stable Money: the 7% bank is not named; the 8.5% carries an asterisk on the end card, and the small print says the rate is a Senior Citizen rate offered by select banks, a condition the skit does not say. The site headline is "up to 8.60%" (site.md).
 - "Stable Money mere paise ko touch bhi nahi karta": matches the site line "We never hold or pool your money".
 - "5 lakh tak DICGC se insured, per bank": matches the site ("per bank, per depositor").
 - "5 minute" in speech against "under 10 minutes" in the ad text.
@@ -84,6 +84,6 @@ Strengths:
 
 Weak:
 - First cut at 11.1 s, in a 73 s film: the middle is a long talking stretch.
-- The rate comparison names no bank and the end card has an asterisk with unreadable terms.
+- The rate comparison names no bank, and the 8.5% is a senior-citizen rate by the small print.
 - The brand appears only on the end card.
 - Laddering explainer is long for a feed ad.

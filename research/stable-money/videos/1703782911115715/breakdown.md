@@ -65,7 +65,7 @@ Measured by software, not heard, so genre and track cannot be named. 3 cuts in 5
 - Ad text: "Planning a Vietnam trip? ... explore Thailand": two countries in one line.
 
 ## Offer and call to action
-Button "Install now", "See details"; headline "Vietnam Calling? Enjoy 0% Forex"; landing itunes.apple.com/app/id1663244497, play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Planning a Vietnam trip? 🇻🇳✈️ / Get ready to explore Thailand without worrying about forex charges! / 💳 Get a Stable Money FD-backed Credit Card: / ✈️ 8 free airport lounge visits / 🌍 0% forex markup on eligible international spends / 🆓 Lifetime free – zero joining fee / 💵 0.5% cashback on UPI spends". In the video: book an FD in the app for the card, download the app.
+Button "Install now", "See details"; headline "Vietnam Calling? Enjoy 0% Forex"; landing itunes.apple.com/app/id1663244497, play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Planning a Vietnam trip? 🇻🇳✈️ / Get ready to explore Thailand without worrying about forex charges! / 💳 Get a Stable Money FD-backed Credit Card: / ✈️ 8 free airport lounge visits / 🌍 0% forex markup on eligible international spends / 🆓 Lifetime free - zero joining fee / 💵 0.5% cashback on UPI spends". In the video: book an FD in the app for the card, download the app.
 
 ## Why it may work, and where it is weak
 Strengths:

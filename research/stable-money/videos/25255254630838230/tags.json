@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Bhai, teri Europe trip ke liye kitna budget rakha hai tune?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "SM-c37",
+    "product": "Recurring deposit for a trip, up to 8.3%",
+    "one_line": "Two friends: one has a 2.5 lakh Europe trip and no savings plan; the other says start an RD like an SIP, up to 8.3%, RBI regulated banks and 5 lakh cover.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

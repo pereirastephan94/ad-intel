@@ -53,6 +53,52 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass)",
+  "text": "Month end pe jab bhi main apna account check karta tha, toh hamesha disappointed feel karta tha. Job ke pehle 3-4 saal yehi situation thi meri, ki savings ekdum zero, poori salary fizool ke kharchon mein chali jaati thi. Kaafi baar toh friends aur parents se bhi paise lene pade the. Phir maine Stable Money mein recurring deposit shuru kiya. Month ke start mein ek fixed amount invest ho jaata tha, har mahine automatically. Aur paise account se seedha invest ho rahe the, toh kharche apne aap kam ho gaye. Do saal ho gaye hain. Pehle main 5,000 ki RD kar raha tha, ab main 10,000 har mahine daal raha hoon, aur yeh paise 8 se 8.5% pe grow bhi ho rahe hain, aur sabse bada faayda, ab mujhe khud se paise nahi bachaane padte hain. RD mere liye ek discipline system ban gayi hai.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 5,
+    "text": "Month end pe jab bhi main apna account check karta tha, toh hamesha disappointed feel karta tha."
+   },
+   {
+    "start": 5,
+    "end": 12,
+    "text": "Job ke pehle 3-4 saal yehi situation thi meri, ki savings ekdum zero, poori salary fizool ke kharchon mein chali jaati thi."
+   },
+   {
+    "start": 12,
+    "end": 14,
+    "text": "Kaafi baar toh friends aur parents se bhi paise lene pade the."
+   },
+   {
+    "start": 14,
+    "end": 17,
+    "text": "Phir maine Stable Money mein recurring deposit shuru kiya."
+   },
+   {
+    "start": 17,
+    "end": 22,
+    "text": "Month ke start mein ek fixed amount invest ho jaata tha, har mahine automatically."
+   },
+   {
+    "start": 22,
+    "end": 25,
+    "text": "Aur paise account se seedha invest ho rahe the, toh kharche apne aap kam ho gaye."
+   },
+   {
+    "start": 25,
+    "end": 38.5,
+    "text": "Do saal ho gaye hain. Pehle main 5,000 ki RD kar raha tha, ab main 10,000 har mahine daal raha hoon, aur yeh paise 8 se 8.5% pe grow bhi ho rahe hain, aur sabse bada faayda, ab mujhe khud se paise nahi bachaane padte hain."
+   },
+   {
+    "start": 38.5,
+    "end": 40.5,
+    "text": "RD mere liye ek discipline system ban gayi hai."
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "Mansdh End his dvts اب میں 10 000 ہر میں نے دالڑ رب اور یہ پہ سے 8% سے 8% پہ گرو بھی ہو رہے اور سپ سے بڑھا فائدہ اب میں خود سے پہ سے نہیں بچانے پڑھتے اعدی میری لیکھ دیسپلینсستمر گے یہ",
   "segments": [

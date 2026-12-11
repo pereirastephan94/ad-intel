@@ -43,7 +43,7 @@ No name is spoken, captioned or in the ad text. Apparent age late 20s; short dar
 A dim home-style room with a tall green plant and a lit lamp behind him, a wooden slatted wall; medium close-up, static, eye level, warm low-key grade. Phone or small-camera level, with edited graphics. The vertical picture sits inside the square file with blurred brown bars either side.
 
 ## On-screen text, captions, logos, graphics
-Captions: white, centred low, one short phrase at a time, one key word italic or boxed. SMS pop-up graphic (sample credit message, "Rs XX,XXX credited to you a/c XXXXX65732 on by ABC Private Limited") at 1 to 4 s and again at 3 s. No stat cards in the sampled frames. End card (59.8 s) on a phone mock-up: "stable money", "up to 8.50%* p.a.", "India's Top FD Rates", "RBI Regulated Banks", "₹5Lakh DICGC Insurance", "Download now" with store icons, and small print that is too small to read in the frames.
+Captions: white, centred low, one short phrase at a time, one key word italic or boxed. SMS pop-up graphic (sample credit message, "Rs XX,XXX credited to you a/c XXXXX65732 on by ABC Private Limited") at 1 to 4 s and again at 3 s. No stat cards in the sampled frames. End card (59.8 s) on a phone mock-up: "stable money", "up to 8.50%* p.a.", "India's Top FD Rates", "RBI Regulated Banks", "₹5Lakh DICGC Insurance", "Download now" with store icons, and small print (read from a zoomed frame, partly blurred): FDs are offered by partner banks and NBFCs; Stable Money is a distributor and does not accept deposits; the interest rate referred to is a Senior Citizen rate offered by select banks; premature withdrawal may be subject to the issuer's terms, including a minimum deposit period and reduced interest on early withdrawal; instant withdrawal is offered only on deposits with select banks; DICGC insurance is up to Rs 5 lakh per depositor per bank.
 
 ## Sound and pacing
 Measured by software, not heard, so genre and track cannot be named. 1 cuts in 60.1 s (0.17 per 10 s), first cut 0.04 s, 1 in the first 5 s. 222 words per minute, speech share 1.0, tempo 144 bpm; software reading of the gaps: no gaps to judge. Dense speech from the first second with no music-led gaps to judge.
@@ -60,13 +60,15 @@ Measured by software, not heard, so genre and track cannot be named. 1 cuts in 6
 ## Claims and proof
 - Layoffs "recently" at three named companies: no source or date on screen.
 - "3 lakh pe 2.5% = 7,500; 8% = 24,000": the arithmetic is right (7,500 and 24,000). The maths uses 8%, while the pitch that follows says 8.5%. "Teen guna" (three times) is 3.2 times.
-- "8.5% ki FD": the end card says "up to 8.50%*" and the site headline for FDs is "up to 8.60%" (site.md); the asterisk and tenure are not read out. Earlier Stable Money ads tie the same 8.5% to a Senior Citizen rate, 2 years and one small finance bank; this video does not say who gets it.
-- "5 lakh tak DICGC se insured, per bank": matches the site line ("insures up to ₹5 lakh per bank, per depositor"); this video does not say the cover is per depositor.
-- "FD withdraw ... paisa seedha bank account mein" with no mention of penalties or lock-in: the ad does not say premature withdrawal may reduce the interest.
+- "8.5% ki FD": the end card says "up to 8.50%*" and the site headline for FDs is "up to 8.60%" (site.md); the asterisk and tenure are not read out. The end-card small print says the rate is a Senior Citizen rate offered by select banks, which the voice never says.
+- "5 lakh tak DICGC se insured, per bank": matches the site line and the small print ("up to INR 5 Lakhs per depositor per bank").
+- "FD withdraw ... paisa seedha bank account mein" with no mention of penalties: the small print says premature withdrawal may carry a minimum deposit period and reduced interest, and that instant withdrawal is offered only on deposits with select banks.
 - "5 minute" in speech against "under 10 minutes" in the ad text.
 
 ## Offer and call to action
 Button "Install now"; headline "Earn Up to 8.5% p.a. on FD"; landing play.google.com/store/apps/details (Google Play or the App Store listing of the Stable Money app). Ad text: "Book a Stable Money FD at up to 8.5% p.a. returns / 📲 100% digital booking / 🛡️ ₹5L insured by DICGC / 📄 No paperwork needed / ⏱️ Done in under 10 minutes". In the video: move the emergency fund to an FD, download the app.
+
+Same footage as 2210117863212853 (identical stills and measures); only the ad record and store link differ.
 
 ## Why it may work, and where it is weak
 Strengths:
@@ -77,5 +79,5 @@ Strengths:
 Weak:
 - Layoff fear as the lead may feel heavy for a savings product.
 - 8% in the maths and 8.5% in the pitch are different figures.
-- No mention of penalties on early withdrawal, which matters for an emergency fund.
+- The small print on early withdrawal and the Senior Citizen rate is not spoken, and both matter for an emergency fund.
 - App is named at 36 s; first cut is a frame-0 black frame, so the video is one continuous shot.

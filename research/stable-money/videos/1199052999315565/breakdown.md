@@ -4,8 +4,9 @@
 - Length, shape: 73.6 s, square 720 x 720 file holding a 9:16 video with plain cream bars
 - Language: Hinglish
 - Format: one-take home skit, a father explains to a son who is never shown
-- Ads using it: 1, earliest start 2026-10-30, total copies 1; links:
+- Ads using it: 2, earliest start 2026-10-30, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=2952841455054370
+  - https://www.facebook.com/ads/library/?id=1161043923066795 (start 2026-12-05, 1 copy, Google Play link, same headline and button "Install now")
 
 ## Script (verbatim)
 Full script (under 90 s). Devanagari lines romanised; speakers not assigned.

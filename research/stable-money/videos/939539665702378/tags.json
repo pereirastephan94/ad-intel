@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Pata hai, meri Vietnam trip ka sabse mehnga souvenir kya tha?",
+    "offer": "free",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c32",
+    "product": "FD-backed credit card, 0 forex, 8 lounge visits",
+    "one_line": "A woman says her Vietnam trip left a 3% forex fee (Rs 3,000 on Rs 1 lakh), then pitches the FD-backed Suryoday card with zero forex and 8 lounge visits.",
+    "script_twin": "1703782911115715",
+    "offer_also": [
+      "rate_return"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}
