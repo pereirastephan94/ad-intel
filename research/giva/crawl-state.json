@@ -114,6 +114,9 @@
   },
   {
    "q": "undergraduate"
+  },
+  {
+   "q": "CAT"
   }
  ],
  "total": 349,
@@ -234,13 +237,13 @@
   "2026-12-11T13:07:37.797Z PAUSED: 125 unique ads of ~349",
   "2026-12-11T15:04:06.063Z view {\"q\":\"undergraduate\"} -> 0 ads (window total 0), 0 new, 125 unique of ~349",
   "2026-12-11T15:04:06.069Z stopping after 1 view(s) as asked",
-  "2026-12-11T15:04:06.069Z PAUSED: 125 unique ads of ~349"
+  "2026-12-11T15:04:06.069Z PAUSED: 125 unique ads of ~349",
+  "2026-12-11T16:55:18.585Z view {\"q\":\"CAT\"} -> 0 ads (window total 0), 0 new, 125 unique of ~349",
+  "2026-12-11T16:55:18.588Z stopping after 1 view(s) as asked",
+  "2026-12-11T16:55:18.588Z PAUSED: 125 unique ads of ~349"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "CAT"
-  },
   {
    "q": "XAT"
   },
@@ -456,6 +459,10 @@
   },
   {
    "q": "undergraduate",
+   "retry": 1
+  },
+  {
+   "q": "CAT",
    "retry": 1
   }
  ],
