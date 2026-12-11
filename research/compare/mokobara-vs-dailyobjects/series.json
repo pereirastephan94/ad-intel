@@ -55,11 +55,12 @@
    "ads": [
     "1063829719552611",
     "1358325136280432",
+    "1461974075608543",
     "1718748366086703",
     "1741754800300370",
     "28158097393784899"
    ],
-   "note": "Five ads started 6 Aug 2026 and still live 124 days later; three say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text."
+   "note": "Five ads started 6 Aug 2026 and still live 124 days later, and a sixth re-sends the Astrid Tote film unchanged from 5 Dec; four say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text."
   },
   {
    "name": "Black Friday voice reviews",
@@ -89,10 +90,11 @@
     "1594583851628685",
     "1741754800300370",
     "1939849083329283",
+    "2297062427717211",
     "28158097393784899",
     "909923322059807"
    ],
-   "note": "Six catalogue ads with an unfilled product-name headline: three May cards live 189 to 200 days, two Teriyaki films and a totes card from August."
+   "note": "Seven catalogue ads with unfilled product-name text: three May cards live 189 to 200 days, two Teriyaki films, a totes card and a Sunflower Tote film from August."
   },
   {
    "name": "Model cards with a struck price",
@@ -177,13 +179,15 @@
    "ads": [
     "1082503661262265",
     "1145242458447678",
+    "1157798546652972",
+    "1186568893916292",
     "1207373804952054",
     "1737526587462512",
     "2118286432127187",
     "2147362132562237",
     "4594272790820701"
    ],
-   "note": "Seven ads to the iPhone 18 collection, started 14 Sep to 8 Dec 2026: three brand films with no speech and four creator-style ads."
+   "note": "Nine ads to the iPhone 18 collection, started 14 Sep to 9 Dec 2026: three brand films with no speech, four creator-style ads and two Stack Leatherette image carousels from 9 Dec."
   },
   {
    "name": "Array desk organiser",
@@ -248,6 +252,14 @@
     "973511655827179"
    ],
    "note": "Two bag-reveal talking heads that link to the home page and name the brand little or never."
+  },
+  {
+   "name": "Briefcase catalogue cards",
+   "ads": [
+    "1121538427365932",
+    "2186526818902668"
+   ],
+   "note": "Two catalogue image ads on one packshot template, an olive and a navy briefcase, started 3 Dec 2026 with a placeholder headline and a home-page link; no price."
   },
   {
    "name": "Gifting pair",

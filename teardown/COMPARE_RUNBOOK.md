@@ -62,6 +62,8 @@ Found on GIVA vs CaratLane (10 Dec 2026): opening lines taken from machine text 
 
 Found on the GIVA vs CaratLane rebuild (11 Dec 2026, 114 against 31): the first build printed "{{product.name}}" in quotes 34 times, because blanking a catalogue ad's opening line made build.py fall back to its placeholder headline (blank the headline too, and use the ad text's first line as the words a viewer reads); a comparable row linked a video asset id instead of a library id, so its first link was missing (check every id in perspectives.json against comparison.json ads); a name in two ad texts shown next to the face it may belong to in the appendix (show it as [name]); a brand's Library page count (about 14) far below the ads its views returned (31): say what the views returned, not the header.
 
+Found on the Mokobara vs DailyObjects rebuild (11 Dec 2026, 67 against 67): claims made false by a pull of a new medium ("DailyObjects has no image ads" and "the Pivot pack-ups are its oldest bag ads" once a 144-day Idyll Tote image joined; say "oldest bag video"); a sale line re-sent four months on (the Astrid film's "Up to 50% off at the Going Places sale" on 5 Dec, against 22% or 33% off on the site on 11 Dec: read the site again for every product a new ad names); machine transcripts of music on silent films printed as frame lines and scripts in the shipped page; artist names and a creator's first name inside a discount code printed beside faces; "{{" in the collapsed ad text panels.
+
 ## 7. Build, lint, look
 ```
 python3 teardown/compare/build.py $P/comparison.json $P/perspectives.json research/<a> research/<b> <scratchpad>/pages/<pair>/

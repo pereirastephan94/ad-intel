@@ -3,8 +3,8 @@ Every series follows research/<brand>/concepts.md "Series and recurring devices"
 (extras.json lists only three examples each), and each count is checked against the figure concepts.md gives
 (the script stops if one differs). DailyObjects' c22 has no write-up, so its one ad is added by library id.
 Shared devices that cut across ideas are read in lines on the page and kept out of the leaning score:
-Mokobara's "Fridayest of Fridays" ad text (12 ads), DailyObjects' silent films (32 of 60), creator-style ad text (34)
-and re-listed ads (3 pairs). Third version, 10 Dec 2026: DailyObjects 60 ads, 57 ideas.
+Mokobara's "Fridayest of Fridays" ad text (12 ads), DailyObjects' silent films, creator-style ad text
+and re-listed ads (3 pairs). Fourth version, 11 Dec 2026: Mokobara 67 ads in 41 ideas, DailyObjects 67 ads in 64 ideas.
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -46,13 +46,13 @@ series = {
         {"name": "24k Mokogram collection", "ads": by_c(ca, "MK", [12, 13, 14, 15, 16, 17]),
          "note": "Eight ads for the gold-monogram wallets: six Be caught in 24k cards started together on 24 Oct 2026, two silent films after; five cards show a price."},
         {"name": "Going Places sale ads", "ads": by_c(ca, "MK", [23, 27, 29]),
-         "note": "Five ads started 6 Aug 2026 and still live 124 days later; three say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text."},
+         "note": "Five ads started 6 Aug 2026 and still live 124 days later, and a sixth re-sends the Astrid Tote film unchanged from 5 Dec; four say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text."},
         {"name": "Black Friday voice reviews", "ads": by_c(ca, "MK", [1, 2, 3, 4, 5]),
          "note": "Five vertical videos of 26 to 37 seconds with a woman's voice, started 19 to 21 Nov 2026; four sell luggage and one a tote; none shows a price."},
         {"name": "Belle Tote films", "ads": by_c(ca, "MK", [22, 26, 28, 32]),
          "note": "Four silent films of 24 to 28 seconds, four different women with the Croquette edition tote in olive or brown, started 10 Nov to 29 Nov 2026; no price, no sale, no caption."},
-        {"name": "Catalogue placeholders", "ads": by_c(ca, "MK", [9, 10, 11, 23, 34]),
-         "note": "Six catalogue ads with an unfilled product-name headline: three May cards live 189 to 200 days, two Teriyaki films and a totes card from August."},
+        {"name": "Catalogue placeholders", "ads": by_c(ca, "MK", [9, 10, 11, 23, 34, 37]),
+         "note": "Seven catalogue ads with unfilled product-name text: three May cards live 189 to 200 days, two Teriyaki films, a totes card and a Sunflower Tote film from August."},
         {"name": "Model cards with a struck price", "ads": by_c(ca, "MK", [6, 7, 8, 9, 10]),
          "note": "Five backpack image ads: a model and a small struck-through price, cuts of 29 to 44 percent; three launch cards from 13 and 18 Nov and two catalogue cards from May."},
         {"name": "Beetle Toggle creator videos", "ads": by_c(ca, "MK", [24, 31]),
@@ -67,8 +67,8 @@ series = {
          "note": "Nine ads for one power bank, started 30 Sep to 9 Dec 2026: an 81-second creator test (re-listed on 8 Dec), a silent launch film that says India's 1st Qi2 Power Bank, monologues and silent demos; one has no write-up."},
         {"name": "Stack ecosystem", "ads": by_c(cb, "DO", [12, 13, 14, 34, 36, 46, 48, 50]),
          "note": "Eight ads to the Stack pages, started 4 Nov to 9 Dec 2026: unboxings, a presenter, creator days and silent films; one 2-card ad is the only ad in the sample that states delivery, returns and a warranty."},
-        {"name": "iPhone 18 case set", "ads": by_c(cb, "DO", [6, 7, 8, 9, 10, 11, 55]),
-         "note": "Seven ads to the iPhone 18 collection, started 14 Sep to 8 Dec 2026: three brand films with no speech and four creator-style ads."},
+        {"name": "iPhone 18 case set", "ads": by_c(cb, "DO", [6, 7, 8, 9, 10, 11, 55, 60, 61]),
+         "note": "Nine ads to the iPhone 18 collection, started 14 Sep to 9 Dec 2026: three brand films with no speech, four creator-style ads and two Stack Leatherette image carousels from 9 Dec."},
         {"name": "Array desk organiser", "ads": by_c(cb, "DO", [24, 25, 26, 27, 38]),
          "note": "Four films for one organiser in red, slate grey, Sand and charcoal, plus a desk build that uses it, started 16 Oct to 9 Dec 2026."},
         {"name": "Pivot studio pack-ups", "ads": by_c(cb, "DO", [1, 2]),
@@ -83,17 +83,19 @@ series = {
          "note": "One creator code in the ad text of three ads for two products (a Loop test, its re-list and a Stack case video), with no amount and no end date."},
         {"name": "What's in my bag", "ads": by_c(cb, "DO", [21, 30]),
          "note": "Two bag-reveal talking heads that link to the home page and name the brand little or never."},
+        {"name": "Briefcase catalogue cards", "ads": by_c(cb, "DO", [59, 64]),
+         "note": "Two catalogue image ads on one packshot template, an olive and a navy briefcase, started 3 Dec 2026 with a placeholder headline and a home-page link; no price."},
         {"name": "Gifting pair", "ads": by_c(cb, "DO", [28, 29]),
          "note": "Two gifting ads started 4 and 5 Nov 2026, days before Diwali (8 Nov); only one says Diwali."},
     ],
 }
 
-expect = {"Holiday Sale cards": 14, "Going Places sale ads": 5, "Belle Tote films": 4, "Beetle Toggle creator videos": 2,
+expect = {"Holiday Sale cards": 14, "Going Places sale ads": 6, "Belle Tote films": 4, "Beetle Toggle creator videos": 2,
           "Black Friday receipt series": 9, "24k Mokogram collection": 8, "Black Friday voice reviews": 5,
-          "Model cards with a struck price": 5, "Catalogue placeholders": 6, "Whole-store sale, no product": 3,
-          "Artist collections": 13, "Loop power banks": 9, "Stack ecosystem": 8, "iPhone 18 case set": 7,
+          "Model cards with a struck price": 5, "Catalogue placeholders": 7, "Whole-store sale, no product": 3,
+          "Artist collections": 13, "Loop power banks": 9, "Stack ecosystem": 8, "iPhone 18 case set": 9,
           "Array desk organiser": 5, "Pivot studio pack-ups": 3, "Backpack creator films": 3, "Node ecosystem": 3,
-          "Split-screen case clips": 3, "Discount code": 3, "What's in my bag": 2, "Gifting pair": 2}
+          "Split-screen case clips": 3, "Discount code": 3, "What's in my bag": 2, "Gifting pair": 2, "Briefcase catalogue cards": 2}
 for side in ("A", "B"):
     for s in series[side]:
         n = len(s["ads"])

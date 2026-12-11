@@ -58,3 +58,19 @@ Site only, in none of the sampled ads: card wallets (Analog RFID MagSafe 5 Card 
 - **Artist claims**: the "seven expressions" and "70 year-old artist" in one ad text are the collection page's own words; the ad itself shows two designs and no age.
 - **Wallets**: the site sells RFID MagSafe card wallets and men's and women's wallets; no sampled ad sells a wallet on its own. The Stack wallet stand (a card holder that clips to the case) appears inside case and gift ads.
 - **Warranty**: no ad states one; the site's policy says both "Limited Lifetime Warranty" and "valid for upto six months".
+
+## Re-read on 10 and 11 Dec 2026 (for the 67-ad sample)
+On 10 Dec the Taiga, Stack Clear, Loop, Puft Oversized Tote, watch-band and warranty pages were read again (figures recorded in research/compare/mokobara-vs-dailyobjects/products.json): Taiga ₹4,499 (₹5,499); Puft Oversized Tote ₹3,999 (₹5,799); the Stack Clear page says "6-month replacement for manufacturing or functionality defects" and "Free shipping on orders above ₹1199"; the Loop 10,000 mAh page says "1-year replacement" for defects and has no "India's 1st" line; Natural Link Steel band ₹7,999 (₹9,999).
+
+On 11 Dec, with the same curl method, the landing pages of the seven new image ads that were not read before (200 each):
+- https://www.dailyobjects.com/wireless-charger/lp?f=cid~1809,type~charging-stations (the Loft ad's page): four "Loft Charging Station 65W" colours (Clay, Mandarin, Charcoal, Forest), each ₹4,999 (₹5,999).
+- https://www.dailyobjects.com/tote-bags/lp?f=cid~1204,type~idyll-tote (the Idyll ad's page): "Cardinal Love Idyll Tote Bag" ₹3,499 (₹4,699); Space Blue, Carbon Black and Slate Gray Idyll Tote ₹3,499 (₹4,499).
+- https://www.dailyobjects.com/gifting (the corporate gifting ad's page): "CORPORATE GIFTING. We've simplified the modern art and science of Corporate Gifting by breaking down the ultimate gifting equation in equal parts-thought, function and experience", with "LEARN MORE"; no price, minimum order or steps on that page; gifts by persona and by budget (tech kit organisers ₹1,299 to ₹1,999).
+- https://www.dailyobjects.com/iphone-18/collection?f=cname~iphone-18,page~collection (the Stack Leatherette carousels' page): banners only in the served HTML, as on 3 Dec.
+
+Not read: the home page's product grid behind the two briefcase catalogue cards (they link to the home page, and the briefcases were not found among the products read).
+
+### How the image ads differ from the site
+- **No price on any image ad**: the Idyll Tote sells at ₹3,499 from ₹4,499 and the Loft at ₹4,999 from ₹5,999, yet neither image shows a price; the Idyll image has run 144 days with no ad text at all, only a page title as its headline.
+- **Corporate gifting**: the ad text is the page's own first sentence; neither gives a price, a minimum order or a step.
+- **Loft "Charge everything you need"**: the page sells a 65W charging station in four colours; the image shows one phone on one unit and no wattage.

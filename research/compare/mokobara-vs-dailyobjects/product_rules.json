@@ -26,6 +26,10 @@
  "node": [
   "node"
  ],
+ "charging_station": [
+  "charging station",
+  "loft"
+ ],
  "power_bank": [
   "power bank",
   "power banks",
@@ -41,7 +45,8 @@
   "wallet",
   "wallets",
   "card case",
-  "card sleeve"
+  "card sleeve",
+  "bifold"
  ],
  "luggage": [
   "luggage",
@@ -56,6 +61,7 @@
   "handbags",
   "briefcase",
   "bags",
-  "daypack"
+  "daypack",
+  "crossbody"
  ]
 }

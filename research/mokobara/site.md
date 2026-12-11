@@ -48,3 +48,29 @@ Site only, in none of the sampled ads: slings and crossbodies, travel accessorie
 - **Airline damage cover**: the Transit large video says one year of free airline damage cover; the Aisle Set of 2 page shows "1-YEAR AIRLINE DAMAGE COVER ₹499 Free" and the CTRL+Z page covers every luggage purchase. The video's 3-year warranty matches the Transit range.
 - **Terra price**: the catalogue card shows ₹9,499 struck from ₹16,999; the page (now "Marshal Terra Backpack") lists ₹12,999 from ₹15,999.
 - **Capacities**: 105 L (Aisle Trunk large) and 100 L (Transit large) said in the voice reviews match the product pages. Beetle is 25 L, 30 L expanded; Rogue 32 L; Boxer Studio 22 L, 27 L expanded. The Beetle and Boxer Studio ad texts give 5 litres of expansion and the Astrid tote video 22 L; all three match the pages.
+
+## Re-read on 11 Dec 2026 (for the 67-ad sample)
+Same method (Playwright, Chromium 1243, through the session proxy): the home page, then each product's `/products/<handle>.js` fetched from inside the loaded page; for two old handles the HTML page was fetched to see where it redirects. Prices are as served on 11 Dec 2026, during the Holiday Sale, 5 to 30 days after the eight new ads started.
+
+Pages read (200 unless noted): https://mokobara.com/ (top banner, repeated: "HOLIDAY SALE - UPTO 50% OFF", "LIVE NOW"; no Going Places banner); /products/the-astrid-tote.js, /products/the-astrid-tote-v2.js, /products/the-easy-going-tote.js, /products/the-bliss-tote.js, /products/the-sunflower-tote.js, /products/studio-crossbody.js, /products/24k-stash-bifold-wallet.js, /products/rogue-toggle-backpack.js, /products/the-belle-tote.js, /products/the-work-backpack.js; HTML of /products/the-astrid-tote-1 and /products/the-sunflower-tote-1 (the two handles the ads link to), /products/24k-stash-bifold-wallet, /products/the-work-backpack, /collections/clearance-sale-3-0.
+
+Pages that failed (not guessed): /products/the-astrid-tote-1.js and /products/the-sunflower-tote-1.js returned 404 as product data, but their HTML pages redirect to /products/the-astrid-tote and /products/the-sunflower-tote, so the ads' links still open the product. /pages/going-places returned 404; this URL was a guess, so it shows only that no page sits at that address.
+
+| Product (ad idea) | Claim quoted from the page | Price (MRP) on 11 Dec |
+|---|---|---|
+| Astrid Tote (c27, c36) | "Crafted with premium vegan leather", "Padded laptop sleeve which fits up to a 16” laptop", "Luggage sleeve which secures to any Mokobara luggage" | Oatmilk and Morning Affirmations ₹5,999, Grape Expectations ₹6,999 (sold out), all from ₹8,999: 33.3 and 22.2 percent off. Astrid Tote (V2) ₹4,599 (₹8,999), 48.9 percent |
+| Easy Going Tote (c35) | "Crafted with water-resistant vegan leather on the exterior", "Laptop sleeve fits up to a 14\" laptop" | ₹5,999 or ₹6,499 by colour (₹11,999) |
+| Bliss Tote (c41) | "Crafted with nylon and vegan leather trims", "Water resistant", laptop sleeve "fits up to a 15.6’’ laptop" | ₹6,799 (₹10,999); colours "Plot Twist", "Money Moves", "Old Money" |
+| Sunflower Tote (c20, c37) | "The Sunflower Tote is water resistant", "Padded laptop sleeve that fits up to a 14” laptop", "Luggage sleeve" | ₹6,499 (₹10,999) |
+| Studio Crossbody (c38) | "Crafted with Nylon & vegan leather trims", "Water resistant", "Capacity: 3 litres" | ₹4,999 (₹6,999) |
+| Belle Tote (c22, c26, c28, c32) | "Crafted with premium vegan leather", "Fits a 16” MacBook or any laptop up to 36 cm in length", "Luggage sleeve secures to any Mokobara luggage", "Capacity: 18 litres" | Croquette Brown and Croquette Green ₹7,999, other colours ₹6,499 (all ₹9,999) |
+| 24k Stash Bifold Wallet (c39) | "Crafted with soft, natural-grain leather.", "Carries up to 12 cards.", "RFID protected." | ₹2,499 (₹3,299) |
+| Rogue Toggle Backpack (c21, c40) | "Fits up to a 16’’ Mac", "Bottle pocket", "Capacity: 32 litres" | ₹9,999 (₹13,999) |
+| Work Backpack (c29) | "DESIGNED FOR #GOINGPLACES", "Crafted with water resistant Vegan Leather and Nylon fabric", "Has our signature luggage sleeve" | ₹8,199 (₹13,999), 41.4 percent |
+
+### How the eight new ads differ from the site
+- **Astrid Tote "Up to 50% off"**: the Astrid film's ad text, re-sent unchanged on 5 Dec (1461974075608543), says "Up to 50% off at the Going Places sale". On 3 Dec the Astrid sold at 22.2 to 27.8 percent off; on 11 Dec, under the Holiday Sale banner, at 22.2 or 33.3 percent. Only the separate clearance "Astrid Tote (V2)" comes near 50 (48.9 percent). The home page names the Holiday Sale, not Going Places.
+- **Sunflower Tote captions**: the c37 video's "WATER RESISTANT" and luggage-sleeve captions match the page ("The Sunflower Tote is water resistant", "Luggage sleeve"); its text fields are unfilled placeholders, so the ad never names the tote outside its end card.
+- **Bliss Tote**: the page exists (₹6,799 from ₹10,999); the ad's film shows no name, price or text on screen.
+- **Rogue demo**: the film's two call-outs (luggage sleeve, bottle pocket) match the page; it shows no litres or laptop size, which the page states (32 litres, 16 inch Mac).
+- **Easy Going Tote**: the ad text spells it "East Going Tote"; the page title is "Easy Going Tote".

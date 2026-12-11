@@ -13,14 +13,15 @@
   "site_moko_other": "Slings, travel accessories, tracker",
   "site_do_other": "Chargers, cables, stationery",
   "accessories": "Laptop sleeves and a toiletry bag",
-  "watch_strap": "Apple Watch straps"
+  "watch_strap": "Apple Watch straps",
+  "charging_station": "Loft charging station"
  },
  "site": {
   "fetched": "2026-12-03",
   "A": [
    {
     "key": "bags",
-    "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999), Rogue ₹9,999 (₹13,999), Transit Briefcase ₹5,499 (₹8,999), Sunflower Tote ₹6,999 (₹10,999) on 3 Dec",
+    "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999) and Rogue ₹9,999 (₹13,999) on 3 Dec; on 11 Dec, under a Holiday Sale banner, the Astrid Tote ₹5,999 or ₹6,999 (₹8,999), Bliss Tote ₹6,799 (₹10,999), Belle Tote ₹6,499 to ₹7,999 (₹9,999), Studio Crossbody ₹4,999 (₹6,999)",
     "url": "https://mokobara.com/collections/bags-and-backpacks/products/beetle-toggle-backpack"
    },
    {
@@ -41,20 +42,20 @@
    },
    {
     "key": "sale_no_product",
-    "claim": "The home page on 3 Dec shows no Black Friday page or banner; the menu lists a Clearance Sale",
+    "claim": "No Black Friday page or banner on 3 Dec; on 11 Dec the home page banner reads \"HOLIDAY SALE - UPTO 50% OFF\", and no page or banner names the Going Places sale",
     "url": "https://mokobara.com/collections/clearance-sale-3-0",
     "status": "unclear"
    },
    {
     "key": "site_moko_other",
-    "claim": "Slings and crossbodies, packing cubes, the Moko Tracker (₹2,499, via Find My or Find Hub), gift cards",
+    "claim": "Slings, packing cubes, the Moko Tracker (₹2,499, via Find My or Find Hub), gift cards; the Studio Crossbody, read on 11 Dec, is the one crossbody in a sampled ad",
     "url": "https://mokobara.com/"
    }
   ],
   "B": [
    {
     "key": "bags",
-    "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499) on 3 and 10 Dec. Lunar Daypack ₹3,999. Puft Oversized Tote ₹3,999 (₹5,799) on 10 Dec",
+    "claim": "The Pivot Taiga: recycled \"Marine Weave\" from ocean waste, 14 inch laptop sleeve, trolley strap, 16.2 litres; ₹4,499 (₹5,499) on 3 and 10 Dec. Puft Oversized Tote ₹3,999 (₹5,799) on 10 Dec; Idyll Tote ₹3,499 (₹4,499) on 11 Dec",
     "url": "https://www.dailyobjects.com/pivot-taiga-backpack-basalt/dp?f=pid~BSLT-PVOT-TAIGA-BACKPACK"
    },
    {
@@ -66,6 +67,11 @@
     "key": "power_bank",
     "claim": "The Loop: \"Qi2-Certified MagSafe-Compatible\" in 5,000, 10,000 and 20,000 mAh; 10,000 mAh ₹5,999 (₹8,499), 4.6 from 553 reviews, \"1-year replacement\" for defects on 10 Dec; no \"India's 1st\" line on the page",
     "url": "https://www.dailyobjects.com/wireless-charger/lp?f=cid~1809,type~powerbank"
+   },
+   {
+    "key": "charging_station",
+    "claim": "The Loft Charging Station 65W in four colours, ₹4,999 (₹5,999) each on 11 Dec",
+    "url": "https://www.dailyobjects.com/wireless-charger/lp?f=cid~1809,type~charging-stations"
    },
    {
     "key": "desk_organiser",
@@ -84,8 +90,8 @@
    },
    {
     "key": "gift_mix",
-    "claim": "A gifting menu by occasion, relationship and price band, \"Gifts under 500\" to \"Gifts under 5000\"",
-    "url": "https://www.dailyobjects.com/"
+    "claim": "A gifting menu by occasion, relationship and price band; the gifting page opens on \"We've simplified the modern art and science of Corporate Gifting\", the corporate gifting ad's own text, with no price or minimum order (11 Dec)",
+    "url": "https://www.dailyobjects.com/gifting"
    },
    {
     "key": "watch_strap",
@@ -169,6 +175,14 @@
   "1722027479493044": "wallet",
   "1618360656272129": "accessories",
   "2265498897515277": "wallet",
+  "1218225334051916": "bags",
+  "969029142557781": "bags",
+  "1461974075608543": "bags",
+  "2297062427717211": "bags",
+  "1168005019078538": "bags",
+  "1440812274696524": "wallet",
+  "1766064371710890": "bags",
+  "4632185090326527": "bags",
   "1587769119420000": "bags",
   "1436336131960853": "bags",
   "28604292765855047": "bags",
@@ -228,6 +242,13 @@
   "2054484165508748": "bags",
   "1562400939045335": "phone_case",
   "1140280008918369": "bags",
-  "1494738322539368": "node"
+  "1494738322539368": "node",
+  "1186568893916292": "phone_case",
+  "1157798546652972": "phone_case",
+  "1121538427365932": "bags",
+  "2186526818902668": "bags",
+  "1112398714597669": "gift_mix",
+  "1564852298753483": "charging_station",
+  "2043223553225748": "bags"
  }
 }
