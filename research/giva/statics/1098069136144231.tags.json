@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c88",
+    "product": "Heer by GIVA gold lab-grown diamond rings, 0 making charges",
+    "one_line": "A treat-yourself tagline over two gold diamond rings, with 0 making charges as the largest text.",
+    "script_twin": null,
+    "offer_also": [
+      "other"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "angle",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}
