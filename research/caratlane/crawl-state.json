@@ -160,6 +160,9 @@
   },
   {
    "q": "PGP"
+  },
+  {
+   "q": "AI"
   }
  ],
  "total": 34,
@@ -277,13 +280,13 @@
   "2026-12-11T17:38:37.936Z PAUSED: 32 unique ads of ~34",
   "2026-12-11T19:25:48.807Z view {\"q\":\"PGP\"} -> 0 ads (window total 0), 0 new, 32 unique of ~34",
   "2026-12-11T19:25:48.813Z stopping after 1 view(s) as asked",
-  "2026-12-11T19:25:48.813Z PAUSED: 32 unique ads of ~34"
+  "2026-12-11T19:25:48.813Z PAUSED: 32 unique ads of ~34",
+  "2026-12-11T22:43:24.473Z view {\"q\":\"AI\"} -> 0 ads (window total 0), 0 new, 32 unique of ~34",
+  "2026-12-11T22:43:24.477Z stopping after 1 view(s) as asked",
+  "2026-12-11T22:43:24.477Z PAUSED: 32 unique ads of ~34"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "AI"
-  },
   {
    "q": "business"
   },
@@ -400,6 +403,10 @@
   },
   {
    "q": "today"
+  },
+  {
+   "q": "AI",
+   "retry": 1
   }
  ],
  "stage": 2

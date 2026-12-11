@@ -1,0 +1,372 @@
+{
+ "asset": "4768310853496064",
+ "first_seen_in": "1513844857309096",
+ "duration_s": 45.3,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.6,
+   "why": "scene change"
+  },
+  {
+   "t": 6.7,
+   "why": "scene change"
+  },
+  {
+   "t": 10,
+   "why": "scene change"
+  },
+  {
+   "t": 14.2,
+   "why": "scene change"
+  },
+  {
+   "t": 16.1,
+   "why": "scene change"
+  },
+  {
+   "t": 20.2,
+   "why": "scene change"
+  },
+  {
+   "t": 24.2,
+   "why": "scene change"
+  },
+  {
+   "t": 26.7,
+   "why": "scene change"
+  },
+  {
+   "t": 30.8,
+   "why": "scene change"
+  },
+  {
+   "t": 35.6,
+   "why": "scene change"
+  },
+  {
+   "t": 45,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "جیت میں پیسے دیے تھے, اوڑے واپس ملگے اور ویگ بھی لوس ہو گیا. Dalybri ke baad میں نے بہت سارے اپنیگیشن strikye i literally gave my money to them but mujhe kuch pharaat ney پڑا پڑے four months diet ke بس one kilo gaaya. So inisha me nmeh سوچھا ki mme three months try karte him fitte lo kya pa ta yebe jeanne mhe dhi pribhye jeanne jeanne jeanne jeanne jasi nao ho. So de me na three months liya aapra at aapk manse mehi mujhe apni body me change is ek ne lege te anmeera jo waste size aapra at was 37 before nao it has game down ke 32 and that's a really big change in my body ek to me ne wait lost me kya liya aur jo me ne 24 1000 pay kiye te wo bhi wapas milgye wait lost me kya na hai aur 10x cat-back winner bhi bhan na hai to join pharaat nao plan starts at just 1,800 rupees monthly book your consultation nao",
+  "segments": [
+   {
+    "start": 0,
+    "end": 1.3,
+    "text": "جیت میں پیسے دیے تھے,"
+   },
+   {
+    "start": 1.3,
+    "end": 2.4,
+    "text": "اوڑے واپس ملگے"
+   },
+   {
+    "start": 2.4,
+    "end": 3.6,
+    "text": "اور ویگ بھی لوس ہو گیا."
+   },
+   {
+    "start": 3.6,
+    "end": 4.4,
+    "text": "Dalybri ke baad"
+   },
+   {
+    "start": 4.4,
+    "end": 4.8,
+    "text": "میں نے"
+   },
+   {
+    "start": 4.8,
+    "end": 5.8,
+    "text": "بہت سارے اپنیگیشن"
+   },
+   {
+    "start": 5.8,
+    "end": 6.7,
+    "text": "strikye"
+   },
+   {
+    "start": 6.7,
+    "end": 8.3,
+    "text": "i literally gave my money to them"
+   },
+   {
+    "start": 8.3,
+    "end": 8.6,
+    "text": "but"
+   },
+   {
+    "start": 8.6,
+    "end": 9.5,
+    "text": "mujhe kuch pharaat ney"
+   },
+   {
+    "start": 9.5,
+    "end": 10,
+    "text": "پڑا"
+   },
+   {
+    "start": 10,
+    "end": 10.8,
+    "text": "پڑے four months"
+   },
+   {
+    "start": 10.8,
+    "end": 11.4,
+    "text": "diet ke"
+   },
+   {
+    "start": 11.4,
+    "end": 12.6,
+    "text": "بس one kilo gaaya."
+   },
+   {
+    "start": 12.6,
+    "end": 13.7,
+    "text": "So inisha me nmeh"
+   },
+   {
+    "start": 13.7,
+    "end": 14.4,
+    "text": "سوچھا ki mme"
+   },
+   {
+    "start": 14.4,
+    "end": 14.9,
+    "text": "three months"
+   },
+   {
+    "start": 14.9,
+    "end": 15.7,
+    "text": "try karte him"
+   },
+   {
+    "start": 15.7,
+    "end": 16.2,
+    "text": "fitte lo"
+   },
+   {
+    "start": 16.2,
+    "end": 16.6,
+    "text": "kya pa ta"
+   },
+   {
+    "start": 16.6,
+    "end": 17.2,
+    "text": "yebe jeanne"
+   },
+   {
+    "start": 17.2,
+    "end": 17.5,
+    "text": "mhe dhi"
+   },
+   {
+    "start": 17.5,
+    "end": 18.1,
+    "text": "pribhye jeanne jeanne"
+   },
+   {
+    "start": 18.1,
+    "end": 18.4,
+    "text": "jeanne jeanne"
+   },
+   {
+    "start": 18.4,
+    "end": 18.9,
+    "text": "jasi nao ho."
+   },
+   {
+    "start": 18.9,
+    "end": 19.8,
+    "text": "So de me na three months"
+   },
+   {
+    "start": 19.8,
+    "end": 20.1,
+    "text": "liya"
+   },
+   {
+    "start": 20.1,
+    "end": 21.3,
+    "text": "aapra at aapk manse mehi"
+   },
+   {
+    "start": 21.3,
+    "end": 22.1,
+    "text": "mujhe apni body me"
+   },
+   {
+    "start": 22.1,
+    "end": 22.5,
+    "text": "change is"
+   },
+   {
+    "start": 22.5,
+    "end": 23.2,
+    "text": "ek ne lege te"
+   },
+   {
+    "start": 23.2,
+    "end": 24.1,
+    "text": "anmeera"
+   },
+   {
+    "start": 24.1,
+    "end": 24.8,
+    "text": "jo waste size"
+   },
+   {
+    "start": 24.8,
+    "end": 25.2,
+    "text": "aapra at"
+   },
+   {
+    "start": 25.2,
+    "end": 26.1,
+    "text": "was 37"
+   },
+   {
+    "start": 26.1,
+    "end": 26.7,
+    "text": "before"
+   },
+   {
+    "start": 26.7,
+    "end": 27.3,
+    "text": "nao it has"
+   },
+   {
+    "start": 27.3,
+    "end": 27.7,
+    "text": "game down"
+   },
+   {
+    "start": 27.7,
+    "end": 28.3,
+    "text": "ke 32"
+   },
+   {
+    "start": 28.3,
+    "end": 29.1,
+    "text": "and that's a"
+   },
+   {
+    "start": 29.1,
+    "end": 30.8,
+    "text": "really big change in my body"
+   },
+   {
+    "start": 30.8,
+    "end": 31.5,
+    "text": "ek to me ne"
+   },
+   {
+    "start": 31.5,
+    "end": 32.1,
+    "text": "wait lost me"
+   },
+   {
+    "start": 32.1,
+    "end": 32.6,
+    "text": "kya liya"
+   },
+   {
+    "start": 32.6,
+    "end": 33.6,
+    "text": "aur jo me ne 24"
+   },
+   {
+    "start": 33.6,
+    "end": 33.9,
+    "text": "1000"
+   },
+   {
+    "start": 33.9,
+    "end": 34.6,
+    "text": "pay kiye te"
+   },
+   {
+    "start": 34.6,
+    "end": 35.6,
+    "text": "wo bhi wapas milgye"
+   },
+   {
+    "start": 35.6,
+    "end": 36.8,
+    "text": "wait lost me kya na hai"
+   },
+   {
+    "start": 36.8,
+    "end": 37.4,
+    "text": "aur 10x"
+   },
+   {
+    "start": 37.4,
+    "end": 37.9,
+    "text": "cat-back"
+   },
+   {
+    "start": 37.9,
+    "end": 38.7,
+    "text": "winner bhi bhan na hai"
+   },
+   {
+    "start": 38.7,
+    "end": 39.2,
+    "text": "to join"
+   },
+   {
+    "start": 39.2,
+    "end": 39.8,
+    "text": "pharaat nao"
+   },
+   {
+    "start": 39.8,
+    "end": 40.7,
+    "text": "plan starts"
+   },
+   {
+    "start": 40.7,
+    "end": 41.2,
+    "text": "at just"
+   },
+   {
+    "start": 41.2,
+    "end": 43.4,
+    "text": "1,800 rupees monthly"
+   },
+   {
+    "start": 43.4,
+    "end": 44.5,
+    "text": "book your consultation"
+   },
+   {
+    "start": 44.5,
+    "end": 45,
+    "text": "nao"
+   }
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "asset": "1160444529657636",
+ "first_seen_in": "1815313633133387",
+ "duration_s": 31.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5,
+   "why": "scene change"
+  },
+  {
+   "t": 7.1,
+   "why": "scene change"
+  },
+  {
+   "t": 9.1,
+   "why": "scene change"
+  },
+  {
+   "t": 9.9,
+   "why": "scene change"
+  },
+  {
+   "t": 11.9,
+   "why": "scene change"
+  },
+  {
+   "t": 16.2,
+   "why": "scene change"
+  },
+  {
+   "t": 17.1,
+   "why": "scene change"
+  },
+  {
+   "t": 19.6,
+   "why": "scene change"
+  },
+  {
+   "t": 23.3,
+   "why": "scene change"
+  },
+  {
+   "t": 24.5,
+   "why": "scene change"
+  },
+  {
+   "t": 30.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Weight loss, but can't quit rice and roti. Then Fittello's 90 day plan could be for you. Roof, you want it? Incessant. In the starting, I had 78. After joining Fittello, I had 62. The best thing is that they made a diet for you. Chadi, functions, festivals, etc. They can eat whatever you want. I always eat rice, and I've fully completed my journey. I'm really very happy. Fittello is promising 100% cashback. Meaning, free me weight loss. Book your consultation now.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.3,
+    "text": "Weight loss, but can't quit rice and roti."
+   },
+   {
+    "start": 2.3,
+    "end": 5.1,
+    "text": "Then Fittello's 90 day plan could be for you."
+   },
+   {
+    "start": 5.1,
+    "end": 5.9,
+    "text": "Roof, you want it?"
+   },
+   {
+    "start": 6.4,
+    "end": 7.1,
+    "text": "Incessant."
+   },
+   {
+    "start": 7.1,
+    "end": 8.5,
+    "text": "In the starting, I had 78."
+   },
+   {
+    "start": 8.5,
+    "end": 11.3,
+    "text": "After joining Fittello, I had 62."
+   },
+   {
+    "start": 11.3,
+    "end": 14.6,
+    "text": "The best thing is that they made a diet for you."
+   },
+   {
+    "start": 14.6,
+    "end": 17.1,
+    "text": "Chadi, functions, festivals, etc."
+   },
+   {
+    "start": 17.1,
+    "end": 19.5,
+    "text": "They can eat whatever you want."
+   },
+   {
+    "start": 19.5,
+    "end": 23.3,
+    "text": "I always eat rice, and I've fully completed my journey."
+   },
+   {
+    "start": 23.3,
+    "end": 24.4,
+    "text": "I'm really very happy."
+   },
+   {
+    "start": 24.4,
+    "end": 26.9,
+    "text": "Fittello is promising 100% cashback."
+   },
+   {
+    "start": 26.9,
+    "end": 28.4,
+    "text": "Meaning, free me weight loss."
+   },
+   {
+    "start": 28.4,
+    "end": 30.4,
+    "text": "Book your consultation now."
+   }
+  ]
+ }
+}
