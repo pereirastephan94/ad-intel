@@ -285,64 +285,13 @@
  "keywordsQueued": true,
  "queue": [
   {
-   "q": "undergraduate"
-  },
-  {
-   "q": "CAT"
-  },
-  {
-   "q": "XAT"
-  },
-  {
-   "q": "founders"
-  },
-  {
-   "q": "startup"
-  },
-  {
    "q": "AI"
-  },
-  {
-   "q": "placement"
-  },
-  {
-   "q": "salary"
-  },
-  {
-   "q": "career"
-  },
-  {
-   "q": "internship"
-  },
-  {
-   "q": "cohort"
-  },
-  {
-   "q": "scholarship"
-  },
-  {
-   "q": "admission"
-  },
-  {
-   "q": "apply"
-  },
-  {
-   "q": "job"
-  },
-  {
-   "q": "LPA"
-  },
-  {
-   "q": "CTC"
   },
   {
    "q": "business"
   },
   {
    "q": "build"
-  },
-  {
-   "q": "immersion"
   },
   {
    "q": "tech"
@@ -357,9 +306,6 @@
    "q": "product"
   },
   {
-   "q": "consulting"
-  },
-  {
    "q": "finance"
   },
   {
@@ -367,15 +313,6 @@
   },
   {
    "q": "learn"
-  },
-  {
-   "q": "IIM"
-  },
-  {
-   "q": "Bangalore"
-  },
-  {
-   "q": "Mesa"
   },
   {
    "q": "school"
@@ -453,34 +390,10 @@
    "q": "India"
   },
   {
-   "q": "leaders"
-  },
-  {
-   "q": "students"
-  },
-  {
-   "q": "class"
-  },
-  {
-   "q": "program"
-  },
-  {
-   "q": "programme"
-  },
-  {
-   "q": "founder"
-  },
-  {
-   "q": "CEO"
-  },
-  {
    "q": "real"
   },
   {
    "q": "world"
-  },
-  {
-   "q": "batch"
   },
   {
    "q": "join"
@@ -490,18 +403,6 @@
   },
   {
    "q": "today"
-  },
-  {
-   "q": "Ascend",
-   "retry": 1
-  },
-  {
-   "q": "PGP",
-   "retry": 1
-  },
-  {
-   "q": "MBA",
-   "retry": 1
   }
  ],
  "stage": 2

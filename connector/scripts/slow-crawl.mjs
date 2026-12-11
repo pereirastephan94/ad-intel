@@ -38,11 +38,16 @@ function urlFor(v) {
 }
 
 // Search words for keyword views.
-const WORDS = ['Ascend', 'PGP', 'MBA', 'undergraduate', 'CAT', 'XAT', 'founders', 'startup', 'AI', 'placement', 'salary', 'career',
-  'internship', 'cohort', 'scholarship', 'admission', 'apply', 'job', 'LPA', 'CTC', 'business', 'build', 'immersion', 'tech', 'sales',
-  'marketing', 'product', 'consulting', 'finance', 'experience', 'learn', 'IIM', 'Bangalore', 'Mesa', 'school', 'year', 'work', 'why',
-  'how', 'you', 'your', 'the', 'not', 'from', 'with', 'for', 'and', 'is', 'to', 'in', 'of', 'a', 'I', 'we', 'our', 'this', 'what', 'who',
-  'India', 'leaders', 'students', 'class', 'program', 'programme', 'founder', 'CEO', 'real', 'world', 'batch', 'join', 'now', 'today']
+// MBA-school words only make sense for Scaler School of Business and Mesa; other brands (jewellery, luggage, fans...) get 0 ads from them.
+const SSB_WORDS = ['Ascend', 'PGP', 'MBA', 'undergraduate', 'CAT', 'XAT', 'founders', 'startup', 'placement', 'salary', 'career',
+  'internship', 'cohort', 'scholarship', 'admission', 'apply', 'job', 'LPA', 'CTC', 'immersion', 'consulting', 'IIM', 'Bangalore', 'Mesa',
+  'students', 'class', 'program', 'programme', 'founder', 'CEO', 'leaders', 'batch']
+// Generic words that return ads for any brand (the same family rr-pull.sh refills with).
+const GENERIC_WORDS = ['you', 'your', 'the', 'and', 'for', 'with', 'now', 'get', 'new', 'free', 'best', 'offer', 'app', 'today', 'aap', 'hai',
+  'ke', 'se', 'ka', 'to', 'in', 'a', 'is', 'of', 'not', 'from', 'we', 'our', 'this', 'what', 'who', 'how', 'why', 'I', 'India', 'join', 'AI',
+  'business', 'build', 'tech', 'sales', 'marketing', 'product', 'finance', 'experience', 'learn', 'school', 'year', 'work', 'real', 'world']
+const IS_SSB = /(^|[\\/])(scaler-school-of-business|mesa)$/i.test(path.resolve(OUT))
+const WORDS = IS_SSB ? [...SSB_WORDS, ...GENERIC_WORDS] : GENERIC_WORDS
 const EXTRA = (process.env.EXTRA_WORDS || '').split(',').map((w) => w.trim()).filter(Boolean)
 
 if (!state.queue) {
