@@ -4,8 +4,10 @@
 - Length, shape: 18.9 s, vertical 9:16 (720 x 1280); the footage is a 16:9 clip inside the frame with black bars
 - Language: English (on-screen text only; no speech)
 - Format: found-style dashcam clips with captions and a product end card
-- Ads using it: 1, earliest start 2026-11-16, total copies 2; links:
+- Ads using it: 3, earliest start 2026-11-16, total copies 5; links:
   - https://www.facebook.com/ads/library/?id=1457136399076624
+  - https://www.facebook.com/ads/library/?id=1147619124411570 (added 2026-12-11, same hashtag text and the 3K front and rear dashcam page)
+  - https://www.facebook.com/ads/library/?id=1153413214215290 (added 2026-12-11, same hashtag text and the 3K front and rear dashcam page)
 
 ## Script (verbatim)
 No speech. On-screen words only.

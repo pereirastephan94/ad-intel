@@ -7,7 +7,7 @@
    ],
    [
     "Smart air purifiers",
-    15
+    16
    ],
    [
     "Smart security cameras",
@@ -15,22 +15,22 @@
    ],
    [
     "Smart room heaters",
-    9
+    14
    ],
    [
     "Dashcams",
-    6
+    11
    ],
    [
     "Video doorbell Pro",
     5
    ],
    [
-    "Security bundle (cameras and doorbell)",
-    1
+    "Security bundle (cameras, doorbell, cloud backup)",
+    2
    ]
   ],
-  "note": "Fifteen of 60 ads sell air purifiers and fourteen sell smart door locks, ten sell security cameras, nine sell the Sunny room heaters (one video, one ad text), six sell dashcams, five the video doorbell and one a camera and doorbell bundle; the five image ads added on 11 Dec are two purifier combo cards, one lock card and two doorbell catalogue cards. Six ads show or state a price, plus a bundle saving of up to ₹3,000 on three cards; the new doorbell cards and lock card state no price."
+  "note": "Sixteen of 72 ads sell air purifiers and fourteen sell smart door locks, fourteen sell the Sunny room heaters (one video, one ad text), eleven sell dashcams, ten sell security cameras, five the video doorbell and two a camera bundle (one with a doorbell, one with Cloud Backup and AI Guard); the twelve ads added on 11 Dec are five more heater ads, four more dashcam ads on existing clips, one more purifier ad and two new dashcam videos plus an SD card and Cloud Backup video. Eight ads show or state a price, plus a bundle saving of up to ₹3,000 on three cards and \"Up to 44% off\" on the c41 end card; the new dashcam ads state none."
  },
  "series": [
   {
@@ -47,9 +47,11 @@
    "ads": [
     "914360977729905",
     "1695379508422011",
-    "1697443892164420"
+    "1697443892164420",
+    "1703514221352492",
+    "2933754496992514"
    ],
-   "note": "All six dashcam ads end on the same rank line, with no source or year; four are presenters and two are silent road clips."
+   "note": "All eleven dashcam ads end on the same rank line, with no source or year; four early ones are presenters, five are silent road clips (c25 three ads, c26 two) and two new ones (11 Dec) are a voiceover over a viral clip and a creator-style 4G dashcam video."
   },
   {
    "name": "Doesn't just record. It protects.",
@@ -82,9 +84,10 @@
     "1859211195067641",
     "3010177869346117",
     "1092309843401119",
-    "1835657900908613"
+    "1835657900908613",
+    "2418312845648219"
    ],
-   "note": "Seven purifier ads with the See details button and one collection page, started 2026-10-16 to 2026-12-03; six run the smoke demo."
+   "note": "Eight purifier ads started 2026-10-16 to 2026-12-03; seven carry the See details button and one collection page, and seven run the smoke demo (the newest, 2418312845648219, adds a Smart Presence text, a CADR headline, Shop now and the Q450 page)."
   },
   {
    "name": "Lock catalogue placeholders",
@@ -106,9 +109,11 @@
     "2341160676679009",
     "1761073355592463",
     "1529681152424643",
-    "1852509459418276"
+    "1852509459418276",
+    "4423214191287000",
+    "1132551212948874"
    ],
-   "note": "Nine Instagram ads on one test video and one ad text, started 2026-12-08 and 2026-12-09, one of them with 13 copies; the first heaters in the sample, 16 per cent of all 55 ads."
+   "note": "Fourteen Instagram ads on one test video and one ad text, started 2026-12-08 (six), 2026-12-09 (three) and 2026-12-11 (five), one of them with 13 copies; the first heaters in the sample, 19 per cent of all 72 ads. The five newest link to the heaters collection, not the 2000W page."
   },
   {
    "name": "Q450 pair",
@@ -135,6 +140,13 @@
     "28995791390044388"
    ],
    "note": "Two catalogue ads with unfilled text link to the same black video-doorbell collection page; one sells a 30-minute swap with no damage or wiring, the other the instant visitor video call. Both state free installation, one with an asterisk and no terms."
+  },
+  {
+   "name": "SD card and cloud backup argument",
+   "ads": [
+    "1153634123796001"
+   ],
+   "note": "One 65-second ad (c41, started 2026-11-17) argues from rising SD card prices to Cloud Backup and AI Guard bundles; the spoken old price (1,200) and the chart (995) disagree and the forecast points are unsourced."
   }
  ],
  "contradictions": [
@@ -226,6 +238,43 @@
    "text": "The Ultra lock ad text says free shipping, free installation and COD and a best price with no figure; the Ultra page lists free delivery, COD and free installation (60+ cities) with a price of ₹19,990 against ₹35,990, and the picture shows a man at the door, not remote unlocking.",
    "ads": [
     "2613032559162528"
+   ]
+  },
+  {
+   "text": "The SD card ad says a 128 GB card used to cost 1,200 while its chart and a circled listing say 995; the chart's Later (2995) and Future (3995) points are projections with no source, and Cloud Backup is \"just rupees 149\" with no period heard.",
+   "ads": [
+    "1153634123796001"
+   ]
+  },
+  {
+   "text": "The 4G dashcam ad headlines \"India's 1st 4G Smart Dashcam\" and says live HD streaming via 4G; its video never says 4G, shows no live car picture and gives no price, SIM or data cost.",
+   "ads": [
+    "2933754496992514"
+   ]
+  },
+  {
+   "text": "The Dashcam Pro 2K ad opens on a road clip with another device's overlay, which is not credited, and says the app is Made in India [?], which is not on screen.",
+   "ads": [
+    "1703514221352492"
+   ]
+  },
+  {
+   "text": "The 4G dashcam ad text and video say 2K; the product page lists 1920*1080 at 2MP, and a 1 or 3 year CloudPlay subscription that the ad does not mention.",
+   "ads": [
+    "2933754496992514"
+   ]
+  },
+  {
+   "text": "The SD card ad's end card says up to 44% off; the three bundles on the security bundles page are 27, 29 and 38 percent off, and no five-camera bundle at 17,000 is listed.",
+   "ads": [
+    "1153634123796001"
+   ]
+  },
+  {
+   "text": "The page lists 330 m3/h for the Q400 and 300 m3/h for the Q450, so the 330 CADR Q450 skit and the new Smart Presence purifier ad that lands on the Q450 page do not match the page.",
+   "ads": [
+    "1375728744637449",
+    "2418312845648219"
    ]
   }
  ]

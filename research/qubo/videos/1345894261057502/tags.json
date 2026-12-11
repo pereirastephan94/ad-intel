@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Agar aap bhi apni gaadi service mein dete ho, toh bhagwan na kare aapke saath bhi aisa ho!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "QB-c42",
+    "product": "4G dashcam: live view, GPS, two-way talk",
+    "one_line": "A service-centre mishap clip leads to a creator-style presenter showing the 4G dashcam's live view, GPS, talk-back and speed alerts.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

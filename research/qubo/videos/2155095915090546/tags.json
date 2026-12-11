@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Kya aap 2500 ke security camera ke saath, 2500 ka SD card bhi lena padega?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "QB-c41",
+    "product": "Cloud Backup and AI Guard security bundles, up to 44% off",
+    "one_line": "A presenter argues SD card prices keep rising, then pitches Qubo Cloud Backup and AI Guard security bundles, ending on up to 44% off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

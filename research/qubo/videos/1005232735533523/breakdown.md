@@ -4,7 +4,7 @@
 - Length, shape: 83.2 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish, mostly English sentences with Hindi in the problem list
 - Format: presenter-led test and comparison, with product, app and acted home cut-ins
-- Ads using it: 9 (one ad carries 13 copies), earliest start 2026-12-08, total copies 21; Instagram only; links:
+- Ads using it: 14 (one ad carries 13 copies), earliest start 2026-12-08, total copies 27; Instagram only; links:
   - https://www.facebook.com/ads/library/?id=2286946752251084
   - https://www.facebook.com/ads/library/?id=1194500326289965
   - https://www.facebook.com/ads/library/?id=2390377878396506
@@ -14,6 +14,11 @@
   - https://www.facebook.com/ads/library/?id=1761073355592463
   - https://www.facebook.com/ads/library/?id=1529681152424643
   - https://www.facebook.com/ads/library/?id=1852509459418276
+  - https://www.facebook.com/ads/library/?id=4423214191287000 (added 2026-12-11, started 2026-12-11, same ad text, landing page the heaters collection)
+  - https://www.facebook.com/ads/library/?id=1132551212948874 (added 2026-12-11, started 2026-12-11, same ad text, landing page the heaters collection)
+  - https://www.facebook.com/ads/library/?id=2599744367513998 (added 2026-12-11, started 2026-12-11, same ad text, landing page the heaters collection)
+  - https://www.facebook.com/ads/library/?id=29579978265029346 (added 2026-12-11, started 2026-12-11, same ad text, landing page the heaters collection)
+  - https://www.facebook.com/ads/library/?id=1909383953390863 (added 2026-12-11, started 2026-12-11, same ad text, landing page the heaters collection)
 
 ## Script (verbatim)
 Second-pass transcript used for 0 to 50 s and 68 to 80 s (Hinglish, partly romanised by me); the 50 to 68 s stretch is missing from it, so those lines come from the first pass and the captions. Doubtful words are [?]. Speech stops at 79.8 s.

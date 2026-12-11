@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Yahan to police ko bhi nahi chhoda, aur aapko lagta hai aap safe ho?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "QB-c40",
+    "product": "Dashcam Pro 2K front and rear",
+    "one_line": "A viral road clip opens a voiceover lesson that proof matters, then shows the Dashcam Pro 2K front and rear being fitted and its app.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}
