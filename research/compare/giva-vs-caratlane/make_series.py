@@ -3,7 +3,9 @@ Every series follows research/<brand>/concepts.md "Series and recurring devices"
 count is checked against the figure concepts.md gives (the script stops if one differs).
 Kept out of the leaning score and read in lines instead: GIVA's #AD text (18 ads), store-count end cards (13),
 four-platform catalogue set (10) and unfilled placeholders (29), which are production devices across ideas, not
-creative series; CaratLane's "same film, two shapes" (4 ads, already inside its 50% set) and silent films (7 of 8).
+creative series; CaratLane's wordless catalogue cards (17 ads across 5 products: as a series the score would count the feed's
+products as re-cuts and rank a production device above the offer it carries), its five text families and audience-split
+campaign tags (both inside the 50% set), "same file, two shapes" (4 pairs) and silent films (7 of 8).
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -17,7 +19,8 @@ def load(b):
     cid = {}
     for k, a in ads.items():
         f = (R / b / "videos" / a["video_asset"] / "tags.json") if a.get("video_asset") else (R / b / "statics" / f"{k}.tags.json")
-        cid[k] = json.loads(f.read_text())["tags"]["concept_id"]
+        if f.exists():  # written-up ads only (GIVA's 115th ad has no write-up)
+            cid[k] = json.loads(f.read_text())["tags"]["concept_id"]
     return ads, cid
 
 
@@ -69,18 +72,21 @@ series = {
          "note": "Four catalogue ads started 16 Nov 2026 for people who have bought before: 20% off with ROYAL or 10% off with LOYAL."},
     ],
     "B": [
-        {"name": "Flat 50% off making charges", "ads": by_c(cb, "CL", [2, 3, 4]),
-         "note": "Five video ads on three ideas (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser), started 4 to 9 Dec 2026, one landing page; four add \"EXTRA 25%\" on a ₹1 lakh+ bill in the text only."},
+        {"name": "Flat 50% off making charges", "ads": by_c(cb, "CL", [2, 3, 4, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24]),
+         "note": "22 of 31 ads on 18 ideas: 5 silent films (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser) and 17 image ads, 12 of them wordless catalogue cards; started 4 to 10 Dec 2026. 21 add \"EXTRA 25%\" on a ₹1 lakh+ bill, in the text; the same offer runs under five text families."},
+        {"name": "Silver diamond, 20% off MRP", "ads": by_c(cb, "CL", [6, 25, 26]),
+         "note": "Three ads, started 4 to 8 Dec 2026: the Shaya coffee-and-rings film and two wordless catalogue cards of silver studs; the 20% is in the text only."},
+        {"name": "Brand and mood, no offer", "ads": by_c(cb, "CL", [1, 5, 15]),
+         "note": "Three ads with no offer, started 30 Nov to 9 Dec 2026: a Hinglish film about 18 years of moments, a cat in jewellery \"approved by the feline council\" and a studio portrait carousel; none opens a shop page, and the page names no one."},
         {"name": "Catalogue cards on making charges", "ads": by_c(cb, "CL", [7, 8]),
-         "note": "Two catalogue ads with a placeholder headline and one campaign tag, started 25 and 26 Nov 2026: 15% off making on unstudded gold and 10% off making on 22 KT."},
-        {"name": "Brand films with no offer", "ads": by_c(cb, "CL", [1, 5]),
-         "note": "A Hinglish film about 18 years of moments, with a name in the ad text, and a cat in jewellery \"approved by the feline council\"; neither links to a shop page."},
+         "note": "Two catalogue ads with a placeholder headline, started 25 and 26 Nov 2026: 15% off making on unstudded gold and 10% off making on 22 KT."},
     ],
 }
 want = {"NEW15, the 15% code": 47, "BOSS sale, December": 14, "Wedding season set": 9, "Black Friday, up to 30% off": 8,
         "Prices crashed and price drop": 8, "Creator-style first person": 11, "Getting ready against the clock": 4,
         "Silent brand films": 4, "Christmas gifting films": 3, "Repeat-customer codes": 4,
-        "Flat 50% off making charges": 5, "Catalogue cards on making charges": 2, "Brand films with no offer": 2}
+        "Flat 50% off making charges": 22, "Silver diamond, 20% off MRP": 3, "Brand and mood, no offer": 3,
+        "Catalogue cards on making charges": 2}
 for side in "AB":
     for s in series[side]:
         assert len(s["ads"]) == want[s["name"]], (s["name"], len(s["ads"]))

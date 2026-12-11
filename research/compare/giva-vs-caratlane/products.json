@@ -11,7 +11,8 @@
   "franchise": "Franchise (store ownership)",
   "wrapped_card": "GIVA Wrapped card, no product",
   "diamond_50_making": "Diamond jewellery, 50% off making",
-  "brand_film": "Brand films, no offer",
+  "brand_film": "Brand and mood ads, no offer",
+  "gifting_gold_gem": "Gold gemstone studs, gifting line, no offer",
   "shaya_silver_diamond": "Shaya: diamonds in silver, 20% off",
   "unstudded_gold": "Unstudded 14 and 18 KT gold, 15% off making",
   "gold_22kt": "22 KT gold, 10% off making",
@@ -90,14 +91,19 @@
   "B": [
    {
     "key": "diamond_50_making",
-    "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072",
+    "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec, and no extra 25% on the page either day",
     "url": "https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html"
    },
    {
     "key": "brand_film",
-    "claim": "The brand films land on a Facebook canvas page and an Instagram profile, not read; the home page says \"CaratLane.com began in 2008\"",
+    "claim": "The film and the portrait land on a Facebook canvas page and the Instagram profile, not read; the home page says \"CaratLane.com began in 2008\"",
     "url": "https://www.caratlane.com/",
     "status": "unclear"
+   },
+   {
+    "key": "gifting_gold_gem",
+    "claim": "The latest designs page it opens (230 designs) showed \"Flat 50% off on Making Charges\" on all of its first 20 pieces on 11 Dec, 3.3% to 10.8% below list; the ad names no offer",
+    "url": "https://www.caratlane.com/jewellery/latest+designs.html"
    },
    {
     "key": "shaya_silver_diamond",
@@ -256,6 +262,27 @@
   "1140734635439378": "diamond_50_making",
   "2116935985607297": "brand_film",
   "1075102452284633": "diamond_50_making",
-  "1242555411427878": "diamond_50_making"
+  "1242555411427878": "diamond_50_making",
+  "2577128372777645": "diamond_50_making",
+  "1193229713113663": "diamond_50_making",
+  "1721003099623947": "diamond_50_making",
+  "1492548969635075": "diamond_50_making",
+  "1355606913287955": "diamond_50_making",
+  "1182609284299485": "diamond_50_making",
+  "2622358961510636": "diamond_50_making",
+  "1628648765169839": "brand_film",
+  "1161727106460622": "diamond_50_making",
+  "1016470820980240": "diamond_50_making",
+  "1539256091383646": "diamond_50_making",
+  "1147062428109792": "diamond_50_making",
+  "1537281555121190": "diamond_50_making",
+  "1933172184531462": "diamond_50_making",
+  "2062275641136963": "diamond_50_making",
+  "1965511524817760": "diamond_50_making",
+  "1726931922156966": "diamond_50_making",
+  "1455656176635243": "diamond_50_making",
+  "4597823090497138": "shaya_silver_diamond",
+  "1817788369501286": "shaya_silver_diamond",
+  "1854161102385264": "gifting_gold_gem"
  }
 }

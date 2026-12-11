@@ -46,3 +46,22 @@ So the 20% on Shaya is a cut of the full price, while the 50%, 15% and 10% offer
 | 22KT gold | 1,082 designs | 1 catalogue ad |
 | Shaya silver diamond | 685 designs | 1 video ad |
 Site only, in none of the ads: eGold, the Treasure Chest scheme, Try at Home appointments, gold rate pages, gifting pages.
+
+## Re-read on 11 Dec 2026, for the 31-ad sample
+The pull of 11 Dec added 21 image ads (31 in all, research/caratlane/concepts.md). Two of their landing pages were read again the same way (plain curl through the session proxy; HTTP 302 to the US host, India page read from the body):
+- https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html (landing of 20 of the 31 ads): the same first 20 pieces as on 10 Dec, 1.6% to 15.6% below list (median 6.5%), 3 of them under ₹25,000 at list; offer text "Flat 50% off on Making Charges", 26 Nov to 27 Dec. Still no extra 25% and no ₹1 lakh threshold anywhere in the page data (the only "1 Lakh" is the filter "Gold Necklaces Under 1 Lakh").
+- https://www.caratlane.com/jewellery/latest+designs.html (landing of the gifting catalogue ad 1854161102385264, new): 230 designs; all of the first 20 pieces carry "Flat 50% off on Making Charges" (26 Nov to 27 Dec) and are 3.3% to 10.8% below list (median 6.4%); they run ₹23,247 to ₹2,55,074 at list, 1 under ₹25,000. All 20 are 14 KT gold with diamonds. The ad itself names no offer and no karat.
+
+Not read: the home page (landing of 1721003099623947) was read on 10 Dec only; the second Facebook canvas page (landing of the Falak card 1492548969635075) and the Instagram profile (landing of the portrait carousel) were not fetched.
+
+### Products on the site and in the 31 ads
+| Line | On the site | In the 31 ads |
+|---|---|---|
+| Diamond jewellery, 50% off making charges | 10,652 designs | 22 (5 videos, 12 catalogue cards, 4 dynamic creative, 1 single image) |
+| Brand and mood, no offer | (film, cat film, portrait; none opens a shop page) | 3 |
+| Shaya silver diamond, 20% off MRP | 685 designs | 3 (1 video, 2 catalogue cards) |
+| Plain gold, 14 KT and 18 KT, 15% off making | 1,130 designs | 1 catalogue card |
+| 22KT gold, 10% off making | 1,082 designs | 1 catalogue card |
+| Gold gemstone studs, gifting line, no offer in the ad | latest designs, 230 designs, all first 20 on the 50% offer | 1 catalogue card |
+
+Site only, in none of the 31 ads: eGold, the Treasure Chest scheme, Try at Home appointments, gold rate pages, the 15-day return, lifetime exchange and 1-year warranty lines. None of the 31 ad texts mentions returns, exchange, warranty, hallmark or certification; 27 end on "*TCA".

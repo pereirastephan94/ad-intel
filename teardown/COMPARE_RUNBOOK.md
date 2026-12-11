@@ -60,6 +60,8 @@ Found on Cult.fit vs Fitelo on 88 ads: a crawler view sorted by relevance record
 
 Found on GIVA vs CaratLane (10 Dec 2026): opening lines taken from machine text over music (a Tamil-script word, an invented Hinglish sentence) and from an unfilled catalogue headline ("{{product.name}}") printed in quotes on cards and standouts; words a minute counting song lyrics on silent films (a silent grid measured 537); concepts.md counts that a regrep moved ("39" lifetime plating texts were 43, "six" ads on 8 Dec or later were 5). Pair-local post_compute.py fixes the first three; recount every concepts.md figure you quote.
 
+Found on the GIVA vs CaratLane rebuild (11 Dec 2026, 114 against 31): the first build printed "{{product.name}}" in quotes 34 times, because blanking a catalogue ad's opening line made build.py fall back to its placeholder headline (blank the headline too, and use the ad text's first line as the words a viewer reads); a comparable row linked a video asset id instead of a library id, so its first link was missing (check every id in perspectives.json against comparison.json ads); a name in two ad texts shown next to the face it may belong to in the appendix (show it as [name]); a brand's Library page count (about 14) far below the ads its views returned (31): say what the views returned, not the header.
+
 ## 7. Build, lint, look
 ```
 python3 teardown/compare/build.py $P/comparison.json $P/perspectives.json research/<a> research/<b> <scratchpad>/pages/<pair>/

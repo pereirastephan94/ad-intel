@@ -1,15 +1,15 @@
 {
  "meta": {
-  "snapshot_date": "2026-12-10",
+  "snapshot_date": "2026-12-11",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on 22 Nov to 10 Dec 2026, most of them not sorted by impressions. The two samples are very different in size: GIVA 114 of about 349 live ads, CaratLane 10 of about 14, so every CaratLane figure rests on a handful of ads. GIVA: 30 are the first 30 of all ads in the Library's default order (read 22 to 23 Nov, after one empty try); 27 more came from the video-only view and 17 from the image-only view, both in default order (read 23 and 25 Nov, the image view after one empty try); 30 from the all-ads view sorted by relevancy (read 8 Dec, all new); 4 from the all-ads view sorted by impressions, lowest first, and 6 from the video view sorted the same way (read 10 Dec; each showed 30, the rest already in the sample). The all-ads and video views sorted by impressions, highest first, and the video relevancy view returned no ads, and five more video, image and meme tries returned none, so about 235 GIVA ads are unseen. CaratLane: its all-ads view returned no ads in any order (six tries) and its image-only view none four times before giving 2 catalogue ads on 3 Dec (and the same 2 again on 8 Dec); its video view returned none three times in default order and once by relevancy; its video view sorted by impressions, highest first, gave 8 on 10 Dec (it reported 10), and the same view lowest first gave the same 8. So CaratLane's 8 videos are 8 of the about 10 live videos its video view reported, and about 4 CaratLane ads are unseen. Days live are counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30, 10 Dec for its newest 10; 3 Dec for CaratLane's 2 catalogue ads and 10 Dec for its 8 videos. All 10 CaratLane ads started 25 Nov to 9 Dec, so its sample shows one December offer push, not a year of advertising. Shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on 22 Nov to 11 Dec 2026, most of them not sorted by impressions. The two samples are very different in size: GIVA 114 written-up ads of about 349 live, CaratLane 31, so read shares, not counts, and treat CaratLane's 8 videos as a small base. GIVA: 30 are the first 30 of all ads in the Library's default order (read 22 to 23 Nov, after one empty try); 27 more came from the video-only view and 17 from the image-only view, both in default order (read 23 and 25 Nov, the image view after one empty try); 30 from the all-ads view sorted by relevancy (read 8 Dec, all new); 4 from the all-ads view sorted by impressions, lowest first, and 6 from the video view sorted the same way (read 10 Dec; each showed 30, the rest already in the sample). The all-ads and video views sorted by impressions, highest first, and the video relevancy view returned no ads, and five more video, image and meme tries returned none, so about 235 GIVA ads are unseen. A later image view added a 115th GIVA ad (a catalogue ad started 3 Dec) that has no write-up; it is left out, so GIVA counts 114. CaratLane: its Library page reported about 14 live ads on every try from 22 Nov, yet its views returned 31 different ads, so that count is out of date or counts differently, and the 31 are every ad its views returned. Its all-ads view returned no ads in any order (six tries). Its image-only view returned none four times before giving 2 November catalogue ads on 3 Dec (and, after one more empty try, the same 2 on 8 Dec); sorted by relevancy and by impressions, highest first, it reported 3 ads and returned none. Its video view returned none three times in default order and once by relevancy; sorted by impressions, highest first, it gave 8 on 10 Dec (it reported 10), and lowest first the same 8, so about 2 CaratLane videos are unseen. Its image-and-meme view returned none on 8 Dec, then 21 image ads on 11 Dec sorted by relevancy (it reported 21), and the same 21 sorted by impressions, highest first. Days live are counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30, 10 Dec for its newest 10; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos and 11 Dec for its 21 newest image ads. CaratLane's 31 ads started 15 Nov to 10 Dec, 24 of them on 8 Dec or later, so its sample shows one December offer push, not a year of advertising. Shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "GIVA's 114 of about 349 live ads against CaratLane's 10 of about 14, read in several Library orders, mostly not by impressions",
+  "sample_short": "GIVA's 114 written-up ads of about 349 live against CaratLane's 31 (its Library page reported about 14), read in several Library orders, mostly not by impressions",
   "brands": {
    "A": {
     "name": "GIVA",
-    "dir": "research/giva",
+    "dir": "/tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad/views/giva",
     "n": 114,
     "n_video": 42,
     "n_image": 72,
@@ -27,9 +27,9 @@
    "B": {
     "name": "CaratLane",
     "dir": "research/caratlane",
-    "n": 10,
+    "n": 31,
     "n_video": 8,
-    "n_image": 2,
+    "n_image": 23,
     "unique_videos": 8,
     "unclear": {
      "video": 0,
@@ -51,10 +51,10 @@
    "now_days": 30,
    "small_base": 10
   },
-  "snapshot_note": "GIVA's ads were read on 22 to 23 Nov, 25 Nov, 8 Dec and 10 Dec 2026, CaratLane's on 3 Dec and 10 Dec; an ad read on an earlier day was not checked again unless a later view showed it.",
-  "days_note": "counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30 and 10 Dec for its newest 10; 3 Dec for CaratLane's 2 catalogue ads and 10 Dec for its 8 videos.",
-  "order_note": "GIVA's sample mixes the Library's default order, its relevancy order and, for 10 ads, impressions lowest first; CaratLane's 8 videos come from its video view sorted by impressions, highest first.",
-  "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; GIVA's 10 ads from the lowest-impressions views are among its least shown, and CaratLane's 8 videos are the most shown of the about 10 its video view reported."
+  "snapshot_note": "GIVA's ads were read on 22 to 23 Nov, 25 Nov, 8 Dec and 10 Dec 2026, CaratLane's on 3 Dec, 10 Dec and 11 Dec; an ad read on an earlier day was not checked again unless a later view showed it. GIVA's ads.json now holds a 115th ad (started 3 Dec) with no write-up; it is left out.",
+  "days_note": "counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30 and 10 Dec for its newest 10; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos and 11 Dec for its 21 image ads from the image-and-meme view.",
+  "order_note": "GIVA's sample mixes the Library's default order, its relevancy order and, for 10 ads, impressions lowest first; CaratLane's 8 videos come from its video view sorted by impressions, highest first, and its 21 newest image ads from the image-and-meme view, which gave the same 21 by relevancy and by impressions, highest first.",
+  "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; GIVA's 10 ads from the lowest-impressions views are among its least shown. CaratLane's 8 videos and 21 image-and-meme ads are every ad those two views returned, so for CaratLane the order changes nothing."
  },
  "rows": [
   {
@@ -297,25 +297,33 @@
     ]
    },
    "B": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 4,
+    "share": 0.1739,
+    "ideas": 2,
+    "median_days": 2.5,
+    "versions": 4,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "2622358961510636",
+     "1455656176635243",
+     "1355606913287955",
+     "1182609284299485"
+    ]
    },
-   "status": "only_A",
-   "lead": "A",
-   "ratio": null,
-   "evidence": "moderate",
-   "small_base": true,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.92,
+   "evidence": "strong",
+   "small_base": false,
    "cards": {
     "A": [
      "933997239574786",
      "1896588741746373"
     ],
-    "B": []
+    "B": [
+     "2622358961510636",
+     "1455656176635243"
+    ]
    }
   },
   {
@@ -381,30 +389,47 @@
     ]
    },
    "B": {
-    "n": 2,
-    "share": 1.0,
-    "ideas": 2,
-    "median_days": 7.5,
-    "versions": 2,
+    "n": 19,
+    "share": 0.8261,
+    "ideas": 19,
+    "median_days": 3,
+    "versions": 19,
     "founder": 0,
     "ad_ids": [
+     "1854161102385264",
      "2016240772378404",
-     "1617652059568448"
+     "1617652059568448",
+     "1817788369501286",
+     "1628648765169839",
+     "1161727106460622",
+     "1016470820980240",
+     "1539256091383646",
+     "1147062428109792",
+     "1537281555121190",
+     "1933172184531462",
+     "2062275641136963",
+     "1965511524817760",
+     "1726931922156966",
+     "4597823090497138",
+     "1492548969635075",
+     "2577128372777645",
+     "1193229713113663",
+     "1721003099623947"
     ]
    },
-   "status": "only_A",
-   "lead": "A",
-   "ratio": null,
-   "evidence": "moderate",
-   "small_base": true,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.24,
+   "evidence": "strong",
+   "small_base": false,
    "cards": {
     "A": [
      "28639760969013348",
      "1122352380239464"
     ],
     "B": [
-     "2016240772378404",
-     "1617652059568448"
+     "1854161102385264",
+     "2016240772378404"
     ]
    }
   },
@@ -434,7 +459,7 @@
    "lead": null,
    "ratio": null,
    "evidence": "thin",
-   "small_base": true,
+   "small_base": false,
    "cards": {
     "A": [],
     "B": []
@@ -458,11 +483,12 @@
     "wrapped_card": 1
    },
    "B": {
-    "diamond_50_making": 5,
-    "brand_film": 2,
+    "diamond_50_making": 22,
+    "brand_film": 3,
+    "shaya_silver_diamond": 3,
     "unstudded_gold": 1,
     "gold_22kt": 1,
-    "shaya_silver_diamond": 1
+    "gifting_gold_gem": 1
    }
   },
   "labels": {
@@ -477,7 +503,8 @@
    "franchise": "Franchise (store ownership)",
    "wrapped_card": "GIVA Wrapped card, no product",
    "diamond_50_making": "Diamond jewellery, 50% off making",
-   "brand_film": "Brand films, no offer",
+   "brand_film": "Brand and mood ads, no offer",
+   "gifting_gold_gem": "Gold gemstone studs, gifting line, no offer",
    "shaya_silver_diamond": "Shaya: diamonds in silver, 20% off",
    "unstudded_gold": "Unstudded 14 and 18 KT gold, 15% off making",
    "gold_22kt": "22 KT gold, 10% off making",
@@ -556,14 +583,19 @@
    "B": [
     {
      "key": "diamond_50_making",
-     "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072",
+     "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec, and no extra 25% on the page either day",
      "url": "https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html"
     },
     {
      "key": "brand_film",
-     "claim": "The brand films land on a Facebook canvas page and an Instagram profile, not read; the home page says \"CaratLane.com began in 2008\"",
+     "claim": "The film and the portrait land on a Facebook canvas page and the Instagram profile, not read; the home page says \"CaratLane.com began in 2008\"",
      "url": "https://www.caratlane.com/",
      "status": "unclear"
+    },
+    {
+     "key": "gifting_gold_gem",
+     "claim": "The latest designs page it opens (230 designs) showed \"Flat 50% off on Making Charges\" on all of its first 20 pieces on 11 Dec, 3.3% to 10.8% below list; the ad names no offer",
+     "url": "https://www.caratlane.com/jewellery/latest+designs.html"
     },
     {
      "key": "shaya_silver_diamond",
@@ -2338,8 +2370,8 @@
   },
   "B": {
    "all": {
-    "n": 10,
-    "ideas_total": 8,
+    "n": 31,
+    "ideas_total": 27,
     "top": [
      {
       "n": 2,
@@ -2362,6 +2394,52 @@
       "ad_ids": [
        "1985191039531895",
        "1075102452284633"
+      ]
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 3,
+      "products": [
+       "diamond_50_making"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 2.1,
+      "lead_ad": "1455656176635243",
+      "rows": {
+       "I1": 2
+      },
+      "media": {
+       "image": 2
+      },
+      "idea": "CL-c13",
+      "ad_ids": [
+       "1455656176635243",
+       "1355606913287955"
+      ]
+     },
+     {
+      "n": 2,
+      "versions": 2,
+      "longest_days": 3,
+      "products": [
+       "diamond_50_making"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 2.1,
+      "lead_ad": "2622358961510636",
+      "rows": {
+       "I1": 2
+      },
+      "media": {
+       "image": 2
+      },
+      "idea": "CL-c14",
+      "ad_ids": [
+       "2622358961510636",
+       "1182609284299485"
       ]
      },
      {
@@ -2390,105 +2468,81 @@
      {
       "n": 1,
       "versions": 1,
-      "longest_days": 10,
+      "longest_days": 26,
       "products": [
-       "brand_film"
+       "gifting_gold_gem"
       ],
       "cities": 0,
       "ideas": 1,
-      "score": 1.33,
-      "lead_ad": "1136132985712913",
-      "rows": {
-       "V2": 1
-      },
-      "media": {
-       "video": 1
-      },
-      "idea": "CL-c01",
-      "ad_ids": [
-       "1136132985712913"
-      ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 8,
-      "products": [
-       "gold_22kt"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 1.27,
-      "lead_ad": "2016240772378404",
+      "score": 1.87,
+      "lead_ad": "1854161102385264",
       "rows": {
        "I2": 1
       },
       "media": {
        "image": 1
       },
-      "idea": "CL-c08",
+      "idea": "CL-c27",
       "ad_ids": [
-       "2016240772378404"
-      ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 7,
-      "products": [
-       "unstudded_gold"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 1.23,
-      "lead_ad": "1617652059568448",
-      "rows": {
-       "I2": 1
-      },
-      "media": {
-       "image": 1
-      },
-      "idea": "CL-c07",
-      "ad_ids": [
-       "1617652059568448"
+       "1854161102385264"
       ]
      }
     ],
     "concentration": {
-     "top1": 0.2,
-     "top3": 0.5,
+     "top1": 0.0645,
+     "top3": 0.1935,
      "top1_n": 2,
-     "top3_n": 5
+     "top3_n": 6
     },
     "series": [
      {
-      "n": 5,
-      "versions": 5,
+      "n": 22,
+      "versions": 22,
       "longest_days": 6,
       "products": [
        "diamond_50_making"
       ],
       "cities": 0,
-      "ideas": 3,
-      "score": 5.2,
+      "ideas": 18,
+      "score": 22.2,
       "lead_ad": "1985191039531895",
       "rows": {
+       "I2": 13,
        "V4": 4,
-       "V2": 1
+       "V2": 1,
+       "I1": 4
       },
       "media": {
+       "image": 17,
        "video": 5
       },
       "name": "Flat 50% off making charges",
-      "note": "Five video ads on three ideas (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser), started 4 to 9 Dec 2026, one landing page; four add \"EXTRA 25%\" on a ₹1 lakh+ bill in the text only.",
+      "note": "22 of 31 ads on 18 ideas: 5 silent films (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser) and 17 image ads, 12 of them wordless catalogue cards; started 4 to 10 Dec 2026. 21 add \"EXTRA 25%\" on a ₹1 lakh+ bill, in the text; the same offer runs under five text families.",
       "ad_ids": [
+       "1016470820980240",
        "1075102452284633",
        "1140734635439378",
+       "1147062428109792",
+       "1161727106460622",
+       "1182609284299485",
+       "1193229713113663",
        "1242555411427878",
+       "1355606913287955",
+       "1455656176635243",
+       "1492548969635075",
+       "1537281555121190",
+       "1539256091383646",
+       "1721003099623947",
+       "1726931922156966",
+       "1933172184531462",
+       "1965511524817760",
        "1985191039531895",
+       "2062275641136963",
+       "2577128372777645",
+       "2622358961510636",
        "29717509097914887"
       ],
-      "share": 0.5
+      "share": 0.7097
      },
      {
       "n": 2,
@@ -2509,44 +2563,75 @@
        "image": 2
       },
       "name": "Catalogue cards on making charges",
-      "note": "Two catalogue ads with a placeholder headline and one campaign tag, started 25 and 26 Nov 2026: 15% off making on unstudded gold and 10% off making on 22 KT.",
+      "note": "Two catalogue ads with a placeholder headline, started 25 and 26 Nov 2026: 15% off making on unstudded gold and 10% off making on 22 KT.",
       "ad_ids": [
        "1617652059568448",
        "2016240772378404"
       ],
-      "share": 0.2
+      "share": 0.0645
      },
      {
-      "n": 2,
-      "versions": 2,
+      "n": 3,
+      "versions": 3,
       "longest_days": 10,
       "products": [
        "brand_film"
       ],
       "cities": 0,
-      "ideas": 2,
-      "score": 2.33,
+      "ideas": 3,
+      "score": 3.33,
       "lead_ad": "1136132985712913",
       "rows": {
-       "V2": 2
+       "V2": 2,
+       "I2": 1
       },
       "media": {
-       "video": 2
+       "video": 2,
+       "image": 1
       },
-      "name": "Brand films with no offer",
-      "note": "A Hinglish film about 18 years of moments, with a name in the ad text, and a cat in jewellery \"approved by the feline council\"; neither links to a shop page.",
+      "name": "Brand and mood, no offer",
+      "note": "Three ads with no offer, started 30 Nov to 9 Dec 2026: a Hinglish film about 18 years of moments, a cat in jewellery \"approved by the feline council\" and a studio portrait carousel; none opens a shop page, and the page names no one.",
       "ad_ids": [
        "1136132985712913",
+       "1628648765169839",
        "2116935985607297"
       ],
-      "share": 0.2
+      "share": 0.0968
+     },
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 6,
+      "products": [
+       "shaya_silver_diamond"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 3.2,
+      "lead_ad": "1780986442970547",
+      "rows": {
+       "V2": 1,
+       "I2": 2
+      },
+      "media": {
+       "video": 1,
+       "image": 2
+      },
+      "name": "Silver diamond, 20% off MRP",
+      "note": "Three ads, started 4 to 8 Dec 2026: the Shaya coffee-and-rings film and two wordless catalogue cards of silver studs; the 20% is in the text only.",
+      "ad_ids": [
+       "1780986442970547",
+       "1817788369501286",
+       "4597823090497138"
+      ],
+      "share": 0.0968
      }
     ]
    },
    "by_product": {
     "diamond_50_making": {
-     "n": 5,
-     "ideas_total": 3,
+     "n": 22,
+     "ideas_total": 18,
      "top": [
       {
        "n": 2,
@@ -2569,6 +2654,52 @@
        "ad_ids": [
         "1985191039531895",
         "1075102452284633"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 3,
+       "products": [
+        "diamond_50_making"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.1,
+       "lead_ad": "1455656176635243",
+       "rows": {
+        "I1": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "CL-c13",
+       "ad_ids": [
+        "1455656176635243",
+        "1355606913287955"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 3,
+       "products": [
+        "diamond_50_making"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.1,
+       "lead_ad": "2622358961510636",
+       "rows": {
+        "I1": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "CL-c14",
+       "ad_ids": [
+        "2622358961510636",
+        "1182609284299485"
        ]
       },
       {
@@ -2597,58 +2728,78 @@
       {
        "n": 1,
        "versions": 1,
-       "longest_days": 2,
+       "longest_days": 3,
        "products": [
         "diamond_50_making"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 1.07,
-       "lead_ad": "1140734635439378",
+       "score": 1.1,
+       "lead_ad": "1161727106460622",
        "rows": {
-        "V2": 1
+        "I2": 1
        },
        "media": {
-        "video": 1
+        "image": 1
        },
-       "idea": "CL-c03",
+       "idea": "CL-c16",
        "ad_ids": [
-        "1140734635439378"
+        "1161727106460622"
        ]
       }
      ],
      "concentration": {
-      "top1": 0.4,
-      "top3": 1.0,
+      "top1": 0.0909,
+      "top3": 0.2727,
       "top1_n": 2,
-      "top3_n": 5
+      "top3_n": 6
      },
      "series": [
       {
-       "n": 5,
-       "versions": 5,
+       "n": 22,
+       "versions": 22,
        "longest_days": 6,
        "products": [
         "diamond_50_making"
        ],
        "cities": 0,
-       "ideas": 3,
-       "score": 5.2,
+       "ideas": 18,
+       "score": 22.2,
        "lead_ad": "1985191039531895",
        "rows": {
+        "I2": 13,
         "V4": 4,
-        "V2": 1
+        "V2": 1,
+        "I1": 4
        },
        "media": {
+        "image": 17,
         "video": 5
        },
        "name": "Flat 50% off making charges",
-       "note": "Five video ads on three ideas (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser), started 4 to 9 Dec 2026, one landing page; four add \"EXTRA 25%\" on a ₹1 lakh+ bill in the text only.",
+       "note": "22 of 31 ads on 18 ideas: 5 silent films (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser) and 17 image ads, 12 of them wordless catalogue cards; started 4 to 10 Dec 2026. 21 add \"EXTRA 25%\" on a ₹1 lakh+ bill, in the text; the same offer runs under five text families.",
        "ad_ids": [
+        "1016470820980240",
         "1075102452284633",
         "1140734635439378",
+        "1147062428109792",
+        "1161727106460622",
+        "1182609284299485",
+        "1193229713113663",
         "1242555411427878",
+        "1355606913287955",
+        "1455656176635243",
+        "1492548969635075",
+        "1537281555121190",
+        "1539256091383646",
+        "1721003099623947",
+        "1726931922156966",
+        "1933172184531462",
+        "1965511524817760",
         "1985191039531895",
+        "2062275641136963",
+        "2577128372777645",
+        "2622358961510636",
         "29717509097914887"
        ],
        "share": 1.0
@@ -2656,8 +2807,8 @@
      ]
     },
     "brand_film": {
-     "n": 2,
-     "ideas_total": 2,
+     "n": 3,
+     "ideas_total": 3,
      "top": [
       {
        "n": 1,
@@ -2684,6 +2835,28 @@
       {
        "n": 1,
        "versions": 1,
+       "longest_days": 3,
+       "products": [
+        "brand_film"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.1,
+       "lead_ad": "1628648765169839",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "CL-c15",
+       "ad_ids": [
+        "1628648765169839"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
        "longest_days": 1,
        "products": [
         "brand_film"
@@ -2705,34 +2878,145 @@
       }
      ],
      "concentration": {
-      "top1": 0.5,
+      "top1": 0.3333,
       "top3": 1.0,
       "top1_n": 1,
-      "top3_n": 2
+      "top3_n": 3
      },
      "series": [
       {
-       "n": 2,
-       "versions": 2,
+       "n": 3,
+       "versions": 3,
        "longest_days": 10,
        "products": [
         "brand_film"
        ],
        "cities": 0,
-       "ideas": 2,
-       "score": 2.33,
+       "ideas": 3,
+       "score": 3.33,
        "lead_ad": "1136132985712913",
        "rows": {
-        "V2": 2
+        "V2": 2,
+        "I2": 1
        },
        "media": {
-        "video": 2
+        "video": 2,
+        "image": 1
        },
-       "name": "Brand films with no offer",
-       "note": "A Hinglish film about 18 years of moments, with a name in the ad text, and a cat in jewellery \"approved by the feline council\"; neither links to a shop page.",
+       "name": "Brand and mood, no offer",
+       "note": "Three ads with no offer, started 30 Nov to 9 Dec 2026: a Hinglish film about 18 years of moments, a cat in jewellery \"approved by the feline council\" and a studio portrait carousel; none opens a shop page, and the page names no one.",
        "ad_ids": [
         "1136132985712913",
+        "1628648765169839",
         "2116935985607297"
+       ],
+       "share": 1.0
+      }
+     ]
+    },
+    "shaya_silver_diamond": {
+     "n": 3,
+     "ideas_total": 3,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 6,
+       "products": [
+        "shaya_silver_diamond"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.2,
+       "lead_ad": "1780986442970547",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "CL-c06",
+       "ad_ids": [
+        "1780986442970547"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 5,
+       "products": [
+        "shaya_silver_diamond"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.17,
+       "lead_ad": "1817788369501286",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "CL-c26",
+       "ad_ids": [
+        "1817788369501286"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 3,
+       "products": [
+        "shaya_silver_diamond"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.1,
+       "lead_ad": "4597823090497138",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "CL-c25",
+       "ad_ids": [
+        "4597823090497138"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.3333,
+      "top3": 1.0,
+      "top1_n": 1,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 6,
+       "products": [
+        "shaya_silver_diamond"
+       ],
+       "cities": 0,
+       "ideas": 3,
+       "score": 3.2,
+       "lead_ad": "1780986442970547",
+       "rows": {
+        "V2": 1,
+        "I2": 2
+       },
+       "media": {
+        "video": 1,
+        "image": 2
+       },
+       "name": "Silver diamond, 20% off MRP",
+       "note": "Three ads, started 4 to 8 Dec 2026: the Shaya coffee-and-rings film and two wordless catalogue cards of silver studs; the 20% is in the text only.",
+       "ad_ids": [
+        "1780986442970547",
+        "1817788369501286",
+        "4597823090497138"
        ],
        "share": 1.0
       }
@@ -2808,30 +3092,30 @@
      },
      "series": []
     },
-    "shaya_silver_diamond": {
+    "gifting_gold_gem": {
      "n": 1,
      "ideas_total": 1,
      "top": [
       {
        "n": 1,
        "versions": 1,
-       "longest_days": 6,
+       "longest_days": 26,
        "products": [
-        "shaya_silver_diamond"
+        "gifting_gold_gem"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 1.2,
-       "lead_ad": "1780986442970547",
+       "score": 1.87,
+       "lead_ad": "1854161102385264",
        "rows": {
-        "V2": 1
+        "I2": 1
        },
        "media": {
-        "video": 1
+        "image": 1
        },
-       "idea": "CL-c06",
+       "idea": "CL-c27",
        "ad_ids": [
-        "1780986442970547"
+        "1854161102385264"
        ]
       }
      ],
@@ -2941,7 +3225,26 @@
    "CL-c05": "\"Her drip is louder than yours\", the cat in jewellery",
    "CL-c06": "\"Running on coffee & Sparkles\", Shaya silver rings",
    "CL-c07": "Unstudded gold, 15% off on making charges",
-   "CL-c08": "22KT gold, flat 10% off on making"
+   "CL-c08": "22KT gold, flat 10% off on making",
+   "CL-c09": "Diamond leaf ear-climbers on peach, catalogue, 50% off making + extra 25%",
+   "CL-c10": "Leaf-and-vine diamond earrings on teal cloth, catalogue",
+   "CL-c11": "Diamond jhumkas on white paper, \"Diamond deal upgraded\"",
+   "CL-c12": "Falak \"New collection\" birds on teal, text sells 50% off",
+   "CL-c13": "\"More to love. More to flaunt.\" hand and ear, shop flat 50% off",
+   "CL-c14": "Gold plinth, badge \"FLAT 50% Off\", extra 25% line",
+   "CL-c15": "Studio portrait carousel, no offer",
+   "CL-c16": "Green felt jhumkas with white flowers, catalogue, 50% + 25%",
+   "CL-c17": "Rose-gold diamond wheel studs on white columns, catalogue",
+   "CL-c18": "Gold pinwheel diamond studs on pink, catalogue",
+   "CL-c19": "Diamond flower-and-curve earrings on navy satin, catalogue",
+   "CL-c20": "Rose-gold diamond flower studs on plum, catalogue",
+   "CL-c21": "Gold leaf-shaped studs on blush pink, catalogue",
+   "CL-c22": "Gold diamond huggies on white marble, \"Diamond deal upgraded\"",
+   "CL-c23": "Thin gold bangle on blue satin, \"Diamond deal upgraded\"",
+   "CL-c24": "Rose-gold squared diamond studs on plum, \"Shine brighter\"",
+   "CL-c25": "Silver diamond square studs on navy, flat 20% off MRP",
+   "CL-c26": "Silver enamel flower studs on navy, flat 20% off MRP",
+   "CL-c27": "Gold ruby-and-diamond leaf studs on pink, gifting line, no offer"
   }
  },
  "lean_rule": {
@@ -2950,7 +3253,9 @@
   "small_base": 10
  },
  "table_stakes": [
-  "V2"
+  "V2",
+  "I1",
+  "I2"
  ],
  "now": {
   "A": {
@@ -3045,23 +3350,45 @@
    }
   },
   "B": {
-   "n": 10,
+   "n": 31,
    "ad_ids": [
+    "2577128372777645",
+    "1193229713113663",
+    "1721003099623947",
     "2116935985607297",
     "1075102452284633",
     "1242555411427878",
+    "1492548969635075",
+    "1355606913287955",
+    "1182609284299485",
     "29717509097914887",
     "1140734635439378",
+    "2622358961510636",
+    "1628648765169839",
+    "1161727106460622",
+    "1016470820980240",
+    "1539256091383646",
+    "1147062428109792",
+    "1537281555121190",
+    "1933172184531462",
+    "2062275641136963",
+    "1965511524817760",
+    "1726931922156966",
+    "1455656176635243",
+    "4597823090497138",
+    "1817788369501286",
     "1780986442970547",
     "1985191039531895",
     "1136132985712913",
     "1617652059568448",
-    "2016240772378404"
+    "2016240772378404",
+    "1854161102385264"
    ],
    "by_row": {
+    "I2": 19,
     "V2": 4,
     "V4": 4,
-    "I2": 2
+    "I1": 4
    }
   }
  },
@@ -3072,8 +3399,8 @@
    "2026-12": 34
   },
   "B": {
-   "2026-11": 3,
-   "2026-12": 7
+   "2026-11": 4,
+   "2026-12": 27
   }
  },
  "creatives": {
@@ -3086,12 +3413,12 @@
    "images": 43
   },
   "B": {
-   "ads": 10,
-   "versions": 10,
+   "ads": 31,
+   "versions": 31,
    "video_ads": 8,
    "videos": 8,
-   "image_ads": 2,
-   "images": 2
+   "image_ads": 23,
+   "images": 22
   }
  },
  "clusters": {
@@ -3281,23 +3608,46 @@
   ],
   "B": [
    {
-    "from": "2026-12-08",
-    "to": "2026-12-09",
-    "n": 5,
+    "from": "2026-12-04",
+    "to": "2026-12-10",
+    "n": 27,
     "ad_ids": [
+     "1780986442970547",
+     "1985191039531895",
+     "1817788369501286",
+     "1016470820980240",
      "1140734635439378",
+     "1147062428109792",
+     "1161727106460622",
+     "1455656176635243",
+     "1537281555121190",
+     "1539256091383646",
+     "1628648765169839",
+     "1726931922156966",
+     "1933172184531462",
+     "1965511524817760",
+     "2062275641136963",
+     "2622358961510636",
      "29717509097914887",
+     "4597823090497138",
      "1075102452284633",
+     "1182609284299485",
      "1242555411427878",
-     "2116935985607297"
+     "1355606913287955",
+     "1492548969635075",
+     "2116935985607297",
+     "1193229713113663",
+     "1721003099623947",
+     "2577128372777645"
     ],
     "peak": [
-     "2026-12-09",
-     3
+     "2026-12-08",
+     15
     ],
     "products": {
-     "diamond_50_making": 4,
-     "brand_film": 1
+     "diamond_50_making": 22,
+     "shaya_silver_diamond": 3,
+     "brand_film": 2
     }
    }
   ]
@@ -3330,7 +3680,9 @@
      "visual_only": 1
     },
     "image": {
-     "visual_only": 2
+     "visual_only": 18,
+     "offer": 4,
+     "callout": 1
     }
    }
   },
@@ -3341,8 +3693,8 @@
     "rate_return": 4
    },
    "B": {
-    "discount": 8,
-    "none": 2
+    "discount": 27,
+    "none": 4
    }
   },
   "angle": {
@@ -3357,9 +3709,9 @@
     "trust_safety": 2
    },
    "B": {
-    "price_value": 5,
-    "identity": 3,
-    "quality_design": 2
+    "price_value": 23,
+    "identity": 4,
+    "quality_design": 4
    }
   },
   "language": {
@@ -3368,7 +3720,7 @@
     "hinglish": 5
    },
    "B": {
-    "english": 9,
+    "english": 30,
     "hinglish": 1
    }
   },
@@ -3380,7 +3732,7 @@
     "studio": 4
    },
    "B": {
-    "designed_static": 6,
+    "designed_static": 27,
     "high_film": 1,
     "phone_lofi": 1,
     "studio": 1,
@@ -3396,8 +3748,8 @@
     "customer": 1
    },
    "B": {
-    "none": 8,
-    "actor_model": 2
+    "none": 26,
+    "actor_model": 5
    }
   },
   "destination": {
@@ -3407,7 +3759,7 @@
     "lead_form": 6
    },
    "B": {
-    "web": 10
+    "web": 31
    }
   },
   "deadline": {
@@ -3423,11 +3775,11 @@
    ],
    "B": [
     [
-     "Acq_UnstuddedCamp",
-     2
+     "Rem_DecOfferCamp",
+     4
     ],
     [
-     "Rem_DecOfferCamp",
+     "Acq_UnstuddedCamp",
      2
     ],
     [
@@ -3895,8 +4247,8 @@
    "start_date": "2026-10-15",
    "link": "https://www.facebook.com/ads/library/?id=1118339297245197",
    "still": "images/1118339297245197.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Looking for everyday jewellery that actually stands out? ✨",
+   "headline": "",
    "body": "Looking for everyday jewellery that actually stands out? ✨\nDiscover pieces you’ll love wearing on repeat.\n\nGet 15% OFF  on your first order.\nUse Code: NEW15\n\nShop now before it’s gone 💎",
    "link_description": "",
    "cta": "Shop now",
@@ -3944,8 +4296,8 @@
    "start_date": "2026-10-15",
    "link": "https://www.facebook.com/ads/library/?id=1581706486594228",
    "still": "images/1581706486594228.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Searching for jewellery that goes with literally everything?",
+   "headline": "",
    "body": "Searching for jewellery that goes with literally everything? ✨ Simple, elegant silver that never gets it wrong.\n\nGet 15% OFF  on your first order.\nUse Code: NEW15\n\nShop now before it’s gone 💎\n\n☑️ 925 Silver\n☑️ 6 Month Warranty\n☑️ BIS Hallmark\n☑️ Lifetime Plating",
    "link_description": "",
    "cta": "Shop now",
@@ -3995,8 +4347,8 @@
    "start_date": "2026-10-12",
    "link": "https://www.facebook.com/ads/library/?id=28639760969013348",
    "still": "images/28639760969013348.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Our prices crashed!",
+   "headline": "",
    "body": "Our prices crashed!\nGo on, grab your favourites on Giva ✨\n\nGet 15% OFF with code NEW15\n\nShop now before it’s gone 💎\n\n✅ Certified 925 Silver\n✅ Free Shipping\n✅ 15-Day Easy Returns\n✅ Lifetime Plating",
    "link_description": "Shop BIS Hallmark Gold, 925 Silver & Certified Lab Grown Diamond Jewellery at GIVA. Latest designs ✓ Best Offers ✓ Easy Returns ✓ Pan India Delivery",
    "cta": "Shop now",
@@ -4046,8 +4398,8 @@
    "start_date": "2026-10-14",
    "link": "https://www.facebook.com/ads/library/?id=1675768864338221",
    "still": "images/1675768864338221.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Find the piece you love.",
+   "headline": "",
    "body": "Find the piece you love.\nWe’ll take care of the rest. ✨\n\nGet 15% OFF with code NEW15\n\nShop now before it’s gone 💎\n\n🚚 Free Shipping\n↩️ Easy Returns\n🛡️ 6-Month Warranty\n✨ Lifetime Plating",
    "link_description": "Shop BIS Hallmark Gold, 925 Silver & Certified Lab Grown Diamond Jewellery at GIVA. Latest designs ✓ Best Offers ✓ Easy Returns ✓ Pan India Delivery",
    "cta": "Shop now",
@@ -4097,8 +4449,8 @@
    "start_date": "2026-10-12",
    "link": "https://www.facebook.com/ads/library/?id=1044702731949010",
    "still": "images/1044702731949010.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Our prices crashed!",
+   "headline": "",
    "body": "Our prices crashed!\nGo on, grab your favourites on Giva ✨\n\nGet 15% OFF with code NEW15\n\nShop now before it’s gone 💎\n\n✅ Certified 925 Silver\n✅ 15-Day Easy Returns\n✅ Lifetime Plating\n✅ Free Shipping",
    "link_description": "Shop BIS Hallmark Gold, 925 Silver & Certified Lab Grown Diamond Jewellery at GIVA. Latest designs ✓ Best Offers ✓ Easy Returns ✓ Pan India Delivery",
    "cta": "Shop now",
@@ -4200,8 +4552,8 @@
    "start_date": "2026-10-15",
    "link": "https://www.facebook.com/ads/library/?id=1792767265096075",
    "still": "images/1792767265096075.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Looking for everyday jewellery that actually stands out? ✨",
+   "headline": "",
    "body": "Looking for everyday jewellery that actually stands out? ✨\nDiscover pieces you’ll love wearing on repeat.\n\nGet 15% OFF  on your first order.\nUse Code: NEW15\n\n✨ 925 Silver\n✨ Hypoallergenic\n✨ Anti-Microbial\n✨ Free Shipping\n\n15 Day Easy Returns | 6-Month Warranty | Lifetime Plating | 1 Crore+ Happy Customers\n\nShop on the GIVA website, app, or at 400+ stores.",
    "link_description": "",
    "cta": "Shop now",
@@ -4249,8 +4601,8 @@
    "start_date": "2026-10-12",
    "link": "https://www.facebook.com/ads/library/?id=1122352380239464",
    "still": "images/1122352380239464.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Celeb-approved picks, now at your fingertips!",
+   "headline": "",
    "body": "Celeb-approved picks, now at your fingertips!\nGo on, find your spark on Giva ✨\n\nGet 15% OFF with code NEW15\n\nShop now before it’s gone 💎\n\n✅ Easy Returns \n✅ 6-Month Warranty \n✅ Lifetime Plating",
    "link_description": "Shop BIS Hallmark Gold, 925 Silver & Certified Lab Grown Diamond Jewellery at GIVA. Latest designs ✓ Best Offers ✓ Easy Returns ✓ Pan India Delivery",
    "cta": "Shop now",
@@ -4351,8 +4703,8 @@
    "start_date": "2026-10-12",
    "link": "https://www.facebook.com/ads/library/?id=4257822174509499",
    "still": "images/4257822174509499.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Our prices crashed!",
+   "headline": "",
    "body": "Our prices crashed!\nGo on, grab your favourites on Giva ✨\n\nGet 15% OFF with code NEW15\n\nShop now before it’s gone 💎\n\n✅ Easy Returns \n✅ 6-Month Warranty \n✅ Lifetime Plating",
    "link_description": "Shop BIS Hallmark Gold, 925 Silver & Certified Lab Grown Diamond Jewellery at GIVA. Latest designs ✓ Best Offers ✓ Easy Returns ✓ Pan India Delivery",
    "cta": "Shop now",
@@ -4402,8 +4754,8 @@
    "start_date": "2026-11-02",
    "link": "https://www.facebook.com/ads/library/?id=1604527324285873",
    "still": "images/1604527324285873.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Wondering what to gift them?",
+   "headline": "",
    "body": "Wondering what to gift them? \nGift them jewellery and make it special with Giva! ❤️\n\n💎Jewellery for him and her\n✨ Pure Silver\n\nWhat's even better?\n🚚 Free Shipping\n↩️ Easy Returns\n🛡️ 6-Month Warranty\n\nEnjoy Flat 15% OFF on your first purchase. Use code NEW15 at checkout.",
    "link_description": "Shop Festive Bestsellers at GIVA.",
    "cta": "Shop now",
@@ -4454,8 +4806,8 @@
    "start_date": "2026-11-13",
    "link": "https://www.facebook.com/ads/library/?id=1493495769311124",
    "still": "images/1493495769311124.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Some pieces are more than just accessories, they make every moment a little more special✨",
+   "headline": "",
    "body": "Some pieces are more than just accessories, they make every moment a little more special✨ \n\nFind jewellery that celebrates your style and makes every occasion worth remembering. ❤️\n\nEnjoy flat 15% OFF on orders above ₹999 with code NEW15.\n\n✨ Certified 925 Silver\n✨ Free Shipping\n✨ 15 Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating",
    "link_description": "",
    "cta": "Shop now",
@@ -4555,8 +4907,8 @@
    "start_date": "2026-11-13",
    "link": "https://www.facebook.com/ads/library/?id=1136782745781660",
    "still": "images/1136782745781660.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Some pieces are more than just accessories, they make every moment a little more special✨",
+   "headline": "",
    "body": "Some pieces are more than just accessories, they make every moment a little more special✨ \n\nFind jewellery that celebrates your style and makes every occasion worth remembering. ❤️\n\nEnjoy flat 15% OFF on orders above ₹999 with code NEW15.\n\n✨ Certified 925 Silver\n✨ Free Shipping\n✨ 15 Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating",
    "link_description": "",
    "cta": "Shop now",
@@ -4655,8 +5007,8 @@
    "start_date": "2026-10-12",
    "link": "https://www.facebook.com/ads/library/?id=1787765645751100",
    "still": "images/1787765645751100.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Celeb-approved picks, now at your fingertips!",
+   "headline": "",
    "body": "Celeb-approved picks, now at your fingertips!\nGo on, find your spark on Giva ✨\n\nGet 15% OFF with code NEW15\n\nShop now before it’s gone 💎\n\n✅ Easy Returns \n✅ 6-Month Warranty \n✅ Lifetime Plating",
    "link_description": "Shop BIS Hallmark Gold, 925 Silver & Certified Lab Grown Diamond Jewellery at GIVA. Latest designs ✓ Best Offers ✓ Easy Returns ✓ Pan India Delivery",
    "cta": "Shop now",
@@ -4705,7 +5057,7 @@
    "link": "https://www.facebook.com/ads/library/?id=1375837511426625",
    "still": "images/1375837511426625.jpg",
    "hook_text": "FLAT 15% OFF on your first purchase",
-   "headline": "{{product.name}}",
+   "headline": "",
    "body": "{{product.brand}}",
    "link_description": "{{product.description}}",
    "cta": "Shop now",
@@ -4753,8 +5105,8 @@
    "start_date": "2026-11-12",
    "link": "https://www.facebook.com/ads/library/?id=1500820461952633",
    "still": "images/1500820461952633.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "From your first meeting to your biggest milestones, show up in style.",
+   "headline": "",
    "body": "From your first meeting to your biggest milestones, show up in style. ✨ Elevate your workwear with jewellery that brings effortless elegance to every look.\n\nShop GIVA and get FLAT 15% OFF on your first order with code NEW15. 💖\n\n✨ 925 Silver\n✨ 15 Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating\n\nShop on the GIVA website, app, or at 400+ stores.",
    "link_description": "",
    "cta": "Shop now",
@@ -5005,8 +5357,8 @@
    "start_date": "2026-11-11",
    "link": "https://www.facebook.com/ads/library/?id=1001314102450378",
    "still": "images/1001314102450378.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "From your first meeting to your biggest milestones, show up in style.",
+   "headline": "",
    "body": "From your first meeting to your biggest milestones, show up in style. ✨ Elevate your workwear with jewellery that brings effortless elegance to every look.\n\nShop GIVA and get FLAT 15% OFF on your first order with code NEW15. 💖\n\n✨ 925 Silver\n✨ 15 Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating\n\nShop on the GIVA website, app, or at 400+ stores.",
    "link_description": "",
    "cta": "Shop now",
@@ -6323,7 +6675,7 @@
    "link": "https://www.facebook.com/ads/library/?id=1801625404293475",
    "still": "videos/1272267217747275/still02_1s.jpg",
    "hook_text": "Flat 15% OFF",
-   "headline": "{{product.name}}",
+   "headline": "",
    "body": "{{product.brand}}",
    "link_description": "{{product.description}}",
    "cta": "Shop now",
@@ -6374,7 +6726,7 @@
    "link": "https://www.facebook.com/ads/library/?id=1956267245777911",
    "still": "videos/1272267217747275/still02_1s.jpg",
    "hook_text": "Flat 15% OFF",
-   "headline": "{{product.name}}",
+   "headline": "",
    "body": "{{product.brand}}",
    "link_description": "{{product.description}}",
    "cta": "Shop now",
@@ -6425,7 +6777,7 @@
    "link": "https://www.facebook.com/ads/library/?id=1392592016276824",
    "still": "videos/1637941553818721/still02_1s.jpg",
    "hook_text": "Flat 15% OFF",
-   "headline": "{{product.name}}",
+   "headline": "",
    "body": "{{product.brand}}",
    "link_description": "{{product.description}}",
    "cta": "Shop now",
@@ -6476,7 +6828,7 @@
    "link": "https://www.facebook.com/ads/library/?id=2218022492390541",
    "still": "videos/1637941553818721/still02_1s.jpg",
    "hook_text": "Flat 15% OFF",
-   "headline": "{{product.name}}",
+   "headline": "",
    "body": "{{product.brand}}",
    "link_description": "{{product.description}}",
    "cta": "Shop now",
@@ -6548,7 +6900,7 @@
    "tags": {
     "row": "V2",
     "face": "actor_model",
-    "founder_evidence": "title card: 'AFTER PARTY EDIT / STARRING SALONI'",
+    "founder_evidence": "title card: 'AFTER PARTY EDIT / STARRING [name]'",
     "hook": "story_open",
     "hook_text": "They say the best part of the night is often what happens after.",
     "offer": "discount",
@@ -6778,8 +7130,8 @@
    "start_date": "2026-11-16",
    "link": "https://www.facebook.com/ads/library/?id=4774264762858697",
    "still": "images/4774264762858697.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Already part of the fam?",
+   "headline": "",
    "body": "Already part of the fam?\nEnjoy 20% OFF with code ROYAL— because once you’ve shopped with us, you’re always a VIP.\n\n✅ Certified 925 Silver \n✅ 15-Day Easy Returns \n✅ Lifetime Plating \n✅ Free Shipping",
    "link_description": "",
    "cta": "Shop now",
@@ -6984,8 +7336,8 @@
    "start_date": "2026-11-16",
    "link": "https://www.facebook.com/ads/library/?id=1152901630618189",
    "still": "images/1152901630618189.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Because one time is never enough…",
+   "headline": "",
    "body": "Because one time is never enough…\nYour next sparkle moment comes with 10% OFF — use code LOYAL before it’s gone\n\n✅ Certified 925 Silver \n✅ 15-Day Easy Returns \n✅ Lifetime Plating \n✅ Free Shipping",
    "link_description": "",
    "cta": "Shop now",
@@ -7033,8 +7385,8 @@
    "start_date": "2026-11-12",
    "link": "https://www.facebook.com/ads/library/?id=1179136494647124",
    "still": "images/1179136494647124.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "For the woman who dreams big, shows up, and makes things happen.",
+   "headline": "",
    "body": "For the woman who dreams big, shows up, and makes things happen. ✨ Here's to chasing goals, breaking barriers, and adding a little sparkle along the way. Celebrate your journey with GIVA. ❤️\n\n✨ 925 Silver\n✨ 15 Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating\n\nShop on the GIVA website, app, or at 400+ stores.",
    "link_description": "",
    "cta": "Shop now",
@@ -7084,8 +7436,8 @@
    "start_date": "2026-11-16",
    "link": "https://www.facebook.com/ads/library/?id=2798408870577970",
    "still": "images/2798408870577970.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Already part of the fam?",
+   "headline": "",
    "body": "Already part of the fam?\nEnjoy 20% OFF with code ROYAL— because once you’ve shopped with us, you’re always a VIP.\n\n✅ Certified 925 Silver \n✅ 15-Day Easy Returns \n✅ Lifetime Plating \n✅ Free Shipping",
    "link_description": "",
    "cta": "Shop now",
@@ -7186,8 +7538,8 @@
    "start_date": "2026-11-16",
    "link": "https://www.facebook.com/ads/library/?id=1859051648456377",
    "still": "images/1859051648456377.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Because one time is never enough…",
+   "headline": "",
    "body": "Because one time is never enough…\nYour next sparkle moment comes with 10% OFF — use code LOYAL before it’s gone\n\n✅ Certified 925 Silver \n✅ 15-Day Easy Returns \n✅ Lifetime Plating \n✅ Free Shipping",
    "link_description": "",
    "cta": "Shop now",
@@ -7388,8 +7740,8 @@
    "start_date": "2026-11-24",
    "link": "https://www.facebook.com/ads/library/?id=1918847275968250",
    "still": "images/1918847275968250.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Some deals are worth pouncing on 🖤",
+   "headline": "",
    "body": "Some deals are worth pouncing on 🖤\nUp to 30% off on GIVA silver, only in the GIVA Black Friday Sale. No code needed.\n\n✨925 Sterling Silver\n✨Easy Returns\n✨6-Month Warranty\n✨Lifetime Plating\n\n🖤 Black Friday Sale: Up to 30% off on silver jewellery",
    "link_description": "",
    "cta": "Shop now",
@@ -7489,8 +7841,8 @@
    "start_date": "2026-11-25",
    "link": "https://www.facebook.com/ads/library/?id=1117935044402182",
    "still": "images/1117935044402182.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "It's Black Friday, and your jewellery wishlist deserves some attention!",
+   "headline": "",
    "body": "It's Black Friday, and your jewellery wishlist deserves some attention! Shop your favourite rings, bracelets and more from GIVA at up to 30% OFF.\n\n✨ Certified 925 Silver\n✨ 15-Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating\n✨ Free Shipping",
    "link_description": "",
    "cta": "Shop now",
@@ -7540,8 +7892,8 @@
    "start_date": "2026-11-25",
    "link": "https://www.facebook.com/ads/library/?id=2341363709739416",
    "still": "images/2341363709739416.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "It's Black Friday, and your jewellery wishlist deserves some attention!",
+   "headline": "",
    "body": "It's Black Friday, and your jewellery wishlist deserves some attention! Shop your favourite rings, bracelets and more from GIVA at up to 30% OFF.\n\n✨ Certified 925 Silver\n✨ 15-Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating\n✨ Free Shipping",
    "link_description": "",
    "cta": "Shop now",
@@ -8514,7 +8866,7 @@
    "start_date": "2026-12-06",
    "link": "https://www.facebook.com/ads/library/?id=1684410146371490",
    "still": "videos/2301056331292521/still02_1s.jpg",
-   "hook_text": "",
+   "hook_text": "A little love affair with Aqua Splash and silver waves.🩵",
    "headline": "",
    "body": "A little love affair with Aqua Splash and silver waves.🩵 \n\nA refreshing shade, beautifully paired with layers of silver that shine with every wave.\n\n(GIVA,Pantone color of the year, Pantone color of the year 2027, aqua splash, trending color, 925 silver jewellery, Fine silver jewellery, Trendy silver jewellery, jewellery for vacation, beach vacation)\n\n#giva #thalassacollection #pantonecoloroftheyear #stylesealedinsilver",
    "link_description": "",
@@ -8876,8 +9228,8 @@
    "start_date": "2026-12-05",
    "link": "https://www.facebook.com/ads/library/?id=1093471827076988",
    "still": "images/1093471827076988.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Your jewellery wishlist deserves a little extra sparkle!",
+   "headline": "",
    "body": "Your jewellery wishlist deserves a little extra sparkle! ✨ Explore your favourite rings, bracelets and more from GIVA at the Bling Out Season Sale and enjoy FLAT 20% OFF on orders of ₹1,999 and above with code STEAL.\n\n✨ Certified 925 Silver\n✨ 15-Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating\n✨ Free Shipping",
    "link_description": "",
    "cta": "Shop now",
@@ -8927,8 +9279,8 @@
    "start_date": "2026-12-05",
    "link": "https://www.facebook.com/ads/library/?id=2213905342844096",
    "still": "images/2213905342844096.jpg",
-   "hook_text": "",
-   "headline": "{{product.name}}",
+   "hook_text": "Your jewellery wishlist deserves a little extra sparkle!",
+   "headline": "",
    "body": "Your jewellery wishlist deserves a little extra sparkle! ✨ Explore your favourite rings, bracelets and more from GIVA at the Bling Out Season Sale and enjoy FLAT 15% OFF on orders of ₹999 and above with code NEW15.\n\n✨ Certified 925 Silver\n✨ 15-Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating\n✨ Free Shipping",
    "link_description": "",
    "cta": "Shop now",
@@ -9529,7 +9881,7 @@
    "start_date": "2026-12-09",
    "link": "https://www.facebook.com/ads/library/?id=1200329775767002",
    "still": "videos/2301056331292521/still02_1s.jpg",
-   "hook_text": "",
+   "hook_text": "A little love affair with Aqua Splash and silver waves.🩵",
    "headline": "",
    "body": "A little love affair with Aqua Splash and silver waves.🩵 \n\nA refreshing shade, beautifully paired with layers of silver that shine with every wave.\n\n(GIVA,Pantone color of the year, Pantone color of the year 2027, aqua splash, trending color, 925 silver jewellery, Fine silver jewellery, Trendy silver jewellery, jewellery for vacation, beach vacation)\n\n#giva #thalassacollection #pantonecoloroftheyear #stylesealedinsilver",
    "link_description": "",
@@ -9579,8 +9931,8 @@
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=1617652059568448",
    "still": "images/1617652059568448.jpg",
-   "hook_text": "(no text on the image)",
-   "headline": "{{product.name}}",
+   "hook_text": "Your favourite unstudded gold designs now at 15% off on making charges.",
+   "headline": "",
    "body": "Your favourite unstudded gold designs now at 15% off on making charges. Pick your everyday shine at CaratLane - A TATA Product. *TCA",
    "link_description": "",
    "cta": "Shop now",
@@ -9630,8 +9982,8 @@
    "start_date": "2026-11-25",
    "link": "https://www.facebook.com/ads/library/?id=2016240772378404",
    "still": "images/2016240772378404.jpg",
-   "hook_text": "(no text on the image)",
-   "headline": "{{product.name}}",
+   "hook_text": "Shop your 22KT sparkle & get FLAT 10% OFF on making.",
+   "headline": "",
    "body": "Shop your 22KT sparkle & get FLAT 10% OFF on making. Gift it, wear it, love it at CaratLane - A TATA Product. *TCA",
    "link_description": "",
    "cta": "Shop now",
@@ -9710,8 +10062,8 @@
     "language": "hinglish",
     "production": "high_film",
     "concept_id": "CL-c01",
-    "product": "Diamond jewellery, 'Yami's favourites' wishlist",
-    "one_line": "A soft-lit film of a woman in diamond jewellery with an 18-years voiceover; the ad text names Yami and the end card says 'Yami's Favourites Are Here'; no offer or price.",
+    "product": "Diamond jewellery, '[name]'s favourites' wishlist",
+    "one_line": "A soft-lit film of a woman in diamond jewellery with an 18-years voiceover; the ad text names [name] and the end card says '[name]'s Favourites Are Here'; no offer or price.",
     "script_twin": null,
     "offer_also": []
    },
@@ -9730,8 +10082,8 @@
    "link": "https://www.facebook.com/ads/library/?id=1136132985712913",
    "still": "videos/1155292870530988/still02_1s.jpg",
    "hook_text": "In 18 saalon mein maine heere nahin, heeron se bhi keemti lamhe batore hain.",
-   "headline": "Chosen by Yami, for You",
-   "body": "She chose these diamonds. Now you can make them yours. Shop Yami's favourite at CaratLane - A TATA Product.",
+   "headline": "Chosen by [name], for You",
+   "body": "She chose these diamonds. Now you can make them yours. Shop [name]'s favourite at CaratLane - A TATA Product.",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9878,7 +10230,7 @@
    "start_date": "2026-12-08",
    "link": "https://www.facebook.com/ads/library/?id=1140734635439378",
    "still": "videos/1483805797038571/still02_1s.jpg",
-   "hook_text": "(no words; a hand with a bracelet knocks on a door)",
+   "hook_text": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 Lakh & above. *TCA",
    "headline": "Sparkle at half the making & EXTRA 25%",
    "body": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 Lakh & above. *TCA",
    "link_description": "",
@@ -10039,6 +10391,1054 @@
     "video": 8
    },
    "product_key": "diamond_50_making",
+   "city": null
+  },
+  "2577128372777645": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c09",
+    "product": "Diamond ear-climbers, 50% off making + extra 25%",
+    "one_line": "A catalogue card of rose-gold diamond leaf ear-climbers on peach with no words; the ad text offers flat 50% off making charges plus extra 25% on bills of ₹1 lakh and above.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=2577128372777645",
+   "still": "images/2577128372777645.jpg",
+   "hook_text": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 Lakh & above. *TCA",
+   "headline": "",
+   "body": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 Lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ReEng_Others_ATC_WL_60D_NPIM30-60",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 1
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1193229713113663": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c10",
+    "product": "Diamond leaf earrings, 50% off making + extra 25%",
+    "one_line": "A catalogue card of leaf-and-vine diamond earrings on teal cloth with no words; the ad text says diamonds are sparkling brighter at flat 50% off making plus extra 25% on ₹1 lakh+ bills.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=1193229713113663",
+   "still": "images/1193229713113663.jpg",
+   "hook_text": "Diamonds are sparkling brighter at FLAT 50% OFF on making charges and EXTRA 25% off on ₹1 Lakh+ bill. *TCA",
+   "headline": "",
+   "body": "Diamonds are sparkling brighter at FLAT 50% OFF on making charges and EXTRA 25% off on ₹1 Lakh+ bill. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_PB_LALCamp_PBCamp_2L_3L",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 2
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1721003099623947": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c11",
+    "product": "Diamond jhumkas, 50% off making + extra 25%",
+    "one_line": "A catalogue card of diamond jhumka earrings on white paper with no words; the ad text says \"Diamond deal upgraded\" with flat 50% off making and extra 25% on ₹1 lakh+; the link goes to the home page.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=1721003099623947",
+   "still": "images/1721003099623947.jpg",
+   "hook_text": "Diamond deal upgraded.",
+   "headline": "",
+   "body": "Diamond deal upgraded. FLAT 50% OFF on making charges of diamond designs and EXTRA 25% off on bill value of ₹1 Lakh+ *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 3
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1492548969635075": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Falak Belongs in the sky",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c12",
+    "product": "Falak bird collection, 50% off making + extra 25%",
+    "one_line": "A new-collection card for the Falak bird jewellery on teal with moss and no offer on it; the ad text and headline sell 50% off making plus an extra 25%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "offer",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1492548969635075",
+   "still": "images/1492548969635075.jpg",
+   "hook_text": "Falak Belongs in the sky",
+   "headline": "50% Off Making on Diamonds + 25% Extra",
+   "body": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on purchases over ₹1 lakh. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 4
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1355606913287955": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "SHOP FLAT 50% OFF ON MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c13",
+    "product": "Diamond jewellery, 50% off making charges",
+    "one_line": "A close photo of an ear and hand with small gold pieces and \"50% OFF ON MAKING CHARGES\" as the big text; the ad text adds an extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [
+     "discount"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1355606913287955",
+   "still": "images/1355606913287955.jpg",
+   "hook_text": "SHOP FLAT 50% OFF ON MAKING CHARGES",
+   "headline": "Making Charges? HALF + EXTRA 25%",
+   "body": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Rem_DecOfferCamp",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 5
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1182609284299485": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 50%* Off On Making Charges Of All Diamond Designs",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c14",
+    "product": "Diamond jewellery, 50% off making + extra 25%",
+    "one_line": "A gold-plinth shot of diamond earrings, ring and necklace with a badge \"FLAT 50% Off on making charges of all diamond designs\" and a line for an extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [
+     "discount"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1182609284299485",
+   "still": "images/1182609284299485.jpg",
+   "hook_text": "FLAT 50%* Off On Making Charges Of All Diamond Designs",
+   "headline": "50% Off Making on Diamonds + 25% Extra",
+   "body": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Rem_DecOfferCamp",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 6
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "2622358961510636": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 50%* Off On Making Charges Of All Diamond Designs",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c14",
+    "product": "Diamond jewellery, 50% off making + extra 25%",
+    "one_line": "A gold-plinth shot of diamond earrings, ring and necklace with a badge \"FLAT 50% Off on making charges of all diamond designs\" and a line for an extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [
+     "discount"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=2622358961510636",
+   "still": "images/2622358961510636.jpg",
+   "hook_text": "FLAT 50%* Off On Making Charges Of All Diamond Designs",
+   "headline": "Making Charges? HALF + EXTRA 25%",
+   "body": "Diamonds are sparkling brighter at FLAT 50% OFF on making charges and EXTRA 25% off on ₹1 lakh+ bill. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_IncrementalExp_BannerStatic",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 7
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1628648765169839": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c15",
+    "product": "Diamond jewellery, celebrity portrait, no offer",
+    "one_line": "A studio portrait of a woman in a black blazer wearing small CaratLane pieces; the ad text names [name] and her upcoming film; no offer.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1628648765169839",
+   "still": "images/1628648765169839.jpg",
+   "hook_text": "Our forever favourite muse, in our sparkling best 💜✨",
+   "headline": "",
+   "body": "Our forever favourite muse, in our sparkling best 💜✨\nSpotted [name] wearing CaratLane for the promotions of her upcoming film, [name] 🎬💎\n.\n.\n.\n.\n.\n.\n.\n#CaratLane [name] #Ambassador #Diamonds",
+   "link_description": "",
+   "cta": "Visit Instagram profile",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 8
+   },
+   "product_key": "brand_film",
+   "city": null
+  },
+  "1161727106460622": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c16",
+    "product": "Diamond jhumkas, 50% off making + extra 25%",
+    "one_line": "A catalogue card of small diamond jhumkas on dark green felt with no words; the ad text offers flat 50% off making plus extra 25% on bills of ₹1 lakh and above.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1161727106460622",
+   "still": "images/1161727106460622.jpg",
+   "hook_text": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 Lakh & above. *TCA",
+   "headline": "",
+   "body": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 Lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ReEng_5+ PDP_SL_Pan india_NPIM60-1L",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 9
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1016470820980240": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c17",
+    "product": "Diamond studs, 50% off making + extra 25%",
+    "one_line": "A catalogue card of rose-gold diamond wheel studs on white columns with no words; the ad text offers flat 50% off making plus extra 25% on ₹1 lakh and above.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1016470820980240",
+   "still": "images/1016470820980240.jpg",
+   "hook_text": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 Lakh & above. *TCA",
+   "headline": "",
+   "body": "Enjoy FLAT 50% OFF on making charges of diamond designs, EXTRA 25% on bill value ₹1 Lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ReEng_LP+1PDP_Pan India_NPIMsub30",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 10
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1539256091383646": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c18",
+    "product": "Diamond studs, 50% off making + extra 25%",
+    "one_line": "A catalogue card of gold pinwheel diamond studs on pink with no words; the ad text says diamond making charges are at flat 50% off plus extra 25% on ₹1 lakh and above.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1539256091383646",
+   "still": "images/1539256091383646.jpg",
+   "hook_text": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 Lakh & above. *TCA",
+   "headline": "",
+   "body": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 Lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ReEng_Others_ATC_WL_30D_OSsub30K",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 11
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1147062428109792": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c19",
+    "product": "Diamond earrings, 50% off making + extra 25%",
+    "one_line": "A catalogue card of small diamond flower earrings on navy satin with no words; the ad text says diamond making charges are at flat 50% off plus extra 25% on ₹1 lakh and above.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1147062428109792",
+   "still": "images/1147062428109792.jpg",
+   "hook_text": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 Lakh & above. *TCA",
+   "headline": "",
+   "body": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 Lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_Top7_NPIM30-60",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 12
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1537281555121190": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c20",
+    "product": "Diamond studs, 50% off making + extra 25%",
+    "one_line": "A catalogue card of rose-gold diamond flower studs on plum with no words; the ad text says diamond making charges are at flat 50% off plus extra 25% on ₹1 lakh and above.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1537281555121190",
+   "still": "images/1537281555121190.jpg",
+   "hook_text": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 Lakh & above. *TCA",
+   "headline": "",
+   "body": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 Lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_RestOfIndia",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 13
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1933172184531462": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c21",
+    "product": "Diamond studs, 50% off making + extra 25%",
+    "one_line": "A catalogue card of small gold leaf studs with two tiny diamonds on blush pink with no words; the ad text says diamond making charges are at flat 50% off plus extra 25% on ₹1 lakh and above.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1933172184531462",
+   "still": "images/1933172184531462.jpg",
+   "hook_text": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 Lakh & above. *TCA",
+   "headline": "",
+   "body": "Diamond making charges are at FLAT 50% OFF! Plus, unlock EXTRA 25% OFF on bill value of ₹1 Lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_LAL_OfflineBuyers_alltime_OSSub30K",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 14
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "2062275641136963": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c22",
+    "product": "Diamond huggies, 50% off making + extra 25%",
+    "one_line": "A catalogue card of gold diamond huggie earrings on white marble with no words; the ad text says \"Diamond deal upgraded\" with flat 50% off making and extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=2062275641136963",
+   "still": "images/2062275641136963.jpg",
+   "hook_text": "Diamond deal upgraded.",
+   "headline": "",
+   "body": "Diamond deal upgraded. FLAT 50% OFF on making charges of diamond designs and EXTRA 25% off on bill value of ₹1 Lakh+ *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_LAL_OnlineBuyers_Alltime_OSSub60+",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 15
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1965511524817760": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c23",
+    "product": "Diamond bangle, 50% off making + extra 25%",
+    "one_line": "A catalogue card of a slim rose-gold diamond bangle on blue satin with no words; the ad text says \"Diamond deal upgraded\" with flat 50% off making and extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1965511524817760",
+   "still": "images/1965511524817760.jpg",
+   "hook_text": "Diamond deal upgraded.",
+   "headline": "",
+   "body": "Diamond deal upgraded. FLAT 50% OFF on making charges of diamond designs and EXTRA 25% off on bill value of ₹1 Lakh+ *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_PB_OpenTarget_OS1L+",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 16
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1726931922156966": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c24",
+    "product": "Diamond studs, 50% off making + extra 25%",
+    "one_line": "A catalogue card of rose-gold squared diamond studs on plum with no words; the ad text says \"Shine brighter\" with flat 50% off making plus extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1726931922156966",
+   "still": "images/1726931922156966.jpg",
+   "hook_text": "Shine brighter with FLAT 50% OFF on making of diamond designs and EXTRA 25% off on ₹1 Lakh+ bill. *TCA",
+   "headline": "",
+   "body": "Shine brighter with FLAT 50% OFF on making of diamond designs and EXTRA 25% off on ₹1 Lakh+ bill. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_PB_LALCamp_PBCamp_50K_1L",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 17
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "1455656176635243": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "SHOP FLAT 50% OFF ON MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c13",
+    "product": "Diamond jewellery, 50% off making charges",
+    "one_line": "A close photo of an ear and hand with small gold pieces and \"50% OFF ON MAKING CHARGES\" as the big text; the ad text adds an extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [
+     "discount"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1455656176635243",
+   "still": "images/1455656176635243.jpg",
+   "hook_text": "SHOP FLAT 50% OFF ON MAKING CHARGES",
+   "headline": "Making Charges? HALF + EXTRA 25%",
+   "body": "Shine brighter with FLAT 50% OFF on making of diamond designs and EXTRA 25% off on ₹1 Lakh+ bill. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_Static_DecOffer_Faceless",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 18
+   },
+   "product_key": "diamond_50_making",
+   "city": null
+  },
+  "4597823090497138": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c25",
+    "product": "Silver diamond studs, flat 20% off MRP",
+    "one_line": "A catalogue card of silver diamond square studs on navy with no words; the ad text offers flat 20% off MRP on all silver diamond designs.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=4597823090497138",
+   "still": "images/4597823090497138.jpg",
+   "hook_text": "Flat 20% off on MRP of all silver diamond designs at CaratLane - A TATA Product!",
+   "headline": "",
+   "body": "Flat 20% off on MRP of all silver diamond designs at CaratLane - A TATA Product! Natural diamonds in 925 silver for you. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_LAL_CL_Online26_NovBS",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 19
+   },
+   "product_key": "shaya_silver_diamond",
+   "city": null
+  },
+  "1817788369501286": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c26",
+    "product": "Silver diamond studs, flat 20% off MRP",
+    "one_line": "A catalogue card of silver enamel flower studs on navy with no words; the ad text offers flat 20% off MRP on all silver diamond designs.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 1,
+   "start_date": "2026-12-06",
+   "link": "https://www.facebook.com/ads/library/?id=1817788369501286",
+   "still": "images/1817788369501286.jpg",
+   "hook_text": "Flat 20% off on MRP of all silver diamond designs at CaratLane - A TATA Product!",
+   "headline": "",
+   "body": "Flat 20% off on MRP of all silver diamond designs at CaratLane - A TATA Product! Natural diamonds in 925 silver for you. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_A+SC_SDCamp_NovBS",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 20
+   },
+   "product_key": "shaya_silver_diamond",
+   "city": null
+  },
+  "1854161102385264": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c27",
+    "product": "Gold gemstone studs, gifting, no offer",
+    "one_line": "A catalogue card of gold ruby-and-diamond leaf studs on pink with no words; the ad text is a gifting line with no offer; the oldest ad of the batch at 26 days.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 26,
+   "versions": 1,
+   "start_date": "2026-11-15",
+   "link": "https://www.facebook.com/ads/library/?id=1854161102385264",
+   "still": "images/1854161102385264.jpg",
+   "hook_text": "Natural diamonds & real gold they'll love. Gifting made easy at CaratLane - A TATA Product. Shop now!",
+   "headline": "",
+   "body": "Natural diamonds & real gold they'll love. Gifting made easy at CaratLane - A TATA Product. Shop now!",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "Acq_9KT_Open_PanIndia_BS",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 21
+   },
+   "product_key": "gifting_gold_gem",
    "city": null
   }
  },
