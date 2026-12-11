@@ -150,6 +150,9 @@
   },
   {
    "q": "MBA"
+  },
+  {
+   "q": "AI"
   }
  ],
  "total": 73,
@@ -280,13 +283,13 @@
   "2026-12-11T16:13:50.558Z DONE: 75 unique ads of ~73",
   "2026-12-11T17:58:18.879Z view {\"q\":\"MBA\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
   "2026-12-11T17:58:18.883Z all reported ads collected",
-  "2026-12-11T17:58:18.884Z DONE: 75 unique ads of ~73"
+  "2026-12-11T17:58:18.884Z DONE: 75 unique ads of ~73",
+  "2026-12-11T19:45:40.315Z view {\"q\":\"AI\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+  "2026-12-11T19:45:40.321Z all reported ads collected",
+  "2026-12-11T19:45:40.321Z DONE: 75 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "AI"
-  },
   {
    "q": "business"
   },
@@ -403,6 +406,10 @@
   },
   {
    "q": "today"
+  },
+  {
+   "q": "AI",
+   "retry": 1
   }
  ],
  "stage": 2
