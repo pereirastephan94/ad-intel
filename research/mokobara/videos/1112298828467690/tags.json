@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Recording [?] hai, full easy hai [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "MK-c39",
+    "product": "24k Stash Bifold, Diwali gift joke",
+    "one_line": "A candid Hinglish shoot clip: a man jokes about visiting cards and ASMR while handling the 24k Stash Bifold; ad text jokes about sonpapdi.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook",
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

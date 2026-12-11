@@ -3,19 +3,19 @@
     "items": [
       [
         "Backpacks",
-        17
+        18
       ],
       [
         "Wallets and card cases",
-        14
+        15
+      ],
+      [
+        "Totes, handbag, crossbody and briefcase",
+        15
       ],
       [
         "Luggage (Aisle Trunk, Transit, Access Trunk sets)",
         13
-      ],
-      [
-        "Totes, handbag and briefcase",
-        9
       ],
       [
         "Laptop sleeves and a toiletry bag",
@@ -26,7 +26,7 @@
         3
       ]
     ],
-    "note": "Seventeen of 59 ads sell backpacks, 14 sell wallets and card cases, 13 sell luggage, 9 sell a tote, a handbag or a briefcase, 3 sell laptop sleeves or a toiletry bag and 3 name no product; 33 ads show a price."
+    "note": "Eighteen of 67 ads sell backpacks, 15 sell wallets and card cases, 15 sell a tote, a handbag, a crossbody or a briefcase, 13 sell luggage, 3 sell laptop sleeves or a toiletry bag and 3 name no product; 33 ads show a price."
   },
   "series": [
     {
@@ -79,9 +79,10 @@
       "ads": [
         "1939849083329283",
         "909923322059807",
-        "28158097393784899"
+        "28158097393784899",
+        "2297062427717211"
       ],
-      "note": "Six ads carry unfilled product placeholders: three catalogue cards that have run 189 to 200 days, the oldest of the sample, a two-ad silent film that started on 2026-08-06, and a six-card ad with a placeholder headline only."
+      "note": "Seven ads carry unfilled product placeholders: three catalogue cards that have run 189 to 200 days, the oldest of the sample, a two-ad silent film that started on 2026-08-06, a six-card ad with a placeholder headline only, and a silent Sunflower Tote video that started on 2026-08-14 (119 days)."
     },
     {
       "name": "Holiday Sale cards",
@@ -106,9 +107,9 @@
       "ads": [
         "1358325136280432",
         "1718748366086703",
-        "28158097393784899"
+        "1461974075608543"
       ],
-      "note": "Five ads that started on 2026-08-06 and had run 124 days; the two with ad text say up to 50% off at the Going Places sale, and one of them says before August slips away."
+      "note": "Five ads that started on 2026-08-06 and had run 124 days; the two with ad text say up to 50% off at the Going Places sale, and one of them says before August slips away. A sixth ad (1461974075608543) reuses the Astrid Tote video and the same text and started on 2026-12-05."
     },
     {
       "name": "Beetle Toggle creator videos",
@@ -117,6 +118,25 @@
         "1027588722978907"
       ],
       "note": "Two creator-style videos for the same backpack that started on 2026-12-01 and 2026-12-02; neither shows a price or names its maker."
+    },
+    {
+      "name": "Silent lookbook films, bags and a crossbody",
+      "ads": [
+        "1218225334051916",
+        "969029142557781",
+        "1168005019078538",
+        "4632185090326527"
+      ],
+      "note": "Four silent 16 to 32 s films with a model, no price and no caption beyond one slogan: Easy Going Tote (Instagram only), Astrid Tote under \"the art of. carrying\" (Instagram only), Studio Crossbody and Bliss Tote; started 2026-11-10 to 2026-12-06. With the four Belle Tote films that makes eight silent fashion films."
+    },
+    {
+      "name": "Silent product demos with captions",
+      "ads": [
+        "1174351468325328",
+        "2297062427717211",
+        "943644441693776"
+      ],
+      "note": "Rogue Toggle (35 s, two captions), Sunflower Tote catalogue video (27 s, eight captions) and the earlier Teleporter Toggle (45 s) all show features by caption with no price."
     }
   ],
   "contradictions": [
@@ -208,6 +228,26 @@
       "ads": [
         "1718748366086703",
         "1358325136280432"
+      ]
+    },
+    {
+      "text": "The Astrid Tote text says up to 50% off at the Going Places sale; the site listed it at 22.2 to 27.8 percent below its MRP on 3 Dec, and the ad was relaunched with the same text on 2026-12-05.",
+      "ads": [
+        "1358325136280432",
+        "1461974075608543"
+      ]
+    },
+    {
+      "text": "The Easy Going Tote ad text spells it \"East Going\" while the link reads easy-going; the Bliss Tote has no page in the site check and is shown as a plain black tote under a sunflower emoji.",
+      "ads": [
+        "1218225334051916",
+        "4632185090326527"
+      ]
+    },
+    {
+      "text": "The Sunflower Tote catalogue video captions \"WATER RESISTANT\" and \"SECURES TO ANY MOKOBARA LUGGAGE\" with no test shown, and nothing on the site check backs or contradicts either.",
+      "ads": [
+        "2297062427717211"
       ]
     }
   ]

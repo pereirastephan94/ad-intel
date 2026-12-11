@@ -1,0 +1,63 @@
+{
+ "asset": "1923300101546785",
+ "first_seen_in": "4632185090326527",
+ "duration_s": 16,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5,
+   "why": "scene change"
+  },
+  {
+   "t": 6.2,
+   "why": "scene change"
+  },
+  {
+   "t": 7.6,
+   "why": "scene change"
+  },
+  {
+   "t": 11.2,
+   "why": "scene change"
+  },
+  {
+   "t": 15.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Game of Thrones Let's get a beer",
+  "segments": [
+   {
+    "start": 0,
+    "end": 8,
+    "text": "Game of Thrones"
+   },
+   {
+    "start": 8,
+    "end": 16,
+    "text": "Let's get a beer"
+   }
+  ]
+ }
+}

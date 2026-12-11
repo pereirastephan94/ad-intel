@@ -1,0 +1,82 @@
+{
+ "asset": "1174351468325328",
+ "first_seen_in": "1766064371710890",
+ "duration_s": 35.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.5,
+   "why": "scene change"
+  },
+  {
+   "t": 6.3,
+   "why": "scene change"
+  },
+  {
+   "t": 7.8,
+   "why": "scene change"
+  },
+  {
+   "t": 10.8,
+   "why": "scene change"
+  },
+  {
+   "t": 14.4,
+   "why": "scene change"
+  },
+  {
+   "t": 20,
+   "why": "scene change"
+  },
+  {
+   "t": 23.3,
+   "why": "scene change"
+  },
+  {
+   "t": 25.2,
+   "why": "scene change"
+  },
+  {
+   "t": 27.4,
+   "why": "scene change"
+  },
+  {
+   "t": 28.9,
+   "why": "scene change"
+  },
+  {
+   "t": 34.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Gonna switch back here",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "Gonna switch back here"
+   }
+  ]
+ }
+}

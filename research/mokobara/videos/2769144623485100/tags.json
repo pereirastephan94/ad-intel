@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words or text in the first 3 seconds)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "MK-c37",
+    "product": "Sunflower Tote catalogue video (placeholder text)",
+    "one_line": "A silent white-backdrop demo of the Sunflower Tote captions premium zippers, pockets, water resistant and a luggage strap; the ad text is unfilled placeholders.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

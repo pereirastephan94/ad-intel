@@ -1,0 +1,82 @@
+{
+ "asset": "1138125292560004",
+ "first_seen_in": "1168005019078538",
+ "duration_s": 21.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.5,
+   "why": "scene change"
+  },
+  {
+   "t": 6,
+   "why": "scene change"
+  },
+  {
+   "t": 7.8,
+   "why": "scene change"
+  },
+  {
+   "t": 9.1,
+   "why": "scene change"
+  },
+  {
+   "t": 10.9,
+   "why": "scene change"
+  },
+  {
+   "t": 12.6,
+   "why": "scene change"
+  },
+  {
+   "t": 13.7,
+   "why": "scene change"
+  },
+  {
+   "t": 14.8,
+   "why": "scene change"
+  },
+  {
+   "t": 15.3,
+   "why": "scene change"
+  },
+  {
+   "t": 16.9,
+   "why": "scene change"
+  },
+  {
+   "t": 21.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "That's it.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 19.8,
+    "text": "That's it."
+   }
+  ]
+ }
+}

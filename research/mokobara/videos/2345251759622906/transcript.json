@@ -1,0 +1,60 @@
+{
+ "asset": "2345251759622906",
+ "first_seen_in": "1218225334051916",
+ "duration_s": 16.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.2,
+   "why": "scene change"
+  },
+  {
+   "t": 4.6,
+   "why": "scene change"
+  },
+  {
+   "t": 16.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": ".\\parStop赵到 done rightented XD.\\par",
+  "segments": [
+   {
+    "start": 0,
+    "end": 6.2,
+    "text": ".\\par"
+   },
+   {
+    "start": 6.2,
+    "end": 17.1,
+    "text": "Stop赵到 done rightented XD"
+   },
+   {
+    "start": 17.1,
+    "end": 17.8,
+    "text": ".\\par"
+   }
+  ]
+ }
+}

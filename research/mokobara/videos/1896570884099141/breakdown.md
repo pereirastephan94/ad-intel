@@ -4,7 +4,7 @@
 - Length, shape: 46.5 s, vertical 9:16 (720 x 1280)
 - Language: English
 - Format: creator-style voiceover with lifestyle b-roll and styled captions
-- Ads using it: 1, earliest start 2026-08-06, total copies 2; links: https://www.facebook.com/ads/library/?id=1358325136280432
+- Ads using it: 2, earliest start 2026-08-06, total copies 3; links: https://www.facebook.com/ads/library/?id=1358325136280432, https://www.facebook.com/ads/library/?id=1461974075608543
 
 ## Script (verbatim)
 Machine transcript with obvious errors fixed ("My mocha baratoat" to "My Mokobara tote"); doubtful words marked.
@@ -53,7 +53,7 @@ Measured by software, not heard; genre and track cannot be named. 40 cuts in 46.
 - Ad text: "Up to 50% off at the Going Places sale": not repeated in the video or shown with a price.
 
 ## Offer and call to action
-No call to action in the video. Button "Shop now", headline "The Astrid Tote". Ad text: "If the world is your oyster, we'll be your plus-one. Up to 50% off at the Going Places sale." The ad has been live since 2026-08-06 (124 days) and the text names no end date.
+No call to action in the video. Button "Shop now", headline "The Astrid Tote". Ad text: "If the world is your oyster, we'll be your plus-one. Up to 50% off at the Going Places sale." The ad has been live since 2026-08-06 (124 days) and the text names no end date. A second ad (1461974075608543, started 2026-12-05, Facebook and Instagram, 1 copy) reuses the same video with identical text, headline and landing page, so the 50% claim was repeated four months later. Check against mokobara.com on 3 Dec (site.md): the Astrid Tote was ₹6,499 or ₹6,999 against an MRP of ₹8,999, which is 22.2 to 27.8 percent off, not up to 50; only the clearance Astrid Tote V2 (₹4,599 from ₹8,999, 48.9 percent) comes near it, and that is a different listing from this page.
 
 ## Why it may work, and where it is weak
 May help:
