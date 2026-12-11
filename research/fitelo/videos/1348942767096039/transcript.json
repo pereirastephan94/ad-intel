@@ -1,0 +1,167 @@
+{
+ "asset": "1348942767096039",
+ "first_seen_in": "2381802932575655",
+ "duration_s": 45.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4,
+   "why": "scene change"
+  },
+  {
+   "t": 4.1,
+   "why": "scene change"
+  },
+  {
+   "t": 7.1,
+   "why": "scene change"
+  },
+  {
+   "t": 9.1,
+   "why": "scene change"
+  },
+  {
+   "t": 10.7,
+   "why": "scene change"
+  },
+  {
+   "t": 14.9,
+   "why": "scene change"
+  },
+  {
+   "t": 24.2,
+   "why": "scene change"
+  },
+  {
+   "t": 27,
+   "why": "scene change"
+  },
+  {
+   "t": 27.9,
+   "why": "scene change"
+  },
+  {
+   "t": 34.8,
+   "why": "scene change"
+  },
+  {
+   "t": 45.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Weight 5% Masal Mas, you can see all the smart scales. But what is in this scale? P'Tenu has launched their Smart Cain Version 2.2 and it is not the same animal. What's new? This mask scale was only 18mm Stractor like 5% Masal Mas, Vistil Fat & Manimoli. Now let's see 7 new metrics. Weight loss, how many calories do you need? How many protein do you need? Overall, health scores and your health scores in India. Wow, S825 plus advanced parameters. But wait, 18-825 metric hôveh to price will be good, right? Genie, for the first 100 customers year scale Rahega Stain, 18 metric value price. That means 5000 scale at just triple 9. Shop now before we are sold out.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4,
+    "text": "Weight 5% Masal Mas, you can see all the smart scales."
+   },
+   {
+    "start": 4,
+    "end": 5.8,
+    "text": "But what is in this scale?"
+   },
+   {
+    "start": 5.8,
+    "end": 9,
+    "text": "P'Tenu has launched their Smart Cain Version 2.2"
+   },
+   {
+    "start": 9,
+    "end": 10.5,
+    "text": "and it is not the same animal."
+   },
+   {
+    "start": 10.5,
+    "end": 11.5,
+    "text": "What's new?"
+   },
+   {
+    "start": 11.5,
+    "end": 14.7,
+    "text": "This mask scale was only 18mm Stractor"
+   },
+   {
+    "start": 14.7,
+    "end": 18,
+    "text": "like 5% Masal Mas, Vistil Fat & Manimoli."
+   },
+   {
+    "start": 18,
+    "end": 20,
+    "text": "Now let's see 7 new metrics."
+   },
+   {
+    "start": 20,
+    "end": 22.3,
+    "text": "Weight loss, how many calories do you need?"
+   },
+   {
+    "start": 22.3,
+    "end": 24,
+    "text": "How many protein do you need?"
+   },
+   {
+    "start": 24,
+    "end": 27,
+    "text": "Overall, health scores and your health scores in India."
+   },
+   {
+    "start": 27,
+    "end": 30,
+    "text": "Wow, S825 plus advanced parameters."
+   },
+   {
+    "start": 30,
+    "end": 33,
+    "text": "But wait, 18-825 metric hôveh"
+   },
+   {
+    "start": 33,
+    "end": 35,
+    "text": "to price will be good, right?"
+   },
+   {
+    "start": 35,
+    "end": 37,
+    "text": "Genie, for the first 100 customers"
+   },
+   {
+    "start": 37,
+    "end": 40,
+    "text": "year scale Rahega Stain, 18 metric value price."
+   },
+   {
+    "start": 40,
+    "end": 42.5,
+    "text": "That means 5000 scale at just triple 9."
+   },
+   {
+    "start": 42.5,
+    "end": 44.5,
+    "text": "Shop now before we are sold out."
+   }
+  ]
+ }
+}
