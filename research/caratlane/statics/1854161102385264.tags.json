@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c27",
+    "product": "Gold gemstone studs, gifting, no offer",
+    "one_line": "A catalogue card of gold ruby-and-diamond leaf studs on pink with no words; the ad text is a gifting line with no offer; the oldest ad of the batch at 26 days.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

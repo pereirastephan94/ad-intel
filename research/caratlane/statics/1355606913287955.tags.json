@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "SHOP FLAT 50% OFF ON MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c13",
+    "product": "Diamond jewellery, 50% off making charges",
+    "one_line": "A close photo of an ear and hand with small gold pieces and \"50% OFF ON MAKING CHARGES\" as the big text; the ad text adds an extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [
+      "discount"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 50%* Off On Making Charges Of All Diamond Designs",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c14",
+    "product": "Diamond jewellery, 50% off making + extra 25%",
+    "one_line": "A gold-plinth shot of diamond earrings, ring and necklace with a badge \"FLAT 50% Off on making charges of all diamond designs\" and a line for an extra 25% on ₹1 lakh+.",
+    "script_twin": null,
+    "offer_also": [
+      "discount"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

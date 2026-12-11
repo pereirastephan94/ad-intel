@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "celebrity_named",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c15",
+    "product": "Diamond jewellery, celebrity portrait, no offer",
+    "one_line": "A studio portrait of a woman in a black blazer wearing small CaratLane pieces; the ad text names @yamigautam and her upcoming film; no offer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}
