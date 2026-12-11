@@ -101,7 +101,7 @@ lockA, lockB = sel("A", product_key="smart_lock"), sel("B", product_key="smart_l
 ok("Atomberg lock ads, versions, language", (len(lockA), sum(int(ads[l]["versions"]) for l in lockA), {ads[l]["tags"]["language"] for l in lockA}), (2, 3, {"hinglish"}))
 ok("Qubo lock ads, all English, none new", (len(lockB), {ads[l]["tags"]["language"] for l in lockB}, max(ads[l]["start_date"] for l in lockB) < "2026-11"), (13, {"english"}, True))
 ok("Lock ads with a person to camera, both", sum(1 for l in lockA + lockB if ads[l]["row"] == "V1"), 0)
-ok("Qubo lock ads with unfilled brand", sum(1 for l in lockB if "{{product.brand}}" in ads[l]["body"]), 10)
+ok("Qubo lock ads with unfilled brand", sum(1 for l in lockB if "{{product.brand}}" in ads[l]["body"] or "body" in ads[l].get("unfilled", [])), 10)
 ok("Qubo lock ads started in 2025", sum(1 for l in lockB if ads[l]["start_date"].startswith("2025")), 11)
 cards = ser_ids("B", "Smart lock catalogue cards")
 ok("Lock catalogue set", (len(cards), sum(1 for l in cards if ads[l]["medium"] == "image"),

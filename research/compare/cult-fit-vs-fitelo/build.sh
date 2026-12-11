@@ -8,5 +8,6 @@ python3 teardown/compare/products.py research/cult-fit research/fitelo $P/produc
 python3 teardown/compare/compute.py research/cult-fit research/fitelo $P/comparison.json --products $P/products.json --series $P/series.json --snapshot 2026-12-03 --sample-order default --sample-rule "$SR" --sample-short "the first the Library shows in its own order, not by impressions; Cult.fit's pulled 19 to 20 Nov, Fitelo's 19 Nov to 3 Dec" --name-a "Cult.fit" --name-b "Fitelo"
 python3 $P/face_note.py $P/comparison.json
 python3 $P/fix_meta.py $P/comparison.json
+python3 $P/post_compute.py $P/comparison.json
 python3 $P/make_persp.py $P/perspectives.json
 python3 teardown/compare/build.py $P/comparison.json $P/perspectives.json research/cult-fit research/fitelo $S/pages/cult-fit-vs-fitelo

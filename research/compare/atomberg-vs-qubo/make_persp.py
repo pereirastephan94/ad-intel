@@ -423,7 +423,7 @@ for s in B_SCRIPTS:
 SER_B_CARDS = "series:B:Smart lock catalogue cards"
 SER_B_DONT = "series:B:Don't buy X reverse-psychology lists"
 LOCK_FILL_B = [l for l in sorted(COMP["ads"]) if COMP["ads"][l]["brand"] == "B"
-               and COMP["ads"][l]["product_key"] == "smart_lock" and "{{product.brand}}" in COMP["ads"][l]["body"]]
+               and COMP["ads"][l]["product_key"] == "smart_lock" and ("{{product.brand}}" in COMP["ads"][l]["body"] or "body" in COMP["ads"][l].get("unfilled", []))]
 SAVE_A = ids("A", "AT-c03") + ids("A", "AT-c05") + ids("A", "AT-c06") + ids("A", "AT-c07") + ids("A", "AT-c08") \
     + ids("A", "AT-c09") + ids("A", "AT-c34") + ids("A", "AT-c43") + ids("A", "AT-c45") + ids("A", "AT-c54")
 assert len(SAVE_A) == 15, len(SAVE_A)

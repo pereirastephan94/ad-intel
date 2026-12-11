@@ -4580,9 +4580,8 @@
    },
    "B": {
     "presenter": 20,
+    "actor_model": 18,
     "none": 15,
-    "actor_model": 12,
-    "celebrity_named": 6,
     "customer": 2
    }
   },
@@ -4669,7 +4668,7 @@
     "videos": 25,
     "duration_s": 47.9,
     "cuts_per_10s": 3.39,
-    "wpm": 165,
+    "wpm": 163,
     "first_cut_s": 2.8
    },
    "by_row": {
@@ -4684,7 +4683,7 @@
      "videos": 10,
      "duration_s": 40.7,
      "cuts_per_10s": 3.19,
-     "wpm": 160.0,
+     "wpm": 154.0,
      "first_cut_s": 2.4
     },
     "V3": {
@@ -4880,37 +4879,38 @@
      {
       "t": 0,
       "still": "videos/1526726438372330/still00_0s.jpg",
-      "spoken": "We're back in shape."
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 0.5,
       "still": "videos/1526726438372330/still01_0.5s.jpg",
-      "spoken": "We're back in shape.",
+      "spoken": "",
       "spoken_repeat": true
      },
      {
       "t": 1,
       "still": "videos/1526726438372330/still02_1s.jpg",
-      "spoken": "We're back in shape.",
+      "spoken": "",
       "spoken_repeat": true
      },
      {
       "t": 2,
       "still": "videos/1526726438372330/still03_2s.jpg",
-      "spoken": "We're back in shape.",
+      "spoken": "",
       "spoken_repeat": true
      },
      {
       "t": 3,
       "still": "videos/1526726438372330/still04_3s.jpg",
-      "spoken": "We're back in shape.",
+      "spoken": "",
       "spoken_repeat": true
      },
      {
       "t": 5.5,
       "still": "videos/1526726438372330/still05_5.5s.jpg",
-      "spoken": "We're back in shape.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      }
     ]
    }
@@ -5182,7 +5182,7 @@
     "face": "actor_model",
     "founder_evidence": "",
     "hook": "story_open",
-    "hook_text": "Yeh mera favorite jar hai, is ka naam Rasika [?].",
+    "hook_text": "Yeh mera favorite jar hai, is ka naam [name] [?].",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
@@ -5209,14 +5209,14 @@
    "start_date": "2026-05-26",
    "link": "https://www.facebook.com/ads/library/?id=2386372728528714",
    "still": "videos/782524101382205/still02_1s.jpg",
-   "hook_text": "Yeh mera favorite jar hai, is ka naam Rasika [?].",
+   "hook_text": "Yeh mera favorite jar hai, is ka naam [name] [?].",
    "headline": "Upgrade your cooking game with Atomberg Mixer Grinder",
    "body": "Atomberg Mixer Grinder – The next-gen upgrade your kitchen deserves!\n\n✅ Coarse Mode™ – Perfect chutney, dip, salsa & masala with authentic Sil-Batta texture\n✅ Advanced Safety – No accidental spills, no auto-restarts after power cuts\n✅Unique Chopper Jar – Precise chopping without squashing ingredients\n\nDon't settle for less—elevate your cooking game now! 🔥 Shop Today.",
    "link_description": "BLDC Power. Coarse Mode Magic.",
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Yeh mera favorite jar hai, aase sa is ka naam Rasika. Abhi bot din se mein aisa ek mixer grinder dundh ratha, jisme technology bhi ho aur dikhne mei thoda hath ke lage. Tab jaake mer ko yeh mila, Atomberg ka Zenova mixer grinder. Uncle, Rasika ko total kitna bhai bhen hai? Char log hai, char se yad aaya, apna Atomberg mixer grinder ke saath bhi na, char jar milte hai. Yeh mera favorite jar hai, aase sa is ka naam Rasika. Itna sundar hai, yeh pehla apun gaon mein yadana bachpan mein, pital ka bartan rehta tha, ekdham vaise hi hai. दिसाइन भी कितना मस्ट बनाया। आतमबग को मालूम है, इंडिया में लोगो को क्या पसंद आता है। इसले अपना मिखसर के साथ ना ये चॉपपिंग जा रहाता है। मैं सब इसमें सब्जी तर्गारी फटफट चॉप कर दूगा तू फटफट खाना बना दे तो क्या दोनों का कीचन का टाइम बज ज़ाएगा क्या ये चट्नी? नहीं अंकल, सिल बत्या में नहीं बनाया वो आटमबग मिख्सर गेंदर में नहीं पॉर्ष मोड है जिसमें एक्छम सिल्बत्या वाला टेक्ष्टर और टेश्ट मिलता है अंकल, आपके गर पे कौन सा मिख्सर है? जाने का तैम उसका पपा नहां मेरे को नहीं देखा मिख्सर को एसा जाग खे देखा मैं इसका पपा को एना इसका शॉपपिंग लिएंग बेसता हूँ क्योकि यह यह अच्छा डिल मिलेग।",
+   "transcript": "Yeh mera favorite jar hai, aase sa is ka naam [name]. Abhi bot din se mein aisa ek mixer grinder dundh ratha, jisme technology bhi ho aur dikhne mei thoda hath ke lage. Tab jaake mer ko yeh mila, Atomberg ka Zenova mixer grinder. Uncle, [name] ko total kitna bhai bhen hai? Char log hai, char se yad aaya, apna Atomberg mixer grinder ke saath bhi na, char jar milte hai. Yeh mera favorite jar hai, aase sa is ka naam [name]. Itna sundar hai, yeh pehla apun gaon mein yadana bachpan mein, pital ka bartan rehta tha, ekdham vaise hi hai. दिसाइन भी कितना मस्ट बनाया। आतमबग को मालूम है, इंडिया में लोगो को क्या पसंद आता है। इसले अपना मिखसर के साथ ना ये चॉपपिंग जा रहाता है। मैं सब इसमें सब्जी तर्गारी फटफट चॉप कर दूगा तू फटफट खाना बना दे तो क्या दोनों का कीचन का टाइम बज ज़ाएगा क्या ये चट्नी? नहीं अंकल, सिल बत्या में नहीं बनाया वो आटमबग मिख्सर गेंदर में नहीं पॉर्ष मोड है जिसमें एक्छम सिल्बत्या वाला टेक्ष्टर और टेश्ट मिलता है अंकल, आपके गर पे कौन सा मिख्सर है? जाने का तैम उसका पपा नहां मेरे को नहीं देखा मिख्सर को एसा जाग खे देखा मैं इसका पपा को एना इसका शॉपपिंग लिएंग बेसता हूँ क्योकि यह यह अच्छा डिल मिलेग।",
    "asset": "782524101382205",
    "sample_views": {
     "all": 6
@@ -5312,14 +5312,14 @@
    "start_date": "2026-08-08",
    "link": "https://www.facebook.com/ads/library/?id=1985720855406501",
    "still": "videos/4557774807878977/still02_1s.jpg",
-   "hook_text": "[unintelligible Tamil-like speech; first on-screen text at 3 s: Zenova Mixer Grinder]",
+   "hook_text": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures,...",
    "headline": "Upgrade To The Powerful And Intelligent: Atomberg Zenova BLDC",
    "body": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures, enhanced safety, and a sleek, modern look!\n\n⚡ Powerful BLDC Motor – Energy-efficient yet high-performance grinding\n✨ Coarse Mode™ – Perfect textures for chutneys, masalas & dips\n🛡 Advanced Safety Features – No accidental spills, no auto-restarts after power cuts\n💨 Sleek & Ventless Design – Compact, easy to clean & fits any kitchen\n\nElevate your cooking game today! Shop Now.",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "�� этह ख़ुटस्का. अंधे राह सजाक्ज इनके years, इसाल्गळ नारण्पाई picture क्वार्दादा र favorite、 सॉल्टुत्ती उक्षापा ei 不्रिटक्यांK foolishVeggan एक लिए यीज़ी णतद़ि? एसनिसlleicht सकारेंट्र्सपुगिंट्यकळुइी विशंघू unlimited videos",
+   "transcript": "",
    "asset": "4557774807878977",
    "sample_views": {
     "all": 8
@@ -5486,7 +5486,7 @@
    "tags": {
     "row": "V3",
     "face": "creator",
-    "founder_evidence": "creative name in ad link: 'Fans Ceiling | Video | Payal | Hook 2 | Hindi | Category Page| 035_AS05'; app screen shows 'Payal' on its profile tab; utm_term ends 'Renesa-UGC-Videos'",
+    "founder_evidence": "creative name in ad link: 'Fans Ceiling | Video | [name] | Hook 2 | Hindi | Category Page| 035_AS05'; app screen shows '[name]' on its profile tab; utm_term ends 'Renesa-UGC-Videos'",
     "hook": "story_open",
     "hook_text": "To bhai merko na, ghar liye gaya [?] ek saal ho gaya.",
     "offer": "none",
@@ -5574,7 +5574,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Namma veed lai sol na aarikumuva sabha the hua jo aadam. Mere paeevi hain lai aadam lai ho veed guard памperoupa rallya mat etc Presents Ma genum�an aapote ho aapne, sa ho ma kiler ki lai pathe au sena jaar грuto schedule seise tam. Portar hain lai heavier to vijiote, kamui mein vishel 0.5mm to 1g Iti paare puhati hai. Aparсти gye empalieitta 있어 people always do the hardest job like why ville us closes when doing this? Arakkava pakum parit samay cooperation. Anna arayar jo木 parin. Lo Chan gamar jo hebarram thos hungry crowd and if we crush it Moses clearly stands with us on the mould.avaha va raam design. अधॉवाद। हान्टिग ग्राविती लिट लोक सिस्टम् चौटे लिए और आपश्ट्रू बुदुत्ते रहा हैं। वाद्ते लिए आँ परिजावार्णे थे अपने लिए आपश्ट्रू परिजावार्णे थे. क्याना नामां पकते लिए अपके नहीं अपक्षिकना आप अवसेने ले अले, अन्तलबक्ष्ट निर्ड्याजागा आप आपने लिए नामाच्टिक्र। वोवरू मुरेकों पर्फेक्तेक्षर्, यहीटी अपने तेस्ट।",
+   "transcript": "Namma veed lai sol na aarikumuva sabha the hua jo aadam. Mere paeevi hain lai aadam lai ho veed guard памperoupa rallya mat etc Presents Ma genum�an aapote ho aapne, sa ho ma kiler ki lai pathe au sena jaar грuto schedule seise tam. Portar hain lai heavier to vijiote, kamui mein vishel 0.5mm to 1g Iti paare puhati hai. Aparсти gye empalieitta 있어 people always do the hardest job like why ville us closes when doing this? Arakkava pakum parit samay cooperation. Anna arayar jo木 parin. Lo Chan gamar jo hebarram thos hungry crowd and if we crush it [name] clearly stands with us on the mould.avaha va raam design. अधॉवाद। हान्टिग ग्राविती लिट लोक सिस्टम् चौटे लिए और आपश्ट्रू बुदुत्ते रहा हैं। वाद्ते लिए आँ परिजावार्णे थे अपने लिए आपश्ट्रू परिजावार्णे थे. क्याना नामां पकते लिए अपके नहीं अपक्षिकना आप अवसेने ले अले, अन्तलबक्ष्ट निर्ड्याजागा आप आपने लिए नामाच्टिक्र। वोवरू मुरेकों पर्फेक्तेक्षर्, यहीटी अपने तेस्ट।",
    "asset": "29404366079252584",
    "sample_views": {
     "all": 13
@@ -5814,14 +5814,14 @@
    "start_date": "2026-06-02",
    "link": "https://www.facebook.com/ads/library/?id=794075307105430",
    "still": "videos/1319508746204797/still02_1s.jpg",
-   "hook_text": "theme",
+   "hook_text": "Meet Atomberg Intellon - India’s 1st Adaptive Water Purifier.",
    "headline": "India’s 1st Adaptive Water Purifier",
    "body": "Meet Atomberg Intellon - India’s 1st Adaptive Water Purifier. Track your purifier in real time on the app, enjoy a 2-year unconditional warranty, and save big with the lowest maintenance costs.",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "theme",
+   "transcript": "",
    "asset": "1319508746204797",
    "sample_views": {
     "all": 18
@@ -6068,14 +6068,14 @@
    "start_date": "2026-08-08",
    "link": "https://www.facebook.com/ads/library/?id=1042770985156535",
    "still": "videos/1675193090238607/still02_1s.jpg",
-   "hook_text": "unclear (speech not readable)",
+   "hook_text": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures,...",
    "headline": "Upgrade To The Powerful And Intelligent: Atomberg Zenova BLDC",
    "body": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures, enhanced safety, and a sleek, modern look!\n\n⚡ Powerful BLDC Motor – Energy-efficient yet high-performance grinding\n✨ Coarse Mode™ – Perfect textures for chutneys, masalas & dips\n🛡 Advanced Safety Features – No accidental spills, no auto-restarts after power cuts\n💨 Sleek & Ventless Design – Compact, easy to clean & fits any kitchen\n\nElevate your cooking game today! Shop Now.",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Atomberg fan, mixer grinder, smart lock, BLDC, big lock, BLDC, best offer, kya aap jaante ho? अर 큰म्ही भाटि लिए जी velocidad णिव्टिद रहे है गौजे lasts 5-10 minutes. व तोस्पारे 50 succeeded fingers are an optionKittu वातेगिन्गिला, आर्मने थे अबे काई कटिड़े अभे निम्णिन्दे, यहाना नमाँ पकते निम्णिन्दे अवीसेने ले आप नहीं नहीं आउए, अन्द अलोक्ण नहीं अपने लिए स्टोंगा रहे आप विद्रोजिवल्स अपने लिए अबागागा. वोवर्मुरें और पर्फेक्ट टेक्षर्, माजिकल् टेस्ट।",
+   "transcript": "",
    "asset": "1675193090238607",
    "sample_views": {
     "all": 23
@@ -6328,9 +6328,9 @@
    "link": "https://www.facebook.com/ads/library/?id=981664110853974",
    "still": "images/981664110853974.jpg",
    "hook_text": "THE BEST TIME TO UPGRADE IS NOW",
-   "headline": "{{product.name}}",
-   "body": "{{product.brand}}",
-   "link_description": "{{product.description}}",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
@@ -6340,7 +6340,12 @@
     "all": 28
    },
    "product_key": "water_purifier",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
   },
   "1324690546431376": {
    "brand": "A",
@@ -6380,9 +6385,9 @@
    "link": "https://www.facebook.com/ads/library/?id=1324690546431376",
    "still": "videos/1745125229788707/still02_1s.jpg",
    "hook_text": "Miliye mere Atomberg ke Renesa Pedestal Fan se.",
-   "headline": "{{product.name}}",
-   "body": "{{product.brand}}",
-   "link_description": "{{product.description}}",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": "ET-Fans-035-MOF-VideoViewers-Focused-Locations-Purchase",
@@ -6392,7 +6397,12 @@
     "all": 29
    },
    "product_key": "pedestal_fan",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
   },
   "1393478602160610": {
    "brand": "A",
@@ -7338,7 +7348,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Jazz bukan 10KR, Jagantaklyeshthna Did you give me a break? Raja Sata Genau Zengur vez 문을 لا",
+   "transcript": "",
    "asset": "905488495942553",
    "sample_views": {
     "all": 18,
@@ -7804,7 +7814,7 @@
     "face": "character",
     "founder_evidence": "ad headline: \"Nani Approves Of Atomberg!\"",
     "hook": "story_open",
-    "hook_text": "Mere zamane mein Kishore ji mujhe Hawa Hawai bulate the. [?]",
+    "hook_text": "Mere zamane mein [name] mujhe Hawa Hawai bulate the. [?]",
     "offer": "none",
     "deadline": false,
     "angle": "feature",
@@ -7830,7 +7840,7 @@
    "start_date": "2026-12-04",
    "link": "https://www.facebook.com/ads/library/?id=2227837814497192",
    "still": "videos/1507443111254776/still02_1s.jpg",
-   "hook_text": "Mere zamane mein Kishore ji mujhe Hawa Hawai bulate the. [?]",
+   "hook_text": "Mere zamane mein [name] mujhe Hawa Hawai bulate the. [?]",
    "headline": "Nani Approves Of Atomberg!",
    "body": "Sit back, relax, and enjoy the powerful breeze of Atomberg BLDC pedestal fan. Use the universal remote to control swing, speed, and more! Buy now",
    "link_description": "Save up to ₹400 every season with Atomberg BLDC pedestal fans",
@@ -8796,7 +8806,7 @@
    "row": "V3",
    "tags": {
     "row": "V3",
-    "face": "celebrity_named",
+    "face": "actor_model",
     "founder_evidence": "",
     "hook": "problem",
     "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
@@ -8827,7 +8837,7 @@
    "still": "videos/1756662012082062/still02_1s.jpg",
    "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
    "headline": "",
-   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert Rajiv Makhni highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
+   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert [name] highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
    "link_description": "",
    "cta": "See details",
    "destination": "web",
@@ -8847,7 +8857,7 @@
    "row": "V3",
    "tags": {
     "row": "V3",
-    "face": "celebrity_named",
+    "face": "actor_model",
     "founder_evidence": "",
     "hook": "problem",
     "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
@@ -8878,7 +8888,7 @@
    "still": "videos/1756662012082062/still02_1s.jpg",
    "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
    "headline": "",
-   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert Rajiv Makhni highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
+   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert [name] highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
    "link_description": "",
    "cta": "See details",
    "destination": "web",
@@ -8898,7 +8908,7 @@
    "row": "V3",
    "tags": {
     "row": "V3",
-    "face": "celebrity_named",
+    "face": "actor_model",
     "founder_evidence": "",
     "hook": "problem",
     "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
@@ -8929,7 +8939,7 @@
    "still": "videos/1756662012082062/still02_1s.jpg",
    "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
    "headline": "",
-   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert Rajiv Makhni highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
+   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert [name] highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
    "link_description": "",
    "cta": "See details",
    "destination": "web",
@@ -8949,7 +8959,7 @@
    "row": "V3",
    "tags": {
     "row": "V3",
-    "face": "celebrity_named",
+    "face": "actor_model",
     "founder_evidence": "",
     "hook": "problem",
     "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
@@ -8980,7 +8990,7 @@
    "still": "videos/1756662012082062/still02_1s.jpg",
    "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
    "headline": "",
-   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert Rajiv Makhni highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
+   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert [name] highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
    "link_description": "",
    "cta": "See details",
    "destination": "web",
@@ -9050,7 +9060,7 @@
    "row": "V3",
    "tags": {
     "row": "V3",
-    "face": "celebrity_named",
+    "face": "actor_model",
     "founder_evidence": "",
     "hook": "problem",
     "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
@@ -9184,7 +9194,7 @@
    "still": "images/1795297537743787.jpg",
    "hook_text": "Installed in Minutes. Protects for Years.",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9195,7 +9205,10 @@
     "all": 8
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1401638150930044": {
    "brand": "B",
@@ -9236,7 +9249,7 @@
    "still": "images/1401638150930044.jpg",
    "hook_text": "Installed in Minutes. Protects for Years.",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9247,7 +9260,10 @@
     "all": 9
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "972112558410325": {
    "brand": "B",
@@ -9288,7 +9304,7 @@
    "still": "images/972112558410325.jpg",
    "hook_text": "Don't wait for renovation!",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9299,7 +9315,10 @@
     "all": 10
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1088717086222561": {
    "brand": "B",
@@ -9339,7 +9358,7 @@
    "still": "videos/793609329730468/still02_1s.jpg",
    "hook_text": "Colour Night Vision",
    "headline": "Smart Security Cameras from Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9351,7 +9370,10 @@
     "video": 7
    },
    "product_key": "security_camera",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1146227830992511": {
    "brand": "B",
@@ -9389,7 +9411,7 @@
    "still": "images/1146227830992511.jpg",
    "hook_text": "Fingerprint is the new key",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9400,7 +9422,10 @@
     "all": 12
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1185700196857594": {
    "brand": "B",
@@ -9438,7 +9463,7 @@
    "still": "images/1185700196857594.jpg",
    "hook_text": "Fingerprint is the new key",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9449,7 +9474,10 @@
     "all": 13
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1695379508422011": {
    "brand": "B",
@@ -9538,7 +9566,7 @@
    "still": "images/1180214570703089.jpg",
    "hook_text": "Easy to use. Hard to break.",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9549,7 +9577,10 @@
     "all": 15
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1154658286222128": {
    "brand": "B",
@@ -9588,7 +9619,7 @@
    "still": "images/1154658286222128.jpg",
    "hook_text": "Easy to use. Hard to break.",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
@@ -9599,7 +9630,10 @@
     "all": 16
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1120606077408108": {
    "brand": "B",
@@ -9740,7 +9774,7 @@
    "still": "images/2040285316467019.jpg",
    "hook_text": "Don't wait for renovation!",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Get offer",
    "destination": "web",
@@ -9751,7 +9785,10 @@
     "all": 19
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1789087895202463": {
    "brand": "B",
@@ -9841,19 +9878,22 @@
    "still": "videos/1526726438372330/still02_1s.jpg",
    "hook_text": "Lost your keys again?",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "We're back in shape.",
+   "transcript": "",
    "asset": "1526726438372330",
    "sample_views": {
     "all": 21,
     "video": 12
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1011962618598558": {
    "brand": "B",
@@ -10247,7 +10287,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Hello, hey man, I'm five minutes away. I'll call you when I'm close door. Call me please Okay, but you don't need to call me again. Just ring the bell. No, no, I have to call you I have to call you. What do you mean you have to call me? Just ring the doorbell? No, I'll call you I'll call you hello. How you feeling about what about opening the door door? I'm two minutes away I'm not going to make small talk about opening my door Anna, I hope you're ready man ready to open the door I'll call you when I'm one minute away. Can you just ring the bell? I'm under your building now. I think you should start moving towards the door. Why are you not ringing the bell? I'm outside your house now. Why haven't you opened the door? Can you just ring the doorbell? Okay, dude, I'll ring the bell Okay, son, what's up? Why won't you ring the bell? Did you just speak through the bell? Why did you want me to ring the bell so bad? Because I wanted to show off my cubo video Dobel Pro. Every time someone rings the bell I get a video call and I can even talk to them clearly But you won't let me show off because you just keep calling me on my phone. It's a nice bell man It's a nice bell. Thank you man. This is all I wanted. By the way, Rohan is also coming. He'll call you Hey man, I'm 10 minutes away. I'll call you when I reach huh?",
+   "transcript": "Hello, hey man, I'm five minutes away. I'll call you when I'm close door. Call me please Okay, but you don't need to call me again. Just ring the bell. No, no, I have to call you I have to call you. What do you mean you have to call me? Just ring the doorbell? No, I'll call you I'll call you hello. How you feeling about what about opening the door door? I'm two minutes away I'm not going to make small talk about opening my door [name], I hope you're ready man ready to open the door I'll call you when I'm one minute away. Can you just ring the bell? I'm under your building now. I think you should start moving towards the door. Why are you not ringing the bell? I'm outside your house now. Why haven't you opened the door? Can you just ring the doorbell? Okay, dude, I'll ring the bell Okay, son, what's up? Why won't you ring the bell? Did you just speak through the bell? Why did you want me to ring the bell so bad? Because I wanted to show off my cubo video Dobel Pro. Every time someone rings the bell I get a video call and I can even talk to them clearly But you won't let me show off because you just keep calling me on my phone. It's a nice bell man It's a nice bell. Thank you man. This is all I wanted. By the way, [name] is also coming. He'll call you Hey man, I'm 10 minutes away. I'll call you when I reach huh?",
    "asset": "1462167106056325",
    "sample_views": {
     "all": 29,
@@ -10299,7 +10339,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Opinions MAGENG",
+   "transcript": "",
    "asset": "1323906797467619",
    "sample_views": {
     "all": 30,
@@ -10345,18 +10385,21 @@
    "still": "videos/1526726438372330/still02_1s.jpg",
    "hook_text": "Lost your keys again?",
    "headline": "Go Keyless with Smart Door Locks by Hero Group",
-   "body": "{{product.brand}}",
+   "body": "",
    "link_description": "",
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "We're back in shape.",
+   "transcript": "",
    "asset": "1526726438372330",
    "sample_views": {
     "video": 13
    },
    "product_key": "smart_lock",
-   "city": null
+   "city": null,
+   "unfilled": [
+    "body"
+   ]
   },
   "1158325139855724": {
    "brand": "B",
@@ -10450,7 +10493,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Opinions MAGENG",
+   "transcript": "",
    "asset": "1323906797467619",
    "sample_views": {
     "video": 21
@@ -10500,7 +10543,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "ব� wasabai ko... Jhi? 3287 Hi everyone, I am... Who? Ek chai pina ki phursat nahi mil rahi hai, yaar. Ja p어, otp phool wala phool wala aare hai... I want to rip my doorbell out! So that is exactly what I did. And replaced my regular doorbell with this super cool and smart video doorbell and an even more stylish door lock from Qubo. So now whenever my doorbell rings, I get a video call on my phone, wherever I am! And I can see darwaze pe kaun hai, वे लाजिरमा है interesting जावारता खाओई थ Kristin त возмान पर शुरौ णे क्रम सब्मज़िक लोसाभरखी बाती नहीं और तो 這र्में। � LOL हाउ इंदू टटार। स喔 साही ही कासा था त enlightenment ये ही Rabbi हाई अभी 對्गाश है सोबकी केולם लेल अबिं्कर् काशाई आँप Avec",
+   "transcript": "ব� wasabai ko... Jhi? 3287 Hi everyone, I am... Who? Ek chai pina ki phursat nahi mil rahi hai, yaar. Ja p어, otp phool wala phool wala aare hai... I want to rip my doorbell out! So that is exactly what I did. And replaced my regular doorbell with this super cool and smart video doorbell and an even more stylish door lock from Qubo. So now whenever my doorbell rings, I get a video call on my phone, wherever I am! And I can see darwaze pe kaun hai, वे लाजिरमा है interesting जावारता खाओई थ [name] त возмान पर शुरौ णे क्रम सब्मज़िक लोसाभरखी बाती नहीं और तो 這र्में। � LOL हाउ इंदू टटार। स喔 साही ही कासा था त enlightenment ये ही Rabbi हाई अभी 對्गाश है सोबकी केולם लेल अबिं्कर् काशाई आँप Avec",
    "asset": "2150843205512336",
    "sample_views": {
     "video": 22
@@ -10551,7 +10594,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Sponsor",
+   "transcript": "",
    "asset": "1579443713377183",
    "sample_views": {
     "video": 23
@@ -10914,7 +10957,7 @@
    "row": "V3",
    "tags": {
     "row": "V3",
-    "face": "celebrity_named",
+    "face": "actor_model",
     "founder_evidence": "",
     "hook": "problem",
     "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
@@ -10945,7 +10988,7 @@
    "still": "videos/1756662012082062/still02_1s.jpg",
    "hook_text": "Jo pollution aapke aas-paas hai na, it's much worse than this smoke.",
    "headline": "",
-   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert Rajiv Makhni highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
+   "body": "Indian air requires serious engineering, not generic solutions. That’s why we built Qubo Smart Air Purifiers specifically for Indian air. As tech expert [name] highlights, peak winter pollution is coming—and standard purifiers simply can't keep up. Qubo delivers higher CADR performance, dual pre-filters to protect your HEPA filter, and AI Sense that automatically turns ON when pollution spikes and OFF when clean.",
    "link_description": "",
    "cta": "See details",
    "destination": "web",
