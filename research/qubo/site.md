@@ -77,7 +77,7 @@ Fetched 11 Dec 2026 with curl through the session proxy (text taken from the HTM
 - https://www.quboworld.com/products/q450-air-purifier-q450-filter-combo and its `.js` (landing page of 1803739257598711 and 1012873784508088): `.js` ₹9,990 (₹19,990); True HEPA 13; filter life "Up to 9,000 Hrs"; "Warranty 1 Year".
 
 ### How the new ads differ from the site
-- **"2 Years" on three combo cards**: the Q450 pages give a 1-year warranty and a filter life of up to 9,000 hours, which is about 375 days of non-stop running, so two years of filters holds only if the unit runs under about 12 hours a day (an inference; the page does not say it). The card text does not define "covered for 2 years".
+- **"2 Years" on three combo cards**: the Q450 pages give a 1-year warranty and a filter life of up to 9,000 hours, which is about 375 days of non-stop running per filter, so the unit's filter plus the extra one could cover roughly two years (an inference; the page does not say it and the figure depends on fan speed). The card text does not define "covered for 2 years", and a reader may take it for a warranty, which the page gives as 1 year.
 - **"Save up to ₹3,000 when you buy both"**: the combo's product data shows ₹9,990 against a list price of ₹19,990 (a ₹10,000 gap); no ₹3,000 base price is stated by the ad or the page.
 - **Doorbell "in 30 minutes"**: not on the doorbell page; the page promises free installation in 70+ cities. "No Damage or Wiring" is echoed only by a customer line about walls.
 - **Doorbell "Free Installation*"**: the asterisk has no terms on the card; the page says the offer applies in listed cities.
