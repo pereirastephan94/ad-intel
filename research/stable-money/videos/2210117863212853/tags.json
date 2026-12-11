@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Sab ka favourite notification, salary credit ho gayi.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c26",
+    "product": "Fixed deposits for an emergency fund, 8.5%",
+    "one_line": "A man says salary credits are at risk from AI layoffs, argues for a 6-month emergency fund, and says an 8.5% FD beats a 2.5% savings account.",
+    "script_twin": "1183035321241748",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

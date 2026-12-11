@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Bro, tune FD book kari kya?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c28",
+    "product": "Recurring deposit with top-up and pause",
+    "one_line": "Two colleagues: one says book an FD now while rates are high, the other has no lump sum, so he explains RD as an SIP for fixed deposits, with top-up and pause.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

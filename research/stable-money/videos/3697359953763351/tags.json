@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Market mein itne saare travel credit cards aage hi hai, lekin aaj ek underrated card ki baat karte hai, jisme kaafi useful travel benefits hai.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c25",
+    "product": "FD-backed credit card, 8 lounge visits, 0 forex",
+    "one_line": "A man at a desk pitches an FD-backed travel card with 8 free lounge visits, 0 forex markup and 0.5% cashback, issued against an FD earning 8.5%.",
+    "script_twin": "1160839086861874",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

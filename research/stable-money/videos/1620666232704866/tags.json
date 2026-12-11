@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Aapke account mein kuch idle paise pade hain, jo na invest ho rahe hain, na use ho rahe hain.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c31",
+    "product": "Bonds, 9 to 12% fixed returns",
+    "one_line": "A woman says idle money loses value, then pitches Stable Money bonds at up to 12% fixed returns with monthly payout, same-day sale before 2 pm and no exit fee.",
+    "script_twin": "1752268299241939",
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face"
+    ],
+    "human_checked": false
+  }
+}

@@ -53,6 +53,93 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass)",
+  "text": "Aapko pata hai, aapka agla bada kharcha kya hai? Kaunsa naya phone lena hai? Next trip pe kahan jaana hai? Lekin in sab ke liye save kaise karna hai? Iske baare mein nahi socha hoga. Ek simple solution. Recurring deposit. Jaise mutual fund mein SIP hota hai, waise hi fixed deposit mein RD hota hai. Ek fixed amount har month automatically invest hota hai. Fixed returns milte hain. Aur jab goal aata hai, toh paisa ready hota hai. Maine apni RD set ki hai Stable Money app pe. Yahan alag-alag RBI regulated banks ke RD rates ko compare karo aur best rate mein book karo. [?] 5 lakh tak ka paisa yahan pe insured hai, per bank. Aur zaroorat pade toh withdraw karne ka option bhi hai. Aap bhi Stable Money abhi download karo aur apne goals ke liye save karna start karo.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "Aapko pata hai, aapka agla bada kharcha kya hai?"
+   },
+   {
+    "start": 3,
+    "end": 5,
+    "text": "Kaunsa naya phone lena hai?"
+   },
+   {
+    "start": 5,
+    "end": 7,
+    "text": "Next trip pe kahan jaana hai?"
+   },
+   {
+    "start": 7,
+    "end": 9,
+    "text": "Lekin in sab ke liye save kaise karna hai?"
+   },
+   {
+    "start": 9,
+    "end": 11,
+    "text": "Iske baare mein nahi socha hoga."
+   },
+   {
+    "start": 11,
+    "end": 13,
+    "text": "Ek simple solution."
+   },
+   {
+    "start": 13,
+    "end": 14,
+    "text": "Recurring deposit."
+   },
+   {
+    "start": 14,
+    "end": 18,
+    "text": "Jaise mutual fund mein SIP hota hai, waise hi fixed deposit mein RD hota hai."
+   },
+   {
+    "start": 18,
+    "end": 22,
+    "text": "Ek fixed amount har month automatically invest hota hai."
+   },
+   {
+    "start": 22,
+    "end": 24,
+    "text": "Fixed returns milte hain."
+   },
+   {
+    "start": 24,
+    "end": 26,
+    "text": "Aur jab goal aata hai, toh paisa ready hota hai."
+   },
+   {
+    "start": 26,
+    "end": 29,
+    "text": "Maine apni RD set ki hai Stable Money app pe."
+   },
+   {
+    "start": 29,
+    "end": 35,
+    "text": "Yahan alag-alag RBI regulated banks ke RD rates ko compare karo aur best rate mein book karo. [?]"
+   },
+   {
+    "start": 35,
+    "end": 38,
+    "text": "5 lakh tak ka paisa yahan pe insured hai, per bank."
+   },
+   {
+    "start": 38,
+    "end": 41,
+    "text": "Aur zaroorat pade toh withdraw karne ka option bhi hai."
+   },
+   {
+    "start": 41,
+    "end": 46,
+    "text": "Aap bhi Stable Money abhi download karo aur apne goals ke liye save karna start karo."
+   }
+  ],
+  "note": "Whisper segments before 29 s are timed in fixed 2 to 3 s steps, so the times there are approximate."
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "آپ کو پتے آپ کا اگلہ بڑا کرشا کہہ ہے کونسہ نے یا فون لینہ ہے نیکс Trip کہاں جانہ ہے لیکن ان سپ کے لئے سیف کیسے کرنا اس کے بارے میں نہیں سوچھا ہوگا ایک سمپل سالیشہ ہے Recurring Deposit جس میں Mutual Fund میں SIP ہوتا ہے ویسے ہی 6 Deposit میں RD ہوتا ہے ایک 6 Jamount ہر منط اوٹمیٹیکل اینویسٹ ہوتا ہے 6 Ritants ملکہ ہے اور جب گول آتا ہے تو پیسہ ریڈی ہوتا ہے میں نے اپنی RD سیٹ کری ہے یہاں الغلگ RBI Regulated Bank RD Reached کو کمپیل کرو اور بسٹ ریٹ میں بک کرو 5 Lakh Taka Pesa یہاں پہنشورد ہے پر بیک اور ضرورت پڑے تو ویجو کرنے کا اپسن دی ہیں آپ بھی Stable Mania بڑا ویجو کرو اور اپنے گولس کے لئے سیف کنہ start",
   "segments": [

@@ -30,10 +30,10 @@
  ],
  "transcript": {
   "language": "hinglish (roman, second pass)",
-  "text": "Sab ka favourite notification, salary credit ho gayi. Par sach bolu to aaj kal yeh notification khatre mein hai. AI ki wajhe se kaafi logu ki job uncertain ho gayi hai. Microsoft, Canva, Oracle jaise badi-badi companies ne recently hazaaro layoffs announced ki. Isliye abhi yeh sabse zaroori cheez hai, emergency fund. Kam se kam aapke 6 maine ki salary je tna. Matlab, agar aapki salary 50,000 rupay hai, to emergency fund kam se kam 3 lakh rupay tkaka hona chahi hai. Problem yeh hai ki zyadadar log yeh paise sa savings account mein rakhte hai. Aur wahan milta kya hai 2.5% यानि 3 लाग पे साल कास सिव 7,500 रूपे वही 3 लाग अगर FD में हो 8% पर येर पे तो 24,000 रूपे होते हैं वही पैसा बैंक में ही इंवेस्ते हैं लेकिन तीन दुना इंटरस और हाई इंटरस FD के ले आप स्टेपल मनी आप यूस कर सकते हूं यहां 8.5% कि FD मिल सकती हैं और FD सीदा RBI Regulated Banks में book होती हैं और 5 Lakh रूपे दक DICG से इंशॉर्ट पर बैंक सबकुच अबसे मैनेज होता हैं 5 मिनिट में दिजिकली book न नया bank account न कोई form और emergency fund के ले सबसे इंपूर्टन बात आप इस app से ही FD विड्रूओ कर सकते हो और पैसा सीदा आपके बैंक अकाँट में आजायगा. तो अपने एमर्जनसी फंड को सेवींग अकाँट से एफडे में मूव करो. स्टेपल मनी ड़ाउलोड नहीं.",
+  "text": "Sab ka favourite notification, salary credit ho gayi. Par sach bolu to aaj kal yeh notification khatre mein hai. AI ki wajah se kaafi logon ki job uncertain ho gayi hai. Microsoft, Canva, Oracle jaise badi-badi companies ne recently hazaaron layoffs announce ki. Isliye abhi sabse zaroori cheez hai, emergency fund. Kam se kam aapki 6 mahine ki salary jitna. Matlab, agar aapki salary 50,000 rupay hai, to emergency fund kam se kam 3 lakh rupay hona chahiye. Problem yeh hai ki zyadatar log yeh paise savings account mein rakhte hain. Aur wahan milta kya hai, 2.5%. Yaani 3 lakh pe saal ka sirf 7,500 rupay. Wahi 3 lakh agar FD mein ho, 8% pe, ek saal mein toh 24,000 rupay hote hain. Wahi paisa bank mein hi invest hota hai, lekin teen guna interest. Aur high interest FD ke liye aap Stable Money app use kar sakte ho. Yahan 8.5% ki FD mil sakti hai, aur FD seedha RBI regulated banks mein book hoti hai aur 5 lakh rupay tak DICGC se insured hota hai, per bank. Sab kuch app se manage hota hai, 5 minute mein digitally book, na naya bank account na koi form. Aur emergency fund ke liye sabse important baat, aap isi app se FD withdraw kar sakte ho aur paisa seedha aapke bank account mein aa jayega. Toh apne emergency fund ko saving account se FD mein move karo. Stable Money download karo.",
   "segments": [
    {
-    "start": 0.0,
+    "start": 0,
     "end": 2.3,
     "text": "Sab ka favourite notification, salary credit ho gayi."
    },
@@ -45,92 +45,92 @@
    {
     "start": 4.7,
     "end": 7.3,
-    "text": "AI ki wajhe se kaafi logu ki job uncertain ho gayi hai."
+    "text": "AI ki wajah se kaafi logon ki job uncertain ho gayi hai."
    },
    {
     "start": 7.3,
     "end": 11.7,
-    "text": "Microsoft, Canva, Oracle jaise badi-badi companies ne recently hazaaro layoffs announced ki."
+    "text": "Microsoft, Canva, Oracle jaise badi-badi companies ne recently hazaaron layoffs announce ki."
    },
    {
     "start": 11.7,
     "end": 14.0,
-    "text": "Isliye abhi yeh sabse zaroori cheez hai, emergency fund."
+    "text": "Isliye abhi sabse zaroori cheez hai, emergency fund."
    },
    {
     "start": 14.0,
     "end": 16.2,
-    "text": "Kam se kam aapke 6 maine ki salary je tna."
+    "text": "Kam se kam aapki 6 mahine ki salary jitna."
    },
    {
     "start": 16.2,
     "end": 21.0,
-    "text": "Matlab, agar aapki salary 50,000 rupay hai, to emergency fund kam se kam 3 lakh rupay tkaka hona chahi hai."
+    "text": "Matlab, agar aapki salary 50,000 rupay hai, to emergency fund kam se kam 3 lakh rupay hona chahiye."
    },
    {
     "start": 21.0,
     "end": 24.4,
-    "text": "Problem yeh hai ki zyadadar log yeh paise sa savings account mein rakhte hai."
+    "text": "Problem yeh hai ki zyadatar log yeh paise savings account mein rakhte hain."
    },
    {
     "start": 24.4,
     "end": 26.4,
-    "text": "Aur wahan milta kya hai 2.5%"
+    "text": "Aur wahan milta kya hai, 2.5%."
    },
    {
     "start": 26.4,
     "end": 29.2,
-    "text": "यानि 3 लाग पे साल कास सिव 7,500 रूपे"
+    "text": "Yaani 3 lakh pe saal ka sirf 7,500 rupay."
    },
    {
     "start": 29.2,
     "end": 33.1,
-    "text": "वही 3 लाग अगर FD में हो 8% पर येर पे तो 24,000 रूपे होते हैं"
+    "text": "Wahi 3 lakh agar FD mein ho, 8% pe, ek saal mein toh 24,000 rupay hote hain."
    },
    {
     "start": 33.1,
     "end": 35.6,
-    "text": "वही पैसा बैंक में ही इंवेस्ते हैं लेकिन तीन दुना इंटरस"
+    "text": "Wahi paisa bank mein hi invest hota hai, lekin teen guna interest."
    },
    {
     "start": 35.6,
     "end": 38.5,
-    "text": "और हाई इंटरस FD के ले आप स्टेपल मनी आप यूस कर सकते हूं"
+    "text": "Aur high interest FD ke liye aap Stable Money app use kar sakte ho."
    },
    {
     "start": 38.5,
     "end": 43.4,
-    "text": "यहां 8.5% कि FD मिल सकती हैं और FD सीदा RBI Regulated Banks में book होती हैं"
+    "text": "Yahan 8.5% ki FD mil sakti hai, aur FD seedha RBI regulated banks mein book hoti hai"
    },
    {
     "start": 43.4,
     "end": 45.9,
-    "text": "और 5 Lakh रूपे दक DICG से इंशॉर्ट पर बैंक"
+    "text": "aur 5 lakh rupay tak DICGC se insured hota hai, per bank."
    },
    {
     "start": 45.9,
     "end": 50.2,
-    "text": "सबकुच अबसे मैनेज होता हैं 5 मिनिट में दिजिकली book न नया bank account न कोई form"
+    "text": "Sab kuch app se manage hota hai, 5 minute mein digitally book, na naya bank account na koi form."
    },
    {
     "start": 50.2,
     "end": 54.0,
-    "text": "और emergency fund के ले सबसे इंपूर्टन बात आप इस app से ही FD विड्रूओ कर सकते हो"
+    "text": "Aur emergency fund ke liye sabse important baat, aap isi app se FD withdraw kar sakte ho"
    },
    {
     "start": 54.0,
     "end": 56.0,
-    "text": "और पैसा सीदा आपके बैंक अकाँट में आजायगा."
+    "text": "aur paisa seedha aapke bank account mein aa jayega."
    },
    {
     "start": 56.0,
     "end": 58.8,
-    "text": "तो अपने एमर्जनसी फंड को सेवींग अकाँट से एफडे में मूव करो."
+    "text": "Toh apne emergency fund ko saving account se FD mein move karo."
    },
    {
     "start": 58.8,
     "end": 60.0,
-    "text": "स्टेपल मनी ड़ाउलोड नहीं."
+    "text": "Stable Money download karo."
    }
   ]
  },

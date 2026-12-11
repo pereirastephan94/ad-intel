@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Sir, mujhe 1 lakh ki 3 FD book karani hai.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "SM-c27",
+    "product": "FD laddering, 8.5% FDs",
+    "one_line": "Two men in a bank branch: one wants three FDs, the other explains FD laddering, then says the bank offers 7% while Stable Money gives 8.5%.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}
