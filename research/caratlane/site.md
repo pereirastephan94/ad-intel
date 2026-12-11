@@ -65,3 +65,10 @@ Not read: the home page (landing of 1721003099623947) was read on 10 Dec only; t
 | Gold gemstone studs, gifting line, no offer in the ad | latest designs, 230 designs, all first 20 on the 50% offer | 1 catalogue card |
 
 Site only, in none of the 31 ads: eGold, the Treasure Chest scheme, Try at Home appointments, gold rate pages, the 15-day return, lifetime exchange and 1-year warranty lines. None of the 31 ad texts mentions returns, exchange, warranty, hallmark or certification; 27 end on "*TCA".
+
+## Re-read on 11 Dec 2026, for the new Dhruva ad (32 ads)
+The pull added one catalogue ad, 4792251427728797, which lands on https://www.caratlane.com/jewellery/dhruva+by+caratlane.html (utm_campaign ACQ_Dhruva_MT). Read the same way as above (plain curl through the session proxy, HTTP 302 to the US host, India page read from the body):
+- Page title "Dhruva By CaratLane - 73-Facet Diamond Jewellery Collection", 110 designs. The first 20 pieces are 14 KT and 18 KT diamond studs, rings, necklaces, bracelets and drop earrings; each carries the offer text "Flat 50% off on Making Charges", 26 Nov to 27 Dec 2026.
+- Prices of the first 20: list ₹83,174 to ₹16,03,263; none under ₹25,000 and 19 of 20 at ₹1 lakh or more. Offer price against list: 1.1 to 3.8 percent below (median 1.75), against 1.6 to 15.6 percent (median 6.5) on the main 50% page. The size of the cut is small because making charges are a small share of a high-value piece.
+- No "extra 25%" and no ₹1 lakh threshold appears anywhere in the page data, as on the other pages read. The ad text's "Extra 25% on bill value ₹1 lakh & above" is therefore unconfirmed here too.
+- The ad's card shows small cluster studs on cream paper; the first piece on the page is "Sleek Trail 73 Cuts Diamond Stud Earrings" at ₹1,36,309 list, so the card is not a piece from the first 20 and the page's cheapest listed piece is about ₹83,000. The ad names no piece and no price.

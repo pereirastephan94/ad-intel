@@ -3,7 +3,7 @@
   "items": [
    [
     "Diamond jewellery, flat 50% off making charges",
-    22
+    23
    ],
    [
     "Brand and mood, no offer (Yami film and portrait, cat film)",
@@ -26,7 +26,7 @@
     1
    ]
   ],
-  "note": "22 of 31 ads carry the flat 50% off making charges diamond offer (21 with an extra 25% on ₹1 lakh+ in the text); 3 are brand or mood ads with no offer, 3 sell silver diamond at 20% off, and one each sells unstudded gold (15% off making), 22KT gold (10% off making) and a gifting line with no offer; no ad states a price for a piece and all 31 ads are written up."
+  "note": "23 of 32 ads carry the flat 50% off making charges diamond offer (22 with an extra 25% on ₹1 lakh+ in the text); 3 are brand or mood ads with no offer, 3 sell silver diamond at 20% off, and one each sells unstudded gold (15% off making), 22KT gold (10% off making) and a gifting line with no offer; no ad states a price for a piece and all 32 ads are written up."
  },
  "series": [
   {
@@ -37,9 +37,10 @@
     "29717509097914887",
     "2577128372777645",
     "1355606913287955",
-    "1182609284299485"
+    "1182609284299485",
+    "4792251427728797"
    ],
-   "note": "22 of 31 ads (5 video, 12 catalogue, 4 dynamic creative, 1 single image) carry the offer, started 2026-12-04 to 2026-12-10; 21 also promise an extra 25% on ₹1 lakh+ in the text; 15 of the 17 image ads land on the one offer page. Six ids shown as examples."
+   "note": "23 of 32 ads (5 video, 13 catalogue, 4 dynamic creative, 1 single image) carry the offer, started 2026-12-04 to 2026-12-10; 22 also promise an extra 25% on ₹1 lakh+ in the text; 15 of the 18 image ads land on the one offer page (the new Dhruva card lands on a collection page). Six ids shown as examples."
   },
   {
    "name": "One offer, five text families",
@@ -50,7 +51,7 @@
     "1193229713113663",
     "1726931922156966"
    ],
-   "note": "The same offer runs under Enjoy FLAT 50% OFF (6 ads), Diamond making charges are at FLAT 50% OFF (6), Diamond deal upgraded (3), Diamonds are sparkling brighter (3) and Shine brighter (3); one id per family shown."
+   "note": "The same offer runs under Enjoy FLAT 50% OFF (7 ads), Diamond making charges are at FLAT 50% OFF (6), Diamond deal upgraded (3), Diamonds are sparkling brighter (3) and Shine brighter (3); one id per family shown."
   },
   {
    "name": "Wordless catalogue cards",
@@ -60,9 +61,10 @@
     "2577128372777645",
     "1161727106460622",
     "4597823090497138",
-    "1854161102385264"
+    "1854161102385264",
+    "4792251427728797"
    ],
-   "note": "All 17 catalogue ads show one first card with no text and the placeholder headline {{product.name}}; they split into 5 template families (50% plus 25%: 12, silver 20%: 2, unstudded 15%: 1, 22KT 10%: 1, gifting: 1). Six ids shown as examples."
+   "note": "All 18 catalogue ads show one first card with no text and the placeholder headline {{product.name}}; they split into 5 template families (50% plus 25%: 13, silver 20%: 2, unstudded 15%: 1, 22KT 10%: 1, gifting: 1). Six ids shown as examples."
   },
   {
    "name": "Same file or photograph, two shapes",
@@ -123,7 +125,7 @@
  ],
  "contradictions": [
   {
-   "text": "21 ad texts promise an extra 25% on bills of ₹1 lakh and above; the two c14 files show it on the picture, the videos and the c13 pictures do not, one sibling ad (1985191039531895) leaves it out, and no CaratLane page read on 10 Dec shows it.",
+   "text": "22 ad texts promise an extra 25% on bills of ₹1 lakh and above; the two c14 files show it on the picture, the videos and the c13 pictures do not, one sibling ad (1985191039531895) leaves it out, and no CaratLane page read on 10 and 11 Dec shows it, the Dhruva page included.",
    "ads": [
     "1140734635439378",
     "1075102452284633",
@@ -132,7 +134,8 @@
     "1182609284299485",
     "2622358961510636",
     "1355606913287955",
-    "1492548969635075"
+    "1492548969635075",
+    "4792251427728797"
    ]
   },
   {
@@ -210,6 +213,12 @@
    "text": "The gifting ad promises natural diamonds and real gold and carries a 9KT campaign tag, but shows gold studs with a red stone; the latest designs page it links to was not read.",
    "ads": [
     "1854161102385264"
+   ]
+  },
+  {
+   "text": "The Dhruva ad shows a small cluster stud on its card and lands on a collection whose first 20 pieces list from about ₹83,000 up, with the 50% making-charge offer only 1.1 to 3.8 percent below list.",
+   "ads": [
+    "4792251427728797"
    ]
   }
  ]
