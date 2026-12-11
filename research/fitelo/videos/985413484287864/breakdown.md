@@ -4,8 +4,9 @@
 - Length, shape: 55.4 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: expert to camera with b-roll cutaways and an end card
-- Ads using it: 1, earliest start 2026-12-02, total copies 2; links:
+- Ads using it: 2, earliest start 2026-12-02, total copies 3; links:
   - https://www.facebook.com/ads/library/?id=1174228541777322
+  - https://www.facebook.com/ads/library/?id=1455235972939855
 
 ## Script (verbatim)
 Second-pass transcript (small model). Devanagari lines (24.7 s on) are romanised by me from the sound and captions [?].
@@ -67,6 +68,8 @@ Measured by software, not heard, so genre and track cannot be named. 26 cuts (4.
 
 ## Offer and call to action
 Spoken: book your consultation to join Fitelo now; guaranteed weight loss, starting at 60 rupees per day. Button "Book now", headline "Trusted by 2 Lakh+ Indians", link description "Fitelo By Dietitian Mac Singh", landing https://wellness.fitelo.co/v31/. Ad text: "INDIA'S BIGGEST WEIGHT-LOSS OFFER IS HERE! 🔥 / 🎁 Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! 💪✨ / Because weight loss isn't just about following a diet. 🥗 / It's about having the right plan for your health, habits & lifestyle. ❤️ / With Fitelo, you get: / ✅ Personalised weight-loss plan 🎯 / ✅ 1-on-1 dietitian guidance 👩‍⚕️ / ✅ Expert coaching & support 🤝 / ✅ Movement, yoga & fitness support 🧘‍♀️🏃‍♂️ / ✅ Progress tracking through the Fitelo app 📱📈 / 🌍 Trusted by 2 lakh+ Indians across 70+ countries! 🇮🇳 / 🎯 10X CASHBACK is available for the first 100 customers only! ⏳🔥 / Ready to start doing weight loss differently? 💯 / 👉 Book your consultation now! 📲" (same on every ad in this batch that uses it). The ad text sells 10X CASHBACK for the first 100; the video sells ₹60 a day. The same footage runs with a different opening line in 1855544622534781.
+
+Added ad 1455235972939855 (start 2026-12-09, 1 copy): headline "Trusted by 2 Lakh+ Indians", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (shortened): "INDIA’S BIGGEST WEIGHT-LOSS OFFER IS HERE! / / Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! / / Because weight loss isn’t just about following a diet. / It’s about having the right plan for your health, habits & lifestyle. / / With Fitelo, you get: / / Personalised weight-loss plan / 1-on-1 ..."
 
 ## Why it may work, and where it is weak
 May draw attention:

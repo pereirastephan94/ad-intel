@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "As a doctor, main pure din patients ke saath surgeries mein busy rehta hoon.",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c99",
+    "product": "Personal training programme, 10X cashback offer",
+    "one_line": "A man who says he is a doctor reports body fat 30% to 24% and 12 reps with 20 kg dumbbells after Fitelo's personal training programme (no kilos or timeframe), then a presenter pitches 10X cashback for the first 100.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

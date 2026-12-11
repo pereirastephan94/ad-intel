@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "XL se Medium size in just 25 days.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "ai_or_stock",
+    "concept_id": "FT-c102",
+    "product": "New Year weight-loss plan from 1800 rupees a month",
+    "one_line": "A narrator tells a student's story over a blurred photo and stock clips: XL to M and 7.4 kg in 25 days with canteen meals, then 'lose up to 5 kg by New Year' from 1800 rupees a month.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

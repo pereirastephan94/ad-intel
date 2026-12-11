@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "celebrity_named",
+    "founder_evidence": "ad text names a public figure as trusting Fitelo; no frame, caption or lower-third in the video ties the name to the presenter's face",
+    "hook": "question",
+    "hook_text": "Weight loss karna hai, but can't quit rice and roti?",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "FT-c96",
+    "product": "Weight-loss diet plan, 100% cashback promise",
+    "one_line": "A presenter asks if you can't quit rice and roti, a customer says she went from 78 to 62 (no unit, no timeframe) eating rice throughout, then '100% cashback, free mein weight loss'.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

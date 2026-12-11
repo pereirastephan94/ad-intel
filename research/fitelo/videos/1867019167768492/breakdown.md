@@ -4,8 +4,9 @@
 - Length, shape: 58.0 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: two-person skit on a sofa, then a Body Map graphic and a price card
-- Ads using it: 1, earliest start 2026-12-09, total copies 1; links:
+- Ads using it: 2, earliest start 2026-12-09, total copies 3; links:
   - https://www.facebook.com/ads/library/?id=4769930746562039
+  - https://www.facebook.com/ads/library/?id=1205162661843867
 
 ## Script (verbatim)
 Roman-script reading of the second-pass Whisper (medium) transcript. Where the machine wrote Devanagari I romanised it from sound and captions and marked doubts [?]. Lines are not assigned to speakers because nothing on screen shows who is talking.
@@ -66,6 +67,8 @@ Measured by software, not heard, so the genre and track cannot be named. 23 cuts
 The viewer is asked to book a consultation (button "Book now"); the video offers a plan from ₹1800 a month and "up to 5 kg by New Year". The ad text lists "1000+ experienced coaches", a customised diet plan, "1000+ healthy recipes" and "Multiple cheat meals" and names no price or cashback.
 Button "Book now"; headline "Book Your Consultation Now!"; landing https://wellness.fitelo.co/weightloss-with-fitelo/.
 Ad text: "Achieve your fitness goals with Fitelo's customised diet plan  👇 / Transformation is possible with Fitelo's 👇 / ✔️ 1000+ experienced coaches / 🍱 Customised diet plan / 🍲 1000+ healthy recipes / 🍔 Multiple cheat meals / And more! 🤩 / Click Book Now to get diet plan details 👉"
+
+Added ad 1205162661843867 (start 2026-12-11, 2 copies): headline "Book Your Consultation Now!", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (shortened): "Achieve your fitness goals with Fitelo's customised diet plan / / Transformation is possible with Fitelo's / / 1000+ experienced coaches / Customised diet plan / 1000+ healthy recipes / Multiple cheat meals / And more! / / Click Book Now to get diet plan details "
 
 ## Why it may work, and where it is weak
 Strengths:

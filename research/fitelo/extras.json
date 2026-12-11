@@ -3,11 +3,11 @@
   "items": [
    [
     "Weight-loss coaching with a cashback offer or prize",
-    30
+    34
    ],
    [
     "Body Map Review at ₹199",
-    28
+    30
    ],
    [
     "Fitelo smart scale at ₹949, ₹960 or ₹999",
@@ -19,7 +19,7 @@
    ],
    [
     "Weight-loss plans from ₹1800 a month or ₹60 a day",
-    20
+    24
    ],
    [
     "Weight loss with a 100% money-back guarantee",
@@ -27,10 +27,10 @@
    ],
    [
     "Weight-loss coaching, no offer in the creative",
-    12
+    13
    ]
   ],
-  "note": "Thirty of 138 ads sell weight-loss coaching with a cashback offer or prize, twenty-eight the ₹199 Body Map Review, thirty-six the smart scale (twenty-one at ₹949, five at ₹960 or ₹999 on 11 December, and the earlier ₹999 ads), and the other forty-four sell plans from ₹1800 a month or ₹60 a day (twenty), plans up to 30% off (seven), a 100% money-back guarantee (five) or coaching with no offer in the creative (twelve)."
+  "note": "Thirty-four of 149 ads sell weight-loss coaching with a cashback offer or prize, thirty the ₹199 Body Map Review, thirty-six the smart scale (twenty-one at ₹949, five at ₹960 or ₹999 on 11 December, and the earlier ₹999 ads), and the other forty-nine sell plans from ₹1800 a month or ₹60 a day (twenty-four), plans up to 30% off (seven), a 100% money-back guarantee (five) or coaching with no offer in the creative (thirteen)."
  },
  "series": [
   {
@@ -175,13 +175,41 @@
    "note": "The first customer testimonial to carry the money-back claim in speech and on the end card; the earlier ones (c51, c52) were a skit and a voiceover."
   },
   {
-   "name": "Same Body Map text, three creatives",
+   "name": "Same Body Map text, five creatives",
    "ads": [
     "2193363178212994",
     "1666542261852259",
-    "944394641687812"
+    "944394641687812",
+    "3087798818278235",
+    "1664895198719786"
    ],
-   "note": "One \"Struggling to Lose Weight? ... ₹199\" text runs over an image, a doctor video on men's belly fat and a skit video; only the skit says the first 100."
+   "note": "One \"Struggling to Lose Weight? ... ₹199\" text runs over an image, a doctor video on men's belly fat, a skit video, a BMI 30+ video and an 85-second costume skit; the BMI video and the skit add the ₹499 to ₹199 card, and only the first skit says the first 100 in the same breath as the price."
+  },
+  {
+   "name": "Narrator story over photos, 25 days",
+   "ads": [
+    "1931934337774472",
+    "2685987351863777"
+   ],
+   "note": "A narrator names a customer, gives a start weight or size, a plan built around her schedule and a result in 25 days (7.1 kg and 7.4 kg), over photos and stock clips with no one speaking."
+  },
+  {
+   "name": "Same ₹1800 a month card under 10X text",
+   "ads": [
+    "1845183466629488",
+    "1513844857309096"
+   ],
+   "note": "Both videos end on the 'India's No. 1 Weight loss plan / ₹1800 /MONTHLY' card while the ad text sells 10X cashback for the first 100."
+  },
+  {
+   "name": "Presenter, customer, pointing man",
+   "ads": [
+    "1815313633133387",
+    "1845183466629488",
+    "2003910090996121",
+    "1513844857309096"
+   ],
+   "note": "A presenter opens, a customer gives a result with no unit or no timeframe in the middle, and the grey-haired man closes on a button or a price card."
   }
  ],
  "contradictions": [
@@ -389,6 +417,31 @@
    "ads": [
     "1162492456181198",
     "1205945098658688"
+   ]
+  },
+  {
+   "text": "The customer says the money she paid came back (a refund), the cheque photo says 10X cashback winner, the ad text says 10X for the first 100 and the card says from ₹1800 a month.",
+   "ads": [
+    "1513844857309096"
+   ]
+  },
+  {
+   "text": "The voice promises 100% cashback and 'free mein weight loss' while the ad text names a public figure and a customer and carries no offer.",
+   "ads": [
+    "1815313633133387"
+   ]
+  },
+  {
+   "text": "A narrator says 7.1 kg and 7.4 kg were lost in 25 days (about 8 kg per four weeks), where the small print on screen says a typical user loses 2-3 kg in 4 weeks; the second ad then promises 'up to 5 kg by New Year'.",
+   "ads": [
+    "1931934337774472",
+    "2685987351863777"
+   ]
+  },
+  {
+   "text": "Body fat 30% to 24% and a doctor's claim are the whole result; no kilos or timeframe are given, over ad text that sells 10X cashback and a diet plan.",
+   "ads": [
+    "2003910090996121"
    ]
   }
  ]

@@ -4,8 +4,9 @@
 - Length, shape: 68.9 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: expert to camera reacting to an on-screen comment, customer tile montage, end card
-- Ads using it: 1, earliest start 2026-12-02, total copies 2; links:
+- Ads using it: 2, earliest start 2026-12-02, total copies 3; links:
   - https://www.facebook.com/ads/library/?id=1135138142616004
+  - https://www.facebook.com/ads/library/?id=1479177427728865
 
 ## Script (verbatim)
 Second-pass transcript (small model). Devanagari lines (29.6 s on) are romanised by me [?]. The comment text is read from the on-screen screenshot.
@@ -69,6 +70,8 @@ Measured by software, not heard, so genre and track cannot be named. 18 cuts (2.
 
 ## Offer and call to action
 No spoken CTA or price. Button "Book now", headline "Trusted by 2 Lakh+ Indians", link description "Fitelo By Dietitian Mac Singh", landing https://wellness.fitelo.co/v31/. Ad text: "INDIA'S BIGGEST WEIGHT-LOSS OFFER IS HERE! 🔥 / 🎁 Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! 💪✨ / Because weight loss isn't just about following a diet. 🥗 / It's about having the right plan for your health, habits & lifestyle. ❤️ / With Fitelo, you get: / ✅ Personalised weight-loss plan 🎯 / ✅ 1-on-1 dietitian guidance 👩‍⚕️ / ✅ Expert coaching & support 🤝 / ✅ Movement, yoga & fitness support 🧘‍♀️🏃‍♂️ / ✅ Progress tracking through the Fitelo app 📱📈 / 🌍 Trusted by 2 lakh+ Indians across 70+ countries! 🇮🇳 / 🎯 10X CASHBACK is available for the first 100 customers only! ⏳🔥 / Ready to start doing weight loss differently? 💯 / 👉 Book your consultation now! 📲" (same on every ad in this batch that uses it). The ad text sells 10X CASHBACK for the first 100; the video has no cashback line.
+
+Added ad 1479177427728865 (start 2026-12-09, 1 copy): headline "Trusted by 2 Lakh+ Indians", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (shortened): "INDIA’S BIGGEST WEIGHT-LOSS OFFER IS HERE! / / Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! / / Because weight loss isn’t just about following a diet. / It’s about having the right plan for your health, habits & lifestyle. / / With Fitelo, you get: / / Personalised weight-loss plan / 1-on-1 ..."
 
 ## Why it may work, and where it is weak
 May draw attention:

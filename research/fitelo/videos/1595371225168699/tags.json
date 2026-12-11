@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "BMI 30+ hai aur weight loss baar-baar stuck ho jaata hai?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c98",
+    "product": "Body Map Review consultation, 199 rupees (was 499)",
+    "one_line": "A woman in a white coat lists health risks past BMI 30, asks what if your blocker is different, then sells the Body Map Review: 50+ factors, a blueprint, 499 to 199 for the first 100.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

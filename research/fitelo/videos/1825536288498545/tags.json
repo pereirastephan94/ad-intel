@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Weight loss ke liye sab aage aayenge.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "FT-c101",
+    "product": "Body Map Review consultation, 199 rupees (was 499)",
+    "one_line": "A Roman-court costume skit of petitioners with failed routines and conflicting advice, then a presenter in a Fitelo polo explains Body Map technology and 499 to 199 for the first 100.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

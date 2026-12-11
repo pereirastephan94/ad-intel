@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Celebrities ki tarah 15-20 kgs weight loss karna hai, to yeh video aap ke liye hai.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c97",
+    "product": "Weight-loss plan from 1800 rupees a month",
+    "one_line": "A woman presenter calls out viewers who want 15-20 kg off like celebrities, a customer says 78 kg to 56-57 kg with rice kept in her plan (no timeframe), then a card: plan from 1800 rupees a month.",
+    "script_twin": null,
+    "offer_also": [
+      "cashback"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

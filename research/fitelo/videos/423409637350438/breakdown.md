@@ -4,7 +4,9 @@
 - Length, shape: 50.6 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish with English captions
 - Format: several customers each talking to camera, cut into one story with translated captions
-- Ads using it: 1, earliest start 2026-10-16, total copies 1; link: https://www.facebook.com/ads/library/?id=1461564966113780
+- Ads using it: 2, earliest start 2026-10-16, total copies 2; links:
+  - https://www.facebook.com/ads/library/?id=1461564966113780
+  - https://www.facebook.com/ads/library/?id=1497903715806029
 
 ## Script (verbatim)
 The machine text is Urdu script and garbled except for some English. Lines below are my Roman reading, checked against the English captions (marked "caption"). Speakers change on the cuts and no caption says who says which line, so lines are not assigned.
@@ -51,6 +53,8 @@ Measured by software, not heard, so genre and track cannot be named. 8 cuts (1.5
 
 ## Offer and call to action
 No price or discount. The video asks the viewer to join and "FOLLOW US"; the ad button is "Book now", headline "Unlock a Healthy Lifestyle Today | Fitelo", link description "Fitelo By Dietitian Mac Singh", landing page https://wellness.fitelo.co/v31/ (no utm). Ad text: "Transformation is possible with Fitelo's 👇 / ✔️ 1000+ experienced coaches / 🍱 Customised diet plan / 🍲 1000+ healthy recipes / 🍔 Multiple cheat meals / And more! 🤩 / Enroll now to get the best offers 👉🏻". The offers are not stated.
+
+Added ad 1497903715806029 (start 2026-12-08, 1 copy): headline "Unlock a Healthy Lifestyle Today | Fitelo", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (shortened): "Transformation is possible with Fitelo's / / 1000+ experienced coaches / Customised diet plan / 1000+ healthy recipes / Multiple cheat meals / And more! / / Enroll now to get the best offers "
 
 ## Why it may work, and where it is weak
 Works:

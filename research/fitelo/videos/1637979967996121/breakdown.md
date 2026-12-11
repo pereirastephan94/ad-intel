@@ -4,8 +4,9 @@
 - Length, shape: 42.2 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish (captions); presenter outro in English
 - Format: presenter intro and outro around a captioned customer photo and clip montage
-- Ads using it: 1, earliest start 2026-10-16, total copies 1; links:
+- Ads using it: 2, earliest start 2026-10-16, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=970142368900928
+  - https://www.facebook.com/ads/library/?id=1707353754160665
 
 ## Script (verbatim)
 Machine text is mostly junk and caught only the English outro from 28 s; no intelligible speech from about 5 to 28 s (15.3 s of gaps), so the customer's lines are from captions only.
@@ -60,6 +61,8 @@ Measured by software, not heard, so genre and track cannot be named. 14 cuts (3.
 
 ## Offer and call to action
 Spoken "Book your consultation now"; end card "BOOK NOW"; button "Book now", headline "Lose Weight & Win 10X CASHBACK - Book Now!", landing https://wellness.fitelo.co/v31/. Ad text: "India's Greatest Weight-Loss Offer Is Here! / Get 10X CASHBACK on Fitelo's personalised diet plan! / Amanpreet achieved her fitness goals with Fitelo's customised diet plan / Transformation is possible with Fitelo's / 1000+ experienced coaches; Customised diet plan; 1000+ healthy recipes; Multiple cheat meals / And more! / Limited to the first 100 customers only. / Click Book Now to get diet plan details".
+
+Added ad 1707353754160665 (start 2026-12-09, 1 copy): headline "Lose Weight & Win 10X CASHBACK - Book Now!", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (shortened): "India’s Greatest Weight-Loss Offer Is Here! / / Get 10X CASHBACK on Fitelo’s personalised diet plan! / / [name] achieved her fitness goals with Fitelo's customised diet plan / / Transformation is possible with Fitelo's / / 1000+ experienced coaches / Customised diet plan / 1000+ healthy recipes / Multiple cheat meals / And ..."
 
 ## Why it may work, and where it is weak
 Works:

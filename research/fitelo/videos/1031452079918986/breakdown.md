@@ -4,8 +4,9 @@
 - Length, shape: 54.3 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: presenter intro and outro around a first-person customer testimonial, with b-roll and an offer end card
-- Ads using it: 1, earliest start 2026-10-22, total copies 3; links:
+- Ads using it: 2, earliest start 2026-10-22, total copies 4; links:
   - https://www.facebook.com/ads/library/?id=1449280067157528
+  - https://www.facebook.com/ads/library/?id=1918956622616399
 
 ## Script (verbatim)
 Full script. The 27-38 s stretch was garbled, so I romanised it from sound and captions [?]. From 38 s the main transcript is junk ("read read"), so those lines come from the clean first-pass transcript.
@@ -66,6 +67,8 @@ Measured by software, not heard, so genre and track cannot be named. 17 cuts (3.
 
 ## Offer and call to action
 Spoken "Book your consultation now"; button "Book now", headline "Trusted by 2 Lakh+ Indians", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text: "INDIA'S BIGGEST WEIGHT-LOSS OFFER IS HERE! / Get 10X CASHBACK ... / Trusted by 2 lakh+ Indians across 70+ countries! / 10X CASHBACK is available for the first 100 customers only! / Book your consultation now!" (feature list and middle lines omitted) (the five-point feature list and middle lines omitted)
+
+Added ad 1918956622616399 (start 2026-12-07, 1 copy): headline "Trusted by 2 Lakh+ Indians", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (shortened): "INDIA’S BIGGEST WEIGHT-LOSS OFFER IS HERE! / / Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! / / Because weight loss isn’t just about following a diet. / It’s about having the right plan for your health, habits & lifestyle. / / With Fitelo, you get: / / Personalised weight-loss plan / 1-on-1 ..."
 
 ## Why it may work, and where it is weak
 Works:

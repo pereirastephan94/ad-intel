@@ -4,8 +4,9 @@
 - Length, shape: 42.0 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: presenter opens, two customer-style testimonials, offer end card
-- Ads using it: 1, earliest start 2026-12-02, total copies 1; links:
+- Ads using it: 2, earliest start 2026-12-02, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=1893308352084017
+  - https://www.facebook.com/ads/library/?id=1188447830788348
 
 ## Script (verbatim)
 Second-pass transcript (small model). Lines at 28 s on were in Devanagari and are romanised by me [?]. The caption at 31.4 s ("lekin aaj vo sabse zayda ...") is trusted over the sound.
@@ -60,6 +61,8 @@ Measured by software, not heard, so genre and track cannot be named. 10 cuts (2.
 
 ## Offer and call to action
 No spoken CTA. Button "Book now", headline "Trusted by 2 Lakh+ Indians", link description "Fitelo By Dietitian Mac Singh", landing https://wellness.fitelo.co/v7-in/. Ad text: "Achieve your fitness goals with Fitelo's customised diet plan 👇 / Transformation is possible with Fitelo's 👇 / ✔️ 1000+ experienced coaches / 🍱 Customised diet plan / 🍲 1000+ healthy recipes / 🍔 Multiple cheat meals / And more! 🤩 / Click Book Now to get diet plan details 👉". The ad text has no price or prize; the price (₹60 a day) is in the video only.
+
+Added ad 1188447830788348 (start 2026-12-07, 1 copy): headline "Trusted by 2 Lakh+ Indians", button "Book now", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (shortened): "Achieve your fitness goals with Fitelo's customised diet plan / / Transformation is possible with Fitelo's / / 1000+ experienced coaches / Customised diet plan / 1000+ healthy recipes / Multiple cheat meals / And more! / / Click Book Now to get diet plan details "
 
 ## Why it may work, and where it is weak
 May draw attention:

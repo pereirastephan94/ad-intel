@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Date fix ho gayi hai, but weight nahi lose ho raha hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "ai_or_stock",
+    "concept_id": "FT-c100",
+    "product": "Weight-loss plan, 90 day wedding plan",
+    "one_line": "A narrator tells a bride-to-be's story over photos and stock clips: 73.5 kg to 66.4 kg (7.1 kg) in 25 days on easy snacks and quick meals, then book a consultation; no price.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}
