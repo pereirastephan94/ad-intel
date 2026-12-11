@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Paise aate kisko acche nahi lagte?",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c93",
+    "product": "Weight-loss coaching; ₹16,000 cashback cheque; plans from ₹1800 a month",
+    "one_line": "A medical officer says she went from 100 kg and lost 15 kg in 90 days, shown with a ₹16,000 \"100% cashback\" cheque, then a card: up to 5 kg by New Year from ₹1800 a month.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

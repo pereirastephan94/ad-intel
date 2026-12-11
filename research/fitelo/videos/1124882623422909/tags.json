@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Want to lose 20kg?",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c86",
+    "product": "Weight-loss coaching, 10X cashback offer",
+    "one_line": "A grey-haired presenter asks \"Want to lose 20kg?\", a captioned man says he went from about 102 kg to 79 kg (23.6 kg, no timeframe), then 10X cashback for the first 100.",
+    "script_twin": "2158128178114203",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

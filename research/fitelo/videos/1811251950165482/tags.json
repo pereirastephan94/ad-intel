@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Maine kasam khai thi ki ab koi weight loss plan nahi loongi.",
+    "offer": "other",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c89",
+    "product": "Weight-loss plan, guaranteed or 100% money back",
+    "one_line": "A woman labelled \"Fitelo user\" says she gave in to a guaranteed-weight-loss, money-back offer, lost 13 kg in six months, and the end card repeats \"or 100% MoneyBack\".",
+    "script_twin": null,
+    "offer_also": [
+      "cashback"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

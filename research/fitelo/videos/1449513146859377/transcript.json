@@ -61,6 +61,67 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass, hand-corrected)",
+  "text": "Breaking news! Fitelo smart scale upgrade ho gaya hai. 18 se seedha 25 metrics. Yeh hai Fitelo smart scale 2.0, jo ab upgrade ho chuka hai. Pehle yeh sirf 18 parameters dikhata tha, lekin ab aapko 25 health parameters dikhayega. For example, ab aap muscle mass, body fat percent, visceral fat, metabolic age, water percent aur calories easily track kar sakti hain. Matlab ab sirf weight dekh ke confuse hone ki zaroorat nahi. Iski rating bhi 4.2 on Amazon hai, matlab users bhi trust karte hain. Bas fitness next level ke liye yeh smart scale aapko milega sirf 960 mein [?] Saath mein free dietitian consultation bhi milega. Toh shop now!",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.4,
+    "text": "Breaking news! Fitelo smart scale upgrade ho gaya hai."
+   },
+   {
+    "start": 3.4,
+    "end": 6.1,
+    "text": "18 se seedha 25 metrics."
+   },
+   {
+    "start": 6.1,
+    "end": 10.4,
+    "text": "Yeh hai Fitelo smart scale 2.0, jo ab upgrade ho chuka hai."
+   },
+   {
+    "start": 10.4,
+    "end": 13.3,
+    "text": "Pehle yeh sirf 18 parameters dikhata tha,"
+   },
+   {
+    "start": 13.3,
+    "end": 17.1,
+    "text": "lekin ab aapko 25 health parameters dikhayega."
+   },
+   {
+    "start": 17.1,
+    "end": 26.3,
+    "text": "For example, ab aap muscle mass, body fat percent, visceral fat, metabolic age, water percent aur calories easily track kar sakti hain."
+   },
+   {
+    "start": 26.3,
+    "end": 29.4,
+    "text": "Matlab ab sirf weight dekh ke confuse hone ki zaroorat nahi."
+   },
+   {
+    "start": 29.4,
+    "end": 33.9,
+    "text": "Iski rating bhi 4.2 on Amazon hai, matlab users bhi trust karte hain."
+   },
+   {
+    "start": 33.9,
+    "end": 39.5,
+    "text": "Bas fitness next level ke liye yeh smart scale aapko milega sirf 960 mein [?]"
+   },
+   {
+    "start": 39.5,
+    "end": 42.4,
+    "text": "Saath mein free dietitian consultation bhi milega."
+   },
+   {
+    "start": 42.4,
+    "end": 44.4,
+    "text": "Toh shop now!"
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "BREAKING NEWS, Fitellos Smart Scale, اب Grade Oge Aay, اتار اصدیسیدہ پاچشیس میٹریک یہ ہے Fitellos Smart Scale 2.0 جو اب اب Grade Oge Aay, پہلے یہ صرف 18 פیرمیٹرز دیکھا تھا لیکن اب اب آپ کو 25 Helps Parameters دیکھائے گا اپنے اپنے مسل ماس بوڑی پیٹ پرسینٹ بسکل پیٹ میںٹبولک ٹیچ وقت پرسینٹ اور کالریز ایسی لیٹرک کر سکتی ہو مطلبہ صرف بیٹھ دیکھے کنفیوزوںی کی ضرورت نہیں اس کا ریتیں بھی 4.2 on Amazon مجھلب یوزرز بھی تسٹ کرتے ہیں بس تھی نیکس ٹیڈیس کے لیے یہ اسمت سکل آپ کو ملے گا ترث 960 ay تات لیس پری دیتیشن کنسٹیشن پی ملے گا سو شبناو",
   "segments": [

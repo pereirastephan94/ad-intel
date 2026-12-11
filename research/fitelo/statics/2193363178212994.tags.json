@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "No two bodies are the same.",
+    "offer": "discount",
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "FT-c85",
+    "product": "Body Map Review, Rs 199 (was Rs 499)",
+    "one_line": "A man in a Fitelo polo stands beside \"No two bodies are the same\" and a Body Map Review at 199 rupees, struck from 499, with a 30-minute call.",
+    "script_twin": null,
+    "offer_also": [],
+    "deadline": false
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

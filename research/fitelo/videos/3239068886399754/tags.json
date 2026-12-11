@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "30 din, sirf 30 din mein kitna weight loss ho sakta hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "ai_or_stock",
+    "concept_id": "FT-c94",
+    "product": "Customised diet plan, app download",
+    "one_line": "A voiceover over stock footage asks how much weight you can lose in 30 days, then says a named woman from Canada lost 9 kg and reversed PCOD and thyroid, ending on an app download card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

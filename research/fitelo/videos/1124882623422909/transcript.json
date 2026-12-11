@@ -69,6 +69,43 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, second pass, hand-corrected)",
+  "text": "[Want to] lose 20 kg by New Year? Listen to his story. [?] India's biggest weight loss offer is here. Fitelo has launched a 10 times cashback offer. Lose weight and win 10 times cashback. Valid for the first 100 customers only. Book your consultation now.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.0,
+    "text": "[Want to] lose 20 kg by New Year? Listen to his story. [?]"
+   },
+   {
+    "start": 35.0,
+    "end": 37.8,
+    "text": "India's biggest weight loss offer is here."
+   },
+   {
+    "start": 37.8,
+    "end": 40.9,
+    "text": "Fitelo has launched a 10 times cashback offer."
+   },
+   {
+    "start": 40.9,
+    "end": 43.8,
+    "text": "Lose weight and win 10 times cashback."
+   },
+   {
+    "start": 43.8,
+    "end": 46.2,
+    "text": "Valid for the first 100 customers only."
+   },
+   {
+    "start": 46.2,
+    "end": 48.4,
+    "text": "Book your consultation now."
+   }
+  ],
+  "note": "Speech heard only at 0-3 s and 30-48 s; 3-30 s has captions over a sound bed with no speech found by the software. Machine text for the middle was discarded."
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "1,2,20 kg by New Year, Listen to his story 179 kg by Samaritan I have not been to Italy yet He is a very good join India's biggest weight loss offer is here Futella has launched a 10 times cashback offer lose weight and win 10 times cashback valid for the first 100 customers only book your consultation now",
   "segments": [

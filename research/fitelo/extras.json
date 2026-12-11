@@ -3,15 +3,15 @@
   "items": [
    [
     "Weight-loss coaching with a cashback offer or prize",
-    24
+    30
    ],
    [
     "Body Map Review at ₹199",
-    25
+    28
    ],
    [
-    "Fitelo smart scale at ₹949 or ₹999",
-    34
+    "Fitelo smart scale at ₹949, ₹960 or ₹999",
+    36
    ],
    [
     "Weight-loss plans, up to 30% off",
@@ -19,18 +19,18 @@
    ],
    [
     "Weight-loss plans from ₹1800 a month or ₹60 a day",
-    16
+    20
    ],
    [
     "Weight loss with a 100% money-back guarantee",
-    3
+    5
    ],
    [
     "Weight-loss coaching, no offer in the creative",
-    9
+    12
    ]
   ],
-  "note": "Twenty-four of 118 ads sell weight-loss coaching with a cashback offer or prize, twenty-five the ₹199 Body Map Review, thirty-four the smart scale (nineteen of them added on 9 December at ₹949, five at ₹999 and ten earlier), and the other thirty-five sell plans from ₹1800 a month or ₹60 a day (sixteen), plans up to 30% off (seven), a 100% money-back guarantee (three) or coaching with no offer in the creative (nine)."
+  "note": "Thirty of 138 ads sell weight-loss coaching with a cashback offer or prize, twenty-eight the ₹199 Body Map Review, thirty-six the smart scale (twenty-one at ₹949, five at ₹960 or ₹999 on 11 December, and the earlier ₹999 ads), and the other forty-four sell plans from ₹1800 a month or ₹60 a day (twenty), plans up to 30% off (seven), a 100% money-back guarantee (five) or coaching with no offer in the creative (twelve)."
  },
  "series": [
   {
@@ -148,6 +148,40 @@
     "5070494383177886"
    ],
    "note": "Two silent scale videos (text over a music bed) and one photo story set to a song have no speech; their machine transcripts were dropped."
+  },
+  {
+   "name": "Scale \"version 2.0\", 18 to 25 parameters",
+   "ads": [
+    "2381802932575655",
+    "1139379422429614"
+   ],
+   "note": "Two 11 December scale videos present the scale as an upgrade from 18 to 25 parameters, one at ₹999 for the first 100 and one at ₹960 (was ₹4999) with 4.2 on Amazon; neither uses the \"not a weighing scale\" script of the 9 December family."
+  },
+  {
+   "name": "Customer story, cheque photo, staff phone call",
+   "ads": [
+    "1688368072797079",
+    "1766138788026622",
+    "1469878795317774"
+   ],
+   "note": "Three customer testimonials share a named lower-third, a family photo with a cheque marked WINNER and a b-roll of a Fitelo staffer on a call; two end on the up-to-5-kg or ₹1800 a month card."
+  },
+  {
+   "name": "Guaranteed weight loss or 100% money back, in a customer's voice",
+   "ads": [
+    "1688368072797079",
+    "1848289789851160"
+   ],
+   "note": "The first customer testimonial to carry the money-back claim in speech and on the end card; the earlier ones (c51, c52) were a skit and a voiceover."
+  },
+  {
+   "name": "Same Body Map text, three creatives",
+   "ads": [
+    "2193363178212994",
+    "1666542261852259",
+    "944394641687812"
+   ],
+   "note": "One \"Struggling to Lose Weight? ... ₹199\" text runs over an image, a doctor video on men's belly fat and a skit video; only the skit says the first 100."
   }
  ],
  "contradictions": [
@@ -326,6 +360,35 @@
    "ads": [
     "5070494383177886",
     "1663088048606271"
+   ]
+  },
+  {
+   "text": "The scale is ₹960 (was ₹4999) in one 11 December ad and ₹999 (the 5000 scale) in another, two days after ₹949; each agrees with its own voice and text.",
+   "ads": [
+    "1139379422429614",
+    "2381802932575655"
+   ]
+  },
+  {
+   "text": "A customer says weight loss is guaranteed or the money comes back, and the end card repeats it, while Fitelo's terms say it claims no guarantee of results and keeps 40% of the plan price; the same ad shows a cashback cheque.",
+   "ads": [
+    "1688368072797079",
+    "1848289789851160"
+   ]
+  },
+  {
+   "text": "Customers claim 15 kg in 90 days, 20 kg in 100 days and 4 to 6 kg in a first month, above the \"2-3 kg in 4 weeks\" small print on every frame; the cards below them promise only up to 5 kg by New Year.",
+   "ads": [
+    "1469878795317774",
+    "1766138788026622",
+    "1094818710232952"
+   ]
+  },
+  {
+   "text": "A voiceover says a woman lost 9 kg in 30 days and reversed PCOD and thyroid completely; the ad has no small print and no test or doctor is shown.",
+   "ads": [
+    "1162492456181198",
+    "1205945098658688"
    ]
   }
  ]

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "expert_or_staff",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Men's weight gain has a biology too.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c91",
+    "product": "Body Map Review consultation, ₹199 (was ₹499)",
+    "one_line": "A man in doctor's scrubs says men's belly fat after 40 is linked to hormones, then pitches the Body Map Review: 50+ factors and a personalised plan, ₹199 on the card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

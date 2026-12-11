@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Weight, fat percentage, muscle mass, yeh toh saare smart scale dikhate hain na?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c87",
+    "product": "Smart scale, ₹999 (was 5000)",
+    "one_line": "A woman asks what is new in Fitelo's smart scale version 2.0 (18 to 25 parameters), says the price stays for the first 100 customers, 5000 scale at 999.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

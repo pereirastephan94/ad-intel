@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Breaking news! Fitelo smart scale upgrade ho gaya hai.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c88",
+    "product": "Smart scale, ₹960 (was ₹4999)",
+    "one_line": "A woman announces \"breaking news\": Fitelo's smart scale went from 18 to 25 metrics, is rated 4.2 on Amazon, and now costs ₹960 (was ₹4999) with a free dietitian call.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

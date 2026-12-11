@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Weight loss karna hai, but kuch samajh nahi aa raha kya work karega?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c95",
+    "product": "Body Map Review consultation, ₹199 (was ₹499)",
+    "one_line": "An acted opener of a woman unsure how to lose weight, then a presenter explains the Body Map Review: 50+ parameters, a personalised blueprint, ₹199 (was ₹499) for the first 100.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

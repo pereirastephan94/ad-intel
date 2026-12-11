@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Mere ko 100% cashback bhi mila.",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c90",
+    "product": "Weight-loss coaching; cashback; plans from ₹1800 a month",
+    "one_line": "A Delhi man captioned with his name says he went from 99.6 kg to 79.4 kg in 100 days and got 100% cashback, ending on a ₹1800 a month card.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

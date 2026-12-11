@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "I lost 6 kgs in the first 30 days itself.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c92",
+    "product": "Weight-loss plan, from ₹1800 a month",
+    "one_line": "Five customers say they lost 4 to 6 kg in the first month (one 30 kg in six months), then a New Year card: up to 5 kg by New Year from ₹1800 a month.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}
