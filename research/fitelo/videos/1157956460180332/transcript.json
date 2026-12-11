@@ -1,0 +1,132 @@
+{
+ "asset": "1157956460180332",
+ "first_seen_in": "1725020489349987",
+ "duration_s": 38.3,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 8.3,
+   "why": "scene change"
+  },
+  {
+   "t": 8.4,
+   "why": "scene change"
+  },
+  {
+   "t": 13.1,
+   "why": "scene change"
+  },
+  {
+   "t": 13.2,
+   "why": "scene change"
+  },
+  {
+   "t": 13.5,
+   "why": "scene change"
+  },
+  {
+   "t": 14.9,
+   "why": "scene change"
+  },
+  {
+   "t": 15.9,
+   "why": "scene change"
+  },
+  {
+   "t": 23.5,
+   "why": "scene change"
+  },
+  {
+   "t": 23.7,
+   "why": "scene change"
+  },
+  {
+   "t": 31.2,
+   "why": "scene change"
+  },
+  {
+   "t": 38,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "5.000 SmartSkill Upsif 949 Yes, Pithelo's New Year New Me Sale is Live Because Pithelo's SmartSkill is not a weighing scale This connects you to complete weight loss ecosystem Where you get the step counter to track your daily activity Smart AI Food Logger to lock your meals and food intake Sati Challenges & Rewards Which you can motivate in your journey And Pithelo's SmartSkill track your 25 plus body parameters Like Body Fat, Pursuit, Dissertal Fat, Muscle Mouth, DMI & More And the biggest thing is 5.000 SmartSkill Upsif 949",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.9,
+    "text": "5.000 SmartSkill Upsif 949"
+   },
+   {
+    "start": 2.9,
+    "end": 6,
+    "text": "Yes, Pithelo's New Year New Me Sale is Live"
+   },
+   {
+    "start": 6,
+    "end": 8.6,
+    "text": "Because Pithelo's SmartSkill is not a weighing scale"
+   },
+   {
+    "start": 8.6,
+    "end": 12,
+    "text": "This connects you to complete weight loss ecosystem"
+   },
+   {
+    "start": 12,
+    "end": 15.9,
+    "text": "Where you get the step counter to track your daily activity"
+   },
+   {
+    "start": 15.9,
+    "end": 20,
+    "text": "Smart AI Food Logger to lock your meals and food intake"
+   },
+   {
+    "start": 20,
+    "end": 21.5,
+    "text": "Sati Challenges & Rewards"
+   },
+   {
+    "start": 21.5,
+    "end": 23.7,
+    "text": "Which you can motivate in your journey"
+   },
+   {
+    "start": 23.7,
+    "end": 27.3,
+    "text": "And Pithelo's SmartSkill track your 25 plus body parameters"
+   },
+   {
+    "start": 27.3,
+    "end": 31.3,
+    "text": "Like Body Fat, Pursuit, Dissertal Fat, Muscle Mouth, DMI & More"
+   },
+   {
+    "start": 31.3,
+    "end": 35.3,
+    "text": "And the biggest thing is 5.000 SmartSkill Upsif 949"
+   }
+  ]
+ }
+}

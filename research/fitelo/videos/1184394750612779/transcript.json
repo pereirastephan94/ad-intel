@@ -1,0 +1,78 @@
+{
+ "asset": "1184394750612779",
+ "first_seen_in": "4534548140133698",
+ "duration_s": 32,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.8,
+   "why": "scene change"
+  },
+  {
+   "t": 6.8,
+   "why": "scene change"
+  },
+  {
+   "t": 8.9,
+   "why": "scene change"
+  },
+  {
+   "t": 11.9,
+   "why": "scene change"
+  },
+  {
+   "t": 14.1,
+   "why": "scene change"
+  },
+  {
+   "t": 22.5,
+   "why": "scene change"
+  },
+  {
+   "t": 24.6,
+   "why": "scene change"
+  },
+  {
+   "t": 25.6,
+   "why": "scene change"
+  },
+  {
+   "t": 27.4,
+   "why": "scene change"
+  },
+  {
+   "t": 31.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "This would be, oh, BBC.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 28.6,
+    "text": "This would be, oh, BBC."
+   }
+  ]
+ }
+}
