@@ -3,7 +3,7 @@
     "items": [
       [
         "Phone cases and Stack add-ons",
-        17
+        20
       ],
       [
         "Artist-collection phone cases",
@@ -11,11 +11,15 @@
       ],
       [
         "Backpacks and bags",
-        14
+        17
       ],
       [
         "Loop power banks",
-        9
+        10
+      ],
+      [
+        "Node ecosystem",
+        7
       ],
       [
         "Desk organisers",
@@ -26,19 +30,19 @@
         4
       ],
       [
-        "Node ecosystem",
+        "Apple Watch straps",
         3
       ],
       [
-        "Apple Watch straps",
-        1
+        "Loft charging station",
+        3
       ],
       [
-        "Loft charging station",
+        "Tech organisers (Vault)",
         1
       ]
     ],
-    "note": "Seventeen of 67 ads sell phone cases and Stack add-ons, thirteen sell artist-collection cases, fourteen sell bags (two of them catalogue briefcase cards), nine sell the Loop power bank, five sell desk organisers, four mix gifts, three sell the Node, one sells Apple Watch straps and one the Loft charging station; no ad shows or states a price."
+    "note": "Of 83 ads, 20 sell phone cases and Stack add-ons, 13 sell artist-collection cases, 17 sell bags (two of them catalogue briefcase cards), 10 sell Loop-page power banks, 7 sell the Node, 5 sell desk organisers, 4 mix gifts, 3 sell Apple Watch straps, 3 sell the Loft charging station and 1 sells the Vault tech organiser; no ad shows or states a price."
   },
   "series": [
     {
@@ -149,7 +153,7 @@
         "29598784016449694",
         "1482953206505228"
       ],
-      "note": "Thirty-two of 60 ads have no speech and rely on on-screen text or ad text, including the five oldest ads and fifteen of the thirty added in December (six examples listed)."
+      "note": "Thirty-two of 60 ads have no speech and rely on on-screen text or ad text, including the five oldest ads and fifteen of the thirty added in December (six examples listed). The 11 Dec pass adds 8 more videos with no speech (c65, c66, c68, c69, c73, c74, c76, c79), so 40 of the 74 video ads carry no speech; c68 and c74 have a sung pop track the machine read as lyrics."
     },
     {
       "name": "Creator-style ad text",
@@ -161,7 +165,7 @@
         "1967940064183987",
         "2324256495020351"
       ],
-      "note": "Thirty-four ads tag the brand handle in the ad text and nine carry a partnership tag; no creator name or handle appears on screen (six examples listed)."
+      "note": "Thirty-four ads tag the brand handle in the ad text and nine carry a partnership tag; no creator name or handle appears on screen (six examples listed). Nine of the 16 ads added on 11 Dec tag @dailyobjects_official, making 43 of 83; none carries a partnership tag."
     },
     {
       "name": "Image ads",
@@ -172,9 +176,49 @@
         "1186568893916292",
         "1564852298753483",
         "2043223553225748",
-        "2186526818902668"
+        "2186526818902668",
+        "1138848682392949"
       ],
-      "note": "Seven image ads, all with no price or offer: two Stack Leatherette carousels, two catalogue briefcase cards with placeholder headlines, a corporate gifting box, a Loft charging station and an Idyll tote. The tote has run 144 days and the Loft carousel 107."
+      "note": "Seven image ads, all with no price or offer: two Stack Leatherette carousels, two catalogue briefcase cards with placeholder headlines, a corporate gifting box, a Loft charging station and an Idyll tote. The tote has run 144 days and the Loft carousel 107. The Loft carousel was re-run as ad 1138848682392949 on 2026-12-11, so there are eight image ads."
+    },
+    {
+      "name": "Node films, four new in two weeks",
+      "ads": [
+        "2384128955749962",
+        "1162483513309310",
+        "2224674031788838",
+        "2675989416182885"
+      ],
+      "note": "Four new Node ads started 2026-11-19, 2026-11-30, 2026-12-04 and 2026-12-05, each with a different line (tech Lego set, built around your life, the smartest charger I've ever seen, Power No Longer Has A Fixed Address). With the three earlier Node ads there are seven Node ads, none with a price, wattage or battery size."
+    },
+    {
+      "name": "Apple Watch band ads",
+      "ads": [
+        "2200317523864578",
+        "1616192873303098",
+        "1416376058236916"
+      ],
+      "note": "Two new watch-band ads (a silent Ellipse leather unboxing running 113 days and a Hinglish Link Steel presenter ad running 45 days) join the earlier Watch wardrobe ad; all three link to watch-band pages and none shows a price."
+    },
+    {
+      "name": "Product not named on screen",
+      "ads": [
+        "30407627875504575",
+        "2224674031788838",
+        "1122942750577487",
+        "1134908429504092",
+        "2675989416182885"
+      ],
+      "note": "Five new videos never print or say the product name: a green backpack, a Node, a beige power bank, a tote and a Node film with no ad text. The ad text or link carries the name, or nothing does."
+    },
+    {
+      "name": "Loft charging station",
+      "ads": [
+        "1564852298753483",
+        "1138848682392949",
+        "2223798238516182"
+      ],
+      "note": "The Loft image carousel was re-run on 2026-12-11 with the same image and text, and a creator-style video calls the same product a power strip and captions '4 devices at once'. The site names it a Loft Charging Station 65W."
     }
   ],
   "contradictions": [
@@ -231,6 +275,22 @@
         "1121538427365932",
         "1564852298753483",
         "1112398714597669"
+      ]
+    },
+    {
+      "text": "Some new video claims are not matched on screen or on the site: 'ripstop metal' said over a fabric Vault pouch, a Loft 'power strip' captioned '4 devices at once' with two cables plugged in, '3000 plus adjustments' and 316L steel for the Link band with no proof shown, 'water repellent' for a tote that is never named, and 'breathable' and 'gender-fluid fit' in the Ellipse ad text over a film that shows neither.",
+      "ads": [
+        "1151320140575336",
+        "2223798238516182",
+        "1616192873303098",
+        "1134908429504092",
+        "2200317523864578"
+      ]
+    },
+    {
+      "text": "A rupee figure appears once and is not a product price: a spreadsheet total of 8,05,000 rupees of one reviewer's own tech spend opens a Node review. No DailyObjects ad shows or states a price.",
+      "ads": [
+        "1162483513309310"
       ]
     }
   ]

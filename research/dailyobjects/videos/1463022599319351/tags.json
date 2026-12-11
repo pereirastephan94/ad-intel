@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "After spending this much money on tech in 2026 alone, I can tell you that the best tech product you can buy is the one that is built around your life.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c71",
+    "product": "Node base, disc and lamp",
+    "one_line": "A reviewer opens on a spreadsheet of his tech spend, calls Node the best wireless charging system he has used, and says each module works alone; comment \"built\" for the link.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

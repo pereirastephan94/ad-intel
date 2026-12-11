@@ -74,3 +74,18 @@ Not read: the home page's product grid behind the two briefcase catalogue cards 
 - **No price on any image ad**: the Idyll Tote sells at ₹3,499 from ₹4,499 and the Loft at ₹4,999 from ₹5,999, yet neither image shows a price; the Idyll image has run 144 days with no ad text at all, only a page title as its headline.
 - **Corporate gifting**: the ad text is the page's own first sentence; neither gives a price, a minimum order or a step.
 - **Loft "Charge everything you need"**: the page sells a 65W charging station in four colours; the image shows one phone on one unit and no wattage.
+
+## Re-check on 11 Dec 2026 (16 ads added by the puller)
+Fetched 11 Dec 2026 with `curl -sS -L -A "Mozilla/5.0"`, tags stripped in Python. Pages read (200): the Apple watch-bands list (/watch-bands/apple/lp?f=b~apple,cid~1801), the Idyll tote list (/tote-bags/lp?f=cid~1204,type~idyll-tote), the charging-stations list (/wireless-charger/lp?f=cid~1809,type~charging-stations), the tech organisers list (/mobile-accessories-organisers/lp?f=cid~1703,type~tech) and the crossbody list (/crossbody-bags/lp?f=cid~1203_1811,type~pangea-crossbody). These are listing pages, so only names, prices and category text were read, not product pages. None of the 16 new ads shows or states a price; the figures below are site prices, for reference only.
+
+| Ad claim or product | What the page shows (11 Dec) | Ads |
+|---|---|---|
+| Ellipse leather band, "leather and silicone", "breathable", "gender-fluid fit" | Ellipse Leather Apple Watch Band, ₹2,999 (MRP ₹3,799), in 38/40/41 mm and 42/44/45/46/49 mm and several colours; the list page does not repeat "breathable" or "gender-fluid" | 2200317523864578 (c65) |
+| Link Steel band, "316L stainless steel", "tested for 3000 plus adjustments" | Link Steel Apple Watch Band, ₹7,999 (MRP ₹9,999), Natural and Noir. Category text: "316L stainless steel links for durability". The 3000-adjustment test is not on the list page | 1616192873303098 (c67) |
+| Sand Pivot Orbit Fanny, "lightweight" | Sand Pivot Orbit Fanny ₹1,999 (MRP ₹2,599); no weight on the list page | 1572375814656028 (c66) |
+| Vault tech organiser, "ripstop metal" | "Blue Ripstop Vault Tech Organiser" Small ₹1,499 (MRP ₹1,999), Medium ₹1,999 (₹2,499); also Royal Enfield X DO Vault, Small ₹1,799, Medium ₹2,299. The word "ripstop" is fabric, so "metal" in the ad is probably misheard | 1151320140575336 (c72) |
+| Idyll tote, "water repellent", "durable" | Carbon Black Idyll Tote ₹3,499 (MRP ₹4,499); the list page makes no water claim. The bag is not named in the ad | 1134908429504092 (c78) |
+| Loft "power strip", "4 devices at once" | Loft Charging Station 65W (Clay, Mandarin, Charcoal, Forest), ₹4,999 (MRP ₹5,999); no device count on the list page. The ad calls it a power strip | 2223798238516182 (c77), 1138848682392949 (re-run of c62) |
+
+Not checked: the Node ads (c70, c71, c73, c79; "one power cable", "the lamp has its own battery", "USB-C port" are spoken or shown only), the Stack ecosystem ads (c69, c74, c75; "Fig and Lagoon" shades, "colour plates"), the green backpack (c68, not named) and the beige power bank (c76, not named). Earlier checks in this file (Node, Stack, Loop) still stand; their prices were read on 3 Dec.
+

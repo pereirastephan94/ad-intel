@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Slow Day Recap ft Stack by DailyObjects",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c74",
+    "product": "Stack case with lanyard and stand, red",
+    "one_line": "A silent split-screen day recap in which a woman uses a red Stack case with a lanyard and a stand at a cafe, a desk and a garden.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

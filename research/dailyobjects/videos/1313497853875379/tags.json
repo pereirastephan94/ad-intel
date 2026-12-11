@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Power No Longer Has A Fixed Address.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "DO-c79",
+    "product": "Node base with swappable modules",
+    "one_line": "A silent studio film where a lamp is lifted off the Node base under the line \"Power No Longer Has A Fixed Address\" and modules are swapped.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

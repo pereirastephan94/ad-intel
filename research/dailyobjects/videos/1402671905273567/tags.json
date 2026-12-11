@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "creator",
+    "founder_evidence": "ad text: \"I promised @dailyobjects_official my firstborn after using the tech kit and the puft bag\" (first-person post crediting the brand handle; no partnership label)",
+    "hook": "story_open",
+    "hook_text": "Hi, I'm [name], and you've probably heard me introduce myself as a software engineer about 100 times.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c70",
+    "product": "Node modular wireless charging",
+    "one_line": "A software engineer describes the Node base with a phone stand, charging disc and watch stand as a tech Lego set and asks for comments to get the link.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Morning walk with DailyObjects. Ft. Sand Pivot Orbit Fanny",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c66",
+    "product": "Pivot Orbit Fanny belt bag in Sand",
+    "one_line": "A silent hill-town morning walk and cafe stop with a sand belt bag, under a title card; the ad text is a first-person post.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Guys, you know, I did a thing. I have managed to somehow obliterate my phone's charging port.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c75",
+    "product": "Stack ecosystem (Flex Stand, wallet, colour plates)",
+    "one_line": "A woman says she broke her charging port, so she needs a wireless case, then lists the Flex Stand, MagSafe wallet and colour plates.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

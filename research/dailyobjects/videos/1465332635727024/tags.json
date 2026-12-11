@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Your watch might be organised, but what about all the tech accessories you carry every day?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "DO-c72",
+    "product": "Vault Tech Organiser",
+    "one_line": "A reviewer asks about tech accessories, then shows the Vault pouch holding cables, adapters and earbuds, and calls it worth checking out.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

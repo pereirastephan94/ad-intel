@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Apple Watch pe ab bhi gym band lagayi hai? Yeh gym band jaisi to stop right there.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "DO-c67",
+    "product": "Link Steel Apple Watch band",
+    "one_line": "A bearded presenter tells viewers to drop the gym band and shows the Link Steel band: 316L steel, no-tool sizing, magnetic clasp, 3000-plus adjustment test.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

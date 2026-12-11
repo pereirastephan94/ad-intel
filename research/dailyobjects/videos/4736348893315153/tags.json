@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words; a burgundy Stack case spins in)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "DO-c69",
+    "product": "Stack cases for iPhone 18 Pro",
+    "one_line": "A wordless 3D film of ridged Stack cases in many colours; the ad text names Leatherette, Clear and new shades Fig and Lagoon.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

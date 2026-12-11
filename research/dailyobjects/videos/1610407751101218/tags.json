@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "The more I learn about design, the harder it is to live with bad design.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c77",
+    "product": "Loft power strip, orange",
+    "one_line": "A woman says bad design is hard to live with, shows the orange Loft power strip replacing a cable tangle, and says it looks like home decor.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

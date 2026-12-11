@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "ft. DailyObjects (no spoken words)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "DO-c76",
+    "product": "Beige magnetic power bank (not named in the video)",
+    "one_line": "A silent time-stamped day in my life with a beige magnetic power bank beside a watch and phone; the ad text tags a loop powerbank.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "product"
+    ],
+    "human_checked": false
+  }
+}
