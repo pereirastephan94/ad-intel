@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Aisle Trunk Cabin (hard shell luggage), 5299 from 10999",
+    "one_line": "A Holiday Sale card shows a smiling woman with a pale blue Aisle Trunk Cabin at 5299 from 10999 under up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

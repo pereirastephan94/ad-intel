@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Moko Tracker (card-shaped item tracker), 2499 from 4999",
+    "one_line": "A Holiday Sale card shows a woman holding the Moko Tracker at 2499 from 4999 under up to 50% off, over ad text that says Black Friday and up to 60%.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

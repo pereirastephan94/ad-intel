@@ -74,3 +74,25 @@ Pages that failed (not guessed): /products/the-astrid-tote-1.js and /products/th
 - **Bliss Tote**: the page exists (₹6,799 from ₹10,999); the ad's film shows no name, price or text on screen.
 - **Rogue demo**: the film's two call-outs (luggage sleeve, bottle pocket) match the page; it shows no litres or laptop size, which the page states (32 litres, 16 inch Mac).
 - **Easy Going Tote**: the ad text spells it "East Going Tote"; the page title is "Easy Going Tote".
+
+## Re-read on 11 Dec 2026 (for the eight ads added to reach 75)
+Same method (Playwright, Chromium 1243, through the session proxy): the rendered page text of five product pages named in the new ads' links. Prices are as served on 11 Dec 2026. Every page carries the header banner "HOLIDAY SALE - UPTO 50% OFF", "LIVE NOW" and a Moko Tracker add-on (₹2,499 from ₹4,999, "Via Apple's Find My or Google's Find Hub network").
+
+Pages read (200): /products/the-aisle-trunk-check-in, /products/the-aisle-trunk-cabin, /products/the-aisle-trunk-large, /products/marshal-terra-backpack, /products/the-take-out-lunch-bag. The Moko Tracker and Stash Card Case cards were checked against the add-on strip and the earlier Stash Card Case row, not their own pages.
+
+| Card (ad id) | Price on the card | Price (MRP) on the page, 11 Dec | Result |
+|---|---|---|---|
+| Aisle Trunk Check-in (1760153528862242) | ₹5,699, struck ₹12,999 | ₹5,699 (₹12,999) | match; 56.2 percent off under an "up to 50%" banner |
+| Aisle Trunk Cabin (2424166721744661) | ₹5,299, struck ₹10,999 | ₹5,299 (₹10,999) | match; 51.8 percent |
+| Aisle Trunk Large (1142979201693225) | ₹6,399, struck ₹14,999 | ₹6,399 (₹14,999) | match; the 3 Dec read gave ₹6,799, so it fell ₹400 during the sale; 57.3 percent |
+| Marshal Terra Backpack (2227700437817055) | ₹12,699, struck ₹15,999 | ₹12,699 (₹15,999) | match; the 3 Dec read gave ₹12,999; 20.6 percent |
+| Take-out Lunch Bag (1604519528026788) | ₹2,799, struck ₹4,999 | ₹2,799 (₹4,999) | match; 44.0 percent |
+| Moko Tracker (29313180181671387) | ₹2,499, struck ₹4,999 | ₹2,499 (₹4,999) | match; 50.0 percent |
+| Stash Card Case (1622639582486620) | ₹1,799, struck ₹2,999 | ₹1,799 (₹2,999) on 3 Dec | match to the earlier read |
+
+### How the new ads differ from the site
+- **Aisle Trunk link descriptions**: the Check-in ad says "Risk free trial included with extended warranty protection and keyless lock"; the page says "TSA-approved keyless lock", "3 Years Warranty" and "Try out your Mokobara for 30 days", with personalised products excluded from the trial. The Large ad's "TSA lock" and "30 days trial" also match. The Cabin ad's "German Makrolon Polycarbonate hard shell" and "8 silent-run wheels" match the page text. The "extended warranty" is the 3 years on the page.
+- **Airline damage cover**: all three Aisle Trunk pages show "1-YEAR AIRLINE DAMAGE COVER, ₹499 Free with this luggage"; none of the three cards or link descriptions mentions it.
+- **Marshal Terra**: the link description says "Airstrap technology uses a spring based system to absorb the weight of your carry"; the page says the same ("Airstrap technology uses a spring based system", 40 L, 16 inch laptop compartment, 12 Months Warranty). The card's 20.6 percent cut is the smallest of the 20 Holiday cards, yet it sits under the same "up to 50%" sticker.
+- **Sale name**: the site banner reads Holiday Sale, up to 50%. The cards 29313180181671387 and 1604519528026788 carry ad text for Black Friday, up to 60%, so the ad text and the banner name different sales on the same pages.
+- **Going Places sale**: the catalogue ad 1033935466087608 still says "Up to 50% off at the Going Places sale"; the banner on every page read names only the Holiday Sale.

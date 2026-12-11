@@ -3,30 +3,30 @@
     "items": [
       [
         "Backpacks",
-        18
+        20
       ],
       [
         "Wallets and card cases",
-        15
+        16
       ],
       [
-        "Totes, handbag, crossbody and briefcase",
-        15
+        "Totes, handbag, crossbody, briefcase and lunch bag",
+        16
       ],
       [
         "Luggage (Aisle Trunk, Transit, Access Trunk sets)",
-        13
+        16
       ],
       [
-        "Laptop sleeves and a toiletry bag",
-        3
+        "Laptop sleeves, a toiletry bag and a tracker",
+        4
       ],
       [
         "Whole-store Black Friday sale, no product",
         3
       ]
     ],
-    "note": "Eighteen of 67 ads sell backpacks, 15 sell wallets and card cases, 15 sell a tote, a handbag, a crossbody or a briefcase, 13 sell luggage, 3 sell laptop sleeves or a toiletry bag and 3 name no product; 33 ads show a price."
+    "note": "Twenty of 75 ads sell backpacks, 16 sell wallets and card cases, 16 sell a tote, a handbag, a crossbody, a briefcase or a lunch bag, 16 sell luggage, 4 sell laptop sleeves, a toiletry bag or the Moko Tracker and 3 name no product; 40 ads show a price."
   },
   "series": [
     {
@@ -80,18 +80,21 @@
         "1939849083329283",
         "909923322059807",
         "28158097393784899",
-        "2297062427717211"
+        "2297062427717211",
+        "1033935466087608"
       ],
-      "note": "Seven ads carry unfilled product placeholders: three catalogue cards that have run 189 to 200 days, the oldest of the sample, a two-ad silent film that started on 2026-08-06, a six-card ad with a placeholder headline only, and a silent Sunflower Tote video that started on 2026-08-14 (119 days)."
+      "note": "Eight ads carry unfilled product placeholders: three catalogue cards that have run 189 to 200 days, the oldest of the sample, a two-ad silent film that started on 2026-08-06, two six-card ads with a placeholder headline only (the second, 1033935466087608, a green backpack that started on 2026-08-06), and a silent Sunflower Tote video that started on 2026-08-14 (119 days)."
     },
     {
       "name": "Holiday Sale cards",
       "ads": [
         "1607457968072305",
         "1393915119319373",
-        "2028656561121967"
+        "2028656561121967",
+        "1142979201693225",
+        "29313180181671387"
       ],
-      "note": "Fourteen ads on one green argyle card with a Holiday Sale sticker reading up to 50% off, a model photo, a product name and a struck price; started 2026-12-03 to 2026-12-05 and sell 13 products, with cuts of 26.7 to 58.2 percent. Four luggage cards cut more than 50."
+      "note": "Twenty-one ads on one green argyle card with a Holiday Sale sticker reading up to 50% off, a model photo, a product name and a struck price; started 2026-12-03 to 2026-12-08 and sell 20 products, with cuts of 20.6 to 58.2 percent. Seven luggage cards cut more than 50. Five of the 21 carry Black Friday ad text."
     },
     {
       "name": "Belle Tote films",
@@ -107,9 +110,10 @@
       "ads": [
         "1358325136280432",
         "1718748366086703",
-        "1461974075608543"
+        "1461974075608543",
+        "1033935466087608"
       ],
-      "note": "Five ads that started on 2026-08-06 and had run 124 days; the two with ad text say up to 50% off at the Going Places sale, and one of them says before August slips away. A sixth ad (1461974075608543) reuses the Astrid Tote video and the same text and started on 2026-12-05."
+      "note": "Six ads that started on 2026-08-06 and had run 124 to 127 days; the three with ad text say up to 50% off at the Going Places sale, and one of them says before August slips away (the sixth is a catalogue backpack card, 1033935466087608). A seventh ad (1461974075608543) reuses the Astrid Tote video and the same text and started on 2026-12-05."
     },
     {
       "name": "Beetle Toggle creator videos",
@@ -189,20 +193,25 @@
       ]
     },
     {
-      "text": "Four luggage cards cut 55.5 to 58.2 percent under a sticker that says up to 50% off; the other nine cards cut 26.7 to 50.0 percent.",
+      "text": "Seven luggage cards cut 51.8 to 58.2 percent under a sticker that says up to 50% off; the other thirteen cards cut 20.6 to 50.0 percent (the Marshal Terra Backpack, 20.6, is the smallest).",
       "ads": [
         "1607457968072305",
         "1393915119319373",
         "1159010787013015",
-        "1780944676320269"
+        "1780944676320269",
+        "1142979201693225",
+        "1760153528862242",
+        "2424166721744661"
       ]
     },
     {
-      "text": "Three cards that started on 2026-12-03 carry ad text for up to 60% off and Black Friday while the card in the same ad says up to 50% off.",
+      "text": "Five Holiday cards carry ad text for up to 60% off and Black Friday while the card in the same ad says up to 50% off; the newest, a lunch bag card, started on 2026-12-08.",
       "ads": [
         "1132468756231544",
         "1618360656272129",
-        "2028656561121967"
+        "2028656561121967",
+        "29313180181671387",
+        "1604519528026788"
       ]
     },
     {
@@ -248,6 +257,13 @@
       "text": "The Sunflower Tote catalogue video captions \"WATER RESISTANT\" and \"SECURES TO ANY MOKOBARA LUGGAGE\" with no test shown, and nothing on the site check backs or contradicts either.",
       "ads": [
         "2297062427717211"
+      ]
+    },
+    {
+      "text": "The seven Holiday cards added on 11 Dec match their product pages on 11 Dec, but two prices moved against the 3 Dec read (Aisle Trunk Large 6,399 against 6,799, Marshal Terra 12,699 against 12,999) while the sticker still says up to 50%.",
+      "ads": [
+        "1142979201693225",
+        "2227700437817055"
       ]
     }
   ]

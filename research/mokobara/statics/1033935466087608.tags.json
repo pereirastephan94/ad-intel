@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words on the image; the only text is the brand name on the bag)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c42",
+    "product": "Bags and backpacks collection, catalogue card",
+    "one_line": "A plain white-background product shot of a slim dark green backpack, with ad text about up to 50% off at the Going Places sale.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}
