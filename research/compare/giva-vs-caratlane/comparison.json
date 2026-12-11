@@ -1,18 +1,18 @@
 {
  "meta": {
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-12",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on 22 Nov to 11 Dec 2026, most of them not sorted by impressions. The two samples are very different in size: GIVA 114 written-up ads of about 349 live, CaratLane 31, so read shares, not counts, and treat CaratLane's 8 videos as a small base. GIVA: 30 are the first 30 of all ads in the Library's default order (read 22 to 23 Nov, after one empty try); 27 more came from the video-only view and 17 from the image-only view, both in default order (read 23 and 25 Nov, the image view after one empty try); 30 from the all-ads view sorted by relevancy (read 8 Dec, all new); 4 from the all-ads view sorted by impressions, lowest first, and 6 from the video view sorted the same way (read 10 Dec; each showed 30, the rest already in the sample). The all-ads and video views sorted by impressions, highest first, and the video relevancy view returned no ads, and five more video, image and meme tries returned none, so about 235 GIVA ads are unseen. A later image view added a 115th GIVA ad (a catalogue ad started 3 Dec) that has no write-up; it is left out, so GIVA counts 114. CaratLane: its Library page reported about 14 live ads on every try from 22 Nov, yet its views returned 31 different ads, so that count is out of date or counts differently, and the 31 are every ad its views returned. Its all-ads view returned no ads in any order (six tries). Its image-only view returned none four times before giving 2 November catalogue ads on 3 Dec (and, after one more empty try, the same 2 on 8 Dec); sorted by relevancy and by impressions, highest first, it reported 3 ads and returned none. Its video view returned none three times in default order and once by relevancy; sorted by impressions, highest first, it gave 8 on 10 Dec (it reported 10), and lowest first the same 8, so about 2 CaratLane videos are unseen. Its image-and-meme view returned none on 8 Dec, then 21 image ads on 11 Dec sorted by relevancy (it reported 21), and the same 21 sorted by impressions, highest first. Days live are counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30, 10 Dec for its newest 10; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos and 11 Dec for its 21 newest image ads. CaratLane's 31 ads started 15 Nov to 10 Dec, 24 of them on 8 Dec or later, so its sample shows one December offer push, not a year of advertising. Shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on 22 Nov to 12 Dec 2026, most of them not sorted by impressions. The two samples are very different in size: GIVA 130 written-up ads of about 349 live, CaratLane 32, so read shares, not counts, and treat CaratLane's 8 videos as a small base. GIVA: 30 are the first 30 of all ads in the Library's default order (read 22 to 23 Nov, after one empty try); 27 more came from the video-only view and 17 from the image-only view, both in default order (read 23 and 25 Nov, the image view after one empty try); 30 from the all-ads view sorted by relevancy (read 8 Dec, all new); 4 from the all-ads view sorted by impressions, lowest first, and 6 from the video view sorted the same way (read 10 Dec); 1 from the image view sorted by impressions, highest first (it showed 27, the rest already held) and 10 from the image-and-meme view sorted by impressions, lowest first (it showed 30), both read 11 Dec; and 5 Heer image ads from a keyword search, the only ads it returned (read 12 Dec). The all-ads view sorted by impressions, highest first, returned nothing on 8 Dec and, on 11 Dec, 30 ads that were all already in the sample; the crawler recorded no rank for them, so which 30 of the 130 those are is not known. The video views by relevancy and by impressions, highest first, the image relevancy view, the image-and-meme views by relevancy and by impressions, highest first, six other keyword searches and five more video, image and meme tries returned no ads, so about 219 GIVA ads are unseen. CaratLane: its Library page reported about 14 live ads from 22 Nov and about 34 on 11 Dec; its views returned 32 different ads, every ad they showed. Its all-ads view returned no ads in nine of ten tries in any order; on 11 Dec, sorted by impressions, lowest first, it gave 27 (it reported 29), one of them new (a Dhruva catalogue ad started 9 Dec). Its image-only view returned none four times before giving 2 November catalogue ads on 3 Dec (and, after one more empty try, the same 2 on 8 Dec); sorted by relevancy and by impressions it returned none in five tries. Its video view returned none four times; sorted by impressions, highest first, it gave 8 on 10 Dec (it reported 10), lowest first the same 8, and by relevancy on 11 Dec 5 of the same. Its image-and-meme view returned none on 8 Dec, then 21 image ads on 11 Dec sorted by relevancy (it reported 21), and the same 21 sorted by impressions, highest first. Days live are counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30, 10 Dec for 10, 11 Dec for 11 and 12 Dec for its 5 Heer ads; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos and 11 Dec for its 22 newest image ads. CaratLane's 32 ads started 15 Nov to 10 Dec, 25 of them on 8 Dec or later, so its sample shows one December offer push, not a year of advertising. Shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "GIVA's 114 written-up ads of about 349 live against CaratLane's 31 (its Library page reported about 14), read in several Library orders, mostly not by impressions",
+  "sample_short": "GIVA's 130 written-up ads of about 349 live against CaratLane's 32, read in several Library orders, mostly not by impressions",
   "brands": {
    "A": {
     "name": "GIVA",
-    "dir": "/tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad/views/giva",
-    "n": 114,
+    "dir": "research/giva",
+    "n": 130,
     "n_video": 42,
-    "n_image": 72,
+    "n_image": 88,
     "unique_videos": 35,
     "unclear": {
      "video": 0,
@@ -27,9 +27,9 @@
    "B": {
     "name": "CaratLane",
     "dir": "research/caratlane",
-    "n": 31,
+    "n": 32,
     "n_video": 8,
-    "n_image": 23,
+    "n_image": 24,
     "unique_videos": 8,
     "unclear": {
      "video": 0,
@@ -51,10 +51,10 @@
    "now_days": 30,
    "small_base": 10
   },
-  "snapshot_note": "GIVA's ads were read on 22 to 23 Nov, 25 Nov, 8 Dec and 10 Dec 2026, CaratLane's on 3 Dec, 10 Dec and 11 Dec; an ad read on an earlier day was not checked again unless a later view showed it. GIVA's ads.json now holds a 115th ad (started 3 Dec) with no write-up; it is left out.",
-  "days_note": "counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30 and 10 Dec for its newest 10; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos and 11 Dec for its 21 image ads from the image-and-meme view.",
-  "order_note": "GIVA's sample mixes the Library's default order, its relevancy order and, for 10 ads, impressions lowest first; CaratLane's 8 videos come from its video view sorted by impressions, highest first, and its 21 newest image ads from the image-and-meme view, which gave the same 21 by relevancy and by impressions, highest first.",
-  "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; GIVA's 10 ads from the lowest-impressions views are among its least shown. CaratLane's 8 videos and 21 image-and-meme ads are every ad those two views returned, so for CaratLane the order changes nothing."
+  "snapshot_note": "GIVA's ads were read on 22 to 23 Nov, 25 Nov, 8 Dec, 10 Dec, 11 Dec and 12 Dec 2026, CaratLane's on 3 Dec, 10 Dec and 11 Dec; an ad read on an earlier day was not checked again unless a later view showed it. Every ad both brands' views returned is written up: GIVA 130, CaratLane 32.",
+  "days_note": "counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30, 10 Dec for 10, 11 Dec for 11 and 12 Dec for its 5 Heer ads; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos and 11 Dec for its 22 newest image ads.",
+  "order_note": "GIVA's sample mixes the Library's default order, its relevancy order, a keyword search and, for 20 ads, impressions lowest first (one more came from its image view sorted highest first); CaratLane's 8 videos come from its video view sorted by impressions, highest first, its 21 image-and-meme ads from a view that gave the same 21 by relevancy and by impressions, highest first, and its Dhruva ad from its all-ads view sorted lowest first.",
+  "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; GIVA's 20 ads from the lowest-impressions views are among its least shown. GIVA's all-ads view sorted by impressions, highest first, returned 30 ads already in the sample but recorded no ranks, so its 30 most shown cannot be marked. CaratLane's views returned 32 of the about 34 its page reports, so for CaratLane the order changes little."
  },
  "rows": [
   {
@@ -263,14 +263,24 @@
    "label": "Offer-led",
    "medium": "image",
    "A": {
-    "n": 24,
-    "share": 0.3333,
-    "ideas": 18,
-    "median_days": 3.0,
-    "versions": 26,
+    "n": 37,
+    "share": 0.4205,
+    "ideas": 26,
+    "median_days": 26,
+    "versions": 42,
     "founder": 0,
     "ad_ids": [
+     "1555094303053824",
+     "1098069136144231",
+     "1153798747306953",
+     "1578773300145860",
+     "4532349197038583",
+     "1072827345594051",
+     "2944079122608805",
+     "2217443275835970",
      "933997239574786",
+     "1588198005699112",
+     "1655891042586618",
      "1896588741746373",
      "1401649552159470",
      "4478219495729119",
@@ -280,7 +290,10 @@
      "1645445383702495",
      "1807360307129799",
      "1472795650906779",
+     "1157034523724499",
+     "1698985661570428",
      "40239187042395436",
+     "1289508523390665",
      "2511514862590783",
      "1097749866583674",
      "1181115631099755",
@@ -298,7 +311,7 @@
    },
    "B": {
     "n": 4,
-    "share": 0.1739,
+    "share": 0.1667,
     "ideas": 2,
     "median_days": 2.5,
     "versions": 4,
@@ -310,15 +323,15 @@
      "1182609284299485"
     ]
    },
-   "status": "even",
-   "lead": null,
-   "ratio": 1.92,
+   "status": "A_lead",
+   "lead": "A",
+   "ratio": 2,
    "evidence": "strong",
    "small_base": false,
    "cards": {
     "A": [
-     "933997239574786",
-     "1896588741746373"
+     "1555094303053824",
+     "1098069136144231"
     ],
     "B": [
      "2622358961510636",
@@ -331,11 +344,11 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 48,
-    "share": 0.6667,
+    "n": 51,
+    "share": 0.5795,
     "ideas": 31,
-    "median_days": 10.0,
-    "versions": 51,
+    "median_days": 10,
+    "versions": 54,
     "founder": 0,
     "ad_ids": [
      "28639760969013348",
@@ -366,8 +379,11 @@
      "1859051648456377",
      "1919395042743834",
      "1145626634506584",
+     "1162369756488054",
+     "997500080098400",
      "1129714790039248",
      "1785047006039991",
+     "2317257935508162",
      "2372106740210752",
      "29384831454466431",
      "983502558166526",
@@ -389,11 +405,11 @@
     ]
    },
    "B": {
-    "n": 19,
-    "share": 0.8261,
-    "ideas": 19,
-    "median_days": 3,
-    "versions": 19,
+    "n": 20,
+    "share": 0.8333,
+    "ideas": 20,
+    "median_days": 3.0,
+    "versions": 20,
     "founder": 0,
     "ad_ids": [
      "1854161102385264",
@@ -412,6 +428,7 @@
      "1726931922156966",
      "4597823090497138",
      "1492548969635075",
+     "4792251427728797",
      "2577128372777645",
      "1193229713113663",
      "1721003099623947"
@@ -419,7 +436,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.24,
+   "ratio": 1.44,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -471,19 +488,19 @@
  "products": {
   "counts": {
    "A": {
-    "silver_everyday": 74,
-    "price_drop": 14,
+    "silver_everyday": 82,
+    "price_drop": 17,
     "black_friday": 8,
+    "heer_lab_diamond": 7,
     "thalassa": 4,
     "franchise": 4,
     "bling_out": 4,
-    "heer_lab_diamond": 2,
     "giva_men": 2,
     "gift_set": 1,
     "wrapped_card": 1
    },
    "B": {
-    "diamond_50_making": 22,
+    "diamond_50_making": 23,
     "brand_film": 3,
     "shaya_silver_diamond": 3,
     "unstudded_gold": 1,
@@ -549,7 +566,7 @@
     },
     {
      "key": "heer_lab_diamond",
-     "claim": "\"Prices Starting at ₹6,000\" and \"0% Making charges\" under every listed piece; 9K, 14K or 18K gold; first 20 from ₹5,126 to ₹21,000; 15-day returns",
+     "claim": "\"Prices Starting at ₹6,000\" and \"0% Making charges\" under every listed piece, beside a struck price and a discount (17% and 20% on the two pieces read on 12 Dec); \"hallmarked 9K, 14K, and 18K gold\", not \"BIS Hallmark\"; \"Lifetime exchange\", no buyback line; 15-day returns",
      "url": "https://www.giva.co/collections/lab-grown-diamonds"
     },
     {
@@ -583,7 +600,7 @@
    "B": [
     {
      "key": "diamond_50_making",
-     "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec, and no extra 25% on the page either day",
+     "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec. The Dhruva page one ad opens (110 designs, same offer) was 1.1% to 3.8% below list on 11 Dec (median 1.75%). No extra 25% on any page read",
      "url": "https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html"
     },
     {
@@ -634,9 +651,34 @@
  "lean": {
   "A": {
    "all": {
-    "n": 114,
-    "ideas_total": 84,
+    "n": 130,
+    "ideas_total": 92,
     "top": [
+     {
+      "n": 4,
+      "versions": 7,
+      "longest_days": 44,
+      "products": [
+       "price_drop"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 6.97,
+      "lead_ad": "1655891042586618",
+      "rows": {
+       "I1": 4
+      },
+      "media": {
+       "image": 4
+      },
+      "idea": "GV-c34",
+      "ad_ids": [
+       "1655891042586618",
+       "1645445383702495",
+       "1807360307129799",
+       "1157034523724499"
+      ]
+     },
      {
       "n": 4,
       "versions": 6,
@@ -660,6 +702,29 @@
        "1141463245405595",
        "1513672277336560",
        "2223236565291178"
+      ]
+     },
+     {
+      "n": 2,
+      "versions": 3,
+      "longest_days": 60,
+      "products": [
+       "silver_everyday"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 4.5,
+      "lead_ad": "1555094303053824",
+      "rows": {
+       "I1": 2
+      },
+      "media": {
+       "image": 2
+      },
+      "idea": "GV-c33",
+      "ad_ids": [
+       "1555094303053824",
+       "1375837511426625"
       ]
      },
      {
@@ -689,156 +754,157 @@
      {
       "n": 2,
       "versions": 3,
-      "longest_days": 42,
+      "longest_days": 57,
       "products": [
        "silver_everyday"
       ],
       "cities": 0,
       "ideas": 1,
-      "score": 3.9,
-      "lead_ad": "1796770731264473",
+      "score": 4.4,
+      "lead_ad": "1588198005699112",
       "rows": {
-       "V2": 2
+       "I1": 2
       },
       "media": {
-       "video": 2
+       "image": 2
       },
-      "idea": "GV-c10",
+      "idea": "GV-c32",
       "ad_ids": [
-       "1796770731264473",
-       "1805374843985588"
-      ]
-     },
-     {
-      "n": 2,
-      "versions": 3,
-      "longest_days": 42,
-      "products": [
-       "silver_everyday"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 3.9,
-      "lead_ad": "1618294676370194",
-      "rows": {
-       "V2": 2
-      },
-      "media": {
-       "video": 2
-      },
-      "idea": "GV-c05",
-      "ad_ids": [
-       "1618294676370194",
-       "1144931334940298"
-      ]
-     },
-     {
-      "n": 2,
-      "versions": 3,
-      "longest_days": 42,
-      "products": [
-       "silver_everyday"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 3.9,
-      "lead_ad": "1801625404293475",
-      "rows": {
-       "V3": 2
-      },
-      "media": {
-       "video": 2
-      },
-      "idea": "GV-c21",
-      "ad_ids": [
-       "1801625404293475",
-       "1956267245777911"
+       "1588198005699112",
+       "4478219495729119"
       ]
      }
     ],
     "concentration": {
-     "top1": 0.0351,
-     "top3": 0.0789,
+     "top1": 0.0308,
+     "top3": 0.0769,
      "top1_n": 4,
-     "top3_n": 9
+     "top3_n": 10
     },
     "series": [
      {
-      "n": 47,
-      "versions": 51,
-      "longest_days": 57,
+      "n": 55,
+      "versions": 60,
+      "longest_days": 60,
       "products": [
        "bling_out",
        "silver_everyday"
       ],
       "cities": 0,
-      "ideas": 34,
-      "score": 52.9,
-      "lead_ad": "933997239574786",
+      "ideas": 37,
+      "score": 61.5,
+      "lead_ad": "1555094303053824",
       "rows": {
-       "I2": 30,
-       "I1": 5,
+       "I2": 33,
        "V1": 3,
        "V2": 5,
-       "V3": 2,
-       "V4": 2
+       "I1": 10,
+       "V4": 2,
+       "V3": 2
       },
       "media": {
-       "image": 35,
+       "image": 43,
        "video": 12
       },
       "name": "NEW15, the 15% code",
-      "note": "One code, 15% off, on 47 of 114 ads across 34 ideas, started 12 Oct to 6 Dec 2026; the ad texts tie it to a first order (17), to ₹999 and above (15) or to nothing (11), and four films print it on the card only.",
+      "note": "One code, 15% off, on 55 of 130 ads across 37 ideas, started 12 Oct to 6 Dec 2026; of the 49 ad texts that carry it, 18 tie it to a first order, 19 to ₹999 and above and 12 to nothing, and 6 ads print it on the card only.",
       "ad_ids": [
-       "1118339297245197",
-       "1581706486594228",
-       "28639760969013348",
-       "1675768864338221",
-       "1044702731949010",
-       "1792767265096075",
-       "1122352380239464",
-       "4257822174509499",
-       "1604527324285873",
-       "1493495769311124",
-       "1136782745781660",
-       "2355454198624112",
-       "1787765645751100",
-       "1500820461952633",
-       "1474387269085606",
-       "1722129616005913",
-       "2372106740210752",
        "1001314102450378",
-       "2184648058837460",
-       "1401649552159470",
-       "4478219495729119",
+       "1044702731949010",
        "1085821631122982",
-       "29384831454466431",
-       "39690423243905854",
-       "1247021461306981",
-       "1181938367564348",
-       "1131794193178758",
-       "1655569609248443",
-       "983502558166526",
-       "1856842939067918",
-       "1179572957954311",
-       "1826911091946733",
+       "1118339297245197",
+       "1122352380239464",
        "1129714790039248",
-       "1785047006039991",
-       "1919395042743834",
+       "1131794193178758",
+       "1136782745781660",
        "1145626634506584",
-       "1801625404293475",
-       "1956267245777911",
-       "1392592016276824",
-       "2218022492390541",
-       "2213905342844096",
+       "1162369756488054",
        "1177318801472404",
-       "40239187042395436",
+       "1179572957954311",
+       "1181938367564348",
+       "1247021461306981",
+       "1289508523390665",
+       "1375837511426625",
+       "1392592016276824",
+       "1401649552159470",
+       "1474387269085606",
+       "1493495769311124",
+       "1500820461952633",
+       "1555094303053824",
+       "1581706486594228",
+       "1588198005699112",
+       "1604527324285873",
        "1610483950161269",
-       "933997239574786",
+       "1655569609248443",
+       "1675768864338221",
+       "1722129616005913",
+       "1785047006039991",
+       "1787765645751100",
+       "1792767265096075",
+       "1801625404293475",
+       "1826911091946733",
+       "1856842939067918",
+       "1919395042743834",
+       "1956267245777911",
+       "2184648058837460",
        "2190944584828299",
-       "2230506757843046"
+       "2213905342844096",
+       "2218022492390541",
+       "2230506757843046",
+       "2317257935508162",
+       "2355454198624112",
+       "2372106740210752",
+       "28639760969013348",
+       "29384831454466431",
+       "2944079122608805",
+       "39690423243905854",
+       "40239187042395436",
+       "4257822174509499",
+       "4478219495729119",
+       "933997239574786",
+       "983502558166526",
+       "997500080098400"
       ],
-      "share": 0.4123
+      "share": 0.4231
+     },
+     {
+      "n": 14,
+      "versions": 18,
+      "longest_days": 58,
+      "products": [
+       "price_drop",
+       "silver_everyday"
+      ],
+      "cities": 0,
+      "ideas": 7,
+      "score": 19.93,
+      "lead_ad": "1072827345594051",
+      "rows": {
+       "I2": 3,
+       "I1": 11
+      },
+      "media": {
+       "image": 14
+      },
+      "name": "Prices crashed and price drop",
+      "note": "Fourteen ads, started 12 Oct to 23 Nov 2026, built on lower prices that are a code or an up-to figure, never a stated price: \"Our prices crashed!\", \"Less price, same silver sparkle\", \"Upto 50% OFF\".",
+      "ad_ids": [
+       "1044702731949010",
+       "1072827345594051",
+       "1157034523724499",
+       "1472795650906779",
+       "1588198005699112",
+       "1645445383702495",
+       "1655891042586618",
+       "1698985661570428",
+       "1807360307129799",
+       "2511514862590783",
+       "28639760969013348",
+       "2944079122608805",
+       "4257822174509499",
+       "4478219495729119"
+      ],
+      "share": 0.1077
      },
      {
       "n": 11,
@@ -875,7 +941,7 @@
        "2230506757843046",
        "1200329775767002"
       ],
-      "share": 0.0965
+      "share": 0.0846
      },
      {
       "n": 14,
@@ -914,40 +980,7 @@
        "2213905342844096",
        "2484789092048980"
       ],
-      "share": 0.1228
-     },
-     {
-      "n": 8,
-      "versions": 9,
-      "longest_days": 42,
-      "products": [
-       "price_drop",
-       "silver_everyday"
-      ],
-      "cities": 0,
-      "ideas": 5,
-      "score": 11.9,
-      "lead_ad": "1044702731949010",
-      "rows": {
-       "I2": 3,
-       "I1": 5
-      },
-      "media": {
-       "image": 8
-      },
-      "name": "Prices crashed and price drop",
-      "note": "Eight ads, started 12 Oct to 23 Nov 2026, built on lower prices that are a code or an up-to figure, never a stated price: \"Our prices crashed!\", \"Less price, same silver sparkle\", \"Upto 50% OFF\".",
-      "ad_ids": [
-       "1044702731949010",
-       "1472795650906779",
-       "1645445383702495",
-       "1807360307129799",
-       "2511514862590783",
-       "28639760969013348",
-       "4257822174509499",
-       "4478219495729119"
-      ],
-      "share": 0.0702
+      "share": 0.1077
      },
      {
       "n": 9,
@@ -982,7 +1015,38 @@
        "1799050587814614",
        "2052078698820380"
       ],
-      "share": 0.0789
+      "share": 0.0692
+     },
+     {
+      "n": 7,
+      "versions": 7,
+      "longest_days": 59,
+      "products": [
+       "heer_lab_diamond"
+      ],
+      "cities": 0,
+      "ideas": 7,
+      "score": 8.97,
+      "lead_ad": "1098069136144231",
+      "rows": {
+       "I1": 6,
+       "I2": 1
+      },
+      "media": {
+       "image": 7
+      },
+      "name": "Heer, 0 making charges",
+      "note": "Seven image ads for Heer by GIVA, lab-grown diamonds in gold, started 12 to 15 Oct 2026: five cards in one layout with a large \"0 MAKING* CHARGES\" over five photos and lines (self-treat, self-love, proposal, workwear, love story), a ring card in a velvet box and a catalogue packshot; no film.",
+      "ad_ids": [
+       "1098069136144231",
+       "1153798747306953",
+       "1578773300145860",
+       "2217443275835970",
+       "2313116952778069",
+       "3084999575164828",
+       "4532349197038583"
+      ],
+      "share": 0.0538
      },
      {
       "n": 8,
@@ -1016,7 +1080,7 @@
        "29568214479481422",
        "4582498505399694"
       ],
-      "share": 0.0702
+      "share": 0.0615
      },
      {
       "n": 4,
@@ -1043,7 +1107,7 @@
        "1247021461306981",
        "1618294676370194"
       ],
-      "share": 0.0351
+      "share": 0.0308
      },
      {
       "n": 4,
@@ -1070,7 +1134,7 @@
        "1796770731264473",
        "1805374843985588"
       ],
-      "share": 0.0351
+      "share": 0.0308
      },
      {
       "n": 4,
@@ -1097,7 +1161,7 @@
        "2798408870577970",
        "4774264762858697"
       ],
-      "share": 0.0351
+      "share": 0.0308
      },
      {
       "n": 3,
@@ -1123,15 +1187,38 @@
        "1527923665854475",
        "29254750320850382"
       ],
-      "share": 0.0263
+      "share": 0.0231
      }
     ]
    },
    "by_product": {
     "silver_everyday": {
-     "n": 74,
-     "ideas_total": 56,
+     "n": 82,
+     "ideas_total": 59,
      "top": [
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 60,
+       "products": [
+        "silver_everyday"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.5,
+       "lead_ad": "1555094303053824",
+       "rows": {
+        "I1": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "GV-c33",
+       "ad_ids": [
+        "1555094303053824",
+        "1375837511426625"
+       ]
+      },
       {
        "n": 3,
        "versions": 3,
@@ -1154,6 +1241,29 @@
         "28639760969013348",
         "1044702731949010",
         "4257822174509499"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 57,
+       "products": [
+        "silver_everyday"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.4,
+       "lead_ad": "1588198005699112",
+       "rows": {
+        "I1": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "GV-c32",
+       "ad_ids": [
+        "1588198005699112",
+        "4478219495729119"
        ]
       },
       {
@@ -1201,135 +1311,97 @@
         "1618294676370194",
         "1144931334940298"
        ]
-      },
-      {
-       "n": 2,
-       "versions": 3,
-       "longest_days": 42,
-       "products": [
-        "silver_everyday"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 3.9,
-       "lead_ad": "1801625404293475",
-       "rows": {
-        "V3": 2
-       },
-       "media": {
-        "video": 2
-       },
-       "idea": "GV-c21",
-       "ad_ids": [
-        "1801625404293475",
-        "1956267245777911"
-       ]
-      },
-      {
-       "n": 2,
-       "versions": 3,
-       "longest_days": 42,
-       "products": [
-        "silver_everyday"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 3.9,
-       "lead_ad": "1392592016276824",
-       "rows": {
-        "V4": 2
-       },
-       "media": {
-        "video": 2
-       },
-       "idea": "GV-c22",
-       "ad_ids": [
-        "1392592016276824",
-        "2218022492390541"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.0405,
-      "top3": 0.0946,
-      "top1_n": 3,
+      "top1": 0.0244,
+      "top3": 0.0854,
+      "top1_n": 2,
       "top3_n": 7
      },
      "series": [
       {
-       "n": 46,
-       "versions": 50,
-       "longest_days": 57,
+       "n": 54,
+       "versions": 59,
+       "longest_days": 60,
        "products": [
         "silver_everyday"
        ],
        "cities": 0,
-       "ideas": 33,
-       "score": 49.9,
-       "lead_ad": "933997239574786",
+       "ideas": 36,
+       "score": 58.5,
+       "lead_ad": "1555094303053824",
        "rows": {
-        "I2": 29,
-        "I1": 5,
+        "I2": 32,
         "V1": 3,
         "V2": 5,
-        "V3": 2,
-        "V4": 2
+        "I1": 10,
+        "V4": 2,
+        "V3": 2
        },
        "media": {
-        "image": 34,
+        "image": 42,
         "video": 12
        },
        "name": "NEW15, the 15% code",
-       "note": "One code, 15% off, on 47 of 114 ads across 34 ideas, started 12 Oct to 6 Dec 2026; the ad texts tie it to a first order (17), to ₹999 and above (15) or to nothing (11), and four films print it on the card only.",
+       "note": "One code, 15% off, on 55 of 130 ads across 37 ideas, started 12 Oct to 6 Dec 2026; of the 49 ad texts that carry it, 18 tie it to a first order, 19 to ₹999 and above and 12 to nothing, and 6 ads print it on the card only.",
        "ad_ids": [
-        "1118339297245197",
-        "1581706486594228",
-        "28639760969013348",
-        "1675768864338221",
-        "1044702731949010",
-        "1792767265096075",
-        "1122352380239464",
-        "4257822174509499",
-        "1604527324285873",
-        "1493495769311124",
-        "1136782745781660",
-        "2355454198624112",
-        "1787765645751100",
-        "1500820461952633",
-        "1474387269085606",
-        "1722129616005913",
-        "2372106740210752",
         "1001314102450378",
-        "2184648058837460",
-        "1401649552159470",
-        "4478219495729119",
+        "1044702731949010",
         "1085821631122982",
-        "29384831454466431",
-        "39690423243905854",
-        "1247021461306981",
-        "1181938367564348",
-        "1131794193178758",
-        "1655569609248443",
-        "983502558166526",
-        "1856842939067918",
-        "1179572957954311",
-        "1826911091946733",
+        "1118339297245197",
+        "1122352380239464",
         "1129714790039248",
-        "1785047006039991",
-        "1919395042743834",
+        "1131794193178758",
+        "1136782745781660",
         "1145626634506584",
-        "1801625404293475",
-        "1956267245777911",
-        "1392592016276824",
-        "2218022492390541",
+        "1162369756488054",
         "1177318801472404",
-        "40239187042395436",
+        "1179572957954311",
+        "1181938367564348",
+        "1247021461306981",
+        "1289508523390665",
+        "1375837511426625",
+        "1392592016276824",
+        "1401649552159470",
+        "1474387269085606",
+        "1493495769311124",
+        "1500820461952633",
+        "1555094303053824",
+        "1581706486594228",
+        "1588198005699112",
+        "1604527324285873",
         "1610483950161269",
-        "933997239574786",
+        "1655569609248443",
+        "1675768864338221",
+        "1722129616005913",
+        "1785047006039991",
+        "1787765645751100",
+        "1792767265096075",
+        "1801625404293475",
+        "1826911091946733",
+        "1856842939067918",
+        "1919395042743834",
+        "1956267245777911",
+        "2184648058837460",
         "2190944584828299",
-        "2230506757843046"
+        "2218022492390541",
+        "2230506757843046",
+        "2317257935508162",
+        "2355454198624112",
+        "2372106740210752",
+        "28639760969013348",
+        "29384831454466431",
+        "2944079122608805",
+        "39690423243905854",
+        "40239187042395436",
+        "4257822174509499",
+        "4478219495729119",
+        "933997239574786",
+        "983502558166526",
+        "997500080098400"
        ],
-       "share": 0.6216
+       "share": 0.6585
       },
       {
        "n": 9,
@@ -1364,7 +1436,38 @@
         "1799050587814614",
         "2052078698820380"
        ],
-       "share": 0.1216
+       "share": 0.1098
+      },
+      {
+       "n": 7,
+       "versions": 8,
+       "longest_days": 58,
+       "products": [
+        "silver_everyday"
+       ],
+       "cities": 0,
+       "ideas": 4,
+       "score": 9.43,
+       "lead_ad": "1072827345594051",
+       "rows": {
+        "I2": 3,
+        "I1": 4
+       },
+       "media": {
+        "image": 7
+       },
+       "name": "Prices crashed and price drop",
+       "note": "Fourteen ads, started 12 Oct to 23 Nov 2026, built on lower prices that are a code or an up-to figure, never a stated price: \"Our prices crashed!\", \"Less price, same silver sparkle\", \"Upto 50% OFF\".",
+       "ad_ids": [
+        "1044702731949010",
+        "1072827345594051",
+        "1588198005699112",
+        "28639760969013348",
+        "2944079122608805",
+        "4257822174509499",
+        "4478219495729119"
+       ],
+       "share": 0.0854
       },
       {
        "n": 7,
@@ -1395,7 +1498,7 @@
         "1799050587814614",
         "2230506757843046"
        ],
-       "share": 0.0946
+       "share": 0.0854
       },
       {
        "n": 4,
@@ -1422,35 +1525,7 @@
         "1247021461306981",
         "1618294676370194"
        ],
-       "share": 0.0541
-      },
-      {
-       "n": 4,
-       "versions": 5,
-       "longest_days": 42,
-       "products": [
-        "silver_everyday"
-       ],
-       "cities": 0,
-       "ideas": 2,
-       "score": 5.9,
-       "lead_ad": "1044702731949010",
-       "rows": {
-        "I2": 3,
-        "I1": 1
-       },
-       "media": {
-        "image": 4
-       },
-       "name": "Prices crashed and price drop",
-       "note": "Eight ads, started 12 Oct to 23 Nov 2026, built on lower prices that are a code or an up-to figure, never a stated price: \"Our prices crashed!\", \"Less price, same silver sparkle\", \"Upto 50% OFF\".",
-       "ad_ids": [
-        "1044702731949010",
-        "28639760969013348",
-        "4257822174509499",
-        "4478219495729119"
-       ],
-       "share": 0.0541
+       "share": 0.0488
       },
       {
        "n": 4,
@@ -1477,7 +1552,7 @@
         "1796770731264473",
         "1805374843985588"
        ],
-       "share": 0.0541
+       "share": 0.0488
       },
       {
        "n": 4,
@@ -1504,7 +1579,7 @@
         "2798408870577970",
         "4774264762858697"
        ],
-       "share": 0.0541
+       "share": 0.0488
       },
       {
        "n": 3,
@@ -1530,35 +1605,60 @@
         "1527923665854475",
         "29254750320850382"
        ],
-       "share": 0.0405
+       "share": 0.0366
       }
      ]
     },
     "price_drop": {
-     "n": 14,
+     "n": 17,
      "ideas_total": 8,
      "top": [
       {
-       "n": 2,
-       "versions": 2,
-       "longest_days": 26,
+       "n": 4,
+       "versions": 7,
+       "longest_days": 44,
        "products": [
         "price_drop"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 2.87,
-       "lead_ad": "1645445383702495",
+       "score": 6.97,
+       "lead_ad": "1655891042586618",
+       "rows": {
+        "I1": 4
+       },
+       "media": {
+        "image": 4
+       },
+       "idea": "GV-c34",
+       "ad_ids": [
+        "1655891042586618",
+        "1645445383702495",
+        "1807360307129799",
+        "1157034523724499"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 17,
+       "products": [
+        "price_drop"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.57,
+       "lead_ad": "1698985661570428",
        "rows": {
         "I1": 2
        },
        "media": {
         "image": 2
        },
-       "idea": "GV-c34",
+       "idea": "GV-c35",
        "ad_ids": [
-        "1645445383702495",
-        "1807360307129799"
+        "1698985661570428",
+        "2511514862590783"
        ]
       },
       {
@@ -1629,36 +1729,13 @@
         "1776152550828048",
         "2484789092048980"
        ]
-      },
-      {
-       "n": 2,
-       "versions": 2,
-       "longest_days": 1,
-       "products": [
-        "price_drop"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 2.03,
-       "lead_ad": "1013686591258762",
-       "rows": {
-        "I1": 2
-       },
-       "media": {
-        "image": 2
-       },
-       "idea": "GV-c66",
-       "ad_ids": [
-        "1013686591258762",
-        "1195398919584834"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.1429,
-      "top3": 0.4286,
-      "top1_n": 2,
-      "top3_n": 6
+      "top1": 0.2353,
+      "top3": 0.4706,
+      "top1_n": 4,
+      "top3_n": 8
      },
      "series": [
       {
@@ -1692,34 +1769,37 @@
         "2065150067508047",
         "2484789092048980"
        ],
-       "share": 0.7143
+       "share": 0.5882
       },
       {
-       "n": 4,
-       "versions": 4,
-       "longest_days": 26,
+       "n": 7,
+       "versions": 10,
+       "longest_days": 44,
        "products": [
         "price_drop"
        ],
        "cities": 0,
        "ideas": 3,
-       "score": 4.87,
-       "lead_ad": "1645445383702495",
+       "score": 9.97,
+       "lead_ad": "1655891042586618",
        "rows": {
-        "I1": 4
+        "I1": 7
        },
        "media": {
-        "image": 4
+        "image": 7
        },
        "name": "Prices crashed and price drop",
-       "note": "Eight ads, started 12 Oct to 23 Nov 2026, built on lower prices that are a code or an up-to figure, never a stated price: \"Our prices crashed!\", \"Less price, same silver sparkle\", \"Upto 50% OFF\".",
+       "note": "Fourteen ads, started 12 Oct to 23 Nov 2026, built on lower prices that are a code or an up-to figure, never a stated price: \"Our prices crashed!\", \"Less price, same silver sparkle\", \"Upto 50% OFF\".",
        "ad_ids": [
+        "1157034523724499",
         "1472795650906779",
         "1645445383702495",
+        "1655891042586618",
+        "1698985661570428",
         "1807360307129799",
         "2511514862590783"
        ],
-       "share": 0.2857
+       "share": 0.4118
       }
      ]
     },
@@ -1905,6 +1985,161 @@
         "4582498505399694"
        ],
        "share": 0.25
+      }
+     ]
+    },
+    "heer_lab_diamond": {
+     "n": 7,
+     "ideas_total": 7,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 59,
+       "products": [
+        "heer_lab_diamond"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.97,
+       "lead_ad": "1098069136144231",
+       "rows": {
+        "I1": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "GV-c88",
+       "ad_ids": [
+        "1098069136144231"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 59,
+       "products": [
+        "heer_lab_diamond"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.97,
+       "lead_ad": "1153798747306953",
+       "rows": {
+        "I1": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "GV-c89",
+       "ad_ids": [
+        "1153798747306953"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 59,
+       "products": [
+        "heer_lab_diamond"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.97,
+       "lead_ad": "1578773300145860",
+       "rows": {
+        "I1": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "GV-c90",
+       "ad_ids": [
+        "1578773300145860"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 59,
+       "products": [
+        "heer_lab_diamond"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.97,
+       "lead_ad": "4532349197038583",
+       "rows": {
+        "I1": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "GV-c92",
+       "ad_ids": [
+        "4532349197038583"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 58,
+       "products": [
+        "heer_lab_diamond"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.93,
+       "lead_ad": "2217443275835970",
+       "rows": {
+        "I1": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "GV-c91",
+       "ad_ids": [
+        "2217443275835970"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.1429,
+      "top3": 0.4286,
+      "top1_n": 1,
+      "top3_n": 3
+     },
+     "series": [
+      {
+       "n": 7,
+       "versions": 7,
+       "longest_days": 59,
+       "products": [
+        "heer_lab_diamond"
+       ],
+       "cities": 0,
+       "ideas": 7,
+       "score": 8.97,
+       "lead_ad": "1098069136144231",
+       "rows": {
+        "I1": 6,
+        "I2": 1
+       },
+       "media": {
+        "image": 7
+       },
+       "name": "Heer, 0 making charges",
+       "note": "Seven image ads for Heer by GIVA, lab-grown diamonds in gold, started 12 to 15 Oct 2026: five cards in one layout with a large \"0 MAKING* CHARGES\" over five photos and lines (self-treat, self-love, proposal, workwear, love story), a ring card in a velvet box and a catalogue packshot; no film.",
+       "ad_ids": [
+        "1098069136144231",
+        "1153798747306953",
+        "1578773300145860",
+        "2217443275835970",
+        "2313116952778069",
+        "3084999575164828",
+        "4532349197038583"
+       ],
+       "share": 1.0
       }
      ]
     },
@@ -2182,63 +2417,6 @@
       }
      ]
     },
-    "heer_lab_diamond": {
-     "n": 2,
-     "ideas_total": 2,
-     "top": [
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 42,
-       "products": [
-        "heer_lab_diamond"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 2.4,
-       "lead_ad": "3084999575164828",
-       "rows": {
-        "I2": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "GV-c29",
-       "ad_ids": [
-        "3084999575164828"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 40,
-       "products": [
-        "heer_lab_diamond"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 2.33,
-       "lead_ad": "2313116952778069",
-       "rows": {
-        "I1": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "GV-c30",
-       "ad_ids": [
-        "2313116952778069"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 0.5,
-      "top3": 1.0,
-      "top1_n": 1,
-      "top3_n": 2
-     },
-     "series": []
-    },
     "giva_men": {
      "n": 2,
      "ideas_total": 2,
@@ -2370,8 +2548,8 @@
   },
   "B": {
    "all": {
-    "n": 31,
-    "ideas_total": 27,
+    "n": 32,
+    "ideas_total": 28,
     "top": [
      {
       "n": 2,
@@ -2489,35 +2667,35 @@
      }
     ],
     "concentration": {
-     "top1": 0.0645,
-     "top3": 0.1935,
+     "top1": 0.0625,
+     "top3": 0.1875,
      "top1_n": 2,
      "top3_n": 6
     },
     "series": [
      {
-      "n": 22,
-      "versions": 22,
+      "n": 23,
+      "versions": 23,
       "longest_days": 6,
       "products": [
        "diamond_50_making"
       ],
       "cities": 0,
-      "ideas": 18,
-      "score": 22.2,
+      "ideas": 19,
+      "score": 23.2,
       "lead_ad": "1985191039531895",
       "rows": {
-       "I2": 13,
+       "I2": 14,
        "V4": 4,
        "V2": 1,
        "I1": 4
       },
       "media": {
-       "image": 17,
+       "image": 18,
        "video": 5
       },
       "name": "Flat 50% off making charges",
-      "note": "22 of 31 ads on 18 ideas: 5 silent films (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser) and 17 image ads, 12 of them wordless catalogue cards; started 4 to 10 Dec 2026. 21 add \"EXTRA 25%\" on a ₹1 lakh+ bill, in the text; the same offer runs under five text families.",
+      "note": "23 of 32 ads on 19 ideas: 5 silent films (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser) and 18 image ads, 13 of them wordless catalogue cards (one opens the Dhruva collection page); started 4 to 10 Dec 2026. 22 add \"EXTRA 25%\" on a ₹1 lakh+ bill, in the text; the same offer runs under five text families.",
       "ad_ids": [
        "1016470820980240",
        "1075102452284633",
@@ -2540,9 +2718,10 @@
        "2062275641136963",
        "2577128372777645",
        "2622358961510636",
-       "29717509097914887"
+       "29717509097914887",
+       "4792251427728797"
       ],
-      "share": 0.7097
+      "share": 0.7188
      },
      {
       "n": 2,
@@ -2568,7 +2747,7 @@
        "1617652059568448",
        "2016240772378404"
       ],
-      "share": 0.0645
+      "share": 0.0625
      },
      {
       "n": 3,
@@ -2596,7 +2775,7 @@
        "1628648765169839",
        "2116935985607297"
       ],
-      "share": 0.0968
+      "share": 0.0938
      },
      {
       "n": 3,
@@ -2624,14 +2803,14 @@
        "1817788369501286",
        "4597823090497138"
       ],
-      "share": 0.0968
+      "share": 0.0938
      }
     ]
    },
    "by_product": {
     "diamond_50_making": {
-     "n": 22,
-     "ideas_total": 18,
+     "n": 23,
+     "ideas_total": 19,
      "top": [
       {
        "n": 2,
@@ -2749,35 +2928,35 @@
       }
      ],
      "concentration": {
-      "top1": 0.0909,
-      "top3": 0.2727,
+      "top1": 0.087,
+      "top3": 0.2609,
       "top1_n": 2,
       "top3_n": 6
      },
      "series": [
       {
-       "n": 22,
-       "versions": 22,
+       "n": 23,
+       "versions": 23,
        "longest_days": 6,
        "products": [
         "diamond_50_making"
        ],
        "cities": 0,
-       "ideas": 18,
-       "score": 22.2,
+       "ideas": 19,
+       "score": 23.2,
        "lead_ad": "1985191039531895",
        "rows": {
-        "I2": 13,
+        "I2": 14,
         "V4": 4,
         "V2": 1,
         "I1": 4
        },
        "media": {
-        "image": 17,
+        "image": 18,
         "video": 5
        },
        "name": "Flat 50% off making charges",
-       "note": "22 of 31 ads on 18 ideas: 5 silent films (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser) and 17 image ads, 12 of them wordless catalogue cards; started 4 to 10 Dec 2026. 21 add \"EXTRA 25%\" on a ₹1 lakh+ bill, in the text; the same offer runs under five text families.",
+       "note": "23 of 32 ads on 19 ideas: 5 silent films (a phone carousel and a nine-tile grid, each in two shapes, and a door-knock teaser) and 18 image ads, 13 of them wordless catalogue cards (one opens the Dhruva collection page); started 4 to 10 Dec 2026. 22 add \"EXTRA 25%\" on a ₹1 lakh+ bill, in the text; the same offer runs under five text families.",
        "ad_ids": [
         "1016470820980240",
         "1075102452284633",
@@ -2800,7 +2979,8 @@
         "2062275641136963",
         "2577128372777645",
         "2622358961510636",
-        "29717509097914887"
+        "29717509097914887",
+        "4792251427728797"
        ],
        "share": 1.0
       }
@@ -3215,7 +3395,15 @@
    "GV-c81": "\"Silver Price Drop!\" up to 50% off, pink-stone pendant and ring",
    "GV-c82": "\"This anniversary, celebrate another year of love\" couple rings",
    "GV-c83": "\"'Cos even little ears love silver\" kids' butterfly earrings",
-   "GV-c84": "Hustle Collection: stacked rings on a metro pole"
+   "GV-c84": "Hustle Collection: stacked rings on a metro pole",
+   "GV-c85": "\"Less price, same silver sparkle\" rings at a car window, BUY 2 GET 15% OFF",
+   "GV-c86": "Gift-box pendants: \"Make gifting special with silver\", FLAT 15% OFF NEW15",
+   "GV-c87": "Tree pendant and studs: \"Your silver pieces, now for less\", 15% off ₹999",
+   "GV-c88": "Heer ring hand: \"Gold, sparkle, and a gentle reminder to celebrate yourself too\", 0 making charges",
+   "GV-c89": "Heer turtle earrings: \"Because self-love deserves gold and sparkles\", 0 making charges",
+   "GV-c90": "Heer proposal rings: \"Ask the biggest question with gold and sparkle\", 0 making charges",
+   "GV-c91": "Heer at work: \"Work mode on, gold & lab grown diamonds on\", 0 making charges",
+   "GV-c92": "Heer solitaire: \"Start your love story with the right diamond ring\", 0 making charges"
   },
   "B": {
    "CL-c01": "18 years of moments, a Hinglish voice film",
@@ -3244,7 +3432,8 @@
    "CL-c24": "Rose-gold squared diamond studs on plum, \"Shine brighter\"",
    "CL-c25": "Silver diamond square studs on navy, flat 20% off MRP",
    "CL-c26": "Silver enamel flower studs on navy, flat 20% off MRP",
-   "CL-c27": "Gold ruby-and-diamond leaf studs on pink, gifting line, no offer"
+   "CL-c27": "Gold ruby-and-diamond leaf studs on pink, gifting line, no offer",
+   "CL-c28": "Diamond cluster studs on cream paper, Dhruva catalogue, 50% off making"
   }
  },
  "lean_rule": {
@@ -3254,7 +3443,6 @@
  },
  "table_stakes": [
   "V2",
-  "I1",
   "I2"
  ],
  "now": {
@@ -3292,15 +3480,21 @@
     "2213905342844096",
     "1097749866583674",
     "1181115631099755",
+    "1289508523390665",
+    "2317257935508162",
     "1799050587814614",
     "2190944584828299",
     "2230506757843046",
+    "1162369756488054",
+    "997500080098400",
     "1032357245781607",
     "1468476385471717",
     "1117935044402182",
     "2341363709739416",
     "1918847275968250",
     "40239187042395436",
+    "1157034523724499",
+    "1698985661570428",
     "2511514862590783",
     "4582498505399694",
     "29568214479481422",
@@ -3333,24 +3527,18 @@
     "1500820461952633",
     "1474387269085606",
     "1179136494647124",
-    "1610483950161269",
-    "2355454198624112",
-    "1722129616005913",
-    "1001314102450378",
-    "2184648058837460",
-    "1085821631122982",
-    "1179572957954311"
+    "1610483950161269"
    ],
    "by_row": {
     "V2": 21,
-    "I2": 37,
-    "I1": 16,
+    "I2": 34,
+    "I1": 19,
     "V4": 1,
     "V1": 4
    }
   },
   "B": {
-   "n": 31,
+   "n": 32,
    "ad_ids": [
     "2577128372777645",
     "1193229713113663",
@@ -3361,6 +3549,7 @@
     "1492548969635075",
     "1355606913287955",
     "1182609284299485",
+    "4792251427728797",
     "29717509097914887",
     "1140734635439378",
     "2622358961510636",
@@ -3385,7 +3574,7 @@
     "1854161102385264"
    ],
    "by_row": {
-    "I2": 19,
+    "I2": 20,
     "V2": 4,
     "V4": 4,
     "I1": 4
@@ -3394,31 +3583,31 @@
  },
  "launches": {
   "A": {
-   "2026-10": 32,
-   "2026-11": 48,
-   "2026-12": 34
+   "2026-10": 42,
+   "2026-11": 50,
+   "2026-12": 38
   },
   "B": {
    "2026-11": 4,
-   "2026-12": 27
+   "2026-12": 28
   }
  },
  "creatives": {
   "A": {
-   "ads": 114,
-   "versions": 125,
+   "ads": 130,
+   "versions": 144,
    "video_ads": 42,
    "videos": 35,
-   "image_ads": 72,
-   "images": 43
+   "image_ads": 88,
+   "images": 53
   },
   "B": {
-   "ads": 31,
-   "versions": 31,
+   "ads": 32,
+   "versions": 32,
    "video_ads": 8,
    "videos": 8,
-   "image_ads": 23,
-   "images": 22
+   "image_ads": 24,
+   "images": 23
   }
  },
  "clusters": {
@@ -3426,7 +3615,7 @@
    {
     "from": "2026-10-12",
     "to": "2026-10-15",
-    "n": 26,
+    "n": 35,
     "ad_ids": [
      "1044702731949010",
      "1122352380239464",
@@ -3434,6 +3623,7 @@
      "1392592016276824",
      "1401649552159470",
      "1519936816608280",
+     "1555094303053824",
      "1618294676370194",
      "1787765645751100",
      "1796770731264473",
@@ -3444,34 +3634,43 @@
      "3084999575164828",
      "4257822174509499",
      "1655569609248443",
+     "1072827345594051",
+     "1098069136144231",
+     "1153798747306953",
+     "1578773300145860",
      "1675768864338221",
      "2313116952778069",
+     "2944079122608805",
      "4478219495729119",
+     "4532349197038583",
      "933997239574786",
      "1118339297245197",
      "1375837511426625",
      "1581706486594228",
+     "1588198005699112",
      "1792767265096075",
      "1956267245777911",
+     "2217443275835970",
      "2218022492390541"
     ],
     "peak": [
      "2026-10-12",
-     15
+     16
     ],
     "products": {
-     "silver_everyday": 23,
-     "heer_lab_diamond": 2,
+     "silver_everyday": 27,
+     "heer_lab_diamond": 7,
      "gift_set": 1
     }
    },
    {
     "from": "2026-10-26",
     "to": "2026-11-04",
-    "n": 9,
+    "n": 10,
     "ad_ids": [
      "1140822805300303",
      "1645445383702495",
+     "1655891042586618",
      "1807360307129799",
      "1125336073326009",
      "1457780296455244",
@@ -3481,19 +3680,19 @@
      "1247021461306981"
     ],
     "peak": [
-     "2026-10-29",
+     "2026-10-28",
      3
     ],
     "products": {
      "silver_everyday": 6,
-     "price_drop": 2,
+     "price_drop": 3,
      "thalassa": 1
     }
    },
    {
     "from": "2026-11-11",
-    "to": "2026-12-01",
-    "n": 48,
+    "to": "2026-12-09",
+    "n": 85,
     "ad_ids": [
      "1001314102450378",
      "1085821631122982",
@@ -3534,35 +3733,24 @@
      "29568214479481422",
      "4582498505399694",
      "2511514862590783",
+     "1157034523724499",
+     "1698985661570428",
      "1918847275968250",
      "40239187042395436",
      "1117935044402182",
      "2341363709739416",
      "1468476385471717",
      "1032357245781607",
+     "1162369756488054",
      "1799050587814614",
      "2190944584828299",
-     "2230506757843046"
-    ],
-    "peak": [
-     "2026-11-16",
-     8
-    ],
-    "products": {
-     "silver_everyday": 36,
-     "black_friday": 8,
-     "giva_men": 2,
-     "price_drop": 2
-    }
-   },
-   {
-    "from": "2026-12-05",
-    "to": "2026-12-09",
-    "n": 31,
-    "ad_ids": [
+     "2230506757843046",
+     "997500080098400",
+     "2317257935508162",
      "1093471827076988",
      "1097749866583674",
      "1181115631099755",
+     "1289508523390665",
      "2213905342844096",
      "1141630508648449",
      "1177318801472404",
@@ -3597,11 +3785,13 @@
      17
     ],
     "products": {
-     "price_drop": 10,
-     "silver_everyday": 9,
+     "silver_everyday": 49,
+     "price_drop": 14,
+     "black_friday": 8,
      "bling_out": 4,
      "franchise": 4,
      "thalassa": 3,
+     "giva_men": 2,
      "wrapped_card": 1
     }
    }
@@ -3610,7 +3800,7 @@
    {
     "from": "2026-12-04",
     "to": "2026-12-10",
-    "n": 27,
+    "n": 28,
     "ad_ids": [
      "1780986442970547",
      "1985191039531895",
@@ -3636,6 +3826,7 @@
      "1355606913287955",
      "1492548969635075",
      "2116935985607297",
+     "4792251427728797",
      "1193229713113663",
      "1721003099623947",
      "2577128372777645"
@@ -3645,7 +3836,7 @@
      15
     ],
     "products": {
-     "diamond_50_making": 22,
+     "diamond_50_making": 23,
      "shaya_silver_diamond": 3,
      "brand_film": 2
     }
@@ -3668,9 +3859,10 @@
      "problem": 1
     },
     "image": {
-     "visual_only": 40,
-     "offer": 24,
-     "callout": 8
+     "visual_only": 42,
+     "offer": 36,
+     "callout": 9,
+     "question": 1
     }
    },
    "B": {
@@ -3680,7 +3872,7 @@
      "visual_only": 1
     },
     "image": {
-     "visual_only": 18,
+     "visual_only": 19,
      "offer": 4,
      "callout": 1
     }
@@ -3688,51 +3880,51 @@
   },
   "offer": {
    "A": {
-    "discount": 84,
+    "discount": 100,
     "none": 26,
     "rate_return": 4
    },
    "B": {
-    "discount": 27,
+    "discount": 28,
     "none": 4
    }
   },
   "angle": {
    "A": {
-    "price_value": 45,
+    "price_value": 57,
+    "identity": 25,
     "quality_design": 22,
-    "identity": 22,
+    "popularity": 8,
     "outcome": 8,
-    "popularity": 7,
     "convenience_speed": 5,
     "feature": 3,
     "trust_safety": 2
    },
    "B": {
-    "price_value": 23,
+    "price_value": 24,
     "identity": 4,
     "quality_design": 4
    }
   },
   "language": {
    "A": {
-    "english": 109,
+    "english": 125,
     "hinglish": 5
    },
    "B": {
-    "english": 30,
+    "english": 31,
     "hinglish": 1
    }
   },
   "production": {
    "A": {
-    "designed_static": 77,
+    "designed_static": 93,
     "high_film": 28,
     "phone_lofi": 5,
     "studio": 4
    },
    "B": {
-    "designed_static": 27,
+    "designed_static": 28,
     "high_film": 1,
     "phone_lofi": 1,
     "studio": 1,
@@ -3741,35 +3933,35 @@
   },
   "face": {
    "A": {
-    "none": 64,
-    "actor_model": 39,
+    "none": 76,
+    "actor_model": 43,
     "presenter": 6,
     "creator": 4,
     "customer": 1
    },
    "B": {
-    "none": 26,
+    "none": 27,
     "actor_model": 5
    }
   },
   "destination": {
    "A": {
-    "web": 90,
-    "app": 18,
+    "web": 103,
+    "app": 21,
     "lead_form": 6
    },
    "B": {
-    "web": 31
+    "web": 32
    }
   },
   "deadline": {
-   "A": 7,
+   "A": 8,
    "B": 0
   },
   "campaign_tags": {
    "A": [
     [
-     "Influencer_Surina_Nov2026",
+     "Influencer_[name]_Nov2026",
      1
     ]
    ],
@@ -3980,94 +4172,98 @@
      {
       "t": 0,
       "still": "videos/912757988324888/still00_0s.jpg",
-      "spoken": "Looks like a plan just happened."
+      "spoken": "Looks like a plan just happened!",
+      "spoken_repeat": false
      },
      {
       "t": 0.5,
       "still": "videos/912757988324888/still01_0.5s.jpg",
-      "spoken": "Looks like a plan just happened.",
+      "spoken": "Looks like a plan just happened!",
       "spoken_repeat": true
      },
      {
       "t": 1,
       "still": "videos/912757988324888/still02_1s.jpg",
-      "spoken": "Looks like a plan just happened.",
+      "spoken": "Looks like a plan just happened!",
       "spoken_repeat": true
      },
      {
       "t": 2,
       "still": "videos/912757988324888/still03_2s.jpg",
-      "spoken": "Looks like a plan just happened.",
+      "spoken": "Looks like a plan just happened!",
       "spoken_repeat": true
      },
      {
       "t": 3,
       "still": "videos/912757988324888/still04_3s.jpg",
-      "spoken": "Looks like a plan just happened.",
+      "spoken": "Looks like a plan just happened!",
       "spoken_repeat": true
      },
      {
       "t": 3.9,
       "still": "videos/912757988324888/still05_3.9s.jpg",
-      "spoken": "Looks like a plan just happened.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 4.6,
       "still": "videos/912757988324888/still06_4.6s.jpg",
-      "spoken": "Looks like a plan just happened.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 5.6,
       "still": "videos/912757988324888/still07_5.6s.jpg",
-      "spoken": "Looks like a plan just happened.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 9.2,
       "still": "videos/912757988324888/still08_9.2s.jpg",
-      "spoken": "And of course I have exactly 30 minutes."
+      "spoken": "And of course, I have exactly 30 minutes.",
+      "spoken_repeat": false
      },
      {
       "t": 11.8,
       "still": "videos/912757988324888/still09_11.8s.jpg",
-      "spoken": "And of course I have exactly 30 minutes.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 17.8,
       "still": "videos/912757988324888/still10_17.8s.jpg",
-      "spoken": "Obviously Jeeba had to be part of the look."
+      "spoken": "Obviously GIVA had to be part of the look.",
+      "spoken_repeat": false
      },
      {
       "t": 19.2,
       "still": "videos/912757988324888/still11_19.2s.jpg",
-      "spoken": "Obviously Jeeba had to be part of the look.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 20.1,
       "still": "videos/912757988324888/still12_20.1s.jpg",
-      "spoken": "Obviously Jeeba had to be part of the look.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 21.8,
       "still": "videos/912757988324888/still13_21.8s.jpg",
-      "spoken": "Obviously Jeeba had to be part of the look.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 22.6,
       "still": "videos/912757988324888/still14_22.6s.jpg",
-      "spoken": "Obviously Jeeba had to be part of the look.",
-      "spoken_repeat": true
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 36.9,
       "still": "videos/912757988324888/still15_36.9s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": false
      }
     ]
    }
@@ -4083,37 +4279,44 @@
      {
       "t": 0,
       "still": "videos/1605355778010269/still00_0s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 0.5,
       "still": "videos/1605355778010269/still01_0.5s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": true
      },
      {
       "t": 1,
       "still": "videos/1605355778010269/still02_1s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": true
      },
      {
       "t": 2,
       "still": "videos/1605355778010269/still03_2s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": true
      },
      {
       "t": 3,
       "still": "videos/1605355778010269/still04_3s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": true
      },
      {
       "t": 12.1,
       "still": "videos/1605355778010269/still05_12.1s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 14.7,
       "still": "videos/1605355778010269/still06_14.7s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": false
      }
     ]
    },
@@ -4127,37 +4330,44 @@
      {
       "t": 0,
       "still": "videos/2174151403543223/still00_0s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 0.5,
       "still": "videos/2174151403543223/still01_0.5s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": true
      },
      {
       "t": 1,
       "still": "videos/2174151403543223/still02_1s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": true
      },
      {
       "t": 2,
       "still": "videos/2174151403543223/still03_2s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": true
      },
      {
       "t": 3,
       "still": "videos/2174151403543223/still04_3s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": true
      },
      {
       "t": 9,
       "still": "videos/2174151403543223/still05_9s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": false
      },
      {
       "t": 12.3,
       "still": "videos/2174151403543223/still06_12.3s.jpg",
-      "spoken": ""
+      "spoken": "",
+      "spoken_repeat": false
      }
     ]
    }
@@ -4208,7 +4418,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 1
+    "all": 1,
+    "meme": 1
    },
    "product_key": "gift_set",
    "city": null
@@ -4257,7 +4468,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 2
+    "all": 2,
+    "meme": 2
    },
    "product_key": "silver_everyday",
    "city": null
@@ -4306,7 +4518,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 3
+    "all": 3,
+    "meme": 4
    },
    "product_key": "silver_everyday",
    "city": null
@@ -4357,7 +4570,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 4
+    "all": 4,
+    "meme": 5
    },
    "product_key": "silver_everyday",
    "city": null
@@ -4408,7 +4622,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 5
+    "all": 5,
+    "meme": 7
    },
    "product_key": "silver_everyday",
    "city": null
@@ -4459,7 +4674,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 6
+    "all": 6,
+    "meme": 3
    },
    "product_key": "silver_everyday",
    "city": null
@@ -4562,7 +4778,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 8
+    "all": 8,
+    "meme": 9
    },
    "product_key": "silver_everyday",
    "city": null
@@ -4611,7 +4828,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 9
+    "all": 9,
+    "meme": 8
    },
    "product_key": "silver_everyday",
    "city": null
@@ -4713,7 +4931,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 11
+    "all": 11,
+    "meme": 10
    },
    "product_key": "silver_everyday",
    "city": null
@@ -4866,7 +5085,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 14
+    "all": 14,
+    "meme": 11
    },
    "product_key": "price_drop",
    "city": null
@@ -5017,7 +5237,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 17
+    "all": 17,
+    "meme": 12
    },
    "product_key": "silver_everyday",
    "city": null
@@ -5058,15 +5279,16 @@
    "still": "images/1375837511426625.jpg",
    "hook_text": "FLAT 15% OFF on your first purchase",
    "headline": "",
-   "body": "{{product.brand}}",
-   "link_description": "{{product.description}}",
+   "body": "[unfilled brand field]",
+   "link_description": "[unfilled product-name field]",
    "cta": "Shop now",
    "destination": "app",
    "campaign_tag": null,
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 18
+    "all": 18,
+    "meme": 17
    },
    "product_key": "silver_everyday",
    "city": null
@@ -5164,7 +5386,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 20
+    "all": 20,
+    "meme": 13
    },
    "product_key": "price_drop",
    "city": null
@@ -5471,7 +5694,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 26
+    "all": 26,
+    "meme": 20
    },
    "product_key": "silver_everyday",
    "city": null
@@ -5522,7 +5746,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 27
+    "all": 27,
+    "meme": 19
    },
    "product_key": "heer_lab_diamond",
    "city": null
@@ -5572,7 +5797,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 28
+    "all": 28,
+    "meme": 21
    },
    "product_key": "silver_everyday",
    "city": null
@@ -5771,7 +5997,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "You might be wondering where I got all this jewelry from. Well obviously, jeeva. This entire next tag was given by my bestie both are in 9 to 5 silver. She clearly knows me too well. You know those earrings you put on once and you never want to take off. Yes, these are those. Plus they are skin friendly too. The whole my hand bracelet is another favourite but the supple bracelet wins as I got this for myself because apparently I don't need an occasion to spoil myself. It doubles up as a ring too and with jeeva's lifetime plating I know I'll be reaching for this one again and again. Ok now you know my little secret and here is another secret. Use port new 15 to get 15% off and buy your jeeva favourite.",
+   "transcript": "You might be wondering where I got all this jewellery from. Well, obviously, GIVA. This entire necklace set [?] was given by my bestie, both are in 925 silver. She clearly knows me too well. You know those earrings you put on once and you never want to take off? Yes, these are those. Plus they are skin friendly too. The [?] bracelet is another favourite, but the supple bracelet wins, as I got this for myself because apparently I don't need an occasion to spoil myself. It doubles up as a ring too, and with GIVA's lifetime plating I know I'll be reaching for this one again and again. Okay, now you know my little secret, and here is another secret. Use code NEW15 to get 15% off and buy your GIVA favourite.",
    "asset": "1385613316707632",
    "sample_views": {
     "video": 3
@@ -5821,7 +6047,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Chuki maare 6 manam shadi ho rhi hai, 5, 5. Thank you. There's a very important contract I need you to sign. The official gifting contract. Cancellation not an option? Of course not an option. First clause, important dates. Birthdays, anniversaries, valentines. Basically, any important date that's important to me should be important to you. What about the random dates? That brings me to my next point. Random gifts. Like remember how you gifted me this jewellery on a random date? Something like that. हर्सट знаю кажओ लेघ komplett よ विखकीद भीती 我是んだ आनटीटीनर्ओ Nepal tempt खुएर ईयग्भारं?? नअ�ル नु! तो सउभ हा जूली दे लिए 120 है? 10 तरही द्रशतितित almondविश्ट देळ Wisconsin ह Split शीह SPEAKER समेंिच्यो शीह समझे में ऩ्या करून करनेBl until मुझे क्या हमा यह संप्तकिते हैं अब isgroप wordSchiss सविच है वो शेयूंवा프 में figured जे शाεται। डाल्डर्धसर्चाका Medicare अक्षार्च्यसा Chancellor कािशव्यूर्ट्मु। अभी apart",
+   "transcript": "Thank you. There's a very important contract I need you to sign. The official gifting contract. Cancellation not an option? Of course not an option. First clause, important dates. Birthdays, anniversaries, Valentine's. Basically, any important date that's important to me should be important to you. What about the random dates? That brings me to my next point. Random gifts. Like remember how you gifted me this jewellery on a random date? Something like that. I absolutely adore this next piece. How looking it is. And it's anti-tarnish. Exactly the kind of jewellery women can kill for. So I have to give you a really random date, right? No. You don't buy jewellery randomly. You never buy jewellery on random dates. You buy it thoughtfully. I would like you to sign please. How am I supposed to sign this? [?] You actually promise to abide by all the rules. I promise. Same as and it's anti-tarnish promise. Alright. Pleasure doing business with you. Sign this [?] to me. I will.",
    "asset": "1634508644721616",
    "sample_views": {
     "video": 4
@@ -5870,7 +6096,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Looks like a plan just happened. And of course I have exactly 30 minutes. Obviously Jeeba had to be part of the look. Unique designs made to last from brunch to girls night.",
+   "transcript": "Looks like a plan just happened! And of course, I have exactly 30 minutes. Obviously GIVA had to be part of the look. Unique designs made to last from brunch to girls' night.",
    "asset": "912757988324888",
    "sample_views": {
     "video": 5,
@@ -5920,7 +6146,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Looks like a plan just happened. And of course I have exactly 30 minutes. Obviously Jeeba had to be part of the look. Unique designs made to last from brunch to girls night.",
+   "transcript": "Looks like a plan just happened! And of course, I have exactly 30 minutes. Obviously GIVA had to be part of the look. Unique designs made to last from brunch to girls' night.",
    "asset": "912757988324888",
    "sample_views": {
     "video": 6
@@ -5970,7 +6196,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "My business is my business and none of your business. Par agar aavish gaya chho to aah samdhi ne jao. This is my go to festive Bali. Festive season mein to outfit judge karme wale aayenge hi. Tumma sharma waanu soo hai? Best wehna? Garba ho ya family ke saath festive dinner. Tiyohar anek, but feeling ek. And this festive season, my mood is fully silver. इसलिये जूइलरी भी ऐसी ही हुनी चाहिये। Modern, unique, like this piece from their rose gold collection. और आणस्ली जब पैकेजिंगी इतनी ब्यूटिफुल और गिट रही हो, तो गिट करने का मन अपने आप ही हो जाता है। फेस्टिवल के साथ-साथ, फेस्टिवल के बाद भी हमेशा पैने। पर जीवा किसको घिफ्ट करना हैं? ताइस यो बिसनेस। पिक यो फेवरेट और प्रेशाप ते फेस्टिव्ट कठियार खुलेक्षिन। तियोहार अनेक फीलिंग एक।",
+   "transcript": "My business is my business and none of your business. This is my go-to festive. Festive season mein toh outfit judge karne wale aayenge hi. Garba ho ya family ke saath festive dinner. Tyohar anek, but feeling ek. And this festive season, my mood is fully silver. Isliye jewellery bhi aisi hi honi chahiye. Modern, unique, like this piece from their rose gold collection. Aur honestly jab packaging itni beautiful aur gift-ready ho, toh gift karne ka mann apne aap ho jaata hai. Festival ke saath-saath, festival ke baad bhi hamesha pehno [?]. Par GIVA kisko gift karna hai? That's your business. Pick your favourite and shop the festive collection. Tyohar anek, feeling ek.",
    "asset": "2173166276885601",
    "sample_views": {
     "video": 7
@@ -6072,7 +6298,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Two minutes and I still don't know what you'd be to wear. Okay, panic over. Jeeva to the rescue. These guys are literally my all-time favourite pics. Perfect. If I'm showing up for a big moment, I'm showing up looking like a star in 925 cinema. Good thing Jeeva has free life time late in services so that my ego life is always with me in protecting me from Burinazir even on my special day. Jeeva's been my go to. It's so long. Everyday favourites for the six months warranty to back them up. Stop saving it for later. Get your everyday Jeeva favourites with 15% off using new 15. Go shop now. Okay, bye.",
+   "transcript": "Two minutes and I still don't know what to wear. Okay, panic over. GIVA to the rescue. These guys are literally my all-time favourite picks. Perfect. If I'm showing up for a big moment, I'm showing up looking like a star in 925. Good thing GIVA has free lifetime plating services so that my is always with me, protecting me from [?] even on my special day. GIVA's been my go-to. [?] Everyday favourites, with a six months warranty to back them up. Stop saving it for later. Get your everyday GIVA favourites with 15% off using NEW15. Go shop now. Okay, bye.",
    "asset": "1494667376059605",
    "sample_views": {
     "video": 9
@@ -6123,7 +6349,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Two minutes and I still don't know what you'd be to wear. Okay, panic over. Jeeva to the rescue. These guys are literally my all-time favourite pics. Perfect. If I'm showing up for a big moment, I'm showing up looking like a star in 925 cinema. Good thing Jeeva has free life time late in services so that my ego life is always with me in protecting me from Burinazir even on my special day. Jeeva's been my go to. It's so long. Everyday favourites for the six months warranty to back them up. Stop saving it for later. Get your everyday Jeeva favourites with 15% off using new 15. Go shop now. Okay, bye.",
+   "transcript": "Two minutes and I still don't know what to wear. Okay, panic over. GIVA to the rescue. These guys are literally my all-time favourite picks. Perfect. If I'm showing up for a big moment, I'm showing up looking like a star in 925. Good thing GIVA has free lifetime plating services so that my is always with me, protecting me from [?] even on my special day. GIVA's been my go-to. [?] Everyday favourites, with a six months warranty to back them up. Stop saving it for later. Get your everyday GIVA favourites with 15% off using NEW15. Go shop now. Okay, bye.",
    "asset": "1494667376059605",
    "sample_views": {
     "video": 10
@@ -6172,7 +6398,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Ever played a game that both players refuse to lose? One plays by strategy, the other plays by his own Google. From statement brings to bold chains, Viva Men has designs to match every mood and make every look you're own. Whether you like it bold, keep it minimal or love to learn. There's always a way to make your styles. Because there's no one way to be a man. Every side deserves to shine. He's still made, perfect match. Own every side of you. Because the man who commands attention is an apologetically.",
+   "transcript": "Ever played a game that both players refuse to lose? One plays by strategy, the other plays by his own. From statement rings to bold chains, GIVA Men has designs to match every mood and make every look your own. Whether you like it bold, keep it minimal or love to layer, there's always a way to make your style speak. Because there's no one way to be a man. Every side deserves to shine. Own every side of you. Because the man who commands attention is unapologetically [?].",
    "asset": "1730927585259881",
    "sample_views": {
     "video": 11
@@ -6221,7 +6447,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "You have been caught right handed. For wearing jewelry, seriously, let me show you the evidence. I mean look at this, 9 to 5 silver pieces that hold with literally everything and just the right amount of detail make an outfit stand out. This could get you a lifetime sentence. Honestly, I am thinking of lifetime sentence now. Your 4 men is giving lifetime greetings of this too. Looks like there is no escaping from this relationship now. Who is your partner in this crime? I don't know about crime, but jeeva men is definitely my partner in style for the man who command the tension. So show up your favorites now.",
+   "transcript": "You have been caught red-handed for wearing jewellery. Seriously, let me show you the evidence. I mean, look at this: 9 to 5 silver pieces that go with literally everything, and just the right amount of detail make an outfit stand out. This could get you a lifetime sentence. Honestly, I am thinking of a lifetime sentence now. GIVA Men is giving lifetime of this too. [?] Looks like there is no escaping from this relationship now. Who is your partner in this crime? I don't know about crime, but GIVA Men is definitely my partner in style for the man who commands attention. So your favourites now. [?]",
    "asset": "29680531568217652",
    "sample_views": {
     "video": 12
@@ -6272,7 +6498,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Hot Girl Summer starts now. She's a hot and good time run. Just two girls chasing us all on my side. Giva Velasa Collection.",
+   "transcript": "Hot Girl Summer starts now. She's a hot and good time run. [?] Just two girls chasing us all on my side. [?] GIVA Thalassa Collection. [?]",
    "asset": "1709545683509408",
    "sample_views": {
     "video": 13
@@ -6287,7 +6513,7 @@
    "tags": {
     "row": "V1",
     "face": "creator",
-    "founder_evidence": "landing_url utm_campaign: 'Influencer_Surina_Nov2026' (on one of the two ads; not tied to the face on screen)",
+    "founder_evidence": "landing_url utm_campaign: 'Influencer_[name]_Nov2026' (on one of the two ads; not tied to the face on screen)",
     "hook": "callout",
     "hook_text": "Stop!",
     "offer": "discount",
@@ -6322,8 +6548,8 @@
    "link_description": "",
    "cta": "No button",
    "destination": "web",
-   "campaign_tag": "Influencer_Surina_Nov2026",
-   "transcript": "Stop! A little warning before you watch this. These jury sets come with a serious allegation of wanting more unexpected compliments, endless outfit planning and a sudden urge to own them all. Ever since I got married, it's been one function after another and every occasion comes with a new reason to shop. I told myself at the little break, but then, Giva's Black Friday sale is here up to 30% of starting 25th November. I mean, can you blame me? So don't say I didn't want you. Go find your favourite set at Giva.",
+   "campaign_tag": "Influencer_[name]_Nov2026",
+   "transcript": "Stop! A little warning before you watch this. These jewellery sets come with a serious [?] of wanting more unexpected compliments, endless outfit planning and a sudden urge to own them all. Ever since I got married, it's been one function after another and every occasion comes with a new reason to shop. I told myself just a little break [?], but then GIVA's Black Friday sale is here, up to 30% off, starting 25th November. I mean, can you blame me? So don't say I didn't warn you. Go find your favourite set at GIVA.",
    "asset": "1499836282045959",
    "sample_views": {
     "video": 14
@@ -6338,7 +6564,7 @@
    "tags": {
     "row": "V1",
     "face": "creator",
-    "founder_evidence": "landing_url utm_campaign: 'Influencer_Surina_Nov2026' (on one of the two ads; not tied to the face on screen)",
+    "founder_evidence": "landing_url utm_campaign: 'Influencer_[name]_Nov2026' (on one of the two ads; not tied to the face on screen)",
     "hook": "callout",
     "hook_text": "Stop!",
     "offer": "discount",
@@ -6374,7 +6600,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Stop! A little warning before you watch this. These jury sets come with a serious allegation of wanting more unexpected compliments, endless outfit planning and a sudden urge to own them all. Ever since I got married, it's been one function after another and every occasion comes with a new reason to shop. I told myself at the little break, but then, Giva's Black Friday sale is here up to 30% of starting 25th November. I mean, can you blame me? So don't say I didn't want you. Go find your favourite set at Giva.",
+   "transcript": "Stop! A little warning before you watch this. These jewellery sets come with a serious [?] of wanting more unexpected compliments, endless outfit planning and a sudden urge to own them all. Ever since I got married, it's been one function after another and every occasion comes with a new reason to shop. I told myself just a little break [?], but then GIVA's Black Friday sale is here, up to 30% off, starting 25th November. I mean, can you blame me? So don't say I didn't warn you. Go find your favourite set at GIVA.",
    "asset": "1499836282045959",
    "sample_views": {
     "video": 15
@@ -6425,7 +6651,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Guys you know what? So as I was saying... Anyways guys I was just saying... Okay don't judge me but do you want to know what I've been getting? Okay so clearly I've been treating myself but I have a good reason. Jeva's Black Friday series coming up with a 30% off starting 25th November. And obviously I couldn't keep this little secret to myself so get your wishlist ready because we are shopping together. Because honestly some things are too good to leave in your wishlist.",
+   "transcript": "Guys, you know what? So as I was saying... Anyways guys, I was just saying... Okay, don't judge me, but do you want to know what I've been getting? Okay, so clearly I've been treating myself, but I have a good reason. GIVA's Black Friday sale [?] coming up with a 30% off starting 25th November. And obviously I couldn't keep this little secret to myself, so get your wishlist ready because we are shopping together. Because honestly, some things are too good to leave in your wishlist.",
    "asset": "1143868398341121",
    "sample_views": {
     "video": 16
@@ -6476,7 +6702,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "That's enough. Move in once and I'll get it. Well, I do. This is workwear that outlasts the workday. No tarnish, no fading, no fuzz, just silver that keeps it shine through back to back meat and spilled coffee and days that run way past 6. You might hate your 9 to 5 job but you can never go wrong with 9 to 5 silver from Jiva.",
+   "transcript": "That's enough! Well, I do. [?] This is workwear that outlasts the workday. No tarnish, no fading, no fuzz, just silver that keeps its shine through back-to-back meetings and spilled coffee and days that run way past 6. You might hate your 9 to 5 job but you can never go wrong with 9 to 5 silver from GIVA. Silent end card.",
    "asset": "4057254601236807",
    "sample_views": {
     "video": 17
@@ -6527,7 +6753,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "5pm hits and suddenly I have places to be because the best part of the day starts when the 9 to 5 ends. Just a little silver in designs that make every after hours plan look better. Wherever the night takes you. Make it 9 to 5 silver with jeeba.",
+   "transcript": "5 pm hits and suddenly I have places to be because the best part of the day starts when the 9 to 5 ends. Just a little silver in designs that make every after-hours plan look better. Wherever the night takes you. Make it 9 to 5 silver with GIVA.",
    "asset": "1743327853611802",
    "sample_views": {
     "video": 18
@@ -6630,7 +6856,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Ups, paise to fani ke tara food deliveries aur coffee mein bahra hai, so why would I compromise on pretty jewellery? So girls, here's our Shop Smart with Jeeva. First thing first, invest in a 925 silver pieces that you can wear on repeat. Cost per wear girls. I always pick jewellery that goes with most of my wardrobes. And with a 6 month warranty and lifetime plating, you are getting styled with some great perks. हंम listed テचलीज्डिक etme की जूड्री क Psalas",
+   "transcript": "Oops, paise toh paani ki tarah food deliveries aur coffee mein beh raha hai [?], so why would I compromise on pretty jewellery? So girls, here's our Shop Smart with GIVA [?]. First thing first, invest in 925 silver pieces that you can wear on repeat. Cost per wear, girls. I always pick jewellery that goes with most of my wardrobe. And with a 6 month warranty and lifetime plating, you are getting styled with some great perks. So girls, save the unnecessary spending, not the pretty jewellery. Get your everyday 925 silver favourites from GIVA and use my code NEW15 to get 15% off. Now go and shop smart.",
    "asset": "1007850328326724",
    "sample_views": {
     "video": 20
@@ -6676,8 +6902,8 @@
    "still": "videos/1272267217747275/still02_1s.jpg",
    "hook_text": "Flat 15% OFF",
    "headline": "",
-   "body": "{{product.brand}}",
-   "link_description": "{{product.description}}",
+   "body": "[unfilled brand field]",
+   "link_description": "[unfilled product-name field]",
    "cta": "Shop now",
    "destination": "app",
    "campaign_tag": null,
@@ -6727,8 +6953,8 @@
    "still": "videos/1272267217747275/still02_1s.jpg",
    "hook_text": "Flat 15% OFF",
    "headline": "",
-   "body": "{{product.brand}}",
-   "link_description": "{{product.description}}",
+   "body": "[unfilled brand field]",
+   "link_description": "[unfilled product-name field]",
    "cta": "Shop now",
    "destination": "app",
    "campaign_tag": null,
@@ -6778,8 +7004,8 @@
    "still": "videos/1637941553818721/still02_1s.jpg",
    "hook_text": "Flat 15% OFF",
    "headline": "",
-   "body": "{{product.brand}}",
-   "link_description": "{{product.description}}",
+   "body": "[unfilled brand field]",
+   "link_description": "[unfilled product-name field]",
    "cta": "Shop now",
    "destination": "app",
    "campaign_tag": null,
@@ -6829,8 +7055,8 @@
    "still": "videos/1637941553818721/still02_1s.jpg",
    "hook_text": "Flat 15% OFF",
    "headline": "",
-   "body": "{{product.brand}}",
-   "link_description": "{{product.description}}",
+   "body": "[unfilled brand field]",
+   "link_description": "[unfilled product-name field]",
    "cta": "Shop now",
    "destination": "app",
    "campaign_tag": null,
@@ -6885,7 +7111,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "9-1-1, watch out my car. There's been a robbery. Jeeva has been stealing all my attention lately and honestly I have evidence. It started with one Jeeva piece and then another. Now every outfit starts with Jeeva. Every look feels more put together and every detail feels more stylish. And these pieces made the headlines and that's the Jeeva effect. Oh yes, Jeeva is absolutely the culprit and I have no plans to stop because Krendi Dool Rae just hits different and Jeeva became my go to place. Rajay.",
+   "transcript": "911, what's your emergency? There's been a robbery. GIVA has been stealing all my attention lately, and honestly I have evidence. It started with one GIVA piece Now every outfit starts with GIVA. Every look feels more put together and every detail feels more stylish. And these pieces made the headlines and that's the GIVA effect. Oh yes, GIVA is absolutely the culprit and I have no plans to stop because",
    "asset": "2526064447807939",
    "sample_views": {
     "video": 25
@@ -6935,7 +7161,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "They say the best part of the night is often what happens after. And there is one thing an after party calls for, it's a little more drunk. Who decided the fun had to end at midnight anyway. There's always another occasion to dress up for another reason to go out and now a little reason to shop jeera. Backfired a sale of 30% of starting 25th November.",
+   "transcript": "They say the best part of the night is often what happens after. And there is one thing an after-party calls for, it's a little more drunk [?]. Who decided the fun had to end at midnight anyway. There's always another occasion to dress up for, another reason to go out, and now a little reason to shop GIVA. Black Friday sale of 30% [?] starting 25th November.",
    "asset": "1449115213469451",
    "sample_views": {
     "video": 26
@@ -6985,7 +7211,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "So the rumors are true, I think Jeeva has been keeping a secret from us. And looks like I have finally figured it out. Let's just see, year November shopping plans are about to get a lot more exciting. Because your favorite Jeeva pieces are up to 30% off this Black Friday. I've got mine, now you get yours. See you all.",
+   "transcript": "So the rumours are true, I think GIVA has been keeping a secret from us. And looks like I have finally figured it out. Let's just see, November shopping plans are about to get a lot more exciting. Because your favourite GIVA pieces are up to 30% off this Black Friday. I've got mine, now you get yours. See you all.",
    "asset": "2147755612500030",
    "sample_views": {
     "video": 27
@@ -7034,7 +7260,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Ok, I was not expecting this to look so good in person. The little zircon stars catch light in the prettiest way. Its light weed enough to wear every day and the packaging makes it a perfect gift. If you are on the fence just get it.",
+   "transcript": "Okay, I was not expecting this to look so good in person. The little zircon stars catch light in the prettiest way. It's lightweight enough to wear every day and the packaging makes it a perfect gift. If you are on the fence, just get it.",
    "asset": "1498974331625554",
    "sample_views": {
     "video": 28
@@ -9027,7 +9253,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Okay, I'm at this a few shots on the code but there's one thing I'm definitely not missing this year and that's gifting. So I thought I'd surprise my Pukulbaw partner with something special from Jeeva because this man has been so competitive, constantly correcting my shots and acting like he's the next Pukulbaw champion. So here's a little something for all the patients and all the unnecessary coaching. Plus Jeeva's lifetime plating makes it something he can keep her in for years. Now if you're looking for a perfect gift, shop from Jeeva and get the feel person off using the code UN and don't get too comfortable. I'm still winning the next match.",
+   "transcript": "Okay, I'm at this a few shots on the code [?], but there's one thing I'm definitely not missing this year and that's gifting. So I thought I'd surprise my pickleball partner with something special from GIVA because this man has been so competitive, constantly correcting my shots and acting like he's the next pickleball champion. So here's a little something for all the patience and all the unnecessary coaching. Plus GIVA's lifetime plating makes it something he can keep in for years [?]. Now if you're looking for a perfect gift, shop from GIVA and get the flat [?] off using the code [?] and don't get too comfortable. I'm still winning the next match.",
    "asset": "1927998488186218",
    "sample_views": {
     "all": 23,
@@ -9079,7 +9305,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Not to sound demanding but if you're gifting me something this Christmas, I'd really appreciate a little silver. Let me show you. Jiva has so many beautiful designs to choose from and their 95 silver pieces with 6 months warranty are perfect for gifting or even treating yourself. So if you're still figuring out Christmas gifts, consider this your sign. Shop Jiva and use my code new15 to get 15% off your first purchase.",
+   "transcript": "Not to sound demanding but if you're gifting me something this Christmas, I'd really appreciate a little silver. Let me show you. GIVA has so many beautiful designs to choose from and their 925 [?] silver pieces with 6 months warranty are perfect for gifting or even treating yourself. So if you're still figuring out Christmas gifts, consider this your sign. Shop GIVA and use my code NEW15 to get 15% off your first purchase.",
    "asset": "4086291048338923",
    "sample_views": {
     "all": 24,
@@ -9182,7 +9408,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "My friends wedding was filled with evening light. And of course I need to make an entrance. And I might as well make a look fabulous. I love how the right jewelry can instantly elevate even the simplest outfit. Adding a little jeba sparkle to these minimal yet statement making pieces to complete the look. Now it's time for the last step. Posting coach step 101 always get your pictures done before the wedding. The next step is to show off your bling. So add some movement, maybe show off your sparkle. Sometimes the best pictures happen in motion. I love the pictures and I cannot wait to post them. Shall we? Let's go make an entrance.",
+   "transcript": "My friend's wedding has a filmy theme night. And of course I need to make an entrance. And I might as well make a look fabulous. I love how the right jewellery can instantly elevate even the simplest outfit. Adding a little GIVA [?] sparkle to these minimal yet statement-making pieces to complete the look. Now it's time for the last step. Posing 101 [?]: always get your pictures done before the wedding. The next step is to show off your bling. So add some movement, maybe show off your sparkle. Sometimes the best pictures happen in motion. I love the pictures and I cannot wait to post them. Shall we? Let's go make an entrance.",
    "asset": "1110713648636730",
    "sample_views": {
     "all": 26,
@@ -9437,7 +9663,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 6
+    "all": 6,
+    "meme": 6
    },
    "product_key": "price_drop",
    "city": null
@@ -9486,7 +9713,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 23
+    "all": 23,
+    "meme": 14
    },
    "product_key": "silver_everyday",
    "city": null
@@ -9535,7 +9763,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 25
+    "all": 25,
+    "meme": 15
    },
    "product_key": "silver_everyday",
    "city": null
@@ -9585,7 +9814,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 28
+    "all": 28,
+    "meme": 16
    },
    "product_key": "silver_everyday",
    "city": null
@@ -9633,7 +9863,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Kab tak chook baithe, ab toh bas bolna hai [?]. [?] tumko laga. [?] tumse nahi ho paayega. Ab kya hua, itni tension kyun le rahi ho [?]? Arre humne abhi tak [name?] ki shaadi ke liye gift bhi decide nahi kiya hai. Tumhara husband hai na, sab sorted hai. Dance toh [?], sab sorted hai. Thoda trust rakho apne husband pe. GIVA mein, wahin se jahan se tum hamesha apni jewellery leti ho. Achha, ab itna bhi khush mat ho, sangeet ki steps abhi bhi seekhne hain. Mera gift bhi sorted aur wife bhi khush hai. Ab aapki baari GIVA ke saath.",
+   "transcript": "Kab tak chook baithe, ab toh bas bolna hai [?]. Ab kya hua, itni tension kyun le rahi ho [?]? Arre humne abhi tak [name] ki shaadi ke liye gift bhi decide nahi kiya hai. Tumhara husband hai na, sab sorted hai. Dance toh [?], sab sorted hai. Thoda trust rakho apne husband pe. GIVA mein, wahin se jahan se tum hamesha apni jewellery leti ho. Achha, ab itna bhi khush mat ho, sangeet ki steps abhi bhi seekhne hain. Mera gift bhi sorted aur wife bhi khush hai. Ab aapki baari GIVA ke saath.",
    "asset": "1473174818115829",
    "sample_views": {
     "video": 7
@@ -9684,7 +9914,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Looking back, congratulations. Thank you so much for this and I'll see you soon. Honestly, I live for Indian weddings. Being Punjabi and living in Kolkata, I've got to experience the best of both worlds and I have to say I love the little traditions. Like in Punjabi weddings, we have Joota Chupai, the bride side stealing the groom's shoes and demanding shaggur. This is a wedding day walk. And living in Kolkata, I have fallen in love with Shubho Drishti too. The bride hiding behind the paan patta leaves before taking the first look at her groom. How romantic! And speaking of little things that make a wedding special, look at how pretty my return gift is! I absolutely love it! Guess who's wearing this for the next wedding? And if you're hosting a wedding, make your wedding guests feel just as special. GIVA makes such a thoughtful return gift, something they can wear and cherish long after the celebrations. Pick your favourites from GIVA and make your guests' memories even more special.",
+   "transcript": "Looking back, congratulations. Thank you so much for this and I'll see you soon. Honestly, I live for Indian weddings. Being Punjabi and living in Kolkata, I've got to experience the best of both worlds and I have to say I love the little traditions. Like in Punjabi weddings, we have Joota Chupai, the bride side stealing the groom's shoes And living in Kolkata, I have fallen in love with Shubho Drishti [?] too. The bride hiding behind the paan patta leaves before taking the first look at her groom. How romantic! And speaking of little things that make a wedding special, look at how pretty my return gift is! I absolutely love it! Guess who's wearing this for the next wedding? And if you're hosting a wedding, make your wedding guests feel just as special. GIVA makes such a thoughtful return gift, something they can wear and cherish long after the celebrations. Pick your favourites from GIVA and make your guests' memories even more special.",
    "asset": "2185068292440210",
    "sample_views": {
     "video": 12
@@ -9896,6 +10126,803 @@
    "product_key": "thalassa",
    "city": null
   },
+  "2317257935508162": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "popularity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c52",
+    "product": "Leaf-sprig necklace, 15% off ₹999+",
+    "one_line": "A bare leaf-sprig necklace packshot; the text asks what to gift, points to popular pieces and offers 15% off ₹999+ with NEW15.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 8,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=2317257935508162",
+   "still": "images/2317257935508162.jpg",
+   "hook_text": "✨ 15% OFF | Code: NEW15 ✨",
+   "headline": "✨ 15% OFF | Code: NEW15 ✨",
+   "body": "Not sure what to gift? Start with what everyone’s already gifting 🎁 GIVA’s most popular pieces, loved for birthdays, anniversaries and just-because moments.\n\n✨ 925 Silver\n✨ Hypoallergenic\n✨ Anti-Microbial\n✨ Free Shipping\n\nGet 15% OFF on ₹999+ with code NEW15.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "image": 17
+   },
+   "product_key": "silver_everyday",
+   "city": null
+  },
+  "1555094303053824": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 15% OFF on your first purchase",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c33",
+    "product": "Wavy silver bracelet, 15% off first purchase",
+    "one_line": "Split card of a wrist wearing a wavy stone-set bracelet beside a flat shot, with FLAT 15% OFF on your first purchase, code NEW15.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 60,
+   "versions": 1,
+   "start_date": "2026-10-12",
+   "link": "https://www.facebook.com/ads/library/?id=1555094303053824",
+   "still": "images/1555094303053824.jpg",
+   "hook_text": "FLAT 15% OFF on your first purchase",
+   "headline": "",
+   "body": "[unfilled brand field]",
+   "link_description": "[unfilled product-name field]",
+   "cta": "Shop now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 18
+   },
+   "product_key": "silver_everyday",
+   "city": null
+  },
+  "1588198005699112": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 15% OFF on purchase of ₹999",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c32",
+    "product": "Rose-gold toned rings, 15% off over ₹999",
+    "one_line": "A hand out of a car window wears three rings beside Less price, Same silver sparkle and FLAT 15% OFF on purchase of ₹999.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 57,
+   "versions": 1,
+   "start_date": "2026-10-15",
+   "link": "https://www.facebook.com/ads/library/?id=1588198005699112",
+   "still": "images/1588198005699112.jpg",
+   "hook_text": "FLAT 15% OFF on purchase of ₹999",
+   "headline": "A Price Drop Worth Celebrating",
+   "body": "A price drop worth celebrating. GIVA Silver, now easier on the pocket.\n\nFLAT 15% OFF on purchase of ₹999. Use code NEW15.\n\n✅ Easy Returns\n✅ 6-Month Warranty\n✅ Lifetime Plating",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 22
+   },
+   "product_key": "silver_everyday",
+   "city": null
+  },
+  "1162369756488054": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Wondering what to gift them?",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c36",
+    "product": "Plain silver chain, 15% off first purchase",
+    "one_line": "A bare silver chain packshot; the text asks what to gift, lists free shipping, returns and warranty, and offers 15% off the first purchase with NEW15.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 10,
+   "versions": 1,
+   "start_date": "2026-12-01",
+   "link": "https://www.facebook.com/ads/library/?id=1162369756488054",
+   "still": "images/1162369756488054.jpg",
+   "hook_text": "Wondering what to gift them?",
+   "headline": "",
+   "body": "Wondering what to gift them? \nGift them jewellery and make it special with Giva! ❤️\n\n💎Jewellery for him and her\n✨ Pure Silver\n\nWhat's even better?\n🚚 Free Shipping\n↩️ Easy Returns\n🛡️ 6-Month Warranty\n\nEnjoy Flat 15% OFF on your first purchase. Use code NEW15 at checkout.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 23
+   },
+   "product_key": "silver_everyday",
+   "city": null
+  },
+  "1655891042586618": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Bestsellers now at a price drop",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c34",
+    "product": "Huggie hoop earrings, up to 50% off",
+    "one_line": "Huggie hoops on a pale blue scene under BESTSELLERS, Now at a price drop, three trust icons and an Upto 50% OFF bar.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 44,
+   "versions": 3,
+   "start_date": "2026-10-28",
+   "link": "https://www.facebook.com/ads/library/?id=1655891042586618",
+   "still": "images/1655891042586618.jpg",
+   "hook_text": "Bestsellers now at a price drop",
+   "headline": "Enjoy UP TO 50% OFF today",
+   "body": "Luxury that feels right, now priced even better.\n\nDiscover GIVA’s bestselling 925 silver jewellery:\n✔ Certified quality\n✔ Hypoallergenic\n✔ Anti-microbial\n\nEnjoy UP TO 50% OFF today\n\nUpgrade your everyday look ✨",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 24
+   },
+   "product_key": "price_drop",
+   "city": null
+  },
+  "1157034523724499": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BESTSELLERS Now at a price drop",
+    "offer": "discount",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c34",
+    "product": "Silver solitaire-style ring, up to 50% off",
+    "one_line": "A silver solitaire-style ring on navy with three trust icons and a white bar reading Upto 50% OFF, headed Bestsellers now at a price drop.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "deadline"
+    ],
+    "human_checked": false
+   },
+   "days": 17,
+   "versions": 2,
+   "start_date": "2026-11-24",
+   "link": "https://www.facebook.com/ads/library/?id=1157034523724499",
+   "still": "images/1157034523724499.jpg",
+   "hook_text": "BESTSELLERS Now at a price drop",
+   "headline": "Enjoy UP TO 50% OFF today",
+   "body": "Luxury that feels right, now priced even better.\n\nDiscover GIVA’s bestselling 925 silver jewellery:\n✔ Certified quality\n✔ Hypoallergenic\n✔ Anti-microbial\n\nEnjoy UP TO 50% OFF today\n\nUpgrade your everyday look ✨",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 25
+   },
+   "product_key": "price_drop",
+   "city": null
+  },
+  "997500080098400": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c42",
+    "product": "Rose-gold heart pendant, 15% off over ₹999",
+    "one_line": "A bare heart-pendant packshot; the text is a sentiment line with flat 15% off orders above ₹999 using NEW15.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 10,
+   "versions": 1,
+   "start_date": "2026-12-01",
+   "link": "https://www.facebook.com/ads/library/?id=997500080098400",
+   "still": "images/997500080098400.jpg",
+   "hook_text": "Some pieces are more than just accessories, they make every moment a little more special✨",
+   "headline": "",
+   "body": "Some pieces are more than just accessories, they make every moment a little more special✨ \n\nFind jewellery that celebrates your style and makes every occasion worth remembering. ❤️\n\nEnjoy flat 15% OFF on orders above ₹999 with code NEW15.\n\n✨ Certified 925 Silver\n✨ Free Shipping\n✨ 15 Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 26
+   },
+   "product_key": "silver_everyday",
+   "city": null
+  },
+  "1698985661570428": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c35",
+    "product": "Stacked rings, up to 50% off sale",
+    "one_line": "Three rose-gold toned rings beside a plum panel reading FINALLY!! A Price Drop on your silver favourites, with a very large UP TO 50% OFF.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook_text"
+    ],
+    "human_checked": false
+   },
+   "days": 17,
+   "versions": 1,
+   "start_date": "2026-11-24",
+   "link": "https://www.facebook.com/ads/library/?id=1698985661570428",
+   "still": "images/1698985661570428.jpg",
+   "hook_text": "UP TO 50% OFF",
+   "headline": "Your Silver Favourites at Up to 50% OFF",
+   "body": "That beautiful pieces you've been eyeing? Now's the perfect time to make them yours! 💖\n\nExplore stunning Silver Jewellery pieces, add a pop of colour to your everyday style and enjoy UP TO 50% OFF.\n\nMore sparkle, more styles and prices you'll love!\n\n✨ Certified 925 Silver\n✨ 15-Day Easy Returns\n✨ 6-Month Warranty\n✨ Lifetime Plating\n✨ Free Shipping",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 27
+   },
+   "product_key": "price_drop",
+   "city": null
+  },
+  "1289508523390665": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Make gifting special with silver",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c86",
+    "product": "Silver pendants, 15% off with NEW15",
+    "one_line": "Three silver pendants hang from a maroon gift-box bow under \"Make gifting special with silver\" and FLAT 15% OFF, code NEW15; the link goes to the app.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 6,
+   "versions": 1,
+   "start_date": "2026-12-05",
+   "link": "https://www.facebook.com/ads/library/?id=1289508523390665",
+   "still": "images/1289508523390665.jpg",
+   "hook_text": "Make gifting special with silver",
+   "headline": "Flat 15% OFF | Use Code: NEW15",
+   "body": "Make gifting special with silver. 🎀\n\nFrom snowflakes to pearls, find a 925 silver pendant for every personality on your list.\n\nFlat 15% OFF for a limited time. Use code NEW15 at checkout.\n\n✨925 Sterling Silver\n✨Easy Returns\n✨6-Month Warranty\n✨Lifetime Plating",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 28
+   },
+   "product_key": "silver_everyday",
+   "city": null
+  },
+  "1072827345594051": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Less price Same silver sparkle",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c85",
+    "product": "Rose-gold toned rings, Buy 2 Get 15% off",
+    "one_line": "A hand out of a car window wears three rings under \"Less price, Same silver sparkle\" and BUY 2 GET 15% OFF, code COMBO15.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 58,
+   "versions": 1,
+   "start_date": "2026-10-14",
+   "link": "https://www.facebook.com/ads/library/?id=1072827345594051",
+   "still": "images/1072827345594051.jpg",
+   "hook_text": "Less price Same silver sparkle",
+   "headline": "Your Silver Wishlist Just Got Cheaper",
+   "body": "Your silver wishlist just got cheaper. Time to check off that GIVA piece you've been eyeing.\n\nBuy 2 & Get 15% OFF. Use code Combo15.\n\n✅ Easy Returns\n✅ 6-Month Warranty\n✅ Lifetime Plating",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 29
+   },
+   "product_key": "silver_everyday",
+   "city": null
+  },
+  "2944079122608805": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Your silver pieces, now for less",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c87",
+    "product": "Tree pendant and studs, 15% off ₹999",
+    "one_line": "A tree pendant and studs on maroon under \"Your silver pieces, now for less\" and FLAT 15% OFF on purchase of ₹999, code NEW15.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 58,
+   "versions": 1,
+   "start_date": "2026-10-14",
+   "link": "https://www.facebook.com/ads/library/?id=2944079122608805",
+   "still": "images/2944079122608805.jpg",
+   "hook_text": "Your silver pieces, now for less",
+   "headline": "Less Price, Same Silver Sparkle",
+   "body": "Less price, same silver sparkle. GIVA Silver you love, now more affordable.\n\nFLAT 15% OFF on purchase of ₹999. Use code NEW15.\n\n✅ Easy Returns\n✅ 6-Month Warranty\n✅ Lifetime Plating",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 30
+   },
+   "product_key": "silver_everyday",
+   "city": null
+  },
+  "1098069136144231": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c88",
+    "product": "Heer by GIVA gold lab-grown diamond rings, 0 making charges",
+    "one_line": "A treat-yourself tagline over two gold diamond rings, with 0 making charges as the largest text.",
+    "script_twin": null,
+    "offer_also": [
+     "other"
+    ]
+   },
+   "tagging": {
+    "model": "opus",
+    "unsure": [
+     "angle",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 59,
+   "versions": 1,
+   "start_date": "2026-10-14",
+   "link": "https://www.facebook.com/ads/library/?id=1098069136144231",
+   "still": "images/1098069136144231.jpg",
+   "hook_text": "0 MAKING CHARGES",
+   "headline": "Avail 0% Making Charges at Heer by GIVA",
+   "body": "A little gold goes a long way in reminding yourself you deserve it too. Heer by GIVA's Little Luxuries collection is crafted in gold and lab-grown diamonds, with 0% making charges on the entire collection.\n\n✅ 100% Certified Lab Diamonds\n✅ BIS Hallmark\n✅ Easy 15 Day Return\n✅ Lifetime Exchange & Buyback\n\nGold, sparkle, and a gentle reminder to celebrate yourself too.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 1
+   },
+   "product_key": "heer_lab_diamond",
+   "city": null
+  },
+  "1153798747306953": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c89",
+    "product": "Heer by GIVA gold lab-grown diamond turtle earrings, 0 making charges",
+    "one_line": "A turtle-earring packshot with a self-love line and 0 making charges as the largest text.",
+    "script_twin": null,
+    "offer_also": [
+     "other"
+    ]
+   },
+   "tagging": {
+    "model": "opus",
+    "unsure": [
+     "angle",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 59,
+   "versions": 1,
+   "start_date": "2026-10-14",
+   "link": "https://www.facebook.com/ads/library/?id=1153798747306953",
+   "still": "images/1153798747306953.jpg",
+   "hook_text": "0 MAKING CHARGES",
+   "headline": "Avail 0% Making Charges at Heer by GIVA",
+   "body": "Some sparkle is just for you. Heer by GIVA's Little Luxuries collection is crafted in gold and lab-grown diamonds, with 0% making charges on the entire collection.\n\n✅ 100% Certified Lab Diamonds\n✅ BIS Hallmark\n✅ Easy 15 Day Return\n✅ Lifetime Exchange & Buyback\n\nBecause self-love deserves gold and sparkles.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 2
+   },
+   "product_key": "heer_lab_diamond",
+   "city": null
+  },
+  "2217443275835970": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c91",
+    "product": "Heer by GIVA gold lab-grown diamond rings and bracelets, 0 making charges",
+    "one_line": "A workwear styling photo of rings and bracelets with 0 making charges as the largest text.",
+    "script_twin": null,
+    "offer_also": [
+     "other"
+    ]
+   },
+   "tagging": {
+    "model": "opus",
+    "unsure": [
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 58,
+   "versions": 1,
+   "start_date": "2026-10-15",
+   "link": "https://www.facebook.com/ads/library/?id=2217443275835970",
+   "still": "images/2217443275835970.jpg",
+   "hook_text": "0 MAKING CHARGES",
+   "headline": "Avail 0% Making Charges at Heer by GIVA",
+   "body": "Work mode on, sparkle mode on too. Heer by GIVA's lab-grown diamond gold jewellery is made for busy days, with 0% making charges on the entire collection.\n\n✅ 100% Certified Lab Diamonds\n✅ BIS Hallmark\n✅ Easy 15 Day Return\n✅ Lifetime Exchange & Buyback\n\nWork mode on, gold & lab grown diamonds on.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 3
+   },
+   "product_key": "heer_lab_diamond",
+   "city": null
+  },
+  "1578773300145860": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c90",
+    "product": "Heer by GIVA gold lab-grown diamond halo rings, 0 making charges",
+    "one_line": "A proposal photo behind two gold halo rings, with 0 making charges as the largest text.",
+    "script_twin": null,
+    "offer_also": [
+     "other"
+    ]
+   },
+   "tagging": {
+    "model": "opus",
+    "unsure": [
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 59,
+   "versions": 1,
+   "start_date": "2026-10-14",
+   "link": "https://www.facebook.com/ads/library/?id=1578773300145860",
+   "still": "images/1578773300145860.jpg",
+   "hook_text": "0 MAKING CHARGES",
+   "headline": "Avail 0% Making Charges at Heer by GIVA",
+   "body": "Some questions deserve the perfect answer waiting in your pocket. Propose with a Heer by GIVA lab-grown diamond gold ring, with 0% making charges on the entire collection.\n\n✅ 100% Certified Lab Diamonds\n✅ BIS Hallmark\n✅ Easy 15 Day Return\n✅ Lifetime Exchange & Buyback\n\nAsk the biggest question with gold and sparkle.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 4
+   },
+   "product_key": "heer_lab_diamond",
+   "city": null
+  },
+  "4532349197038583": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 MAKING CHARGES",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c92",
+    "product": "Heer by GIVA gold lab-grown diamond solitaire halo ring, 0 making charges",
+    "one_line": "A big solitaire-style ring on an instant photo with a love-story line and 0 making charges as the largest text.",
+    "script_twin": null,
+    "offer_also": [
+     "other"
+    ]
+   },
+   "tagging": {
+    "model": "opus",
+    "unsure": [
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 59,
+   "versions": 1,
+   "start_date": "2026-10-14",
+   "link": "https://www.facebook.com/ads/library/?id=4532349197038583",
+   "still": "images/4532349197038583.jpg",
+   "hook_text": "0 MAKING CHARGES",
+   "headline": "Avail 0% Making Charges at Heer by GIVA",
+   "body": "Every forever starts with the right ring. Heer by GIVA's lab-grown diamond gold rings are made for the moment you get down on one knee, with 0% making charges on the entire collection.\n\n✅ 100% Certified Lab Diamonds\n✅ BIS Hallmark\n✅ Easy 15 Day Return\n✅ Lifetime Exchange & Buyback\n\nStart your love story with the right diamond ring.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 5
+   },
+   "product_key": "heer_lab_diamond",
+   "city": null
+  },
   "1617652059568448": {
    "brand": "B",
    "medium": "image",
@@ -9941,7 +10968,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "image": 1
+    "image": 1,
+    "all": 3
    },
    "product_key": "unstudded_gold",
    "city": null
@@ -9992,7 +11020,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "image": 2
+    "image": 2,
+    "all": 5
    },
    "product_key": "gold_22kt",
    "city": null
@@ -10091,7 +11120,8 @@
    "transcript": "In 18 saalon mein maine heere nahin, heeron se bhi keemti lamhe batore hain. Heera har [?] ke [?]. CaratLane, a Tata product.",
    "asset": "1155292870530988",
    "sample_views": {
-    "video": 2
+    "video": 2,
+    "all": 7
    },
    "product_key": "brand_film",
    "city": null
@@ -10141,7 +11171,8 @@
    "transcript": "",
    "asset": "2613292512500522",
    "sample_views": {
-    "video": 3
+    "video": 3,
+    "all": 15
    },
    "product_key": "shaya_silver_diamond",
    "city": null
@@ -10190,7 +11221,8 @@
    "transcript": "",
    "asset": "1605355778010269",
    "sample_views": {
-    "video": 4
+    "video": 4,
+    "all": 18
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10240,7 +11272,8 @@
    "transcript": "",
    "asset": "1483805797038571",
    "sample_views": {
-    "video": 5
+    "video": 5,
+    "all": 20
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10290,7 +11323,8 @@
    "transcript": "",
    "asset": "2201266860469885",
    "sample_views": {
-    "video": 6
+    "video": 6,
+    "all": 22
    },
    "product_key": "brand_film",
    "city": null
@@ -10438,7 +11472,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 1
+    "meme": 1,
+    "all": 24
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10488,7 +11523,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 2
+    "meme": 2,
+    "all": 25
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10539,7 +11575,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 3
+    "meme": 3,
+    "all": 26
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10589,7 +11626,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 4
+    "meme": 4,
+    "all": 27
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10735,7 +11773,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 7
+    "meme": 7,
+    "all": 2
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10785,7 +11824,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 8
+    "meme": 8,
+    "all": 6
    },
    "product_key": "brand_film",
    "city": null
@@ -10835,7 +11875,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 9
+    "meme": 9,
+    "all": 13
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10885,7 +11926,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 10
+    "meme": 10,
+    "all": 12
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10935,7 +11977,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 11
+    "meme": 11,
+    "all": 16
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -10985,7 +12028,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 12
+    "meme": 12,
+    "all": 9
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -11035,7 +12079,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 13
+    "meme": 13,
+    "all": 8
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -11085,7 +12130,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 14
+    "meme": 14,
+    "all": 11
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -11135,7 +12181,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 15
+    "meme": 15,
+    "all": 17
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -11185,7 +12232,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 16
+    "meme": 16,
+    "all": 19
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -11235,7 +12283,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 17
+    "meme": 17,
+    "all": 14
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -11285,7 +12334,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 18
+    "meme": 18,
+    "all": 21
    },
    "product_key": "diamond_50_making",
    "city": null
@@ -11335,7 +12385,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 19
+    "meme": 19,
+    "all": 10
    },
    "product_key": "shaya_silver_diamond",
    "city": null
@@ -11385,7 +12436,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 20
+    "meme": 20,
+    "all": 4
    },
    "product_key": "shaya_silver_diamond",
    "city": null
@@ -11436,9 +12488,60 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 21
+    "meme": 21,
+    "all": 1
    },
    "product_key": "gifting_gold_gem",
+   "city": null
+  },
+  "4792251427728797": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CL-c28",
+    "product": "Diamond cluster studs, Dhruva, 50% off making + extra 25%",
+    "one_line": "A catalogue card of small diamond cluster studs on cream paper with no words; the ad text offers flat 50% off making plus extra 25% on ₹1 lakh and above.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=4792251427728797",
+   "still": "images/4792251427728797.jpg",
+   "hook_text": "Enjoy FLAT 50% OFF on making charges of diamond designs, Extra 25% on bill value ₹1 lakh & above. *TCA",
+   "headline": "",
+   "body": "Enjoy FLAT 50% OFF on making charges of diamond designs, Extra 25% on bill value ₹1 lakh & above. *TCA",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ACQ_Dhruva_MT",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "all": 23
+   },
+   "product_key": "diamond_50_making",
    "city": null
   }
  },

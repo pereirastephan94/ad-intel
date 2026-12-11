@@ -57,7 +57,7 @@
    },
    {
     "key": "heer_lab_diamond",
-    "claim": "\"Prices Starting at ₹6,000\" and \"0% Making charges\" under every listed piece; 9K, 14K or 18K gold; first 20 from ₹5,126 to ₹21,000; 15-day returns",
+    "claim": "\"Prices Starting at ₹6,000\" and \"0% Making charges\" under every listed piece, beside a struck price and a discount (17% and 20% on the two pieces read on 12 Dec); \"hallmarked 9K, 14K, and 18K gold\", not \"BIS Hallmark\"; \"Lifetime exchange\", no buyback line; 15-day returns",
     "url": "https://www.giva.co/collections/lab-grown-diamonds"
    },
    {
@@ -91,7 +91,7 @@
   "B": [
    {
     "key": "diamond_50_making",
-    "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec, and no extra 25% on the page either day",
+    "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec. The Dhruva page one ad opens (110 designs, same offer) was 1.1% to 3.8% below list on 11 Dec (median 1.75%). No extra 25% on any page read",
     "url": "https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html"
    },
    {
@@ -253,6 +253,22 @@
   "2190944584828299": "silver_everyday",
   "2230506757843046": "silver_everyday",
   "1200329775767002": "thalassa",
+  "2317257935508162": "silver_everyday",
+  "1555094303053824": "silver_everyday",
+  "1588198005699112": "silver_everyday",
+  "1162369756488054": "silver_everyday",
+  "1655891042586618": "price_drop",
+  "1157034523724499": "price_drop",
+  "997500080098400": "silver_everyday",
+  "1698985661570428": "price_drop",
+  "1289508523390665": "silver_everyday",
+  "1072827345594051": "silver_everyday",
+  "2944079122608805": "silver_everyday",
+  "1098069136144231": "heer_lab_diamond",
+  "1153798747306953": "heer_lab_diamond",
+  "2217443275835970": "heer_lab_diamond",
+  "1578773300145860": "heer_lab_diamond",
+  "4532349197038583": "heer_lab_diamond",
   "1617652059568448": "unstudded_gold",
   "2016240772378404": "gold_22kt",
   "29717509097914887": "diamond_50_making",
@@ -283,6 +299,7 @@
   "1455656176635243": "diamond_50_making",
   "4597823090497138": "shaya_silver_diamond",
   "1817788369501286": "shaya_silver_diamond",
-  "1854161102385264": "gifting_gold_gem"
+  "1854161102385264": "gifting_gold_gem",
+  "4792251427728797": "diamond_50_making"
  }
 }

@@ -1,11 +1,11 @@
 """Writes research/compare/giva-vs-caratlane/products.json (A = GIVA, B = CaratLane).
 
 Keys follow each brand's concepts.md "Products advertised" table, idea by idea, so the counts equal that table
-(GIVA 114: 74 + 8 + 14 + 2 + 2 + 4 + 1 + 4 + 4 + 1; CaratLane 31: 22 + 3 + 3 + 1 + 1 + 1). The script stops if a count
-differs. GIVA's 115th ad (2317257935508162, no write-up) is left out, as written_up.py leaves it out of the sample. products.py's keyword rules are not used: tags.product is free text per ad and the tables are per idea,
-so mapping the idea is exact. Site claims are from research/<brand>/site.md (both read 10 Dec 2026; CaratLane's offer and latest-designs pages re-read 11 Dec).
-No key is shared: GIVA sells 925 silver (and, in 2 ads, gold with lab-grown diamonds); CaratLane's ads sell natural
-diamonds in gold (22 on the 50% making offer, 1 gifting card), brand and mood ads with no product (3), Shaya, natural
+(GIVA 130: 82 + 8 + 17 + 2 + 7 + 4 + 1 + 4 + 4 + 1; CaratLane 32: 23 + 3 + 3 + 1 + 1 + 1). The script stops if a count
+differs. All 130 GIVA and 32 CaratLane ads are written up (12 Dec 2026). products.py's keyword rules are not used: tags.product is free text per ad and the tables are per idea,
+so mapping the idea is exact. Site claims are from research/<brand>/site.md (both read 10 Dec 2026; CaratLane's offer, latest-designs and Dhruva pages re-read 11 Dec, GIVA's lab-grown diamond page 12 Dec).
+No key is shared: GIVA sells 925 silver (and, in 7 ads, gold with lab-grown diamonds); CaratLane's ads sell natural
+diamonds in gold (23 on the 50% making offer, 1 gifting card), brand and mood ads with no product (3), Shaya, natural
 diamonds set in 925 silver (3), and gold without stones (2).
 Usage: python3 make_products.py <out products.json>"""
 import json
@@ -34,7 +34,7 @@ GIVA = {
     "black_friday": [17, 18, 19, 20, 53, 54],
     "price_drop": [34, 35, 63, 64, 65, 66, 67, 81],
     "giva_men": [15, 16],
-    "heer_lab_diamond": [29, 30],
+    "heer_lab_diamond": [29, 30, 88, 89, 90, 91, 92],
     "thalassa": [13, 55, 61],
     "gift_set": [23],
     "bling_out": [68, 69, 70, 71],
@@ -42,7 +42,7 @@ GIVA = {
     "wrapped_card": [57],
 }
 CARAT = {
-    "diamond_50_making": [2, 3, 4, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+    "diamond_50_making": [2, 3, 4, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 28],
     "brand_film": [1, 5, 15],
     "shaya_silver_diamond": [6, 25, 26],
     "unstudded_gold": [7],
@@ -55,9 +55,9 @@ for k, c in ga.items():
     ads[k] = next((key for key, nums in GIVA.items() if n(c) in nums), "silver_everyday")
 for k, c in cb.items():
     ads[k] = next(key for key, nums in CARAT.items() if n(c) in nums)
-want_a = {"silver_everyday": 74, "black_friday": 8, "price_drop": 14, "giva_men": 2, "heer_lab_diamond": 2,
+want_a = {"silver_everyday": 82, "black_friday": 8, "price_drop": 17, "giva_men": 2, "heer_lab_diamond": 7,
           "thalassa": 4, "gift_set": 1, "bling_out": 4, "franchise": 4, "wrapped_card": 1}
-want_b = {"diamond_50_making": 22, "brand_film": 3, "shaya_silver_diamond": 3, "unstudded_gold": 1, "gold_22kt": 1,
+want_b = {"diamond_50_making": 23, "brand_film": 3, "shaya_silver_diamond": 3, "unstudded_gold": 1, "gold_22kt": 1,
           "gifting_gold_gem": 1}
 got_a = Counter(ads[k] for k in ga)
 got_b = Counter(ads[k] for k in cb)
@@ -103,7 +103,7 @@ out = {
              "url": "https://www.giva.co/collections/thalassa-collection"},
             {"key": "giva_men", "claim": "\"Gifts for Him\", 273 pieces, ₹999 to ₹11,999 on the first 20",
              "url": "https://www.giva.co/collections/gifts-for-him"},
-            {"key": "heer_lab_diamond", "claim": "\"Prices Starting at ₹6,000\" and \"0% Making charges\" under every listed piece; 9K, 14K or 18K gold; first 20 from ₹5,126 to ₹21,000; 15-day returns",
+            {"key": "heer_lab_diamond", "claim": "\"Prices Starting at ₹6,000\" and \"0% Making charges\" under every listed piece, beside a struck price and a discount (17% and 20% on the two pieces read on 12 Dec); \"hallmarked 9K, 14K, and 18K gold\", not \"BIS Hallmark\"; \"Lifetime exchange\", no buyback line; 15-day returns",
              "url": "https://www.giva.co/collections/lab-grown-diamonds"},
             {"key": "gift_set", "claim": "Buy 2 Get 15% off with COMBO15 is on none of the pages read",
              "url": "https://www.giva.co/collections/giva-silver-hustle", "status": "unclear"},
@@ -116,7 +116,7 @@ out = {
              "url": "https://www.giva.co/collections/all-1"},
         ],
         "B": [
-            {"key": "diamond_50_making", "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec, and no extra 25% on the page either day",
+            {"key": "diamond_50_making", "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec. The Dhruva page one ad opens (110 designs, same offer) was 1.1% to 3.8% below list on 11 Dec (median 1.75%). No extra 25% on any page read",
              "url": "https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html"},
             {"key": "brand_film", "claim": "The film and the portrait land on a Facebook canvas page and the Instagram profile, not read; the home page says \"CaratLane.com began in 2008\"",
              "url": "https://www.caratlane.com/", "status": "unclear"},

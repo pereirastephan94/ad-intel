@@ -52,9 +52,87 @@ default = [k for k, a in raw.items() if read_on(a) == "2026-11-23" and "all" in 
 default.append("1796770731264473")
 assert len(default) == 30 and sorted(views(raw[k])["all"] for k in default) == list(range(1, 31)), len(default)
 ads = C["ads"]
-assert sum(a["brand"] == "A" for a in ads.values()) == 114 and sum(a["brand"] == "B" for a in ads.values()) == 31
+assert sum(a["brand"] == "A" for a in ads.values()) == 130 and sum(a["brand"] == "B" for a in ads.values()) == 32
 C["meta"]["brands"]["A"]["top30_all"] = {"video": sum(ads[k]["medium"] == "video" for k in default),
                                         "image": sum(ads[k]["medium"] == "image" for k in default), "n": 30}
+# CaratLane's all-ads view returned ads once, 27 of 32 sorted by impressions lowest first (11 Dec): not a first-30 line.
+C["meta"]["brands"]["B"]["top30_all"] = None
+
+# 7. Roman-script readings (ported 12 Dec 2026 from the Stable Money, Atomberg and Cult.fit rebuilds, COMPARE_RUNBOOK.md
+#    step 6). Three GIVA machine transcripts mix Devanagari, Cyrillic, Greek, Japanese and Chinese script with Roman text
+#    (GV-c01, GV-c09, GV-c14), and the rest hear GIVA as "Jeeva" or "Jeeba". Every spoken video's script and standout frame
+#    line now comes from the timed Roman-script reading in its breakdown.md ("Script (verbatim)"); [?] marks a word the
+#    reading is unsure of; a faint line with two or more [?] (or under three words with one) is dropped. Silent films
+#    (step 3) stay blank; a film whose reading has fewer than 3 timed lines keeps its transcript.
+TIME = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*s?\s*$")
+NONLATIN = re.compile(r"[^\x00-\u024f\u2000-\u206f\u20b9]")
+DIRS = {"A": R / "giva", "B": R / "caratlane"}
+SILENT_C = {"GV-c10", "GV-c11", "GV-c12", "GV-c21", "GV-c22", "GV-c55", "GV-c57", "GV-c59", "GV-c61", "GV-c78", "GV-c79",
+            "CL-c02", "CL-c03", "CL-c04", "CL-c05", "CL-c06"}  # CaratLane's 7 silent films: their readings are on-screen text
+
+
+def clean(txt):
+    txt = re.sub(r"\s*\((?:caption|captions|machine text|first-pass)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
+    txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt)
+    txt = txt.replace("[Name]", "[name]").replace("[name?]", "[name]").replace("[unclear]", "...")
+    txt = re.sub(r"\[(?!\?\]|name\])[^\]]*\]\s*", "", txt)  # write-up notes in brackets; keep [?] and [name]
+    txt = re.sub(r"End card, no speech\.?", "", txt)
+    txt = re.sub(r"(?<=\w)\s+(,|\.(?!\.))", r"\1", txt)
+    return re.sub(r"\s{2,}", " ", txt.replace('"', "")).strip()
+
+
+def reading(asset_dir):
+    f = asset_dir / "breakdown.md"
+    if not f.exists():
+        return []
+    m = re.search(r"^## Script[^\n]*\n(.*?)(?=^## )", f.read_text(), re.S | re.M)
+    rows = []
+    for line in (m.group(1) if m else "").splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")] if line.startswith("|") else []
+        tm = TIME.match(cells[0]) if len(cells) >= 2 else None
+        if tm and cells[1] and not cells[1].startswith(("[caption", "(", "[unclear", "No speech", "[no speech", "[music")):
+            line = clean(cells[1])
+            if line.count("]") > line.count("["):
+                line = re.sub(r"\s*\](?!.*\])", "", line).strip()
+            unsure = line.count("[?]")
+            if not line.strip(" .") or unsure >= 2 or (unsure and len(line.replace("[?]", "").split()) < 3):
+                continue
+            rows.append((float(tm.group(1)), float(tm.group(2)), line))
+    return rows
+
+
+read_cache, romanised = {}, set()
+for k, a in ads.items():
+    if a["medium"] != "video" or not a.get("asset") or a["tags"].get("concept_id") in SILENT_C:
+        continue
+    rows = read_cache.setdefault(a["asset"], reading(DIRS[a["brand"]] / "videos" / a["asset"]))
+    if len(rows) < 3:
+        continue
+    a["transcript"] = " ".join(r[2] for r in rows)
+    romanised.add(a["asset"])
+for side in "AB":
+    for s in C["standouts"][side]:
+        a = ads[s["ad_id"]]
+        if a.get("asset") not in romanised:
+            continue
+        rows = read_cache[a["asset"]]
+        first_line, prev = None, None
+        for i, f in enumerate(s["frames"]):
+            tt = f.get("t")
+            hit = [r[2] for r in rows if tt is not None and r[0] <= tt < r[1] + 0.05]
+            f["spoken"] = hit[0] if hit else ""
+            if i == 0:
+                first_line = f["spoken"]
+            f["spoken_repeat"] = i > 0 and tt is not None and tt <= 3 and f["spoken"] == first_line
+            if i > 0 and not f["spoken_repeat"] and f["spoken"] == prev:
+                f["spoken"] = ""
+            prev = hit[0] if hit else ""
+bad = [a["asset"] for a in ads.values() if a["medium"] == "video" and a["tags"].get("concept_id") not in SILENT_C
+       and NONLATIN.search(a.get("transcript") or "")]
+assert not bad, bad
+print("post_compute: Roman readings for", len(romanised), "video assets; kept machine text for",
+      sorted({a["tags"]["concept_id"] for a in ads.values() if a["medium"] == "video" and a.get("asset") not in romanised
+              and (a.get("transcript") or "").strip() and a["tags"].get("concept_id") not in SILENT_C}))
 
 # 2. Faces and names
 named = [k for k, a in ads.items() if a["tags"].get("face") == "celebrity_named"]
@@ -64,15 +142,15 @@ for k in named:
 for side in "AB":
     C["breakdowns"]["face"][side] = dict(Counter(a["tags"].get("face") for a in ads.values()
                                                  if a["brand"] == side and a["tags"].get("face")).most_common())
-NAME = re.compile(r"#?@?yami\s*gautam|\byami\b|\bsaloni\b|chor nikal ke bhaga 2", re.I)
+NAME = re.compile(r"#?@?yami\s*gautam|\byami\b|\bsaloni\b|(?<=Influencer_)surina|chor nikal ke bhaga 2", re.I)
 
 
-def unname(o):
+def unname(o, key=""):
     if isinstance(o, dict):
-        return {k: unname(v) for k, v in o.items()}
+        return {k: unname(v, k) for k, v in o.items()}
     if isinstance(o, list):
-        return [unname(v) for v in o]
-    if isinstance(o, str):
+        return [unname(v, key) for v in o]
+    if isinstance(o, str) and not o.startswith(("http", "data:")) and "url" not in key and key not in ("link", "still"):
         return NAME.sub("[name]", o)
     return o
 
@@ -83,7 +161,7 @@ C["idea_names"]["B"]["CL-c01"] = "18 years of moments, a Hinglish voice film"
 C["idea_names"]["B"]["CL-c15"] = "Studio portrait carousel, no offer"
 
 # 3. Silent GIVA films
-SILENT = {"GV-c10", "GV-c11", "GV-c12", "GV-c21", "GV-c55", "GV-c59"}
+SILENT = SILENT_C
 for k, a in ads.items():
     cid = a["tags"].get("concept_id")
     if cid in SILENT:
@@ -122,7 +200,14 @@ for side in "AB":
                 f["spoken_repeat"] = (not first) and f["t"] <= 3
                 first = False
 assert not any(PLACEHOLDER in (a.get("hook_text") or "") + (a.get("headline") or "") for a in ads.values())
-assert not NAME.search(json.dumps(C, ensure_ascii=False))
+# Ad text panels: the 6 card-only NEW15 ads carry "{{product.brand}}" as their whole ad text (RUBRIC.md line 17: no "{{").
+PH = re.compile(r"\{\{+\s*product\.(\w+)\s*\}\}+")
+for a in ads.values():
+    for f in ("body", "headline", "link_description", "hook_text"):
+        if "{{" in (a.get(f) or ""):
+            a[f] = PH.sub(lambda m: "[unfilled brand field]" if m.group(1) == "brand" else "[unfilled product-name field]", a[f])
+assert "{{" not in json.dumps(C["ads"], ensure_ascii=False)
+assert not NAME.search(json.dumps({k: v for k, v in C.items() if k != "ads"}, ensure_ascii=False))
 
 # 5. Words a minute
 for side, b in (("A", "giva"), ("B", "caratlane")):
@@ -137,20 +222,20 @@ for side, b in (("A", "giva"), ("B", "caratlane")):
         d["wpm"] = round(median(v for row_, v in vids.values() if row_ == r), 1)
 
 # 6. Method lines
-C["meta"]["snapshot_note"] = ("GIVA's ads were read on 22 to 23 Nov, 25 Nov, 8 Dec and 10 Dec 2026, CaratLane's on 3 Dec, "
+C["meta"]["snapshot_note"] = ("GIVA's ads were read on 22 to 23 Nov, 25 Nov, 8 Dec, 10 Dec, 11 Dec and 12 Dec 2026, CaratLane's on 3 Dec, "
                               "10 Dec and 11 Dec; an ad read on an earlier day was not checked again unless a later view showed it. "
-                              "GIVA's ads.json now holds a 115th ad (started 3 Dec) with no write-up; it is left out.")
-C["meta"]["days_note"] = ("counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30 "
-                          "and 10 Dec for its newest 10; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos "
-                          "and 11 Dec for its 21 image ads from the image-and-meme view.")
-C["meta"]["order_note"] = ("GIVA's sample mixes the Library's default order, its relevancy order and, for 10 ads, impressions "
-                           "lowest first; CaratLane's 8 videos come from its video view sorted by impressions, highest first, "
-                           "and its 21 newest image ads from the image-and-meme view, which gave the same 21 by relevancy and "
-                           "by impressions, highest first.")
-C["meta"]["order_method"] = ("The default and relevancy orders are the Library's own and are not documented, so neither is a "
-                             "ranking by impressions or spend; GIVA's 10 ads from the lowest-impressions views are among its "
-                             "least shown. CaratLane's 8 videos and 21 image-and-meme ads are every ad those two views returned, "
-                             "so for CaratLane the order changes nothing.")
+                              "Every ad both brands' views returned is written up: GIVA 130, CaratLane 32.")
+C["meta"]["days_note"] = ("counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30, 10 Dec for 10, "
+                          "11 Dec for 11 and 12 Dec for its 5 Heer ads; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos "
+                          "and 11 Dec for its 22 newest image ads.")
+C["meta"]["order_note"] = ("GIVA's sample mixes the Library's default order, its relevancy order, a keyword search and, for 20 ads, impressions "
+                           "lowest first (one more came from its image view sorted highest first); CaratLane's 8 videos come from its video view "
+                           "sorted by impressions, highest first, its 21 image-and-meme ads from a view that gave the same 21 by relevancy and by "
+                           "impressions, highest first, and its Dhruva ad from its all-ads view sorted lowest first.")
+C["meta"]["order_method"] = ("The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions "
+                             "or spend; GIVA's 20 ads from the lowest-impressions views are among its least shown. GIVA's all-ads view sorted by "
+                             "impressions, highest first, returned 30 ads already in the sample but recorded no ranks, so its 30 most shown cannot "
+                             "be marked. CaratLane's views returned 32 of the about 34 its page reports, so for CaratLane the order changes little.")
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
 print("post_compute: GIVA first 30", C["meta"]["brands"]["A"]["top30_all"], "faces", C["breakdowns"]["face"],
       "opening lines from ad text", dict(fixed))
