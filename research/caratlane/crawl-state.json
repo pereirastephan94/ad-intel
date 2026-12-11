@@ -107,6 +107,11 @@
    "media": "meme",
    "sort": "total_impressions",
    "dir": "desc"
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
+   "dir": "asc"
   }
  ],
  "total": 14,
@@ -193,15 +198,13 @@
   "2026-12-11T00:11:36.807Z DONE: 31 unique ads of ~14",
   "2026-12-11T00:43:15.177Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 21 ads (window total 21), 0 new, 31 unique of ~14",
   "2026-12-11T00:43:15.178Z all reported ads collected",
-  "2026-12-11T00:43:15.178Z DONE: 31 unique ads of ~14"
+  "2026-12-11T00:43:15.178Z DONE: 31 unique ads of ~14",
+  "2026-12-11T02:36:33.701Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 21), 0 new, 31 unique of ~14",
+  "2026-12-11T02:36:33.703Z all reported ads collected",
+  "2026-12-11T02:36:33.703Z DONE: 31 unique ads of ~14"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "meme",
-   "sort": "total_impressions",
-   "dir": "asc"
-  },
   {
    "media": "all",
    "sort": "relevancy_monthly_grouped",
