@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "popularity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "DO-c59",
+    "product": "Canvas briefcase, catalogue card",
+    "one_line": "A catalogue packshot of an olive canvas briefcase with no words; the ad text says favourites are selling fast and urges a hurry.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

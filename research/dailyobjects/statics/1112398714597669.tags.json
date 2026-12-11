@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "DAILYOBJECTS. YOUR PARTNER IN GIFTING.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "DO-c58",
+    "product": "Corporate gifting boxes",
+    "one_line": "A photo of hands opening a green DailyObjects gift box under the line \"Your partner in gifting\"; the ad text says corporate gifting has been simplified.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

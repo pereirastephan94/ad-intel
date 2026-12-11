@@ -3,7 +3,7 @@
     "items": [
       [
         "Phone cases and Stack add-ons",
-        15
+        17
       ],
       [
         "Artist-collection phone cases",
@@ -11,7 +11,7 @@
       ],
       [
         "Backpacks and bags",
-        11
+        14
       ],
       [
         "Loop power banks",
@@ -23,7 +23,7 @@
       ],
       [
         "Gifting and work-bag mixes",
-        3
+        4
       ],
       [
         "Node ecosystem",
@@ -32,9 +32,13 @@
       [
         "Apple Watch straps",
         1
+      ],
+      [
+        "Loft charging station",
+        1
       ]
     ],
-    "note": "Fifteen of 60 ads sell phone cases and Stack add-ons, thirteen sell artist-collection cases, eleven sell bags, nine sell the Loop power bank, five sell desk organisers, three mix gifts, three sell the Node and one sells Apple Watch straps; no ad shows or states a price."
+    "note": "Seventeen of 67 ads sell phone cases and Stack add-ons, thirteen sell artist-collection cases, fourteen sell bags (two of them catalogue briefcase cards), nine sell the Loop power bank, five sell desk organisers, four mix gifts, three sell the Node, one sells Apple Watch straps and one the Loft charging station; no ad shows or states a price."
   },
   "series": [
     {
@@ -59,9 +63,11 @@
         "4594272790820701",
         "2118286432127187",
         "1145242458447678",
-        "1207373804952054"
+        "1207373804952054",
+        "1157798546652972",
+        "1186568893916292"
       ],
-      "note": "Seven ads link to the iPhone 18 collection, three brand films and four creator-style ads, started 2026-09-14 to 2026-12-08."
+      "note": "Nine ads link to the iPhone 18 collection: three brand films, four creator-style ads and two Stack Leatherette image carousels that started 2026-12-09; the set started 2026-09-14 to 2026-12-09."
     },
     {
       "name": "Stack ecosystem",
@@ -156,6 +162,19 @@
         "2324256495020351"
       ],
       "note": "Thirty-four ads tag the brand handle in the ad text and nine carry a partnership tag; no creator name or handle appears on screen (six examples listed)."
+    },
+    {
+      "name": "Image ads",
+      "ads": [
+        "1112398714597669",
+        "1121538427365932",
+        "1157798546652972",
+        "1186568893916292",
+        "1564852298753483",
+        "2043223553225748",
+        "2186526818902668"
+      ],
+      "note": "Seven image ads, all with no price or offer: two Stack Leatherette carousels, two catalogue briefcase cards with placeholder headlines, a corporate gifting box, a Loft charging station and an Idyll tote. The tote has run 144 days and the Loft carousel 107."
     }
   ],
   "contradictions": [
@@ -203,6 +222,15 @@
         "2299886357608339",
         "4890818714471120",
         "2147362132562237"
+      ]
+    },
+    {
+      "text": "Image ads claim things the picture does not show: a Camera Control Button in the Stack Leatherette text over a case seen from the back, 'selling fast' over a catalogue briefcase with no stock figure, 'charge everything you need' over one phone on one unit, and corporate gifting 'simplified' with no price or order terms.",
+      "ads": [
+        "1186568893916292",
+        "1121538427365932",
+        "1564852298753483",
+        "1112398714597669"
       ]
     }
   ]

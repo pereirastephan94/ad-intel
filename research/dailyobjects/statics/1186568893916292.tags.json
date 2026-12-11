@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no text on the image)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "DO-c61",
+    "product": "Stack Leatherette phone case, deep red",
+    "one_line": "A posed photo of a woman on a black sofa holding a red Stack Leatherette case to her ear, no words; the ad text says Stack got finer and names a Camera Control Button.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}
