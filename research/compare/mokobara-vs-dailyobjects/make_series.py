@@ -4,7 +4,7 @@ Every series follows research/<brand>/concepts.md "Series and recurring devices"
 (the script stops if one differs). DailyObjects' c22 has no write-up, so its one ad is added by library id.
 Shared devices that cut across ideas are read in lines on the page and kept out of the leaning score:
 Mokobara's "Fridayest of Fridays" ad text (12 ads), DailyObjects' silent films, creator-style ad text
-and re-listed ads (3 pairs). Fourth version, 11 Dec 2026: Mokobara 67 ads in 41 ideas, DailyObjects 67 ads in 64 ideas.
+and re-listed ads (3 pairs). Fifth version, 11 Dec 2026: Mokobara 75 ads in 42 ideas (8 image ads added from a meme view sorted by impressions), DailyObjects 67 ads in 64 ideas.
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -40,19 +40,19 @@ series = {
     "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
     "A": [
         {"name": "Holiday Sale cards", "ads": by_c(ca, "MK", [33]),
-         "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%."},
+         "note": "21 ads (20 cards) on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, twenty products, started 3 to 8 Dec 2026; cuts run 20.6 to 58.2 percent, seven luggage cards (eight ads) cut more than 50, and five carry Black Friday ad text saying up to 60%."},
         {"name": "Black Friday receipt series", "ads": by_c(ca, "MK", [20, 21]),
          "note": "Nine ads on one yellow receipt template with the product swapped: four animated, five still, eight products, started 19 and 20 Nov 2026; every one under an up to 60% OFF tag, cuts 28.6 to 59.1 percent."},
         {"name": "24k Mokogram collection", "ads": by_c(ca, "MK", [12, 13, 14, 15, 16, 17]),
          "note": "Eight ads for the gold-monogram wallets: six Be caught in 24k cards started together on 24 Oct 2026, two silent films after; five cards show a price."},
-        {"name": "Going Places sale ads", "ads": by_c(ca, "MK", [23, 27, 29]),
-         "note": "Five ads started 6 Aug 2026 and still live 124 days later, and a sixth re-sends the Astrid Tote film unchanged from 5 Dec; four say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text."},
+        {"name": "Going Places sale ads", "ads": by_c(ca, "MK", [23, 27, 29, 42]),
+         "note": "Six ads started 6 Aug 2026 and still live 124 to 127 days later, and a seventh re-sends the Astrid Tote film unchanged from 5 Dec; five say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text."},
         {"name": "Black Friday voice reviews", "ads": by_c(ca, "MK", [1, 2, 3, 4, 5]),
          "note": "Five vertical videos of 26 to 37 seconds with a woman's voice, started 19 to 21 Nov 2026; four sell luggage and one a tote; none shows a price."},
         {"name": "Belle Tote films", "ads": by_c(ca, "MK", [22, 26, 28, 32]),
          "note": "Four silent films of 24 to 28 seconds, four different women with the Croquette edition tote in olive or brown, started 10 Nov to 29 Nov 2026; no price, no sale, no caption."},
-        {"name": "Catalogue placeholders", "ads": by_c(ca, "MK", [9, 10, 11, 23, 34, 37]),
-         "note": "Seven catalogue ads with unfilled product-name text: three May cards live 189 to 200 days, two Teriyaki films, a totes card and a Sunflower Tote film from August."},
+        {"name": "Catalogue placeholders", "ads": by_c(ca, "MK", [9, 10, 11, 23, 34, 37, 42]),
+         "note": "Eight catalogue ads with unfilled product-name text: three May cards live 189 to 200 days, two Teriyaki films, a totes card, a green backpack card and a Sunflower Tote film from August."},
         {"name": "Model cards with a struck price", "ads": by_c(ca, "MK", [6, 7, 8, 9, 10]),
          "note": "Five backpack image ads: a model and a small struck-through price, cuts of 29 to 44 percent; three launch cards from 13 and 18 Nov and two catalogue cards from May."},
         {"name": "Beetle Toggle creator videos", "ads": by_c(ca, "MK", [24, 31]),
@@ -90,9 +90,9 @@ series = {
     ],
 }
 
-expect = {"Holiday Sale cards": 14, "Going Places sale ads": 6, "Belle Tote films": 4, "Beetle Toggle creator videos": 2,
+expect = {"Holiday Sale cards": 21, "Going Places sale ads": 7, "Belle Tote films": 4, "Beetle Toggle creator videos": 2,
           "Black Friday receipt series": 9, "24k Mokogram collection": 8, "Black Friday voice reviews": 5,
-          "Model cards with a struck price": 5, "Catalogue placeholders": 7, "Whole-store sale, no product": 3,
+          "Model cards with a struck price": 5, "Catalogue placeholders": 8, "Whole-store sale, no product": 3,
           "Artist collections": 13, "Loop power banks": 9, "Stack ecosystem": 8, "iPhone 18 case set": 9,
           "Array desk organiser": 5, "Pivot studio pack-ups": 3, "Backpack creator films": 3, "Node ecosystem": 3,
           "Split-screen case clips": 3, "Discount code": 3, "What's in my bag": 2, "Gifting pair": 2, "Briefcase catalogue cards": 2}

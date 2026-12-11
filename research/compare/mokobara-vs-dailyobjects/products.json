@@ -10,9 +10,9 @@
   "gift_mix": "Gifting and work-bag mixes",
   "artist_case": "Artist-collection phone cases",
   "node": "Node wireless chargers",
-  "site_moko_other": "Slings, travel accessories, tracker",
+  "site_moko_other": "Slings, packing cubes, gift cards",
   "site_do_other": "Chargers, cables, stationery",
-  "accessories": "Laptop sleeves and a toiletry bag",
+  "accessories": "Laptop sleeves, toiletry bag, tracker",
   "watch_strap": "Apple Watch straps",
   "charging_station": "Loft charging station"
  },
@@ -21,7 +21,7 @@
   "A": [
    {
     "key": "bags",
-    "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999) and Rogue ₹9,999 (₹13,999) on 3 Dec; on 11 Dec, under a Holiday Sale banner, the Astrid Tote ₹5,999 or ₹6,999 (₹8,999), Bliss Tote ₹6,799 (₹10,999), Belle Tote ₹6,499 to ₹7,999 (₹9,999), Studio Crossbody ₹4,999 (₹6,999)",
+    "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999) and Rogue ₹9,999 (₹13,999) on 3 Dec; on 11 Dec, under a Holiday Sale banner, the Astrid Tote ₹5,999 or ₹6,999 (₹8,999), Bliss Tote ₹6,799 (₹10,999), Belle Tote ₹6,499 to ₹7,999 (₹9,999), Studio Crossbody ₹4,999 (₹6,999); Marshal Terra Backpack ₹12,699 (₹15,999) and Take-out Lunch Bag ₹2,799 (₹4,999) on 11 Dec, as their Holiday cards print them",
     "url": "https://mokobara.com/collections/bags-and-backpacks/products/beetle-toggle-backpack"
    },
    {
@@ -31,13 +31,13 @@
    },
    {
     "key": "luggage",
-    "claim": "Transit range: \"3 Years Warranty\", TSA-approved lock; free airline damage cover with luggage; Transit Set of 3 ₹16,999 (₹38,999) on 3 Dec",
-    "url": "https://mokobara.com/collections/explore-transit-luggage/products/the-transit-luggage-set-of-3"
+    "claim": "Transit and Aisle Trunk ranges: \"3 Years Warranty\", \"TSA-approved keyless lock\", \"1-YEAR AIRLINE DAMAGE COVER, ₹499 Free with this luggage\"; Transit Set of 3 ₹16,999 (₹38,999) on 3 Dec; on 11 Dec Aisle Trunk Check-in ₹5,699 (₹12,999), Cabin ₹5,299 (₹10,999) and Large ₹6,399 (₹14,999), as their Holiday cards print them, 51.8% to 57.3% off under a banner that says up to 50%",
+    "url": "https://mokobara.com/products/the-aisle-trunk-check-in"
    },
    {
     "key": "accessories",
-    "claim": "The product pages the ads link to (the Aisle Laptop Sleeve, the Hanging Toiletry Bag) were not among the pages read on 3 Dec",
-    "url": "https://mokobara.com/products/the-aisle-laptop-sleeve",
+    "claim": "The Moko Tracker add-on strip on every page read on 11 Dec: ₹2,499 (₹4,999), \"Via Apple's Find My or Google's Find Hub network\". The Aisle Laptop Sleeve and Hanging Toiletry Bag pages were not read",
+    "url": "https://mokobara.com/products/the-aisle-trunk-check-in",
     "status": "unclear"
    },
    {
@@ -48,7 +48,7 @@
    },
    {
     "key": "site_moko_other",
-    "claim": "Slings, packing cubes, the Moko Tracker (₹2,499, via Find My or Find Hub), gift cards; the Studio Crossbody, read on 11 Dec, is the one crossbody in a sampled ad",
+    "claim": "Slings, packing cubes and gift cards; the Studio Crossbody, read on 11 Dec, is the one crossbody in a sampled ad, and the Moko Tracker is now in one Holiday card",
     "url": "https://mokobara.com/"
    }
   ],
@@ -183,6 +183,14 @@
   "1440812274696524": "wallet",
   "1766064371710890": "bags",
   "4632185090326527": "bags",
+  "1033935466087608": "bags",
+  "2227700437817055": "bags",
+  "29313180181671387": "accessories",
+  "1622639582486620": "wallet",
+  "1604519528026788": "bags",
+  "1760153528862242": "luggage",
+  "2424166721744661": "luggage",
+  "1142979201693225": "luggage",
   "1587769119420000": "bags",
   "1436336131960853": "bags",
   "28604292765855047": "bags",

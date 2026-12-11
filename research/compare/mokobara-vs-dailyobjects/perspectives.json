@@ -1,6 +1,6 @@
 {
  "A": {
-  "verdict": "Bags: 6 of DailyObjects' 14 bag ads name the bag at once; none of your 10 scene films does. Your edge: prices on 10 of 33; DailyObjects, none.",
+  "verdict": "Bags: 6 of DailyObjects' 14 bag ads name the bag at once; none of your 10 scene films does. Your edge: prices on 12 of 36; DailyObjects, none.",
   "plan": {
    "focus": {
     "title": "Re-cut the 124-day Work Backpack film for the Beetle.",
@@ -23,7 +23,7 @@
     },
     {
      "title": "Put the 30-day trial back on a backpack.",
-     "why": "Your Terra card with \"TRY IT FOR 30 DAYS\", 1 of your 33 bag ads, is your oldest ad at 200 days. Every bag page offers the trial; no other bag ad says so.",
+     "why": "Your Terra card with \"TRY IT FOR 30 DAYS\", 1 of your 36 bag ads, is your oldest ad at 200 days. Every bag page offers the trial; no other bag ad says so.",
      "basis": "idea:A:MK-c10",
      "evidence": "moderate",
      "effort": "Low",
@@ -44,26 +44,26 @@
     {
      "title": "Drop the Going Places line from the Astrid film.",
      "why": "Your Astrid film went out again on 5 Dec still saying \"Up to 50% off at the Going Places sale\"; on 11 Dec the site sold the Astrid at 22% or 33% off, under a Holiday Sale banner.",
-     "basis": "ads:1461974075608543,1358325136280432,1063829719552611,1718748366086703",
+     "basis": "ads:1461974075608543,1358325136280432,1063829719552611,1718748366086703,1033935466087608",
      "effort": "Low",
-     "first_test": "Today: give both Astrid ads and both Work Backpack ads the page's own line; a sale only with its real cut and last day."
+     "first_test": "Today: drop the Going Places line from both Astrid ads, both Work Backpack ads and the green backpack card; give each its page's line."
     },
     {
      "title": "Make each Holiday sticker match its card's cut.",
-     "why": "Four Holiday luggage cards cut 55.5% to 58.2% under UP TO 50% OFF; three Holiday cards' ad text says up to 60% and Black Friday; three Holiday prices sit ₹200 to ₹800 above the Black Friday receipts.",
-     "basis": "ads:1607457968072305,1834502880967923,1393915119319373,1159010787013015,1780944676320269,2028656561121967,1132468756231544,1618360656272129,2447533589388378,1890081169096371,29016083868062139",
+     "why": "Seven Holiday luggage cards cut 51.8% to 58.2% under UP TO 50% OFF; five Holiday cards' ad text says Black Friday and up to 60%; three prices sit ₹200 to ₹800 above the receipts.",
+     "basis": "ads:1607457968072305,1834502880967923,1393915119319373,1142979201693225,1159010787013015,1760153528862242,1780944676320269,2424166721744661,2028656561121967,1132468756231544,1618360656272129,29313180181671387,1604519528026788,2447533589388378,1890081169096371,29016083868062139",
      "effort": "Low",
      "first_test": "Next card set: one sale name, each card's own cut, a last day, and each price checked against the last sale's.",
      "script": 4
     }
    ]
   },
-  "workhorse_read": "Your largest set is still the Holiday Sale cards, 14 of 67 ads on thirteen products, started 3 to 5 Dec; with the receipts, two sale templates carry 23 of 67. In bags, 33 ads spread over 28 ideas; the longest runs are three catalogue cards (189 to 200 days), the Work Backpack, Astrid and Teriyaki films (124 days) and a Sunflower Tote film with unfilled text (119). DailyObjects spreads 67 ads over 64 ideas, its largest set 13 artist-collection case ads; its longest-running ad is now an Idyll Tote image (144 days), started a day before the Taiga pack-up (125).",
-  "now_read": "54 of your 67 had run 30 days or fewer when pulled, among them 17 Black Friday ads from 19 to 21 Nov and 14 Holiday Sale cards from 3 to 5 Dec, every one naming a sale and none a last day; the 11 Dec pull added 8 videos, 7 for bags, none with a price. DailyObjects' figure is 55 of 67: 32 started 7 to 9 Dec, 6 of them bag ads, none with a price or a sale.",
+  "workhorse_read": "Your largest set is still the Holiday Sale cards, now 21 of 75 ads on twenty products, started 3 to 8 Dec; with the receipts, two sale templates carry 30 of 75. In bags, 36 ads spread over 29 ideas; the longest runs are three catalogue cards (189 to 200 days), a green backpack catalogue card (127), the Work Backpack, Astrid and Teriyaki films (124 days) and a Sunflower Tote film with unfilled text (119). DailyObjects spreads 67 ads over 64 ideas, its largest set 13 artist-collection case ads; its longest-running ad is now an Idyll Tote image (144 days), started a day before the Taiga pack-up (125).",
+  "now_read": "61 of your 75 had run 30 days or fewer when pulled, among them 17 Black Friday ads from 19 to 21 Nov and 21 Holiday Sale ads from 3 to 8 Dec, every one naming a sale and none a last day; the 11 Dec pulls added 8 videos with no price and 8 image ads, 7 of them priced Holiday cards. DailyObjects' figure is 55 of 67: 32 started 7 to 9 Dec, 6 of them bag ads, none with a price or a sale.",
   "india_read": [
-   "Language: video, your 33 sit on 30 videos, 21 silent with English text or none, 8 with an English voice and 1 in Hinglish (a 24k wallet shoot riff); DailyObjects' 59 are 32 silent, 22 English, 3 Hinglish, 1 Hindi and 1 Japanese and Hindi with English captions. Image: your 34 are English; DailyObjects' 7 written up carry English words on 3 and none on 4. Bags: 10 of its 11 bag videos are silent.",
-   "Timing: your 17 Black Friday ads started 19 to 21 Nov, 6 to 8 days before Black Friday (27 Nov 2026); your 14 Holiday Sale cards started 3 to 5 Dec, 6 to 8 days after it, three still naming Black Friday; your 6 wallet cards started 24 Oct, 15 days before Diwali (8 Nov 2026), and a wallet clip joking about a Diwali gift started 13 Nov, five days after it. DailyObjects' busiest day was 7 Dec (12 ads), naming no sale or festival; its gifting pair started 4 and 5 Nov, days before Diwali.",
-   "Destination: all 67 of yours go to mokobara.com, 4 to the home page and 1 to the totes collection; all 67 of DailyObjects' go to dailyobjects.com (two through an Instagram redirect), 7 to the home page, two of them briefcase catalogue cards. Two Holiday cards and the Beetle receipt video open another product's page."
+   "Language: video, your 33 sit on 30 videos, 21 silent with English text or none, 8 with an English voice and 1 in Hinglish (a 24k wallet shoot riff); DailyObjects' 59 are 32 silent, 22 English, 3 Hinglish, 1 Hindi and 1 Japanese and Hindi with English captions. Image: your 42 are English; DailyObjects' 7 written up carry English words on 3 and none on 4. Bags: 10 of its 11 bag videos are silent.",
+   "Timing: your 17 Black Friday ads started 19 to 21 Nov, 6 to 8 days before Black Friday (27 Nov 2026); your 21 Holiday Sale ads started 3 to 8 Dec, 6 to 11 days after it, five still naming Black Friday in the ad text; your 6 wallet cards started 24 Oct, 15 days before Diwali (8 Nov 2026), and a wallet clip joking about a Diwali gift started 13 Nov, five days after it. DailyObjects' busiest day was 7 Dec (12 ads), naming no sale or festival; its gifting pair started 4 and 5 Nov, days before Diwali.",
+   "Destination: all 75 of yours go to mokobara.com, 4 to the home page, 1 to the totes collection and 1 to the bags and backpacks collection; all 67 of DailyObjects' go to dailyobjects.com (two through an Instagram redirect), 7 to the home page, two of them briefcase catalogue cards. Two Holiday cards and the Beetle receipt video open another product's page."
   ],
   "scripts": [
    {
@@ -161,9 +161,9 @@
     "end_card": "Mokobara Beetle Toggle Backpack, \"Expandable capacity of up to 5 litres\", [price] (MRP [MRP]), mokobara.com.",
     "compliance": [
      "Price and MRP exactly as the product page shows them on the day the ad runs, with \"Incl. of all taxes\"; check a sale price against the last sale's before calling it a deal (three Holiday prices sit ₹200 to ₹800 above the Black Friday receipts).",
-     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; four Holiday luggage cards cut more than their sticker's 50%.",
-     "One sale name per ad, with its last day: three Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
-     "Retire a sale's text when the sale ends: an August Going Places line ran 124 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
+     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; seven Holiday luggage cards (eight ads) cut 51.8% to 58.2% under a sticker that says 50%.",
+     "One sale name per ad, with its last day: five Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
+     "Retire a sale's text when the sale ends: an August Going Places line ran up to 127 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
      "Warranty and trial as the bag page words them: \"12 Months Warranty\", \"Order and try mokobara for 30 days\"; the trial page excludes wallets, personalised items and marketplace purchases.",
      "Every creator-style post carries a paid-partnership label; 3 of your 18 posts under a creator page category carry one (ad, #ad, #collab).",
      "Name, picture and link must match: the Aisle Trunk Set of 2 and Set of 3 cards open each other's pages."
@@ -276,9 +276,9 @@
     "end_card": "Mokobara, The Belle Tote, Croquette edition, \"Luggage sleeve secures to any Mokobara luggage\", [price] (MRP [MRP]), mokobara.com.",
     "compliance": [
      "Price and MRP exactly as the product page shows them on the day the ad runs, with \"Incl. of all taxes\"; check a sale price against the last sale's before calling it a deal (three Holiday prices sit ₹200 to ₹800 above the Black Friday receipts).",
-     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; four Holiday luggage cards cut more than their sticker's 50%.",
-     "One sale name per ad, with its last day: three Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
-     "Retire a sale's text when the sale ends: an August Going Places line ran 124 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
+     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; seven Holiday luggage cards (eight ads) cut 51.8% to 58.2% under a sticker that says 50%.",
+     "One sale name per ad, with its last day: five Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
+     "Retire a sale's text when the sale ends: an August Going Places line ran up to 127 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
      "Warranty and trial as the bag page words them: \"12 Months Warranty\", \"Order and try mokobara for 30 days\"; the trial page excludes wallets, personalised items and marketplace purchases.",
      "Every creator-style post carries a paid-partnership label; 3 of your 18 posts under a creator page category carry one (ad, #ad, #collab).",
      "Name, picture and link must match: the Aisle Trunk Set of 2 and Set of 3 cards open each other's pages."
@@ -293,7 +293,7 @@
    {
     "title": "Thirty days with the Boxer Studio: the trial as the story",
     "persona": "First-time buyer of a ₹9,000-class backpack who is unsure it is worth it.",
-    "why": "Your Terra card with \"TRY IT FOR 30 DAYS\" is your oldest ad, live 200 days, and every bag page offers the trial; none of your other 32 bag ads says so. None of DailyObjects' 14 bag ads gives a term.",
+    "why": "Your Terra card with \"TRY IT FOR 30 DAYS\" is your oldest ad, live 200 days, and every bag page offers the trial; none of your other 35 bag ads says so. None of DailyObjects' 14 bag ads gives a term.",
     "evidence_ads": [
      "909923322059807",
      "1163239279410812"
@@ -380,9 +380,9 @@
     "end_card": "Mokobara Boxer Studio Backpack, \"Try it for 30 days\", \"12 Months Warranty\", [price], mokobara.com.",
     "compliance": [
      "Price and MRP exactly as the product page shows them on the day the ad runs, with \"Incl. of all taxes\"; check a sale price against the last sale's before calling it a deal (three Holiday prices sit ₹200 to ₹800 above the Black Friday receipts).",
-     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; four Holiday luggage cards cut more than their sticker's 50%.",
-     "One sale name per ad, with its last day: three Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
-     "Retire a sale's text when the sale ends: an August Going Places line ran 124 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
+     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; seven Holiday luggage cards (eight ads) cut 51.8% to 58.2% under a sticker that says 50%.",
+     "One sale name per ad, with its last day: five Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
+     "Retire a sale's text when the sale ends: an August Going Places line ran up to 127 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
      "Warranty and trial as the bag page words them: \"12 Months Warranty\", \"Order and try mokobara for 30 days\"; the trial page excludes wallets, personalised items and marketplace purchases.",
      "Every creator-style post carries a paid-partnership label; 3 of your 18 posts under a creator page category carry one (ad, #ad, #collab).",
      "Name, picture and link must match: the Aisle Trunk Set of 2 and Set of 3 cards open each other's pages."
@@ -397,7 +397,7 @@
    {
     "title": "One sale, one sticker, each card's own cut",
     "persona": "Sale shopper comparing a Mokobara bag or suitcase with others during a sale week.",
-    "why": "Your Holiday Sale cards are your largest set, 14 of 67 ads on thirteen products, under one UP TO 50% OFF sticker; their cuts run 26.7% to 58.2%, and three carry Black Friday text saying up to 60%. DailyObjects prices none of its 67 ads.",
+    "why": "Your Holiday Sale cards are your largest set, 21 of 75 ads on twenty products, under one UP TO 50% OFF sticker; their cuts run 20.6% to 58.2%, and five carry Black Friday text saying up to 60%. DailyObjects prices none of its 67 ads.",
     "evidence_ads": [
      "1607457968072305",
      "2028656561121967",
@@ -486,9 +486,9 @@
     "end_card": "Mokobara [Sale name], \"Cuts from [lowest]% to [highest]%\", \"Ends [last day]\", mokobara.com.",
     "compliance": [
      "Price and MRP exactly as the product page shows them on the day the ad runs, with \"Incl. of all taxes\"; check a sale price against the last sale's before calling it a deal (three Holiday prices sit ₹200 to ₹800 above the Black Friday receipts).",
-     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; four Holiday luggage cards cut more than their sticker's 50%.",
-     "One sale name per ad, with its last day: three Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
-     "Retire a sale's text when the sale ends: an August Going Places line ran 124 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
+     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; seven Holiday luggage cards (eight ads) cut 51.8% to 58.2% under a sticker that says 50%.",
+     "One sale name per ad, with its last day: five Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
+     "Retire a sale's text when the sale ends: an August Going Places line ran up to 127 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
      "Warranty and trial as the bag page words them: \"12 Months Warranty\", \"Order and try mokobara for 30 days\"; the trial page excludes wallets, personalised items and marketplace purchases.",
      "Every creator-style post carries a paid-partnership label; 3 of your 18 posts under a creator page category carry one (ad, #ad, #collab).",
      "Name, picture and link must match: the Aisle Trunk Set of 2 and Set of 3 cards open each other's pages."
@@ -592,9 +592,9 @@
     "end_card": "Mokobara Beetle Toggle Backpack, [price], mokobara.com.",
     "compliance": [
      "Price and MRP exactly as the product page shows them on the day the ad runs, with \"Incl. of all taxes\"; check a sale price against the last sale's before calling it a deal (three Holiday prices sit ₹200 to ₹800 above the Black Friday receipts).",
-     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; four Holiday luggage cards cut more than their sticker's 50%.",
-     "One sale name per ad, with its last day: three Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
-     "Retire a sale's text when the sale ends: an August Going Places line ran 124 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
+     "\"Up to X% off\" only when an item in the same ad reaches X and none goes past it; seven Holiday luggage cards (eight ads) cut 51.8% to 58.2% under a sticker that says 50%.",
+     "One sale name per ad, with its last day: five Holiday cards say Black Friday in the ad text, and none of your ads gives an end date.",
+     "Retire a sale's text when the sale ends: an August Going Places line ran up to 127 days and went out again on 5 Dec, over a tote the site sold at 22% to 33% off.",
      "Warranty and trial as the bag page words them: \"12 Months Warranty\", \"Order and try mokobara for 30 days\"; the trial page excludes wallets, personalised items and marketplace purchases.",
      "Every creator-style post carries a paid-partnership label; 3 of your 18 posts under a creator page category carry one (ad, #ad, #collab).",
      "Name, picture and link must match: the Aisle Trunk Set of 2 and Set of 3 cards open each other's pages."
@@ -609,11 +609,11 @@
   ]
  },
  "B": {
-  "verdict": "Bags: Mokobara prices 10 of 33 bag ads; you, 0 of 14. Your edge: 6 of your 14 name the bag at once; Mokobara's 10 scene films never do.",
+  "verdict": "Bags: Mokobara prices 12 of 36 bag ads; you, 0 of 14. Your edge: 6 of your 14 name the bag at once; Mokobara's 10 scene films never do.",
   "plan": {
    "focus": {
     "title": "Put the price on your bag image cards.",
-    "why": "Mokobara's model cards, 5 of its 33 bag ads, live up to 200 days, show a backpack and its struck price. Your 3 bag images show none; the Idyll Tote's has run 144 days.",
+    "why": "Mokobara's model cards, 5 of its 36 bag ads, live up to 200 days, show a backpack and its struck price. Your 3 bag images show none; the Idyll Tote's has run 144 days.",
     "basis": "series:A:Model cards with a struck price",
     "evidence": "strong",
     "effort": "Low",
@@ -666,12 +666,12 @@
     }
    ]
   },
-  "workhorse_read": "You spread 67 ads over 64 ideas; only three ideas run twice, each an older video re-listed in December. Your largest sets are 13 artist-collection case ads, 9 iPhone 18 case ads, 9 Loop and 8 Stack; your longest-running ad is an Idyll Tote image (144 days) and your longest bag video the Taiga pack-up (125). Mokobara leans on sale templates: 14 Holiday Sale cards and 9 receipts, 23 of 67 ads; in bags, its catalogue cards run up to 200 days and its Work Backpack and Astrid films 124, the Astrid re-sent on 5 Dec.",
-  "now_read": "55 of your 67 had run 30 days or fewer when pulled (23 Nov, 10 and 11 Dec); 32 started 7 to 9 Dec, 6 of them bag ads, none with a price or a sale. Mokobara's figure is 54 of 67, among them 17 Black Friday ads from 19 to 21 Nov and 14 Holiday Sale cards from 3 to 5 Dec, all naming a sale.",
+  "workhorse_read": "You spread 67 ads over 64 ideas; only three ideas run twice, each an older video re-listed in December. Your largest sets are 13 artist-collection case ads, 9 iPhone 18 case ads, 9 Loop and 8 Stack; your longest-running ad is an Idyll Tote image (144 days) and your longest bag video the Taiga pack-up (125). Mokobara leans on sale templates: 21 Holiday Sale ads and 9 receipts, 30 of 75 ads; in bags, its catalogue cards run up to 200 days and its Work Backpack and Astrid films 124, the Astrid re-sent on 5 Dec.",
+  "now_read": "55 of your 67 had run 30 days or fewer when pulled (23 Nov, 10 and 11 Dec); 32 started 7 to 9 Dec, 6 of them bag ads, none with a price or a sale. Mokobara's figure is 61 of 75, among them 17 Black Friday ads from 19 to 21 Nov and 21 Holiday Sale ads from 3 to 8 Dec, all naming a sale.",
   "india_read": [
-   "Language: video, your 59 are 32 silent, 22 English, 3 Hinglish (a Loop test, its re-list and a case review), 1 Hindi and 1 Japanese and Hindi with English captions; Mokobara's 33 sit on 30 videos, 21 silent, 8 English and 1 Hinglish. Image: your 7 written up carry English words on 3 and none on 4; Mokobara's 34 are English. Bags: 10 of your 11 bag videos are silent.",
-   "Timing: your busiest day was 7 Dec (12 ads), naming no sale or festival, and one 8 Dec ad text says \"Just in time for October\"; your gifting pair started 4 and 5 Nov, days before Diwali (8 Nov 2026). Mokobara's 17 Black Friday ads started 19 to 21 Nov, 6 to 8 days before Black Friday (27 Nov 2026), its Holiday cards 3 to 5 Dec; none names a last day.",
-   "Destination: all 67 of yours go to dailyobjects.com (two through an Instagram redirect), 7 to the home page; of your 14 bag ads, 7 land on the backpacks list, 3 on the bags category, 2 on the home page, 1 on the Puft page and 1 on the Idyll list. All 67 of Mokobara's go to mokobara.com, its bag ads mostly to product pages."
+   "Language: video, your 59 are 32 silent, 22 English, 3 Hinglish (a Loop test, its re-list and a case review), 1 Hindi and 1 Japanese and Hindi with English captions; Mokobara's 33 sit on 30 videos, 21 silent, 8 English and 1 Hinglish. Image: your 7 written up carry English words on 3 and none on 4; Mokobara's 42 are English. Bags: 10 of your 11 bag videos are silent.",
+   "Timing: your busiest day was 7 Dec (12 ads), naming no sale or festival, and one 8 Dec ad text says \"Just in time for October\"; your gifting pair started 4 and 5 Nov, days before Diwali (8 Nov 2026). Mokobara's 17 Black Friday ads started 19 to 21 Nov, 6 to 8 days before Black Friday (27 Nov 2026), its Holiday cards 3 to 8 Dec, five of them with Black Friday ad text; none names a last day.",
+   "Destination: all 67 of yours go to dailyobjects.com (two through an Instagram redirect), 7 to the home page; of your 14 bag ads, 7 land on the backpacks list, 3 on the bags category, 2 on the home page, 1 on the Puft page and 1 on the Idyll list. All 75 of Mokobara's go to mokobara.com, its bag ads mostly to product pages."
   ],
   "scripts": [
    {
@@ -888,7 +888,7 @@
    {
     "title": "Price first: the Taiga at [price] in 33 seconds",
     "persona": "Shopper comparing backpacks on price in a sale season who scrolls past films with no price.",
-    "why": "Mokobara's model cards, 5 of its 33 bag ads, live up to 200 days, show a backpack and a struck price. None of your 67 ads shows a price; your Idyll Tote image has run 144 days without one, though its page shows ₹3,499 from ₹4,499 (11 Dec).",
+    "why": "Mokobara's model cards, 5 of its 36 bag ads, live up to 200 days, show a backpack and a struck price. None of your 67 ads shows a price; your Idyll Tote image has run 144 days without one, though its page shows ₹3,499 from ₹4,499 (11 Dec).",
     "evidence_ads": [
      "1771069263997569",
      "1850971816029084",
@@ -1206,7 +1206,7 @@
   ]
  },
  "extras": {
-  "source": "Read from each brand's ads by hand (research/<brand>/concepts.md) and from each brand's website (research/<brand>/site.md, both read 3 Dec 2026, after Black Friday). DailyObjects' delivery, warranty, Loop, Puft and watch-band pages were read again on 10 Dec, Mokobara's tote, crossbody, wallet and backpack pages and DailyObjects' Idyll, Loft and gifting pages on 11 Dec. Mokobara's sample is 67 of about 73 live ads, most of its newer ads from views sorted by impressions; DailyObjects' is 67 ads, 59 of them video, most of its newer ones from relevancy views. Compare shares, not counts.",
+  "source": "Read from each brand's ads by hand (research/<brand>/concepts.md) and from each brand's website (research/<brand>/site.md, both read 3 Dec 2026, after Black Friday). DailyObjects' delivery, warranty, Loop, Puft and watch-band pages were read again on 10 Dec, Mokobara's tote, crossbody, wallet, backpack, Aisle Trunk and lunch bag pages and DailyObjects' Idyll, Loft and gifting pages on 11 Dec. Mokobara's sample is 75 ads, two more than the Library's header of about 73, most of its newer ads from views sorted by impressions; DailyObjects' is 67 ads, 59 of them video, most of its newer ones from relevancy views. Compare shares, not counts.",
   "contradictions": {
    "A": [
     {
@@ -1217,21 +1217,26 @@
      ]
     },
     {
-     "text": "Four Holiday luggage cards cut 55.5% to 58.2% under a sticker that says UP TO 50% OFF; the other nine Holiday cards cut 26.7% to 50.0%.",
+     "text": "Seven Holiday luggage cards (eight ads) cut 51.8% to 58.2% under a sticker that says UP TO 50% OFF; the other thirteen Holiday cards cut 20.6% to 50.0%.",
      "ads": [
       "1834502880967923",
       "1393915119319373",
+      "1142979201693225",
       "1159010787013015",
+      "1760153528862242",
       "1780944676320269",
+      "2424166721744661",
       "1607457968072305"
      ]
     },
     {
-     "text": "Three Holiday cards started 3 Dec carry ad text that says up to 60% off and names Black Friday, under the card's UP TO 50% OFF sticker.",
+     "text": "Five Holiday cards, started 3 to 8 Dec, carry ad text that names Black Friday and up to 60% off, under the card's UP TO 50% OFF sticker.",
      "ads": [
       "2028656561121967",
       "1132468756231544",
-      "1618360656272129"
+      "1618360656272129",
+      "29313180181671387",
+      "1604519528026788"
      ]
     },
     {
@@ -1302,7 +1307,7 @@
     {
      "label": "The wallet each one advertises",
      "A": {
-      "text": "Leather Stash wallets: 15 of 67 ads, 8 of them the 24k Mokogram set, 1 a 24k shoot riff in Hinglish, 2 Black Friday receipts and 4 Holiday Sale cards.",
+      "text": "Leather Stash wallets: 16 of 75 ads, 8 of them the 24k Mokogram set, 1 a 24k shoot riff in Hinglish, 2 Black Friday receipts and 5 Holiday Sale cards.",
       "ads": [
        "1124103903331394",
        "2165847847350860",
@@ -1326,8 +1331,10 @@
     {
      "label": "A price in the ad",
      "A": {
-      "text": "33 of 67 ads show a price: 14 Holiday Sale cards, 9 receipts, 5 model cards and 5 wallet cards; none of the 8 videos added on 11 Dec does.",
+      "text": "40 of 75 ads show a price: 21 Holiday Sale ads, 9 receipts, 5 model cards and 5 wallet cards; 6 of the 7 Holiday cards added on 11 Dec match the site's price that day, the seventh its 3 Dec price.",
       "ads": [
+       "1142979201693225",
+       "1760153528862242",
        "1130830353051118",
        "1132468756231544",
        "1482740150489154",
@@ -1351,14 +1358,15 @@
     {
      "label": "A sale and its last day",
      "A": {
-      "text": "35 ads name a sale (Black Friday, Holiday or Going Places); none gives a last day.",
+      "text": "43 of 75 ads name a sale (Black Friday, Holiday or Going Places); none gives a last day.",
       "ads": [
        "1130830353051118",
        "1132468756231544",
        "1482740150489154",
        "1489721833224639",
        "1461974075608543",
-       "1063829719552611"
+       "1063829719552611",
+       "1033935466087608"
       ]
      },
      "B": {
@@ -1396,11 +1404,11 @@
     {
      "label": "Made against sent",
      "A": {
-      "text": "30 videos and 29 distinct images behind 67 ads and 80 versions; one Holiday template carries 14 ads, and the Astrid film went out twice.",
+      "text": "30 videos and 37 distinct images behind 75 ads and 88 versions; one Holiday template carries 21 ads, and the Astrid film went out twice.",
       "ads": [
        "1130830353051118",
        "1132468756231544",
-       "1159010787013015",
+       "1142979201693225",
        "1461974075608543",
        "1358325136280432"
       ]

@@ -7,8 +7,8 @@
 2. compute.py counts "launched in the last 30 days" against one snapshot date, but the ads were pulled on several dates
    (22 to 23 Nov, 8, 10 and 11 Dec). Here an ad is recent when it had run 30 days or fewer on the day it was pulled
    (its days_running), so the first 30 or 31 of each brand are read as of 23 Nov, Mokobara's 28 as of 8 Dec,
-   DailyObjects' 30 (relevancy-sorted video view) as of 10 Dec, and Mokobara's 8 new videos and DailyObjects' 7 image
-   ads as of 11 Dec.
+   DailyObjects' 30 (relevancy-sorted video view) as of 10 Dec, and Mokobara's 8 new videos and 8 new image ads (a meme
+   view sorted by impressions) and DailyObjects' 7 image ads as of 11 Dec.
 3. DailyObjects' artist film (DO-c16) is tagged face "celebrity_named" because its ad text names the artist it is about;
    nothing on the page should call him a celebrity, so the face is set to "presenter" (one person speaking on camera)
    in comparison.json only, as research/compare/cult-fit-vs-fitelo/face_note.py does for its pair.
@@ -33,7 +33,7 @@ default_view = [l for l, a in raw.items() if pulled(a) <= "2026-11-23" and "imag
 assert len(default_view) == 30 and sorted(raw[l]["sample_views"]["all"] for l in default_view) == list(range(1, 31))
 new = [l for l, a in raw.items() if pulled(a) == "2026-12-08"]
 assert len(new) == 28
-assert sum(1 for a in raw.values() if pulled(a) == "2026-12-11") == 8
+assert sum(1 for a in raw.values() if pulled(a) == "2026-12-11") == 16  # 8 videos (video view) and 8 image ads (meme view)
 ads = C["ads"]
 C["meta"]["brands"]["A"]["top30_all"] = {
     "video": sum(1 for l in default_view if ads[l]["medium"] == "video"),
@@ -94,12 +94,49 @@ for side, b in (("A", "mokobara"), ("B", "dailyobjects")):
     for r, d in pc["by_row"].items():
         d["wpm"] = round(median(v for row_, v in vids.values() if row_ == r), 1)
 
+# 7. Roman-script readings (Stable Money vs Wint Wealth rebuild, COMPARE_RUNBOOK.md step 6). Six video ads' machine
+#    transcripts mix Devanagari, Urdu or Japanese script with Roman text (Mokobara's 24k shoot riff; DailyObjects' Loop test
+#    and its re-list, a Stack review, the artist film and the cat-shrine gift scene), and the appendix printed them as the
+#    ad's script. Each is replaced by the timed reading in its breakdown.md "Script (verbatim)" table (column 2), with
+#    write-up notes in brackets or parentheses dropped ([?] kept) and unrecovered lines left out.
+NONLATIN = re.compile(r"[\u0600-\u06ff\u0900-\u097f\u3040-\u30ff\u4e00-\u9fff]")
+TIME = re.compile(r"^\s*(about\s+)?\d+(\.\d+)?(\s*-\s*\d+(\.\d+)?)?\s*s?\s*$")
+
+
+def clean(t):
+    t = re.sub(r"\((?:caption|captions|japanese|hindi|english caption|machine text)[^()]*\)", "", t, flags=re.I)
+    t = re.sub(r"\[(?!\?\])[^\]]*\]", "", t)
+    t = re.sub(r"^\s*caption only:\s*", "", t, flags=re.I)
+    t = t.replace('"', "").replace(" / ", " ")
+    return re.sub(r"\s{2,}", " ", t).strip(" ;")
+
+
+romanised = 0
+for k, a in ads.items():
+    if a["medium"] != "video" or not NONLATIN.search(a.get("transcript") or ""):
+        continue
+    bd = (R / ("mokobara" if a["brand"] == "A" else "dailyobjects") / "videos" / a["asset"] / "breakdown.md").read_text()
+    sec = re.search(r"^## Script[^\n]*\n(.*?)(?=^## )", bd, re.S | re.M).group(1)
+    lines = []
+    for row in sec.splitlines():
+        cells = [c.strip() for c in row.strip().strip("|").split("|")] if row.startswith("|") else []
+        if len(cells) >= 2 and TIME.match(cells[0]) and not cells[1].lower().startswith("not recovered"):
+            line = clean(cells[1])
+            if line:
+                lines.append(line)
+    assert len(lines) >= 3, k
+    a["transcript"] = " ".join(lines)
+    assert not NONLATIN.search(a["transcript"]), k
+    romanised += 1
+assert romanised == 6, romanised
+assert not any(NONLATIN.search(a.get("transcript") or "") or NONLATIN.search(a.get("hook_text") or "") for a in ads.values())
+
 # 6. Names beside faces. DailyObjects' artist-collection ads name the artists in their ad text, handles and product
 #    lines, two films show an artist on screen, a transcript mishears one name, and a creator's discount code carries a
 #    first name. The page never identifies a person from a face, so every such name is shown as [name] in the texts the
 #    page prints (link URLs are left as they are, so the links still open).
 NAME = re.compile(r"@painterkafeelartist|Kafeel Ahmed Ansari|\bKafeel\b|\bKaffir\b|Amrit Pal Singh|Amrit Pal|Amrit Bal|"
-                  r"\bAmrit\b|Amit Balsing|\bBalsing\b|Hey Mady!?|@yashpradhan|Yash Pradhan|@mechibaz|(?<=DOX)NABEEL", re.I)
+                  r"\bAmrit\b|Amit Balsing|\bBalsing\b|Hey Mady!?|@yashpradhan|Yash Pradhan|@mechibaz|(?<=DOX)NABEEL|\bkaito\b|\brashi\b", re.I)
 
 
 def unname(o, key=""):

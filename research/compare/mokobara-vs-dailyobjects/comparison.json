@@ -3,16 +3,16 @@
   "snapshot_date": "2026-12-11",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, pulled from the Ad Library on 22 to 23 Nov, 8 Dec, 10 Dec and 11 Dec 2026 (UTC). Mokobara: 67 of about 73 live ads, from three views. On 22 Nov its all-ads view, in the Library's own default order, gave its first 30 (after two empty tries) and its image-only view one more on 23 Nov; on 8 Dec its all-ads view sorted by total impressions, high to low, gave 30 (it reported about 54), 28 of them new; on 11 Dec its video-only view sorted by impressions, high to low, gave 22 (it reported 22), 8 of them new and 14 already seen. Its video-only view returned no ads twice in default order (reporting about 61, then 33), once sorted by relevancy and once by impressions low to high, and a first try sorted high to low also gave none; its meme view returned none five times, its all-ads view sorted by relevancy twice and by impressions low to high twice, and four more image-only tries gave nothing new. So about 6 live Mokobara ads are unseen. DailyObjects: 67 ads, from three views, against about 66 live in the Library's header. On 23 Nov its video-only view, in the Library's default order, gave its first 30 (it reported about 51); on 10 Dec the same video-only view sorted by relevancy gave 30 more (it reported about 70), all new and all started 7 to 9 Dec, three of them re-listed older videos; on 11 Dec its meme view sorted by relevancy gave 7 image ads (it reported about 8), all new, started 20 Jul to 9 Dec. Its all-ads view returned no ads three times in default order and once each sorted by relevancy, by impressions high to low and low to high; its image-only view returned none ten times; its video view sorted by impressions returned none twice; its meme view returned none in default order and sorted by impressions. So its sample is 59 video ads on 56 videos, 7 image ads and one dynamic-creative ad with no write-up. Days live are counted to the day each ad was pulled: 22 to 23 Nov for Mokobara's first 31 and DailyObjects' first 30, 8 Dec for Mokobara's 28, 10 Dec for DailyObjects' 30, and 11 Dec for Mokobara's 8 new videos and DailyObjects' 7 image ads. Much of Mokobara's sample is ranked by impressions, a lifetime count that favours older ads, and most of DailyObjects' newer ads come from relevancy views, which the Library does not explain: shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, pulled from the Ad Library on 22 to 23 Nov, 8 Dec, 10 Dec and 11 Dec 2026 (UTC). Mokobara: 75 ads, from five views, against about 73 live in the Library's header. On 22 Nov its all-ads view, in the Library's own default order, gave its first 30 (after two empty tries) and its image-only view one more on 23 Nov; on 8 Dec its all-ads view sorted by total impressions, high to low, gave 30 (it reported about 54), 28 of them new; on 11 Dec its video-only view sorted by impressions, high to low, gave 22 (it reported 22), 8 of them new and 14 already seen, and its meme view sorted by impressions, high to low, gave 15 (it reported 15), 8 of them new: all image ads, seven Holiday Sale cards started 3 to 8 Dec and one catalogue card started 6 Aug. Its video-only view returned no ads twice in default order (reporting about 61, then 33), once sorted by relevancy and twice by impressions low to high, and a first try sorted high to low also gave none; its meme view returned none five times before 11 Dec, its all-ads view none sorted by relevancy twice and by impressions low to high twice, and seven more image-only tries and two keyword searches gave nothing new. The views returned two more ads than the header's count, so the header lags or counts differently, and some live Mokobara ads may still be unseen. DailyObjects: 67 ads, from three views, against about 66 live in the Library's header. On 23 Nov its video-only view, in the Library's default order, gave its first 30 (it reported about 51); on 10 Dec the same video-only view sorted by relevancy gave 30 more (it reported about 70), all new and all started 7 to 9 Dec, three of them re-listed older videos; on 11 Dec its meme view sorted by relevancy gave 7 image ads (it reported about 8), all new, started 20 Jul to 9 Dec. Its all-ads view returned no ads three times in default order and once each sorted by relevancy, by impressions high to low and low to high; its image-only view returned none ten times; its video view sorted by impressions returned none twice; its meme view returned none in default order and sorted by impressions. So its sample is 59 video ads on 56 videos, 7 image ads and one dynamic-creative ad with no write-up. Days live are counted to the day each ad was pulled: 22 to 23 Nov for Mokobara's first 31 and DailyObjects' first 30, 8 Dec for Mokobara's 28, 10 Dec for DailyObjects' 30, and 11 Dec for Mokobara's 8 new videos and 8 new image ads and DailyObjects' 7 image ads. Much of Mokobara's sample is ranked by impressions, a lifetime count that favours older ads, and most of DailyObjects' newer ads come from relevancy views, which the Library does not explain: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
   "sample_short": "Mokobara's first 30 in the Library's default order (22 Nov) plus views sorted by impressions (8 and 11 Dec); DailyObjects' first 30 in default order (23 Nov) plus views sorted by relevancy (10 and 11 Dec)",
   "brands": {
    "A": {
     "name": "Mokobara",
     "dir": "research/mokobara",
-    "n": 67,
+    "n": 75,
     "n_video": 33,
-    "n_image": 34,
+    "n_image": 42,
     "unique_videos": 30,
     "unclear": {
      "video": 0,
@@ -243,15 +243,17 @@
    "label": "Offer-led",
    "medium": "image",
    "A": {
-    "n": 2,
-    "share": 0.2222,
+    "n": 4,
+    "share": 0.3333,
     "ideas": 2,
     "median_days": 4.5,
-    "versions": 2,
+    "versions": 4,
     "founder": 0,
     "ad_ids": [
+     "2227700437817055",
      "1519544103381152",
-     "1407990971415347"
+     "1407990971415347",
+     "1604519528026788"
     ]
    },
    "B": {
@@ -263,14 +265,14 @@
     "founder": 0,
     "ad_ids": []
    },
-   "status": "neither",
-   "lead": null,
+   "status": "only_A",
+   "lead": "A",
    "ratio": null,
-   "evidence": "thin",
+   "evidence": "moderate",
    "small_base": true,
    "cards": {
     "A": [
-     "1519544103381152",
+     "2227700437817055",
      "1407990971415347"
     ],
     "B": []
@@ -281,16 +283,17 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 7,
-    "share": 0.7778,
-    "ideas": 7,
-    "median_days": 116,
-    "versions": 9,
+    "n": 8,
+    "share": 0.6667,
+    "ideas": 8,
+    "median_days": 121.5,
+    "versions": 10,
     "founder": 0,
     "ad_ids": [
      "909923322059807",
      "1939849083329283",
      "1594583851628685",
+     "1033935466087608",
      "1046920098205758",
      "1771069263997569",
      "1850971816029084",
@@ -312,7 +315,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.29,
+   "ratio": 1.5,
    "evidence": "moderate",
    "small_base": true,
    "cards": {
@@ -616,13 +619,19 @@
    "label": "Offer-led",
    "medium": "image",
    "A": {
-    "n": 19,
-    "share": 0.5588,
+    "n": 26,
+    "share": 0.619,
     "ideas": 2,
-    "median_days": 4,
-    "versions": 21,
+    "median_days": 5.0,
+    "versions": 28,
     "founder": 0,
     "ad_ids": [
+     "29313180181671387",
+     "1760153528862242",
+     "2424166721744661",
+     "1142979201693225",
+     "2227700437817055",
+     "1622639582486620",
      "1834502880967923",
      "1607457968072305",
      "1132468756231544",
@@ -641,7 +650,8 @@
      "1792517615158526",
      "2265498897515277",
      "1130830353051118",
-     "1722027479493044"
+     "1722027479493044",
+     "1604519528026788"
     ]
    },
    "B": {
@@ -660,7 +670,7 @@
    "small_base": true,
    "cards": {
     "A": [
-     "1834502880967923",
+     "29313180181671387",
      "2447533589388378"
     ],
     "B": []
@@ -671,16 +681,17 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 15,
-    "share": 0.4412,
-    "ideas": 12,
-    "median_days": 30,
-    "versions": 22,
+    "n": 16,
+    "share": 0.381,
+    "ideas": 13,
+    "median_days": 30.0,
+    "versions": 23,
     "founder": 0,
     "ad_ids": [
      "909923322059807",
      "1939849083329283",
      "1594583851628685",
+     "1033935466087608",
      "1046920098205758",
      "1129518416116691",
      "933467106302386",
@@ -712,9 +723,9 @@
      "1157798546652972"
     ]
    },
-   "status": "even",
-   "lead": null,
-   "ratio": 1.98,
+   "status": "B_lead",
+   "lead": "B",
+   "ratio": 2,
    "evidence": "moderate",
    "small_base": true,
    "cards": {
@@ -769,10 +780,10 @@
   ],
   "brands": {
    "A": {
-    "n": 33,
+    "n": 36,
     "n_video": 24,
-    "n_image": 9,
-    "ideas": 28
+    "n_image": 12,
+    "ideas": 29
    },
    "B": {
     "n": 14,
@@ -785,11 +796,11 @@
  "products": {
   "counts": {
    "A": {
-    "bags": 33,
-    "wallet": 15,
-    "luggage": 13,
-    "sale_no_product": 3,
-    "accessories": 3
+    "bags": 36,
+    "wallet": 16,
+    "luggage": 16,
+    "accessories": 4,
+    "sale_no_product": 3
    },
    "B": {
     "phone_case": 17,
@@ -814,9 +825,9 @@
    "gift_mix": "Gifting and work-bag mixes",
    "artist_case": "Artist-collection phone cases",
    "node": "Node wireless chargers",
-   "site_moko_other": "Slings, travel accessories, tracker",
+   "site_moko_other": "Slings, packing cubes, gift cards",
    "site_do_other": "Chargers, cables, stationery",
-   "accessories": "Laptop sleeves and a toiletry bag",
+   "accessories": "Laptop sleeves, toiletry bag, tracker",
    "watch_strap": "Apple Watch straps",
    "charging_station": "Loft charging station"
   },
@@ -825,7 +836,7 @@
    "A": [
     {
      "key": "bags",
-     "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999) and Rogue ₹9,999 (₹13,999) on 3 Dec; on 11 Dec, under a Holiday Sale banner, the Astrid Tote ₹5,999 or ₹6,999 (₹8,999), Bliss Tote ₹6,799 (₹10,999), Belle Tote ₹6,499 to ₹7,999 (₹9,999), Studio Crossbody ₹4,999 (₹6,999)",
+     "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999) and Rogue ₹9,999 (₹13,999) on 3 Dec; on 11 Dec, under a Holiday Sale banner, the Astrid Tote ₹5,999 or ₹6,999 (₹8,999), Bliss Tote ₹6,799 (₹10,999), Belle Tote ₹6,499 to ₹7,999 (₹9,999), Studio Crossbody ₹4,999 (₹6,999); Marshal Terra Backpack ₹12,699 (₹15,999) and Take-out Lunch Bag ₹2,799 (₹4,999) on 11 Dec, as their Holiday cards print them",
      "url": "https://mokobara.com/collections/bags-and-backpacks/products/beetle-toggle-backpack"
     },
     {
@@ -835,13 +846,13 @@
     },
     {
      "key": "luggage",
-     "claim": "Transit range: \"3 Years Warranty\", TSA-approved lock; free airline damage cover with luggage; Transit Set of 3 ₹16,999 (₹38,999) on 3 Dec",
-     "url": "https://mokobara.com/collections/explore-transit-luggage/products/the-transit-luggage-set-of-3"
+     "claim": "Transit and Aisle Trunk ranges: \"3 Years Warranty\", \"TSA-approved keyless lock\", \"1-YEAR AIRLINE DAMAGE COVER, ₹499 Free with this luggage\"; Transit Set of 3 ₹16,999 (₹38,999) on 3 Dec; on 11 Dec Aisle Trunk Check-in ₹5,699 (₹12,999), Cabin ₹5,299 (₹10,999) and Large ₹6,399 (₹14,999), as their Holiday cards print them, 51.8% to 57.3% off under a banner that says up to 50%",
+     "url": "https://mokobara.com/products/the-aisle-trunk-check-in"
     },
     {
      "key": "accessories",
-     "claim": "The product pages the ads link to (the Aisle Laptop Sleeve, the Hanging Toiletry Bag) were not among the pages read on 3 Dec",
-     "url": "https://mokobara.com/products/the-aisle-laptop-sleeve",
+     "claim": "The Moko Tracker add-on strip on every page read on 11 Dec: ₹2,499 (₹4,999), \"Via Apple's Find My or Google's Find Hub network\". The Aisle Laptop Sleeve and Hanging Toiletry Bag pages were not read",
+     "url": "https://mokobara.com/products/the-aisle-trunk-check-in",
      "status": "unclear"
     },
     {
@@ -852,7 +863,7 @@
     },
     {
      "key": "site_moko_other",
-     "claim": "Slings, packing cubes, the Moko Tracker (₹2,499, via Find My or Find Hub), gift cards; the Studio Crossbody, read on 11 Dec, is the one crossbody in a sampled ad",
+     "claim": "Slings, packing cubes and gift cards; the Studio Crossbody, read on 11 Dec, is the one crossbody in a sampled ad, and the Moko Tracker is now in one Holiday card",
      "url": "https://mokobara.com/"
     }
    ],
@@ -923,13 +934,13 @@
  "lean": {
   "A": {
    "all": {
-    "n": 67,
-    "ideas_total": 41,
+    "n": 75,
+    "ideas_total": 42,
     "top": [
      {
-      "n": 14,
-      "versions": 15,
-      "longest_days": 5,
+      "n": 21,
+      "versions": 22,
+      "longest_days": 8,
       "products": [
        "accessories",
        "bags",
@@ -938,16 +949,22 @@
       ],
       "cities": 0,
       "ideas": 1,
-      "score": 20.67,
-      "lead_ad": "1834502880967923",
+      "score": 27.77,
+      "lead_ad": "29313180181671387",
       "rows": {
-       "I1": 14
+       "I1": 21
       },
       "media": {
-       "image": 14
+       "image": 21
       },
       "idea": "MK-c33",
       "ad_ids": [
+       "29313180181671387",
+       "1760153528862242",
+       "2424166721744661",
+       "1142979201693225",
+       "2227700437817055",
+       "1622639582486620",
        "1834502880967923",
        "1607457968072305",
        "1132468756231544",
@@ -961,7 +978,8 @@
        "1792517615158526",
        "2265498897515277",
        "1130830353051118",
-       "1722027479493044"
+       "1722027479493044",
+       "1604519528026788"
       ]
      },
      {
@@ -1060,16 +1078,16 @@
      }
     ],
     "concentration": {
-     "top1": 0.209,
-     "top3": 0.2985,
-     "top1_n": 14,
-     "top3_n": 20
+     "top1": 0.28,
+     "top3": 0.36,
+     "top1_n": 21,
+     "top3_n": 27
     },
     "series": [
      {
-      "n": 14,
-      "versions": 15,
-      "longest_days": 5,
+      "n": 21,
+      "versions": 22,
+      "longest_days": 8,
       "products": [
        "accessories",
        "bags",
@@ -1078,57 +1096,65 @@
       ],
       "cities": 0,
       "ideas": 1,
-      "score": 20.67,
-      "lead_ad": "1834502880967923",
+      "score": 27.77,
+      "lead_ad": "1142979201693225",
       "rows": {
-       "I1": 14
+       "I1": 21
       },
       "media": {
-       "image": 14
+       "image": 21
       },
       "name": "Holiday Sale cards",
-      "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%.",
+      "note": "21 ads (20 cards) on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, twenty products, started 3 to 8 Dec 2026; cuts run 20.6 to 58.2 percent, seven luggage cards (eight ads) cut more than 50, and five carry Black Friday ad text saying up to 60%.",
       "ad_ids": [
        "1130830353051118",
        "1132468756231544",
+       "1142979201693225",
        "1159010787013015",
        "1393915119319373",
        "1519544103381152",
+       "1604519528026788",
        "1607457968072305",
        "1618360656272129",
+       "1622639582486620",
        "1722027479493044",
+       "1760153528862242",
        "1780944676320269",
        "1792517615158526",
        "1834502880967923",
        "1881587892980225",
        "2028656561121967",
-       "2265498897515277"
+       "2227700437817055",
+       "2265498897515277",
+       "2424166721744661",
+       "29313180181671387"
       ],
-      "share": 0.209
+      "share": 0.28
      },
      {
-      "n": 7,
-      "versions": 10,
+      "n": 8,
+      "versions": 11,
       "longest_days": 200,
       "products": [
        "bags"
       ],
       "cities": 0,
-      "ideas": 6,
-      "score": 15.17,
+      "ideas": 7,
+      "score": 16.17,
       "lead_ad": "909923322059807",
       "rows": {
-       "I2": 4,
+       "I2": 5,
        "V2": 2,
        "V3": 1
       },
       "media": {
-       "image": 4,
+       "image": 5,
        "video": 3
       },
       "name": "Catalogue placeholders",
-      "note": "Seven catalogue ads with unfilled product-name text: three May cards live 189 to 200 days, two Teriyaki films, a totes card and a Sunflower Tote film from August.",
+      "note": "Eight catalogue ads with unfilled product-name text: three May cards live 189 to 200 days, two Teriyaki films, a totes card, a green backpack card and a Sunflower Tote film from August.",
       "ad_ids": [
+       "1033935466087608",
        "1046920098205758",
        "1594583851628685",
        "1741754800300370",
@@ -1137,7 +1163,7 @@
        "28158097393784899",
        "909923322059807"
       ],
-      "share": 0.1045
+      "share": 0.1067
      },
      {
       "n": 9,
@@ -1173,7 +1199,40 @@
        "29041923218770272",
        "3514919895347383"
       ],
-      "share": 0.1343
+      "share": 0.12
+     },
+     {
+      "n": 7,
+      "versions": 10,
+      "longest_days": 127,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 12.73,
+      "lead_ad": "1033935466087608",
+      "rows": {
+       "I2": 1,
+       "V3": 4,
+       "V2": 2
+      },
+      "media": {
+       "image": 1,
+       "video": 6
+      },
+      "name": "Going Places sale ads",
+      "note": "Six ads started 6 Aug 2026 and still live 124 to 127 days later, and a seventh re-sends the Astrid Tote film unchanged from 5 Dec; five say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text.",
+      "ad_ids": [
+       "1033935466087608",
+       "1063829719552611",
+       "1358325136280432",
+       "1461974075608543",
+       "1718748366086703",
+       "1741754800300370",
+       "28158097393784899"
+      ],
+      "share": 0.0933
      },
      {
       "n": 5,
@@ -1201,37 +1260,7 @@
        "1939849083329283",
        "909923322059807"
       ],
-      "share": 0.0746
-     },
-     {
-      "n": 6,
-      "versions": 9,
-      "longest_days": 124,
-      "products": [
-       "bags"
-      ],
-      "cities": 0,
-      "ideas": 3,
-      "score": 11.63,
-      "lead_ad": "1358325136280432",
-      "rows": {
-       "V3": 4,
-       "V2": 2
-      },
-      "media": {
-       "video": 6
-      },
-      "name": "Going Places sale ads",
-      "note": "Five ads started 6 Aug 2026 and still live 124 days later, and a sixth re-sends the Astrid Tote film unchanged from 5 Dec; four say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text.",
-      "ad_ids": [
-       "1063829719552611",
-       "1358325136280432",
-       "1461974075608543",
-       "1718748366086703",
-       "1741754800300370",
-       "28158097393784899"
-      ],
-      "share": 0.0896
+      "share": 0.0667
      },
      {
       "n": 8,
@@ -1265,7 +1294,7 @@
        "878789688629860",
        "933467106302386"
       ],
-      "share": 0.1194
+      "share": 0.1067
      },
      {
       "n": 5,
@@ -1295,7 +1324,7 @@
        "1945273759767684",
        "2279621895937402"
       ],
-      "share": 0.0746
+      "share": 0.0667
      },
      {
       "n": 4,
@@ -1322,7 +1351,7 @@
        "29859224050380639",
        "4545861875685886"
       ],
-      "share": 0.0597
+      "share": 0.0533
      },
      {
       "n": 3,
@@ -1350,7 +1379,7 @@
        "1713882737000808",
        "1818147429651588"
       ],
-      "share": 0.0448
+      "share": 0.04
      },
      {
       "n": 2,
@@ -1375,13 +1404,13 @@
        "1027588722978907",
        "1168035819138519"
       ],
-      "share": 0.0299
+      "share": 0.0267
      }
     ]
    },
    "focus": {
-    "n": 33,
-    "ideas_total": 28,
+    "n": 36,
+    "ideas_total": 29,
     "top": [
      {
       "n": 1,
@@ -1497,35 +1526,36 @@
      }
     ],
     "concentration": {
-     "top1": 0.0303,
-     "top3": 0.0909,
+     "top1": 0.0278,
+     "top3": 0.0833,
      "top1_n": 1,
      "top3_n": 3
     },
     "series": [
      {
-      "n": 7,
-      "versions": 10,
+      "n": 8,
+      "versions": 11,
       "longest_days": 200,
       "products": [
        "bags"
       ],
       "cities": 0,
-      "ideas": 6,
-      "score": 15.17,
+      "ideas": 7,
+      "score": 16.17,
       "lead_ad": "909923322059807",
       "rows": {
-       "I2": 4,
+       "I2": 5,
        "V2": 2,
        "V3": 1
       },
       "media": {
-       "image": 4,
+       "image": 5,
        "video": 3
       },
       "name": "Catalogue placeholders",
-      "note": "Seven catalogue ads with unfilled product-name text: three May cards live 189 to 200 days, two Teriyaki films, a totes card and a Sunflower Tote film from August.",
+      "note": "Eight catalogue ads with unfilled product-name text: three May cards live 189 to 200 days, two Teriyaki films, a totes card, a green backpack card and a Sunflower Tote film from August.",
       "ad_ids": [
+       "1033935466087608",
        "1046920098205758",
        "1594583851628685",
        "1741754800300370",
@@ -1534,7 +1564,40 @@
        "28158097393784899",
        "909923322059807"
       ],
-      "share": 0.2121
+      "share": 0.2222
+     },
+     {
+      "n": 7,
+      "versions": 10,
+      "longest_days": 127,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 12.73,
+      "lead_ad": "1033935466087608",
+      "rows": {
+       "I2": 1,
+       "V3": 4,
+       "V2": 2
+      },
+      "media": {
+       "image": 1,
+       "video": 6
+      },
+      "name": "Going Places sale ads",
+      "note": "Six ads started 6 Aug 2026 and still live 124 to 127 days later, and a seventh re-sends the Astrid Tote film unchanged from 5 Dec; five say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text.",
+      "ad_ids": [
+       "1033935466087608",
+       "1063829719552611",
+       "1358325136280432",
+       "1461974075608543",
+       "1718748366086703",
+       "1741754800300370",
+       "28158097393784899"
+      ],
+      "share": 0.1944
      },
      {
       "n": 5,
@@ -1562,37 +1625,7 @@
        "1939849083329283",
        "909923322059807"
       ],
-      "share": 0.1515
-     },
-     {
-      "n": 6,
-      "versions": 9,
-      "longest_days": 124,
-      "products": [
-       "bags"
-      ],
-      "cities": 0,
-      "ideas": 3,
-      "score": 11.63,
-      "lead_ad": "1358325136280432",
-      "rows": {
-       "V3": 4,
-       "V2": 2
-      },
-      "media": {
-       "video": 6
-      },
-      "name": "Going Places sale ads",
-      "note": "Five ads started 6 Aug 2026 and still live 124 days later, and a sixth re-sends the Astrid Tote film unchanged from 5 Dec; four say Up to 50% off at the Going Places sale, two of them Before August slips away; two carry placeholder text.",
-      "ad_ids": [
-       "1063829719552611",
-       "1358325136280432",
-       "1461974075608543",
-       "1718748366086703",
-       "1741754800300370",
-       "28158097393784899"
-      ],
-      "share": 0.1818
+      "share": 0.1389
      },
      {
       "n": 4,
@@ -1619,7 +1652,7 @@
        "29859224050380639",
        "4545861875685886"
       ],
-      "share": 0.1212
+      "share": 0.1111
      },
      {
       "n": 4,
@@ -1648,7 +1681,33 @@
        "1489721833224639",
        "29041923218770272"
       ],
-      "share": 0.1212
+      "share": 0.1111
+     },
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 7,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 3.23,
+      "lead_ad": "2227700437817055",
+      "rows": {
+       "I1": 3
+      },
+      "media": {
+       "image": 3
+      },
+      "name": "Holiday Sale cards",
+      "note": "21 ads (20 cards) on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, twenty products, started 3 to 8 Dec 2026; cuts run 20.6 to 58.2 percent, seven luggage cards (eight ads) cut more than 50, and five carry Black Friday ad text saying up to 60%.",
+      "ad_ids": [
+       "1519544103381152",
+       "1604519528026788",
+       "2227700437817055"
+      ],
+      "share": 0.0833
      },
      {
       "n": 2,
@@ -1673,34 +1732,35 @@
        "1027588722978907",
        "1168035819138519"
       ],
-      "share": 0.0606
+      "share": 0.0556
      }
     ]
    },
    "by_product": {
     "wallet": {
-     "n": 15,
+     "n": 16,
      "ideas_total": 9,
      "top": [
       {
-       "n": 4,
-       "versions": 4,
-       "longest_days": 5,
+       "n": 5,
+       "versions": 5,
+       "longest_days": 6,
        "products": [
         "wallet"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 4.17,
-       "lead_ad": "2028656561121967",
+       "score": 5.2,
+       "lead_ad": "1622639582486620",
        "rows": {
-        "I1": 4
+        "I1": 5
        },
        "media": {
-        "image": 4
+        "image": 5
        },
        "idea": "MK-c33",
        "ad_ids": [
+        "1622639582486620",
         "2028656561121967",
         "2265498897515277",
         "1130830353051118",
@@ -1799,10 +1859,10 @@
       }
      ],
      "concentration": {
-      "top1": 0.2667,
-      "top3": 0.5333,
-      "top1_n": 4,
-      "top3_n": 8
+      "top1": 0.3125,
+      "top3": 0.5625,
+      "top1_n": 5,
+      "top3_n": 9
      },
      "series": [
       {
@@ -1837,34 +1897,35 @@
         "878789688629860",
         "933467106302386"
        ],
-       "share": 0.5333
+       "share": 0.5
       },
       {
-       "n": 4,
-       "versions": 4,
-       "longest_days": 5,
+       "n": 5,
+       "versions": 5,
+       "longest_days": 6,
        "products": [
         "wallet"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 4.17,
-       "lead_ad": "2028656561121967",
+       "score": 5.2,
+       "lead_ad": "1622639582486620",
        "rows": {
-        "I1": 4
+        "I1": 5
        },
        "media": {
-        "image": 4
+        "image": 5
        },
        "name": "Holiday Sale cards",
-       "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%.",
+       "note": "21 ads (20 cards) on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, twenty products, started 3 to 8 Dec 2026; cuts run 20.6 to 58.2 percent, seven luggage cards (eight ads) cut more than 50, and five carry Black Friday ad text saying up to 60%.",
        "ad_ids": [
         "1130830353051118",
+        "1622639582486620",
         "1722027479493044",
         "2028656561121967",
         "2265498897515277"
        ],
-       "share": 0.2667
+       "share": 0.3125
       },
       {
        "n": 2,
@@ -1889,33 +1950,36 @@
         "2013639655972253",
         "29016083868062139"
        ],
-       "share": 0.1333
+       "share": 0.125
       }
      ]
     },
     "luggage": {
-     "n": 13,
+     "n": 16,
      "ideas_total": 7,
      "top": [
       {
-       "n": 6,
-       "versions": 7,
-       "longest_days": 5,
+       "n": 9,
+       "versions": 10,
+       "longest_days": 8,
        "products": [
         "luggage"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 6.67,
-       "lead_ad": "1834502880967923",
+       "score": 9.77,
+       "lead_ad": "1760153528862242",
        "rows": {
-        "I1": 6
+        "I1": 9
        },
        "media": {
-        "image": 6
+        "image": 9
        },
        "idea": "MK-c33",
        "ad_ids": [
+        "1760153528862242",
+        "2424166721744661",
+        "1142979201693225",
         "1834502880967923",
         "1607457968072305",
         "1159010787013015",
@@ -2015,40 +2079,43 @@
       }
      ],
      "concentration": {
-      "top1": 0.4615,
-      "top3": 0.6923,
-      "top1_n": 6,
-      "top3_n": 9
+      "top1": 0.5625,
+      "top3": 0.75,
+      "top1_n": 9,
+      "top3_n": 12
      },
      "series": [
       {
-       "n": 6,
-       "versions": 7,
-       "longest_days": 5,
+       "n": 9,
+       "versions": 10,
+       "longest_days": 8,
        "products": [
         "luggage"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 6.67,
-       "lead_ad": "1834502880967923",
+       "score": 9.77,
+       "lead_ad": "1142979201693225",
        "rows": {
-        "I1": 6
+        "I1": 9
        },
        "media": {
-        "image": 6
+        "image": 9
        },
        "name": "Holiday Sale cards",
-       "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%.",
+       "note": "21 ads (20 cards) on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, twenty products, started 3 to 8 Dec 2026; cuts run 20.6 to 58.2 percent, seven luggage cards (eight ads) cut more than 50, and five carry Black Friday ad text saying up to 60%.",
        "ad_ids": [
+        "1142979201693225",
         "1159010787013015",
         "1393915119319373",
         "1607457968072305",
+        "1760153528862242",
         "1780944676320269",
         "1834502880967923",
-        "1881587892980225"
+        "1881587892980225",
+        "2424166721744661"
        ],
-       "share": 0.4615
+       "share": 0.5625
       },
       {
        "n": 4,
@@ -2076,7 +2143,7 @@
         "1599986681883967",
         "2279621895937402"
        ],
-       "share": 0.3077
+       "share": 0.25
       },
       {
        "n": 3,
@@ -2104,7 +2171,73 @@
         "2447533589388378",
         "3514919895347383"
        ],
-       "share": 0.2308
+       "share": 0.1875
+      }
+     ]
+    },
+    "accessories": {
+     "n": 4,
+     "ideas_total": 1,
+     "top": [
+      {
+       "n": 4,
+       "versions": 4,
+       "longest_days": 8,
+       "products": [
+        "accessories"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.27,
+       "lead_ad": "29313180181671387",
+       "rows": {
+        "I1": 4
+       },
+       "media": {
+        "image": 4
+       },
+       "idea": "MK-c33",
+       "ad_ids": [
+        "29313180181671387",
+        "1132468756231544",
+        "1618360656272129",
+        "1792517615158526"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 1.0,
+      "top3": 1.0,
+      "top1_n": 4,
+      "top3_n": 4
+     },
+     "series": [
+      {
+       "n": 4,
+       "versions": 4,
+       "longest_days": 8,
+       "products": [
+        "accessories"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.27,
+       "lead_ad": "29313180181671387",
+       "rows": {
+        "I1": 4
+       },
+       "media": {
+        "image": 4
+       },
+       "name": "Holiday Sale cards",
+       "note": "21 ads (20 cards) on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, twenty products, started 3 to 8 Dec 2026; cuts run 20.6 to 58.2 percent, seven luggage cards (eight ads) cut more than 50, and five carry Black Friday ad text saying up to 60%.",
+       "ad_ids": [
+        "1132468756231544",
+        "1618360656272129",
+        "1792517615158526",
+        "29313180181671387"
+       ],
+       "share": 1.0
       }
      ]
     },
@@ -2190,70 +2323,6 @@
         "1470837681915878",
         "1713882737000808",
         "1818147429651588"
-       ],
-       "share": 1.0
-      }
-     ]
-    },
-    "accessories": {
-     "n": 3,
-     "ideas_total": 1,
-     "top": [
-      {
-       "n": 3,
-       "versions": 3,
-       "longest_days": 5,
-       "products": [
-        "accessories"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 3.17,
-       "lead_ad": "1132468756231544",
-       "rows": {
-        "I1": 3
-       },
-       "media": {
-        "image": 3
-       },
-       "idea": "MK-c33",
-       "ad_ids": [
-        "1132468756231544",
-        "1618360656272129",
-        "1792517615158526"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 1.0,
-      "top3": 1.0,
-      "top1_n": 3,
-      "top3_n": 3
-     },
-     "series": [
-      {
-       "n": 3,
-       "versions": 3,
-       "longest_days": 5,
-       "products": [
-        "accessories"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 3.17,
-       "lead_ad": "1132468756231544",
-       "rows": {
-        "I1": 3
-       },
-       "media": {
-        "image": 3
-       },
-       "name": "Holiday Sale cards",
-       "note": "Fourteen cards on one green argyle template, a HOLIDAY SALE UP TO 50% OFF sticker on each, thirteen products, started 3 to 5 Dec 2026; cuts run 26.7 to 58.2 percent, and three carry Black Friday ad text saying up to 60%.",
-       "ad_ids": [
-        "1132468756231544",
-        "1618360656272129",
-        "1792517615158526"
        ],
        "share": 1.0
       }
@@ -4049,7 +4118,8 @@
    "MK-c38": "Silent city walk, grey Studio Crossbody, black leather jacket",
    "MK-c39": "Candid shoot riff on the 24k Stash Bifold, \"replace sonpapdi\"",
    "MK-c40": "Rogue Toggle silent demo with two call-outs",
-   "MK-c41": "\"The Bliss Tote\" on a built set with red boots and a bench"
+   "MK-c41": "\"The Bliss Tote\" on a built set with red boots and a bench",
+   "MK-c42": "Product-only catalogue card, slim dark green backpack, \"Going Places sale\" text"
   },
   "B": {
    "DO-c01": "Silent studio pack-up, Taiga Backpack",
@@ -4130,15 +4200,18 @@
  ],
  "now": {
   "A": {
-   "n": 54,
+   "n": 61,
    "ad_ids": [
+    "1604519528026788",
     "4632185090326527",
     "1130830353051118",
     "1722027479493044",
     "1461974075608543",
+    "1622639582486620",
     "1881587892980225",
     "1792517615158526",
     "2265498897515277",
+    "2227700437817055",
     "1834502880967923",
     "1607457968072305",
     "1132468756231544",
@@ -4148,6 +4221,10 @@
     "2028656561121967",
     "1780944676320269",
     "1618360656272129",
+    "29313180181671387",
+    "1760153528862242",
+    "2424166721744661",
+    "1142979201693225",
     "1027588722978907",
     "1168005019078538",
     "1168035819138519",
@@ -4188,8 +4265,8 @@
     "878789688629860"
    ],
    "by_row": {
+    "I1": 26,
     "V2": 9,
-    "I1": 19,
     "V3": 9,
     "V1": 1,
     "V4": 5,
@@ -4268,10 +4345,10 @@
  "launches": {
   "A": {
    "2026-05": 3,
-   "2026-08": 7,
+   "2026-08": 8,
    "2026-10": 8,
    "2026-11": 29,
-   "2026-12": 20
+   "2026-12": 27
   },
   "B": {
    "2026-07": 2,
@@ -4284,12 +4361,12 @@
  },
  "creatives": {
   "A": {
-   "ads": 67,
-   "versions": 80,
+   "ads": 75,
+   "versions": 88,
    "video_ads": 33,
    "videos": 30,
-   "image_ads": 34,
-   "images": 29
+   "image_ads": 42,
+   "images": 37
   },
   "B": {
    "ads": 67,
@@ -4305,8 +4382,9 @@
    {
     "from": "2026-08-06",
     "to": "2026-08-06",
-    "n": 5,
+    "n": 6,
     "ad_ids": [
+     "1033935466087608",
      "1063829719552611",
      "1358325136280432",
      "1718748366086703",
@@ -4315,10 +4393,10 @@
     ],
     "peak": [
      "2026-08-06",
-     5
+     6
     ],
     "products": {
-     "bags": 5
+     "bags": 6
     }
    },
    {
@@ -4402,8 +4480,8 @@
    },
    {
     "from": "2026-11-29",
-    "to": "2026-12-06",
-    "n": 21,
+    "to": "2026-12-08",
+    "n": 28,
     "ad_ids": [
      "29859224050380639",
      "1168035819138519",
@@ -4411,31 +4489,38 @@
      "1027588722978907",
      "1168005019078538",
      "1132468756231544",
+     "1142979201693225",
      "1159010787013015",
      "1393915119319373",
      "1519544103381152",
      "1607457968072305",
      "1618360656272129",
+     "1760153528862242",
      "1780944676320269",
      "1834502880967923",
      "2028656561121967",
+     "2424166721744661",
+     "29313180181671387",
      "1792517615158526",
      "1881587892980225",
+     "2227700437817055",
      "2265498897515277",
      "1130830353051118",
      "1461974075608543",
+     "1622639582486620",
      "1722027479493044",
-     "4632185090326527"
+     "4632185090326527",
+     "1604519528026788"
     ],
     "peak": [
      "2026-12-03",
-     9
+     13
     ],
     "products": {
-     "bags": 8,
-     "luggage": 6,
-     "wallet": 4,
-     "accessories": 3
+     "bags": 10,
+     "luggage": 9,
+     "wallet": 5,
+     "accessories": 4
     }
    }
   ],
@@ -4583,9 +4668,9 @@
      "offer": 4
     },
     "image": {
-     "offer": 19,
+     "offer": 26,
      "callout": 8,
-     "visual_only": 7
+     "visual_only": 8
     }
    },
    "B": {
@@ -4604,7 +4689,7 @@
   },
   "offer": {
    "A": {
-    "discount": 35,
+    "discount": 43,
     "none": 26,
     "price_from": 5,
     "free": 1
@@ -4617,8 +4702,8 @@
   },
   "angle": {
    "A": {
-    "price_value": 28,
-    "quality_design": 19,
+    "price_value": 35,
+    "quality_design": 20,
     "feature": 16,
     "identity": 3,
     "convenience_speed": 1
@@ -4634,7 +4719,7 @@
   },
   "language": {
    "A": {
-    "english": 66,
+    "english": 74,
     "hinglish": 1
    },
    "B": {
@@ -4646,7 +4731,7 @@
   },
   "production": {
    "A": {
-    "designed_static": 34,
+    "designed_static": 42,
     "high_film": 12,
     "phone_lofi": 11,
     "studio": 5,
@@ -4662,8 +4747,8 @@
   },
   "face": {
    "A": {
-    "actor_model": 46,
-    "none": 10,
+    "actor_model": 53,
+    "none": 11,
     "presenter": 8,
     "creator": 3
    },
@@ -4678,7 +4763,7 @@
   },
   "destination": {
    "A": {
-    "web": 67
+    "web": 75
    },
    "B": {
     "web": 67
@@ -6946,7 +7031,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 6
+    "all": 6,
+    "meme": 2
    },
    "product_key": "bags",
    "city": null
@@ -7358,7 +7444,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 14
+    "all": 14,
+    "meme": 4
    },
    "product_key": "luggage",
    "city": null
@@ -7407,7 +7494,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 15
+    "all": 15,
+    "meme": 5
    },
    "product_key": "luggage",
    "city": null
@@ -7605,7 +7693,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 19
+    "all": 19,
+    "meme": 6
    },
    "product_key": "luggage",
    "city": null
@@ -7703,7 +7792,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 22
+    "all": 22,
+    "meme": 7
    },
    "product_key": "luggage",
    "city": null
@@ -7752,7 +7842,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 23
+    "all": 23,
+    "meme": 9
    },
    "product_key": "bags",
    "city": null
@@ -7903,7 +7994,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 26
+    "all": 26,
+    "meme": 8
    },
    "product_key": "luggage",
    "city": null
@@ -8403,7 +8495,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Recording zar ho hi hai, full easy hai. Mere paas cards hai bauch saare, visiting cards. Ring looks pretty sick. Oh actually it's a wallet thing sorry. Wallet says like you know, I was gifted in Diwali. Is this an ASMR thing? Why do people do this? I don't get it. व wyglीっと आटिए!",
+   "transcript": "Recording [?] hai, full easy hai [?] Dekh, mere paas cards hai bohath saare, visiting cards. Ring looks pretty sick. Oh actually, it's a wallet thing, sorry. Wallet, like, you know, I was gifted [?] in Diwali. Is this an ASMR thing? Why do people do this? I don't get it. lelo zara dhubara",
    "asset": "1112298828467690",
    "sample_views": {
     "video": 20
@@ -8509,6 +8601,399 @@
     "video": 22
    },
    "product_key": "bags",
+   "city": null
+  },
+  "1033935466087608": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words on the image; the only text is the brand name on the bag)",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c42",
+    "product": "Bags and backpacks collection, catalogue card",
+    "one_line": "A plain white-background product shot of a slim dark green backpack, with ad text about up to 50% off at the Going Places sale.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 127,
+   "versions": 1,
+   "start_date": "2026-08-06",
+   "link": "https://www.facebook.com/ads/library/?id=1033935466087608",
+   "still": "images/1033935466087608.jpg",
+   "hook_text": "(no words on the image; the only text is the brand name on the bag)",
+   "headline": "{{product.name}}",
+   "body": "If the world is your oyster, we’ll be your plus-one. Up to 50% off at the Going Places sale.",
+   "link_description": "Shop Mokobara’s thoughtfully designed Bags & Backpacks, created to simplify modern travel and office needs. Buy now for durability, style, and freedom. Your destination awaits. Get ready to carry smarter, Buy today!",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 1
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "2227700437817055": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Marshal Terra Backpack, 12699 from 15999",
+    "one_line": "A Holiday Sale card shows a man with binoculars and the Marshal Terra Backpack at 12699 from 15999 under up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 7,
+   "versions": 1,
+   "start_date": "2026-12-04",
+   "link": "https://www.facebook.com/ads/library/?id=2227700437817055",
+   "still": "images/2227700437817055.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Crafted with nylon and vegan leather trims. Luggage-like main compartment with 2x zipper compartments and a spill-proof pocket. Airstrap technology uses a spring based system to absorb the weight of your carry so that you can pack heavy, and travel light. Laptop compartment with microsuede lining. F...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 3
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "29313180181671387": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Moko Tracker (card-shaped item tracker), 2499 from 4999",
+    "one_line": "A Holiday Sale card shows a woman holding the Moko Tracker at 2499 from 4999 under up to 50% off, over ad text that says Black Friday and up to 60%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 8,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=29313180181671387",
+   "still": "images/29313180181671387.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Up to 50% off",
+   "body": "It’s Black Friday a.k.a the most shoppable time of the year. Bag up to 60% off on your favourites.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 10
+   },
+   "product_key": "accessories",
+   "city": null
+  },
+  "1622639582486620": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Stash Card Case (wallet), 1799 from 2999",
+    "one_line": "A Holiday Sale card shows a smiling man with the Stash Card Case at 1799 from 2999 under up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 6,
+   "versions": 1,
+   "start_date": "2026-12-05",
+   "link": "https://www.facebook.com/ads/library/?id=1622639582486620",
+   "still": "images/1622639582486620.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Up to 50% off",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Crafted with soft, natural-grain leather. Carries up to 10 cards. 3 quick-draw card slots. Expandable cash pocket. RFID protected. Clean, monostriped finish.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 11
+   },
+   "product_key": "wallet",
+   "city": null
+  },
+  "1604519528026788": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Take-out Lunch Bag, 2799 from 4999",
+    "one_line": "A tall Holiday Sale card shows a man biting an apple beside the Take-out Lunch Bag at 2799 from 4999, over ad text that says Black Friday and up to 60%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1604519528026788",
+   "still": "images/1604519528026788.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Up to 50% off",
+   "body": "Remember to add “Black Friday - up to 60% off” to your to-do list :)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 12
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1760153528862242": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Aisle Trunk Check-in (hard shell luggage), 5699 from 12999",
+    "one_line": "A Holiday Sale card shows a smiling man leaning on the Aisle Trunk Check-in at 5699 from 12999 under up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 8,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1760153528862242",
+   "still": "images/1760153528862242.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Mokobara Aisle Trunk Check-in made with unbreakable hard shell, 8 silent-run wheels and spill proof pockets. Risk free trial included with extended warranty protection and keyless lock.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 13
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "2424166721744661": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Aisle Trunk Cabin (hard shell luggage), 5299 from 10999",
+    "one_line": "A Holiday Sale card shows a smiling woman with a pale blue Aisle Trunk Cabin at 5299 from 10999 under up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 8,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=2424166721744661",
+   "still": "images/2424166721744661.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "Crafted with German Makrolon Polycarbonate hard shell that makes the Aisle trunk resistant to airport tosses and tumbles. 8 silent-run wheels that glide like butter across both carpeted floors and tiled surfaces. Comes with two zippered storage compartments which make sure your clothes stay where th...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 14
+   },
+   "product_key": "luggage",
+   "city": null
+  },
+  "1142979201693225": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c33",
+    "product": "Aisle Trunk Large (hard shell luggage), 6399 from 14999",
+    "one_line": "A Holiday Sale card shows a man with red glasses beside the Aisle Trunk Large at 6399 from 14999 under up to 50% off.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 8,
+   "versions": 1,
+   "start_date": "2026-12-03",
+   "link": "https://www.facebook.com/ads/library/?id=1142979201693225",
+   "still": "images/1142979201693225.jpg",
+   "hook_text": "HOLIDAY SALE UP TO 50% OFF",
+   "headline": "Year-end holiday deals",
+   "body": "Get up to 50% off on your Mokobara favourites aka holidates. Here’s to #goingplaces together.",
+   "link_description": "The Aisle Trunk Large by Mokobara is crafted with German Makrolon Polycarbonate hard shell, 8 silent-run wheels, TSA lock & spill-proof pockets. Get 30 days trial and order if you love it.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 15
+   },
+   "product_key": "luggage",
    "city": null
   },
   "1587769119420000": {
@@ -8954,7 +9439,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Guys yeh DailyObjects ke naye loop power banks hai Aur yeh power banks claim karte hai to be true max safe Kya yeh sachme true max safe hai? Kya yeh 15W ka output de satte hai? Is gadget se inko main check karne wala ho Yeh aap e paas yeh 3 power banks hai 3 ho jo hai aluminium ke bane ve hai Bahaudhi khubsurat inka design hai Yeh 5000mAh capacity wala hai Yeh 10000mAh Aur yeh 20000mAh Inme se kisi ko bhi aapke iPhone ke taad jab aap connect karenge To magnetically attach ho jaega Aur isme max safe wala animation bhi aaj jayega Lekin yeh max safe wala animation In sasta power banks pe bhi aapko dekhne mil jaata hai अपकर आप चाज कर सकते है। तीनोई पावर बैक्स आपको एक यूइसबी पोट मिलता हैं इन पावर बैक्स को चाज के लिए लगो ले 20 वाट वायर्ड आपपूट के लिए। तीनोई पावर बैक्स न आपको चाज़िंग इंडिकेटर भी हैं और 10,000 और 20,000 मह लिए पावर बैंक्स में हैं. एसा एक मेटल स्टैंड भी मिलता हैं, जिसकियासे आप फोन को यह से रख कर वीडियो देख सकते हैं. फोट्रेट मोड में भी और इस तरीके से लैंट्सकेप मोड में भी. आप भी अगर देली आपजेक्स की लूप पावर बैंग स लेना चाते हो, तो देली आपजेक्स टॉटकोम पे जाएए और मेरा कूपन कोट इसतमाल कीजिये पर ग्रेट दिसकांट। और इसका लिंक मेरे भायो में।",
+   "transcript": "Guys yeh DailyObjects ke naye Loop power banks hain. Aur yeh power banks claim karte hain to be true MagSafe. Kya yeh sach mein true MagSafe hain? Kya yeh 15W ka output de sakte hain? Is gadget se inko main check karne wala hoon. Yeh aapke paas yeh 3 power banks hain, teeno aluminium ke bane hue hain. Bahut khoobsurat inka design hai. Yeh 5000mAh capacity wala hai, yeh 10000mAh, aur yeh 20000mAh. Inme se kisi ko bhi aapke iPhone ke saath jab aap connect karenge to magnetically attach ho jaayega. Aur isme MagSafe wala animation bhi aa jaayega, lekin yeh animation inn sasta power banks pe bhi dekhne ko mil jaata hai. [?] Is gadget se maine sasti power banks ko bhi attach karke dekha, unka output 5W [?] ... yahan aap dekh sakte hain, 15W output ... 10000mAh aur 20000mAh ka true MagSafe wireless output ... [?] 10000 aur 20000mAh wale power banks se aap apni Apple Watch aur AirPods ko charge kar sakte hain. Teeno power banks mein aapko ek USB port milta hai, charge karne ke liye, 20 watt wired input ke liye [?]. Teeno mein charging indicator bhi hai, aur 10000 aur 20000mAh wale power banks mein [?] Aisa ek metal stand bhi milta hai, jisse aap phone ko rakh kar video dekh sakte hain, portrait mode mein bhi aur landscape mode mein bhi. Aap bhi agar DailyObjects ke Loop power banks lena chahte ho to dailyobjects.com par jaaiye aur mera coupon code istemal kijiye, great discount. Aur iska link mere bio mein [?].",
    "asset": "1076464077834415",
    "sample_views": {
     "video": 9
@@ -9005,7 +9490,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Apne naya iPhone 18 Pro mein sim dalne ke pehle yeh karo Original design flex karna hai? Yeh hai Stack Clear Case Anti-yellowing UV coating Aur scratch proof body ke saath aapka phone hamsha naya lagega Premium feel ki re try karo Stack Leatherette Advanced vegan leather se bana hai Sweat aur fingerprint resistant hai Aur isme dedicated camera control button bhi milta hai Case ko aur smart banate hai Stack Wallet Stand ke saath Isme aata hai 3 cards holder Aur iska precision hinge, portrait aur landscape dono views ko support karta hai Hands free jana hai Stack Lanyard attach karo इसका stack and lock mechanism और adjustable cord आपको देता है effortless और stylish look. अपने iPhone 18 Pro को दो एक ultimate wardrobe देली object से आज ही अपना stack build करो.",
+   "transcript": "Apne naya iPhone 18 Pro mein sim dalne ke pehle yeh karo Original design flex karna hai? Yeh hai Stack Clear Case Anti-yellowing UV coating aur scratch proof body ke saath aapka phone hamesha naya lagega Premium feel ke liye [?] try karo Stack Leatherette Advanced vegan leather se bana hai. Sweat aur fingerprint resistant hai. Aur isme dedicated camera control button bhi milta hai Case ko aur smart banate hain Stack Wallet Stand ke saath Isme aata hai 3 cards holder. Aur iska precision hinge, portrait aur landscape dono views ko support karta hai Hands free jaana hai? Stack Lanyard attach karo Iska stack and lock mechanism aur adjustable cord aapko deta hai effortless aur stylish look Apne iPhone 18 Pro ko do ek ultimate wardrobe, DailyObjects se [?]. Aaj hi apna stack build karo",
    "asset": "3645451588962112",
    "sample_views": {
     "video": 10
@@ -9825,7 +10310,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "हम इंदुस्तान में पैदा हुए, आखे खोली हिंदुस्तान में, हिंदुस्तान कोई देखा, जो गुरू लोग थे वो सब हिंदुस्तानी हैं, उनको करते हुए देखा, तो उसी का नसरान हम ने कर लिया. दुकान थी दून पिरोविजन इस्टोल की लुगाइ पता नहीं होता था सहकडो दिब्च तो हिंदी में उर्दू में लिख दिया करते थे सामान का नाम भूम मचके ही एक्दम मुब्ले के लिए बहुत अच्छा लिखते हैं वे ही काईल अपने प्राइश करने का शॉक भैसे भी है। कौस्कष करते हैं, परमाइस पूरी की जा।",
+   "transcript": "Hum Hindustan mein paida hue, aankhein kholi Hindustan mein. Jo guru log the woh sab Hindustani hain, unko karte hue dekha, toh usi ki nakal [?] humne kar li. Dukaan thi Doon Provision Store [?] ki ... pata nahi hota tha, saikdon dibbe [?] ... Hindi mein Urdu mein likh diya karte the, saamaan ka naam bahut achha likhte hain [?] ... apni pasand [?] ... shauk bhi hai Sabse badi cheez pyaar [?] ... duniya pyaar se hi chalti hai [?]; farmaish poori ki jaaye",
    "asset": "28862242250106668",
    "sample_views": {
     "video": 27
@@ -10174,7 +10659,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "且ی مpr teenagepectу inter울 Kin Сегодня gagnmir",
+   "transcript": "the maneki neko brings people together. [name] meeting [name] was that kind of fate. what's that? jab tu chhoti thi na, tab main teri nazar utaarti thi. lekin ab main wahan nahin hoon, toh ye nazar battu tera dhyaan rakhega. here, this maneki neko will bring you luck and this nazar battu will keep the evil away",
    "asset": "1469763388687386",
    "sample_views": {
     "video": 4
@@ -10857,7 +11342,7 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "Guys yeh DailyObjects ke naye loop power banks hai Aur yeh power banks claim karte hai to be true max safe Kya yeh sachme true max safe hai? Kya yeh 15W ka output de satte hai? Is gadget se inko main check karne wala ho Yeh aap e paas yeh 3 power banks hai 3 ho jo hai aluminium ke bane ve hai Bahaudhi khubsurat inka design hai Yeh 5000mAh capacity wala hai Yeh 10000mAh Aur yeh 20000mAh Inme se kisi ko bhi aapke iPhone ke taad jab aap connect karenge To magnetically attach ho jaega Aur isme max safe wala animation bhi aaj jayega Lekin yeh max safe wala animation In sasta power banks pe bhi aapko dekhne mil jaata hai अपकर आप चाज कर सकते है। तीनोई पावर बैक्स आपको एक यूइसबी पोट मिलता हैं इन पावर बैक्स को चाज के लिए लगो ले 20 वाट वायर्ड आपपूट के लिए। तीनोई पावर बैक्स न आपको चाज़िंग इंडिकेटर भी हैं और 10,000 और 20,000 मह लिए पावर बैंक्स में हैं. एसा एक मेटल स्टैंड भी मिलता हैं, जिसकियासे आप फोन को यह से रख कर वीडियो देख सकते हैं. फोट्रेट मोड में भी और इस तरीके से लैंट्सकेप मोड में भी. आप भी अगर देली आपजेक्स की लूप पावर बैंग स लेना चाते हो, तो देली आपजेक्स टॉटकोम पे जाएए और मेरा कूपन कोट इसतमाल कीजिये पर ग्रेट दिसकांट। और इसका लिंक मेरे भायो में।",
+   "transcript": "Guys yeh DailyObjects ke naye Loop power banks hain. Aur yeh power banks claim karte hain to be true MagSafe. Kya yeh sach mein true MagSafe hain? Kya yeh 15W ka output de sakte hain? Is gadget se inko main check karne wala hoon. Yeh aapke paas yeh 3 power banks hain, teeno aluminium ke bane hue hain. Bahut khoobsurat inka design hai. Yeh 5000mAh capacity wala hai, yeh 10000mAh, aur yeh 20000mAh. Inme se kisi ko bhi aapke iPhone ke saath jab aap connect karenge to magnetically attach ho jaayega. Aur isme MagSafe wala animation bhi aa jaayega, lekin yeh animation inn sasta power banks pe bhi dekhne ko mil jaata hai. [?] Is gadget se maine sasti power banks ko bhi attach karke dekha, unka output 5W [?] ... yahan aap dekh sakte hain, 15W output ... 10000mAh aur 20000mAh ka true MagSafe wireless output ... [?] 10000 aur 20000mAh wale power banks se aap apni Apple Watch aur AirPods ko charge kar sakte hain. Teeno power banks mein aapko ek USB port milta hai, charge karne ke liye, 20 watt wired input ke liye [?]. Teeno mein charging indicator bhi hai, aur 10000 aur 20000mAh wale power banks mein [?] Aisa ek metal stand bhi milta hai, jisse aap phone ko rakh kar video dekh sakte hain, portrait mode mein bhi aur landscape mode mein bhi. Aap bhi agar DailyObjects ke Loop power banks lena chahte ho to dailyobjects.com par jaaiye aur mera coupon code istemal kijiye, great discount. Aur iska link mere bio mein [?].",
    "asset": "1076464077834415",
    "sample_views": {
     "video": 18
