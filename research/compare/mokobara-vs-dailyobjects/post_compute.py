@@ -45,5 +45,15 @@ assert [ads[l]["tags"]["concept_id"] for l in art] == ["DO-c16"]
 for l in art:
     ads[l]["tags"]["face"] = "presenter"
 C["breakdowns"]["face"]["B"] = dict(Counter(a["tags"].get("face") for a in ads.values() if a["brand"] == "B" and a["tags"].get("face")).most_common())
+# 4. Opening lines. One Mokobara catalogue image ad (MK-c11) carries the unfilled template headline "{{product.name}}" as
+#    its hook, which build.py prints in quotation marks as an opening line. Its hook becomes the first line of its own ad
+#    text, the first words a viewer reads above the picture (as research/compare/giva-vs-caratlane/post_compute.py does).
+#    The headline and body are left as they are so the collapsed Ad text panel still shows the literal ad text.
+for a in ads.values():
+    if (a.get("hook_text") or "").strip() == "{{product.name}}":
+        line = (a.get("body") or "").strip().split("\n")[0].strip()
+        assert line and "{{" not in line
+        a["hook_text"] = line
+assert not any("{{" in (a.get("hook_text") or "") for a in ads.values())
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
 print("post_compute: A top30", C["meta"]["brands"]["A"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"])
