@@ -2,24 +2,24 @@
  "product_mix": {
   "items": [
    [
-    "Weight-loss coaching with a cashback offer",
-    22
+    "Weight-loss coaching with a cashback offer or prize",
+    24
    ],
    [
     "Body Map Review at ₹199",
     25
    ],
    [
-    "Fitelo smart scale at ₹999 or ₹949",
-    10
+    "Fitelo smart scale at ₹949 or ₹999",
+    34
    ],
    [
     "Weight-loss plans, up to 30% off",
-    6
+    7
    ],
    [
     "Weight-loss plans from ₹1800 a month or ₹60 a day",
-    13
+    16
    ],
    [
     "Weight loss with a 100% money-back guarantee",
@@ -30,7 +30,7 @@
     9
    ]
   ],
-  "note": "Twenty-two of 88 ads sell weight-loss coaching with a cashback offer, twenty-five sell the ₹199 Body Map Review, ten the smart scale, and the other thirty-one sell plans from ₹1800 a month or ₹60 a day (thirteen), plans up to 30% off (six), a 100% money-back guarantee (three) or coaching with no offer in the creative (nine)."
+  "note": "Twenty-four of 118 ads sell weight-loss coaching with a cashback offer or prize, twenty-five the ₹199 Body Map Review, thirty-four the smart scale (nineteen of them added on 9 December at ₹949, five at ₹999 and ten earlier), and the other thirty-five sell plans from ₹1800 a month or ₹60 a day (sixteen), plans up to 30% off (seven), a 100% money-back guarantee (three) or coaching with no offer in the creative (nine)."
  },
  "series": [
   {
@@ -40,7 +40,7 @@
     "1637013901394490",
     "4723519161196734"
    ],
-   "note": "The same collage of cheques marked '100 % CASHBACK OFFER' and 'WINNER' runs in 16 ads, while the voice promises 10X cashback and up to 5 lakh rupees."
+   "note": "The same collage of cheques marked '100 % CASHBACK OFFER' and 'WINNER' runs in 18 ads, while the voice promises 10X cashback and up to 5 lakh rupees."
   },
   {
    "name": "Named customer with a starting weight",
@@ -58,7 +58,7 @@
     "1550858456795923",
     "1146824311226546"
    ],
-   "note": "Nineteen ads hand a customer's story to the same grey-haired man pointing at '10X cashback' and 'first 100 customers only'."
+   "note": "Twenty-one ads hand a customer's story to the same grey-haired man pointing at '10X cashback', 'win upto ₹5,00,000/-' and 'first 100 customers only'."
   },
   {
    "name": "Body Map Review image set",
@@ -85,19 +85,19 @@
     "868471322926362",
     "1159228533346956"
    ],
-   "note": "Seven pairs, 14 of the 28 image ads, use one image file under two Library ids; two pairs differ in ad text and button."
+   "note": "Twelve groups, 28 of the 46 image ads, use one image file under two to four Library ids; two groups differ in ad text and button, and the December copies of two older images carry new text."
   },
   {
    "name": "₹60 a day end card",
    "ads": [
     "1669494814565492",
     "1893308352084017",
-    "1174228541777322"
+    "5070494383177886"
    ],
-   "note": "Seven December videos end on the same 'India's No. 1 Weight loss plan, NOW STARTS @ ₹60/DAY' card with the grey-haired man pointing; one more uses the same card at ₹1800 a month."
+   "note": "Eight videos end on the same 'India's No. 1 Weight loss plan, NOW STARTS @ ₹60/DAY' card with the grey-haired man pointing (the eighth, 5070494383177886, is a silent photo story); one more uses the same card at ₹1800 a month."
   },
   {
-   "name": "Dietitian Ajay Pal Singh",
+   "name": "Named dietitian, founding member",
    "ads": [
     "1174228541777322",
     "1657016806438803",
@@ -113,6 +113,41 @@
     "2027444694598004"
    ],
    "note": "Three ads say '100% money back' while the small print on every frame says results vary."
+  },
+  {
+   "name": "December scale video family",
+   "ads": [
+    "1199449746370711",
+    "1814364119823195",
+    "1342611761292873"
+   ],
+   "note": "Sixteen video ads and eight image ads that started on 9 December sell the smart scale, nineteen at ₹949 and five at ₹999, on one script: not a weighing scale, step counter, AI food logger, 25 parameters, then 5000 to 949."
+  },
+  {
+   "name": "Same scale footage, different opener",
+   "ads": [
+    "1725020489349987",
+    "1203942995544297",
+    "1765228005020158"
+   ],
+   "note": "Five pairs of December scale videos run the same script and set under a different opener: a struck price, a New Year question, a named figure, a price-first line, or a silent caption."
+  },
+  {
+   "name": "Up to 5 kg by New Year card",
+   "ads": [
+    "4769930746562039",
+    "1533852281974871"
+   ],
+   "note": "Two December videos end on 'NEW YEAR, NEW ME PLAN / Lose up to 5 kg by New Year / STARTING AT JUST ₹1800/Month'; one carries the 2-3 kg in 4 weeks small print, the other none."
+  },
+  {
+   "name": "Silent and music-only videos",
+   "ads": [
+    "4534548140133698",
+    "1765228005020158",
+    "5070494383177886"
+   ],
+   "note": "Two silent scale videos (text over a music bed) and one photo story set to a song have no speech; their machine transcripts were dropped."
   }
  ],
  "contradictions": [
@@ -149,7 +184,7 @@
    ]
   },
   {
-   "text": "The same woman is 'Malika, lost 35 kgs' in one ad and 'Mallika', 104 kg to 66 kg, which is 38 kg, in another.",
+   "text": "The same woman is '[name], lost 35 kgs' in one ad and '[name]', 104 kg to 66 kg, which is 38 kg, in another.",
    "ads": [
     "1912200749756133",
     "1777858350163803"
@@ -194,7 +229,7 @@
    ]
   },
   {
-   "text": "Three ads promise 100% money back and 'visible results in just 14 days' while the same frames say a typical user loses 2-3 kg in 4 weeks and that results vary; no terms are shown.",
+   "text": "Three ads promise 100% money back and 'visible results in just 14 days' while the same frames say a typical user loses 2-3 kg in 4 weeks and that results vary; no terms are shown. None of the 30 ads added on 9 December repeats a money-back claim.",
    "ads": [
     "2354967378622548",
     "974833855460047",
@@ -210,15 +245,15 @@
    ]
   },
   {
-   "text": "The smart scale is ₹949 in one video and its ad text, and ₹999 in the other scale ads that are still running.",
+   "text": "The smart scale is ₹949 in one earlier video and in 19 of the 24 December scale ads, and ₹999 in the other live scale ads, including five of the December ads (two videos and three images); each ad agrees with its own voice or picture.",
    "ads": [
     "4625697561053252",
-    "2941541369549817",
-    "2176968766517522"
+    "1199449746370711",
+    "1720078146376373"
    ]
   },
   {
-   "text": "The dietitian videos say 99.3% of customers see visible results; the Body Map images print a 99.8% satisfaction rate.",
+   "text": "The dietitian videos say 99.3% of customers see visible results; the Body Map images print a 99.8% satisfaction rate. None of the 30 ads added on 9 December repeats either figure.",
    "ads": [
     "1174228541777322",
     "1657016806438803",
@@ -238,6 +273,59 @@
     "1174228541777322",
     "1175914164956378",
     "2616415482160819"
+   ]
+  },
+  {
+   "text": "The voice and captions of five December scale videos say the old price is 5000 or ₹5,000, while their own end cards strike ₹4999 and the ad text says Regular Price ₹4,999.",
+   "ads": [
+    "1199449746370711",
+    "1725020489349987",
+    "1895033751734344"
+   ]
+  },
+  {
+   "text": "'At its lowest price ever', 'Biggest Price Drop Ever', 'Only 200 scales left' and 'For First 100 Customers Only' now appear at ₹949 as well as ₹999, with no date, for a price advertised since July.",
+   "ads": [
+    "1491370569593067",
+    "1165653799294332",
+    "1159228533346956"
+   ]
+  },
+  {
+   "text": "One December video says '24+ health parameters' and '4.3 stars from 10,000+ customers' where the other scale ads say 25 and an October Amazon screenshot says 4.2.",
+   "ads": [
+    "1814364119823195",
+    "2941541369549817"
+   ]
+  },
+  {
+   "text": "December scale ad text adds a 2-year warranty, Dual Frequency BIA technology and an extra 5% off in the headline; fitelo.co shows no scale price, warranty or BIA claim, and the store page was refused.",
+   "ads": [
+    "1555135999833343",
+    "1451401480488763",
+    "1720078146376373"
+   ]
+  },
+  {
+   "text": "Two December videos promise up to 5 kg by New Year from ₹1800 a month; one carries the 2-3 kg in 4 weeks line on screen and one none, and fitelo.co shows no price and about half a kilo a week.",
+   "ads": [
+    "4769930746562039",
+    "1533852281974871"
+   ]
+  },
+  {
+   "text": "One ad says 25 kg in 90 days and another 26 kg in 90 days (87 to 60 kg is 27), against the small print of 2-3 kg in 4 weeks; the second is 25-26 kg in an older cut of the same story.",
+   "ads": [
+    "5070494383177886",
+    "1663088048606271",
+    "4723519161196734"
+   ]
+  },
+  {
+   "text": "One December video sells ₹60 a day while its text sells 10X cashback; another ends on a ₹5,00,000 prize under the headline 'Book Now & Get upto 30% OFF'.",
+   "ads": [
+    "5070494383177886",
+    "1663088048606271"
    ]
   }
  ]
