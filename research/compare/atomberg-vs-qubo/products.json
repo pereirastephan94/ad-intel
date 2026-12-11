@@ -21,21 +21,21 @@
   "cold_press_juicer": "Cold-press juicer (Althea)"
  },
  "site": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-11",
   "A": [
    {
     "key": "smart_lock",
-    "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, 5 steel bolts, 2 year warranty; ₹14,999 (list ₹25,000), EMI from ₹1,667 a month; free installation. Azhero and Cypheo Elite also listed",
+    "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, \"5 Stainless Steel Bolt\", 2 year warranty; ₹14,999 (list ₹25,000) on 11 Dec, EMI from ₹1,667 a month; free installation. No \"5 deadbolts\" on the lock pages. Azhero and Cypheo Elite also listed",
     "url": "https://atomberg.com/smart-lock-sl-1"
    },
    {
     "key": "water_purifier",
-    "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"TDS-Based Filtration\": it \"Auto-detects input TDS and picks the ideal purification mode\"; \"Up to ₹25,000 in 8 years\"; ₹17,999 (list ₹27,999)",
+    "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"TDS-Based Filtration\"; \"2-year No Service Cost warranty\"; \"No fixed AMC after warranty. Pay only when parts actually need replacement\"; a Join Live Demo button; ₹18,999 (list ₹27,999) on 11 Dec. No service-pincode count",
     "url": "https://atomberg.com/products/intellon-waterpurifier"
    },
    {
     "key": "mixer_grinder",
-    "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration); ₹7,199 (list ₹11,999)",
+    "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration), a Join Demo button; ₹7,399 (list ₹11,999) on 11 Dec",
     "url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode"
    },
    {
@@ -50,7 +50,7 @@
    },
    {
     "key": "ceiling_fan",
-    "claim": "\"Save Up to 65% on Electricity\"; three fan tiles say up to ₹1,500 a year; fans from ₹3,599",
+    "claim": "\"Save Up to 65% on Electricity\", a BEE 5-star motor; fan tiles say up to ₹1,500 a year; fans from ₹3,599. No \"3 times longer on an inverter\"",
     "url": "https://atomberg.com/collections/atomberg-ceiling-fans"
    },
    {
@@ -70,7 +70,7 @@
    },
    {
     "key": "cold_press_juicer",
-    "claim": "The Althea: \"40 RPM\", 200 W, \"2 + 1 Year Warranty\" (the third year on registration); ₹14,999 (list ₹21,999)",
+    "claim": "The Althea: \"40 RPM\", 200 W, Midnight Black and Sunset Orange, \"2 + 1 Year Warranty\" (the third year on registration), flat ₹500 off with a code; ₹14,999 (list ₹21,999). No free shipping line",
     "url": "https://atomberg.com/products/althea-cold-press-juicer"
    },
    {
@@ -82,7 +82,7 @@
   "B": [
    {
     "key": "smart_lock",
-    "claim": "Five locks from ₹7,990 (Optima) to ₹19,990 (Ultra Wi-Fi); \"7 Ways to Unlock\", \"Free Installation in 60+ cities\", \"Trusted by 1,00,000+ LOCK USERS\"; Select ₹13,990 with a 2 year warranty, Nova 3 years",
+    "claim": "Five locks from ₹7,990 (Optima) to ₹19,990 (Ultra Wi-Fi, 3 year warranty, 8 ways, free installation and COD, read 11 Dec); \"7 Ways to Unlock\", \"Free Installation in 60+ cities\", \"Trusted by 1,00,000+ LOCK USERS\"; Select ₹13,990 with a 2 year warranty, Nova 3 years",
     "url": "https://www.quboworld.com/collections/smart-door-locks"
    },
    {
@@ -92,7 +92,7 @@
    },
    {
     "key": "air_purifier",
-    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\", up to 450 sq ft, ₹9,990, 1 year warranty",
+    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\", up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec",
     "url": "https://www.quboworld.com/products/q1000-smart-air-purifier"
    },
    {
@@ -102,7 +102,7 @@
    },
    {
     "key": "video_doorbell",
-    "claim": "Video Doorbell Pro 2K, ₹8,990, \"Free Home Installation in 70+ cities\", 4.5 from 704 reviews, 1 year warranty",
+    "claim": "Video Doorbell Pro 2K, ₹8,990 on 11 Dec, \"Free Home Installation in 70+ cities\", 4.5 from 704 reviews, 1 year warranty; no \"30 minutes\" on the page",
     "url": "https://www.quboworld.com/products/smart-video-doorbell-pro"
    },
    {
@@ -200,6 +200,35 @@
   "2647846785717110": "mixer_grinder",
   "1589347576554298": "mixer_grinder",
   "3692540840911606": "mixer_grinder",
+  "3826703214143772": "mixer_grinder",
+  "2229400957872551": "mixer_grinder",
+  "28098474333186217": "water_purifier",
+  "1062084809957046": "water_purifier",
+  "1815499553189360": "mixer_grinder",
+  "1078778181562285": "water_purifier",
+  "1231545602386215": "water_purifier",
+  "1658006098825217": "water_purifier",
+  "1290968476423703": "mixer_grinder",
+  "1155894097412500": "ceiling_fan",
+  "1655388552953989": "nutri_blender",
+  "1851882092899427": "cold_press_juicer",
+  "981592724989437": "water_purifier",
+  "1626222615635906": "water_purifier",
+  "1969923633722485": "water_purifier",
+  "3437176126420787": "water_purifier",
+  "1748723459716297": "water_purifier",
+  "2416326155874013": "smart_lock",
+  "1812135203416995": "smart_lock",
+  "1027665253528422": "cold_press_juicer",
+  "1098587432759678": "mixer_grinder",
+  "4508923849437151": "nutri_blender",
+  "1106418838551921": "cold_press_juicer",
+  "1129489633324731": "nutri_blender",
+  "3306463139525661": "water_purifier",
+  "2571147786638285": "water_purifier",
+  "4512475462348435": "cold_press_juicer",
+  "4505043589707988": "water_purifier",
+  "1700453278334466": "ceiling_fan",
   "1859211195067641": "air_purifier",
   "3010177869346117": "air_purifier",
   "2326755088112721": "air_purifier",
@@ -254,6 +283,11 @@
   "1852509459418276": "room_heater",
   "1573380394818838": "air_purifier",
   "1375728744637449": "air_purifier",
-  "4450301535194720": "air_purifier"
+  "4450301535194720": "air_purifier",
+  "1803739257598711": "air_purifier",
+  "1012873784508088": "air_purifier",
+  "2613032559162528": "smart_lock",
+  "2603090473538933": "video_doorbell",
+  "28995791390044388": "video_doorbell"
  }
 }

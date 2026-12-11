@@ -83,3 +83,10 @@ Fetched 11 Dec 2026 with curl through the session proxy (text taken from the HTM
 - **Doorbell "Free Installation*"**: the asterisk has no terms on the card; the page says the offer applies in listed cities.
 - **Ultra lock**: "free shipping, free installation, COD" match the page; "best price" has no figure (₹19,990 against ₹35,990 on 11 Dec). The headline says "Smart Door Locks by Hero Group"; the site says "Backed by the Hero Group".
 - **Prices in new ads**: none of the five states a price. Live prices on 11 Dec: Ultra lock ₹19,990, doorbell ₹8,990, Q450 combo ₹9,990 (`.js`).
+
+## Added 11 Dec 2026 for the comparison: lock pages read again
+Fetched 11 Dec 2026 with curl through the session proxy, text taken from the HTML (customer names on the pages are not used here).
+- https://www.quboworld.com/collections/smart-door-locks: "UNLOCK AS YOU LIKE": Fingerprint, Passcode, Access Card, Mobile App, Remote Unlocking, One Time Guest Access, Mechanical Key; "Permanent Access Ideal for family members"; "Timed Access Ideal for support staff. It allows access through passcode during specific time slots"; "Long Battery Life up to 1 Year"; "Complete Your Smart Entrance with Qubo Video Doorbell Pro/InstaView - so you can see, talk, and unlock from a single screen".
+- https://www.quboworld.com/products/smart-door-lock-select-black: "Remote Unlock (Wi-Fi) Yes (with Qubo Video Doorbell Pro/ Wifi Gateway)"; battery "12+ months with 4xAA batteries"; in-app notifications for every unlock, low battery and multiple unsuccessful unlock events.
+- Every page's top bar: "Qubo Smart Entrance: See, talk, and unlock your door from anywhere with one app."
+- https://www.quboworld.com/pages/security-bundles: "Smart Entrance" is a menu item beside Security Bundles.

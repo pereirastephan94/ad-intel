@@ -12,8 +12,8 @@ h = p.read_text()
 old = "This sample is the Library&#x27;s default order, so a recent ad"
 if old not in h:
     old = "This sample is the Library's default order, so a recent ad"
-new = ("This sample mixes the Library&#x27;s default and relevancy orders with views sorted by impressions, lowest first, "
-       "so a recent ad").replace("&#x27;", "&#x27;" if "&#x27;" in old else "'")
+new = ("This sample mixes the Library&#x27;s default and relevancy orders with views sorted by impressions, lowest first for "
+       "some ads of both brands and highest first for image ads read 11 Dec, so a recent ad").replace("&#x27;", "&#x27;" if "&#x27;" in old else "'")
 assert h.count(old) == 1, h.count(old)
 p.write_text(h.replace(old, new))
 print("now lede replaced")

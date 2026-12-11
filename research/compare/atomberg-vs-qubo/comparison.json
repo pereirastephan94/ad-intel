@@ -1,18 +1,18 @@
 {
  "meta": {
-  "snapshot_date": "2026-12-10",
+  "snapshot_date": "2026-12-11",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on three days, none of them sorted by most impressions. Atomberg: 77 of about 308 live ads. 30 are the first 30 of all ads in the Library's default order (read 20 Nov 2026; 29 video, 1 image); 30 more came from the all-ads view sorted by relevancy (read 8 Dec; all started 3 to 8 Dec); 7 more from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 23 were already in the sample); and 10 more from the video view sorted by relevancy (read 10 Dec; it showed 30, and the 10 new ones started 9 or 10 Dec). The all-ads view sorted by impressions, highest first, returned no ads on 8 Dec, and the video-only and image-only views in default order returned none (3 and 9 tries), so about 231 Atomberg ads are unseen. Qubo: 55 of about 98 live ads. 30 came from the all-ads view in default order and 12 more from the video view (both read 20 Nov 2026); 13 more came from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 17 were already in the sample). Qubo's relevancy view (8 Dec), its view sorted by impressions highest first (8 Dec), its video relevancy view (10 Dec) and its image-only view (10 tries) returned none. The 7 Atomberg and 13 Qubo ads from the lowest-impressions view are among the least shown of each brand's live ads on 10 Dec, not its most shown. Days live are counted to the day each ad was read. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on four days. Atomberg: 106 of about 308 live ads. 30 are the first 30 of all ads in the Library's default order (read 20 Nov 2026; 29 video, 1 image); 30 more came from the all-ads view sorted by relevancy (read 8 Dec; all started 3 to 8 Dec); 7 more from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 23 were already in the sample); 10 more from the video view sorted by relevancy (read 10 Dec; the 10 new ones started 9 or 10 Dec); and 29 more from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 57, of which 1 was already in the sample; all 29 are image or catalogue ads started 3 Mar to 30 Nov 2026). The all-ads and video views sorted by impressions, highest first, returned no ads, and the video-only and image-only views in default order returned none (3 and 9 tries), so about 202 Atomberg ads are unseen, most of them videos. Qubo: 60 of about 98 live ads. 30 came from the all-ads view in default order and 12 more from the video view (both read 20 Nov 2026); 13 more came from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 17 were already in the sample); 5 more came from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it listed 18 ads in all, 13 of them already in the sample, so all 18 are in the sample). Qubo's relevancy view, its all-ads and video views sorted by impressions highest first, its video relevancy view and its image-only view (10 tries) returned none. So the only views sorted by most impressions that returned ads are the two image-and-meme views of 11 Dec: Atomberg's 29 new image ads plus the one already held are its 30 most shown image-and-meme ads that day, while all its videos come from orders that say nothing about most impressions; the 7 Atomberg and 13 Qubo ads from the lowest-impressions view are among each brand's least shown. Days live are counted to the day each ad was read; an ad read on an earlier day was not checked again. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "Atomberg's are 77 of about 308 live ads, Qubo's 55 of about 98, read 20 Nov to 10 Dec in the Library's default, relevancy and lowest-impressions orders, not by most impressions",
+  "sample_short": "Atomberg's are 106 of about 308 live ads, Qubo's 60 of about 98, read 20 Nov to 11 Dec; only the image ads read 11 Dec come from a view sorted by most impressions",
   "brands": {
    "A": {
     "name": "Atomberg",
     "dir": "research/atomberg",
-    "n": 77,
+    "n": 106,
     "n_video": 71,
-    "n_image": 6,
+    "n_image": 35,
     "unique_videos": 66,
     "unclear": {
      "video": 0,
@@ -27,9 +27,9 @@
    "B": {
     "name": "Qubo",
     "dir": "research/qubo",
-    "n": 55,
+    "n": 60,
     "n_video": 42,
-    "n_image": 13,
+    "n_image": 18,
     "unique_videos": 25,
     "unclear": {
      "video": 0,
@@ -55,10 +55,10 @@
    "now_days": 30,
    "small_base": 10
   },
-  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, 8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the newest 17 of Atomberg and 13 of Qubo.",
-  "snapshot_note": "Ads were read live on 20 Nov, 8 Dec and 10 Dec 2026; an ad read on an earlier day was not checked again unless a later view showed it.",
-  "order_note": "The sample mixes the Library's default order, its relevancy order and, for 7 Atomberg and 13 Qubo ads, impressions lowest first; none of it is impressions highest first.",
-  "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; the ads from the lowest-impressions view are among each brand's least shown."
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, 8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the next 17 of Atomberg and 13 of Qubo, and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view.",
+  "snapshot_note": "Ads were read live on 20 Nov, 8 Dec, 10 Dec and 11 Dec 2026; an ad read on an earlier day was not checked again, even when a later view showed it.",
+  "order_note": "The videos come from the Library's default and relevancy orders and, for 7 Atomberg and 13 Qubo ads, impressions lowest first; only the 29 Atomberg and 5 Qubo image ads read 11 Dec come from a view sorted by impressions, highest first.",
+  "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; the ads from the lowest-impressions view are among each brand's least shown, and the image-and-meme view ranks image ads by Library impressions, which is reach, not results."
  },
  "rows": [
   {
@@ -207,7 +207,7 @@
    "medium": "image",
    "A": {
     "n": 0,
-    "share": 0,
+    "share": 0.0,
     "ideas": 0,
     "median_days": null,
     "versions": 0,
@@ -238,20 +238,23 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 0,
-    "share": 0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 2,
+    "share": 1.0,
+    "ideas": 1,
+    "median_days": 64.0,
+    "versions": 3,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "2416326155874013",
+     "1812135203416995"
+    ]
    },
    "B": {
-    "n": 10,
+    "n": 11,
     "share": 1.0,
-    "ideas": 6,
-    "median_days": 379.0,
-    "versions": 13,
+    "ideas": 7,
+    "median_days": 379,
+    "versions": 14,
     "founder": 0,
     "ad_ids": [
      "2040285316467019",
@@ -262,6 +265,7 @@
      "1185700196857594",
      "1154658286222128",
      "1146227830992511",
+     "2613032559162528",
      "1011962618598558",
      "3319211058286132"
     ]
@@ -272,7 +276,9 @@
    "evidence": "moderate",
    "small_base": true,
    "cards": {
-    "A": [],
+    "A": [
+     "2416326155874013"
+    ],
     "B": [
      "2040285316467019",
      "1795297537743787"
@@ -285,7 +291,7 @@
    "medium": "image",
    "A": {
     "n": 0,
-    "share": 0,
+    "share": 0.0,
     "ideas": 0,
     "median_days": null,
     "versions": 0,
@@ -610,7 +616,7 @@
    "lead": null,
    "ratio": null,
    "evidence": "thin",
-   "small_base": true,
+   "small_base": false,
    "cards": {
     "A": [],
     "B": []
@@ -621,25 +627,49 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 4,
-    "share": 0.6667,
-    "ideas": 4,
-    "median_days": 4.0,
-    "versions": 5,
+    "n": 28,
+    "share": 0.8,
+    "ideas": 23,
+    "median_days": 66.0,
+    "versions": 34,
     "founder": 0,
     "ad_ids": [
+     "3437176126420787",
+     "1815499553189360",
      "981664110853974",
+     "3826703214143772",
+     "2229400957872551",
+     "1658006098825217",
+     "3306463139525661",
+     "1027665253528422",
+     "1969923633722485",
+     "1062084809957046",
+     "1748723459716297",
+     "28098474333186217",
+     "1106418838551921",
+     "1098587432759678",
+     "2416326155874013",
+     "1812135203416995",
+     "981592724989437",
+     "1626222615635906",
+     "1655388552953989",
+     "4508923849437151",
+     "1129489633324731",
+     "1851882092899427",
+     "4512475462348435",
+     "1155894097412500",
+     "1700453278334466",
      "1135439515769497",
      "1796193568156643",
      "1162320943053798"
     ]
    },
    "B": {
-    "n": 13,
+    "n": 18,
     "share": 1.0,
-    "ideas": 9,
-    "median_days": 379,
-    "versions": 16,
+    "ideas": 14,
+    "median_days": 65.5,
+    "versions": 21,
     "founder": 0,
     "ad_ids": [
      "2040285316467019",
@@ -650,22 +680,27 @@
      "1185700196857594",
      "1154658286222128",
      "1146227830992511",
+     "28995791390044388",
+     "2613032559162528",
      "1099609059623709",
      "1011962618598558",
      "1577327634142497",
      "3319211058286132",
+     "2603090473538933",
+     "1803739257598711",
+     "1012873784508088",
      "1573380394818838"
     ]
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.5,
-   "evidence": "moderate",
-   "small_base": true,
+   "ratio": 1.25,
+   "evidence": "strong",
+   "small_base": false,
    "cards": {
     "A": [
-     "981664110853974",
-     "1135439515769497"
+     "3437176126420787",
+     "1815499553189360"
     ],
     "B": [
      "2040285316467019",
@@ -678,13 +713,18 @@
    "label": "Proof",
    "medium": "image",
    "A": {
-    "n": 2,
-    "share": 0.3333,
-    "ideas": 1,
-    "median_days": 1.0,
-    "versions": 4,
+    "n": 7,
+    "share": 0.2,
+    "ideas": 5,
+    "median_days": 92,
+    "versions": 11,
     "founder": 0,
     "ad_ids": [
+     "1290968476423703",
+     "1231545602386215",
+     "4505043589707988",
+     "2571147786638285",
+     "1078778181562285",
      "1460767229368871",
      "1838588890592279"
     ]
@@ -698,14 +738,15 @@
     "founder": 0,
     "ad_ids": []
    },
-   "status": "neither",
-   "lead": null,
+   "status": "only_A",
+   "lead": "A",
    "ratio": null,
-   "evidence": "thin",
-   "small_base": true,
+   "evidence": "moderate",
+   "small_base": false,
    "cards": {
     "A": [
-     "1460767229368871"
+     "1290968476423703",
+     "1231545602386215"
     ],
     "B": []
    }
@@ -719,41 +760,41 @@
   ],
   "brands": {
    "A": {
-    "n": 2,
+    "n": 4,
     "n_video": 2,
-    "n_image": 0,
-    "ideas": 1
+    "n_image": 2,
+    "ideas": 2
    },
    "B": {
-    "n": 13,
+    "n": 14,
     "n_video": 3,
-    "n_image": 10,
-    "ideas": 8
+    "n_image": 11,
+    "ideas": 9
    }
   }
  },
  "products": {
   "counts": {
    "A": {
-    "mixer_grinder": 24,
-    "water_purifier": 16,
+    "mixer_grinder": 29,
+    "water_purifier": 29,
+    "ceiling_fan": 9,
     "pedestal_fan": 8,
-    "ceiling_fan": 7,
+    "cold_press_juicer": 7,
+    "nutri_blender": 6,
     "hand_blender": 6,
+    "smart_lock": 4,
     "wall_fan": 4,
-    "nutri_blender": 3,
-    "cold_press_juicer": 3,
-    "smart_lock": 2,
     "exhaust_fan": 2,
     "catalogue_card": 2
    },
    "B": {
-    "air_purifier": 13,
-    "smart_lock": 13,
+    "air_purifier": 15,
+    "smart_lock": 14,
     "security_camera": 10,
     "room_heater": 9,
     "dashcam": 6,
-    "video_doorbell": 3,
+    "video_doorbell": 5,
     "security_bundle": 1
    }
   },
@@ -779,21 +820,21 @@
    "cold_press_juicer": "Cold-press juicer (Althea)"
   },
   "site": {
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-11",
    "A": [
     {
      "key": "smart_lock",
-     "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, 5 steel bolts, 2 year warranty; ₹14,999 (list ₹25,000), EMI from ₹1,667 a month; free installation. Azhero and Cypheo Elite also listed",
+     "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, \"5 Stainless Steel Bolt\", 2 year warranty; ₹14,999 (list ₹25,000) on 11 Dec, EMI from ₹1,667 a month; free installation. No \"5 deadbolts\" on the lock pages. Azhero and Cypheo Elite also listed",
      "url": "https://atomberg.com/smart-lock-sl-1"
     },
     {
      "key": "water_purifier",
-     "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"TDS-Based Filtration\": it \"Auto-detects input TDS and picks the ideal purification mode\"; \"Up to ₹25,000 in 8 years\"; ₹17,999 (list ₹27,999)",
+     "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"TDS-Based Filtration\"; \"2-year No Service Cost warranty\"; \"No fixed AMC after warranty. Pay only when parts actually need replacement\"; a Join Live Demo button; ₹18,999 (list ₹27,999) on 11 Dec. No service-pincode count",
      "url": "https://atomberg.com/products/intellon-waterpurifier"
     },
     {
      "key": "mixer_grinder",
-     "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration); ₹7,199 (list ₹11,999)",
+     "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration), a Join Demo button; ₹7,399 (list ₹11,999) on 11 Dec",
      "url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode"
     },
     {
@@ -808,7 +849,7 @@
     },
     {
      "key": "ceiling_fan",
-     "claim": "\"Save Up to 65% on Electricity\"; three fan tiles say up to ₹1,500 a year; fans from ₹3,599",
+     "claim": "\"Save Up to 65% on Electricity\", a BEE 5-star motor; fan tiles say up to ₹1,500 a year; fans from ₹3,599. No \"3 times longer on an inverter\"",
      "url": "https://atomberg.com/collections/atomberg-ceiling-fans"
     },
     {
@@ -828,7 +869,7 @@
     },
     {
      "key": "cold_press_juicer",
-     "claim": "The Althea: \"40 RPM\", 200 W, \"2 + 1 Year Warranty\" (the third year on registration); ₹14,999 (list ₹21,999)",
+     "claim": "The Althea: \"40 RPM\", 200 W, Midnight Black and Sunset Orange, \"2 + 1 Year Warranty\" (the third year on registration), flat ₹500 off with a code; ₹14,999 (list ₹21,999). No free shipping line",
      "url": "https://atomberg.com/products/althea-cold-press-juicer"
     },
     {
@@ -840,7 +881,7 @@
    "B": [
     {
      "key": "smart_lock",
-     "claim": "Five locks from ₹7,990 (Optima) to ₹19,990 (Ultra Wi-Fi); \"7 Ways to Unlock\", \"Free Installation in 60+ cities\", \"Trusted by 1,00,000+ LOCK USERS\"; Select ₹13,990 with a 2 year warranty, Nova 3 years",
+     "claim": "Five locks from ₹7,990 (Optima) to ₹19,990 (Ultra Wi-Fi, 3 year warranty, 8 ways, free installation and COD, read 11 Dec); \"7 Ways to Unlock\", \"Free Installation in 60+ cities\", \"Trusted by 1,00,000+ LOCK USERS\"; Select ₹13,990 with a 2 year warranty, Nova 3 years",
      "url": "https://www.quboworld.com/collections/smart-door-locks"
     },
     {
@@ -850,7 +891,7 @@
     },
     {
      "key": "air_purifier",
-     "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\", up to 450 sq ft, ₹9,990, 1 year warranty",
+     "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\", up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec",
      "url": "https://www.quboworld.com/products/q1000-smart-air-purifier"
     },
     {
@@ -860,7 +901,7 @@
     },
     {
      "key": "video_doorbell",
-     "claim": "Video Doorbell Pro 2K, ₹8,990, \"Free Home Installation in 70+ cities\", 4.5 from 704 reviews, 1 year warranty",
+     "claim": "Video Doorbell Pro 2K, ₹8,990 on 11 Dec, \"Free Home Installation in 70+ cities\", 4.5 from 704 reviews, 1 year warranty; no \"30 minutes\" on the page",
      "url": "https://www.quboworld.com/products/smart-video-doorbell-pro"
     },
     {
@@ -884,9 +925,99 @@
  "lean": {
   "A": {
    "all": {
-    "n": 77,
-    "ideas_total": 54,
+    "n": 106,
+    "ideas_total": 77,
     "top": [
+     {
+      "n": 2,
+      "versions": 4,
+      "longest_days": 263,
+      "products": [
+       "water_purifier"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 11.77,
+      "lead_ad": "1231545602386215",
+      "rows": {
+       "I3": 2
+      },
+      "media": {
+       "image": 2
+      },
+      "idea": "AT-c59",
+      "ad_ids": [
+       "1231545602386215",
+       "1078778181562285"
+      ]
+     },
+     {
+      "n": 2,
+      "versions": 3,
+      "longest_days": 241,
+      "products": [
+       "water_purifier"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 10.53,
+      "lead_ad": "3437176126420787",
+      "rows": {
+       "I2": 2
+      },
+      "media": {
+       "image": 2
+      },
+      "idea": "AT-c67",
+      "ad_ids": [
+       "3437176126420787",
+       "1748723459716297"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 1,
+      "longest_days": 283,
+      "products": [
+       "mixer_grinder"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 10.43,
+      "lead_ad": "1290968476423703",
+      "rows": {
+       "I3": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "AT-c61",
+      "ad_ids": [
+       "1290968476423703"
+      ]
+     },
+     {
+      "n": 1,
+      "versions": 2,
+      "longest_days": 233,
+      "products": [
+       "mixer_grinder"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 9.27,
+      "lead_ad": "1815499553189360",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "AT-c58",
+      "ad_ids": [
+       "1815499553189360"
+      ]
+     },
      {
       "n": 2,
       "versions": 3,
@@ -909,101 +1040,13 @@
        "2103045740590870",
        "985790447890966"
       ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 242,
-      "products": [
-       "water_purifier"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 9.07,
-      "lead_ad": "962040276504976",
-      "rows": {
-       "V3": 1
-      },
-      "media": {
-       "video": 1
-      },
-      "idea": "AT-c18",
-      "ad_ids": [
-       "962040276504976"
-      ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 224,
-      "products": [
-       "water_purifier"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 8.47,
-      "lead_ad": "981664110853974",
-      "rows": {
-       "I2": 1
-      },
-      "media": {
-       "image": 1
-      },
-      "idea": "AT-c19",
-      "ad_ids": [
-       "981664110853974"
-      ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 214,
-      "products": [
-       "ceiling_fan"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 8.13,
-      "lead_ad": "1707854647238748",
-      "rows": {
-       "V2": 1
-      },
-      "media": {
-       "video": 1
-      },
-      "idea": "AT-c03",
-      "ad_ids": [
-       "1707854647238748"
-      ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 178,
-      "products": [
-       "mixer_grinder"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 6.93,
-      "lead_ad": "1024253483886747",
-      "rows": {
-       "V2": 1
-      },
-      "media": {
-       "video": 1
-      },
-      "idea": "AT-c25",
-      "ad_ids": [
-       "1024253483886747"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.026,
-     "top3": 0.0519,
+     "top1": 0.0189,
+     "top3": 0.0472,
      "top1_n": 2,
-     "top3_n": 4
+     "top3_n": 5
     },
     "series": [
      {
@@ -1041,7 +1084,39 @@
        "2620132648428677",
        "982554518140882"
       ],
-      "share": 0.1558
+      "share": 0.1132
+     },
+     {
+      "n": 8,
+      "versions": 11,
+      "longest_days": 263,
+      "products": [
+       "water_purifier"
+      ],
+      "cities": 0,
+      "ideas": 6,
+      "score": 18.27,
+      "lead_ad": "1231545602386215",
+      "rows": {
+       "I2": 4,
+       "I3": 4
+      },
+      "media": {
+       "image": 8
+      },
+      "name": "No AMC and service cards (Intellon)",
+      "note": "Eight Intellon image ads started 23 March to 25 September 2026 lean on no AMC, the cost after the warranty or service reviews; one quotes a post about paying 5000 rupees a year, one prints 12k pincodes, a figure not on the Intellon page.",
+      "ad_ids": [
+       "1062084809957046",
+       "1078778181562285",
+       "1231545602386215",
+       "1969923633722485",
+       "2571147786638285",
+       "28098474333186217",
+       "3306463139525661",
+       "4505043589707988"
+      ],
+      "share": 0.0755
      },
      {
       "n": 5,
@@ -1071,7 +1146,35 @@
        "28649458564750381",
        "962040276504976"
       ],
-      "share": 0.0649
+      "share": 0.0472
+     },
+     {
+      "n": 4,
+      "versions": 4,
+      "longest_days": 183,
+      "products": [
+       "mixer_grinder",
+       "water_purifier"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 12.1,
+      "lead_ad": "1658006098825217",
+      "rows": {
+       "I2": 4
+      },
+      "media": {
+       "image": 4
+      },
+      "name": "Live demo invitations",
+      "note": "Four catalogue cards invite viewers to a live online demo, two for the mixer grinder and two for the Intellon; no card gives a time.",
+      "ad_ids": [
+       "1658006098825217",
+       "2229400957872551",
+       "3306463139525661",
+       "3826703214143772"
+      ],
+      "share": 0.0377
      },
      {
       "n": 3,
@@ -1098,34 +1201,37 @@
        "2103045740590870",
        "985790447890966"
       ],
-      "share": 0.039
+      "share": 0.0283
      },
      {
-      "n": 3,
-      "versions": 3,
+      "n": 4,
+      "versions": 4,
       "longest_days": 214,
       "products": [
        "ceiling_fan"
       ],
       "cities": 0,
-      "ideas": 3,
-      "score": 10.13,
+      "ideas": 4,
+      "score": 11.13,
       "lead_ad": "1707854647238748",
       "rows": {
        "V3": 1,
+       "I2": 1,
        "V2": 2
       },
       "media": {
-       "video": 3
+       "video": 3,
+       "image": 1
       },
       "name": "₹1,500 a year on ceiling fans",
-      "note": "Three ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box and headline.",
+      "note": "Four ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box, headline and, on a fan catalogue card of 30 November 2026, ad text under a picture of an exhaust fan.",
       "ad_ids": [
        "1322308182660958",
+       "1700453278334466",
        "1707854647238748",
        "903369339373221"
       ],
-      "share": 0.039
+      "share": 0.0377
      },
      {
       "n": 6,
@@ -1158,7 +1264,7 @@
        "1691521475936945",
        "1838588890592279"
       ],
-      "share": 0.0779
+      "share": 0.0566
      },
      {
       "n": 5,
@@ -1187,7 +1293,7 @@
        "2233034374286141",
        "28024802573817859"
       ],
-      "share": 0.0649
+      "share": 0.0472
      },
      {
       "n": 8,
@@ -1220,7 +1326,7 @@
        "29528257043534372",
        "4724666681137937"
       ],
-      "share": 0.1039
+      "share": 0.0755
      },
      {
       "n": 6,
@@ -1250,7 +1356,7 @@
        "2647846785717110",
        "3692540840911606"
       ],
-      "share": 0.0779
+      "share": 0.0566
      },
      {
       "n": 3,
@@ -1278,7 +1384,7 @@
        "1515037817397216",
        "4159987167465028"
       ],
-      "share": 0.039
+      "share": 0.0283
      },
      {
       "n": 3,
@@ -1304,13 +1410,13 @@
        "1697685665383179",
        "1740918924118283"
       ],
-      "share": 0.039
+      "share": 0.0283
      }
     ]
    },
    "focus": {
-    "n": 2,
-    "ideas_total": 1,
+    "n": 4,
+    "ideas_total": 2,
     "top": [
      {
       "n": 2,
@@ -1334,21 +1440,132 @@
        "2607900756305385",
        "1847305846649162"
       ]
+     },
+     {
+      "n": 2,
+      "versions": 3,
+      "longest_days": 64,
+      "products": [
+       "smart_lock"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 4.63,
+      "lead_ad": "2416326155874013",
+      "rows": {
+       "I2": 2
+      },
+      "media": {
+       "image": 2
+      },
+      "idea": "AT-c68",
+      "ad_ids": [
+       "2416326155874013",
+       "1812135203416995"
+      ]
      }
     ],
     "concentration": {
-     "top1": 1.0,
+     "top1": 0.5,
      "top3": 1.0,
      "top1_n": 2,
-     "top3_n": 2
+     "top3_n": 4
     },
     "series": []
    },
    "by_product": {
     "mixer_grinder": {
-     "n": 24,
-     "ideas_total": 14,
+     "n": 29,
+     "ideas_total": 19,
      "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 283,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 10.43,
+       "lead_ad": "1290968476423703",
+       "rows": {
+        "I3": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c61",
+       "ad_ids": [
+        "1290968476423703"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 233,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 9.27,
+       "lead_ad": "1815499553189360",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c58",
+       "ad_ids": [
+        "1815499553189360"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 183,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 7.1,
+       "lead_ad": "3826703214143772",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c55",
+       "ad_ids": [
+        "3826703214143772"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 183,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 7.1,
+       "lead_ad": "2229400957872551",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c56",
+       "ad_ids": [
+        "2229400957872551"
+       ]
+      },
       {
        "n": 1,
        "versions": 1,
@@ -1370,100 +1587,11 @@
        "ad_ids": [
         "1024253483886747"
        ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 178,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 6.93,
-       "lead_ad": "1984592862185202",
-       "rows": {
-        "V1": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c20",
-       "ad_ids": [
-        "1984592862185202"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 178,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 6.93,
-       "lead_ad": "2386372728528714",
-       "rows": {
-        "V2": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c26",
-       "ad_ids": [
-        "2386372728528714"
-       ]
-      },
-      {
-       "n": 2,
-       "versions": 2,
-       "longest_days": 110,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 5.67,
-       "lead_ad": "1976667336337869",
-       "rows": {
-        "V3": 2
-       },
-       "media": {
-        "video": 2
-       },
-       "idea": "AT-c23",
-       "ad_ids": [
-        "1976667336337869",
-        "28024802573817859"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 104,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 4.47,
-       "lead_ad": "1985720855406501",
-       "rows": {
-        "V3": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c22",
-       "ad_ids": [
-        "1985720855406501"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.0417,
-      "top3": 0.125,
+      "top1": 0.0345,
+      "top3": 0.1034,
       "top1_n": 1,
       "top3_n": 3
      },
@@ -1495,7 +1623,7 @@
         "2233034374286141",
         "28024802573817859"
        ],
-       "share": 0.2083
+       "share": 0.1724
       },
       {
        "n": 8,
@@ -1528,7 +1656,32 @@
         "29528257043534372",
         "4724666681137937"
        ],
-       "share": 0.3333
+       "share": 0.2759
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 183,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 8.1,
+       "lead_ad": "2229400957872551",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "name": "Live demo invitations",
+       "note": "Four catalogue cards invite viewers to a live online demo, two for the mixer grinder and two for the Intellon; no card gives a time.",
+       "ad_ids": [
+        "2229400957872551",
+        "3826703214143772"
+       ],
+       "share": 0.069
       },
       {
        "n": 6,
@@ -1558,14 +1711,60 @@
         "2647846785717110",
         "3692540840911606"
        ],
-       "share": 0.25
+       "share": 0.2069
       }
      ]
     },
     "water_purifier": {
-     "n": 16,
-     "ideas_total": 13,
+     "n": 29,
+     "ideas_total": 22,
      "top": [
+      {
+       "n": 2,
+       "versions": 4,
+       "longest_days": 263,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 11.77,
+       "lead_ad": "1231545602386215",
+       "rows": {
+        "I3": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "AT-c59",
+       "ad_ids": [
+        "1231545602386215",
+        "1078778181562285"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 241,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 10.53,
+       "lead_ad": "3437176126420787",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "AT-c67",
+       "ad_ids": [
+        "3437176126420787",
+        "1748723459716297"
+       ]
+      },
       {
        "n": 2,
        "versions": 3,
@@ -1632,60 +1831,47 @@
        "ad_ids": [
         "981664110853974"
        ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 171,
-       "products": [
-        "water_purifier"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 6.7,
-       "lead_ad": "794075307105430",
-       "rows": {
-        "V2": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c16",
-       "ad_ids": [
-        "794075307105430"
-       ]
-      },
-      {
-       "n": 2,
-       "versions": 4,
-       "longest_days": 14,
-       "products": [
-        "water_purifier"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 3.47,
-       "lead_ad": "28649458564750381",
-       "rows": {
-        "V1": 2
-       },
-       "media": {
-        "video": 2
-       },
-       "idea": "AT-c11",
-       "ad_ids": [
-        "28649458564750381",
-        "1769808607610025"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.125,
-      "top3": 0.25,
+      "top1": 0.069,
+      "top3": 0.2069,
       "top1_n": 2,
-      "top3_n": 4
+      "top3_n": 6
      },
      "series": [
+      {
+       "n": 8,
+       "versions": 11,
+       "longest_days": 263,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 6,
+       "score": 18.27,
+       "lead_ad": "1231545602386215",
+       "rows": {
+        "I2": 4,
+        "I3": 4
+       },
+       "media": {
+        "image": 8
+       },
+       "name": "No AMC and service cards (Intellon)",
+       "note": "Eight Intellon image ads started 23 March to 25 September 2026 lean on no AMC, the cost after the warranty or service reviews; one quotes a post about paying 5000 rupees a year, one prints 12k pincodes, a figure not on the Intellon page.",
+       "ad_ids": [
+        "1062084809957046",
+        "1078778181562285",
+        "1231545602386215",
+        "1969923633722485",
+        "2571147786638285",
+        "28098474333186217",
+        "3306463139525661",
+        "4505043589707988"
+       ],
+       "share": 0.2759
+      },
       {
        "n": 5,
        "versions": 7,
@@ -1714,7 +1900,7 @@
         "28649458564750381",
         "962040276504976"
        ],
-       "share": 0.3125
+       "share": 0.1724
       },
       {
        "n": 2,
@@ -1739,7 +1925,188 @@
         "2103045740590870",
         "985790447890966"
        ],
-       "share": 0.125
+       "share": 0.069
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 183,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 8.1,
+       "lead_ad": "1658006098825217",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "name": "Live demo invitations",
+       "note": "Four catalogue cards invite viewers to a live online demo, two for the mixer grinder and two for the Intellon; no card gives a time.",
+       "ad_ids": [
+        "1658006098825217",
+        "3306463139525661"
+       ],
+       "share": 0.069
+      }
+     ]
+    },
+    "ceiling_fan": {
+     "n": 9,
+     "ideas_total": 7,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 214,
+       "products": [
+        "ceiling_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 8.13,
+       "lead_ad": "1707854647238748",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c03",
+       "ad_ids": [
+        "1707854647238748"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 161,
+       "products": [
+        "ceiling_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.37,
+       "lead_ad": "1322308182660958",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c06",
+       "ad_ids": [
+        "1322308182660958"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 34,
+       "products": [
+        "ceiling_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.13,
+       "lead_ad": "1657983009011783",
+       "rows": {
+        "V2": 2
+       },
+       "media": {
+        "video": 2
+       },
+       "idea": "AT-c01",
+       "ad_ids": [
+        "1657983009011783",
+        "1821826982190361"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 16,
+       "products": [
+        "ceiling_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.03,
+       "lead_ad": "1448549386633875",
+       "rows": {
+        "V3": 2
+       },
+       "media": {
+        "video": 2
+       },
+       "idea": "AT-c04",
+       "ad_ids": [
+        "1448549386633875",
+        "1771966834102683"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 46,
+       "products": [
+        "ceiling_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.53,
+       "lead_ad": "903369339373221",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c05",
+       "ad_ids": [
+        "903369339373221"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.1111,
+      "top3": 0.4444,
+      "top1_n": 1,
+      "top3_n": 4
+     },
+     "series": [
+      {
+       "n": 4,
+       "versions": 4,
+       "longest_days": 214,
+       "products": [
+        "ceiling_fan"
+       ],
+       "cities": 0,
+       "ideas": 4,
+       "score": 11.13,
+       "lead_ad": "1707854647238748",
+       "rows": {
+        "V3": 1,
+        "I2": 1,
+        "V2": 2
+       },
+       "media": {
+        "video": 3,
+        "image": 1
+       },
+       "name": "₹1,500 a year on ceiling fans",
+       "note": "Four ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box, headline and, on a fan catalogue card of 30 November 2026, ad text under a picture of an exhaust fan.",
+       "ad_ids": [
+        "1322308182660958",
+        "1700453278334466",
+        "1707854647238748",
+        "903369339373221"
+       ],
+       "share": 0.4444
       }
      ]
     },
@@ -1902,156 +2269,307 @@
       }
      ]
     },
-    "ceiling_fan": {
+    "cold_press_juicer": {
      "n": 7,
      "ideas_total": 5,
      "top": [
       {
        "n": 1,
        "versions": 1,
-       "longest_days": 214,
+       "longest_days": 148,
        "products": [
-        "ceiling_fan"
+        "cold_press_juicer"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 8.13,
-       "lead_ad": "1707854647238748",
+       "score": 5.93,
+       "lead_ad": "1027665253528422",
        "rows": {
-        "V2": 1
+        "I2": 1
        },
        "media": {
-        "video": 1
+        "image": 1
        },
-       "idea": "AT-c03",
+       "idea": "AT-c69",
        "ad_ids": [
-        "1707854647238748"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 161,
-       "products": [
-        "ceiling_fan"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 6.37,
-       "lead_ad": "1322308182660958",
-       "rows": {
-        "V3": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c06",
-       "ad_ids": [
-        "1322308182660958"
+        "1027665253528422"
        ]
       },
       {
        "n": 2,
        "versions": 2,
-       "longest_days": 34,
+       "longest_days": 72,
        "products": [
-        "ceiling_fan"
+        "cold_press_juicer"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 3.13,
-       "lead_ad": "1657983009011783",
+       "score": 4.4,
+       "lead_ad": "1106418838551921",
        "rows": {
-        "V2": 2
+        "I2": 2
        },
        "media": {
-        "video": 2
+        "image": 2
        },
-       "idea": "AT-c01",
+       "idea": "AT-c64",
        "ad_ids": [
-        "1657983009011783",
-        "1821826982190361"
+        "1106418838551921",
+        "1851882092899427"
        ]
       },
       {
        "n": 2,
-       "versions": 3,
-       "longest_days": 16,
+       "versions": 2,
+       "longest_days": 1,
        "products": [
-        "ceiling_fan"
+        "cold_press_juicer"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 3.03,
-       "lead_ad": "1448549386633875",
+       "score": 2.03,
+       "lead_ad": "1697685665383179",
        "rows": {
         "V3": 2
        },
        "media": {
         "video": 2
        },
-       "idea": "AT-c04",
+       "idea": "AT-c47",
        "ad_ids": [
-        "1448549386633875",
-        "1771966834102683"
+        "1697685665383179",
+        "1032060503305551"
        ]
       },
       {
        "n": 1,
        "versions": 1,
-       "longest_days": 46,
+       "longest_days": 16,
        "products": [
-        "ceiling_fan"
+        "cold_press_juicer"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 2.53,
-       "lead_ad": "903369339373221",
+       "score": 1.53,
+       "lead_ad": "4512475462348435",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c75",
+       "ad_ids": [
+        "4512475462348435"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 1,
+       "products": [
+        "cold_press_juicer"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.03,
+       "lead_ad": "1740918924118283",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c48",
+       "ad_ids": [
+        "1740918924118283"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.1429,
+      "top3": 0.7143,
+      "top1_n": 1,
+      "top3_n": 5
+     },
+     "series": [
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 1,
+       "products": [
+        "cold_press_juicer"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 3.03,
+       "lead_ad": "1032060503305551",
+       "rows": {
+        "V3": 3
+       },
+       "media": {
+        "video": 3
+       },
+       "name": "Althea cold-press juicer launch",
+       "note": "Three English voiceover ads started 9 December 2026 on one ad text and the Althea page: two cuts of a clean-up film and a couple debating 15K for a juicer.",
+       "ad_ids": [
+        "1032060503305551",
+        "1697685665383179",
+        "1740918924118283"
+       ],
+       "share": 0.4286
+      }
+     ]
+    },
+    "nutri_blender": {
+     "n": 6,
+     "ideas_total": 6,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 24,
+       "products": [
+        "nutri_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.8,
+       "lead_ad": "1655388552953989",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c63",
+       "ad_ids": [
+        "1655388552953989"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 24,
+       "products": [
+        "nutri_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.8,
+       "lead_ad": "4508923849437151",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c71",
+       "ad_ids": [
+        "4508923849437151"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 24,
+       "products": [
+        "nutri_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.8,
+       "lead_ad": "1129489633324731",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c72",
+       "ad_ids": [
+        "1129489633324731"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 1,
+       "products": [
+        "nutri_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.53,
+       "lead_ad": "4159987167465028",
        "rows": {
         "V2": 1
        },
        "media": {
         "video": 1
        },
-       "idea": "AT-c05",
+       "idea": "AT-c39",
        "ad_ids": [
-        "903369339373221"
+        "4159987167465028"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 2,
+       "longest_days": 1,
+       "products": [
+        "nutri_blender"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.53,
+       "lead_ad": "1092527247145312",
+       "rows": {
+        "V3": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c38",
+       "ad_ids": [
+        "1092527247145312"
        ]
       }
      ],
      "concentration": {
-      "top1": 0.1429,
-      "top3": 0.5714,
+      "top1": 0.1667,
+      "top3": 0.5,
       "top1_n": 1,
-      "top3_n": 4
+      "top3_n": 3
      },
      "series": [
       {
        "n": 3,
-       "versions": 3,
-       "longest_days": 214,
+       "versions": 5,
+       "longest_days": 1,
        "products": [
-        "ceiling_fan"
+        "nutri_blender"
        ],
        "cities": 0,
        "ideas": 3,
-       "score": 10.13,
-       "lead_ad": "1707854647238748",
+       "score": 4.03,
+       "lead_ad": "1092527247145312",
        "rows": {
         "V3": 1,
-        "V2": 2
+        "V1": 1,
+        "V2": 1
        },
        "media": {
         "video": 3
        },
-       "name": "₹1,500 a year on ceiling fans",
-       "note": "Three ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box and headline.",
+       "name": "Zephyr nutri blender set",
+       "note": "Three presenter and couple videos in English or Hinglish, all started 8 December 2026 on the Zephyr page.",
        "ad_ids": [
-        "1322308182660958",
-        "1707854647238748",
-        "903369339373221"
+        "1092527247145312",
+        "1515037817397216",
+        "4159987167465028"
        ],
-       "share": 0.4286
+       "share": 0.5
       }
      ]
     },
@@ -2300,199 +2818,6 @@
       }
      ]
     },
-    "nutri_blender": {
-     "n": 3,
-     "ideas_total": 3,
-     "top": [
-      {
-       "n": 1,
-       "versions": 2,
-       "longest_days": 1,
-       "products": [
-        "nutri_blender"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 1.53,
-       "lead_ad": "4159987167465028",
-       "rows": {
-        "V2": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c39",
-       "ad_ids": [
-        "4159987167465028"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 2,
-       "longest_days": 1,
-       "products": [
-        "nutri_blender"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 1.53,
-       "lead_ad": "1092527247145312",
-       "rows": {
-        "V3": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c38",
-       "ad_ids": [
-        "1092527247145312"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 1,
-       "products": [
-        "nutri_blender"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 1.03,
-       "lead_ad": "1515037817397216",
-       "rows": {
-        "V1": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c37",
-       "ad_ids": [
-        "1515037817397216"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 0.3333,
-      "top3": 1.0,
-      "top1_n": 1,
-      "top3_n": 3
-     },
-     "series": [
-      {
-       "n": 3,
-       "versions": 5,
-       "longest_days": 1,
-       "products": [
-        "nutri_blender"
-       ],
-       "cities": 0,
-       "ideas": 3,
-       "score": 4.03,
-       "lead_ad": "1092527247145312",
-       "rows": {
-        "V3": 1,
-        "V1": 1,
-        "V2": 1
-       },
-       "media": {
-        "video": 3
-       },
-       "name": "Zephyr nutri blender set",
-       "note": "Three presenter and couple videos in English or Hinglish, all started 8 December 2026 on the Zephyr page.",
-       "ad_ids": [
-        "1092527247145312",
-        "1515037817397216",
-        "4159987167465028"
-       ],
-       "share": 1.0
-      }
-     ]
-    },
-    "cold_press_juicer": {
-     "n": 3,
-     "ideas_total": 2,
-     "top": [
-      {
-       "n": 2,
-       "versions": 2,
-       "longest_days": 1,
-       "products": [
-        "cold_press_juicer"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 2.03,
-       "lead_ad": "1697685665383179",
-       "rows": {
-        "V3": 2
-       },
-       "media": {
-        "video": 2
-       },
-       "idea": "AT-c47",
-       "ad_ids": [
-        "1697685665383179",
-        "1032060503305551"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 1,
-       "products": [
-        "cold_press_juicer"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 1.03,
-       "lead_ad": "1740918924118283",
-       "rows": {
-        "V3": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c48",
-       "ad_ids": [
-        "1740918924118283"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 0.6667,
-      "top3": 1.0,
-      "top1_n": 2,
-      "top3_n": 3
-     },
-     "series": [
-      {
-       "n": 3,
-       "versions": 3,
-       "longest_days": 1,
-       "products": [
-        "cold_press_juicer"
-       ],
-       "cities": 0,
-       "ideas": 2,
-       "score": 3.03,
-       "lead_ad": "1032060503305551",
-       "rows": {
-        "V3": 3
-       },
-       "media": {
-        "video": 3
-       },
-       "name": "Althea cold-press juicer launch",
-       "note": "Three English voiceover ads started 9 December 2026 on one ad text and the Althea page: two cuts of a clean-up film and a couple debating 15K for a juicer.",
-       "ad_ids": [
-        "1032060503305551",
-        "1697685665383179",
-        "1740918924118283"
-       ],
-       "share": 1.0
-      }
-     ]
-    },
     "exhaust_fan": {
      "n": 2,
      "ideas_total": 2,
@@ -2611,8 +2936,8 @@
   },
   "B": {
    "all": {
-    "n": 55,
-    "ideas_total": 34,
+    "n": 60,
+    "ideas_total": 39,
     "top": [
      {
       "n": 2,
@@ -2729,8 +3054,8 @@
      }
     ],
     "concentration": {
-     "top1": 0.0364,
-     "top3": 0.0909,
+     "top1": 0.0333,
+     "top3": 0.0833,
      "top1_n": 2,
      "top3_n": 5
     },
@@ -2768,7 +3093,7 @@
        "2040285316467019",
        "972112558410325"
       ],
-      "share": 0.1818
+      "share": 0.1667
      },
      {
       "n": 4,
@@ -2797,7 +3122,7 @@
        "2155291762071003",
        "914360977729905"
       ],
-      "share": 0.0727
+      "share": 0.0667
      },
      {
       "n": 6,
@@ -2827,7 +3152,37 @@
        "1697443892164420",
        "914360977729905"
       ],
-      "share": 0.1091
+      "share": 0.1
+     },
+     {
+      "n": 5,
+      "versions": 5,
+      "longest_days": 51,
+      "products": [
+       "security_bundle",
+       "security_camera",
+       "smart_lock"
+      ],
+      "cities": 0,
+      "ideas": 5,
+      "score": 10.7,
+      "lead_ad": "2613032559162528",
+      "rows": {
+       "I2": 5
+      },
+      "media": {
+       "image": 5
+      },
+      "name": "October 2026 lock and camera images",
+      "note": "Five plain image ads started 16 to 21 October 2026: three lock cards (one for the Ultra Wi-Fi lock) and two camera cards.",
+      "ad_ids": [
+       "1011962618598558",
+       "1099609059623709",
+       "1577327634142497",
+       "2613032559162528",
+       "3319211058286132"
+      ],
+      "share": 0.0833
      },
      {
       "n": 7,
@@ -2858,7 +3213,7 @@
        "2326755088112721",
        "3010177869346117"
       ],
-      "share": 0.1273
+      "share": 0.1167
      },
      {
       "n": 6,
@@ -2888,36 +3243,7 @@
        "3003013503374014",
        "38686071964341789"
       ],
-      "share": 0.1091
-     },
-     {
-      "n": 4,
-      "versions": 4,
-      "longest_days": 35,
-      "products": [
-       "security_bundle",
-       "security_camera",
-       "smart_lock"
-      ],
-      "cities": 0,
-      "ideas": 4,
-      "score": 9.17,
-      "lead_ad": "1011962618598558",
-      "rows": {
-       "I2": 4
-      },
-      "media": {
-       "image": 4
-      },
-      "name": "October 2026 lock and camera images",
-      "note": "Four plain image ads started 16 to 21 October 2026, the only image ads outside the catalogue: two lock cards and two camera cards.",
-      "ad_ids": [
-       "1011962618598558",
-       "1099609059623709",
-       "1577327634142497",
-       "3319211058286132"
-      ],
-      "share": 0.0727
+      "share": 0.1
      },
      {
       "n": 3,
@@ -2945,7 +3271,33 @@
        "1573380394818838",
        "4450301535194720"
       ],
-      "share": 0.0545
+      "share": 0.05
+     },
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 21,
+      "products": [
+       "air_purifier"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 3.7,
+      "lead_ad": "1012873784508088",
+      "rows": {
+       "I2": 3
+      },
+      "media": {
+       "image": 3
+      },
+      "name": "Q450 combo triplet",
+      "note": "Three image ads started 20 November 2026 on one ad text and one combo page, over three pictures and three 2 years lines; all three say save up to ₹3,000 with no base price.",
+      "ad_ids": [
+       "1012873784508088",
+       "1573380394818838",
+       "1803739257598711"
+      ],
+      "share": 0.05
      },
      {
       "n": 2,
@@ -2970,7 +3322,7 @@
        "1120606077408108",
        "1158325139855724"
       ],
-      "share": 0.0364
+      "share": 0.0333
      },
      {
       "n": 2,
@@ -2996,13 +3348,13 @@
        "1785722476024970",
        "952919071005083"
       ],
-      "share": 0.0364
+      "share": 0.0333
      }
     ]
    },
    "focus": {
-    "n": 13,
-    "ideas_total": 8,
+    "n": 14,
+    "ideas_total": 9,
     "top": [
      {
       "n": 2,
@@ -3120,8 +3472,8 @@
      }
     ],
     "concentration": {
-     "top1": 0.1538,
-     "top3": 0.3846,
+     "top1": 0.1429,
+     "top3": 0.3571,
      "top1_n": 2,
      "top3_n": 5
     },
@@ -3159,39 +3511,40 @@
        "2040285316467019",
        "972112558410325"
       ],
-      "share": 0.7692
+      "share": 0.7143
      },
      {
-      "n": 2,
-      "versions": 2,
-      "longest_days": 35,
+      "n": 3,
+      "versions": 3,
+      "longest_days": 51,
       "products": [
        "smart_lock"
       ],
       "cities": 0,
-      "ideas": 2,
-      "score": 3.17,
-      "lead_ad": "1011962618598558",
+      "ideas": 3,
+      "score": 4.7,
+      "lead_ad": "2613032559162528",
       "rows": {
-       "I2": 2
+       "I2": 3
       },
       "media": {
-       "image": 2
+       "image": 3
       },
       "name": "October 2026 lock and camera images",
-      "note": "Four plain image ads started 16 to 21 October 2026, the only image ads outside the catalogue: two lock cards and two camera cards.",
+      "note": "Five plain image ads started 16 to 21 October 2026: three lock cards (one for the Ultra Wi-Fi lock) and two camera cards.",
       "ad_ids": [
        "1011962618598558",
+       "2613032559162528",
        "3319211058286132"
       ],
-      "share": 0.1538
+      "share": 0.2143
      }
     ]
    },
    "by_product": {
     "air_purifier": {
-     "n": 13,
-     "ideas_total": 7,
+     "n": 15,
+     "ideas_total": 9,
      "top": [
       {
        "n": 6,
@@ -3311,8 +3664,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.4615,
-      "top3": 0.6923,
+      "top1": 0.4,
+      "top3": 0.6,
       "top1_n": 6,
       "top3_n": 9
      },
@@ -3346,7 +3699,7 @@
         "2326755088112721",
         "3010177869346117"
        ],
-       "share": 0.5385
+       "share": 0.4667
       },
       {
        "n": 3,
@@ -3374,7 +3727,33 @@
         "1573380394818838",
         "4450301535194720"
        ],
-       "share": 0.2308
+       "share": 0.2
+      },
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 21,
+       "products": [
+        "air_purifier"
+       ],
+       "cities": 0,
+       "ideas": 3,
+       "score": 3.7,
+       "lead_ad": "1012873784508088",
+       "rows": {
+        "I2": 3
+       },
+       "media": {
+        "image": 3
+       },
+       "name": "Q450 combo triplet",
+       "note": "Three image ads started 20 November 2026 on one ad text and one combo page, over three pictures and three 2 years lines; all three say save up to ₹3,000 with no base price.",
+       "ad_ids": [
+        "1012873784508088",
+        "1573380394818838",
+        "1803739257598711"
+       ],
+       "share": 0.2
       },
       {
        "n": 2,
@@ -3399,7 +3778,7 @@
         "1120606077408108",
         "1158325139855724"
        ],
-       "share": 0.1538
+       "share": 0.1333
       }
      ]
     },
@@ -3782,9 +4161,31 @@
      ]
     },
     "video_doorbell": {
-     "n": 3,
-     "ideas_total": 3,
+     "n": 5,
+     "ideas_total": 5,
      "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 80,
+       "products": [
+        "video_doorbell"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.67,
+       "lead_ad": "28995791390044388",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "QB-c39",
+       "ad_ids": [
+        "28995791390044388"
+       ]
+      },
       {
        "n": 1,
        "versions": 1,
@@ -3805,6 +4206,28 @@
        "idea": "QB-c01",
        "ad_ids": [
         "1828691691913803"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 30,
+       "products": [
+        "video_doorbell"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.0,
+       "lead_ad": "2603090473538933",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "QB-c38",
+       "ad_ids": [
+        "2603090473538933"
        ]
       },
       {
@@ -3853,8 +4276,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.3333,
-      "top3": 1.0,
+      "top1": 0.2,
+      "top3": 0.6,
       "top1_n": 1,
       "top3_n": 3
      },
@@ -3883,7 +4306,7 @@
         "1785722476024970",
         "952919071005083"
        ],
-       "share": 0.6667
+       "share": 0.4
       }
      ]
     },
@@ -3980,7 +4403,30 @@
    "AT-c51": "Restaurant skit, \"Dimaag lagana naa pade\" (Intellon)",
    "AT-c52": "RO technician arrives with an anniversary gift",
    "AT-c53": "\"RO wastes 2-3 glasses\": bucket test and the 300 TDS rule",
-   "AT-c54": "Wall fan as a gift for mum's kitchen"
+   "AT-c54": "Wall fan as a gift for mum's kitchen",
+   "AT-c55": "Mixer grinder card, \"See it before you buy it\"",
+   "AT-c56": "\"Still thinking about the Atomberg Mixer Grinder?\"",
+   "AT-c57": "Intellon, \"India's 1st Adaptive Water Purifier*\", 2-year warranty, no AMC",
+   "AT-c58": "\"Don't buy this mixer grinder if you're not ready for compliments\"",
+   "AT-c59": "Statue with a phone, \"5000 rupees AMC every year\" post",
+   "AT-c60": "Intellon, \"See every detail. Live. And up close.\"",
+   "AT-c61": "\"Why should you choose a BLDC mixer grinder?\" table",
+   "AT-c62": "Black ceiling fan and remote, no words",
+   "AT-c63": "\"Apne yaar ki shaadi hai... par gift abhi tak baaki hai?\"",
+   "AT-c64": "Althea, \"When fruit costs this much, make it count\"",
+   "AT-c65": "Intellon, \"Regular RO isn't built for water that changes\"",
+   "AT-c66": "Intellon \"Ask Me Anything\": cost after the 2-year warranty",
+   "AT-c67": "\"What's atomberg's really customer service like?\"",
+   "AT-c68": "Smart lock, \"5 levels of security\"",
+   "AT-c69": "Althea, \"Whole fruit to fresh juice in minutes\"",
+   "AT-c70": "\"Get Sil-batta like texture\" with a five-star review",
+   "AT-c71": "Zephyr, \"Blends right into your daily routine\"",
+   "AT-c72": "Zephyr, \"One of the safest nutriblenders in the market\"",
+   "AT-c73": "Intellon, \"India's 1st Adaptive Water Purifier*\", free live demo",
+   "AT-c74": "Intellon review, \"Excellent service\", 12k pincodes",
+   "AT-c75": "Althea packshot with no words",
+   "AT-c76": "Intellon, \"Stuck With Us for All the Right Reasons.\"",
+   "AT-c77": "Fan catalogue, white exhaust fan under ceiling-fan copy"
   },
   "B": {
    "QB-c01": "Woman reviews the Video Doorbell Pro",
@@ -4016,7 +4462,12 @@
    "QB-c31": "Q1000, one instead of three",
    "QB-c32": "Sunny room heaters, \"three problems\" test",
    "QB-c33": "\"10,000 ka\" purifier banter",
-   "QB-c34": "Purifier plus extra filter, \"Buy Once. Breathe Easy for 2 Years.\""
+   "QB-c34": "Purifier plus extra filter, \"Buy Once. Breathe Easy for 2 Years.\"",
+   "QB-c35": "\"2 Years of Clean Air. Zero Worries.\" with a family at home",
+   "QB-c36": "\"Pollution Is Back. You're Covered for 2 Years.\"",
+   "QB-c37": "Smart Door Lock Ultra, \"Unlock your door from anywhere with your phone\"",
+   "QB-c38": "\"Replace your existing doorbell in 30 minutes!\"",
+   "QB-c39": "\"Someone at the door? You'll know, wherever you are.\""
   }
  },
  "lean_rule": {
@@ -4027,7 +4478,7 @@
  "table_stakes": [],
  "now": {
   "A": {
-   "n": 42,
+   "n": 49,
    "ad_ids": [
     "29342897338735811",
     "1754539192680425",
@@ -4070,19 +4521,26 @@
     "1486010713665550",
     "1716525729972457",
     "2857852751252677",
-    "2412974019530909"
+    "1155894097412500",
+    "1700453278334466",
+    "2412974019530909",
+    "1851882092899427",
+    "4512475462348435",
+    "1655388552953989",
+    "4508923849437151",
+    "1129489633324731"
    ],
    "by_row": {
     "V2": 14,
     "V3": 12,
     "V1": 9,
-    "I2": 3,
+    "I2": 10,
     "I3": 2,
     "V4": 2
    }
   },
   "B": {
-   "n": 17,
+   "n": 20,
    "ad_ids": [
     "2390377878396506",
     "1522839056371623",
@@ -4095,17 +4553,20 @@
     "1852509459418276",
     "1835657900908613",
     "1573380394818838",
+    "1803739257598711",
+    "1012873784508088",
     "4450301535194720",
     "1140748798813160",
     "1697443892164420",
     "1457136399076624",
     "1785722476024970",
-    "952919071005083"
+    "952919071005083",
+    "2603090473538933"
    ],
    "by_row": {
     "V1": 11,
     "V3": 1,
-    "I2": 1,
+    "I2": 4,
     "V2": 2,
     "V4": 2
    }
@@ -4113,14 +4574,15 @@
  },
  "launches": {
   "A": {
-   "2026-03": 1,
-   "2026-04": 2,
+   "2026-03": 3,
+   "2026-04": 4,
    "2026-05": 4,
-   "2026-06": 4,
-   "2026-08": 8,
-   "2026-09": 5,
-   "2026-10": 4,
-   "2026-11": 8,
+   "2026-06": 8,
+   "2026-07": 1,
+   "2026-08": 10,
+   "2026-09": 11,
+   "2026-10": 9,
+   "2026-11": 15,
    "2026-12": 41
   },
   "B": {
@@ -4130,28 +4592,28 @@
    "2025-11": 6,
    "2026-06": 2,
    "2026-08": 4,
-   "2026-09": 4,
-   "2026-10": 13,
-   "2026-11": 10,
+   "2026-09": 5,
+   "2026-10": 14,
+   "2026-11": 13,
    "2026-12": 10
   }
  },
  "creatives": {
   "A": {
-   "ads": 77,
-   "versions": 92,
+   "ads": 106,
+   "versions": 128,
    "video_ads": 71,
    "videos": 66,
-   "image_ads": 6,
-   "images": 6
+   "image_ads": 35,
+   "images": 29
   },
   "B": {
-   "ads": 55,
-   "versions": 80,
+   "ads": 60,
+   "versions": 85,
    "video_ads": 42,
    "videos": 25,
-   "image_ads": 13,
-   "images": 9
+   "image_ads": 18,
+   "images": 14
   }
  },
  "clusters": {
@@ -4176,16 +4638,41 @@
     }
    },
    {
-    "from": "2026-08-07",
-    "to": "2026-08-11",
+    "from": "2026-06-09",
+    "to": "2026-06-12",
     "n": 6,
+    "ad_ids": [
+     "2196136394504676",
+     "1658006098825217",
+     "2229400957872551",
+     "3826703214143772",
+     "1322308182660958",
+     "3306463139525661"
+    ],
+    "peak": [
+     "2026-06-11",
+     3
+    ],
+    "products": {
+     "water_purifier": 2,
+     "mixer_grinder": 2,
+     "exhaust_fan": 1,
+     "ceiling_fan": 1
+    }
+   },
+   {
+    "from": "2026-08-07",
+    "to": "2026-08-17",
+    "n": 8,
     "ad_ids": [
      "1087130470664197",
      "1042770985156535",
      "1985720855406501",
      "2233034374286141",
      "28024802573817859",
-     "982554518140882"
+     "982554518140882",
+     "4505043589707988",
+     "1969923633722485"
     ],
     "peak": [
      "2026-08-08",
@@ -4193,18 +4680,20 @@
     ],
     "products": {
      "mixer_grinder": 4,
+     "water_purifier": 2,
      "pedestal_fan": 1,
      "wall_fan": 1
     }
    },
    {
     "from": "2026-09-08",
-    "to": "2026-09-09",
-    "n": 3,
+    "to": "2026-09-10",
+    "n": 4,
     "ad_ids": [
      "1847305846649162",
      "2607900756305385",
-     "1393478602160610"
+     "1393478602160610",
+     "2571147786638285"
     ],
     "peak": [
      "2026-09-08",
@@ -4212,7 +4701,67 @@
     ],
     "products": {
      "smart_lock": 2,
-     "water_purifier": 1
+     "water_purifier": 2
+    }
+   },
+   {
+    "from": "2026-09-17",
+    "to": "2026-09-17",
+    "n": 4,
+    "ad_ids": [
+     "1062084809957046",
+     "1748723459716297",
+     "1820644579124274",
+     "985790447890966"
+    ],
+    "peak": [
+     "2026-09-17",
+     4
+    ],
+    "products": {
+     "water_purifier": 4
+    }
+   },
+   {
+    "from": "2026-09-30",
+    "to": "2026-10-08",
+    "n": 6,
+    "ad_ids": [
+     "1106418838551921",
+     "1100991832415673",
+     "1098587432759678",
+     "903369339373221",
+     "1812135203416995",
+     "2416326155874013"
+    ],
+    "peak": [
+     "2026-10-08",
+     2
+    ],
+    "products": {
+     "smart_lock": 2,
+     "cold_press_juicer": 1,
+     "water_purifier": 1,
+     "mixer_grinder": 1,
+     "ceiling_fan": 1
+    }
+   },
+   {
+    "from": "2026-10-19",
+    "to": "2026-10-22",
+    "n": 3,
+    "ad_ids": [
+     "3985465295083487",
+     "1626222615635906",
+     "981592724989437"
+    ],
+    "peak": [
+     "2026-10-22",
+     2
+    ],
+    "products": {
+     "water_purifier": 2,
+     "mixer_grinder": 1
     }
    },
    {
@@ -4238,10 +4787,47 @@
     }
    },
    {
-    "from": "2026-12-02",
-    "to": "2026-12-10",
-    "n": 41,
+    "from": "2026-11-17",
+    "to": "2026-11-17",
+    "n": 3,
     "ad_ids": [
+     "1129489633324731",
+     "1655388552953989",
+     "4508923849437151"
+    ],
+    "peak": [
+     "2026-11-17",
+     3
+    ],
+    "products": {
+     "nutri_blender": 3
+    }
+   },
+   {
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "n": 3,
+    "ad_ids": [
+     "1851882092899427",
+     "4512475462348435",
+     "2412974019530909"
+    ],
+    "peak": [
+     "2026-11-25",
+     2
+    ],
+    "products": {
+     "cold_press_juicer": 2,
+     "water_purifier": 1
+    }
+   },
+   {
+    "from": "2026-11-30",
+    "to": "2026-12-10",
+    "n": 43,
+    "ad_ids": [
+     "1155894097412500",
+     "1700453278334466",
      "2857852751252677",
      "1716525729972457",
      "1056682517458166",
@@ -4296,6 +4882,7 @@
      "nutri_blender": 3,
      "wall_fan": 3,
      "cold_press_juicer": 3,
+     "ceiling_fan": 2,
      "catalogue_card": 2,
      "exhaust_fan": 1
     }
@@ -4359,21 +4946,22 @@
    {
     "from": "2026-09-22",
     "to": "2026-09-22",
-    "n": 4,
+    "n": 5,
     "ad_ids": [
      "1397233215855053",
      "1828691691913803",
      "2155291762071003",
+     "28995791390044388",
      "38686071964341789"
     ],
     "peak": [
      "2026-09-22",
-     4
+     5
     ],
     "products": {
+     "video_doorbell": 2,
      "security_camera": 2,
-     "air_purifier": 1,
-     "video_doorbell": 1
+     "air_purifier": 1
     }
    },
    {
@@ -4423,23 +5011,42 @@
     }
    },
    {
+    "from": "2026-11-11",
+    "to": "2026-11-11",
+    "n": 3,
+    "ad_ids": [
+     "1785722476024970",
+     "2603090473538933",
+     "952919071005083"
+    ],
+    "peak": [
+     "2026-11-11",
+     3
+    ],
+    "products": {
+     "video_doorbell": 3
+    }
+   },
+   {
     "from": "2026-11-16",
     "to": "2026-11-20",
-    "n": 5,
+    "n": 7,
     "ad_ids": [
      "1457136399076624",
      "1697443892164420",
      "1140748798813160",
      "4450301535194720",
-     "1573380394818838"
+     "1012873784508088",
+     "1573380394818838",
+     "1803739257598711"
     ],
     "peak": [
-     "2026-11-16",
-     2
+     "2026-11-20",
+     3
     ],
     "products": {
+     "air_purifier": 4,
      "dashcam": 2,
-     "air_purifier": 2,
      "security_camera": 1
     }
    },
@@ -4485,8 +5092,12 @@
      "number_claim": 1
     },
     "image": {
-     "callout": 4,
-     "visual_only": 2
+     "callout": 14,
+     "question": 6,
+     "problem": 6,
+     "visual_only": 5,
+     "number_claim": 2,
+     "social_proof": 2
     }
    },
    "B": {
@@ -4501,69 +5112,72 @@
      "number_claim": 1
     },
     "image": {
-     "callout": 12,
-     "question": 1
+     "callout": 15,
+     "question": 2,
+     "problem": 1
     }
    }
   },
   "offer": {
    "A": {
-    "none": 73,
+    "none": 101,
     "discount": 3,
-    "other": 1
+    "other": 1,
+    "free": 1
    },
    "B": {
     "none": 39,
-    "free": 9,
+    "free": 12,
     "price_from": 4,
+    "discount": 3,
     "emi_or_bundle": 1,
-    "other": 1,
-    "discount": 1
+    "other": 1
    }
   },
   "angle": {
    "A": {
-    "feature": 31,
-    "convenience_speed": 13,
+    "feature": 38,
+    "trust_safety": 19,
+    "convenience_speed": 16,
     "outcome": 13,
-    "quality_design": 9,
-    "trust_safety": 9,
+    "quality_design": 12,
+    "price_value": 6,
     "unclear": 1,
-    "price_value": 1
+    "identity": 1
    },
    "B": {
-    "feature": 19,
+    "feature": 21,
     "trust_safety": 12,
-    "convenience_speed": 11,
+    "convenience_speed": 12,
     "outcome": 10,
-    "quality_design": 2,
-    "price_value": 1
+    "price_value": 3,
+    "quality_design": 2
    }
   },
   "language": {
    "A": {
-    "hinglish": 51,
-    "english": 16,
+    "hinglish": 52,
+    "english": 44,
     "regional:tamil": 5,
     "regional:telugu": 3,
     "unclear": 2
    },
    "B": {
     "hinglish": 31,
-    "english": 24
+    "english": 29
    }
   },
   "production": {
    "A": {
     "phone_lofi": 40,
+    "designed_static": 37,
     "high_film": 15,
     "studio": 13,
-    "designed_static": 8,
     "ai_or_stock": 1
    },
    "B": {
+    "designed_static": 19,
     "phone_lofi": 14,
-    "designed_static": 14,
     "studio": 12,
     "high_film": 10,
     "ai_or_stock": 5
@@ -4571,26 +5185,26 @@
   },
   "face": {
    "A": {
-    "actor_model": 27,
+    "none": 42,
+    "actor_model": 30,
     "presenter": 23,
-    "none": 17,
-    "customer": 4,
+    "customer": 5,
     "character": 4,
     "creator": 2
    },
    "B": {
+    "actor_model": 20,
     "presenter": 20,
-    "actor_model": 18,
-    "none": 15,
+    "none": 18,
     "customer": 2
    }
   },
   "destination": {
    "A": {
-    "web": 77
+    "web": 106
    },
    "B": {
-    "web": 55
+    "web": 60
    }
   },
   "deadline": {
@@ -4612,11 +5226,11 @@
      2
     ],
     [
-     "ET-Fans-041-ABO-Focused-Location-Sales",
-     1
+     "ET-Fans-007-TOF-ASC-Broad-Purchase",
+     2
     ],
     [
-     "FB_PedestalFan_C01_TOF_ABO_Sales",
+     "ET-Fans-041-ABO-Focused-Location-Sales",
      1
     ]
    ],
@@ -4795,6 +5409,20 @@
      {
       "t": 71.2,
       "still": "videos/1768856481309545/still15_71.2s.jpg",
+      "spoken": ""
+     }
+    ]
+   },
+   {
+    "ad_id": "2416326155874013",
+    "row": "I2",
+    "idea": "AT-c68",
+    "score": 4.63,
+    "why": "",
+    "frames": [
+     {
+      "t": null,
+      "still": "images/2416326155874013.jpg",
       "spoken": ""
      }
     ]
@@ -6337,7 +6965,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 28
+    "all": 28,
+    "meme": 1
    },
    "product_key": "water_purifier",
    "city": null,
@@ -8800,6 +9429,1494 @@
    "product_key": "mixer_grinder",
    "city": null
   },
+  "3826703214143772": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "See it before you buy it",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c55",
+    "product": "Mixer grinder, live online demo",
+    "one_line": "A grey card shows a phone playing a mixer demo with three question bubbles and asks the viewer to join the live demo now.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 183,
+   "versions": 1,
+   "start_date": "2026-06-11",
+   "link": "https://www.facebook.com/ads/library/?id=3826703214143772",
+   "still": "images/3826703214143772.jpg",
+   "hook_text": "See it before you buy it",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 2
+   },
+   "product_key": "mixer_grinder",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "2229400957872551": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Still thinking about the Atomberg Mixer Grinder?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c56",
+    "product": "Mixer grinder, live online demo",
+    "one_line": "A landscape card asks if you are still thinking about the Atomberg mixer grinder and offers a live online demo shown on a phone.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 183,
+   "versions": 1,
+   "start_date": "2026-06-11",
+   "link": "https://www.facebook.com/ads/library/?id=2229400957872551",
+   "still": "images/2229400957872551.jpg",
+   "hook_text": "Still thinking about the Atomberg Mixer Grinder?",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 3
+   },
+   "product_key": "mixer_grinder",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "28098474333186217": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "India's 1st Adaptive Water Purifier*",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c57",
+    "product": "Intellon water purifier, 2-year warranty, no AMC",
+    "one_line": "A square card says India's 1st Adaptive Water Purifier, with a 2-year all-inclusive warranty and no AMC needed even after warranty.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 77,
+   "versions": 2,
+   "start_date": "2026-09-25",
+   "link": "https://www.facebook.com/ads/library/?id=28098474333186217",
+   "still": "images/28098474333186217.jpg",
+   "hook_text": "India's 1st Adaptive Water Purifier*",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Order now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 4
+   },
+   "product_key": "water_purifier",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "1062084809957046": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "India's 1st Adaptive Water Purifier*",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c57",
+    "product": "Intellon water purifier, 2-year warranty, no AMC",
+    "one_line": "A square card says India's 1st Adaptive Water Purifier, with a 2-year all-inclusive warranty and no AMC needed even after warranty.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 85,
+   "versions": 1,
+   "start_date": "2026-09-17",
+   "link": "https://www.facebook.com/ads/library/?id=1062084809957046",
+   "still": "images/1062084809957046.jpg",
+   "hook_text": "India's 1st Adaptive Water Purifier*",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Order now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 5
+   },
+   "product_key": "water_purifier",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "1815499553189360": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Don't buy this mixer grinder if you're not ready for compliments",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c58",
+    "product": "Zenova mixer grinder, four vessels",
+    "one_line": "A blurred-kitchen card tells viewers not to buy the Zenova mixer grinder unless they are ready for compliments.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 233,
+   "versions": 2,
+   "start_date": "2026-04-22",
+   "link": "https://www.facebook.com/ads/library/?id=1815499553189360",
+   "still": "images/1815499553189360.jpg",
+   "hook_text": "Don't buy this mixer grinder if you're not ready for compliments",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 6
+   },
+   "product_key": "mixer_grinder",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "1078778181562285": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "I am just sick and tired of paying 5000 RUPEES EVERY. SINGLE. YEAR. just for renewing the AMC for my water purifier!!!!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c59",
+    "product": "Intellon water purifier, no AMC",
+    "one_line": "A card shows a statue taking a selfie under a post complaining about paying 5000 rupees a year for a water purifier AMC.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 77,
+   "versions": 3,
+   "start_date": "2026-09-25",
+   "link": "https://www.facebook.com/ads/library/?id=1078778181562285",
+   "still": "images/1078778181562285.jpg",
+   "hook_text": "I am just sick and tired of paying 5000 RUPEES EVERY. SINGLE. YEAR. just for renewing the AMC for my water purifier!!!!",
+   "headline": "Atomberg Technologies",
+   "body": "Not all water needs RO purification. Atomberg Intellon checks your water’s TDS levels and activates RO only when required - saving water, preserving essential minerals, and extending filter life.",
+   "link_description": "2-year warranty. No AMC. Only pay for what you need",
+   "cta": "Order now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 7
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "1231545602386215": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "I am just sick and tired of paying 5000 RUPEES EVERY. SINGLE. YEAR. just for renewing the AMC for my water purifier!!!!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c59",
+    "product": "Intellon water purifier, no AMC",
+    "one_line": "A card shows a statue taking a selfie under a post complaining about paying 5000 rupees a year for a water purifier AMC.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 263,
+   "versions": 1,
+   "start_date": "2026-03-23",
+   "link": "https://www.facebook.com/ads/library/?id=1231545602386215",
+   "still": "images/1231545602386215.jpg",
+   "hook_text": "I am just sick and tired of paying 5000 RUPEES EVERY. SINGLE. YEAR. just for renewing the AMC for my water purifier!!!!",
+   "headline": "Atomberg Technologies",
+   "body": "Not all water needs RO purification. Atomberg Intellon checks your water’s TDS levels and activates RO only when required - saving water, preserving essential minerals, and extending filter life.",
+   "link_description": "2-year warranty. No AMC. Only pay for what you need",
+   "cta": "Order now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 8
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "1658006098825217": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "See every detail. Live. And up close.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c60",
+    "product": "Intellon water purifier, live online demo",
+    "one_line": "A portrait card shows a smiling presenter behind a phone playing a live Intellon demo, with the line See every detail. Live. And up close.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 183,
+   "versions": 1,
+   "start_date": "2026-06-11",
+   "link": "https://www.facebook.com/ads/library/?id=1658006098825217",
+   "still": "images/1658006098825217.jpg",
+   "hook_text": "See every detail. Live. And up close.",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 9
+   },
+   "product_key": "water_purifier",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "1290968476423703": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Why should you choose a BLDC mixer grinder?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c61",
+    "product": "Zenova BLDC mixer grinder, comparison table",
+    "one_line": "A table card asks why choose a BLDC mixer grinder and ticks six features for the Zenova against crosses on five for ordinary motors.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 283,
+   "versions": 1,
+   "start_date": "2026-03-03",
+   "link": "https://www.facebook.com/ads/library/?id=1290968476423703",
+   "still": "images/1290968476423703.jpg",
+   "hook_text": "Why should you choose a BLDC mixer grinder?",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 10
+   },
+   "product_key": "mixer_grinder",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "1155894097412500": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c62",
+    "product": "BLDC ceiling fan with remote, product feed",
+    "one_line": "A white card shows a black ceiling fan and its remote with no words; the ad text promises a 5-star fan saving up to 65% on electricity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 11,
+   "versions": 1,
+   "start_date": "2026-11-30",
+   "link": "https://www.facebook.com/ads/library/?id=1155894097412500",
+   "still": "images/1155894097412500.jpg",
+   "hook_text": "Make the ceiling of your home more unique with Atomberg Fans, a perfect complement to your home.",
+   "headline": "",
+   "body": "Make the ceiling of your home more unique with Atomberg Fans, a perfect complement to your home.\n\nBring home a 5-star rated fan and save up to 65% on electricity.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ET-Fans-007-TOF-ASC-Broad-Purchase",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 11
+   },
+   "product_key": "ceiling_fan",
+   "city": null,
+   "unfilled": [
+    "headline"
+   ]
+  },
+  "1655388552953989": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Apne yaar ki shaadi hai... par gift abhi tak baaki hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "AT-c63",
+    "product": "Nutri blender with three jars, wedding gift",
+    "one_line": "A festive card shows a blue nutri blender in a gift box under a Hinglish line asking if the friend's wedding gift is still pending.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 24,
+   "versions": 1,
+   "start_date": "2026-11-17",
+   "link": "https://www.facebook.com/ads/library/?id=1655388552953989",
+   "still": "images/1655388552953989.jpg",
+   "hook_text": "Apne yaar ki shaadi hai... par gift abhi tak baaki hai?",
+   "headline": "Durable Jars Made for Daily Use",
+   "body": "If you use your nutriblender often, the difference shows up in the little things.\nBetter blending control. Better jars. Better everyday convenience.\nThat’s what makes Atomberg Zephyr a smarter choice than a basic nutriblender.",
+   "link_description": "More control over every blend, with jars designed to fit your everyday routine.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 12
+   },
+   "product_key": "nutri_blender",
+   "city": null
+  },
+  "1851882092899427": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "When fruit costs THIS MUCH, make it count",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c64",
+    "product": "Althea cold press juicer, yield and fruit cost",
+    "one_line": "A cream card shows a red juicer, a jug of juice and a tumbler of pulp under the line When fruit costs this much, make it count.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 16,
+   "versions": 1,
+   "start_date": "2026-11-25",
+   "link": "https://www.facebook.com/ads/library/?id=1851882092899427",
+   "still": "images/1851882092899427.jpg",
+   "hook_text": "When fruit costs THIS MUCH, make it count",
+   "headline": "Upgrade to Effortless Juicing with Atomberg",
+   "body": "🥤 Juicing made so easy, you’ll actually do it daily!\nWith Atomberg Althea Cold Press Juicer, enjoy:\n✔️ ⏱️ Low prep time with XL hopper – no chopping required\n✔️ 🙌 Hands-free juicing with Intelli Rev™\n✔️ 🧼 Easy cleaning for everyday convenience",
+   "link_description": "Buy Atomberg Althea Cold Press Juicer in Midnight Black for nutrient-rich juice. Enjoy quiet performance, 3-year warranty & free shipping.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 13
+   },
+   "product_key": "cold_press_juicer",
+   "city": null
+  },
+  "981592724989437": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Regular RO isn't built for water that changes",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c65",
+    "product": "Intellon adaptive RO water purifier",
+    "one_line": "A dark card shows the Intellon in a spotlight under the line Regular RO isn't built for water that changes, Adaptive RO is the smarter choice.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 50,
+   "versions": 2,
+   "start_date": "2026-10-22",
+   "link": "https://www.facebook.com/ads/library/?id=981592724989437",
+   "still": "images/981592724989437.jpg",
+   "hook_text": "Regular RO isn't built for water that changes",
+   "headline": "Why Settle for Regular RO?",
+   "body": "Your tap water quality isn't always in your control. But choosing the right purifier is. 💧\nAtomberg Intellon analyses changing source water conditions and adapts its purification process, helping retain essential minerals when RO isn't required.\nMake the smarter switch today!",
+   "link_description": "Shop Atomberg Intellon, India's first adaptive water purifier online. Experience RO, UV systems to ensure clean, safe drinking water. Get fast delivery & great prices!",
+   "cta": "Learn more",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 14
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "1626222615635906": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Regular RO isn't built for water that changes",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c65",
+    "product": "Intellon adaptive RO water purifier",
+    "one_line": "A dark card shows the Intellon in a spotlight under the line Regular RO isn't built for water that changes, Adaptive RO is the smarter choice.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 50,
+   "versions": 1,
+   "start_date": "2026-10-22",
+   "link": "https://www.facebook.com/ads/library/?id=1626222615635906",
+   "still": "images/1626222615635906.jpg",
+   "hook_text": "Regular RO isn't built for water that changes",
+   "headline": "Why Settle for Regular RO?",
+   "body": "Your tap water quality isn't always in your control. But choosing the right purifier is. 💧\nAtomberg Intellon analyses changing source water conditions and adapts its purification process, helping retain essential minerals when RO isn't required.\nMake the smarter switch today!",
+   "link_description": "Shop Atomberg Intellon, India's first adaptive water purifier online. Experience RO, UV systems to ensure clean, safe drinking water. Get fast delivery & great prices!",
+   "cta": "Learn more",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 15
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "1969923633722485": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "After the 2-year warranty ends, how much will Intellon actually cost me to maintain?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c66",
+    "product": "Intellon water purifier, cost after warranty",
+    "one_line": "A story-shaped card asks what Intellon will cost to maintain after the 2-year warranty and answers: no fixed AMC, pay only for the part that needs it.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 116,
+   "versions": 1,
+   "start_date": "2026-08-17",
+   "link": "https://www.facebook.com/ads/library/?id=1969923633722485",
+   "still": "images/1969923633722485.jpg",
+   "hook_text": "After the 2-year warranty ends, how much will Intellon actually cost me to maintain?",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 16
+   },
+   "product_key": "water_purifier",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "3437176126420787": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "What's atomberg's really customer service like?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c67",
+    "product": "Intellon water purifier, customer service",
+    "one_line": "A pale blue story card asks what atomberg's customer service is really like and invites the viewer to swipe to customer voices.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 241,
+   "versions": 2,
+   "start_date": "2026-04-14",
+   "link": "https://www.facebook.com/ads/library/?id=3437176126420787",
+   "still": "images/3437176126420787.jpg",
+   "hook_text": "What's atomberg's really customer service like?",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 17
+   },
+   "product_key": "water_purifier",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "1748723459716297": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "What's atomberg's really customer service like?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c67",
+    "product": "Intellon water purifier, customer service",
+    "one_line": "A pale blue story card asks what atomberg's customer service is really like and invites the viewer to swipe to customer voices.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 85,
+   "versions": 1,
+   "start_date": "2026-09-17",
+   "link": "https://www.facebook.com/ads/library/?id=1748723459716297",
+   "still": "images/1748723459716297.jpg",
+   "hook_text": "What's atomberg's really customer service like?",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 18
+   },
+   "product_key": "water_purifier",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "2416326155874013": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "5 levels of security",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c68",
+    "product": "Smart lock, five bolts",
+    "one_line": "A 9:16 card shows a smart lock on an open door beside a giant 5 and the line 5 levels of security; the ad text says 5 deadbolts.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 64,
+   "versions": 2,
+   "start_date": "2026-10-08",
+   "link": "https://www.facebook.com/ads/library/?id=2416326155874013",
+   "still": "images/2416326155874013.jpg",
+   "hook_text": "5 levels of security",
+   "headline": "Maximize security with 5 deadbolts",
+   "body": "Atomberg Smart Lock uses 5 deadbolts that lock deep into the frame, giving your home a level of protection a regular lock can't match.",
+   "link_description": "",
+   "cta": "See details",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 19
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "1812135203416995": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "5 levels of security",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c68",
+    "product": "Smart lock, five bolts",
+    "one_line": "A 9:16 card shows a smart lock on an open door beside a giant 5 and the line 5 levels of security; the ad text says 5 deadbolts.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 64,
+   "versions": 1,
+   "start_date": "2026-10-08",
+   "link": "https://www.facebook.com/ads/library/?id=1812135203416995",
+   "still": "images/1812135203416995.jpg",
+   "hook_text": "5 levels of security",
+   "headline": "Maximize security with 5 deadbolts",
+   "body": "Atomberg Smart Lock uses 5 deadbolts that lock deep into the frame, giving your home a level of protection a regular lock can't match.",
+   "link_description": "",
+   "cta": "See details",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 20
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "1027665253528422": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Whole fruit to fresh juice in minutes",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c69",
+    "product": "Althea cold press juicer, big hopper",
+    "one_line": "A cream card shows whole carrots and beetroot in the Althea hopper under the line Whole fruit to fresh juice in minutes.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 148,
+   "versions": 1,
+   "start_date": "2026-07-16",
+   "link": "https://www.facebook.com/ads/library/?id=1027665253528422",
+   "still": "images/1027665253528422.jpg",
+   "hook_text": "Whole fruit to fresh juice in minutes",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 21
+   },
+   "product_key": "cold_press_juicer",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "1098587432759678": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Get Sil-batta like texture with Coarse Mode",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c70",
+    "product": "Zenova mixer grinder, Coarse Mode",
+    "one_line": "A card pairs a five-star quote about grandmother-style chutney with the headline Get Sil-batta like texture and a red Zenova mixer.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 68,
+   "versions": 1,
+   "start_date": "2026-10-04",
+   "link": "https://www.facebook.com/ads/library/?id=1098587432759678",
+   "still": "../compare/atomberg-vs-qubo/redacted/1098587432759678.jpg",
+   "hook_text": "Get Sil-batta like texture with Coarse Mode",
+   "headline": "Get Silbatta like texture with Coarse Mode™ on Atomberg",
+   "body": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures, enhanced safety, and a sleek, modern look!\n\n✨ Coarse Mode™ – Perfect textures for chutneys, masalas & dips\n🛡 Advanced Safety Features – No accidental spills, no auto-restarts after power cuts\n💨 Sleek & Ventless Design – Compact, easy to clean & fits any kitchen\n⚡ Powerful BLDC Motor – Energy-efficient yet high-performance grinding\n\nElevate your cooking game today! Shop Now.",
+   "link_description": "Grind turmeric, masalas & coffee beans effortlessly with a 550W mixer grinder. Unique coarse mode for silbatta-like texture, 4 jars, BLDC motor. Order online.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 22
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "4508923849437151": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Blends right into your daily routine",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c71",
+    "product": "Zephyr nutri blender, daily use",
+    "one_line": "A tall card shows a blue nutri blender with a smoothie, chutney and ground coffee jars under the line Blends right into your daily routine.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 24,
+   "versions": 1,
+   "start_date": "2026-11-17",
+   "link": "https://www.facebook.com/ads/library/?id=4508923849437151",
+   "still": "images/4508923849437151.jpg",
+   "hook_text": "Blends right into your daily routine",
+   "headline": "Durable Jars Made for Daily Use",
+   "body": "If you use your nutriblender often, the difference shows up in the little things.\nBetter blending control. Better jars. Better everyday convenience.\nThat’s what makes Atomberg Zephyr a smarter choice than a basic nutriblender.",
+   "link_description": "More control over every blend, with jars designed to fit your everyday routine.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 23
+   },
+   "product_key": "nutri_blender",
+   "city": null
+  },
+  "1106418838551921": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "When fruit costs THIS MUCH, make it count",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c64",
+    "product": "Althea cold press juicer, yield and fruit cost",
+    "one_line": "A cream card shows a red juicer, a jug of juice and a tumbler of pulp under the line When fruit costs this much, make it count.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 72,
+   "versions": 1,
+   "start_date": "2026-09-30",
+   "link": "https://www.facebook.com/ads/library/?id=1106418838551921",
+   "still": "images/1106418838551921.jpg",
+   "hook_text": "When fruit costs THIS MUCH, make it count",
+   "headline": "Upgrade to Effortless Juicing with Atomberg",
+   "body": "🥤 Juicing made so easy, you’ll actually do it daily!\nWith Atomberg Althea Cold Press Juicer, enjoy:\n✔️ ⏱️ Low prep time with XL hopper – no chopping required\n✔️ 🙌 Hands-free juicing with Intelli Rev™\n✔️ 🧼 Easy cleaning for everyday convenience",
+   "link_description": "Buy Atomberg Althea Cold Press Juicer in Midnight Black for nutrient-rich juice. Enjoy quiet performance, 3-year warranty & free shipping.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 24
+   },
+   "product_key": "cold_press_juicer",
+   "city": null
+  },
+  "1129489633324731": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "One of the safest nutriblenders in the market",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c72",
+    "product": "Zephyr nutri blender, safety features",
+    "one_line": "A sunlit card shows a black blender full of fruit and nuts under One of the safest nutriblenders in the market, with three safety features.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 24,
+   "versions": 1,
+   "start_date": "2026-11-17",
+   "link": "https://www.facebook.com/ads/library/?id=1129489633324731",
+   "still": "images/1129489633324731.jpg",
+   "hook_text": "One of the safest nutriblenders in the market",
+   "headline": "Durable Jars Made for Daily Use",
+   "body": "Blend with more confidence every day.\nAtomberg Zephyr combines versatile blending with thoughtful safety features like Jar-lock Detection, 1-minute Auto Cut-off and No Auto-Restart.",
+   "link_description": "Multiple built-in safety features for more confident everyday use.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 25
+   },
+   "product_key": "nutri_blender",
+   "city": null
+  },
+  "3306463139525661": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "India's 1st Adaptive Water Purifier*",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c73",
+    "product": "Intellon water purifier, free live demo",
+    "one_line": "A 9:16 card shows the Intellon on a kitchen wall under India's 1st Adaptive Water Purifier, a 2-year warranty and no AMC, with a free live demo button.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 182,
+   "versions": 1,
+   "start_date": "2026-06-12",
+   "link": "https://www.facebook.com/ads/library/?id=3306463139525661",
+   "still": "images/3306463139525661.jpg",
+   "hook_text": "India's 1st Adaptive Water Purifier*",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 26
+   },
+   "product_key": "water_purifier",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "2571147786638285": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "social_proof",
+    "hook_text": "Excellent service",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c74",
+    "product": "Intellon water purifier, service coverage",
+    "one_line": "A photo card of a woman filling a glass from an Intellon carries a five-star quote that says Atomberg services 12k pincodes.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 92,
+   "versions": 1,
+   "start_date": "2026-09-10",
+   "link": "https://www.facebook.com/ads/library/?id=2571147786638285",
+   "still": "images/2571147786638285.jpg",
+   "hook_text": "Excellent service",
+   "headline": "Reliable Service, Wherever You Are",
+   "body": "Worried about service after buying? Atomberg service is available across 12,000+ pincodes, so support is never too far away.",
+   "link_description": "Shop Atomberg Intellon, India's first adaptive water purifier online. Experience RO, UV systems to ensure clean, safe drinking water. Get fast delivery & great prices!",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 27
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "4512475462348435": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c75",
+    "product": "Althea cold press juicer",
+    "one_line": "A white catalogue photo shows a black cold press juicer with beetroot juice, bitter gourd juice and coconut milk, with no words.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 16,
+   "versions": 1,
+   "start_date": "2026-11-25",
+   "link": "https://www.facebook.com/ads/library/?id=4512475462348435",
+   "still": "images/4512475462348435.jpg",
+   "hook_text": "Upgrade to Cold Press Juicing",
+   "headline": "Upgrade to Cold Press Juicing",
+   "body": "Why is everyone switching to this cold press juicer?\nBecause it finally solves the daily struggle:\n✅ No prep — drop in whole fruits, no chopping needed\n✅ Easy assembly — ready in seconds, no fuss\n✅ Rinses clean in seconds\n✅ High quality juice — more nutrition, better taste",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 28
+   },
+   "product_key": "cold_press_juicer",
+   "city": null
+  },
+  "4505043589707988": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "social_proof",
+    "hook_text": "Stuck With Us for All the Right Reasons.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c76",
+    "product": "Intellon water purifier, four reviews",
+    "one_line": "A kitchen card lists four five-star one-line reviews around an Intellon under the line Stuck With Us for All the Right Reasons.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 119,
+   "versions": 1,
+   "start_date": "2026-08-14",
+   "link": "https://www.facebook.com/ads/library/?id=4505043589707988",
+   "still": "images/4505043589707988.jpg",
+   "hook_text": "Stuck With Us for All the Right Reasons.",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 29
+   },
+   "product_key": "water_purifier",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "1700453278334466": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c77",
+    "product": "Fan catalogue, exhaust fan card, ceiling-fan copy",
+    "one_line": "A white card shows an exhaust fan over ad text that sells BLDC ceiling fans with a 65% saving, up to ₹1500 a year and 3 times longer on an inverter.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 11,
+   "versions": 1,
+   "start_date": "2026-11-30",
+   "link": "https://www.facebook.com/ads/library/?id=1700453278334466",
+   "still": "images/1700453278334466.jpg",
+   "hook_text": "Make the ceiling of your home more unique with Atomberg Fans, a perfect complement to your home.",
+   "headline": "",
+   "body": "Make the ceiling of your home more unique with Atomberg Fans, a perfect complement to your home.\nBring home a 5-star rated fan and save up to 65% on electricity.\n✅ 𝐒𝐚𝐯𝐞𝐬 𝐮𝐩 𝐭𝐨 ₹𝟏𝟓𝟎𝟎 𝐩𝐞𝐫 𝐘𝐞𝐚𝐫\n✅ 𝐋𝐨𝐧𝐠𝐞𝐫 𝐁𝐥𝐚𝐝𝐞 𝐒𝐩𝐚𝐧\n✅ 𝐑𝐮𝐧𝐬 𝟑 𝐭𝐢𝐦𝐞𝐬 𝐥𝐨𝐧𝐠𝐞𝐫 𝐨𝐧 𝐚𝐧 𝐢𝐧𝐯𝐞𝐫𝐭𝐞𝐫\n\nOrder yours Today.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ET-Fans-007-TOF-ASC-Broad-Purchase",
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 30
+   },
+   "product_key": "ceiling_fan",
+   "city": null,
+   "unfilled": [
+    "headline"
+   ]
+  },
   "1859211195067641": {
    "brand": "B",
    "medium": "video",
@@ -9150,7 +11267,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 7
+    "all": 7,
+    "meme": 1
    },
    "product_key": "security_bundle",
    "city": null
@@ -9202,7 +11320,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 8
+    "all": 8,
+    "meme": 2
    },
    "product_key": "smart_lock",
    "city": null,
@@ -9257,7 +11376,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 9
+    "all": 9,
+    "meme": 3
    },
    "product_key": "smart_lock",
    "city": null,
@@ -9312,7 +11432,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 10
+    "all": 10,
+    "meme": 4
    },
    "product_key": "smart_lock",
    "city": null,
@@ -9419,7 +11540,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 12
+    "all": 12,
+    "meme": 5
    },
    "product_key": "smart_lock",
    "city": null,
@@ -9471,7 +11593,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 13
+    "all": 13,
+    "meme": 6
    },
    "product_key": "smart_lock",
    "city": null,
@@ -9574,7 +11697,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 15
+    "all": 15,
+    "meme": 8
    },
    "product_key": "smart_lock",
    "city": null,
@@ -9627,7 +11751,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 16
+    "all": 16,
+    "meme": 9
    },
    "product_key": "smart_lock",
    "city": null,
@@ -9782,7 +11907,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 19
+    "all": 19,
+    "meme": 12
    },
    "product_key": "smart_lock",
    "city": null,
@@ -9943,7 +12069,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 22
+    "all": 22,
+    "meme": 11
    },
    "product_key": "smart_lock",
    "city": null
@@ -9991,7 +12118,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 23
+    "all": 23,
+    "meme": 10
    },
    "product_key": "smart_lock",
    "city": null
@@ -10138,7 +12266,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 26
+    "all": 26,
+    "meme": 13
    },
    "product_key": "security_camera",
    "city": null
@@ -11498,7 +13627,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 19
+    "all": 19,
+    "meme": 7
    },
    "product_key": "air_purifier",
    "city": null
@@ -11604,6 +13734,265 @@
    },
    "product_key": "air_purifier",
    "city": null
+  },
+  "1803739257598711": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "2 Years of Clean Air. Zero Worries.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c35",
+    "product": "Qubo Q450 air purifier plus extra filter combo",
+    "one_line": "A dim family living room card shows a purifier plus an extra filter under 2 Years of Clean Air. Zero Worries. and says save up to ₹3,000 when you buy both.",
+    "script_twin": null,
+    "offer_also": [
+     "emi_or_bundle"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 21,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1803739257598711",
+   "still": "images/1803739257598711.jpg",
+   "hook_text": "2 Years of Clean Air. Zero Worries.",
+   "headline": "Qubo Air Purifier + Extra Filter Combo",
+   "body": "Pollution is back. You're covered for 2 years. Get a Qubo Air Purifier with True HEPA 13 filtration, plus an extra filter. Save up to ₹3,000 when you buy both.",
+   "link_description": "Qubo Q450 compact smart air purifier with True HEPA H13 filtration, removing 99.99% of pollutants. Affordable, app-controlled clean air for small rooms.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 14
+   },
+   "product_key": "air_purifier",
+   "city": null
+  },
+  "1012873784508088": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Pollution Is Back.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c36",
+    "product": "Qubo Q450 air purifier plus extra filter combo",
+    "one_line": "A dark smoky card shows a purifier plus an extra filter under Pollution Is Back. You're Covered for 2 Years. and says save up to ₹3,000 when you buy both.",
+    "script_twin": null,
+    "offer_also": [
+     "emi_or_bundle"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 21,
+   "versions": 1,
+   "start_date": "2026-11-20",
+   "link": "https://www.facebook.com/ads/library/?id=1012873784508088",
+   "still": "images/1012873784508088.jpg",
+   "hook_text": "Pollution Is Back.",
+   "headline": "Qubo Air Purifier + Extra Filter Combo",
+   "body": "Pollution is back. You're covered for 2 years. Get a Qubo Air Purifier with True HEPA 13 filtration, plus an extra filter. Save up to ₹3,000 when you buy both.",
+   "link_description": "Qubo Q450 compact smart air purifier with True HEPA H13 filtration, removing 99.99% of pollutants. Affordable, app-controlled clean air for small rooms.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 15
+   },
+   "product_key": "air_purifier",
+   "city": null
+  },
+  "2613032559162528": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Unlock your door from anywhere with your phone",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c37",
+    "product": "Qubo Smart Door Lock Ultra, remote unlock",
+    "one_line": "A dark wood door card shows a lock and a phone with an Unlock button under Unlock your door from anywhere with your phone.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 51,
+   "versions": 1,
+   "start_date": "2026-10-21",
+   "link": "https://www.facebook.com/ads/library/?id=2613032559162528",
+   "still": "images/2613032559162528.jpg",
+   "hook_text": "Unlock your door from anywhere with your phone",
+   "headline": "Qubo Smart Door Locks by Hero Group",
+   "body": "This isn't just a lock upgrade. It's a complete home security upgrade. 🔐\nThe Qubo Smart Door Lock comes with -\n✅ Free shipping\n✅ Free installation\n✅ COD available\nYour home deserves the best lock. And right now it's at its best price.",
+   "link_description": "Qubo Ultra Wi-Fi Smart Door Lock – India's most advanced smart lock with inbuilt Wi-Fi, electric mortise, and 8 ways to unlock.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 16
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "2603090473538933": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Replace your existing doorbell in 30 minutes!",
+    "offer": "free",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c38",
+    "product": "Qubo video doorbell, 30-minute swap",
+    "one_line": "A black card shows a video doorbell and says replace your existing doorbell in 30 minutes, with free installation and no damage or wiring.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 30,
+   "versions": 1,
+   "start_date": "2026-11-11",
+   "link": "https://www.facebook.com/ads/library/?id=2603090473538933",
+   "still": "images/2603090473538933.jpg",
+   "hook_text": "Replace your existing doorbell in 30 minutes!",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Order now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 17
+   },
+   "product_key": "video_doorbell",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
+  },
+  "28995791390044388": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Someone at the door? You'll know, wherever you are.",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c39",
+    "product": "Qubo video doorbell, visitor video call",
+    "one_line": "A dark portrait card shows a doorbell and an incoming visitor video call on a phone under Someone at the door? You'll know, wherever you are.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 80,
+   "versions": 1,
+   "start_date": "2026-09-22",
+   "link": "https://www.facebook.com/ads/library/?id=28995791390044388",
+   "still": "images/28995791390044388.jpg",
+   "hook_text": "Someone at the door? You'll know, wherever you are.",
+   "headline": "",
+   "body": "(catalogue placeholder, no text)",
+   "link_description": "",
+   "cta": "Order now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 18
+   },
+   "product_key": "video_doorbell",
+   "city": null,
+   "unfilled": [
+    "headline",
+    "body",
+    "link_description"
+   ]
   }
  },
  "rerun": null

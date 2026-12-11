@@ -1,8 +1,12 @@
 """Pair-local fixes to comparison.json after compute.py and first_view.py (run by build.sh; no shared tool is changed).
 Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md step 6, RUBRIC.md line 17):
-1. Unfilled catalogue placeholders. 13 ads carry "{{product.name}}" as headline, "{{product.brand}}" as ad text and/or "{{product.description}}" as link text.
+1. Unfilled catalogue placeholders. 30 ads (17 Atomberg, 13 Qubo; 11 Dec refresh) carry "{{product.name}}" as headline,
+   "{{product.brand}}" as ad text and/or "{{product.description}}" as link text; 15 Atomberg catalogue cards carry nothing else.
    A placeholder is dropped; an ad left with no text at all shows "(catalogue placeholder, no text)" in its ad text panel.
-   Opening lines already come from the ad's own first line (hook_text), so none is a placeholder.
+   Opening lines come from the words on the image or the ad's own first line (hook_text); two Atomberg fan feed ads
+   (AT-c62, AT-c77) had "{{product.name}}" as hook_text, which becomes the first line of their ad text.
+4. (11 Dec) A reviewer's handle printed beside a small photo inside one Atomberg card (AT-c70, 1098587432759678): the page
+   shows a copy with that header blurred (redacted/1098587432759678.jpg in this folder), so no name sits beside a face.
 2. A person's name beside a face. Six Qubo air-purifier ads print a tech expert's name in their ad text, which tagged them
    face "celebrity_named"; nothing on screen ties that name to the face shown and the page never identifies a person from
    a face, so they are set to "actor_model" and the name is shown as [name] everywhere. Two spoken first names (a skit's
@@ -52,7 +56,16 @@ for k, a in ads.items():
         fixed_ph += 1
         if not (a["headline"] or "").strip() and not (a["body"] or "").strip():
             a["body"] = NONE_TEXT
-assert fixed_ph == 13, fixed_ph
+assert fixed_ph == 30, fixed_ph
+for k, a in ads.items():
+    if "{{" in (a.get("hook_text") or ""):
+        assert k in ("1155894097412500", "1700453278334466"), k
+        a["hook_text"] = first_line(a["body"])
+
+# 4. Name beside a face inside a card
+assert ads["1098587432759678"]["still"] == "images/1098587432759678.jpg"
+assert (Path(__file__).resolve().parent / "redacted" / "1098587432759678.jpg").exists()
+ads["1098587432759678"]["still"] = "../compare/atomberg-vs-qubo/redacted/1098587432759678.jpg"
 
 # 2. Names beside faces
 named = [k for k, a in ads.items() if a["tags"].get("face") == "celebrity_named"]
