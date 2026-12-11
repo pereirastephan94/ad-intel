@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Blends right into your daily routine",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c71",
+    "product": "Zephyr nutri blender, daily use",
+    "one_line": "A tall card shows a blue nutri blender with a smoothie, chutney and ground coffee jars under the line Blends right into your daily routine.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

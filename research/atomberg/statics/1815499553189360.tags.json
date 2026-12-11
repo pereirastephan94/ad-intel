@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Don't buy this mixer grinder if you're not ready for compliments",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c58",
+    "product": "Zenova mixer grinder, four vessels",
+    "one_line": "A blurred-kitchen card tells viewers not to buy the Zenova mixer grinder unless they are ready for compliments.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

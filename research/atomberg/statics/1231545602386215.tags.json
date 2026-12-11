@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "I am just sick and tired of paying 5000 RUPEES EVERY. SINGLE. YEAR. just for renewing the AMC for my water purifier!!!!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c59",
+    "product": "Intellon water purifier, no AMC",
+    "one_line": "A card shows a statue taking a selfie under a post complaining about paying 5000 rupees a year for a water purifier AMC.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

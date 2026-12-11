@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "When fruit costs THIS MUCH, make it count",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c64",
+    "product": "Althea cold press juicer, yield and fruit cost",
+    "one_line": "A cream card shows a red juicer, a jug of juice and a tumbler of pulp under the line When fruit costs this much, make it count.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

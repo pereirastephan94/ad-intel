@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c77",
+    "product": "Fan catalogue, exhaust fan card, ceiling-fan copy",
+    "one_line": "A white card shows an exhaust fan over ad text that sells BLDC ceiling fans with a 65% saving, up to ₹1500 a year and 3 times longer on an inverter.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

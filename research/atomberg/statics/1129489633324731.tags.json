@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "One of the safest nutriblenders in the market",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c72",
+    "product": "Zephyr nutri blender, safety features",
+    "one_line": "A sunlit card shows a black blender full of fruit and nuts under One of the safest nutriblenders in the market, with three safety features.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

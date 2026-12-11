@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "social_proof",
+    "hook_text": "Stuck With Us for All the Right Reasons.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c76",
+    "product": "Intellon water purifier, four reviews",
+    "one_line": "A kitchen card lists four five-star one-line reviews around an Intellon under the line Stuck With Us for All the Right Reasons.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

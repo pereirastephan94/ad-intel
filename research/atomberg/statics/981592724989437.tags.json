@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Regular RO isn't built for water that changes",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c65",
+    "product": "Intellon adaptive RO water purifier",
+    "one_line": "A dark card shows the Intellon in a spotlight under the line Regular RO isn't built for water that changes, Adaptive RO is the smarter choice.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Apne yaar ki shaadi hai... par gift abhi tak baaki hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "AT-c63",
+    "product": "Nutri blender with three jars, wedding gift",
+    "one_line": "A festive card shows a blue nutri blender in a gift box under a Hinglish line asking if the friend's wedding gift is still pending.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

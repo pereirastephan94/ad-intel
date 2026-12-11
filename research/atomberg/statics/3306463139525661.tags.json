@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "India's 1st Adaptive Water Purifier*",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c73",
+    "product": "Intellon water purifier, free live demo",
+    "one_line": "A 9:16 card shows the Intellon on a kitchen wall under India's 1st Adaptive Water Purifier, a 2-year warranty and no AMC, with a free live demo button.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

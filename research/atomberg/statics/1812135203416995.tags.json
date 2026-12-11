@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "5 levels of security",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c68",
+    "product": "Smart lock, five bolts",
+    "one_line": "A 9:16 card shows a smart lock on an open door beside a giant 5 and the line 5 levels of security; the ad text says 5 deadbolts.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

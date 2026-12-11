@@ -3,15 +3,15 @@
   "items": [
    [
     "Intellon adaptive RO water purifier",
-    16
+    29
    ],
    [
     "Smart BLDC ceiling fans",
-    7
+    9
    ],
    [
     "Zenova BLDC mixer grinder (incl. Zenova Fresh)",
-    24
+    29
    ],
    [
     "Renesa BLDC pedestal fan",
@@ -26,12 +26,12 @@
     2
    ],
    [
-    "SL 1 smart lock",
-    2
+    "Atomberg smart lock (SL 1)",
+    4
    ],
    [
     "Zephyr nutri blender",
-    3
+    6
    ],
    [
     "Velza hand blender",
@@ -39,14 +39,14 @@
    ],
    [
     "Althea cold-press juicer",
-    3
+    7
    ],
    [
     "Catalogue cards, product not named",
     2
    ]
   ],
-  "note": "Zenova mixer grinders (including the Zenova Fresh juicer model) carry 24 of 77 ads, the Intellon 16, pedestal fans 8 and the Velza hand blender 6; fans together are 21 and kitchen appliances (Zenova, Zephyr, Velza, Althea, catalogue cards: 38) lead. The Althea cold-press juicer (3 ads, 2026-12-09) is new. Only two ads show a price, on a phone order screen (Zenova, ₹7,399, 38% off); the only other figure near a price is the 15K a couple debate in an Althea ad."
+  "note": "The Intellon and the Zenova mixer grinders carry 29 of 106 ads each, ahead of ceiling fans (9), pedestal fans (8), the Althea juicer (7), the Velza and Zephyr (6 each), the smart lock (4) and wall fans (4). The 29 ads added on 11 Dec are all image ads, 14 of them for the Intellon (service, AMC and live-demo cards), so cost of ownership and service are now the most repeated Intellon messages. No ad, old or new, states a price; the nearest figures are the Zenova order screen at ₹7,399 (38% off) in two videos, the 15K a couple debate in an Althea video and the ₹5000 AMC complaint in one card."
  },
  "series": [
   {
@@ -178,6 +178,69 @@
     "2412974019530909"
    ],
    "note": "Four Intellon ads lead with different promises: no thinking, zero maintenance for two years, less drain water with a 300 TDS rule, and city water quality."
+  },
+  {
+   "name": "Live demo invitations",
+   "ads": [
+    "3826703214143772",
+    "2229400957872551",
+    "1658006098825217",
+    "3306463139525661"
+   ],
+   "note": "Four catalogue cards started on 2026-06-11 and 2026-06-12 invite viewers to a live online demo of the mixer grinder (two cards) or the Intellon (two cards); no card gives a time, and the site shows Join Demo buttons."
+  },
+  {
+   "name": "Intellon AMC and service cards",
+   "ads": [
+    "1078778181562285",
+    "1231545602386215",
+    "1969923633722485",
+    "2571147786638285",
+    "4505043589707988",
+    "3437176126420787",
+    "1748723459716297",
+    "28098474333186217",
+    "1062084809957046",
+    "3306463139525661"
+   ],
+   "note": "Ten image ads, from 2026-03-23 to 2026-10-22, repeat one idea: no AMC, a 2-year warranty and reachable service, told through a complaint post, a question sticker, review quotes and a customer-service lead-in."
+  },
+  {
+   "name": "Same file in two ads",
+   "ads": [
+    "28098474333186217",
+    "1062084809957046",
+    "1078778181562285",
+    "1231545602386215",
+    "1851882092899427",
+    "1106418838551921",
+    "981592724989437",
+    "1626222615635906",
+    "3437176126420787",
+    "1748723459716297",
+    "2416326155874013",
+    "1812135203416995"
+   ],
+   "note": "Six images each run in two ads started on different dates, up to 186 days apart; the duplicates carry different copy counts and platform lists but the same picture."
+  },
+  {
+   "name": "Althea image set",
+   "ads": [
+    "1851882092899427",
+    "1106418838551921",
+    "1027665253528422",
+    "4512475462348435"
+   ],
+   "note": "Four more Althea juicer ads (2026-07-16 to 2026-11-25) added to the three video ads of December: a cost-of-fruit headline, a hopper cutaway, a wordless pack shot and a feature tick list in the ad text."
+  },
+  {
+   "name": "Zephyr and gift blender cards",
+   "ads": [
+    "1655388552953989",
+    "4508923849437151",
+    "1129489633324731"
+   ],
+   "note": "Three Zephyr image ads started 2026-11-17 share one landing page; one picture is a wedding-gift scene, one a daily-routine kitchen and one a safety feature list."
   }
  ],
  "contradictions": [
@@ -311,6 +374,61 @@
    "ads": [
     "2857852751252677",
     "2412974019530909"
+   ]
+  },
+  {
+   "text": "The Zephyr ads' ad text and headline (\"Durable Jars Made for Daily Use\") sit over a wedding-gift card in one ad, a daily-routine card in another and a safety-feature card in a third; only the second fits the text.",
+   "ads": [
+    "1655388552953989",
+    "4508923849437151",
+    "1129489633324731"
+   ]
+  },
+  {
+   "text": "The Althea link description names Midnight Black and a 3-year warranty with free shipping, while one card shows a red-orange juicer; the page offers Midnight Black and Sunset Orange, says 2 + 1 years (the third year needs registration) and shows no free shipping.",
+   "ads": [
+    "1851882092899427",
+    "1106418838551921"
+   ]
+  },
+  {
+   "text": "The smart lock card says 5 levels of security while the headline and text say 5 deadbolts; the SL 1 title says 5 stainless steel bolts and the landing collection page names only a manual deadbolt.",
+   "ads": [
+    "2416326155874013",
+    "1812135203416995"
+   ]
+  },
+  {
+   "text": "The Intellon cards say \"No AMC required, even after warranty\" and \"No AMC\", while the site says no fixed AMC but parts are paid for, with a worst case of about ₹4,000 once in 2 years.",
+   "ads": [
+    "28098474333186217",
+    "1062084809957046",
+    "3306463139525661"
+   ]
+  },
+  {
+   "text": "A review card says Atomberg covers 12k pincodes for service; the Intellon page read says 12,000+ Intellon users in Hyderabad and a delivery pincode check, and no service-pincode count.",
+   "ads": [
+    "2571147786638285"
+   ]
+  },
+  {
+   "text": "The fan catalogue ad text claims a saving of up to ₹1500 a year, a longer blade span and \"runs 3 times longer on an inverter\" over a white exhaust fan picture; the ceiling-fan page says BLDC fans work on inverter power with no 3 times figure.",
+   "ads": [
+    "1700453278334466",
+    "1155894097412500"
+   ]
+  },
+  {
+   "text": "The Zenova comparison table shows ordinary mixers cannot chop, run hands-free or be sleek and safe, and gives no test; the Zenova page lists those features for the Zenova without claiming others lack them.",
+   "ads": [
+    "1290968476423703"
+   ]
+  },
+  {
+   "text": "The Zephyr card names \"One of the safest nutriblenders in the market\" with no asterisk, while the site title carries one on the same words.",
+   "ads": [
+    "1129489633324731"
    ]
   }
  ]

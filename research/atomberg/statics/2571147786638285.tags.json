@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "social_proof",
+    "hook_text": "Excellent service",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c74",
+    "product": "Intellon water purifier, service coverage",
+    "one_line": "A photo card of a woman filling a glass from an Intellon carries a five-star quote that says Atomberg services 12k pincodes.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

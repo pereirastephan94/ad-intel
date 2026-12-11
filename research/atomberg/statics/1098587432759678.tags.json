@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Get Sil-batta like texture with Coarse Mode",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c70",
+    "product": "Zenova mixer grinder, Coarse Mode",
+    "one_line": "A card pairs a five-star quote about grandmother-style chutney with the headline Get Sil-batta like texture and a red Zenova mixer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}
