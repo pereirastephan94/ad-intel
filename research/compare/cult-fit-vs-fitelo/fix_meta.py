@@ -4,7 +4,7 @@ Usage: python3 fix_meta.py <comparison.json>
 
 1. First 30 of the all-ads view. Fitelo's ads.json records the rank of the 3 Dec relevance-ordered all-ads view under
    sample_views "all", the same key as the 19 Nov default-order all-ads view, so compute.py's top30_all mixes ranks 1
-   to 30 of two different views. (The 11 Dec keyword search is recorded as sample_views "keyword" and does not mix in.) The 19 Nov view is the ads whose sample_views hold "all" together with "video" or
+   to 30 of two different views. (The two 11 Dec keyword searches are recorded as sample_views "keyword" and do not mix in.) The 19 Nov view is the ads whose sample_views hold "all" together with "video" or
    "meme" (30 ads); the 3 Dec view's ads hold "all" alone (30 ads, all started 1 to 3 Dec). This sets
    meta.brands.B.top30_all from the 19 Nov view only, which is what the page's "first 30" line means.
 2. Pull dates. The two brands were pulled on different days (Cult.fit 19 and 20 Nov; Fitelo 19 Nov, 23 Nov, 3 Dec and 11 Dec),
@@ -31,9 +31,9 @@ c["meta"]["brands"]["B"]["top30_all"] = {"video": sum(1 for m in med.values() if
 c["meta"]["snapshot_note"] = ("The page date is Fitelo's last pull; Cult.fit was last pulled on 20 November, "
                               "so ads it started after that are not in the sample.")
 c["meta"]["days_note"] = ("each ad is counted to its own pull date (Cult.fit and Fitelo's first 34 to 20 November, "
-                          "24 Fitelo image ads to 23 November, 30 to 3 December and Fitelo's newest 30 to 11 December).")
-c["meta"]["order_note"] = ("The sample follows the Library's default order, and for Fitelo's 60 newest ads its relevance order "
-                           "(30 of them from a search for the word \"your\"), not impressions.")
+                          "24 Fitelo image ads to 23 November, 30 to 3 December and Fitelo's newest 50 to 11 December).")
+c["meta"]["order_note"] = ("The sample follows the Library's default order, and for 60 of Fitelo's newest ads its relevance order "
+                           "(30 of them from a search for the word \"your\"; 20 more came from a search for \"the\" in the default order), not impressions.")
 c["meta"]["order_method"] = ("The default and relevance orders are the Library's own and are not documented, so neither is a "
                              "ranking by impressions or spend.")
 p.write_text(json.dumps(c, indent=1, ensure_ascii=False))

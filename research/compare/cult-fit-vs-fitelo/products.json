@@ -75,22 +75,22 @@
    },
    {
     "key": "plans_money_back",
-    "claim": "No money-back offer on the pages read; the terms say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price",
+    "claim": "No money-back offer on the pages read (11 Dec); the terms say Fitelo \"claims no Guarantee of results\" and keep a non-refundable fee of 40% of the plan price",
     "url": "https://fitelo.co/terms-conditions/"
    },
    {
     "key": "smart_scale",
-    "claim": "\"A scale that reads more than weight\", part of the programme; no price, warranty or BIA claim on fitelo.co, and the store page was refused",
+    "claim": "\"A scale that reads more than weight\", part of the programme; no price (₹949, ₹960 or ₹999 in the ads), version, metric count, rating, warranty or BIA claim on fitelo.co (re-read 11 Dec), and the store page was refused",
     "url": "https://fitelo.co/"
    },
    {
     "key": "body_map_review",
-    "claim": "The BodyMap test, \"100+ parameters\", listed as included in the app; no ₹199 price on the pages read",
+    "claim": "The BodyMap test \"takes 2 minutes\", counts \"100+ parameters\" and is listed as included in the app; no ₹199 price and no 30-minute review on the pages read",
     "url": "https://fitelo.co/"
    },
    {
     "key": "health_plans",
-    "claim": "PCOS, thyroid, diabetes, after pregnancy, menopause and weight gain programmes",
+    "claim": "PCOS, thyroid, diabetes, after pregnancy, menopause and weight gain programmes; health plans \"start showing results in as little as 100 days\"; no \"reversed\" or 30-day claim",
     "url": "https://fitelo.co/services/plans-overview/"
    }
   ]
@@ -273,7 +273,27 @@
   "1342611761292873": "smart_scale",
   "4769930746562039": "plans_per_month",
   "1533852281974871": "plans_per_month",
-  "1663088048606271": "coaching_cashback"
+  "1663088048606271": "coaching_cashback",
+  "3358973224311193": "coaching_cashback",
+  "2973283006377132": "coaching_cashback",
+  "1497903715806029": "coaching_no_offer",
+  "1162492456181198": "coaching_no_offer",
+  "1205945098658688": "coaching_no_offer",
+  "1688368072797079": "plans_money_back",
+  "1848289789851160": "plans_money_back",
+  "944394641687812": "body_map_review",
+  "1707353754160665": "coaching_cashback",
+  "1205162661843867": "plans_per_month",
+  "1094818710232952": "plans_per_month",
+  "2662469660845342": "plans_per_month",
+  "1479177427728865": "plans_per_month",
+  "1469878795317774": "coaching_cashback",
+  "1666542261852259": "body_map_review",
+  "1918956622616399": "coaching_cashback",
+  "2193363178212994": "body_map_review",
+  "1766138788026622": "coaching_cashback",
+  "1139379422429614": "smart_scale",
+  "2381802932575655": "smart_scale"
  },
  "cities": {
   "2404800830259411": "Mall Road, Amritsar",

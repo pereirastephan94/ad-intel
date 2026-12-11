@@ -6,7 +6,7 @@ The page never identifies anyone from a face, and RUBRIC.md line 17 asks that no
 These stills print a customer's, presenter's or public figure's name next to a person (a caption, a lower-third, a
 review card, a possessive line over a man holding the scale, the payee line on prop cheques). Each copy blurs only
 that band; boxes are fractions of the image (x0, y0, x1, y1), read from a gridded view of every Fitelo still the page
-uses (11 Dec 2026). Output: research/compare/cult-fit-vs-fitelo/redacted/<still path with / as _>. research/fitelo is not changed.
+uses (11 Dec 2026; the four new ones from the 138-ad pull the same day). Output: research/compare/cult-fit-vs-fitelo/redacted/<still path with / as _>. research/fitelo is not changed.
 """
 from pathlib import Path
 
@@ -44,6 +44,11 @@ BOX = {
     "videos/2209155616678455/still02_1s.jpg": [(0.07, 0.63, 0.47, 0.685)],  # c48 lower-third
     "videos/3379887592211321/still02_1s.jpg": [(0.09, 0.67, 0.72, 0.72)],  # c11 lower-third
     "videos/992641457088867/still02_1s.jpg": [(0.14, 0.64, 0.72, 0.695)],  # c09 lower-third
+    # 11 Dec second pass (138 ads): four new stills print a name beside a face
+    "videos/1811251950165482/still02_1s.jpg": [(0.03, 0.70, 0.55, 0.76)],  # c89 lower-third name
+    "videos/2229149434646904/still02_1s.jpg": [(0.27, 0.38, 0.62, 0.435)],  # c93 payee on the cheque
+    "videos/1821874905746760/still02_1s.jpg": [(0.35, 0.27, 0.62, 0.32), (0.03, 0.76, 0.45, 0.825)],  # c90 payee and lower-third
+    "videos/2086251065372691/still02_1s.jpg": [(0.70, 0.65, 0.92, 0.70), (0.30, 0.865, 0.90, 0.945)],  # c91 name on the coat and on the desk plate
 }
 
 

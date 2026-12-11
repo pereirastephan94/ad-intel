@@ -12,7 +12,8 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    FT-c14, FT-c22) have their transcript and frame lines blanked and count 0 words a minute. Two Fitelo films with a
    short spoken end (FT-c46, FT-c50) keep it but lose the machine's "Music" label. The 11 Dec pull adds three silent
    films (FT-c72 and FT-c73, text over music; FT-c83, a song under photos).
-4. Names printed inside stills (11 Dec rebuild, RUBRIC.md line 17). 29 Fitelo stills print a name beside a face (caption,
+4. Names printed inside stills (11 Dec rebuild, RUBRIC.md line 17). 33 Fitelo stills (29, plus four from the 138-ad pull: c89's lower-third,
+   the payees on c90's and c93's cheques with c90's lower-third, and c91's coat and desk plate) print a name beside a face (caption,
    lower-third, review card, a public figure's possessive line over the man holding the scale, payees on prop cheques).
    make_redacted.py writes copies with that band blurred to redacted/ in this folder; every ad still and standout frame
    that uses one of those files is pointed at the copy.
@@ -63,8 +64,9 @@ SILENT = {"1402061601673758",  # CF-c06
 
 
 def clean(txt):
-    txt = re.sub(r"\s*\((?:caption|captions|machine text)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
+    txt = re.sub(r"\s*\((?:caption|captions|machine text|first-pass)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
     txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt)
+    txt = txt.replace("[Name]", "[name]")
     txt = re.sub(r"\[(?!\?\]|name\])[^\]]*\]\s*", "", txt)  # write-up notes in brackets; keep [?] and [name]
     txt = re.sub(r"End card, no speech\.?", "", txt)
     return re.sub(r"\s{2,}", " ", txt.replace('"', "")).strip()
@@ -79,8 +81,16 @@ def reading(asset_dir):
     for line in (m.group(1) if m else "").splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")] if line.startswith("|") else []
         tm = TIME.match(cells[0]) if len(cells) >= 2 else None
-        if tm and cells[1] and cells[1].lower() not in ("english",) and not cells[1].startswith(("[caption", "(")):
-            rows.append((float(tm.group(1)), float(tm.group(2)), clean(cells[1])))
+        if tm and cells[1] and cells[1].lower() not in ("english",) and not cells[1].startswith(("[caption", "(", "[unclear")):
+            line = clean(cells[1])
+            if line.count("]") > line.count("["):  # a note's closing bracket left behind
+                line = re.sub(r"\s*\](?!.*\])", "", line).strip()
+            # A faint line the reading could only guess at (three or more [?], or under three words with one) is dropped,
+            # not printed as a script: "Aur baa[?] ... bhi [?]; [?] function mein [?]" (FT-c21), "Thank [?]".
+            unsure = line.count("[?]")
+            if unsure >= 3 or (unsure and len(line.replace("[?]", "").split()) < 3):
+                continue
+            rows.append((float(tm.group(1)), float(tm.group(2)), line))
     return rows
 
 
@@ -113,6 +123,13 @@ for side in "AB":
             if i > 0 and not f["spoken_repeat"] and f["spoken"] == prev:
                 f["spoken"] = ""
             prev = hit[0] if hit else ""
+# FT-c86 (1124882623422909): the opener's reading is a half-heard first pass ("lose 20 kg by New Year [?]"); its captions say
+# "Want to lose 20kg" and "Listen to his story", and the story from 3 to 35 s is captions with no speech (concepts.md). Use the captions.
+for a in ads.values():
+    if a.get("asset") == "1124882623422909":
+        t = a["transcript"]
+        assert t.startswith("lose 20 kg by New Year? Listen to his story. [?] "), t[:60]
+        a["transcript"] = "Want to lose 20kg? Listen to his story. " + t[len("lose 20 kg by New Year? Listen to his story. [?] "):]
 # CF-c10 (2474498146331108): its one spoken line is stamped 0 to 23.4 s by a first-pass transcript; breakdown.md says the
 # woman speaks it to the lens at about 15 s and the rest is captions, so only frames from 15 s to the end card carry it.
 for s in C["standouts"]["A"]:
@@ -125,7 +142,7 @@ for s in C["standouts"]["A"]:
 NAME = re.compile(
     r"\b(?:Milind Soman|Amanpreet Kaur|Amanpreet|Harpreet Kaur|Harpet Kaur|Harpreet|Harpet|Gurmeet Kaur|Gurmeet|"
     r"Ankita Chaturvedi|Ankita|Rupam Singh|Rupam|Kajal Shrougi|Kajal|Neha Tiwari|Gaurav Sharma|Gaurav|Divya Singh|Divya|"
-    r"Malika|Mallika|Nistha|Nishtha|Ummi|Vishal|Simran|Bhawana|Samarth|Dhruv|Satinder|Abir|Kanika|Sunita|Meera|Tekkal|"
+    r"Jasminder|Sharmila Das|Sharmila|Aarshdeep|Arshdeep|Dhruv Mahajan|Mahajan|Malika|Mallika|Nistha|Nishtha|Ummi|Vishal|Simran|Bhawana|Samarth|Dhruv|Satinder|Abir|Kanika|Sunita|Meera|Tekkal|"
     r"(?<=Meet )Bright|Rashi|Neha|Mac Singh|Ajay Pal Singh|Ajay|Santoor Mumma|Dhruv|Bhawana|Kanika|Amanpreet)\b", re.I)
 
 
