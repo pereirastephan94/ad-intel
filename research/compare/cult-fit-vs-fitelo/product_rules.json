@@ -1,12 +1,53 @@
 {
- "cultpass_elite": ["cultpass elite", "elite"],
- "cultpass_play": ["cultpass play", "play"],
- "cult_membership": ["cult membership", "cult group workouts", "group workouts"],
- "smart_scale": ["smart scale", "scale"],
- "body_map_review": ["body map"],
- "plans_money_back": ["money-back", "money back"],
- "plans_per_month": ["60 a day", "1800 a month", "₹1800 a month", "₹60 a day"],
- "plans_30_off": ["30% off"],
- "coaching_cashback": ["cashback", "10x", "5 lakh"],
- "coaching_no_offer": ["weight-loss", "weight loss", "diet plan", "diet coaching", "120-day", "consultation", "coaching"]
+ "cultpass_elite": [
+  "cultpass elite",
+  "elite"
+ ],
+ "cultpass_play": [
+  "cultpass play",
+  "play"
+ ],
+ "cult_membership": [
+  "cult membership",
+  "cult group workouts",
+  "group workouts"
+ ],
+ "smart_scale": [
+  "smart scale",
+  "scale"
+ ],
+ "body_map_review": [
+  "body map"
+ ],
+ "plans_money_back": [
+  "money-back",
+  "money back"
+ ],
+ "plans_per_month": [
+  "60 a day",
+  "1800 a month",
+  "₹1800 a month",
+  "₹60 a day",
+  "1800 rupees a month",
+  "60 rupees a day"
+ ],
+ "plans_30_off": [
+  "30% off"
+ ],
+ "coaching_cashback": [
+  "cashback",
+  "10x",
+  "5 lakh",
+  "5,00,000",
+  "prize"
+ ],
+ "coaching_no_offer": [
+  "weight-loss",
+  "weight loss",
+  "diet plan",
+  "diet coaching",
+  "120-day",
+  "consultation",
+  "coaching"
+ ]
 }

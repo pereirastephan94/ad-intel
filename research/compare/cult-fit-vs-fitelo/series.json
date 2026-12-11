@@ -1,5 +1,5 @@
 {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 88-ad concepts.md (all written up, 8 Dec 2026); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 118-ad concepts.md (all written up, 11 Dec 2026); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
  "A": [
   {
    "name": "Fitstart Days sale card",
@@ -73,51 +73,66 @@
  ],
  "B": [
   {
-   "name": "Customer story, same cashback end card",
+   "name": "Smart scale at ₹949 or ₹999",
    "ads": [
-    "1912200749756133",
-    "2996269977403566",
-    "4723519161196734",
-    "995872249468747",
-    "1836729131107152",
-    "1017982897981736",
-    "1116659684664030",
-    "1130303452837399",
-    "2219477718950780",
-    "2166915778033433",
-    "2148142946075233",
-    "29321645884190090",
-    "1130206799365682",
-    "1637013901394490",
-    "4832221937013486",
-    "1550858456795923",
-    "1146824311226546",
-    "1449280067157528",
-    "970142368900928"
+    "1033007776294158",
+    "925451983928233",
+    "926250147231507",
+    "2941541369549817",
+    "2008324226545509",
+    "1159228533346956",
+    "2210709843657576",
+    "1704313397820214",
+    "4625697561053252",
+    "2176968766517522",
+    "1165653799294332",
+    "1833633577751445",
+    "1555135999833343",
+    "1637217184752918",
+    "1199449746370711",
+    "1491370569593067",
+    "1551864863664470",
+    "1725020489349987",
+    "1203942995544297",
+    "1895033751734344",
+    "1890494279049372",
+    "2216206239012426",
+    "4721916248044282",
+    "2425973574607027",
+    "1137074425792518",
+    "1451401480488763",
+    "1765228005020158",
+    "1629588565635672",
+    "1720078146376373",
+    "1543513267834988",
+    "4534548140133698",
+    "2962450677487184",
+    "1814364119823195",
+    "1342611761292873"
    ],
-   "note": "Ten customer-story videos hand over to the same man in a Fitelo polo pointing at \"Lose weight, win 10X cashback\" and \"first 100 customers only\"; the ads do not name him."
+   "note": "34 ads in 26 ideas sell one scale; 24 of them started on 9 December, 19 at ₹949 and 5 at ₹999 in the same week, each against ₹4,999 or ₹5,000. The December ad text adds a \"2-Year Warranty\" and \"Dual Frequency BIA\" that no page read carries. Stock and time lines differ: \"this week\", \"3 days\", \"Only 50 Scales Left\", \"Only 200 scales left\", \"first 100\"."
   },
   {
-   "name": "Cashback cheque prop",
+   "name": "One scale script, many presenters",
    "ads": [
-    "1449280067157528",
-    "1912200749756133",
-    "2996269977403566",
-    "1637013901394490",
-    "1130206799365682",
-    "970142368900928",
-    "1146824311226546",
-    "1550858456795923",
-    "4723519161196734",
-    "995872249468747",
-    "1836729131107152",
-    "1017982897981736",
-    "1116659684664030",
-    "1130303452837399",
-    "2219477718950780",
-    "1685798322850756"
+    "1555135999833343",
+    "1637217184752918",
+    "1199449746370711",
+    "1725020489349987",
+    "1203942995544297",
+    "1895033751734344",
+    "1890494279049372",
+    "1137074425792518",
+    "1765228005020158",
+    "1629588565635672",
+    "1720078146376373",
+    "1543513267834988",
+    "4534548140133698",
+    "2962450677487184",
+    "1814364119823195",
+    "1342611761292873"
    ],
-   "note": "A collage of cheques stamped \"100 % CASHBACK OFFER\" (about ₹4,250 to ₹16,000) in eight videos, while the voice in all but one promises 10X."
+   "note": "Inside the scale set: 16 video ads started 9 December share one script (\"not a weighing scale\", step counter, AI food logger, 25 body parameters, then 5000 to 949). Five pairs run the same footage under a different first line: price against a question, a struck price against a New Year question, and others."
   },
   {
    "name": "Body Map Review at ₹199",
@@ -151,20 +166,55 @@
    "note": "Twenty-five ads in sixteen ideas sell a ₹199 Body Map Review, struck from ₹499 on all but two (one shows no was-price, one prints ₹499 as the price while its ad text says ₹199); 22 are images and 3 are December videos that end on the same ₹199 card. Twelve of the 22 images show the same grey-haired man in a Fitelo polo; the headline moves from \"10 kg in 90 days\" to \"15 kg in 120 days\" to a weight-loss blocker with no kilos."
   },
   {
-   "name": "Smart scale at ₹999 or ₹949",
+   "name": "Customer story, same cashback end card",
    "ads": [
-    "2941541369549817",
-    "1033007776294158",
-    "925451983928233",
-    "2008324226545509",
-    "2176968766517522",
-    "926250147231507",
-    "1159228533346956",
-    "2210709843657576",
-    "1704313397820214",
-    "4625697561053252"
+    "1912200749756133",
+    "2996269977403566",
+    "4723519161196734",
+    "995872249468747",
+    "1836729131107152",
+    "1017982897981736",
+    "1116659684664030",
+    "1130303452837399",
+    "2219477718950780",
+    "2166915778033433",
+    "2148142946075233",
+    "29321645884190090",
+    "1130206799365682",
+    "1637013901394490",
+    "4832221937013486",
+    "1550858456795923",
+    "1146824311226546",
+    "1449280067157528",
+    "970142368900928",
+    "1020780310493890",
+    "1663088048606271"
    ],
-   "note": "Eight ideas sell the same scale in 10 ads; eight say ₹999 against ₹4,999 or ₹5,000, a December video says ₹949, and one image shows no price. Stock and time lines differ: \"this week\", \"3 days\", \"Only 50 Scales Left\", \"Only 200 scales left\"."
+   "note": "Eleven customer-story videos (21 ads) hand over to the same man in a Fitelo polo pointing at \"Lose weight, win 10X cashback\" or \"win upto ₹5,00,000/-\" and \"first 100 customers only\"; the ads do not name him. Two joined on 9 December: a second ad on an October video and a cut of the nursing officer story with a prize card and no 10X."
+  },
+  {
+   "name": "Cashback cheque prop",
+   "ads": [
+    "1449280067157528",
+    "1912200749756133",
+    "2996269977403566",
+    "1637013901394490",
+    "1130206799365682",
+    "970142368900928",
+    "1146824311226546",
+    "1550858456795923",
+    "4723519161196734",
+    "995872249468747",
+    "1836729131107152",
+    "1017982897981736",
+    "1116659684664030",
+    "1130303452837399",
+    "2219477718950780",
+    "1685798322850756",
+    "1020780310493890",
+    "5070494383177886"
+   ],
+   "note": "A collage of cheques stamped \"100 % CASHBACK OFFER\" (about ₹4,250 to ₹16,000) in nine videos and 18 ads, while the voice in all but one promises 10X or a prize; two ads joined on 9 December."
   },
   {
    "name": "₹1800 a month image set",
@@ -187,9 +237,10 @@
     "1174228541777322",
     "1657016806438803",
     "1135138142616004",
-    "1134654099604572"
+    "1134654099604572",
+    "5070494383177886"
    ],
-   "note": "Seven December videos end on one card, \"India's No. 1 Weight loss plan, NOW STARTS @ ₹60 /DAY\", with the grey-haired man pointing, and an eighth on the same card at ₹1800 a month; none shows a was-price or a plan length. Five of the eight carry the 10X cashback ad text, which neither card mentions."
+   "note": "Eight videos end on one card, \"India's No. 1 Weight loss plan, NOW STARTS @ ₹60 /DAY\", with the grey-haired man pointing, and a ninth on the same card at ₹1800 a month; none shows a was-price or a plan length. The 9 December one is a silent photo story, \"SHE LOST 25 KG IN 90 DAYS\", under 10X cashback ad text that the card does not show."
   },
   {
    "name": "100% money back",
@@ -217,6 +268,14 @@
     "2166915778033433"
    ],
    "note": "A full-length photo with name, town and start weight and no after weight; two end on the identical \"up to 30% off\" card."
+  },
+  {
+   "name": "\"Lose up to 5 kg by New Year\" card",
+   "ads": [
+    "4769930746562039",
+    "1533852281974871"
+   ],
+   "note": "Two 9 December videos (an aunty skit and a crash-dieting list) end on a charcoal \"NEW YEAR, NEW ME PLAN\" card: up to 5 kg by New Year, from ₹1800 a month; one carries the 2-3 kg in 4 weeks small print on the same frames, the other none."
   }
  ]
 }

@@ -17,11 +17,11 @@
   "plans_money_back": "Plans with 100% money back"
  },
  "site": {
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-11",
   "A": [
    {
     "key": "cultpass_elite",
-    "claim": "Unlimited group classes, gyms and home workouts; 24-month pack ₹27,890 in Bangalore and Hyderabad (₹1,162 a month), ₹25,560 in Indore, ₹25,490 in Ahmedabad, ₹31,790 in Amritsar; offer: ₹3,000 off and a 1-month pause",
+    "claim": "Unlimited group classes, gyms and home workouts; on 11 Dec the 24-month pack is ₹28,750 in Bangalore and Hyderabad (₹1,198 a month), ₹26,350 in Ahmedabad, ₹26,420 in Indore, ₹32,650 in Amritsar; offer: Extra ₹2,200 off and a 1-month pause",
     "url": "https://www.cult.fit/fitness"
    },
    {
@@ -38,17 +38,17 @@
    },
    {
     "key": "cultpass_pro",
-    "claim": "Gyms plus 2 group classes a month; offer: ₹2,000 off and a 1-month pause; no price read",
+    "claim": "Gyms plus 2 group classes a month; offer on 11 Dec: Extra ₹1,700 off and 30 days of pause; no price read",
     "url": "https://www.cult.fit/fitness"
    },
    {
     "key": "home_workouts",
-    "claim": "cultpass HOME from ₹108 a month (24 months ₹2,599)",
+    "claim": "cultpass HOME from ₹108 a month (24 months ₹2,599, read 25 Nov); offer on 11 Dec: a ₹200 Amazon Pay gift card and 3 months extension",
     "url": "https://www.cult.fit/fitness/cultpass-live"
    },
    {
     "key": "weight_loss_coaching",
-    "claim": "cult Transform: a coach on WhatsApp and calls for fat loss and weight loss, no gym included; the live offer names Transform Plus (₹800 Amazon Pay gift card and a 1-month extension); no price read",
+    "claim": "cult Transform: a coach on WhatsApp and calls for fat loss and weight loss, no gym included; the 11 Dec offer names Transform Plus (₹800 Amazon Pay gift card and a 1-month extension); no price read",
     "url": "https://www.cult.fit/fitness"
    }
   ],
@@ -60,12 +60,12 @@
    },
    {
     "key": "coaching_cashback",
-    "claim": "The programme is on the site, but no 10X, 100% or up to ₹5 lakh cashback offer on any page read from 20 Nov to 8 Dec",
+    "claim": "The programme is on the site, but no 10X, 100% or up to ₹5 lakh offer on any page read from 20 Nov to 11 Dec",
     "url": "https://fitelo.co/"
    },
    {
     "key": "plans_per_month",
-    "claim": "The plans are on the site with no price; ₹60 a day and ₹1800 a month appear on no page read",
+    "claim": "The plans are on the site with no price; ₹60 a day and ₹1800 a month appear on no page read, nor \"up to 5 kg by New Year\"",
     "url": "https://fitelo.co/services/plans-overview/"
    },
    {
@@ -80,7 +80,7 @@
    },
    {
     "key": "smart_scale",
-    "claim": "\"A scale that reads more than weight\"; the store page did not load, no price on fitelo.co",
+    "claim": "\"A scale that reads more than weight\", part of the programme; no price, warranty or BIA claim on fitelo.co, and the store page was refused",
     "url": "https://fitelo.co/"
    },
    {
@@ -243,7 +243,37 @@
   "1669494814565492": "plans_per_month",
   "2363923857729146": "body_map_review",
   "1466743204926123": "body_map_review",
-  "1711257340655176": "body_map_review"
+  "1711257340655176": "body_map_review",
+  "1165653799294332": "smart_scale",
+  "1833633577751445": "smart_scale",
+  "1555135999833343": "smart_scale",
+  "1637217184752918": "smart_scale",
+  "1199449746370711": "smart_scale",
+  "1491370569593067": "smart_scale",
+  "1551864863664470": "smart_scale",
+  "1725020489349987": "smart_scale",
+  "1203942995544297": "smart_scale",
+  "1895033751734344": "smart_scale",
+  "1890494279049372": "smart_scale",
+  "2216206239012426": "smart_scale",
+  "4721916248044282": "smart_scale",
+  "2425973574607027": "smart_scale",
+  "1137074425792518": "smart_scale",
+  "1451401480488763": "smart_scale",
+  "1765228005020158": "smart_scale",
+  "1629588565635672": "smart_scale",
+  "1720078146376373": "smart_scale",
+  "1543513267834988": "smart_scale",
+  "4534548140133698": "smart_scale",
+  "2962450677487184": "smart_scale",
+  "1814364119823195": "smart_scale",
+  "1020780310493890": "coaching_cashback",
+  "5070494383177886": "plans_per_month",
+  "1573410945852512": "plans_30_off",
+  "1342611761292873": "smart_scale",
+  "4769930746562039": "plans_per_month",
+  "1533852281974871": "plans_per_month",
+  "1663088048606271": "coaching_cashback"
  },
  "cities": {
   "2404800830259411": "Mall Road, Amritsar",

@@ -10,7 +10,17 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
 3. Machine text over silent or music-only films. Cult.fit's CF-c06 trek montage (two machine words that match nothing on
    screen) and Fitelo's films whose breakdown.md says song lyrics or noise (FT-c04 both cuts, FT-c08, FT-c09, FT-c11,
    FT-c14, FT-c22) have their transcript and frame lines blanked and count 0 words a minute. Two Fitelo films with a
-   short spoken end (FT-c46, FT-c50) keep it but lose the machine's "Music" label.
+   short spoken end (FT-c46, FT-c50) keep it but lose the machine's "Music" label. The 11 Dec pull adds three silent
+   films (FT-c72 and FT-c73, text over music; FT-c83, a song under photos).
+4. Names printed inside stills (11 Dec rebuild, RUBRIC.md line 17). 29 Fitelo stills print a name beside a face (caption,
+   lower-third, review card, a public figure's possessive line over the man holding the scale, payees on prop cheques).
+   make_redacted.py writes copies with that band blurred to redacted/ in this folder; every ad still and standout frame
+   that uses one of those files is pointed at the copy.
+5. Roman-script readings (Stable Money vs Wint Wealth rebuild, COMPARE_RUNBOOK.md step 6). 31 video assets' machine
+   transcripts mix Devanagari or Urdu script with Roman text. Each video ad's script and each standout frame line is
+   taken from the timed Roman-script reading in its breakdown.md ("Script (verbatim)"); [?] marks a word the reading is
+   unsure of. Silent films (step 3) stay blank; a film whose reading has fewer than 3 timed lines keeps its transcript.
+   Runs before step 2, so names in the readings become [name] too.
 Usage: python3 post_compute.py <comparison.json>"""
 import json
 import re
@@ -41,12 +51,82 @@ for k, a in ads.items():
             a["body"] = NONE_TEXT
 assert fixed_ph == 19, fixed_ph
 
+# 5. Roman-script readings from breakdown.md (before the name pass)
+TIME = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*s?\s*$")
+NONLATIN = re.compile(r"[\u0600-\u06ff\u0900-\u097f]")
+DIRS = {"A": R / "cult-fit", "B": R / "fitelo"}
+SILENT = {"1402061601673758",  # CF-c06
+          "1395245032722226", "1515868296878053", "1711522106539363", "992641457088867",  # FT-c04 x2, FT-c08, FT-c09
+          "3379887592211321", "1453728330068962", "3900744233401468",  # FT-c11, FT-c14, FT-c22
+          "1631680115666414", "2209155616678455",  # FT-c47, FT-c48 (captions only)
+          "1184394750612779", "2356756761844083", "3289994264535092"}  # FT-c72, FT-c73, FT-c83 (11 Dec)
+
+
+def clean(txt):
+    txt = re.sub(r"\s*\((?:caption|captions|machine text)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
+    txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt)
+    txt = re.sub(r"\[(?!\?\]|name\])[^\]]*\]\s*", "", txt)  # write-up notes in brackets; keep [?] and [name]
+    txt = re.sub(r"End card, no speech\.?", "", txt)
+    return re.sub(r"\s{2,}", " ", txt.replace('"', "")).strip()
+
+
+def reading(asset_dir):
+    f = asset_dir / "breakdown.md"
+    if not f.exists():
+        return []
+    m = re.search(r"^## Script[^\n]*\n(.*?)(?=^## )", f.read_text(), re.S | re.M)
+    rows = []
+    for line in (m.group(1) if m else "").splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")] if line.startswith("|") else []
+        tm = TIME.match(cells[0]) if len(cells) >= 2 else None
+        if tm and cells[1] and cells[1].lower() not in ("english",) and not cells[1].startswith(("[caption", "(")):
+            rows.append((float(tm.group(1)), float(tm.group(2)), clean(cells[1])))
+    return rows
+
+
+read_cache = {}
+romanised = set()
+for k, a in ads.items():
+    if a["medium"] != "video" or not a.get("asset") or a["asset"] in SILENT:
+        continue
+    rows = read_cache.setdefault(a["asset"], reading(DIRS[a["brand"]] / "videos" / a["asset"]))
+    if len(rows) < 3:
+        continue
+    a["transcript"] = " ".join(r[2] for r in rows)
+    romanised.add(a["asset"])
+    assert not NONLATIN.search(a["transcript"]), a["asset"]
+assert not any(NONLATIN.search(a.get("transcript") or "") for a in ads.values() if a.get("asset") not in SILENT)
+for side in "AB":
+    for s in C["standouts"][side]:
+        a = ads[s["ad_id"]]
+        if a.get("asset") not in romanised:
+            continue
+        rows = read_cache[a["asset"]]
+        first_line, prev = None, None
+        for i, f in enumerate(s["frames"]):
+            tt = f.get("t")
+            hit = [r[2] for r in rows if tt is not None and r[0] <= tt < r[1] + 0.05]
+            f["spoken"] = hit[0] if hit else ""
+            if i == 0:
+                first_line = f["spoken"]
+            f["spoken_repeat"] = i > 0 and tt is not None and tt <= 3 and f["spoken"] == first_line
+            if i > 0 and not f["spoken_repeat"] and f["spoken"] == prev:
+                f["spoken"] = ""
+            prev = hit[0] if hit else ""
+# CF-c10 (2474498146331108): its one spoken line is stamped 0 to 23.4 s by a first-pass transcript; breakdown.md says the
+# woman speaks it to the lens at about 15 s and the rest is captions, so only frames from 15 s to the end card carry it.
+for s in C["standouts"]["A"]:
+    if ads[s["ad_id"]].get("asset") == "2474498146331108":
+        for f in s["frames"]:
+            f["spoken"] = "It's always fun to try new formats." if f.get("t") is not None and 15 <= f["t"] < 23.2 else ""
+            f["spoken_repeat"] = False
+
 # 2. Names beside faces
 NAME = re.compile(
     r"\b(?:Milind Soman|Amanpreet Kaur|Amanpreet|Harpreet Kaur|Harpet Kaur|Harpreet|Harpet|Gurmeet Kaur|Gurmeet|"
     r"Ankita Chaturvedi|Ankita|Rupam Singh|Rupam|Kajal Shrougi|Kajal|Neha Tiwari|Gaurav Sharma|Gaurav|Divya Singh|Divya|"
     r"Malika|Mallika|Nistha|Nishtha|Ummi|Vishal|Simran|Bhawana|Samarth|Dhruv|Satinder|Abir|Kanika|Sunita|Meera|Tekkal|"
-    r"(?<=Meet )Bright|Rashi|Neha)\b", re.I)
+    r"(?<=Meet )Bright|Rashi|Neha|Mac Singh|Ajay Pal Singh|Ajay|Santoor Mumma|Dhruv|Bhawana|Kanika|Amanpreet)\b", re.I)
 
 
 def unname(o, key=""):
@@ -55,17 +135,14 @@ def unname(o, key=""):
     if isinstance(o, list):
         return [unname(v, key) for v in o]
     if isinstance(o, str) and not o.startswith(("http", "data:")) and "url" not in key and key not in ("link", "still", "thumb"):
-        return NAME.sub("[name]", o)
+        return NAME.sub("[name]", o).replace("[celebrity name]", "[name]").replace("[named person]", "[name]")
     return o
 
 
 C = unname(C)
 ads = C["ads"]
 
-# 3. Machine text without speech
-SILENT = {"1402061601673758",  # CF-c06
-          "1395245032722226", "1515868296878053", "1711522106539363", "992641457088867",  # FT-c04 x2, FT-c08, FT-c09
-          "3379887592211321", "1453728330068962", "3900744233401468"}  # FT-c11, FT-c14, FT-c22
+# 3. Machine text without speech (SILENT is defined in step 5 above)
 MUSIC = {"1701773944816007", "2318592032258221"}  # FT-c50, FT-c46: spoken end kept
 LABEL = re.compile(r"\bMusic\b[\s,.]*")
 for k, a in ads.items():
@@ -100,7 +177,29 @@ for side, b in (("A", "cult-fit"), ("B", "fitelo")):
     for r, d in pc["by_row"].items():
         d["wpm"] = median(v for row_, v in vids.values() if row_ == r)
 
+# 4. Stills with a printed name beside a face
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from make_redacted import BOX, out_name  # noqa: E402
+red = 0
+used = set()
+for still in BOX:
+    assert (HERE / "redacted" / out_name(still)).exists(), still
+    new = "../compare/cult-fit-vs-fitelo/redacted/" + out_name(still)
+    for a in ads.values():
+        if a["brand"] == "B" and a.get("still") == still:
+            a["still"] = new
+            red += 1
+            used.add(still)
+    for s in C["standouts"]["B"]:
+        for f in s["frames"]:
+            if f.get("still") == still:
+                f["still"] = new
+                red += 1
+                used.add(still)
+assert used == set(BOX), set(BOX) - used
+
 blob = json.dumps(C, ensure_ascii=False)
 assert not NAME.search(blob) and "{{" not in blob
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: placeholders", fixed_ph, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
+print("post_compute: placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
