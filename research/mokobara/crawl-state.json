@@ -147,6 +147,9 @@
   },
   {
    "q": "PGP"
+  },
+  {
+   "q": "MBA"
   }
  ],
  "total": 73,
@@ -274,13 +277,13 @@
   "2026-12-11T14:25:32.081Z DONE: 75 unique ads of ~73",
   "2026-12-11T16:13:50.554Z view {\"q\":\"PGP\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
   "2026-12-11T16:13:50.558Z all reported ads collected",
-  "2026-12-11T16:13:50.558Z DONE: 75 unique ads of ~73"
+  "2026-12-11T16:13:50.558Z DONE: 75 unique ads of ~73",
+  "2026-12-11T17:58:18.879Z view {\"q\":\"MBA\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+  "2026-12-11T17:58:18.883Z all reported ads collected",
+  "2026-12-11T17:58:18.884Z DONE: 75 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "MBA"
-  },
   {
    "q": "undergraduate"
   },
@@ -494,6 +497,10 @@
   },
   {
    "q": "PGP",
+   "retry": 1
+  },
+  {
+   "q": "MBA",
    "retry": 1
   }
  ],
