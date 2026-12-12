@@ -1,0 +1,23 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Get monthly income from FDs",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c50",
+    "product": "Monthly payout FD",
+    "one_line": "A paper mini statement showing a \"+₹25,000 Monthly Payout from FDs\" against greyed EMI, rent and bills.",
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

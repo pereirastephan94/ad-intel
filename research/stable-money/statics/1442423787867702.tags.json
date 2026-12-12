@@ -1,0 +1,25 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "RD. The SIP your FD wished for",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c43",
+    "product": "Recurring deposit, up to 8.5% (text)",
+    "one_line": "A purple and green Venn diagram labels the recurring deposit as the overlap of SIP discipline and FD safety.",
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

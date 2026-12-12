@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Your account is ready. You're not.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c52",
+    "product": "Fixed deposit, up to 8.50% (Senior Citizen rate)",
+    "one_line": "A leather wallet with a gold coin under \"Your account is ready. You're not.\" sells FDs at up to 8.50%*, a Senior Citizen rate.",
+    "script_twin": null,
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

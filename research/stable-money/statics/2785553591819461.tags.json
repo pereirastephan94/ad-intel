@@ -1,0 +1,24 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Let your FD card pay you",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c56",
+    "product": "FD-backed credit card, 0.5% cashback on UPI",
+    "one_line": "A glowing purple card under \"Let your FD card pay you\" offers 0.5% cashback on UPI spends and a \"Get your FD card\" button.",
+    "script_twin": null,
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

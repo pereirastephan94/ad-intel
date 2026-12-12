@@ -1,6 +1,6 @@
 # Stable Money: concepts
 
-63 ads (60 video, 3 image) fall into 41 concepts. Counts are ads in ads.json whose `video_asset` equals the asset id (image ads count 1 each). A concept's count is the sum over its assets. Rules: same footage in another shape, length or end card is one concept; the same script performed by a different person is a new concept (linked by `script_twin`).
+92 ads (60 video, 32 image) fall into 60 concepts. Counts are ads in ads.json whose `video_asset` equals the asset id (image ads count 1 each). A concept's count is the sum over its assets. Rules: same footage in another shape, length or end card is one concept; the same script performed by a different person is a new concept (linked by `script_twin`).
 
 | Concept | Short name | Row | Assets or library ids | Ads | Idea |
 |---|---|---|---|---|---|
@@ -25,9 +25,9 @@
 | SM-c19 | Cafe presenter: FD gives lounge access | V1 | 4463581000622798 | 1 | A woman at a cafe table says an FD can bring a lifetime-free card with 8 free lounge visits. |
 | SM-c20 | Savings over 50,000 costs you | V1 | 922795270702177 | 1 | A woman says savings pay 2-3% and own-bank FDs 5-6%, so compare FDs on Stable Money for up to 8.5%. |
 | SM-c21 | Showroom friends: car paid by RD | V2 | 996386489755150 | 1 | Two friends outside a car showroom; one paid for his car with an RD that works like an SIP. |
-| SM-c22 | Static: 8 free lounge access | I1 | 1022650000551778 | 1 | Cream card, woman on a lounge sofa, "8 Free Airport Lounge Access" with cashback and FD rate stats. |
+| SM-c22 | Static: 8 free lounge access | I1 | 1022650000551778, 1111323598488251 | 2 | Cream card, woman in a lounge, "8 Free Airport Lounge Access" with cashback and FD rate stats (8.10% on one, "UP TO 8%" on the other). |
 | SM-c23 | Static: lounge scene in card frame | I2 | 2077379136540472 | 1 | Woman laughing in a lounge chair inside a card-shaped frame, stat row below, no headline. |
-| SM-c24 | Static: 8.10% FD-backed card | I1 | 948406311403969 | 1 | Dark card with a hand holding the purple card: "Earn 8.10% p.a. on FD-backed credit card" and 10 free lounge visits. |
+| SM-c24 | Static: 8.10% FD-backed card | I1 | 948406311403969, 1056270816909185, 2274454556659561 | 3 | Dark lounge background, hand holding the purple card: "Earn 8.10% p.a. on FD-backed credit card", with 10 free lounge visits (one), 8 (one) or no lounge line (one). |
 | SM-c25 | Presenter: "an underrated travel card" | V1 | 1160839086861874, 3697359953763351 | 2 | A man at a desk pitches an FD-backed card: 8 lounge visits with no minimum spend, 0 forex markup, lifetime free, issued against an FD earning 8.5%. |
 | SM-c26 | Salary notification: emergency fund in an FD | V1 | 1183035321241748, 2210117863212853 | 2 | A man says AI layoffs make a 6-month emergency fund vital, shows 2.5% savings against 8% FD on Rs 3 lakh, and pitches 8.5% FDs. |
 | SM-c27 | Bank-branch skit: FD laddering, 7% against 8.5% | V2 | 1297261589209873 | 1 | Two men in a bank branch: one wants three FDs, the other explains laddering, then the bank offers 7% while Stable Money gives 8.5%. |
@@ -45,6 +45,25 @@
 | SM-c39 | Barista: an empty cup never fills itself | V1 | 928433023531574 | 1 | A man in a cafe apron says savings never fill themselves, so use an RD, up to 8.3%, with pause and withdraw. |
 | SM-c40 | Woman: you know your salary, not where it went | V1 | 981718331522978 | 1 | A woman says invest before you spend; an RD is the SIP of fixed deposits, up to 8.3% in RBI regulated banks. |
 | SM-c41 | "Meet [name]": payday story, narrated | V2 | 984514247935543 | 1 | A narrated payday story of a labelled character who spends freely but books an RD, up to 8.5%, with pause and withdraw. |
+| SM-c42 | Static: gold trophy, 8.50% FD | I2 | 1043836498015685 | 1 | A gold trophy with a rupee coin under "Make your money's winning move", FD "up to 8.50%*". |
+| SM-c43 | Static: RD as the SIP your FD wished for | I2 | 1076011868200246, 1442423787867702, 1575689494312440 | 3 | A Venn diagram: SIP (disciplined, monthly) and FD (safe, fixed returns) overlap as RD; no rate on the image. |
+| SM-c44 | Static: customer quote, 8 lounge visits | I3 | 1751974699321326 | 1 | A quote card from "Vivek, 36, Mumbai": 8 lounge visits free, no spend slabs; first card of a carousel. |
+| SM-c45 | Static: card on a door key, 8 free domestic lounge | I1 | 1124540186888454 | 1 | "0 forex abroad. And before you fly, Get 8 free domestic lounge access" over a card hanging from a key in a door. |
+| SM-c46 | Static: "Your Credit Limit Earns" | I1 | 1130178269758626, 1568442998239332 | 2 | Two purple cards: "Your Credit Limit Earns up to 8.50%*" ("Most cards charge forex. This one charges 0.") or "8.10%*" ("This one pays you."). |
+| SM-c47 | Static: stick-figure meme, two moods | I2 | 1226402066224990, 1387786756536774 | 2 | "I have two moods: HEHE / NOT HEHE": a happy figure with the purple card, a sad one with "OTHER CARDS". |
+| SM-c48 | Static: crown over 8.50%, "Top FD rates in India" | I1 | 1360779826133616, 1843147880066782 | 2 | A gold crown over a giant 8.50% with 100% digital booking and DICGC cover; square and 9:16 cuts. |
+| SM-c49 | Static: dream car dial, RD 8.30% | I2 | 1366823842229905 | 1 | "Stop waiting for a bonus to get your dream car", a "MONEY SAVED" dial and "Lock in RD at 8.30% today". |
+| SM-c50 | Static: mini statement, monthly FD income | I2 | 1407983828075104 | 1 | A bank slip with "+₹25,000 Monthly Payout from FDs" under "Get monthly income from FDs". |
+| SM-c51 | Static: "Skip the line" airport walk | I2 | 1453015220310707 | 1 | A woman with the card as a shoulder bag walks past a queue; 8 free lounge visits, 0 fees, 0 forex, up to ₹4,000 off a first visa. |
+| SM-c52 | Static: wallet, "Your account is ready. You're not." | I2 | 1466546842036552, 29054333844192397 | 2 | A leather wallet and gold coin; FD "up to 8.50%*" and "Start Investing". |
+| SM-c53 | Static: wallet of notes, "The 0 figure" | I2 | 1603714778177648, 1983572202600853 | 2 | A wallet stuffed with foreign notes beside the card: 0 forex markup, 0 annual fee, 0 joining fee. |
+| SM-c54 | Static: 0 forex plus visa discount | I1 | 1844745619893714 | 1 | A man holds the card in an airport: "0 Forex Markup Plus Up to ₹4,000 off on first visa via Atlys". |
+| SM-c55 | Static: armchair of notes, FD 8.50% | I2 | 2238650030367038 | 1 | "Your money is ready when you are." with an app screen showing a 8.50% FD at one small finance bank. |
+| SM-c56 | Static: "Let your FD card pay you" | I2 | 2785553591819461 | 1 | A glowing purple card, 0.5% cashback on UPI spends, "Get your FD card". |
+| SM-c57 | Static: "Real Cash Rewards. No Useless Coins" | I2 | 29310959018535355 | 1 | A ₹500 note round the card, "UPI card that pays"; no rate on the image. |
+| SM-c58 | Static: "The only free credit card you need" | I2 | 3404012889759642 | 1 | Two hands hold the card under a blue sky; three green toggles for lounge, UPI cashback and "8.1% return on FD". |
+| SM-c59 | Static: pinching fingers, FD 8.50% | I2 | 40104116149175314 | 1 | "You're this close to... get up to 8.50%* p.a." with a "Book your FD" button between pinched fingers. |
+| SM-c60 | Static: bricks, RD 8.50% | I2 | 878936188242410 | 1 | "Brick By Brick. That's how wealth gets built. RD returns up to 8.50%* p.a." with three stamped bricks. |
 
 ## Series and recurring devices
 
@@ -66,6 +85,10 @@
 - **Month-end story, three cuts**: c29 is one script and speaker in a 43 s landscape cafe film, a 38 s cartoon-led cut and a 42 s square cut; the first ends on an app-store page showing 8.30%, the second on an RD end card.
 - **Long single take**: c36 runs 106 s as one car shot with captions, and only the last 7 s are the end card.
 - **Named character with a label**: c41 opens on "Meet [name]"; the performer is not named. Names that other December films caption or speak (c35, c38) are shown as [name] in the write-ups.
+- **Image campaign, July to November**: 29 image ads added in this pass, 24 different pictures. Sixteen sell the FD-backed card (c22, c24, c44 to c47, c51, c53, c54, c56 to c58), eight the FD (c42, c48, c50, c52, c55, c59) and five the RD (c43, c49, c60). The "AVAILABLE ON" store strip and the Shivalik Small Finance Bank Senior Citizen small print run across the FD and RD pictures; the Suryoday disclaimer runs across the card pictures.
+- **"PERKS THAT FLY" sign-off**: c44, c47 and c56.
+- **Gold and wallet look for FDs**: c42, c52, c55 and c59 share a brown and gold palette and a coin or notes motif, all with "up to 8.50%*" and a Senior Citizen small print.
+- **Card as a reframe**: "Your credit limit earns" (c46), "Let your FD card pay you" (c56), "Real Cash Rewards. No Useless Coins" (c57) and "I have two moods" (c47) all set the card against "other cards".
 
 ## Numbers that disagree across ads
 
@@ -90,14 +113,23 @@
 - **Forex caption and place**: the vertical c32 cut captions "0% forex markup" and the square cut "3% forex markup" over the same line; the ad text says Vietnam and Thailand while the frames show Japanese-language signs and a receipt.
 - **Bonds**: c31 says "up to 12%" aloud and in the headline against "9-12%*" in its text and disclaimer; its sale strip says a sale is subject to a buyer and the prevailing rate while the voice says "kabhi bhi sell".
 - **FD ceiling in maths**: c26 computes with 8% and then pitches 8.5%.
+- **8.50% is a Senior Citizen rate in the images**: the small print on c42, c43, c46 (8.50% version), c48, c52, c55, c59 and c60 says the rate shown is a Senior Citizen rate (for 2Y and 2Y 3M at one small finance bank, or "select banks"); c48 and c46 print the standard rate beside it (8.00% on a 1Y 4M 15D FD, 8.25% on a 5Y card FD). c42 and c60 call it "FD up to" and "RD returns up to" with an asterisk only.
+- **"Top" and "highest" claims**: c48 headlines "Top FD rates in India"; the small print on c42, c43, c52, c55, c59 and c60 mentions "Highest rate" claims based on Scheduled Commercial Banks, though the pictures do not say "highest". The site read on 12 Dec says "India's highest FD rates" over 8.70%.
+- **"Only" and "100% approval"**: c58 calls the card "The only free credit card you need for domestic lounge access" with no source; the ad text of c22 (1111323598488251), c44 and c57 adds "100% approval" or "Instant 100% Approval" and "No CIBIL check needed", while every card image says approval is subject to the Bank's terms.
+- **Card FD rate**: "up to 8.10%" (c22 first ad, c24, c44, c46, c58 as "8.1%"), "UP TO 8%" (1111323598488251), "Upto 8.5%" (ad text of c57), "up to 8.50%" over a 5Y card FD (c46).
+- **Lounge visits**: "10 free" appears only in 948406311403969; c24's other two ads and every other card image say 8. The image text calls them "domestic" lounges in c45, c51, c53, c54 and c58 and "airport" lounges elsewhere.
+- **Forex**: "0 forex abroad" (c45) and "0 FOREX MARKUP" (c51, c54) have no qualifier on the image, while c53 and the ad text say "eligible international spends".
+- **Visa discount**: c51 and c54 say "Up to ₹4,000 OFF ON FIRST VISA"; only c54 names the partner (Atlys); neither small print says anything about it.
+- **Monthly income**: c50 shows "+₹25,000" with no amount, rate or tenure; at the 8.3% in its ad text a monthly ₹25,000 needs about ₹36 lakh invested (simple arithmetic, not stated in the ad).
+- **Ad text rates against the picture**: c49 says "up to 8.3%" in the text and "8.30%" in the image; c43 ads say "up to 8.5%" (1076011868200246, 1442423787867702) with no rate on the image.
 
 ## Products advertised
 
 | Product | Ads | Concepts |
 |---|---|---|
-| Fixed deposits (FD marketplace, monthly payout, small finance banks) | 17 | c01, c02, c03, c04 (3), c07, c13, c17, c18, c20, c26 (2), c27, c36 (2) |
-| FD-backed credit card (lounge access, 0 forex) | 17 | c06, c08, c09, c15, c19, c22, c23, c24, c25 (2), c32 (6) |
+| Fixed deposits (FD marketplace, monthly payout, small finance banks) | 25 | c01, c02, c03, c04 (3), c07, c13, c17, c18, c20, c26 (2), c27, c36 (2), c42, c48 (2), c50, c52 (2), c55, c59 |
+| FD-backed credit card (lounge access, 0 forex) | 33 | c06, c08, c09, c15, c19, c22 (2), c23, c24 (3), c25 (2), c32 (6), c44, c45, c46 (2), c47 (2), c51, c53 (2), c54, c56, c57, c58 |
 | Bonds (9 to 12% fixed returns) | 11 | c10, c11, c12, c14, c31 (3) |
-| Recurring deposit (RD) | 18 | c05, c16, c21, c28, c29 (3), c30, c33, c34, c35, c37, c38, c39, c40, c41 |
+| Recurring deposit (RD) | 23 | c05, c16, c21, c28, c29 (3), c30, c33, c34, c35, c37, c38, c39, c40, c41, c43 (3), c49, c60 |
 
-17 + 17 + 11 + 18 = 63, the number of ads in ads.json; all 63 are written up. Every new December video ad ends on the Install now or See details button to the app listing (Google Play 49 ads, App Store 14 across the sample).
+25 + 33 + 11 + 23 = 92, the number of ads in ads.json; all 92 are written up (60 video, 32 image). Every new December video ad ends on the Install now or See details button to the app listing (Google Play 49 ads, App Store 14 across the sample).

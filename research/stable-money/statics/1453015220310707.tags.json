@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Skip the line",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c51",
+    "product": "FD-backed credit card, 8 free domestic lounge visits, up to ₹4,000 off first visa",
+    "one_line": "A woman strides past an airport queue with the purple card as a shoulder bag under \"Skip the line\": 8 free lounge visits, 0 fees, 0 forex, up to ₹4,000 off a visa.",
+    "script_twin": null,
+    "offer_also": [
+      "discount"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

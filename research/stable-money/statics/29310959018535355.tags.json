@@ -1,0 +1,25 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Real Cash Rewards. No Useless Coins",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c57",
+    "product": "FD-backed credit card, UPI card with cash rewards",
+    "one_line": "A ₹500 note folded round the purple card under \"Real Cash Rewards. No Useless Coins\" and \"UPI card that pays\".",
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

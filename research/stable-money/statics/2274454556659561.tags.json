@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Earn 8.10% p.a. on FD-backed credit card",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c24",
+    "product": "FD-backed credit card, 8.10% FD interest",
+    "one_line": "A dark lounge card ad puts \"Earn 8.10% p.a. on FD-backed credit card\" over a hand holding the card, with cashback and 100% approval.",
+    "script_twin": null,
+    "offer_also": [
+      "cashback"
+    ],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

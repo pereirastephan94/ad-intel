@@ -1,0 +1,24 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Your money is ready when you are.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c55",
+    "product": "Fixed deposit, 8.50%, Shivalik Small Finance Bank",
+    "one_line": "An armchair draped in ₹500 notes beside the app screen under \"Your money is ready when you are.\" sells FDs at up to 8.50%*.",
+    "script_twin": null,
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

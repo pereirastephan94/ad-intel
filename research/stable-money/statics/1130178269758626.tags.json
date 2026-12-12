@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Your Credit Limit Earns up to 8.50%* p.a.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c46",
+    "product": "FD-backed credit card, \"Your credit limit earns\" up to 8.50% or 8.10%",
+    "one_line": "Two purple cards under \"Your Credit Limit Earns up to 8.50%* p.a.\" with \"Most cards charge forex. This one charges 0.\" and a Senior Citizen versus Standard rate line.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

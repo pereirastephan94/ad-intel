@@ -1,0 +1,23 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Stop waiting for a bonus to get your dream car",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c49",
+    "product": "Recurring deposit, 8.30%, car goal",
+    "one_line": "A night drive and a \"MONEY SAVED\" dial sell an RD at 8.30% under \"Stop waiting for a bonus to get your dream car\".",
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

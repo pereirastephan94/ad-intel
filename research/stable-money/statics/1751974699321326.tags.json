@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "social_proof",
+    "hook_text": "I travel maybe once a month, never enough to hit those crazy spend slabs other cards want.",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c44",
+    "product": "FD-backed credit card, quote about 8 free lounge visits",
+    "one_line": "A quote card from \"Vivek, 36, Mumbai\" praises 8 free lounge visits with no spend slabs, over a hand holding the card, with cashback and 8.10% FD stats.",
+    "script_twin": null,
+    "offer_also": [
+      "cashback",
+      "rate_return"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

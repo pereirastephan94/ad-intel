@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "You're this close to...",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c59",
+    "product": "Fixed deposit, up to 8.50% (Senior Citizen rate)",
+    "one_line": "A hand pinches the air with a \"Book your FD\" button in the gap under \"You're this close to... get up to 8.50%* p.a.\"",
+    "script_twin": null,
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

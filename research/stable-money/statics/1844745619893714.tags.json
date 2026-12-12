@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 Forex Markup",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c54",
+    "product": "FD-backed credit card, 0 forex markup, up to ₹4,000 off first visa via Atlys",
+    "one_line": "A man holds the purple card in an airport under \"0 Forex Markup Plus Up to ₹4,000 off on first visa via Atlys\", with lifetime-free, UPI cashback and lounge stats.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

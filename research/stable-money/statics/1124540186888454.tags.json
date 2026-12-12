@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get 8 free domestic lounge access",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c45",
+    "product": "FD-backed credit card, 8 free domestic lounge visits, 0 forex",
+    "one_line": "A purple card hangs from a door key under \"Get 8 free domestic lounge access\", with no minimum spend, lifetime free and 0 forex markup.",
+    "script_twin": null,
+    "offer_also": [
+      "none"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

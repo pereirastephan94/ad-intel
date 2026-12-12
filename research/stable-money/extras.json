@@ -3,22 +3,22 @@
   "items": [
    [
     "Fixed deposits (marketplace, monthly payout, small finance banks)",
-    17
+    25
    ],
    [
     "Recurring deposit (RD), up to 8.3% to 8.5%",
-    18
+    23
    ],
    [
     "FD-backed credit card (lounge access, 0 forex)",
-    17
+    33
    ],
    [
     "Bonds, 9 to 12% fixed returns",
     11
    ]
   ],
-  "note": "Eighteen of 63 ads sell the recurring deposit, seventeen sell fixed deposits, seventeen the FD-backed credit card and eleven bonds; 30 of the 63 started on 2026-12-01 to 2026-12-10, and 13 of those sell an RD, the biggest single push in the sample. The rate on offer differs by ad: RD ads state up to 8.3% in some and up to 8.5% in others, FD ads up to 8.5%, bonds 9 to 12%, and the card ads state no rate. All 63 ads are written up."
+  "note": "Thirty-three of 92 ads sell the FD-backed credit card, 25 sell fixed deposits, 23 the recurring deposit and 11 bonds. The 29 ads added in this pass are all images (24 different pictures): 16 card, 8 FD, 5 RD, none bonds; they started between 2026-07-13 and 2026-11-18, before the December video push. The rate on offer differs by ad: FD and RD images say up to 8.50% (a Senior Citizen rate in the small print), one RD image says 8.30%, the card images say up to 8.10%, 8% or 8.50%, and no image sells bonds. All 92 ads are written up."
  },
  "series": [
   {
@@ -110,6 +110,39 @@
     "1849296963075257"
    ],
    "note": "Fifteen ads carry the identical Earn Up to 8.5% p.a. on FD headline and body, six the Vietnam Calling headline, six Invest Monthly - Earn Steadily and eight an RD at Up to 8.5% headline."
+  },
+  {
+   "name": "Image campaign: FD and RD pictures with the Senior Citizen small print",
+   "ads": [
+    "1043836498015685",
+    "1466546842036552",
+    "2238650030367038",
+    "40104116149175314",
+    "878936188242410",
+    "1076011868200246"
+   ],
+   "note": "Six pictures (eight ads) carry the same Shivalik Small Finance Bank Senior Citizen small print under an 'up to 8.50%*' or no rate; the 'Top FD rates in India' crown pair (1360779826133616, 1843147880066782) prints the Senior Citizen and standard rates side by side."
+  },
+  {
+   "name": "Card pictures: 'other cards' against this one",
+   "ads": [
+    "1226402066224990",
+    "1130178269758626",
+    "1568442998239332",
+    "3404012889759642",
+    "2785553591819461",
+    "29310959018535355"
+   ],
+   "note": "Six card pictures (seven ads) set the card against other cards: 'I have two moods' (HEHE against NOT HEHE), 'Most cards charge forex. This one charges 0.', 'Most cards charge you. This one pays you.', 'The only free credit card you need', 'Let your FD card pay you' and 'Real Cash Rewards. No Useless Coins'."
+  },
+  {
+   "name": "Card pictures with a visa discount and zero fees",
+   "ads": [
+    "1453015220310707",
+    "1603714778177648",
+    "1844745619893714"
+   ],
+   "note": "Three airport and travel pictures list 0 forex markup and 'Up to ₹4,000 off on first visa'; only 1844745619893714 names the partner (Atlys), and no small print covers the offer."
   }
  ],
  "contradictions": [
@@ -151,6 +184,44 @@
     "4072829226355530",
     "3536792386490673",
     "2810997605969519"
+   ]
+  },
+  {
+   "text": "The Senior Citizen rate is shown as the headline: 'Top FD rates in India' over a giant 8.50% while the line beneath gives Standard 8.00% (1Y 4M 15D); five more pictures say 'up to 8.50%*' with small print naming a Senior Citizen rate for 2Y and 2Y 3M at one small finance bank.",
+   "ads": [
+    "1360779826133616",
+    "1843147880066782",
+    "1043836498015685",
+    "878936188242410"
+   ]
+  },
+  {
+   "text": "'Your Credit Limit Earns up to 8.50%*' says on the same image that the rate is 8.50% Senior Citizen and 8.25% Standard for 5Y; a twin picture says 8.10%*. A credit limit does not earn interest; the FD behind the card does.",
+   "ads": [
+    "1130178269758626",
+    "1568442998239332"
+   ]
+  },
+  {
+   "text": "'The only free credit card you need for domestic lounge access' and 'No min spend for lounge' sit against small print making lifetime free subject to credit-limit maintenance, and the card page asking for a minimum FD of Rs 50,000.",
+   "ads": [
+    "3404012889759642",
+    "1124540186888454"
+   ]
+  },
+  {
+   "text": "The ad text of three card pictures says '100% approval' or 'Instant 100% Approval' and 'No CIBIL check needed'; every card image says approval is subject to the Bank's terms.",
+   "ads": [
+    "1111323598488251",
+    "1751974699321326",
+    "29310959018535355"
+   ]
+  },
+  {
+   "text": "'Up to ₹4,000 off on first visa via Atlys' has no terms in the disclaimer; the same discount is stated without the partner's name on another picture.",
+   "ads": [
+    "1844745619893714",
+    "1453015220310707"
    ]
   }
  ]

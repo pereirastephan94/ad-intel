@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "I have two moods:",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c47",
+    "product": "FD-backed credit card, 8 free lounge visits, 0.5% cashback on UPI",
+    "one_line": "A stick-figure meme sets the purple card (\"HEHE\") against a grey \"OTHER CARDS\" (\"NOT HEHE\") with lounge, UPI cashback and lifetime-free pills.",
+    "script_twin": null,
+    "offer_also": [
+      "cashback"
+    ],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

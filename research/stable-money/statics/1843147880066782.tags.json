@@ -1,0 +1,25 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Top FD rates in India",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c48",
+    "product": "Fixed deposit, 8.50% Senior Citizen rate, 1Y 4M 15D",
+    "one_line": "A gold crown over a giant \"8.50%\" under \"Top FD rates in India\", with 100% digital booking and ₹5L DICGC insurance; the line below shows 8.50% is the Senior Citizen rate.",
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

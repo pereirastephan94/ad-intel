@@ -1,0 +1,23 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "The 0 figure your wallet needs.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c53",
+    "product": "FD-backed credit card, 0 forex markup, 0 annual and joining fee",
+    "one_line": "A wallet crammed with foreign notes beside the purple card under \"The 0 figure your wallet needs\": 0 forex markup, 0 annual fee, 0 joining fee.",
+    "script_twin": null
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}

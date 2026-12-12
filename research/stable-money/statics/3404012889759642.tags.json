@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "The only free credit card you need for domestic lounge access",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c58",
+    "product": "FD-backed credit card, 8 free domestic lounge visits, 0.5% UPI cashback, 8.1% return on FD",
+    "one_line": "Two hands hold the purple card against a blue sky under \"The only free credit card you need for domestic lounge access\", with three green toggles for lounge, UPI cashback and 8.1% FD return.",
+    "script_twin": null,
+    "offer_also": [
+      "cashback",
+      "rate_return"
+    ],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

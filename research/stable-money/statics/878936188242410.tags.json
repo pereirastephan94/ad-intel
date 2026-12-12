@@ -1,0 +1,24 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Brick By Brick.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c60",
+    "product": "Recurring deposit, up to 8.50% (Senior Citizen rate)",
+    "one_line": "Three stamped bricks stacked in a step under \"Brick By Brick. That's how wealth gets built. RD returns up to 8.50%* p.a.\"",
+    "script_twin": null,
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+  }
+}
