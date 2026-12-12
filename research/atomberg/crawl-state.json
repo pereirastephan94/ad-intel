@@ -168,6 +168,9 @@
   },
   {
    "q": "you"
+  },
+  {
+   "q": "your"
   }
  ],
  "total": 308,
@@ -347,12 +350,29 @@
   "2026-12-12T07:25:32.813Z   video 1031930405891844 ok (48.4s, 16 stills)",
   "2026-12-12T07:25:33.289Z view {\"q\":\"you\"} -> 23 ads (window total 23), 8 new, 114 unique of ~308",
   "2026-12-12T07:25:33.291Z stopping after 1 view(s) as asked",
-  "2026-12-12T07:25:33.292Z PAUSED: 114 unique ads of ~308"
+  "2026-12-12T07:25:33.292Z PAUSED: 114 unique ads of ~308",
+  "2026-12-12T10:51:49.487Z view {\"q\":\"your\"} -> 0 ads (window total 186), 0 new, 114 unique of ~308",
+  "2026-12-12T10:51:49.490Z stopping after 1 view(s) as asked",
+  "2026-12-12T10:51:49.490Z PAUSED: 114 unique ads of ~308"
  ],
  "keywordsQueued": true,
  "queue": [
   {
-   "q": "your"
+   "q": "your",
+   "media": "video"
+  },
+  {
+   "q": "your",
+   "media": "meme"
+  },
+  {
+   "q": "your",
+   "media": "image"
+  },
+  {
+   "q": "your",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
   },
   {
    "q": "the"
@@ -500,6 +520,10 @@
   },
   {
    "q": "world"
+  },
+  {
+   "q": "your",
+   "retry": 1
   }
  ],
  "stage": 1
