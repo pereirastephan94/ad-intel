@@ -1,0 +1,32 @@
+{
+  "tags": {
+    "row": "unclear",
+    "face": "unclear",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Busy days? Bored workouts?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "unclear",
+    "concept_id": "unclear",
+    "product": "Cult gym and classes, no pass named",
+    "one_line": "Ad text only: busy days and bored workouts answered with fun formats and flexible timings; video not seen.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false,
+    "video_not_seen": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook",
+      "production",
+      "concept_id"
+    ],
+    "human_checked": false
+  }
+}

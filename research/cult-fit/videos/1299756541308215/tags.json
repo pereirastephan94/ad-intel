@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "THIS PLACE WILL CHANGE YOU IF YOU LET IT",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "CF-c18",
+    "product": "New Cult gym centre at Viman Nagar, launch tour",
+    "one_line": "A silent landscape walk through an empty new Cult gym, zone by zone, under a wall that reads \"This place will change you if you let it\".",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "production",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

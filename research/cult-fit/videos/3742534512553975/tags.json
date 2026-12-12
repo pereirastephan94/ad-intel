@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Break-up hua hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "CF-c03",
+    "product": "Gym access via cultpass ELITE, no price",
+    "one_line": "A man reacts to a break-up, a shouting boss, a wedding and a promotion, each time saying let's go to cult; square cut under an all-India headline.",
+    "script_twin": "1775031486837424",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "GOAL RUSH SALE - cultpass ELITE starting at ₹1,233/month* + Exciting Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c17",
+    "product": "cultpass ELITE from ₹1,233/month*, Goal Rush Sale",
+    "one_line": "A silent six-second 3D animation of tumbling dumbbells and kettlebells announces the Goal Rush Sale and cultpass ELITE from ₹1,233* for a Thane centre.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

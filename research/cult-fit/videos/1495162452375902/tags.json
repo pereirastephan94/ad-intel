@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "PRICE DROP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c16",
+    "product": "cultpass PLAY from ₹1,104/month, Price Drop Sale",
+    "one_line": "A silent six-second animation of a swimmer in a coin and arrow tunnel announces a Price Drop Sale and cultpass PLAY from ₹1,104.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

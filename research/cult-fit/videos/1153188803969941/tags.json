@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,104/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,104 a month.",
+    "script_twin": "1703097818216865",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

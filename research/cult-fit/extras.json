@@ -3,7 +3,7 @@
     "items": [
       [
         "cultpass ELITE gym pass",
-        41
+        55
       ],
       [
         "Cult gym and group workouts, no pass named",
@@ -11,14 +11,22 @@
       ],
       [
         "cultpass PLAY sports pass",
-        8
+        21
       ],
       [
-        "Not yet written up",
+        "cultpass PRO",
+        2
+      ],
+      [
+        "New centre launch, no pass or price",
+        1
+      ],
+      [
+        "Not seen",
         1
       ]
     ],
-    "note": "Forty-one of 60 ads sell the ELITE gym pass and eight sell the PLAY sports pass; ten sell Cult gym and group classes with no pass named, and one ad (1891868971786839) has no video write-up yet."
+    "note": "Fifty-five of 90 ads sell the ELITE gym pass, 21 the PLAY sports pass and 2 the PRO pass (the first PRO ads in the sample); ten sell Cult gym and group classes with no pass named, one is a new-centre tour with no pass, and one ad (1891868971786839) has no video captured."
   },
   "series": [
     {
@@ -74,6 +82,41 @@
         "1644316817619217"
       ],
       "note": "Seven ideas lean on class variety (c01, c07, c08, c10, c11, c12 and the c02 text): a trainer explainer with 3 ads, a train-anywhere voiceover with 4, a workout-picker teaser with 10, and single ads for a first-timer mother and a man who changed the room; each has its own script."
+    },
+    {
+      "name": "Power Up Sale, one card per pass",
+      "ads": [
+        "1684943180036763",
+        "1166462825742087",
+        "1540938241195482"
+      ],
+      "note": "Twenty-five ads started 8 to 12 December carry the silent 'Power Up Sale / The Year-End Fitness Boost' card over a posed photograph: a dumbbell curl for ELITE (11 ads), a swimmer for PLAY (12) and a kettlebell for PRO (2), with blue, teal and purple bursts."
+    },
+    {
+      "name": "Sale names in one week",
+      "ads": [
+        "1554864516697158",
+        "2199437447451896",
+        "1684943180036763"
+      ],
+      "note": "Three sale names ran from 8 to 12 December: Power Up Sale (25 ads), Price Drop Sale (1) and Goal Rush Sale (1), after Fitstart Days in November."
+    },
+    {
+      "name": "Top Fitness Spot headline over a centre name",
+      "ads": [
+        "1563410295600247",
+        "1880219726494131",
+        "2313800742808787"
+      ],
+      "note": "Nine ads say '<place>'s Top Fitness Spot!' over the same 'Your fitness upgrade is here' text with a centre name (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane) and a price card that never names the centre."
+    },
+    {
+      "name": "Request A Callback over a price card",
+      "ads": [
+        "1943213433703883",
+        "1554864516697158"
+      ],
+      "note": "Nine ads headlined 'Request A Callback' sit over PLAY price cards with no call mentioned in the video; the text says a team will help choose the plan."
     }
   ],
   "contradictions": [
@@ -148,6 +191,53 @@
         "1736977457415163",
         "1088713540807221",
         "1018165951266899"
+      ]
+    },
+    {
+      "text": "Same dumbbell card, four prices: ₹1,099 with no city, ₹1,198* in Bengaluru, ₹1,221 in Chennai and ₹1,727 in Mumbai and Kalyan, so one picture spans a 57% gap with no reason on the card.",
+      "ads": [
+        "1684943180036763",
+        "2313800742808787",
+        "1880219726494131",
+        "1563410295600247"
+      ]
+    },
+    {
+      "text": "Card prices equal the 24-month pack divided by 24 on the site on 12 Dec (Bengaluru ₹28,750, Chennai ₹29,310, Mumbai ₹41,450) and rose ₹860 per pack since 25 Nov; no ad says it is a 24-month price. Thane's ₹1,233* matches no pack read.",
+      "ads": [
+        "2313800742808787",
+        "1880219726494131",
+        "1563410295600247",
+        "2199437447451896"
+      ]
+    },
+    {
+      "text": "'Lowest prices' and 'one of our lowest-ever prices' with no earlier price shown, after the 24-month ELITE packs rose by ₹860 between 25 Nov and 12 Dec.",
+      "ads": [
+        "1021904277048820",
+        "1930457334779584"
+      ]
+    },
+    {
+      "text": "PLAY card at ₹1,104 and ₹1,145 on the same swimmer footage, and a 'Price Drop Sale' at ₹1,104 with no before price; the ad texts show no figure.",
+      "ads": [
+        "1166462825742087",
+        "1943213433703883",
+        "1554864516697158"
+      ]
+    },
+    {
+      "text": "Limited-time and 'Do not miss this deal' with no date, and a 'Year-End Fitness Boost' with no end date.",
+      "ads": [
+        "1501361555267832",
+        "1930457334779584"
+      ]
+    },
+    {
+      "text": "'Top Fitness Spot' and 'elite trainers' claims over a shopfront gag (c03 square) and an empty gym tour in which no trainer appears.",
+      "ads": [
+        "1178315918019044",
+        "1944219560276581"
       ]
     }
   ]

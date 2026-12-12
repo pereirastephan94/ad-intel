@@ -49,6 +49,32 @@
   }
  ],
  "transcript": {
+  "language": "hinglish (roman, hand romanised from captions and the 9:16 twin; fourth line [?])",
+  "text": "Break up hua hai? Chalo cult chalte hai. Boss ne chillaya? Chalo cult chalte hai. Shaadi fix hua hai? Chalo cult chalte hai. Promotion mila hai? Chalo cult chalte hai.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2,
+    "text": "Break up hua hai? Chalo cult chalte hai."
+   },
+   {
+    "start": 2,
+    "end": 4,
+    "text": "Boss ne chillaya? Chalo cult chalte hai."
+   },
+   {
+    "start": 4,
+    "end": 6,
+    "text": "Shaadi fix hua hai? Chalo cult chalte hai."
+   },
+   {
+    "start": 6,
+    "end": 8,
+    "text": "Promotion mila hai? Chalo cult chalte hai. [?]"
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "بریکہ بہت چلو کلٹ چاہتے باستنے سے لیا چلو کلٹ چاہتے شادی تکسوہ ہے چلو کلٹ چاہتے پروبوشن ملا ہے چلو کلٹ چاہتے",
   "segments": [
