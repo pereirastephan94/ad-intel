@@ -11,7 +11,9 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    screen) and Fitelo's films whose breakdown.md says song lyrics or noise (FT-c04 both cuts, FT-c08, FT-c09, FT-c11,
    FT-c14, FT-c22) have their transcript and frame lines blanked and count 0 words a minute. Two Fitelo films with a
    short spoken end (FT-c46, FT-c50) keep it but lose the machine's "Music" label. The 11 Dec pull adds three silent
-   films (FT-c72 and FT-c73, text over music; FT-c83, a song under photos).
+   films (FT-c72 and FT-c73, text over music; FT-c83, a song under photos). The 12 Dec Cult.fit pull (90 ads) adds 13 silent
+   December videos (the Power Up, Price Drop and Goal Rush cards, CF-c13 to c17, and the empty-gym tour, CF-c18), whose
+   breakdown readings are on-screen text, not speech; they stay blank.
 4. Names printed inside stills (11 Dec rebuild, RUBRIC.md line 17). 35 Fitelo stills (29, plus four from the 138-ad pull: c89's lower-third,
    the payees on c90's and c93's cheques with c90's lower-third, and c91's coat and desk plate; plus two from the 149-ad pull: the
    payee on c103's cheque and the lettering on c98's coat) print a name, or text that may be one, beside a face (caption,
@@ -67,7 +69,11 @@ SILENT = {"1402061601673758",  # CF-c06
           "1395245032722226", "1515868296878053", "1711522106539363", "992641457088867",  # FT-c04 x2, FT-c08, FT-c09
           "3379887592211321", "1453728330068962", "3900744233401468",  # FT-c11, FT-c14, FT-c22
           "1631680115666414", "2209155616678455",  # FT-c47, FT-c48 (captions only)
-          "1184394750612779", "2356756761844083", "3289994264535092"}  # FT-c72, FT-c73, FT-c83 (11 Dec)
+          "1184394750612779", "2356756761844083", "3289994264535092",  # FT-c72, FT-c73, FT-c83 (11 Dec)
+          # Cult.fit, 12 Dec (90 ads): the 13 silent December cards and the empty-gym tour; their breakdown "readings" are on-screen text, not speech
+          "1202062189162909", "1204766692081607", "1447985973732304", "29254324077556750", "1497066075822001", "1635894741024550",  # CF-c13
+          "1153188803969941", "1703097818216865", "1178220318246971", "1472595077612759",  # CF-c14, CF-c15
+          "1495162452375902", "1967886830762227", "1299756541308215"}  # CF-c16, CF-c17, CF-c18
 
 
 def clean(txt):

@@ -7,8 +7,14 @@ from its relevance-ordered all-ads view, 30 started 9 Dec from a search for "you
 the smart scale, 20 from a search for "the" in the default order: 15 on 10 new videos and 1 new image, 5 on older videos,
 11 from a search for "and" in the default order: 8 on 8 new videos, 3 on older videos, and on 12 Dec 17 from two searches
 for "and" among video ads: 11 on 11 new videos, 6 on older videos);
-Cult.fit unchanged at 60 ads (12 ideas plus one ad with no write-up), about 4% of the 1,356 or so live ads its Library page
-listed on 12 Dec. The series ranking moved: customer stories ending on one prize or cashback card (32 ads) now score above the
+Version 9, 12 Dec 2026: Cult.fit grows from 60 to 90 ads (18 ideas plus one ad written up from its ad text only, its video never
+captured), about 7% of the 1,356 or so live ads its Library page listed on 12 Dec. The 30 new ads (its image-only view in the
+relevance order, all video, started 8 to 12 Dec) are 27 silent sale cards under three sale names (Power Up 25, Price Drop 1,
+Goal Rush 1), a square cut of the break-up gag (2) and an empty-gym tour (1); their video files could not be fetched, so their
+cuts, tempo and music are not measured (22 of 37 Cult.fit videos measured). Power Up Sale (25 ads) is now Cult.fit's
+highest-scoring series. The 24-month ELITE packs rose ₹860 between 25 Nov and 12 Dec; the December cards' Bengaluru, Chennai
+and Mumbai prices equal those packs divided by 24, Thane's ₹1,233* matches no pack read, and four ads say "lowest" or
+"lowest-ever" prices. Version 8 notes: The series ranking moved: customer stories ending on one prize or cashback card (32 ads) now score above the
 scale (37 ads), so Fitelo's Focus moved from the scale openers to the story openers (the scale openers are a Start item). Scripts on the page are the
 write-ups' timed Roman-script readings (post_compute.py); quote only lines that also appear on screen, in the ad text,
 or in concepts.md, and say "the transcript hears" where a figure rests on speech alone.
@@ -23,12 +29,12 @@ OUT = Path(sys.argv[1])
 
 # ---------------------------------------------------------------- compliance and measures
 COMPLIANCE_CULT = [
-    "Every price says \"starting at\", the pack length it assumes and the city, as the city's pack page shows it on the day of the edit (the 24-month packs rose by ₹860 between 25 November and 11 December); explain the asterisk on screen.",
-    "Drop \"Lowest Prices\" unless the ad shows what it is lower than and on what date.",
+    "Every price says \"starting at\", the pack length it assumes and the city, as the city's pack page shows it on the day of the edit (the 24-month packs rose by ₹860 between 25 November and 12 December, and the December cards' Bengaluru, Chennai and Mumbai prices are those packs divided by 24); explain the asterisk on screen.",
+    "Drop \"Lowest Prices\" and \"lowest-ever prices\" unless the ad shows what it is lower than and on what date; never while the same packs cost more than a month earlier.",
     "Say what the free offer is (two free group workouts on the Cult app) in voice and on the card; never put a free-trial headline over a voice that says buy.",
     "Film the centre the ad names. No other city's shopfront or app screen under a local caption.",
     "No result promises: no kilos, no \"guaranteed to show results\" (a line on Cult's own pack pages). A result such as \"I gained muscle & lost fat\" is one named member's own, with written consent, and the ad text says \"I\" as the captions do, not \"him\".",
-    "Name the sale one way (Fitstart Days or Fitstart Sale, not both) and show its end date; discounts, pauses, gift cards and extensions as the site words them that day.",
+    "Name the sale one way (Fitstart Days or Fitstart Sale, not both; Power Up, Price Drop and Goal Rush ran in the same week of December) and show its end date; a \"Price Drop\" shows the price it dropped from; discounts, pauses, gift cards and extensions as the site words them that day.",
 ]
 COMPLIANCE_FITELO = [
     "Keep \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs. Individual results may vary.\" on screen from the first kilo figure through the end card, and add it to every image that names kilos (none of the 47 image ads carries it); a video with a kilo figure and no such line (the 30-day PCOD story) does not run.",
@@ -40,7 +46,7 @@ COMPLIANCE_FITELO = [
 ]
 MEASURE_CULT = [
     "Hold to 3 seconds and to 15 seconds against the current tour or \"don't go\" film in the same city",
-    "Lead form completion rate and cost per lead, by centre (30 of your 60 sampled ads open a lead form; the other 30 go to the app or its store page)",
+    "Lead form completion rate and cost per lead, by centre (60 of your 90 sampled ads open a lead form; the other 30 go to the app or its store page)",
     "Calls connected, free workouts booked and centre visits, by centre",
     "Passes bought within 14 days of the lead, and which pack length",
 ]
@@ -56,7 +62,7 @@ A_SCRIPTS = [
     {
         "title": "Member-led stories: one real member per centre, filmed in that centre",
         "persona": "25 to 40, lives near one named centre, has paid for a gym before and stopped going.",
-        "why": "Fitelo hands 32 of its 166 ads to customer stories and puts a customer on screen in 62 of its 119 videos, many with a name and a town. Your first-person films (a trek montage on 7 ads, a mother's first class, a confession) name nobody and no centre.",
+        "why": "Fitelo hands 32 of its 166 ads to customer stories and puts a customer on screen in 62 of its 119 videos, many with a name and a town. Your first-person films (a trek montage on 7 ads, a mother's first class, a confession) name nobody and no centre, and none of your 30 December ads shows a member.",
         "evidence_ads": ["4723519161196734", "1449280067157528", "1018165951266899", "1428286499400835"],
         "format": "Member to camera in the centre, phone, vertical, with B-roll of the class they do",
         "length": "40 seconds",
@@ -88,8 +94,8 @@ A_SCRIPTS = [
     {
         "title": "A character series: the break-up guy, one life event per episode, two first lines per cut",
         "persona": "22 to 30, uses humour as a reason, would not watch a gym advert but would watch a running joke.",
-        "why": "Your break-up gag is your highest-scoring idea: 6 ads, 16 versions, live up to 56 days, one man, four events, one answer; four of the six run under named centres. Fitelo's 16 scale videos of 9 December share one script, and five pairs share footage and change only the first line.",
-        "evidence_ads": ["1533712601774060", "1644460903932522", "1088984333744777", "1199449746370711", "1895033751734344"],
+        "why": "Your break-up gag is your highest-scoring idea: 8 ads, 20 versions, live up to 56 days, one man, four events, one answer; four run under named centres and, from 10 December, a square cut runs twice with no centre. Fitelo's 16 scale videos of 9 December share one script, and five pairs share footage and change only the first line.",
+        "evidence_ads": ["1533712601774060", "1644460903932522", "1088984333744777", "1178315918019044", "1199449746370711", "1895033751734344"],
         "format": "Scene, phone, vertical; same actor, same line, a title card that repeats",
         "length": "30 seconds",
         "language": "Hinglish",
@@ -120,8 +126,8 @@ A_SCRIPTS = [
     {
         "title": "Centre tour scripts: the same tour, re-shot in each centre it is sent to",
         "persona": "Someone searching for a gym near home in one city, comparing two or three on the way to work.",
-        "why": "Your gym tour runs as 9 ads with 12 versions, and three films run as 11 ads across 7 named places; but the tour's app screen reads Cult Vaishali Nagar under Indore, Amritsar, VIP Road and Prahlad Nagar.",
-        "evidence_ads": ["1153711787290276", "1114356351358840", "1142965181654720", "1645883207287485"],
+        "why": "Your gym tour runs as 9 ads with 12 versions, and three films run as 11 ads across 7 named places; but the tour's app screen reads Cult Vaishali Nagar under Indore, Amritsar, VIP Road and Prahlad Nagar. Your December Viman Nagar tour shows an empty centre, no person, no price.",
+        "evidence_ads": ["1153711787290276", "1114356351358840", "1142965181654720", "1645883207287485", "1944219560276581"],
         "format": "Presenter to camera, then a walk-through with voice-over, phone, vertical",
         "length": "40 seconds",
         "language": "Hinglish",
@@ -152,7 +158,7 @@ A_SCRIPTS = [
     {
         "title": "Coach-led scripts for the weight-loss buyer: a cult Transform coach to camera",
         "persona": "28 to 45, wants to lose weight, does not want a gym, is weighing a diet coaching app.",
-        "why": "Fitelo's ₹199 Body Map Review, asking what blocks your weight loss, runs as 30 of its 166 ads, among them a 62-second talk by a woman in a white coat on BMI 30+; a doctor to camera ties men's belly fat to hormones; its nursing officer story runs as 7 ads. cult Transform, your weight-loss coaching on the site, is in none of your 60.",
+        "why": "Fitelo's ₹199 Body Map Review, asking what blocks your weight loss, runs as 30 of its 166 ads, among them a 62-second talk by a woman in a white coat on BMI 30+; a doctor to camera ties men's belly fat to hormones; its nursing officer story runs as 7 ads. cult Transform, your weight-loss coaching on the site, is in none of your 90.",
         "evidence_ads": ["2605110029938293", "3087798818278235", "1666542261852259", "995872249468747", "1663088048606271"],
         "format": "Coach to camera, phone, vertical, with phone screens of the WhatsApp check-in",
         "length": "40 seconds",
@@ -184,7 +190,7 @@ A_SCRIPTS = [
     {
         "title": "Workout-picker re-cuts: the picker film, sent under one named centre",
         "persona": "Someone who quit a gym because every day was the same routine, and lives near one Cult centre.",
-        "why": "Your largest series sells class variety: five films, 19 ads, 42 versions, live up to 73 days, all to the app link with no centre or price; the workout-picker teaser alone runs as 10 ads. Your 11 centre ads use three other films.",
+        "why": "Your second-highest series sells class variety: five films, 19 ads, 42 versions, live up to 73 days, all to the app link with no centre or price; the workout-picker teaser alone runs as 10 ads. Your centre ads use three other films and, in December, silent sale cards.",
         "evidence_ads": ["1644316817619217", "1411563457759054", "1736977457415163", "1539942324830414"],
         "format": "Captioned teaser, one member moving through that centre's formats, phone, vertical",
         "length": "30 seconds",
@@ -217,14 +223,14 @@ A_SCRIPTS = [
         "title": "Founder-to-camera scripts: what \"starting at\" means in your city",
         "label": "Recommendation: no sampled ad of either brand puts a declared founder on screen, so this is untested in this sample.",
         "persona": "A price-checker who saw ₹1,099 in one ad and a different figure in another and now distrusts both.",
-        "why": "One film shows ₹1,099, ₹1,199, ₹1,250 or ₹1,291 by centre, the sale cards ₹1,104 or ₹1,145 (PLAY) and ₹1,162 (ELITE); on 11 and 12 December the site's Hyderabad 24-month pack came to ₹1,198 a month. No ad says which pack.",
-        "evidence_ads": ["1529622859191185", "28835523932756470", "1950951139220699"],
+        "why": "One December card shows ELITE from ₹1,099, ₹1,198*, ₹1,221 or ₹1,727 by city; the last three are the 24-month packs divided by 24, and Thane's ₹1,233* matches no pack read. Four ads say \"lowest\" prices while those packs rose ₹860. No ad says which pack.",
+        "evidence_ads": ["1563410295600247", "1684943180036763", "2313800742808787", "1880219726494131", "2199437447451896", "1021904277048820"],
         "format": "Founder to camera, one take, lower-third with name and role",
         "length": "40 seconds",
         "language": "Hinglish",
         "openings": [
             "Main [founder name], cult.fit. Aapne humare ads mein alag alag price dekhe honge.",
-            "₹1,099 ya ₹1,250? Seedha batata hoon.",
+            "₹1,099 ya ₹1,727? Seedha batata hoon.",
             "\"Starting at\" ka matlab kya hai? 40 second.",
         ],
         "beats": [
@@ -322,7 +328,7 @@ B_SCRIPTS = [
     {
         "title": "Scene scripts: a family dinner where the plan changes the timing, not the food",
         "persona": "The person who cooks for a family and will not cook a separate diet meal.",
-        "why": "Cult.fit runs scene or story in 33 of its 60 videos across 6 ideas, among them a mother trying her first group class. Your 9 of 119 all started in December: a guarantee skit, a gym question and answer, two women on hair fall, an aunty skit, on 8 December a costume skit that sells the ₹199 review, and on 9 December two women on a balcony explaining a weight plateau.",
+        "why": "Cult.fit runs scene or story in 33 of its 90 videos across 6 ideas, among them a mother trying her first group class. Your 9 of 119 all started in December: a guarantee skit, a gym question and answer, two women on hair fall, an aunty skit, on 8 December a costume skit that sells the ₹199 review, and on 9 December two women on a balcony explaining a weight plateau.",
         "evidence_ads": ["1428286499400835", "1529622859191185", "4769930746562039", "2354967378622548", "1713856883423551", "1664895198719786", "2377383802801054"],
         "format": "Scene, phone, vertical, a kitchen and dining table, no talking to camera",
         "length": "40 seconds",
@@ -388,7 +394,7 @@ B_SCRIPTS = [
     {
         "title": "Town-led re-cuts: one member story per town, the town in the first frame",
         "persona": "A viewer in a smaller city who doubts a national app knows food like theirs.",
-        "why": "Cult.fit re-sends three films with the place in the text: 11 of its 60 ads across 7 places. Your stories already caption towns (Bareilly, Indore, Delhi, Hyderabad, Mumbai, Guntur), but almost every story runs once, under shared ad text.",
+        "why": "Cult.fit re-sends three films with the place in the text: 11 of its 90 ads across 7 places, and in December names 10 more centres on its sale cards and tour. Your stories already caption towns (Bareilly, Indore, Delhi, Hyderabad, Mumbai, Guntur), but almost every story runs once, under shared ad text.",
         "evidence_ads": ["2404800830259411", "4606351752947622", "2190284715234477", "1669494814565492", "1134654099604572", "1154104250725270"],
         "format": "Member to camera with a town caption, three cuts of one shoot, vertical",
         "length": "35 seconds",
@@ -468,56 +474,56 @@ SER_B_SCALE = "series:B:Smart scale at ₹949, ₹960 or ₹999"
 
 persp = {
     "A": {
-        "verdict": "No product is shared. Fitelo puts a person to camera in 81 of its 119 videos; you, 10 of 60. Your edge: scene or story, 33 of 60 videos.",
+        "verdict": "No product is shared. Fitelo puts a person to camera in 81 of its 119 videos; you, 12 of 90. Your edge: scene or story, 33 of 90 videos.",
         "plan": {
             "focus": {"title": "Name real members of each centre, on camera.",
-                      "why": "Fitelo hands 32 of its 166 ads, 16 ideas, to customer stories ending on one offer card, its highest-scoring series. Your first-person films (trek montage, mother, confession) name nobody.",
+                      "why": "Fitelo hands 32 of its 166 ads, 16 ideas, to customer stories ending on one offer card, its highest-scoring series. Your first-person films name nobody, and none of your 30 December ads shows a member.",
                       "basis": SER_B_STORY, "evidence": "strong", "effort": "Medium",
                       "first_test": "Two members of one centre, 40 seconds each, Hinglish: why they joined and what they do there, named and filmed in that centre.",
                       "script": 1},
             "start": [
                 {"title": "Re-send the many-formats films by centre.",
-                 "why": "Your largest series: five films, 19 ads, 42 versions, live up to 73 days, all to the app link with no centre or price. Your 11 centre ads use three other films.",
+                 "why": "Five films, 19 ads, 42 versions, live up to 73 days, all to the app link with no centre or price. Your centre ads use three other films and silent sale cards.",
                  "basis": SER_A_FORMATS, "evidence": "strong", "effort": "Low",
                  "first_test": "Re-send the 10-ad workout-picker film under two centres' names with the lead form, beside its app-link version.",
                  "script": 5},
                 {"title": "Test two first lines on one film.",
-                 "why": "Fitelo's 16 scale videos of 9 December share one script, and five pairs change only the first line. Your break-up gag already repeats one line over new events.",
+                 "why": "Fitelo's 16 scale videos of 9 December share one script, and five pairs change only the first line. Your break-up gag already repeats one line over new events, in 8 ads.",
                  "basis": SER_B_SCRIPT, "evidence": "strong", "effort": "Low",
                  "first_test": "Two cuts of the break-up gag, one opening on \"Break-up hua hai?\", one on \"Shaadi fix hua hai?\", same centre, same day.",
                  "script": 2},
                 {"title": "Answer Fitelo's ₹199 review with cult Transform.",
-                 "why": "Fitelo's ₹199 Body Map Review runs as 30 of its 166 ads, 21 ideas, now also as a 62-second white-coat talk and a costume skit. cult Transform, your weight-loss coaching, is in none of your 60.",
+                 "why": "Fitelo's ₹199 Body Map Review runs as 30 of its 166 ads, 21 ideas, now also as a 62-second white-coat talk and a costume skit. cult Transform, your weight-loss coaching, is in none of your 90.",
                  "basis": SER_B_MAP, "evidence": "strong", "effort": "Medium",
                  "first_test": "A Transform coach answers \"why is my weight stuck?\" to camera, 40 seconds, price as [your Transform price].",
                  "script": 4},
             ],
             "stop": [
                 {"title": "Say the pack and city for every price.",
-                 "why": "One film shows ₹1,099, ₹1,199, ₹1,250 or ₹1,291 by centre. On 12 December your site's Hyderabad 24-month pack still came to ₹1,198 a month, above the ₹1,162 on its Fitstart card.",
-                 "basis": "ads:1529622859191185,4606351752947622,2404800830259411,28835523932756470,1950951139220699",
+                 "why": "One Power Up card shows ELITE from ₹1,099 to ₹1,727 by city; Bengaluru's ₹1,198*, Chennai's ₹1,221 and Mumbai's ₹1,727 are 24-month packs divided by 24. Thane's ₹1,233* matches no pack read.",
+                 "basis": "ads:1563410295600247,1684943180036763,2313800742808787,1880219726494131,2199437447451896",
                  "effort": "Low",
-                 "first_test": "Add \"[pack length] pack, [city]\" under the price on the five ₹1,099 tour ads first.",
+                 "first_test": "Add \"24-month pack, [city]\" under the price on the nine priced dumbbell and Goal Rush cards first.",
                  "script": 6},
-                {"title": "Film the centre each ad names.",
-                 "why": "A Kannada-signed shopfront runs under Amritsar, and the tour's app screen reads Cult Vaishali Nagar under Indore, Amritsar, VIP Road and Prahlad Nagar.",
-                 "basis": "ads:1763133728096239,1114356351358840,1142965181654720",
+                {"title": "Drop \"lowest-ever prices\" while packs cost more.",
+                 "why": "Four December ads say \"lowest\" or \"lowest-ever\" prices; the 24-month ELITE packs rose ₹860 on every pack read between 25 November and 12 December, and no ad shows an earlier price.",
+                 "basis": "ads:1021904277048820,2256550991568229,1930457334779584,1152570931000380",
                  "effort": "Low",
-                 "first_test": "Re-shoot the tour's first 10 seconds at Mall Road, Amritsar and Prahlad Nagar; keep the voice and end card.",
-                 "script": 3},
+                 "first_test": "Swap the line for the city's price and pack length on the four ads; keep the sale name and add its end date.",
+                 "script": 6},
             ],
         },
-        "workhorse_read": "You spread 60 ads over 13 ideas (one an ad not yet written up): your largest series, five films selling class variety, carries 19 ads and 42 versions, and three films re-sent by place carry 11 in 7 places. Fitelo spreads 166 ads over 114 ideas but hands 32 to customer stories that end on one offer card (its highest-scoring series), 37 to one smart scale (27 of them started 9 to 11 December) and 30 to a ₹199 Body Map Review.",
-        "now_read": "Your 60 were last pulled on 20 November and are about 4% of the 1,356 or so live ads your Library page listed on 12 December (three tries since returned none), so anything started since is not in the sample: 10 started in the 30 days to 12 December, 9 of them Fitstart sale cards on 16 and 17 November. Fitelo started 116 of its 166 in that window: 17 in November, 30 on 1 to 3 December and 69 on 6 to 11 December, 27 of those selling the scale at three prices (₹949, ₹999, ₹960).",
+        "workhorse_read": "You spread 90 ads over 19 ideas (one seen only as ad text). Your highest-scoring series is now one silent sale card in three passes, Power Up Sale, on 25 ads started 8 to 12 December with a new price by city; five films selling class variety carry 19 and 42 versions, and the break-up gag, your highest-scoring idea, 8. Fitelo spreads 166 ads over 114 ideas but hands 32 to customer stories that end on one offer card (its highest-scoring series), 37 to one smart scale and 30 to a ₹199 Body Map Review.",
+        "now_read": "40 of your 90 started in the 30 days to 12 December: 10 in November (9 Fitstart sale cards) and 30 on 8 to 12 December, 27 of them silent sale cards under three sale names, with the first PRO prices in the sample (₹699 Lucknow, ₹625 Vijayawada). Your 90 are about 7% of the 1,356 or so live ads your Library page listed. Fitelo started 116 of its 166 in that window, 69 on 6 to 11 December, 27 of those selling the scale at ₹949, ₹999 or ₹960.",
         "india_read": [
-            "Language: your videos speak Hinglish in 24 of 60 and English in 35 (9 of those are silent sale cards), with 1 not written up; Fitelo's videos are Hinglish in 101 of 119 and English or silent in 18, and all 47 of its image ads are in English.",
-            "Timing: you launched 28 ads in September (19 on 25 September), 12 on 4 November, four days before Diwali (8 November), and the Fitstart sale on 16 and 17 November; Fitelo launched 37 of 166 in October, 22 in November and 99 in December (38 on 9 December, 23 days before 1 January), seven of them ending on a \"Lose up to 5 kg by New Year\" card.",
-            "Destination: 30 of your 60 ads open a lead form on Facebook (\"we'll call you\") and 30 go to the Cult app or its store page; 159 of Fitelo's 166 go to its own web pages (37 to its scale store) and 7, all selling the Body Map Review, open a WhatsApp chat.",
+            "Language: your videos speak Hinglish in 26 of 90 and English in 64 (36 of those are silent sale cards, and one is known from its ad text only); Fitelo's videos are Hinglish in 101 of 119 and English or silent in 18, and all 47 of its image ads are in English.",
+            "Timing: you launched 28 ads in September (19 on 25 September), 12 on 4 November, four days before Diwali (8 November), the Fitstart sale on 16 and 17 November and 30 ads on 8 to 12 December under \"The Year-End Fitness Boost\"; Fitelo launched 37 of 166 in October, 22 in November and 99 in December (38 on 9 December, 23 days before 1 January), seven of them ending on a \"Lose up to 5 kg by New Year\" card.",
+            "Destination: 60 of your 90 ads open a lead form on Facebook (\"we'll call you\"; 9 of December's say \"Request A Callback\") and 30 go to the Cult app or its store page; 159 of Fitelo's 166 go to its own web pages (37 to its scale store) and 7, all selling the Body Map Review, open a WhatsApp chat.",
         ],
         "scripts": A_SCRIPTS,
     },
     "B": {
-        "verdict": "No product is shared. Cult.fit runs scene or story in 33 of its 60 videos; you, 9 of 119. Your edge: person to camera, 81 of your 119 videos.",
+        "verdict": "No product is shared. Cult.fit runs scene or story in 33 of its 90 videos; you, 9 of 119. Your edge: person to camera, 81 of your 119 videos.",
         "plan": {
             "focus": {"title": "Test two openers on one customer story.",
                       "why": "Stories ending on one prize or cashback card carry 32 of your 166 ads, your highest-scoring series. Your nursing officer story already runs under two openers: a presenter's question and her own 26 kg line.",
@@ -531,12 +537,12 @@ persp = {
                  "first_test": "Run the four pairs that share a headline at one price for 14 days; keep the first line with the higher 3-second hold.",
                  "script": 1},
                 {"title": "Tell one story as a scene, as Cult.fit does.",
-                 "why": "Cult.fit runs scene or story in 33 of its 60 videos across 6 ideas, among them a gym tour and a mother's first group class. You run 9 of 119, all started in December.",
+                 "why": "Cult.fit runs scene or story in 33 of its 90 videos across 6 ideas, among them a gym tour and a mother's first group class. You run 9 of 119, all started in December.",
                  "basis": "row:V2", "evidence": "strong", "effort": "Medium",
                  "first_test": "A 40-second kitchen scene: a family dinner, roti stays, the dietitian's call changes the timing; typical line on screen.",
                  "script": 3},
                 {"title": "Open each story on the customer's town.",
-                 "why": "Cult.fit re-sends three films with the place in the text: 11 of its 60 ads across 7 places. Your stories caption towns such as Bareilly, Indore and Guntur, nearly all in a single ad.",
+                 "why": "Cult.fit re-sends three films with the place in the text: 11 of its 90 ads across 7 places. Your stories caption towns such as Bareilly, Indore and Guntur, nearly all in a single ad.",
                  "basis": SER_A_CITY, "evidence": "strong", "effort": "Low",
                  "first_test": "Three cuts of one story, each opening \"[town] se [member name]\", each sent to that town's state.",
                  "script": 5},
@@ -556,31 +562,31 @@ persp = {
                  "script": 6},
             ],
         },
-        "workhorse_read": "You spread 166 ads over 114 ideas, the three highest-scoring carrying 14 (8%), but lean on sets: customer stories ending on one prize or cashback card on 32 ads across 16 ideas, the smart scale on 37 across 29 (16 of them one script), and a ₹199 Body Map Review on 30 across 21. Cult.fit spreads 60 ads over 13 ideas; its largest series, five films selling class variety, carries 19, and it re-sends three films by place, 11 ads in 7 places.",
-        "now_read": "116 of your 166 started in the 30 days to 12 December: 17 in November, 30 on 1 to 3 December and 69 on 6 to 11 December (27 sell the scale at ₹949, ₹999 or ₹960; on 11 December a presenter promises 100% money back with no terms and two stories open on not trusting your ads). Cult.fit's 60 were last pulled on 20 November and are about 4% of the 1,356 or so live ads its Library page listed on 12 December; 10 started in the same window, 9 of them Fitstart sale cards.",
+        "workhorse_read": "You spread 166 ads over 114 ideas, the three highest-scoring carrying 14 (8%), but lean on sets: customer stories ending on one prize or cashback card on 32 ads across 16 ideas, the smart scale on 37 across 29 (16 of them one script), and a ₹199 Body Map Review on 30 across 21. Cult.fit spreads 90 ads over 19 ideas; its highest-scoring series is now one silent Power Up Sale card in three passes (25 ads, 8 to 12 December, a price by city), five films selling class variety carry 19, and it re-sends three films by place, 11 ads in 7 places.",
+        "now_read": "116 of your 166 started in the 30 days to 12 December: 17 in November, 30 on 1 to 3 December and 69 on 6 to 11 December (27 sell the scale at ₹949, ₹999 or ₹960; on 11 December a presenter promises 100% money back with no terms and two stories open on not trusting your ads). Cult.fit's 90 are about 7% of the 1,356 or so live ads its Library page listed on 12 December; 40 started in the same window, 36 of them silent sale cards under four sale names (Fitstart in November; Power Up, Price Drop and Goal Rush on 8 to 12 December).",
         "india_read": [
-            "Language: your videos are Hinglish in 101 of 119 and English or silent in 18, and all 47 of your image ads are in English; Cult.fit's videos speak Hinglish in 24 of 60 and English in 35 (9 of those are silent sale cards), and its sample holds no image ads.",
-            "Timing: you launched 37 of 166 in October (9 on 16 October), 22 in November, among them a bride card dated 15 to 21 November and a wedding-plan film (18 November), and 99 in December (38 on 9 December, 23 days before 1 January), seven of them ending on a \"Lose up to 5 kg by New Year\" card and one promising up to 10 kg before New Year; Cult.fit launched 28 in September, 12 on 4 November, four days before Diwali (8 November), and its Fitstart sale on 16 and 17 November.",
-            "Destination: 159 of your 166 ads go to your own web pages, 37 of them to the scale store and the rest to coaching or the review, and 7, all selling the Body Map Review, open a WhatsApp chat; 30 of Cult.fit's 60 open a lead form on Facebook (\"we'll call you\") and 30 go to its app or app store page.",
+            "Language: your videos are Hinglish in 101 of 119 and English or silent in 18, and all 47 of your image ads are in English; Cult.fit's videos speak Hinglish in 26 of 90 and English in 64 (36 of those are silent sale cards), and its sample holds no image ads.",
+            "Timing: you launched 37 of 166 in October (9 on 16 October), 22 in November, among them a bride card dated 15 to 21 November and a wedding-plan film (18 November), and 99 in December (38 on 9 December, 23 days before 1 January), seven of them ending on a \"Lose up to 5 kg by New Year\" card and one promising up to 10 kg before New Year; Cult.fit launched 28 in September, 12 on 4 November, four days before Diwali (8 November), its Fitstart sale on 16 and 17 November and 30 ads on 8 to 12 December, 27 of them sale cards under \"The Year-End Fitness Boost\".",
+            "Destination: 159 of your 166 ads go to your own web pages, 37 of them to the scale store and the rest to coaching or the review, and 7, all selling the Body Map Review, open a WhatsApp chat; 60 of Cult.fit's 90 open a lead form on Facebook (\"we'll call you\") and 30 go to its app or app store page.",
         ],
         "scripts": B_SCRIPTS,
     },
     "extras": {
-        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md: Cult.fit's 60 ads, Fitelo's 166) and from each brand's own website on 20 and 25 Nov 2026 and again on 11 and 12 Dec 2026 (Cult.fit's offers page and its 24-month pack pages, prices unchanged on 12 December; Fitelo's home page, plans and terms, the home page and terms again on 12 December; its scale store, where the ₹960 ad lands, and its landing pages were refused by this session's proxy, so the ₹960 price could not be checked) (research/<brand>/site.md). Video scripts are the write-ups' timed Roman-script readings; names printed beside a face are blurred or shown as [name].",
+        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md: Cult.fit's 90 ads, Fitelo's 166) and from each brand's own website on 20 and 25 Nov 2026 and again on 11 and 12 Dec 2026 (Cult.fit's offers page and its 24-month pack pages, which rose ₹860 between 25 November and 12 December; its PLAY, PRO and centre pages could not be read, so the December PLAY and PRO prices and new centres are unchecked; Fitelo's home page, plans and terms, the home page and terms again on 12 December; its scale store, where the ₹960 ad lands, and its landing pages were refused by this session's proxy, so the ₹960 price could not be checked) (research/<brand>/site.md). Video scripts are the write-ups' timed Roman-script readings; silent films show none; one Cult.fit ad is known from its ad text only, and the 30 December Cult.fit videos could not be fetched for timing, so they are left out of the pacing figures; names printed beside a face are blurred or shown as [name].",
         "products_note": "No shared product: gym and sports passes priced by city against remote weight-loss coaching, a ₹199 review and a smart scale.",
-        "map_note": "These two sell different things, a gym and sports pass against remote diet coaching and a device, so this map compares each whole sample, not one product. The like-for-like is the buyer's job, get fit or lose weight: see What is comparable below. Cult.fit's sample holds no image ads because its all-ads view came back empty, so the image rows describe Fitelo's 47 image ads alone, not a gap in Cult.fit's advertising. 108 of Fitelo's 166 ads came from its six newest views (three in the relevance order: its all-ads view, a search for \"your\" and a search for \"and\" among video ads; three in the default order: searches for \"the\" and \"and\", and \"and\" among video ads), so its sample leans to its latest work. Cult.fit's side is thinner than its count looks: its 60 are about 4% of the 1,356 or so live ads its Library page listed on 12 December, and three tries since 11 December returned none. The first-30 line below uses Fitelo's 19 November view, in the default order.",
+        "map_note": "These two sell different things, a gym and sports pass against remote diet coaching and a device, so this map compares each whole sample, not one product. The like-for-like is the buyer's job, get fit or lose weight: see What is comparable below. Cult.fit's sample holds no image ads: its all-ads view came back empty and both its image-only views (19 November and 12 December) returned only video ads, so the image rows describe Fitelo's 47 image ads alone, not a gap in Cult.fit's advertising. 108 of Fitelo's 166 ads came from its six newest views (three in the relevance order: its all-ads view, a search for \"your\" and a search for \"and\" among video ads; three in the default order: searches for \"the\" and \"and\", and \"and\" among video ads), so its sample leans to its latest work. Cult.fit's side is thinner than its count looks: its 90 are about 7% of the 1,356 or so live ads its Library page listed on 12 December, and its newest 30 came from one view in the relevance order after four empty tries. The first-30 line below uses Fitelo's 19 November view, in the default order.",
         "comparable": {
             "title": "What is comparable",
             "lede": "Different products, the same buyer. These are the parts of the two brands' ads that can be set side by side.",
             "rows": [
                 {"label": "Offer mechanics",
-                 "A": {"text": "On the 30 lead-form ads, a price from, by place: ₹1,099 to ₹1,291 a month on the end card; two free group workouts on 8 and a free gym trial headline on 3; a sale card on 9 (₹1,104 to ₹1,162). No ad says which pack the price is for. The other 30 show no price or offer.",
-                       "ads": ["1529622859191185", "28835523932756470", "1665600734881123", "1411563457759054"]},
+                 "A": {"text": "On 50 of the 60 lead-form ads, a monthly price from, by place and pass: ELITE ₹1,099 to ₹1,727, PLAY ₹1,104 or ₹1,145, PRO ₹699 or ₹625 (the first PRO prices in the sample); 36 are silent sale cards from four sales in four weeks; two free group workouts on 8 and a free gym trial headline on 3. No ad says which pack the price is for. The 30 app-link ads show no price or offer.",
+                       "ads": ["1563410295600247", "1684943180036763", "1166462825742087", "1540938241195482", "1529622859191185", "1411563457759054"]},
                  "B": {"text": "The scale at ₹949, ₹960 or ₹999 on 36 of its 37 ads (one image shows no price), a ₹199 Body Map Review on 30, cashback or a prize on 44 (10X, 100% or up to ₹5 lakh), plans from ₹60 a day or ₹1800 a month on 27, up to 30% off on 7, \"100% money back\" on 7; 14 show no offer.",
                        "ads": ["1165653799294332", "2605110029938293", "1912200749756133", "1174228541777322", "1711017009950319", "2354967378622548"]}},
                 {"label": "Proof",
-                 "A": {"text": "The venue: a voice tours a clean gym with coaches and classes on 9 ads. First-person films name nobody: a trek montage captioned \"I gained muscle & lost fat\" (7 ads), a mother's first class, a confession. No rating or named member in any of the 60.",
-                       "ads": ["1153711787290276", "1018165951266899", "1428286499400835"]},
+                 "A": {"text": "The venue: a voice tours a clean gym with coaches and classes on 9 ads, and a December tour walks an empty new centre with no person (1 ad). First-person films name nobody: a trek montage captioned \"I gained muscle & lost fat\" (7 ads), a mother's first class, a confession. No rating or named member in any of the 90.",
+                       "ads": ["1153711787290276", "1944219560276581", "1018165951266899", "1428286499400835"]},
                  "B": {"text": "Customers: 62 of 119 videos put a customer on screen, many named with a town and kilos, and a cheque collage stamped \"100 % CASHBACK OFFER\" appears in 28; two December stories open on not trusting the ads; 7 of 47 image ads show a customer or a review card. One scale video cites 4.3 stars from 10,000-plus Amazon customers with no listing shown; an October video shows 4.2.",
                        "ads": ["4723519161196734", "1685798322850756", "2327304661176046", "1681827516731559", "1136777495913811", "1814364119823195", "2941541369549817"]}},
                 {"label": "Results claims against small print",
@@ -589,30 +595,30 @@ persp = {
                  "B": {"text": "Eleven ads say 25 or 26 kg in 90 days beside the small print \"In 4 weeks, a typical Fitelo user can expect to lose 2-3 Kgs\", 2.6 to 3.9 times that pace; December customers add 20 kg in 100 days and 15 kg in 90 days, two narrated stories 7.1 kg and 7.4 kg in 25 days, one Mumbai man 15 kg in 6 months in one cut and 26 kg in 4 months in another (as the readings hear them), and one film 9 kg and PCOD and thyroid \"reversed\" in 30 days with no small print. Images: 10 kg in 90 days, 15 kg in 120 days, 7 kg in 25 days, the line on none of 47.",
                        "ads": ["5070494383177886", "1663088048606271", "1766138788026622", "1469878795317774", "1931934337774472", "2685987351863777", "2327304661176046", "1837072045088979", "1162492456181198", "2605110029938293", "1885107459323348"]}},
                 {"label": "Concentration",
-                 "A": {"text": "13 ideas in 60 ads, one of them an ad not yet written up: the break-up gag, highest by score, carries 6 (10%), the three highest-scoring ideas 25 (42%); one series, five films on class variety, carries 19 (32%).", "ads": ["1533712601774060", "1411563457759054"]},
+                 "A": {"text": "19 ideas in 90 ads, one of them an ad seen only as ad text: the break-up gag, highest by score, carries 8 (9%), the three highest-scoring ideas 29 (32%); one series, the Power Up Sale card in three passes, carries 25 (28%), and five films on class variety 19 (21%).", "ads": ["1533712601774060", "1684943180036763", "1411563457759054"]},
                  "B": {"text": "114 ideas in 166 ads: the highest-scoring carries 7 (4%), the three highest 14 (8%); but customer stories ending on one offer card carry 32 across 16 ideas, one product, the smart scale, 37 across 29 ideas (22%), and the ₹199 review 30.", "ads": ["995872249468747", "1165653799294332", "1635294828221300", "1912200749756133"]}},
                 {"label": "Where the button goes",
-                 "A": {"text": "30 of 60 to a lead form on Facebook with a \"Get offer\" button and \"we'll call you\"; 29 to the Cult app link with \"Learn more\", \"Download\" or \"See details\"; 1 to Google Play.", "ads": ["1645883207287485", "1736977457415163", "1141867424988014"]},
+                 "A": {"text": "60 of 90 to a lead form on Facebook with a \"Get offer\" button and \"we'll call you\" (9 December headlines say \"Request A Callback\"); 29 to the Cult app link with \"Learn more\", \"Download\" or \"See details\"; 1 to Google Play.", "ads": ["1645883207287485", "1943213433703883", "1736977457415163", "1141867424988014"]},
                  "B": {"text": "159 of 166 to Fitelo's own web pages: coaching and the ₹199 review on wellness.fitelo.co (122), the scale on fitelostore.co (37, every 9 December scale ad with \"Shop now\"); 7, all selling the Body Map Review, open a WhatsApp chat.", "ads": ["1912200749756133", "1165653799294332", "1802973824311203", "1711257340655176"]}},
                 {"label": "Deadlines and age",
-                 "A": {"text": "No dated deadline (\"Limited-time deal\" on 2 ads, an undated sale on 9). Ads started between 8 September and 17 November; seven started on 8 September and had run 73 days on 20 November.",
-                       "ads": ["4606351752947622", "1088984333744777", "1411563457759054"]},
+                 "A": {"text": "No dated deadline: \"Limited-time deal\" on 2 ads, \"Limited-time offer\" and \"Do not miss this deal\" on 2 December cards, and four sales (Fitstart Days or Sale, Power Up, Price Drop, Goal Rush) with no end date. Ads started between 8 September and 12 December; seven started on 8 September had run 73 days on 20 November, and the 30 December ads 1 to 4 days on 12 December.",
+                       "ads": ["4606351752947622", "1501361555267832", "1930457334779584", "1411563457759054", "2313800742808787"]},
                  "B": {"text": "\"31st October\" on 3 ads still live on 20 November; \"this week\" with no date on scale ads from 16 October to 9 December, and \"SALE ENDS THIS WEEK!\"; \"by New Year\" on 2 and \"before New Year\" on 1. Ads date from 14 July to 11 December; two scale ads had run 129 days by 20 November.",
                        "ads": ["2148142946075233", "2941541369549817", "1551864863664470", "1137074425792518", "1533852281974871", "1699502211561725", "925451983928233"]}},
             ],
         },
         "contradictions": {
             "A": [
-                {"text": "Price by place: the \"don't go to the gym\" film shows ₹1,099 with no city, ₹1,199 at Prahlad Nagar, ₹1,250 in Amritsar and ₹1,291 in Chandigarh; the gym tour ₹1,099, ₹1,199 and ₹1,250. No ad names the pack.",
-                 "ads": ["1529622859191185", "4606351752947622", "2404800830259411", "28835523932756470", "1652879219724213", "1142965181654720"]},
-                {"text": "Against the site on 11 and 12 Dec: the Amritsar ads say from ₹1,250, the Amritsar 24-month pack comes to ₹1,360 a month; Prahlad Nagar says ₹1,199, the Ahmedabad pack ₹1,098; the Fitstart ELITE card's ₹1,162 is below Hyderabad's ₹1,198; Chandigarh's ₹1,291 matches no pack read.",
-                 "ads": ["2404800830259411", "1142965181654720", "4606351752947622", "1950951139220699", "28835523932756470"]},
-                {"text": "Sale price: Fitstart shows cultpass PLAY from ₹1,145 in one shape and ₹1,104 in another, and ELITE from ₹1,162, against everyday ELITE ads from ₹1,099. The video says \"Fitstart Days\", the text \"Fitstart Sale\".",
-                 "ads": ["1665600734881123", "2958662064496104", "1950951139220699"]},
-                {"text": "Free trial: the headline says \"Claim your FREE GYM TRIAL\" but the Indore video says \"Buy cultpass ELITE now\", and the break-up gag's end card says \"Best prices + Bonus offers\".",
-                 "ads": ["1114356351358840", "1644460903932522", "1088984333744777"]},
-                {"text": "Footage against place: a Kannada-signed shopfront runs under Amritsar, and the tour's app screen reads Cult Vaishali Nagar under Indore, Amritsar, VIP Road and Prahlad Nagar.",
-                 "ads": ["1763133728096239", "1114356351358840", "1142965181654720"]},
+                {"text": "Same footage, many prices: one Power Up card shows ELITE from ₹1,099 (no city), ₹1,198* (Bengaluru), ₹1,221 (Chennai) or ₹1,727 (Mumbai and Kalyan); in October and November one film showed ₹1,099, ₹1,199, ₹1,250 or ₹1,291 by place. No ad names the pack.",
+                 "ads": ["1563410295600247", "1684943180036763", "2313800742808787", "1880219726494131", "1529622859191185", "28835523932756470"]},
+                {"text": "Against the site on 12 Dec: Bengaluru's ₹1,198*, Chennai's ₹1,221 and Mumbai's ₹1,727 are the 24-month ELITE packs divided by 24 (₹28,750, ₹29,310, ₹41,450); Thane's ₹1,233* matches no pack read (Navi Mumbai and Thane ₹1,198); Amritsar's ₹1,250 is below its pack's ₹1,360; November's Fitstart ₹1,162 for Hyderabad now divides to ₹1,198.",
+                 "ads": ["2313800742808787", "1880219726494131", "1563410295600247", "2199437447451896", "2404800830259411", "1950951139220699"]},
+                {"text": "\"Lowest\" while prices rose: three Power Up texts of 9 December say \"one of our lowest-ever prices\" under \"Lowest Prices on cultpass\", and a PRO card says \"Lowest Price on Cultpass\"; between 25 November and 12 December every 24-month ELITE pack read rose ₹860 and the site's ELITE discount fell from ₹3,000 to ₹2,200. No ad shows an earlier price.",
+                 "ads": ["1021904277048820", "2256550991568229", "1930457334779584", "1152570931000380"]},
+                {"text": "Four sales under five names in four weeks, none on the site: Fitstart Days in the video and Fitstart Sale in the text (16 and 17 November), then Power Up, Price Drop and Goal Rush (8 to 12 December), none with an end date; the Price Drop card's PLAY ₹1,104 is the figure the November Fitstart square cut showed, with no before price.",
+                 "ads": ["1554864516697158", "2958662064496104", "1684943180036763", "2199437447451896"]},
+                {"text": "Footage against place: a Kannada-signed shopfront runs under Amritsar, and the tour's app screen reads Cult Vaishali Nagar under Indore, Amritsar, VIP Road and Prahlad Nagar; nine December headlines rank a centre first in its city over a card that never names it.",
+                 "ads": ["1763133728096239", "1114356351358840", "1142965181654720", "1563410295600247"]},
             ],
             "B": [
                 {"text": "Scale price in nine days: of the 29 scale ads started 3 to 11 December, 20 say ₹949, 7 say ₹999 and two of 11 December ₹960, each against ₹4,999 or ₹5,000 and each \"lowest price ever\", \"Biggest Price Drop Ever\" or first 100; one calls ₹960 \"80% off\" while the Amazon screen in the same video shows 72% off. The sale has three names and no end date, and the store page was refused, so ₹960 could not be checked.",

@@ -7,21 +7,22 @@
   "home_workouts": "Home workouts (cultpass HOME)",
   "weight_loss_coaching": "Weight-loss coaching",
   "health_plans": "PCOS, thyroid and diabetes plans",
-  "unclear": "Not yet written up",
+  "unclear": "Video not seen (ad text only)",
   "body_map_review": "Body Map Review at ₹199",
   "coaching_cashback": "Coaching with a cashback offer",
   "plans_per_month": "Plans from ₹60 a day or ₹1800 a month",
   "smart_scale": "Smart scale",
   "coaching_no_offer": "Coaching, no offer in the ad",
   "plans_30_off": "Plans at up to 30% off",
-  "plans_money_back": "Plans with 100% money back"
+  "plans_money_back": "Plans with 100% money back",
+  "centre_launch": "New centre launch, no pass or price"
  },
  "site": {
   "fetched": "2026-12-12",
   "A": [
    {
     "key": "cultpass_elite",
-    "claim": "Unlimited group classes, gyms and home workouts; on 11 and 12 Dec the 24-month pack is ₹28,750 in Bangalore and Hyderabad (₹1,198 a month), ₹26,350 in Ahmedabad, ₹26,420 in Indore, ₹32,650 in Amritsar; offer: Extra ₹2,200 off and a 1-month pause",
+    "claim": "Unlimited group classes, gyms and home workouts; 24-month packs rose ₹860 between 25 Nov and 12 Dec on every pack read: Bangalore and Hyderabad ₹28,750 (₹1,198 a month), Chennai ₹29,310 (₹1,221), Mumbai ₹41,450 (₹1,727), Navi Mumbai and Thane ₹28,750 (₹1,198), Ahmedabad ₹26,350; offer on 12 Dec: Extra ₹2,200 off and a 1-month pause (Extra ₹3,000 off on 25 Nov)",
     "url": "https://www.cult.fit/fitness"
    },
    {
@@ -32,14 +33,20 @@
    },
    {
     "key": "cultpass_play",
-    "claim": "In the menu under Sports; the page needs a browser and did not load, so no price was read",
+    "claim": "In the menu under Sports; the page needs a browser and did not load and PLAY has no pack page, so the ads' ₹1,104 and ₹1,145 could not be checked",
     "url": "https://www.cult.fit/play",
     "status": "not_read"
    },
    {
     "key": "cultpass_pro",
-    "claim": "Gyms plus 2 group classes a month; offer on 12 Dec: Extra ₹1,300 off (11 Dec: ₹1,700 and 30 days of pause); no price read",
+    "claim": "Gyms plus 2 group classes a month; offer on 12 Dec: a free 1.5-month extension and Extra ₹1,300 off; no PRO pack page is in the sitemap, so the ads' ₹699 and ₹625 could not be checked",
     "url": "https://www.cult.fit/fitness"
+   },
+   {
+    "key": "centre_launch",
+    "claim": "The centre pages for Viman Nagar and the other December centres redirect to next.cult.fit, which this session's proxy refuses, so the new centres could not be confirmed",
+    "url": "https://www.cult.fit/sitemap/center-pages.xml",
+    "status": "not_read"
    },
    {
     "key": "home_workouts",
@@ -156,6 +163,36 @@
   "1376362647553567": "cult_membership",
   "1428286499400835": "cult_membership",
   "1141867424988014": "cultpass_elite",
+  "2313800742808787": "cultpass_elite",
+  "2070777043894497": "cultpass_elite",
+  "1178315918019044": "cultpass_elite",
+  "1199284319429123": "cultpass_elite",
+  "1944219560276581": "centre_launch",
+  "1563410295600247": "cultpass_elite",
+  "4481249495520442": "cultpass_elite",
+  "1880219726494131": "cultpass_elite",
+  "3827847477363142": "cultpass_elite",
+  "2199437447451896": "cultpass_elite",
+  "1684943180036763": "cultpass_elite",
+  "1021904277048820": "cultpass_elite",
+  "2256550991568229": "cultpass_elite",
+  "1930457334779584": "cultpass_elite",
+  "1540938241195482": "cultpass_pro",
+  "1501361555267832": "cultpass_elite",
+  "1152570931000380": "cultpass_pro",
+  "1943213433703883": "cultpass_play",
+  "41195164216733901": "cultpass_play",
+  "2334496397093235": "cultpass_play",
+  "1486824153651775": "cultpass_play",
+  "1167332872331608": "cultpass_play",
+  "1726446042430917": "cultpass_play",
+  "1166462825742087": "cultpass_play",
+  "1846896766627648": "cultpass_play",
+  "1516384813707659": "cultpass_play",
+  "1498551972222463": "cultpass_play",
+  "2212455756007603": "cultpass_play",
+  "1178271091800782": "cultpass_play",
+  "1554864516697158": "cultpass_play",
   "2941541369549817": "smart_scale",
   "1912200749756133": "coaching_cashback",
   "2996269977403566": "coaching_cashback",
@@ -335,6 +372,16 @@
   "1644460903932522": "Indira Nagar",
   "28835523932756470": "Chandigarh",
   "1182726674293191": "Neo Gym",
-  "1950951139220699": "Impackt Fitness Kondapur, Hyderabad"
+  "1950951139220699": "Impackt Fitness Kondapur, Hyderabad",
+  "2313800742808787": "Thubarahalli, Bengaluru",
+  "2070777043894497": "Jakkur, Bengaluru",
+  "1563410295600247": "Lokhandwala, Mumbai",
+  "4481249495520442": "Kalyan",
+  "1880219726494131": "T Nagar, Chennai",
+  "3827847477363142": "Alwarpet, Chennai",
+  "2199437447451896": "Thane Anand Nagar",
+  "1540938241195482": "Rajajipuram, Lucknow",
+  "1152570931000380": "Eluru Road, Vijayawada",
+  "1944219560276581": "Viman Nagar"
  }
 }

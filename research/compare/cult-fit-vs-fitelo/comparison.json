@@ -3,17 +3,17 @@
   "snapshot_date": "2026-12-12",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Per brand, the first ads the Ad Library shows for the page, pulled 19 Nov to 12 Dec 2026 (UTC); no view that returned ads was sorted by impressions, so this sample is not a ranking by impressions. Cult.fit (pulled 19 and 20 Nov; three later tries came back empty: its all-ads view in the relevance order on 11 Dec, its all-ads view sorted by fewest impressions on 12 Dec, which reported about 1,356 live ads but returned none, and its video-only view in the relevance order on 12 Dec; so its sample is unchanged at 60 of about 1,356 live ads, about 4%, and says little about the rest): its views sorted by most impressions came back empty six times, so it was pulled in the Library's default order; 60 ads, all video: 30 from its image filter on 19 Nov (it listed 35 ads, all of them video) and 30 from its video-only view on 20 Nov (about 796); its all-ads view came back empty three times and its video-only view twice before that, so its sample holds no image ads, and one video (1 of 60) could not be downloaded and has no write-up. Fitelo: 166 ads, 119 video and 47 image, never tried sorted by impressions. In the default order on 19 Nov: the first 30 of about 182 in the all-ads view and 4 more from the first 30 of its video-only view (about 150); its image-only view came back empty three times, so 24 image ads come from its images-and-memes view on 23 Nov (28 listed, 24 of them new; empty once the same day). Then its all-ads view in the Library's relevance order: empty on 25 Nov, and on 3 Dec the first 30 of about 214, all new and all started 1 to 3 Dec (20 video, 10 image). Then keyword searches of its ads (\"you\" on 8 Dec, \"your\" from 10 Dec) came back empty six times, and on 11 Dec a search for \"your\" in the relevance order gave the first 30 of about 143, all new and all started 9 Dec (22 video, 8 image); later on 11 Dec a search for \"the\" in the default order gave 23 ads, 20 of them new (19 video, 1 image, started 14 Oct to 11 Dec: 15 ads on 10 videos and 1 image not seen before, 5 more on older videos); late on 11 Dec (UTC) a search for \"and\" in the default order gave the first 30 of about 72, 11 of them new (all video, started 19 Oct to 9 Dec: 8 ads on 8 videos not seen before, 3 more on older videos). On 12 Dec (UTC) a search for \"and\" among its video ads gave the first 30 of about 70 in the default order (1 new: a third ad on an older video) and the first 30 of about 70 in the relevance order (16 new, started 9 to 11 Dec: 11 ads on 11 videos not seen before, 5 more on older videos). So 108 of Fitelo's 166 ads come from its six newest views, and its sample leans to its latest work. All 166 are written up. Days live run to each ad's own pull date: 20 Nov for Cult.fit and Fitelo's first 34, 23 Nov for 24 Fitelo image ads, 3 Dec for 30, 11 Dec for 61 and 12 Dec for its newest 17.",
+  "sample_rule": "Per brand, the first ads the Ad Library shows for the page, pulled 19 Nov to 12 Dec 2026 (UTC); no view that returned ads was sorted by impressions, so this sample is not a ranking by impressions. Cult.fit (pulled 19 and 20 Nov and 12 Dec; 90 of about 1,356 live ads, about 7%, so its sample says little about the rest): its views sorted by most impressions came back empty six times, so it was pulled in the Library's default order: 30 ads from its image filter on 19 Nov (it listed 35 ads, all of them video) and 30 from its video-only view on 20 Nov (about 796); its all-ads view came back empty three times and its video-only view twice before that. Four later tries came back empty: its all-ads view in the relevance order on 11 Dec, its all-ads view sorted by fewest impressions on 12 Dec (which reported about 1,356 live ads), and its video-only view in the relevance order and sorted by fewest impressions on 12 Dec. Then on 12 Dec its image-only view in the relevance order gave the first 30 of about 121, all new and all video, started 8 to 12 Dec (27 sale cards, a square cut of the break-up gag twice and a new-centre tour); the crawler records their ranks under the same image key as the 19 Nov view. So its sample holds no image ads. All 90 are written up; one ad's video was never captured, so it is written up from its ad text only, and the 30 December videos could not be fetched for timing, so their cuts, tempo and music are not measured. Fitelo: 166 ads, 119 video and 47 image, never tried sorted by impressions. In the default order on 19 Nov: the first 30 of about 182 in the all-ads view and 4 more from the first 30 of its video-only view (about 150); its image-only view came back empty three times, so 24 image ads come from its images-and-memes view on 23 Nov (28 listed, 24 of them new; empty once the same day). Then its all-ads view in the Library's relevance order: empty on 25 Nov, and on 3 Dec the first 30 of about 214, all new and all started 1 to 3 Dec (20 video, 10 image). Then keyword searches of its ads (\"you\" on 8 Dec, \"your\" from 10 Dec) came back empty six times, and on 11 Dec a search for \"your\" in the relevance order gave the first 30 of about 143, all new and all started 9 Dec (22 video, 8 image); later on 11 Dec a search for \"the\" in the default order gave 23 ads, 20 of them new (19 video, 1 image, started 14 Oct to 11 Dec: 15 ads on 10 videos and 1 image not seen before, 5 more on older videos); late on 11 Dec (UTC) a search for \"and\" in the default order gave the first 30 of about 72, 11 of them new (all video, started 19 Oct to 9 Dec: 8 ads on 8 videos not seen before, 3 more on older videos). On 12 Dec (UTC) a search for \"and\" among its video ads gave the first 30 of about 70 in the default order (1 new: a third ad on an older video) and the first 30 of about 70 in the relevance order (16 new, started 9 to 11 Dec: 11 ads on 11 videos not seen before, 5 more on older videos). So 108 of Fitelo's 166 ads come from its six newest views, and its sample leans to its latest work. All 166 are written up. Days live run to each ad's own pull date: 20 Nov for Cult.fit's first 60 and Fitelo's first 34, 12 Dec for Cult.fit's newest 30, 23 Nov for 24 Fitelo image ads, 3 Dec for 30, 11 Dec for 61 and 12 Dec for Fitelo's newest 17.",
   "sample_order": "default",
-  "sample_short": "the first the Library shows in its own order, not by impressions; Cult.fit's 60 (of about 1,356 live) pulled 19 to 20 Nov, Fitelo's 166 pulled 19 Nov to 12 Dec",
+  "sample_short": "the first the Library shows in its own orders, not by impressions, pulled 19 Nov to 12 Dec; Cult.fit's 90 are about 7% of its 1,356 or so live ads",
   "brands": {
    "A": {
     "name": "Cult.fit",
     "dir": "research/cult-fit",
-    "n": 60,
-    "n_video": 60,
+    "n": 90,
+    "n_video": 90,
     "n_image": 0,
-    "unique_videos": 23,
+    "unique_videos": 37,
     "unclear": {
      "video": 1,
      "image": 0
@@ -51,9 +51,9 @@
    "now_days": 30,
    "small_base": 10
   },
-  "snapshot_note": "The page date is Fitelo's last pull; Cult.fit was last pulled on 20 November, so ads it started after that are not in the sample, and its 60 are about 4% of the 1,356 or so live ads the Library listed for it on 12 December (three tries since came back empty).",
-  "days_note": "each ad is counted to its own pull date (Cult.fit and Fitelo's first 34 to 20 November, 24 Fitelo image ads to 23 November, 30 to 3 December, 61 to 11 December and Fitelo's newest 17 to 12 December).",
-  "order_note": "The sample follows the Library's default order, and for 76 of Fitelo's newer ads its relevance order (30 from the all-ads view on 3 December, 30 from a search for the word \"your\" and 16 from a search for \"and\" among video ads); 20 more came from a search for \"the\" and 12 from searches for \"and\", in the default order. None is ranked by impressions.",
+  "snapshot_note": "The page date is both brands' last pull (12 December). Cult.fit's first 60 were pulled on 19 and 20 November and its newest 30 on 12 December from one view in the relevance order, so ads it started in between that neither view showed are not in the sample; its 90 are about 7% of the 1,356 or so live ads the Library listed for it on 12 December.",
+  "days_note": "each ad is counted to its own pull date (Cult.fit's first 60 and Fitelo's first 34 to 20 November, 24 Fitelo image ads to 23 November, 30 to 3 December, 61 to 11 December, and Cult.fit's newest 30 and Fitelo's newest 17 to 12 December).",
+  "order_note": "The sample follows the Library's default order, and for 106 newer ads its relevance order (Cult.fit's 30 from its image-only view on 12 December, all of them video; Fitelo's 30 from the all-ads view on 3 December, 30 from a search for the word \"your\" and 16 from a search for \"and\" among video ads); Fitelo's 20 from a search for \"the\" and 12 from searches for \"and\" are in the default order. None is ranked by impressions.",
   "order_method": "The default and relevance orders are the Library's own and are not documented, so neither is a ranking by impressions or spend. Scripts come from a reading checked against the captions; [?] marks a word that could not be made out, and a script holding one is labelled doubtful."
  },
  "rows": [
@@ -62,11 +62,11 @@
    "label": "Person to camera",
    "medium": "video",
    "A": {
-    "n": 10,
-    "share": 0.1667,
+    "n": 12,
+    "share": 0.1333,
     "ideas": 3,
-    "median_days": 56.0,
-    "versions": 27,
+    "median_days": 47.0,
+    "versions": 31,
     "founder": 0,
     "ad_ids": [
      "1391597625770579",
@@ -78,7 +78,9 @@
      "1644460903932522",
      "1088984333744777",
      "1763133728096239",
-     "1182726674293191"
+     "1182726674293191",
+     "1199284319429123",
+     "1178315918019044"
     ]
    },
    "B": {
@@ -174,7 +176,7 @@
    },
    "status": "B_lead",
    "lead": "B",
-   "ratio": 4,
+   "ratio": 5,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -194,7 +196,7 @@
    "medium": "video",
    "A": {
     "n": 33,
-    "share": 0.55,
+    "share": 0.3667,
     "ideas": 6,
     "median_days": 33,
     "versions": 59,
@@ -256,7 +258,7 @@
    },
    "status": "A_lead",
    "lead": "A",
-   "ratio": 7,
+   "ratio": 4,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -315,11 +317,11 @@
    "label": "Text and motion",
    "medium": "video",
    "A": {
-    "n": 16,
-    "share": 0.2667,
-    "ideas": 3,
+    "n": 44,
+    "share": 0.4889,
+    "ideas": 9,
     "median_days": 4.0,
-    "versions": 33,
+    "versions": 72,
     "founder": 0,
     "ad_ids": [
      "4479660248969408",
@@ -329,15 +331,43 @@
      "2546809982481655",
      "1078845298197942",
      "1241821461451508",
+     "1943213433703883",
      "2958662064496104",
+     "1166462825742087",
      "1665600734881123",
+     "2212455756007603",
      "1126343416846783",
      "1844076343579583",
      "3294825420716053",
      "1950951139220699",
+     "41195164216733901",
+     "2334496397093235",
+     "1486824153651775",
+     "1167332872331608",
+     "1726446042430917",
+     "1846896766627648",
+     "1516384813707659",
+     "1498551972222463",
+     "1178271091800782",
+     "1554864516697158",
      "2127525884795681",
+     "1021904277048820",
      "2555329068326204",
-     "1601836728299392"
+     "1601836728299392",
+     "2199437447451896",
+     "1684943180036763",
+     "2256550991568229",
+     "1930457334779584",
+     "1540938241195482",
+     "1501361555267832",
+     "1152570931000380",
+     "1944219560276581",
+     "1563410295600247",
+     "4481249495520442",
+     "1880219726494131",
+     "3827847477363142",
+     "2313800742808787",
+     "2070777043894497"
     ]
    },
    "B": {
@@ -375,15 +405,15 @@
      "990451537156020"
     ]
    },
-   "status": "even",
-   "lead": null,
-   "ratio": 1.27,
+   "status": "A_lead",
+   "lead": "A",
+   "ratio": 2,
    "evidence": "strong",
    "small_base": false,
    "cards": {
     "A": [
      "4479660248969408",
-     "2958662064496104"
+     "1943213433703883"
     ],
     "B": [
      "1711017009950319",
@@ -551,10 +581,12 @@
  "products": {
   "counts": {
    "A": {
-    "cultpass_elite": 41,
+    "cultpass_elite": 55,
+    "cultpass_play": 21,
     "cult_membership": 10,
-    "cultpass_play": 8,
-    "unclear": 1
+    "cultpass_pro": 2,
+    "unclear": 1,
+    "centre_launch": 1
    },
    "B": {
     "coaching_cashback": 44,
@@ -574,21 +606,22 @@
    "home_workouts": "Home workouts (cultpass HOME)",
    "weight_loss_coaching": "Weight-loss coaching",
    "health_plans": "PCOS, thyroid and diabetes plans",
-   "unclear": "Not yet written up",
+   "unclear": "Video not seen (ad text only)",
    "body_map_review": "Body Map Review at ₹199",
    "coaching_cashback": "Coaching with a cashback offer",
    "plans_per_month": "Plans from ₹60 a day or ₹1800 a month",
    "smart_scale": "Smart scale",
    "coaching_no_offer": "Coaching, no offer in the ad",
    "plans_30_off": "Plans at up to 30% off",
-   "plans_money_back": "Plans with 100% money back"
+   "plans_money_back": "Plans with 100% money back",
+   "centre_launch": "New centre launch, no pass or price"
   },
   "site": {
    "fetched": "2026-12-12",
    "A": [
     {
      "key": "cultpass_elite",
-     "claim": "Unlimited group classes, gyms and home workouts; on 11 and 12 Dec the 24-month pack is ₹28,750 in Bangalore and Hyderabad (₹1,198 a month), ₹26,350 in Ahmedabad, ₹26,420 in Indore, ₹32,650 in Amritsar; offer: Extra ₹2,200 off and a 1-month pause",
+     "claim": "Unlimited group classes, gyms and home workouts; 24-month packs rose ₹860 between 25 Nov and 12 Dec on every pack read: Bangalore and Hyderabad ₹28,750 (₹1,198 a month), Chennai ₹29,310 (₹1,221), Mumbai ₹41,450 (₹1,727), Navi Mumbai and Thane ₹28,750 (₹1,198), Ahmedabad ₹26,350; offer on 12 Dec: Extra ₹2,200 off and a 1-month pause (Extra ₹3,000 off on 25 Nov)",
      "url": "https://www.cult.fit/fitness"
     },
     {
@@ -599,14 +632,20 @@
     },
     {
      "key": "cultpass_play",
-     "claim": "In the menu under Sports; the page needs a browser and did not load, so no price was read",
+     "claim": "In the menu under Sports; the page needs a browser and did not load and PLAY has no pack page, so the ads' ₹1,104 and ₹1,145 could not be checked",
      "url": "https://www.cult.fit/play",
      "status": "not_read"
     },
     {
      "key": "cultpass_pro",
-     "claim": "Gyms plus 2 group classes a month; offer on 12 Dec: Extra ₹1,300 off (11 Dec: ₹1,700 and 30 days of pause); no price read",
+     "claim": "Gyms plus 2 group classes a month; offer on 12 Dec: a free 1.5-month extension and Extra ₹1,300 off; no PRO pack page is in the sitemap, so the ads' ₹699 and ₹625 could not be checked",
      "url": "https://www.cult.fit/fitness"
+    },
+    {
+     "key": "centre_launch",
+     "claim": "The centre pages for Viman Nagar and the other December centres redirect to next.cult.fit, which this session's proxy refuses, so the new centres could not be confirmed",
+     "url": "https://www.cult.fit/sitemap/center-pages.xml",
+     "status": "not_read"
     },
     {
      "key": "home_workouts",
@@ -666,25 +705,25 @@
  "lean": {
   "A": {
    "all": {
-    "n": 60,
-    "ideas_total": 13,
+    "n": 90,
+    "ideas_total": 19,
     "top": [
      {
-      "n": 6,
-      "versions": 16,
+      "n": 8,
+      "versions": 20,
       "longest_days": 56,
       "products": [
        "cultpass_elite"
       ],
       "cities": 4,
       "ideas": 1,
-      "score": 18.87,
+      "score": 21.87,
       "lead_ad": "1533712601774060",
       "rows": {
-       "V1": 6
+       "V1": 8
       },
       "media": {
-       "video": 6
+       "video": 8
       },
       "idea": "CF-c03",
       "ad_ids": [
@@ -693,7 +732,41 @@
        "1644460903932522",
        "1088984333744777",
        "1763133728096239",
-       "1182726674293191"
+       "1182726674293191",
+       "1199284319429123",
+       "1178315918019044"
+      ]
+     },
+     {
+      "n": 11,
+      "versions": 12,
+      "longest_days": 3,
+      "products": [
+       "cultpass_elite"
+      ],
+      "cities": 6,
+      "ideas": 1,
+      "score": 21.6,
+      "lead_ad": "1021904277048820",
+      "rows": {
+       "V4": 11
+      },
+      "media": {
+       "video": 11
+      },
+      "idea": "CF-c13",
+      "ad_ids": [
+       "1021904277048820",
+       "1684943180036763",
+       "2256550991568229",
+       "1930457334779584",
+       "1501361555267832",
+       "1563410295600247",
+       "4481249495520442",
+       "1880219726494131",
+       "3827847477363142",
+       "2313800742808787",
+       "2070777043894497"
       ]
      },
      {
@@ -728,6 +801,39 @@
       ]
      },
      {
+      "n": 12,
+      "versions": 22,
+      "longest_days": 4,
+      "products": [
+       "cultpass_play"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 17.13,
+      "lead_ad": "1943213433703883",
+      "rows": {
+       "V4": 12
+      },
+      "media": {
+       "video": 12
+      },
+      "idea": "CF-c14",
+      "ad_ids": [
+       "1943213433703883",
+       "1166462825742087",
+       "2212455756007603",
+       "41195164216733901",
+       "2334496397093235",
+       "1486824153651775",
+       "1167332872331608",
+       "1726446042430917",
+       "1846896766627648",
+       "1516384813707659",
+       "1498551972222463",
+       "1178271091800782"
+      ]
+     },
+     {
       "n": 9,
       "versions": 12,
       "longest_days": 16,
@@ -756,72 +862,65 @@
        "1142965181654720",
        "1652879219724213"
       ]
-     },
-     {
-      "n": 8,
-      "versions": 12,
-      "longest_days": 33,
-      "products": [
-       "cult_membership"
-      ],
-      "cities": 3,
-      "ideas": 1,
-      "score": 15.1,
-      "lead_ad": "1529622859191185",
-      "rows": {
-       "V2": 8
-      },
-      "media": {
-       "video": 8
-      },
-      "idea": "CF-c01",
-      "ad_ids": [
-       "1529622859191185",
-       "1583453076375971",
-       "1131711099318475",
-       "4606351752947622",
-       "2348546639313061",
-       "1088664397267392",
-       "2404800830259411",
-       "28835523932756470"
-      ]
-     },
-     {
-      "n": 7,
-      "versions": 17,
-      "longest_days": 73,
-      "products": [
-       "cultpass_elite"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 14.43,
-      "lead_ad": "4479660248969408",
-      "rows": {
-       "V4": 7
-      },
-      "media": {
-       "video": 7
-      },
-      "idea": "CF-c06",
-      "ad_ids": [
-       "4479660248969408",
-       "2255850804958365",
-       "1018165951266899",
-       "1630996375334902",
-       "2546809982481655",
-       "1078845298197942",
-       "1241821461451508"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.1,
-     "top3": 0.4167,
-     "top1_n": 6,
-     "top3_n": 25
+     "top1": 0.0889,
+     "top3": 0.3222,
+     "top1_n": 8,
+     "top3_n": 29
     },
     "series": [
+     {
+      "n": 25,
+      "versions": 36,
+      "longest_days": 4,
+      "products": [
+       "cultpass_elite",
+       "cultpass_play",
+       "cultpass_pro"
+      ],
+      "cities": 8,
+      "ideas": 3,
+      "score": 44.63,
+      "lead_ad": "1943213433703883",
+      "rows": {
+       "V4": 25
+      },
+      "media": {
+       "video": 25
+      },
+      "name": "Power Up Sale, one card per pass",
+      "note": "A silent six-second card, \"POWER UP SALE\" and \"The Year-End Fitness Boost\" over a posed photograph, carries 25 ads started 8 to 12 December: a dumbbell curl for ELITE (11 ads, ₹1,099 to ₹1,727 by city), a swimmer for PLAY (12, ₹1,104 or ₹1,145) and a kettlebell for PRO (2, ₹699 or ₹625). In the same days a Price Drop Sale card (PLAY ₹1,104) and a Goal Rush Sale card (ELITE ₹1,233* for Thane) ran once each.",
+      "ad_ids": [
+       "2313800742808787",
+       "2070777043894497",
+       "1563410295600247",
+       "4481249495520442",
+       "1880219726494131",
+       "3827847477363142",
+       "1684943180036763",
+       "1021904277048820",
+       "2256550991568229",
+       "1930457334779584",
+       "1501361555267832",
+       "1943213433703883",
+       "41195164216733901",
+       "2334496397093235",
+       "1486824153651775",
+       "1167332872331608",
+       "1726446042430917",
+       "1166462825742087",
+       "1846896766627648",
+       "1516384813707659",
+       "1498551972222463",
+       "2212455756007603",
+       "1178271091800782",
+       "1540938241195482",
+       "1152570931000380"
+      ],
+      "share": 0.2778
+     },
      {
       "n": 19,
       "versions": 42,
@@ -864,7 +963,7 @@
        "1428286499400835",
        "1376362647553567"
       ],
-      "share": 0.3167
+      "share": 0.2111
      },
      {
       "n": 11,
@@ -900,36 +999,71 @@
        "28835523932756470",
        "1182726674293191"
       ],
-      "share": 0.1833
+      "share": 0.1222
      },
      {
-      "n": 6,
-      "versions": 16,
+      "n": 9,
+      "versions": 11,
+      "longest_days": 3,
+      "products": [
+       "cultpass_elite"
+      ],
+      "cities": 7,
+      "ideas": 3,
+      "score": 22.1,
+      "lead_ad": "2199437447451896",
+      "rows": {
+       "V4": 7,
+       "V1": 2
+      },
+      "media": {
+       "video": 9
+      },
+      "name": "Fitness-spot headline over a centre name",
+      "note": "Nine December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\", naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice); the price card never names the centre.",
+      "ad_ids": [
+       "1563410295600247",
+       "4481249495520442",
+       "1880219726494131",
+       "3827847477363142",
+       "2313800742808787",
+       "2070777043894497",
+       "2199437447451896",
+       "1178315918019044",
+       "1199284319429123"
+      ],
+      "share": 0.1
+     },
+     {
+      "n": 8,
+      "versions": 20,
       "longest_days": 56,
       "products": [
        "cultpass_elite"
       ],
       "cities": 4,
       "ideas": 1,
-      "score": 18.87,
+      "score": 21.87,
       "lead_ad": "1533712601774060",
       "rows": {
-       "V1": 6
+       "V1": 8
       },
       "media": {
-       "video": 6
+       "video": 8
       },
       "name": "Break-up gag, same answer each time",
-      "note": "One man reacts to four life events and says \"chalo cult chalte hai\" each time; the same clip runs in six ads, four under different centres and two September \"For Every Moment\" ads that name no centre.",
+      "note": "One man reacts to four life events and says \"chalo cult chalte hai\" each time; the same clip runs in eight ads: four under different centres, two September \"For Every Moment\" ads with no centre and, from 10 and 11 December, a square cut under a headline that ranks India's Cult Gym first for fitness, with no centre or price.",
       "ad_ids": [
        "1644460903932522",
        "1763133728096239",
        "1088984333744777",
        "1182726674293191",
        "1533712601774060",
-       "1091108850133335"
+       "1091108850133335",
+       "1178315918019044",
+       "1199284319429123"
       ],
-      "share": 0.1
+      "share": 0.0889
      },
      {
       "n": 9,
@@ -962,31 +1096,63 @@
        "2127525884795681",
        "1950951139220699"
       ],
-      "share": 0.15
+      "share": 0.1
+     },
+     {
+      "n": 9,
+      "versions": 14,
+      "longest_days": 4,
+      "products": [
+       "cultpass_play"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 11.63,
+      "lead_ad": "1943213433703883",
+      "rows": {
+       "V4": 9
+      },
+      "media": {
+       "video": 9
+      },
+      "name": "Request A Callback over a price card",
+      "note": "Nine PLAY ads of 8 December put \"Request A Callback\" over a sale card that shows only a price; the ad text says the team will help you choose a plan.",
+      "ad_ids": [
+       "1943213433703883",
+       "41195164216733901",
+       "2334496397093235",
+       "1486824153651775",
+       "1726446042430917",
+       "1846896766627648",
+       "1516384813707659",
+       "1498551972222463",
+       "1554864516697158"
+      ],
+      "share": 0.1
      }
     ]
    },
    "by_product": {
     "cultpass_elite": {
-     "n": 41,
-     "ideas_total": 8,
+     "n": 55,
+     "ideas_total": 10,
      "top": [
       {
-       "n": 6,
-       "versions": 16,
+       "n": 8,
+       "versions": 20,
        "longest_days": 56,
        "products": [
         "cultpass_elite"
        ],
        "cities": 4,
        "ideas": 1,
-       "score": 18.87,
+       "score": 21.87,
        "lead_ad": "1533712601774060",
        "rows": {
-        "V1": 6
+        "V1": 8
        },
        "media": {
-        "video": 6
+        "video": 8
        },
        "idea": "CF-c03",
        "ad_ids": [
@@ -995,7 +1161,41 @@
         "1644460903932522",
         "1088984333744777",
         "1763133728096239",
-        "1182726674293191"
+        "1182726674293191",
+        "1199284319429123",
+        "1178315918019044"
+       ]
+      },
+      {
+       "n": 11,
+       "versions": 12,
+       "longest_days": 3,
+       "products": [
+        "cultpass_elite"
+       ],
+       "cities": 6,
+       "ideas": 1,
+       "score": 21.6,
+       "lead_ad": "1021904277048820",
+       "rows": {
+        "V4": 11
+       },
+       "media": {
+        "video": 11
+       },
+       "idea": "CF-c13",
+       "ad_ids": [
+        "1021904277048820",
+        "1684943180036763",
+        "2256550991568229",
+        "1930457334779584",
+        "1501361555267832",
+        "1563410295600247",
+        "4481249495520442",
+        "1880219726494131",
+        "3827847477363142",
+        "2313800742808787",
+        "2070777043894497"
        ]
       },
       {
@@ -1086,38 +1286,13 @@
         "1078845298197942",
         "1241821461451508"
        ]
-      },
-      {
-       "n": 4,
-       "versions": 10,
-       "longest_days": 73,
-       "products": [
-        "cultpass_elite"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 9.43,
-       "lead_ad": "1420904529947518",
-       "rows": {
-        "V2": 4
-       },
-       "media": {
-        "video": 4
-       },
-       "idea": "CF-c08",
-       "ad_ids": [
-        "1420904529947518",
-        "1789362585527298",
-        "1539942324830414",
-        "3743836662431497"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.1463,
-      "top3": 0.6098,
-      "top1_n": 6,
-      "top3_n": 25
+      "top1": 0.1455,
+      "top3": 0.5273,
+      "top1_n": 8,
+      "top3_n": 29
      },
      "series": [
       {
@@ -1159,7 +1334,105 @@
         "1994434544566484",
         "978478648611022"
        ],
-       "share": 0.4146
+       "share": 0.3091
+      },
+      {
+       "n": 9,
+       "versions": 11,
+       "longest_days": 3,
+       "products": [
+        "cultpass_elite"
+       ],
+       "cities": 7,
+       "ideas": 3,
+       "score": 22.1,
+       "lead_ad": "2199437447451896",
+       "rows": {
+        "V4": 7,
+        "V1": 2
+       },
+       "media": {
+        "video": 9
+       },
+       "name": "Fitness-spot headline over a centre name",
+       "note": "Nine December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\", naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice); the price card never names the centre.",
+       "ad_ids": [
+        "1563410295600247",
+        "4481249495520442",
+        "1880219726494131",
+        "3827847477363142",
+        "2313800742808787",
+        "2070777043894497",
+        "2199437447451896",
+        "1178315918019044",
+        "1199284319429123"
+       ],
+       "share": 0.1636
+      },
+      {
+       "n": 8,
+       "versions": 20,
+       "longest_days": 56,
+       "products": [
+        "cultpass_elite"
+       ],
+       "cities": 4,
+       "ideas": 1,
+       "score": 21.87,
+       "lead_ad": "1533712601774060",
+       "rows": {
+        "V1": 8
+       },
+       "media": {
+        "video": 8
+       },
+       "name": "Break-up gag, same answer each time",
+       "note": "One man reacts to four life events and says \"chalo cult chalte hai\" each time; the same clip runs in eight ads: four under different centres, two September \"For Every Moment\" ads with no centre and, from 10 and 11 December, a square cut under a headline that ranks India's Cult Gym first for fitness, with no centre or price.",
+       "ad_ids": [
+        "1644460903932522",
+        "1763133728096239",
+        "1088984333744777",
+        "1182726674293191",
+        "1533712601774060",
+        "1091108850133335",
+        "1178315918019044",
+        "1199284319429123"
+       ],
+       "share": 0.1455
+      },
+      {
+       "n": 11,
+       "versions": 12,
+       "longest_days": 3,
+       "products": [
+        "cultpass_elite"
+       ],
+       "cities": 6,
+       "ideas": 1,
+       "score": 21.6,
+       "lead_ad": "1021904277048820",
+       "rows": {
+        "V4": 11
+       },
+       "media": {
+        "video": 11
+       },
+       "name": "Power Up Sale, one card per pass",
+       "note": "A silent six-second card, \"POWER UP SALE\" and \"The Year-End Fitness Boost\" over a posed photograph, carries 25 ads started 8 to 12 December: a dumbbell curl for ELITE (11 ads, ₹1,099 to ₹1,727 by city), a swimmer for PLAY (12, ₹1,104 or ₹1,145) and a kettlebell for PRO (2, ₹699 or ₹625). In the same days a Price Drop Sale card (PLAY ₹1,104) and a Goal Rush Sale card (ELITE ₹1,233* for Thane) ran once each.",
+       "ad_ids": [
+        "2313800742808787",
+        "2070777043894497",
+        "1563410295600247",
+        "4481249495520442",
+        "1880219726494131",
+        "3827847477363142",
+        "1684943180036763",
+        "1021904277048820",
+        "2256550991568229",
+        "1930457334779584",
+        "1501361555267832"
+       ],
+       "share": 0.2
       },
       {
        "n": 8,
@@ -1191,36 +1464,203 @@
         "1644460903932522",
         "1182726674293191"
        ],
-       "share": 0.1951
-      },
+       "share": 0.1455
+      }
+     ]
+    },
+    "cultpass_play": {
+     "n": 21,
+     "ideas_total": 3,
+     "top": [
       {
-       "n": 6,
-       "versions": 16,
-       "longest_days": 56,
+       "n": 12,
+       "versions": 22,
+       "longest_days": 4,
        "products": [
-        "cultpass_elite"
+        "cultpass_play"
        ],
-       "cities": 4,
+       "cities": 0,
        "ideas": 1,
-       "score": 18.87,
-       "lead_ad": "1533712601774060",
+       "score": 17.13,
+       "lead_ad": "1943213433703883",
        "rows": {
-        "V1": 6
+        "V4": 12
        },
        "media": {
-        "video": 6
+        "video": 12
        },
-       "name": "Break-up gag, same answer each time",
-       "note": "One man reacts to four life events and says \"chalo cult chalte hai\" each time; the same clip runs in six ads, four under different centres and two September \"For Every Moment\" ads that name no centre.",
+       "idea": "CF-c14",
        "ad_ids": [
-        "1644460903932522",
-        "1763133728096239",
-        "1088984333744777",
-        "1182726674293191",
-        "1533712601774060",
-        "1091108850133335"
+        "1943213433703883",
+        "1166462825742087",
+        "2212455756007603",
+        "41195164216733901",
+        "2334496397093235",
+        "1486824153651775",
+        "1167332872331608",
+        "1726446042430917",
+        "1846896766627648",
+        "1516384813707659",
+        "1498551972222463",
+        "1178271091800782"
+       ]
+      },
+      {
+       "n": 8,
+       "versions": 15,
+       "longest_days": 4,
+       "products": [
+        "cultpass_play"
        ],
-       "share": 0.1463
+       "cities": 0,
+       "ideas": 1,
+       "score": 11.63,
+       "lead_ad": "2958662064496104",
+       "rows": {
+        "V4": 8
+       },
+       "media": {
+        "video": 8
+       },
+       "idea": "CF-c04",
+       "ad_ids": [
+        "2958662064496104",
+        "1665600734881123",
+        "1126343416846783",
+        "1844076343579583",
+        "3294825420716053",
+        "2127525884795681",
+        "2555329068326204",
+        "1601836728299392"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 4,
+       "products": [
+        "cultpass_play"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.13,
+       "lead_ad": "1554864516697158",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "CF-c16",
+       "ad_ids": [
+        "1554864516697158"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.5714,
+      "top3": 1.0,
+      "top1_n": 12,
+      "top3_n": 21
+     },
+     "series": [
+      {
+       "n": 12,
+       "versions": 22,
+       "longest_days": 4,
+       "products": [
+        "cultpass_play"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 17.13,
+       "lead_ad": "1943213433703883",
+       "rows": {
+        "V4": 12
+       },
+       "media": {
+        "video": 12
+       },
+       "name": "Power Up Sale, one card per pass",
+       "note": "A silent six-second card, \"POWER UP SALE\" and \"The Year-End Fitness Boost\" over a posed photograph, carries 25 ads started 8 to 12 December: a dumbbell curl for ELITE (11 ads, ₹1,099 to ₹1,727 by city), a swimmer for PLAY (12, ₹1,104 or ₹1,145) and a kettlebell for PRO (2, ₹699 or ₹625). In the same days a Price Drop Sale card (PLAY ₹1,104) and a Goal Rush Sale card (ELITE ₹1,233* for Thane) ran once each.",
+       "ad_ids": [
+        "1943213433703883",
+        "41195164216733901",
+        "2334496397093235",
+        "1486824153651775",
+        "1167332872331608",
+        "1726446042430917",
+        "1166462825742087",
+        "1846896766627648",
+        "1516384813707659",
+        "1498551972222463",
+        "2212455756007603",
+        "1178271091800782"
+       ],
+       "share": 0.5714
+      },
+      {
+       "n": 8,
+       "versions": 15,
+       "longest_days": 4,
+       "products": [
+        "cultpass_play"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 11.63,
+       "lead_ad": "2958662064496104",
+       "rows": {
+        "V4": 8
+       },
+       "media": {
+        "video": 8
+       },
+       "name": "Fitstart Days sale card",
+       "note": "A silent six-second astronaut and rupee coin card, \"India's biggest fitness sale\", carries all nine sale ads, all started 16 or 17 November; the starting price changes between ₹1,104, ₹1,145 and ₹1,162.",
+       "ad_ids": [
+        "1665600734881123",
+        "1126343416846783",
+        "2555329068326204",
+        "2958662064496104",
+        "1844076343579583",
+        "3294825420716053",
+        "1601836728299392",
+        "2127525884795681"
+       ],
+       "share": 0.381
+      },
+      {
+       "n": 9,
+       "versions": 14,
+       "longest_days": 4,
+       "products": [
+        "cultpass_play"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 11.63,
+       "lead_ad": "1943213433703883",
+       "rows": {
+        "V4": 9
+       },
+       "media": {
+        "video": 9
+       },
+       "name": "Request A Callback over a price card",
+       "note": "Nine PLAY ads of 8 December put \"Request A Callback\" over a sale card that shows only a price; the ad text says the team will help you choose a plan.",
+       "ad_ids": [
+        "1943213433703883",
+        "41195164216733901",
+        "2334496397093235",
+        "1486824153651775",
+        "1726446042430917",
+        "1846896766627648",
+        "1516384813707659",
+        "1498551972222463",
+        "1554864516697158"
+       ],
+       "share": 0.4286
       }
      ]
     },
@@ -1363,75 +1803,63 @@
       }
      ]
     },
-    "cultpass_play": {
-     "n": 8,
+    "cultpass_pro": {
+     "n": 2,
      "ideas_total": 1,
      "top": [
       {
-       "n": 8,
-       "versions": 15,
-       "longest_days": 4,
+       "n": 2,
+       "versions": 2,
+       "longest_days": 3,
        "products": [
-        "cultpass_play"
+        "cultpass_pro"
        ],
-       "cities": 0,
+       "cities": 2,
        "ideas": 1,
-       "score": 11.63,
-       "lead_ad": "2958662064496104",
+       "score": 4.1,
+       "lead_ad": "1540938241195482",
        "rows": {
-        "V4": 8
+        "V4": 2
        },
        "media": {
-        "video": 8
+        "video": 2
        },
-       "idea": "CF-c04",
+       "idea": "CF-c15",
        "ad_ids": [
-        "2958662064496104",
-        "1665600734881123",
-        "1126343416846783",
-        "1844076343579583",
-        "3294825420716053",
-        "2127525884795681",
-        "2555329068326204",
-        "1601836728299392"
+        "1540938241195482",
+        "1152570931000380"
        ]
       }
      ],
      "concentration": {
       "top1": 1.0,
       "top3": 1.0,
-      "top1_n": 8,
-      "top3_n": 8
+      "top1_n": 2,
+      "top3_n": 2
      },
      "series": [
       {
-       "n": 8,
-       "versions": 15,
-       "longest_days": 4,
+       "n": 2,
+       "versions": 2,
+       "longest_days": 3,
        "products": [
-        "cultpass_play"
+        "cultpass_pro"
        ],
-       "cities": 0,
+       "cities": 2,
        "ideas": 1,
-       "score": 11.63,
-       "lead_ad": "2958662064496104",
+       "score": 4.1,
+       "lead_ad": "1540938241195482",
        "rows": {
-        "V4": 8
+        "V4": 2
        },
        "media": {
-        "video": 8
+        "video": 2
        },
-       "name": "Fitstart Days sale card",
-       "note": "A silent six-second astronaut and rupee coin card, \"India's biggest fitness sale\", carries all nine sale ads, all started 16 or 17 November; the starting price changes between ₹1,104, ₹1,145 and ₹1,162.",
+       "name": "Power Up Sale, one card per pass",
+       "note": "A silent six-second card, \"POWER UP SALE\" and \"The Year-End Fitness Boost\" over a posed photograph, carries 25 ads started 8 to 12 December: a dumbbell curl for ELITE (11 ads, ₹1,099 to ₹1,727 by city), a swimmer for PLAY (12, ₹1,104 or ₹1,145) and a kettlebell for PRO (2, ₹699 or ₹625). In the same days a Price Drop Sale card (PLAY ₹1,104) and a Goal Rush Sale card (ELITE ₹1,233* for Thane) ran once each.",
        "ad_ids": [
-        "1665600734881123",
-        "1126343416846783",
-        "2555329068326204",
-        "2958662064496104",
-        "1844076343579583",
-        "3294825420716053",
-        "1601836728299392",
-        "2127525884795681"
+        "1540938241195482",
+        "1152570931000380"
        ],
        "share": 1.0
       }
@@ -1458,9 +1886,44 @@
        "media": {
         "video": 1
        },
-       "idea": "solo-1891868971786839",
+       "idea": "unclear",
        "ad_ids": [
         "1891868971786839"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 1.0,
+      "top3": 1.0,
+      "top1_n": 1,
+      "top3_n": 1
+     },
+     "series": []
+    },
+    "centre_launch": {
+     "n": 1,
+     "ideas_total": 1,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 2,
+       "products": [
+        "centre_launch"
+       ],
+       "cities": 1,
+       "ideas": 1,
+       "score": 1.07,
+       "lead_ad": "1944219560276581",
+       "rows": {
+        "V4": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "CF-c18",
+       "ad_ids": [
+        "1944219560276581"
        ]
       }
      ],
@@ -3861,7 +4324,13 @@
    "CF-c09": "\"Group workout truths\"",
    "CF-c10": "\"The hardest part at cult is picking today's workout\"",
    "CF-c11": "\"Mom life is a full body workout\"",
-   "CF-c12": "\"Okay, quick confession\""
+   "CF-c12": "\"Okay, quick confession\"",
+   "CF-c13": "\"Power Up Sale\": dumbbell curl, cultpass ELITE",
+   "CF-c14": "\"Power Up Sale\": butterfly swimmer, cultpass PLAY",
+   "CF-c15": "\"Power Up Sale\": kettlebell, cultpass PRO",
+   "CF-c16": "\"Price Drop Sale\": swimmer in a coin tunnel",
+   "CF-c17": "\"Goal Rush Sale\": 3D weights",
+   "CF-c18": "Empty-gym tour: \"This place will change you if you let it\""
   },
   "B": {
    "FT-c01": "Smart scale, \"5000 ka scale ab only at triple 9\"",
@@ -3985,13 +4454,41 @@
   "recut_points": 2,
   "small_base": 10
  },
- "table_stakes": [
-  "V4"
- ],
+ "table_stakes": [],
  "now": {
   "A": {
-   "n": 10,
+   "n": 40,
    "ad_ids": [
+    "2313800742808787",
+    "2070777043894497",
+    "1178315918019044",
+    "1199284319429123",
+    "1944219560276581",
+    "1563410295600247",
+    "4481249495520442",
+    "1880219726494131",
+    "3827847477363142",
+    "2199437447451896",
+    "1684943180036763",
+    "1021904277048820",
+    "2256550991568229",
+    "1930457334779584",
+    "1540938241195482",
+    "1501361555267832",
+    "1152570931000380",
+    "1943213433703883",
+    "41195164216733901",
+    "2334496397093235",
+    "1486824153651775",
+    "1167332872331608",
+    "1726446042430917",
+    "1166462825742087",
+    "1846896766627648",
+    "1516384813707659",
+    "1498551972222463",
+    "2212455756007603",
+    "1178271091800782",
+    "1554864516697158",
     "2555329068326204",
     "1601836728299392",
     "2127525884795681",
@@ -4004,8 +4501,8 @@
     "1950951139220699"
    ],
    "by_row": {
-    "V4": 9,
-    "V1": 1
+    "V4": 37,
+    "V1": 3
    }
   },
   "B": {
@@ -4143,7 +4640,8 @@
   "A": {
    "2026-09": 28,
    "2026-10": 10,
-   "2026-11": 22
+   "2026-11": 22,
+   "2026-12": 30
   },
   "B": {
    "2026-07": 2,
@@ -4156,10 +4654,10 @@
  },
  "creatives": {
   "A": {
-   "ads": 60,
-   "versions": 123,
-   "video_ads": 60,
-   "videos": 23,
+   "ads": 90,
+   "versions": 166,
+   "video_ads": 90,
+   "videos": 37,
    "image_ads": 0,
    "images": 0
   },
@@ -4302,6 +4800,53 @@
     "products": {
      "cultpass_play": 8,
      "cultpass_elite": 2
+    }
+   },
+   {
+    "from": "2026-12-08",
+    "to": "2026-12-12",
+    "n": 30,
+    "ad_ids": [
+     "1166462825742087",
+     "1167332872331608",
+     "1178271091800782",
+     "1486824153651775",
+     "1498551972222463",
+     "1516384813707659",
+     "1554864516697158",
+     "1726446042430917",
+     "1846896766627648",
+     "1943213433703883",
+     "2212455756007603",
+     "2334496397093235",
+     "41195164216733901",
+     "1021904277048820",
+     "1152570931000380",
+     "1501361555267832",
+     "1540938241195482",
+     "1684943180036763",
+     "1930457334779584",
+     "2199437447451896",
+     "2256550991568229",
+     "1199284319429123",
+     "1563410295600247",
+     "1880219726494131",
+     "1944219560276581",
+     "3827847477363142",
+     "4481249495520442",
+     "1178315918019044",
+     "2070777043894497",
+     "2313800742808787"
+    ],
+    "peak": [
+     "2026-12-08",
+     13
+    ],
+    "products": {
+     "cultpass_elite": 14,
+     "cultpass_play": 13,
+     "cultpass_pro": 2,
+     "centre_launch": 1
     }
    }
   ],
@@ -4564,11 +5109,11 @@
   "hook": {
    "A": {
     "video": {
+     "offer": 34,
      "story_open": 24,
+     "callout": 13,
      "problem": 11,
-     "callout": 9,
-     "offer": 9,
-     "question": 6
+     "question": 8
     },
     "image": {}
    },
@@ -4592,8 +5137,8 @@
   },
   "offer": {
    "A": {
-    "none": 29,
-    "price_from": 17,
+    "price_from": 42,
+    "none": 35,
     "free": 12,
     "other": 1
    },
@@ -4608,12 +5153,12 @@
   },
   "angle": {
    "A": {
+    "price_value": 36,
     "feature": 21,
+    "quality_design": 10,
     "outcome": 10,
-    "quality_design": 9,
-    "price_value": 9,
-    "identity": 6,
-    "convenience_speed": 4
+    "identity": 8,
+    "convenience_speed": 5
    },
    "B": {
     "outcome": 81,
@@ -4624,8 +5169,8 @@
   },
   "language": {
    "A": {
-    "english": 35,
-    "hinglish": 24
+    "english": 64,
+    "hinglish": 26
    },
    "B": {
     "hinglish": 101,
@@ -4634,9 +5179,10 @@
   },
   "production": {
    "A": {
-    "high_film": 27,
-    "phone_lofi": 23,
-    "animation_craft": 9
+    "animation_craft": 36,
+    "high_film": 28,
+    "phone_lofi": 25,
+    "unclear": 1
    },
    "B": {
     "phone_lofi": 80,
@@ -4649,10 +5195,11 @@
   },
   "face": {
    "A": {
-    "presenter": 32,
-    "actor_model": 11,
-    "none": 9,
-    "customer": 7
+    "actor_model": 37,
+    "presenter": 34,
+    "none": 11,
+    "customer": 7,
+    "unclear": 1
    },
    "B": {
     "customer": 69,
@@ -4664,7 +5211,7 @@
   },
   "destination": {
    "A": {
-    "lead_form": 30,
+    "lead_form": 60,
     "app": 30
    },
    "B": {
@@ -4760,7 +5307,7 @@
     "ad_id": "1533712601774060",
     "row": "V1",
     "idea": "CF-c03",
-    "score": 18.87,
+    "score": 21.87,
     "why": "",
     "frames": [
      {
@@ -4832,81 +5379,45 @@
     ]
    },
    {
-    "ad_id": "1411563457759054",
-    "row": "V2",
-    "idea": "CF-c10",
-    "score": 17.43,
+    "ad_id": "1021904277048820",
+    "row": "V4",
+    "idea": "CF-c13",
+    "score": 21.6,
     "why": "",
     "frames": [
      {
       "t": 0,
-      "still": "videos/2474498146331108/still00_0s.jpg",
+      "still": "videos/1497066075822001/still00_0s.jpg",
       "spoken": "",
       "spoken_repeat": false
      },
      {
       "t": 0.5,
-      "still": "videos/2474498146331108/still01_0.5s.jpg",
+      "still": "videos/1497066075822001/still01_0.5s.jpg",
       "spoken": "",
-      "spoken_repeat": false
+      "spoken_repeat": true
      },
      {
       "t": 1,
-      "still": "videos/2474498146331108/still02_1s.jpg",
+      "still": "videos/1497066075822001/still02_1s.jpg",
       "spoken": "",
-      "spoken_repeat": false
+      "spoken_repeat": true
      },
      {
       "t": 2,
-      "still": "videos/2474498146331108/still03_2s.jpg",
+      "still": "videos/1497066075822001/still03_2s.jpg",
       "spoken": "",
-      "spoken_repeat": false
+      "spoken_repeat": true
      },
      {
       "t": 3,
-      "still": "videos/2474498146331108/still04_3s.jpg",
+      "still": "videos/1497066075822001/still04_3s.jpg",
       "spoken": "",
-      "spoken_repeat": false
+      "spoken_repeat": true
      },
      {
-      "t": 7.5,
-      "still": "videos/2474498146331108/still05_7.5s.jpg",
-      "spoken": "",
-      "spoken_repeat": false
-     },
-     {
-      "t": 11.5,
-      "still": "videos/2474498146331108/still06_11.5s.jpg",
-      "spoken": "",
-      "spoken_repeat": false
-     },
-     {
-      "t": 12.6,
-      "still": "videos/2474498146331108/still07_12.6s.jpg",
-      "spoken": "",
-      "spoken_repeat": false
-     },
-     {
-      "t": 13.1,
-      "still": "videos/2474498146331108/still08_13.1s.jpg",
-      "spoken": "",
-      "spoken_repeat": false
-     },
-     {
-      "t": 13.8,
-      "still": "videos/2474498146331108/still09_13.8s.jpg",
-      "spoken": "",
-      "spoken_repeat": false
-     },
-     {
-      "t": 15.3,
-      "still": "videos/2474498146331108/still10_15.3s.jpg",
-      "spoken": "It's always fun to try new formats.",
-      "spoken_repeat": false
-     },
-     {
-      "t": 23.2,
-      "still": "videos/2474498146331108/still11_23.2s.jpg",
+      "t": 5.8,
+      "still": "videos/1497066075822001/still05_5.8s.jpg",
       "spoken": "",
       "spoken_repeat": false
      }
@@ -7906,14 +8417,42 @@
    "brand": "A",
    "medium": "video",
    "row": null,
-   "tags": {},
-   "tagging": {},
+   "tags": {
+    "row": "unclear",
+    "face": "unclear",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Busy days? Bored workouts?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "unclear",
+    "concept_id": "unclear",
+    "product": "Cult gym and classes, no pass named",
+    "one_line": "Ad text only: busy days and bored workouts answered with fun formats and flexible timings; video not seen.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false,
+    "video_not_seen": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "production",
+     "concept_id"
+    ],
+    "human_checked": false
+   },
    "days": 56,
    "versions": 4,
    "start_date": "2026-09-25",
    "link": "https://www.facebook.com/ads/library/?id=1891868971786839",
    "still": null,
-   "hook_text": "Train Your Way with cult 💪",
+   "hook_text": "Busy days? Bored workouts?",
    "headline": "Train Your Way with cult 💪",
    "body": "Busy days? 🕒 Bored workouts? 😩\ncult fits your life with fun formats 🏋️‍♂️🧘‍♀️🏃‍♀️, flexible timings ⌛ & real consistency 💪\nStart Your journey Today!!!🎯",
    "link_description": "",
@@ -8127,6 +8666,1480 @@
     "video": 30
    },
    "product_key": "cultpass_elite",
+   "city": null
+  },
+  "2313800742808787": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,198*/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,198*/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,198* a month.",
+    "script_twin": "1202062189162909",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=2313800742808787",
+   "still": "videos/1447985973732304/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,198*/month + Exciting Daily Deals",
+   "headline": "Thubarahalli's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nCult Gym Thubarahalli, BEML Layout – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1447985973732304",
+   "sample_views": {
+    "image": 1
+   },
+   "product_key": "cultpass_elite",
+   "city": "Thubarahalli, Bengaluru"
+  },
+  "2070777043894497": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,198*/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,198*/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,198* a month.",
+    "script_twin": "1202062189162909",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=2070777043894497",
+   "still": "videos/1447985973732304/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,198*/month + Exciting Daily Deals",
+   "headline": "Bengaluru's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nEmom_Fitness, Jakkur – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!own",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1447985973732304",
+   "sample_views": {
+    "image": 2
+   },
+   "product_key": "cultpass_elite",
+   "city": "Jakkur, Bengaluru"
+  },
+  "1178315918019044": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Break-up hua hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "CF-c03",
+    "product": "Gym access via cultpass ELITE, no price",
+    "one_line": "A man reacts to a break-up, a shouting boss, a wedding and a promotion, each time saying let's go to cult; square cut under an all-India headline.",
+    "script_twin": "1775031486837424",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 3,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1178315918019044",
+   "still": "videos/3742534512553975/still02_1s.jpg",
+   "hook_text": "Break-up hua hai?",
+   "headline": "India's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nCult Gym – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Break-up hua hai? Chalo cult chalte hai. Boss ne chillaya? Chalo cult chalte hai. Shaadi fix hua hai? Chalo cult chalte hai. Promotion mila hai? Chalo cult chalte hai. [?]",
+   "asset": "3742534512553975",
+   "sample_views": {
+    "image": 3
+   },
+   "product_key": "cultpass_elite",
+   "city": null
+  },
+  "1199284319429123": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Break-up hua hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "CF-c03",
+    "product": "Gym access via cultpass ELITE, no price",
+    "one_line": "A man reacts to a break-up, a shouting boss, a wedding and a promotion, each time saying let's go to cult; square cut under an all-India headline.",
+    "script_twin": "1775031486837424",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=1199284319429123",
+   "still": "videos/3742534512553975/still02_1s.jpg",
+   "hook_text": "Break-up hua hai?",
+   "headline": "India's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nCult Gym – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Break-up hua hai? Chalo cult chalte hai. Boss ne chillaya? Chalo cult chalte hai. Shaadi fix hua hai? Chalo cult chalte hai. Promotion mila hai? Chalo cult chalte hai. [?]",
+   "asset": "3742534512553975",
+   "sample_views": {
+    "image": 4
+   },
+   "product_key": "cultpass_elite",
+   "city": null
+  },
+  "1944219560276581": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "THIS PLACE WILL CHANGE YOU IF YOU LET IT",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "CF-c18",
+    "product": "New Cult gym centre at Viman Nagar, launch tour",
+    "one_line": "A silent landscape walk through an empty new Cult gym, zone by zone, under a wall that reads \"This place will change you if you let it\".",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "production",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=1944219560276581",
+   "still": "videos/1299756541308215/still02_1s.jpg",
+   "hook_text": "THIS PLACE WILL CHANGE YOU IF YOU LET IT",
+   "headline": "",
+   "body": "New Gym at Viman Nagar - Launching Near You\nWe’re launching a brand-new, state-of-the-art Cult center near you! Get ready for world-class equipment, elite trainers, and a community that pushes you to be your best.",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1299756541308215",
+   "sample_views": {
+    "image": 5
+   },
+   "product_key": "centre_launch",
+   "city": "Viman Nagar"
+  },
+  "1563410295600247": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,727/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,727/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,727 a month.",
+    "script_twin": "1202062189162909",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=1563410295600247",
+   "still": "videos/1204766692081607/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,727/month + Exciting Daily Deals",
+   "headline": "Mumbai's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nCult Gym, Lokhandwala – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1204766692081607",
+   "sample_views": {
+    "image": 6
+   },
+   "product_key": "cultpass_elite",
+   "city": "Lokhandwala, Mumbai"
+  },
+  "4481249495520442": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,727/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,727/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,727 a month.",
+    "script_twin": "1202062189162909",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=4481249495520442",
+   "still": "videos/1204766692081607/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,727/month + Exciting Daily Deals",
+   "headline": "Mumbai's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nCult Gym Kalyan – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1204766692081607",
+   "sample_views": {
+    "image": 7
+   },
+   "product_key": "cultpass_elite",
+   "city": "Kalyan"
+  },
+  "1880219726494131": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,221/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,221/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,221 a month.",
+    "script_twin": "1202062189162909",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=1880219726494131",
+   "still": "videos/29254324077556750/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,221/month + Exciting Daily Deals",
+   "headline": "Chennai's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nCult Gym T Nagar Chennai – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "29254324077556750",
+   "sample_views": {
+    "image": 8
+   },
+   "product_key": "cultpass_elite",
+   "city": "T Nagar, Chennai"
+  },
+  "3827847477363142": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,221/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,221/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,221 a month.",
+    "script_twin": "1202062189162909",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=3827847477363142",
+   "still": "videos/29254324077556750/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,221/month + Exciting Daily Deals",
+   "headline": "Chennai's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nCult Alwarpet, Chennai – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "29254324077556750",
+   "sample_views": {
+    "image": 9
+   },
+   "product_key": "cultpass_elite",
+   "city": "Alwarpet, Chennai"
+  },
+  "2199437447451896": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "GOAL RUSH SALE - cultpass ELITE starting at ₹1,233/month* + Exciting Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c17",
+    "product": "cultpass ELITE from ₹1,233/month*, Goal Rush Sale",
+    "one_line": "A silent six-second 3D animation of tumbling dumbbells and kettlebells announces the Goal Rush Sale and cultpass ELITE from ₹1,233* for a Thane centre.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=2199437447451896",
+   "still": "videos/1967886830762227/still02_1s.jpg",
+   "hook_text": "GOAL RUSH SALE - cultpass ELITE starting at ₹1,233/month* + Exciting Deals",
+   "headline": "Mumbai's Top Fitness Spot!",
+   "body": "Your fitness upgrade is here! 🎉\nCult Thane Anand Nagar – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1967886830762227",
+   "sample_views": {
+    "image": 10
+   },
+   "product_key": "cultpass_elite",
+   "city": "Thane Anand Nagar"
+  },
+  "1684943180036763": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,099/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,099/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,099 a month.",
+    "script_twin": "1204766692081607",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1684943180036763",
+   "still": "videos/1202062189162909/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,099/month + Exciting Daily Deals",
+   "headline": "Power Up sale is here!",
+   "body": "Power Up Sale is Live! Explore strength training, yoga, dance fitness and gym workouts with Cult. Plans start at ₹1,099/month.",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1202062189162909",
+   "sample_views": {
+    "image": 11
+   },
+   "product_key": "cultpass_elite",
+   "city": null
+  },
+  "1021904277048820": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,099/month + Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,099/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,099 a month.",
+    "script_twin": "1202062189162909",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 2,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1021904277048820",
+   "still": "videos/1497066075822001/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,099/month + Daily Deals",
+   "headline": "Lowest Prices on cultpass🔥",
+   "body": "Power Up Sale is here! 🚨 Get cultpass ELITE at one of our lowest-ever prices, starting at just ₹1,099/month. Plus, unlock exciting daily deals. \nDon’t miss the deal, grab your ELITE pass today!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1497066075822001",
+   "sample_views": {
+    "image": 12
+   },
+   "product_key": "cultpass_elite",
+   "city": null
+  },
+  "2256550991568229": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,099/month + Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE from ₹1,099/month, Power Up Sale",
+    "one_line": "A silent six-second ELITE sale card over a posed dumbbell curl photo: Power Up Sale, 'year-end fitness boost' and ₹1,099 a month.",
+    "script_twin": "1202062189162909",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=2256550991568229",
+   "still": "videos/1497066075822001/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass ELITE starting at ₹1,099/month + Daily Deals",
+   "headline": "Lowest Prices on cultpass🔥",
+   "body": "Power Up Sale is here! 🚨 Get cultpass ELITE at one of our lowest-ever prices, starting at just ₹1,099/month. Plus, unlock exciting daily deals. \nDon’t miss the deal, grab your ELITE pass today!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1497066075822001",
+   "sample_views": {
+    "image": 13
+   },
+   "product_key": "cultpass_elite",
+   "city": null
+  },
+  "1930457334779584": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "POWER UP SALE",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE, Power Up Sale, no price",
+    "one_line": "A silent six-second square Power Up Sale card with a dumbbell-curl photo, a \"Do not miss this deal / Get cultpass now!\" box and no price.",
+    "script_twin": "1497066075822001",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "offer",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1930457334779584",
+   "still": "videos/1635894741024550/still02_1s.jpg",
+   "hook_text": "POWER UP SALE",
+   "headline": "Lowest Prices on cultpass🔥",
+   "body": "Power Up Sale is here! 🚨 Get cultpass ELITE at one of our lowest-ever prices plus, unlock exciting daily deals. \nDon’t miss the deal, grab your ELITE pass today!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1635894741024550",
+   "sample_views": {
+    "image": 14
+   },
+   "product_key": "cultpass_elite",
+   "city": null
+  },
+  "1540938241195482": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PRO starting at ₹699/month + Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c15",
+    "product": "cultpass PRO from ₹699/month, Power Up Sale",
+    "one_line": "A silent six-second PRO sale card over a posed kettlebell photo: Power Up Sale, 'year-end fitness boost' and ₹699 a month.",
+    "script_twin": "1472595077612759",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1540938241195482",
+   "still": "videos/1178220318246971/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PRO starting at ₹699/month + Daily Deals",
+   "headline": "Pre-Launch Special",
+   "body": "Start your fitness journey at Cult Rajajipuram, Lucknow! \n👉 Sign up now and our team will connect with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1178220318246971",
+   "sample_views": {
+    "image": 15
+   },
+   "product_key": "cultpass_pro",
+   "city": "Rajajipuram, Lucknow"
+  },
+  "1501361555267832": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "POWER UP SALE",
+    "offer": "none",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE, Power Up Sale, no price",
+    "one_line": "A silent six-second square Power Up Sale card with a dumbbell-curl photo, a \"Do not miss this deal / Get cultpass now!\" box and no price.",
+    "script_twin": "1497066075822001",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "offer",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1501361555267832",
+   "still": "videos/1635894741024550/still02_1s.jpg",
+   "hook_text": "POWER UP SALE",
+   "headline": "Power Up Sale is Live",
+   "body": "⏳ Limited-time offer + exciting daily deals.\nDon’t wait. Drop your details now and grab the offer before it’s gone!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1635894741024550",
+   "sample_views": {
+    "image": 16
+   },
+   "product_key": "cultpass_elite",
+   "city": null
+  },
+  "1152570931000380": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PRO starting at ₹625/month + Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c15",
+    "product": "cultpass PRO from ₹625/month, Power Up Sale",
+    "one_line": "A silent six-second PRO sale card over a posed kettlebell photo: Power Up Sale, 'year-end fitness boost' and ₹625 a month.",
+    "script_twin": "1178220318246971",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-09",
+   "link": "https://www.facebook.com/ads/library/?id=1152570931000380",
+   "still": "videos/1472595077612759/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PRO starting at ₹625/month + Daily Deals",
+   "headline": "Lowest Price on Cultpass",
+   "body": "Start your fitness journey at Cult Eluru Road, Vijaywada! \n👉 Sign up now and our team will connect with all the details. Let's get moving!",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1472595077612759",
+   "sample_views": {
+    "image": 17
+   },
+   "product_key": "cultpass_pro",
+   "city": "Eluru Road, Vijayawada"
+  },
+  "1943213433703883": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,145/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,145 a month.",
+    "script_twin": "1153188803969941",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 6,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1943213433703883",
+   "still": "videos/1703097818216865/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1703097818216865",
+   "sample_views": {
+    "image": 18
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "41195164216733901": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,145/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,145 a month.",
+    "script_twin": "1153188803969941",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=41195164216733901",
+   "still": "videos/1703097818216865/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1703097818216865",
+   "sample_views": {
+    "image": 19
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "2334496397093235": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,145/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,145 a month.",
+    "script_twin": "1153188803969941",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=2334496397093235",
+   "still": "videos/1703097818216865/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1703097818216865",
+   "sample_views": {
+    "image": 20
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1486824153651775": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,145/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,145 a month.",
+    "script_twin": "1153188803969941",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1486824153651775",
+   "still": "videos/1703097818216865/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1703097818216865",
+   "sample_views": {
+    "image": 21
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1167332872331608": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,145/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,145 a month.",
+    "script_twin": "1153188803969941",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1167332872331608",
+   "still": "videos/1703097818216865/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+   "headline": "🎉Sale is Live",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1703097818216865",
+   "sample_views": {
+    "image": 22
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1726446042430917": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,145/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,145 a month.",
+    "script_twin": "1153188803969941",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1726446042430917",
+   "still": "videos/1703097818216865/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1703097818216865",
+   "sample_views": {
+    "image": 23
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1166462825742087": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,104/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,104 a month.",
+    "script_twin": "1703097818216865",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 4,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1166462825742087",
+   "still": "videos/1153188803969941/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+   "headline": "Ready, Set, Play! 🏊‍♀️🏸⚽",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1153188803969941",
+   "sample_views": {
+    "image": 24
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1846896766627648": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,104/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,104 a month.",
+    "script_twin": "1703097818216865",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1846896766627648",
+   "still": "videos/1153188803969941/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1153188803969941",
+   "sample_views": {
+    "image": 25
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1516384813707659": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,104/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,104 a month.",
+    "script_twin": "1703097818216865",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1516384813707659",
+   "still": "videos/1153188803969941/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1153188803969941",
+   "sample_views": {
+    "image": 26
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1498551972222463": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,104/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,104 a month.",
+    "script_twin": "1703097818216865",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1498551972222463",
+   "still": "videos/1153188803969941/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1153188803969941",
+   "sample_views": {
+    "image": 27
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "2212455756007603": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,104/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,104 a month.",
+    "script_twin": "1703097818216865",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 3,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=2212455756007603",
+   "still": "videos/1153188803969941/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+   "headline": "Sale is Live : Play More. Explore More. Go Beyond! 🎾",
+   "body": "🔥Get cultpass Play at the lowest prices of the season and kickstart your fitness journey. 💪\nSign up now and our team will help you find the right plan 📞",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1153188803969941",
+   "sample_views": {
+    "image": 28
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1178271091800782": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c14",
+    "product": "cultpass PLAY from ₹1,104/month, Power Up Sale",
+    "one_line": "A silent six-second PLAY sale card over a posed swimmer photo: Power Up Sale, 'year-end fitness boost' and ₹1,104 a month.",
+    "script_twin": "1703097818216865",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1178271091800782",
+   "still": "videos/1153188803969941/still02_1s.jpg",
+   "hook_text": "POWER UP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+   "headline": "Sale is Live: Play More. Explore More.",
+   "body": "🔥Get cultpass Play at the lowest prices of the season and kickstart your fitness journey. 💪\nSign up now and our team will help you find the right plan 📞",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1153188803969941",
+   "sample_views": {
+    "image": 29
+   },
+   "product_key": "cultpass_play",
+   "city": null
+  },
+  "1554864516697158": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "PRICE DROP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c16",
+    "product": "cultpass PLAY from ₹1,104/month, Price Drop Sale",
+    "one_line": "A silent six-second animation of a swimmer in a coin and arrow tunnel announces a Price Drop Sale and cultpass PLAY from ₹1,104.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 4,
+   "versions": 1,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1554864516697158",
+   "still": "videos/1495162452375902/still02_1s.jpg",
+   "hook_text": "PRICE DROP SALE - cultpass PLAY starting at ₹1,104/month + Exciting Daily Deals",
+   "headline": "Request A Callback 📲",
+   "body": "👀 Love sports? Find your game, get active, and choose a plan that fits your routine. 🏊‍♀️🏸⚽\n\nSign up today, and our team will help you choose the right plan. 💪📞✨",
+   "link_description": "",
+   "cta": "Get offer",
+   "destination": "lead_form",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1495162452375902",
+   "sample_views": {
+    "image": 30
+   },
+   "product_key": "cultpass_play",
    "city": null
   },
   "2941541369549817": {
