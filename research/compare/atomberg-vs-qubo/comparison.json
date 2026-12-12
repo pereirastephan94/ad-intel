@@ -1,11 +1,11 @@
 {
  "meta": {
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-12",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on four days. Atomberg: 106 of about 308 live ads. 30 are the first 30 of all ads in the Library's default order (read 20 Nov 2026; 29 video, 1 image); 30 more came from the all-ads view sorted by relevancy (read 8 Dec; all started 3 to 8 Dec); 7 more from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 23 were already in the sample); 10 more from the video view sorted by relevancy (read 10 Dec; the 10 new ones started 9 or 10 Dec); and 29 more from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 57, of which 1 was already in the sample; all 29 are image or catalogue ads started 3 Mar to 30 Nov 2026). The all-ads and video views sorted by impressions, highest first, returned no ads, and the video-only and image-only views in default order returned none (3 and 9 tries), so about 202 Atomberg ads are unseen, most of them videos. Qubo: 72 of about 110 live ads. 30 came from the all-ads view in default order and 12 more from the video view in default order (both read 20 Nov 2026); 13 more came from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 17 were already in the sample); 5 more came from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it listed 18 ads in all, 13 of them already in the sample, so all 18 are in the sample); and 12 more from the video view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 70, of which 18 were already in the sample; the 12 started 16 Nov to 11 Dec, 5 of them heater ads). Qubo's relevancy views (all-ads and video, two tries each), its all-ads view sorted by impressions highest first (two tries), its video view sorted by impressions lowest first, its image-only views (10 tries in default order, once in each sort) and its other image-and-meme views returned none, and its video view sorted by impressions highest first returned none on 10 Dec before it returned 30 on 11 Dec. So three views sorted by most impressions returned ads, all read 11 Dec: Atomberg's 29 new image ads plus the one already held are its 30 most shown image-and-meme ads that day; Qubo's 18 image ads are all the image-and-meme ads its view listed; and Qubo's 12 new videos are among its 30 most shown video ads that day (the other 18 were already held and the crawler did not mark them). All Atomberg's videos come from orders that say nothing about most impressions; the 7 Atomberg and 13 Qubo ads from the lowest-impressions view are among each brand's least shown. Days live are counted to the day each ad was read; an ad read on an earlier day was not checked again. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on four days. Atomberg: 106 of about 308 live ads. 30 are the first 30 of all ads in the Library's default order (read 20 Nov 2026; 29 video, 1 image); 30 more came from the all-ads view sorted by relevancy (read 8 Dec; all started 3 to 8 Dec); 7 more from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 23 were already in the sample); 10 more from the video view sorted by relevancy (read 10 Dec; the 10 new ones started 9 or 10 Dec); and 29 more from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 57, of which 1 was already in the sample; all 29 are image or catalogue ads started 3 Mar to 30 Nov 2026). The all-ads and video views sorted by impressions, highest first, returned no ads, and the video-only and image-only views in default order returned none (3 and 9 tries), so about 202 Atomberg ads are unseen, most of them videos. Qubo: 90 of about 110 live ads. 30 came from the all-ads view in default order and 12 more from the video view in default order (both read 20 Nov 2026); 13 more came from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 17 were already in the sample); 5 more came from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it listed 18 ads in all, 13 of them already in the sample, so all 18 are in the sample); and 12 more from the video view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 70, of which 18 were already in the sample; the 12 started 16 Nov to 11 Dec, 5 of them heater ads); and 18 more from the image-and-meme view in the relevancy order (read 12 Dec; it showed 30 of about 36, of which 12 were already in the sample; all 18 are Rewards Days Sale image ads started 11 Dec). Qubo's relevancy views (all-ads and video, two tries each), its all-ads view sorted by impressions highest first (two tries), its video view sorted by impressions lowest first, its image-only views (10 tries in default order, twice in each sort) and its other image-and-meme views (default order twice, relevancy once before 12 Dec, impressions lowest first) returned none, and its video view sorted by impressions highest first returned none on 10 Dec before it returned 30 on 11 Dec. So three views sorted by most impressions returned ads, all read 11 Dec (Qubo's 18 sale cards of 12 Dec come from a relevancy view, which says nothing about impressions): Atomberg's 29 new image ads plus the one already held are its 30 most shown image-and-meme ads that day; the 18 image ads Qubo's view listed that day are all in the sample; and Qubo's 12 new videos are among its 30 most shown video ads that day (the other 18 were already held and the crawler did not mark them). All Atomberg's videos come from orders that say nothing about most impressions; the 7 Atomberg and 13 Qubo ads from the lowest-impressions view are among each brand's least shown. Days live are counted to the day each ad was read; an ad read on an earlier day was not checked again. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "Atomberg's are 106 of about 308 live ads, Qubo's 72 of about 110, read 20 Nov to 11 Dec; only the ads read 11 Dec come from views sorted by most impressions",
+  "sample_short": "Atomberg's are 106 of about 308 live ads, Qubo's 90 of about 110, read 20 Nov to 12 Dec; only some ads read 11 Dec come from views sorted by most impressions",
   "brands": {
    "A": {
     "name": "Atomberg",
@@ -27,9 +27,9 @@
    "B": {
     "name": "Qubo",
     "dir": "research/qubo",
-    "n": 72,
+    "n": 90,
     "n_video": 54,
-    "n_image": 18,
+    "n_image": 36,
     "unique_videos": 28,
     "unclear": {
      "video": 0,
@@ -55,9 +55,9 @@
    "now_days": 30,
    "small_base": 10
   },
-  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, 8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the next 17 of Atomberg and 13 of Qubo, and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view and the 12 Qubo videos from the video view sorted by impressions (an ad started that day counts as 1 day).",
-  "snapshot_note": "Ads were read live on 20 Nov, 8 Dec, 10 Dec and 11 Dec 2026; an ad read on an earlier day was not checked again, even when a later view showed it.",
-  "order_note": "Atomberg's videos come from the Library's default and relevancy orders and, for 7 Atomberg and 13 Qubo ads, impressions lowest first; three views read 11 Dec are sorted by impressions, highest first: Atomberg's 29 and Qubo's 5 new image ads, and Qubo's 12 new videos.",
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, 8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the next 17 of Atomberg and 13 of Qubo, and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view and the 12 Qubo videos from the video view sorted by impressions, and 12 Dec 2026 for Qubo's 18 sale cards from the image-and-meme view in the relevancy order (an ad started 11 Dec counts as 1 day live).",
+  "snapshot_note": "Ads were read live on 20 Nov, 8 Dec, 10 Dec, 11 Dec and (Qubo's 18 sale cards) 12 Dec 2026; an ad read on an earlier day was not checked again, even when a later view showed it.",
+  "order_note": "Atomberg's videos come from the Library's default and relevancy orders and, for 7 Atomberg and 13 Qubo ads, impressions lowest first; three views read 11 Dec are sorted by impressions, highest first: Atomberg's 29 and Qubo's 5 new image ads, and Qubo's 12 video ads of that day; Qubo's 18 sale cards come from its image-and-meme view in the relevancy order, read 12 Dec.",
   "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; the ads from the lowest-impressions view are among each brand's least shown, and the 11 Dec image-and-meme views and Qubo's 11 Dec video view rank ads by Library impressions, which is reach, not results."
  },
  "rows": [
@@ -215,22 +215,31 @@
     "ad_ids": []
    },
    "B": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 5,
+    "share": 0.3125,
+    "ideas": 4,
+    "median_days": 1,
+    "versions": 5,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "3588723287968188",
+     "2404754587014295",
+     "1524628333049820",
+     "853164491225140",
+     "2312428866156404"
+    ]
    },
-   "status": "neither",
-   "lead": null,
+   "status": "only_B",
+   "lead": "B",
    "ratio": null,
-   "evidence": "thin",
+   "evidence": "moderate",
    "small_base": true,
    "cards": {
     "A": [],
-    "B": []
+    "B": [
+     "3588723287968188",
+     "2404754587014295"
+    ]
    }
   },
   {
@@ -251,7 +260,7 @@
    },
    "B": {
     "n": 11,
-    "share": 1.0,
+    "share": 0.6875,
     "ideas": 7,
     "median_days": 379,
     "versions": 14,
@@ -617,22 +626,44 @@
     "ad_ids": []
    },
    "B": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 18,
+    "share": 0.5,
+    "ideas": 15,
+    "median_days": 1.0,
+    "versions": 18,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "3588723287968188",
+     "1164062893262968",
+     "2470056076862594",
+     "1172451828722569",
+     "1167835369183183",
+     "1183328867483169",
+     "2404754587014295",
+     "1524628333049820",
+     "853164491225140",
+     "2312428866156404",
+     "1148766327760319",
+     "1141126782156100",
+     "2683927728721435",
+     "1698337858691438",
+     "1546750317263214",
+     "1510271984358749",
+     "4515106905486283",
+     "2074828333216607"
+    ]
    },
-   "status": "neither",
-   "lead": null,
+   "status": "only_B",
+   "lead": "B",
    "ratio": null,
-   "evidence": "thin",
+   "evidence": "strong",
    "small_base": false,
    "cards": {
     "A": [],
-    "B": []
+    "B": [
+     "3588723287968188",
+     "1164062893262968"
+    ]
    }
   },
   {
@@ -679,7 +710,7 @@
    },
    "B": {
     "n": 18,
-    "share": 1.0,
+    "share": 0.5,
     "ideas": 14,
     "median_days": 65.5,
     "versions": 21,
@@ -707,7 +738,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.25,
+   "ratio": 1.6,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -779,10 +810,10 @@
     "ideas": 2
    },
    "B": {
-    "n": 14,
+    "n": 19,
     "n_video": 3,
-    "n_image": 11,
-    "ideas": 9
+    "n_image": 16,
+    "ideas": 13
    }
   }
  },
@@ -802,13 +833,14 @@
     "catalogue_card": 2
    },
    "B": {
-    "air_purifier": 16,
-    "smart_lock": 14,
+    "air_purifier": 21,
+    "smart_lock": 19,
+    "dashcam": 17,
     "room_heater": 14,
-    "dashcam": 11,
     "security_camera": 10,
-    "video_doorbell": 5,
-    "security_bundle": 2
+    "video_doorbell": 6,
+    "security_bundle": 2,
+    "sale_all_lines": 1
    }
   },
   "labels": {
@@ -830,10 +862,11 @@
    "catalogue_card": "Catalogue cards, product not named",
    "kitchen_other": "Other mixers and fans",
    "room_heater": "Room heaters (Sunny)",
-   "cold_press_juicer": "Cold-press juicer (Althea)"
+   "cold_press_juicer": "Cold-press juicer (Althea)",
+   "sale_all_lines": "Sale card, four lines"
   },
   "site": {
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "A": [
     {
      "key": "smart_lock",
@@ -894,7 +927,7 @@
    "B": [
     {
      "key": "smart_lock",
-     "claim": "Five locks from ₹7,990 (Optima) to ₹19,990 (Ultra Wi-Fi, 3 year warranty, 8 ways, free installation and COD, read 11 Dec); \"7 Ways to Unlock\", \"Free Installation in 60+ cities\", \"Trusted by 1,00,000+ LOCK USERS\"; Select ₹13,990 with a 2 year warranty, Nova 3 years",
+     "claim": "Five locks from ₹7,990 (Optima) to ₹19,990 (Ultra Wi-Fi, 3 year warranty, 8 ways, free installation and COD, read 11 Dec); \"7 Ways to Unlock\", \"Free Installation in 60+ cities\", \"Trusted by 1,00,000+ LOCK USERS\"; Select ₹13,990 with a 2 year warranty, Nova 3 years; on 12 Dec Essential ₹9,490 (53% off), Select ₹13,990 (39% off), Ultra Wi-Fi ₹19,990 (44% off), under a header \"Get Free Gift with Every Order* above Rs 6,000\"",
      "url": "https://www.quboworld.com/collections/smart-door-locks"
     },
     {
@@ -904,12 +937,12 @@
     },
     {
      "key": "air_purifier",
-     "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec",
+     "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec; R250 ₹6,990 (56% off) on 12 Dec",
      "url": "https://www.quboworld.com/products/q1000-smart-air-purifier"
     },
     {
      "key": "dashcam",
-     "claim": "\"India's #1 Brand of Dashcams\", no source; Pro 2K front and rear ₹6,990 (\"2K + 1080P\"), Pro 3K ₹12,990, 3-Channel Trio ₹10,990; the 4G Live ₹6,990 lists \"1920*1080 30fps\" and is sold with 1 or 3 years of CloudPlay",
+     "claim": "\"India's #1 Brand of Dashcams\", no source; Pro 2K front and rear ₹6,990 (\"2K + 1080P\"), Pro 3K ₹12,990, 3-Channel Trio ₹10,990; the 4G Live ₹6,990 lists \"1920*1080 30fps\" and is sold with 1 or 3 years of CloudPlay; on 12 Dec Pro 4K ₹13,990 (39% off), Pro 3K 41% off, 4G Live 56% off",
      "url": "https://www.quboworld.com/collections/dashcams"
     },
     {
@@ -931,6 +964,11 @@
      "key": "auto_other",
      "claim": "Tyre inflators, jump starters, car air purifiers, GPS trackers, smart bulbs and plugs, power banks",
      "url": "https://www.quboworld.com/"
+    },
+    {
+     "key": "sale_all_lines",
+     "claim": "The store page header on 12 Dec: \"Qubo Rewards Days Sale is Live. Get Free Gift with Every Order* above Rs 6,000\"; no gift list or sale terms in the page text",
+     "url": "https://www.quboworld.com/pages/store"
     }
    ]
   }
@@ -2949,8 +2987,8 @@
   },
   "B": {
    "all": {
-    "n": 72,
-    "ideas_total": 42,
+    "n": 90,
+    "ideas_total": 57,
     "top": [
      {
       "n": 2,
@@ -3079,8 +3117,8 @@
      }
     ],
     "concentration": {
-     "top1": 0.0278,
-     "top3": 0.2361,
+     "top1": 0.0222,
+     "top3": 0.1889,
      "top1_n": 2,
      "top3_n": 17
     },
@@ -3118,7 +3156,52 @@
        "2040285316467019",
        "972112558410325"
       ],
-      "share": 0.1389
+      "share": 0.1111
+     },
+     {
+      "n": 18,
+      "versions": 18,
+      "longest_days": 1,
+      "products": [
+       "air_purifier",
+       "dashcam",
+       "sale_all_lines",
+       "smart_lock",
+       "video_doorbell"
+      ],
+      "cities": 0,
+      "ideas": 15,
+      "score": 26.03,
+      "lead_ad": "1141126782156100",
+      "rows": {
+       "I1": 18
+      },
+      "media": {
+       "image": 18
+      },
+      "name": "Rewards Days Sale, Winter Edition (11 to 14 Dec)",
+      "note": "Eighteen image ads in one dark template, all started 11 December 2026 for a sale that ends 14 December: five cards promise an unnamed free gift with every order, ten name a wireless charger or power bank with one product, three carousels say charger or power bank. No price or saving on any of them.",
+      "ad_ids": [
+       "1141126782156100",
+       "1148766327760319",
+       "1164062893262968",
+       "1167835369183183",
+       "1172451828722569",
+       "1183328867483169",
+       "1510271984358749",
+       "1524628333049820",
+       "1546750317263214",
+       "1698337858691438",
+       "2074828333216607",
+       "2312428866156404",
+       "2404754587014295",
+       "2470056076862594",
+       "2683927728721435",
+       "3588723287968188",
+       "4515106905486283",
+       "853164491225140"
+      ],
+      "share": 0.2
      },
      {
       "n": 11,
@@ -3141,7 +3224,7 @@
        "video": 11
       },
       "name": "India's #1 brand of dashcams end line",
-      "note": "All eleven dashcam ads end on the same rank line, with no source or year: four presenters, five silent road clips (three started 16 to 25 November 2026), a voiceover install film and a service-centre film.",
+      "note": "All eleven dashcam videos end on the same rank line, with no source or year: four presenters, five silent road clips (three started 16 to 25 November 2026), a voiceover install film and a service-centre film. None of the six dashcam sale cards of 11 December carries it.",
       "ad_ids": [
        "1068646366168711",
        "1147619124411570",
@@ -3155,7 +3238,7 @@
        "2933754496992514",
        "914360977729905"
       ],
-      "share": 0.1528
+      "share": 0.1222
      },
      {
       "n": 4,
@@ -3184,7 +3267,7 @@
        "2155291762071003",
        "914360977729905"
       ],
-      "share": 0.0556
+      "share": 0.0444
      },
      {
       "n": 8,
@@ -3216,7 +3299,7 @@
        "2418312845648219",
        "3010177869346117"
       ],
-      "share": 0.1111
+      "share": 0.0889
      },
      {
       "n": 5,
@@ -3246,7 +3329,7 @@
        "2613032559162528",
        "3319211058286132"
       ],
-      "share": 0.0694
+      "share": 0.0556
      },
      {
       "n": 6,
@@ -3276,7 +3359,7 @@
        "3003013503374014",
        "38686071964341789"
       ],
-      "share": 0.0833
+      "share": 0.0667
      },
      {
       "n": 3,
@@ -3304,7 +3387,7 @@
        "1573380394818838",
        "4450301535194720"
       ],
-      "share": 0.0417
+      "share": 0.0333
      },
      {
       "n": 3,
@@ -3330,7 +3413,7 @@
        "1573380394818838",
        "1803739257598711"
       ],
-      "share": 0.0417
+      "share": 0.0333
      },
      {
       "n": 2,
@@ -3355,7 +3438,7 @@
        "1120606077408108",
        "1158325139855724"
       ],
-      "share": 0.0278
+      "share": 0.0222
      },
      {
       "n": 2,
@@ -3381,13 +3464,13 @@
        "1785722476024970",
        "952919071005083"
       ],
-      "share": 0.0278
+      "share": 0.0222
      }
     ]
    },
    "focus": {
-    "n": 14,
-    "ideas_total": 9,
+    "n": 19,
+    "ideas_total": 13,
     "top": [
      {
       "n": 2,
@@ -3505,8 +3588,8 @@
      }
     ],
     "concentration": {
-     "top1": 0.1429,
-     "top3": 0.3571,
+     "top1": 0.1053,
+     "top3": 0.2632,
      "top1_n": 2,
      "top3_n": 5
     },
@@ -3544,7 +3627,35 @@
        "2040285316467019",
        "972112558410325"
       ],
-      "share": 0.7143
+      "share": 0.5263
+     },
+     {
+      "n": 5,
+      "versions": 5,
+      "longest_days": 1,
+      "products": [
+       "smart_lock"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 5.03,
+      "lead_ad": "1524628333049820",
+      "rows": {
+       "I1": 5
+      },
+      "media": {
+       "image": 5
+      },
+      "name": "Rewards Days Sale, Winter Edition (11 to 14 Dec)",
+      "note": "Eighteen image ads in one dark template, all started 11 December 2026 for a sale that ends 14 December: five cards promise an unnamed free gift with every order, ten name a wireless charger or power bank with one product, three carousels say charger or power bank. No price or saving on any of them.",
+      "ad_ids": [
+       "1524628333049820",
+       "2312428866156404",
+       "2404754587014295",
+       "3588723287968188",
+       "853164491225140"
+      ],
+      "share": 0.2632
      },
      {
       "n": 3,
@@ -3570,14 +3681,14 @@
        "2613032559162528",
        "3319211058286132"
       ],
-      "share": 0.2143
+      "share": 0.1579
      }
     ]
    },
    "by_product": {
     "air_purifier": {
-     "n": 16,
-     "ideas_total": 9,
+     "n": 21,
+     "ideas_total": 13,
      "top": [
       {
        "n": 7,
@@ -3675,31 +3786,32 @@
        ]
       },
       {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 24,
+       "n": 2,
+       "versions": 2,
+       "longest_days": 1,
        "products": [
         "air_purifier"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 1.8,
-       "lead_ad": "1120606077408108",
+       "score": 2.03,
+       "lead_ad": "2470056076862594",
        "rows": {
-        "V1": 1
+        "I1": 2
        },
        "media": {
-        "video": 1
+        "image": 2
        },
-       "idea": "QB-c30",
+       "idea": "QB-c44",
        "ad_ids": [
-        "1120606077408108"
+        "2470056076862594",
+        "1148766327760319"
        ]
       }
      ],
      "concentration": {
-      "top1": 0.4375,
-      "top3": 0.625,
+      "top1": 0.3333,
+      "top3": 0.4762,
       "top1_n": 7,
       "top3_n": 10
      },
@@ -3734,7 +3846,35 @@
         "2418312845648219",
         "3010177869346117"
        ],
-       "share": 0.5
+       "share": 0.381
+      },
+      {
+       "n": 5,
+       "versions": 5,
+       "longest_days": 1,
+       "products": [
+        "air_purifier"
+       ],
+       "cities": 0,
+       "ideas": 4,
+       "score": 5.03,
+       "lead_ad": "1148766327760319",
+       "rows": {
+        "I1": 5
+       },
+       "media": {
+        "image": 5
+       },
+       "name": "Rewards Days Sale, Winter Edition (11 to 14 Dec)",
+       "note": "Eighteen image ads in one dark template, all started 11 December 2026 for a sale that ends 14 December: five cards promise an unnamed free gift with every order, ten name a wireless charger or power bank with one product, three carousels say charger or power bank. No price or saving on any of them.",
+       "ad_ids": [
+        "1148766327760319",
+        "1167835369183183",
+        "1172451828722569",
+        "1183328867483169",
+        "2470056076862594"
+       ],
+       "share": 0.2381
       },
       {
        "n": 3,
@@ -3762,7 +3902,7 @@
         "1573380394818838",
         "4450301535194720"
        ],
-       "share": 0.1875
+       "share": 0.1429
       },
       {
        "n": 3,
@@ -3788,7 +3928,7 @@
         "1573380394818838",
         "1803739257598711"
        ],
-       "share": 0.1875
+       "share": 0.1429
       },
       {
        "n": 2,
@@ -3813,61 +3953,13 @@
         "1120606077408108",
         "1158325139855724"
        ],
-       "share": 0.125
+       "share": 0.0952
       }
      ]
     },
-    "room_heater": {
-     "n": 14,
-     "ideas_total": 1,
-     "top": [
-      {
-       "n": 14,
-       "versions": 27,
-       "longest_days": 2,
-       "products": [
-        "room_heater"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 20.57,
-       "lead_ad": "2286946752251084",
-       "rows": {
-        "V1": 14
-       },
-       "media": {
-        "video": 14
-       },
-       "idea": "QB-c32",
-       "ad_ids": [
-        "2286946752251084",
-        "1194500326289965",
-        "2351431918947557",
-        "1761073355592463",
-        "1529681152424643",
-        "1852509459418276",
-        "2599744367513998",
-        "2390377878396506",
-        "1522839056371623",
-        "2341160676679009",
-        "4423214191287000",
-        "1132551212948874",
-        "29579978265029346",
-        "1909383953390863"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 1.0,
-      "top3": 1.0,
-      "top1_n": 14,
-      "top3_n": 14
-     },
-     "series": []
-    },
     "dashcam": {
-     "n": 11,
-     "ideas_total": 8,
+     "n": 17,
+     "ideas_total": 13,
      "top": [
       {
        "n": 1,
@@ -3984,8 +4076,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.0909,
-      "top3": 0.4545,
+      "top1": 0.0588,
+      "top3": 0.2941,
       "top1_n": 1,
       "top3_n": 5
      },
@@ -4011,7 +4103,7 @@
         "video": 11
        },
        "name": "India's #1 brand of dashcams end line",
-       "note": "All eleven dashcam ads end on the same rank line, with no source or year: four presenters, five silent road clips (three started 16 to 25 November 2026), a voiceover install film and a service-centre film.",
+       "note": "All eleven dashcam videos end on the same rank line, with no source or year: four presenters, five silent road clips (three started 16 to 25 November 2026), a voiceover install film and a service-centre film. None of the six dashcam sale cards of 11 December carries it.",
        "ad_ids": [
         "1068646366168711",
         "1147619124411570",
@@ -4025,9 +4117,86 @@
         "2933754496992514",
         "914360977729905"
        ],
-       "share": 1.0
+       "share": 0.6471
+      },
+      {
+       "n": 6,
+       "versions": 6,
+       "longest_days": 1,
+       "products": [
+        "dashcam"
+       ],
+       "cities": 0,
+       "ideas": 5,
+       "score": 6.03,
+       "lead_ad": "1164062893262968",
+       "rows": {
+        "I1": 6
+       },
+       "media": {
+        "image": 6
+       },
+       "name": "Rewards Days Sale, Winter Edition (11 to 14 Dec)",
+       "note": "Eighteen image ads in one dark template, all started 11 December 2026 for a sale that ends 14 December: five cards promise an unnamed free gift with every order, ten name a wireless charger or power bank with one product, three carousels say charger or power bank. No price or saving on any of them.",
+       "ad_ids": [
+        "1164062893262968",
+        "1510271984358749",
+        "1546750317263214",
+        "1698337858691438",
+        "2683927728721435",
+        "4515106905486283"
+       ],
+       "share": 0.3529
       }
      ]
+    },
+    "room_heater": {
+     "n": 14,
+     "ideas_total": 1,
+     "top": [
+      {
+       "n": 14,
+       "versions": 27,
+       "longest_days": 2,
+       "products": [
+        "room_heater"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 20.57,
+       "lead_ad": "2286946752251084",
+       "rows": {
+        "V1": 14
+       },
+       "media": {
+        "video": 14
+       },
+       "idea": "QB-c32",
+       "ad_ids": [
+        "2286946752251084",
+        "1194500326289965",
+        "2351431918947557",
+        "1761073355592463",
+        "1529681152424643",
+        "1852509459418276",
+        "2599744367513998",
+        "2390377878396506",
+        "1522839056371623",
+        "2341160676679009",
+        "4423214191287000",
+        "1132551212948874",
+        "29579978265029346",
+        "1909383953390863"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 1.0,
+      "top3": 1.0,
+      "top1_n": 14,
+      "top3_n": 14
+     },
+     "series": []
     },
     "security_camera": {
      "n": 10,
@@ -4211,8 +4380,8 @@
      ]
     },
     "video_doorbell": {
-     "n": 5,
-     "ideas_total": 5,
+     "n": 6,
+     "ideas_total": 6,
      "top": [
       {
        "n": 1,
@@ -4326,8 +4495,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.2,
-      "top3": 0.6,
+      "top1": 0.1667,
+      "top3": 0.5,
       "top1_n": 1,
       "top3_n": 3
      },
@@ -4356,7 +4525,7 @@
         "1785722476024970",
         "952919071005083"
        ],
-       "share": 0.4
+       "share": 0.3333
       }
      ]
     },
@@ -4414,6 +4583,41 @@
       "top3": 1.0,
       "top1_n": 1,
       "top3_n": 2
+     },
+     "series": []
+    },
+    "sale_all_lines": {
+     "n": 1,
+     "ideas_total": 1,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 1,
+       "products": [
+        "sale_all_lines"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 1.03,
+       "lead_ad": "1141126782156100",
+       "rows": {
+        "I1": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "QB-c43",
+       "ad_ids": [
+        "1141126782156100"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 1.0,
+      "top3": 1.0,
+      "top1_n": 1,
+      "top3_n": 1
      },
      "series": []
     }
@@ -4542,7 +4746,22 @@
    "QB-c39": "\"Someone at the door? You'll know, wherever you are.\"",
    "QB-c40": "Viral road clip, then installing the Dashcam Pro 2K front and rear",
    "QB-c41": "SD card prices up, so Cloud Backup and AI Guard bundles",
-   "QB-c42": "Service-centre mishap, then the 4G dashcam live view"
+   "QB-c42": "Service-centre mishap, then the 4G dashcam live view",
+   "QB-c43": "Rewards Days Sale card, all four product lines",
+   "QB-c44": "Rewards Days Sale card, air purifiers",
+   "QB-c45": "Rewards Days Sale card, dashcams",
+   "QB-c46": "FREE Wireless Charger with Air Purifier R250",
+   "QB-c47": "FREE Wireless Charger with Air Purifier Q450",
+   "QB-c48": "FREE Wireless Power Bank with Air Purifier Q1000",
+   "QB-c49": "FREE Wireless Power Bank with Dashcam Pro 3K STARVIS 2",
+   "QB-c50": "FREE Wireless Power Bank with Door Lock Ultra Wi-Fi",
+   "QB-c51": "FREE Wireless Power Bank with Dashcam Pro 4K",
+   "QB-c52": "FREE Wireless Charger with Dashcam 4G Live",
+   "QB-c53": "Rewards Days Sale card, video doorbell",
+   "QB-c54": "Rewards Days Sale card, door locks",
+   "QB-c55": "FREE Wireless Power Bank with Door Lock Select",
+   "QB-c56": "FREE Wireless Charger with Dashcam Pro 2K F+R",
+   "QB-c57": "FREE Wireless Charger with Door Lock Essential"
   }
  },
  "lean_rule": {
@@ -4615,13 +4834,31 @@
    }
   },
   "B": {
-   "n": 32,
+   "n": 47,
    "ad_ids": [
     "4423214191287000",
     "1132551212948874",
     "2599744367513998",
     "29579978265029346",
     "1909383953390863",
+    "3588723287968188",
+    "1164062893262968",
+    "2470056076862594",
+    "1172451828722569",
+    "1167835369183183",
+    "1183328867483169",
+    "2404754587014295",
+    "1524628333049820",
+    "853164491225140",
+    "2312428866156404",
+    "1148766327760319",
+    "1141126782156100",
+    "2683927728721435",
+    "1698337858691438",
+    "1546750317263214",
+    "1510271984358749",
+    "4515106905486283",
+    "2074828333216607",
     "2390377878396506",
     "1522839056371623",
     "2341160676679009",
@@ -4645,17 +4882,15 @@
     "1153634123796001",
     "1697443892164420",
     "1457136399076624",
-    "1153413214215290",
-    "1785722476024970",
-    "952919071005083",
-    "2603090473538933"
+    "1153413214215290"
    ],
    "by_row": {
-    "V1": 17,
-    "V2": 3,
+    "V1": 16,
+    "I1": 18,
+    "V2": 2,
     "V3": 3,
     "V4": 5,
-    "I2": 4
+    "I2": 3
    }
   }
  },
@@ -4682,7 +4917,7 @@
    "2026-09": 5,
    "2026-10": 14,
    "2026-11": 19,
-   "2026-12": 16
+   "2026-12": 34
   }
  },
  "creatives": {
@@ -4695,12 +4930,12 @@
    "images": 29
   },
   "B": {
-   "ads": 72,
-   "versions": 100,
+   "ads": 90,
+   "versions": 118,
    "video_ads": 54,
    "videos": 28,
-   "image_ads": 18,
-   "images": 14
+   "image_ads": 36,
+   "images": 29
   }
  },
  "clusters": {
@@ -5143,7 +5378,7 @@
    {
     "from": "2026-11-25",
     "to": "2026-12-11",
-    "n": 20,
+    "n": 38,
     "ad_ids": [
      "1147619124411570",
      "2391477248260016",
@@ -5161,19 +5396,40 @@
      "2341160676679009",
      "2390377878396506",
      "1132551212948874",
+     "1141126782156100",
+     "1148766327760319",
+     "1164062893262968",
+     "1167835369183183",
+     "1172451828722569",
+     "1183328867483169",
+     "1510271984358749",
+     "1524628333049820",
+     "1546750317263214",
+     "1698337858691438",
      "1909383953390863",
+     "2074828333216607",
+     "2312428866156404",
+     "2404754587014295",
+     "2470056076862594",
      "2599744367513998",
+     "2683927728721435",
      "29579978265029346",
-     "4423214191287000"
+     "3588723287968188",
+     "4423214191287000",
+     "4515106905486283",
+     "853164491225140"
     ],
     "peak": [
-     "2026-12-08",
-     6
+     "2026-12-11",
+     23
     ],
     "products": {
      "room_heater": 14,
-     "dashcam": 4,
-     "air_purifier": 2
+     "dashcam": 10,
+     "air_purifier": 7,
+     "smart_lock": 5,
+     "sale_all_lines": 1,
+     "video_doorbell": 1
     }
    }
   ]
@@ -5215,6 +5471,7 @@
      "number_claim": 1
     },
     "image": {
+     "offer": 18,
      "callout": 15,
      "question": 2,
      "problem": 1
@@ -5230,7 +5487,7 @@
    },
    "B": {
     "none": 50,
-    "free": 12,
+    "free": 30,
     "price_from": 4,
     "discount": 4,
     "emi_or_bundle": 1,
@@ -5250,10 +5507,10 @@
    },
    "B": {
     "feature": 23,
+    "price_value": 22,
     "trust_safety": 16,
     "outcome": 15,
     "convenience_speed": 12,
-    "price_value": 4,
     "quality_design": 2
    }
   },
@@ -5266,8 +5523,8 @@
     "unclear": 2
    },
    "B": {
-    "hinglish": 40,
-    "english": 32
+    "english": 50,
+    "hinglish": 40
    }
   },
   "production": {
@@ -5279,7 +5536,7 @@
     "ai_or_stock": 1
    },
    "B": {
-    "designed_static": 19,
+    "designed_static": 37,
     "studio": 18,
     "phone_lofi": 16,
     "high_film": 11,
@@ -5296,8 +5553,8 @@
     "creator": 2
    },
    "B": {
+    "none": 40,
     "presenter": 27,
-    "none": 22,
     "actor_model": 21,
     "customer": 2
    }
@@ -5307,12 +5564,12 @@
     "web": 106
    },
    "B": {
-    "web": 72
+    "web": 90
    }
   },
   "deadline": {
    "A": 0,
-   "B": 0
+   "B": 18
   },
   "campaign_tags": {
    "A": [
@@ -14713,6 +14970,870 @@
     "video": 30
    },
    "product_key": "air_purifier",
+   "city": null
+  },
+  "3588723287968188": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c54",
+    "product": "Door locks, sale, free gift",
+    "one_line": "A dark winter card for the Rewards Days Sale with a free gift on every order and three smart door locks.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=3588723287968188",
+   "still": "images/3588723287968188.jpg",
+   "hook_text": "Get an Exciting FREE Gift with Every Order",
+   "headline": "Qubo World",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Charger or Power Bank with Qubo Smart Door Locks.* 🎁\n\n🔐 Keyless, secure entry with app control — swipe to choose Essential, Select or Ultra Wi-Fi.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "",
+   "cta": "Shop Now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 1
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "1164062893262968": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c45",
+    "product": "Dashcams, sale, free gift",
+    "one_line": "A dark winter card for the Rewards Days Sale with a free gift on every order and two dashcams.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1164062893262968",
+   "still": "images/1164062893262968.jpg",
+   "hook_text": "Get an Exciting FREE Gift with Every Order",
+   "headline": "Qubo World",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Charger or Power Bank with Qubo Dashcams.* 🎁\n\n🚗 2K, 3K STARVIS 2, 4K or 4G Live — swipe to find the right dashcam for your car.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "",
+   "cta": "Shop Now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 2
+   },
+   "product_key": "dashcam",
+   "city": null
+  },
+  "2470056076862594": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c44",
+    "product": "Air purifiers, sale, free gift",
+    "one_line": "A dark winter card for the Rewards Days Sale with a free gift on every order and two purifiers.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=2470056076862594",
+   "still": "images/2470056076862594.jpg",
+   "hook_text": "Get an Exciting FREE Gift with Every Order",
+   "headline": "Qubo World",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Charger or Power Bank with Qubo Smart Air Purifiers.* 🎁\n\n🌬️ For rooms from 250 to 1000 sq ft — swipe to find the right purifier for your home this winter.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "",
+   "cta": "Shop Now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 3
+   },
+   "product_key": "air_purifier",
+   "city": null
+  },
+  "1172451828722569": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Charger with Smart Air Purifier Q450",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c47",
+    "product": "Purifier Q450, free wireless charger",
+    "one_line": "A dark winter card offering a free wireless charger with the Q450 air purifier, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1172451828722569",
+   "still": "images/1172451828722569.jpg",
+   "hook_text": "FREE Wireless Charger with Smart Air Purifier Q450",
+   "headline": "FREE Wireless Charger with Qubo Air Purifier Q450",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Charger with the Qubo Smart Air Purifier Q450.* 🎁\n\n🌬️ Cleans rooms up to 450 sq ft — breathe cleaner air at home this winter.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Q450 compact smart air purifier with True HEPA H13 filtration, removing 99.99% of pollutants. Affordable, app-controlled clean air for small rooms.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 4
+   },
+   "product_key": "air_purifier",
+   "city": null
+  },
+  "1167835369183183": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Charger with Smart Air Purifier R250",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c46",
+    "product": "Purifier R250, free wireless charger",
+    "one_line": "A dark winter card offering a free wireless charger with the R250 air purifier, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1167835369183183",
+   "still": "images/1167835369183183.jpg",
+   "hook_text": "FREE Wireless Charger with Smart Air Purifier R250",
+   "headline": "FREE Wireless Charger with Qubo Air Purifier R250",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Charger with the Qubo Smart Air Purifier R250.* 🎁\n\n🌬️ Cleans rooms up to 250 sq ft — breathe cleaner air at home this winter.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo R250 smart air purifier with True HEPA H13 filtration, removing 99.99% of pollutants incl. PM2.5 & PM10. App-controlled clean air.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 5
+   },
+   "product_key": "air_purifier",
+   "city": null
+  },
+  "1183328867483169": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Power Bank with Smart Air Purifier Q1000",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c48",
+    "product": "Purifier Q1000, free wireless power bank",
+    "one_line": "A dark winter card offering a free wireless power bank with the Q1000 air purifier, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1183328867483169",
+   "still": "images/1183328867483169.jpg",
+   "hook_text": "FREE Wireless Power Bank with Smart Air Purifier Q1000",
+   "headline": "FREE Power Bank with Qubo Air Purifier Q1000",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Power Bank with the Qubo Smart Air Purifier Q1000.* 🎁\n\n🌬️ Cleans rooms up to 1000 sq ft — breathe cleaner air at home this winter.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Q1000 smart air purifier with high CADR for large rooms, True HEPA filtration removing 99.99% of pollutants. WiFi app control, Alexa & Google ready.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 6
+   },
+   "product_key": "air_purifier",
+   "city": null
+  },
+  "2404754587014295": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Power Bank with Smart Door Lock Select",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c55",
+    "product": "Door lock Select, free wireless power bank",
+    "one_line": "A dark winter card offering a free wireless power bank with the Select door lock, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=2404754587014295",
+   "still": "images/2404754587014295.jpg",
+   "hook_text": "FREE Wireless Power Bank with Smart Door Lock Select",
+   "headline": "FREE Power Bank with Qubo Smart Door Lock Select",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Power Bank with the Qubo Smart Door Lock Select.* 🎁\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Select Smart Door Lock Black – 7 ways to unlock with premium aluminium alloy build and deadbolt protection.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 7
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "1524628333049820": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Power Bank with Smart Door Lock Ultra Wi-Fi",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c50",
+    "product": "Door lock Ultra Wi-Fi, free wireless power bank",
+    "one_line": "A dark winter card offering a free wireless power bank with the Ultra Wi-Fi door lock, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1524628333049820",
+   "still": "images/1524628333049820.jpg",
+   "hook_text": "FREE Wireless Power Bank with Smart Door Lock Ultra Wi-Fi",
+   "headline": "FREE Power Bank with Qubo Smart Door Lock Ultra Wi-Fi",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Power Bank with the Qubo Smart Door Lock Ultra Wi-Fi.* 🎁\n\n🔐 Wi-Fi connectivity, electric mortise, app control and deadbolt protection.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Ultra Wi-Fi Smart Door Lock – India's most advanced smart lock with inbuilt Wi-Fi, electric mortise, and 8 ways to unlock.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 8
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "853164491225140": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Charger with Smart Door Lock Essential",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c57",
+    "product": "Door lock Essential, free wireless charger",
+    "one_line": "A dark winter card offering a free wireless charger with the Essential door lock, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=853164491225140",
+   "still": "images/853164491225140.jpg",
+   "hook_text": "FREE Wireless Charger with Smart Door Lock Essential",
+   "headline": "FREE Wireless Charger with Qubo Smart Door Lock Essential",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Charger with the Qubo Smart Door Lock Essential.* 🎁\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Essential Smart Door Lock Black – 7 ways to unlock with 12+ months battery life and app connectivity.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 9
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "2312428866156404": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c54",
+    "product": "Door locks, sale, free gift",
+    "one_line": "A dark winter card for the Rewards Days Sale with a free gift on every order and three smart door locks.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=2312428866156404",
+   "still": "images/2312428866156404.jpg",
+   "hook_text": "Get an Exciting FREE Gift with Every Order",
+   "headline": "Qubo Smart Door Locks + FREE Gift with Every Order",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet an exciting FREE gift with every order.* 🎁\n\n🔐 Keyless, secure entry with Qubo Smart Door Locks — choose from Essential, Select and Ultra Wi-Fi, with app control and multiple ways to unlock.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Select Smart Door Lock Black – 7 ways to unlock with premium aluminium alloy build and deadbolt protection.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 10
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "1148766327760319": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c44",
+    "product": "Air purifiers, sale, free gift",
+    "one_line": "A dark winter card for the Rewards Days Sale with a free gift on every order and two purifiers.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1148766327760319",
+   "still": "images/1148766327760319.jpg",
+   "hook_text": "Get an Exciting FREE Gift with Every Order",
+   "headline": "Qubo Smart Air Purifiers + FREE Gift with Every Order",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet an exciting FREE gift with every order.* 🎁\n\n🌬️ Breathe cleaner air at home this winter with Qubo Smart Air Purifiers.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Q450 compact smart air purifier with True HEPA H13 filtration, removing 99.99% of pollutants. Affordable, app-controlled clean air for small rooms.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 11
+   },
+   "product_key": "air_purifier",
+   "city": null
+  },
+  "1141126782156100": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c43",
+    "product": "Sale, free gift with every order, four product lines",
+    "one_line": "A dark winter card announces the Rewards Days Sale, 11 to 14 Dec, with a free gift on every order and shows a heater, purifier, dashcam and lock.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1141126782156100",
+   "still": "images/1141126782156100.jpg",
+   "hook_text": "Get an Exciting FREE Gift with Every Order",
+   "headline": "Qubo Rewards Days Sale: FREE Gift with Every Order",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet an exciting FREE gift with every order.* 🎁\n\n🏠 Smart room heaters, dashcams, smart air purifiers and smart door locks — all in one sale.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Shop Qubo Smart Range - smart security cameras, video doorbells, door locks, dashcams and air purifiers for your home and car. Made in India | Backed by Hero Group.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 12
+   },
+   "product_key": "sale_all_lines",
+   "city": null
+  },
+  "2683927728721435": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Charger with Dashcam Pro 2K F+R",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c56",
+    "product": "Dashcam Pro 2K F+R, free wireless charger",
+    "one_line": "A dark winter card offering a free wireless charger with the Dashcam Pro 2K front and rear, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=2683927728721435",
+   "still": "images/2683927728721435.jpg",
+   "hook_text": "FREE Wireless Charger with Dashcam Pro 2K F+R",
+   "headline": "FREE Wireless Charger with Qubo Dashcam Pro 2K F+R",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Charger with the Qubo Dashcam Pro 2K (Front + Rear).* 🎁\n\n🚗 Dual coverage with 2K front + 1080p rear recording, collision-detection G-sensor, built-in supercapacitor and a 360° rotatable design.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Car Dash cam Pro 2K (Front + Rear) by Hero Group - Made in India dual dashcam with G-Sensor, Wi-Fi, emergency recording & up to 1TB SD card support.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 13
+   },
+   "product_key": "dashcam",
+   "city": null
+  },
+  "1698337858691438": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Charger with Dashcam 4G Live",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c52",
+    "product": "Dashcam 4G Live, free wireless charger",
+    "one_line": "A dark winter card offering a free wireless charger with the Dashcam 4G Live, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1698337858691438",
+   "still": "images/1698337858691438.jpg",
+   "hook_text": "FREE Wireless Charger with Dashcam 4G Live",
+   "headline": "FREE Wireless Charger with Qubo Dashcam 4G Live",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Charger with the Qubo Dashcam 4G Live.* 🎁\n\n📡 Remote live view, GPS tracking and smart alerts — 4G keeps you connected to your car from anywhere.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo 4G connected dashcam with live remote viewing, real-time GPS tracking & smart alerts via CloudPlay. Stay connected to your car from anywhere.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 14
+   },
+   "product_key": "dashcam",
+   "city": null
+  },
+  "1546750317263214": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Power Bank with Dashcam Pro 4K",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c51",
+    "product": "Dashcam Pro 4K, free wireless power bank",
+    "one_line": "A dark winter card offering a free wireless power bank with the Dashcam Pro 4K, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1546750317263214",
+   "still": "images/1546750317263214.jpg",
+   "hook_text": "FREE Wireless Power Bank with Dashcam Pro 4K",
+   "headline": "FREE Power Bank with Qubo Dashcam Pro 4K",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Power Bank with the Qubo Dashcam Pro 4K.* 🎁\n\n🚗 4K UHD+ front & rear recording with a Sony STARVIS sensor, collision-detection G-sensor and up to 1TB storage.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Buy Qubo Dashcam Pro 4K dual channel with Sony STARVIS sensor, ADAS, night vision & supercapacitor. 4K UHD front + rear car camera with WiFi & upto 1TB storage.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 15
+   },
+   "product_key": "dashcam",
+   "city": null
+  },
+  "1510271984358749": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Power Bank with Dashcam Pro 3K STARVIS 2",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c49",
+    "product": "Dashcam Pro 3K, free wireless power bank",
+    "one_line": "A dark winter card offering a free wireless power bank with the Dashcam Pro 3K STARVIS 2, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1510271984358749",
+   "still": "images/1510271984358749.jpg",
+   "hook_text": "FREE Wireless Power Bank with Dashcam Pro 3K STARVIS 2",
+   "headline": "FREE Power Bank with Qubo Dashcam Pro 3K",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet a FREE Wireless Power Bank with the Qubo Dashcam Pro 3K STARVIS 2.* 🎁\n\n🚗 3K UHD front & rear recording with the Sony STARVIS 2 IMX675 sensor, built-in supercapacitor and up to 1TB storage.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Car Dash Cam Pro 3K front & rear with Sony STARVIS 2 IMX675 Sensor for superior night vision with NightPulse Vision. 3.2\" LCD, Built-in GPS, Wi-Fi & Mic.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 16
+   },
+   "product_key": "dashcam",
+   "city": null
+  },
+  "4515106905486283": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c45",
+    "product": "Dashcams, sale, free gift",
+    "one_line": "A dark winter card for the Rewards Days Sale with a free gift on every order and two dashcams.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=4515106905486283",
+   "still": "images/4515106905486283.jpg",
+   "hook_text": "Get an Exciting FREE Gift with Every Order",
+   "headline": "Qubo Dashcams + FREE Gift with Every Order",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet an exciting FREE gift with every order.* 🎁\n\n🚗 Qubo Dashcam Pro 3K & 4K — UHD front & rear recording with Sony STARVIS sensors and up to 1TB storage.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Car Dash Cam Pro 3K front & rear with Sony STARVIS 2 IMX675 Sensor for superior night vision with NightPulse Vision. 3.2\" LCD, Built-in GPS, Wi-Fi & Mic.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 17
+   },
+   "product_key": "dashcam",
+   "city": null
+  },
+  "2074828333216607": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c53",
+    "product": "Video doorbell, sale, free gift",
+    "one_line": "A dark winter card for the Rewards Days Sale with a free gift on every order and a video doorbell showing a visitor call.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=2074828333216607",
+   "still": "images/2074828333216607.jpg",
+   "hook_text": "Get an Exciting FREE Gift with Every Order",
+   "headline": "Qubo Video Doorbells + FREE Gift with Every Order",
+   "body": "❄️ Qubo REWARDS DAYS SALE – Winter Edition is LIVE | 11 – 14 Dec ❄️\n\nGet an exciting FREE gift with every order.* 🎁\n\n🔔 See, hear and talk to visitors from anywhere with the Qubo Video Doorbell Pro and InstaView Video Doorphone.\n\n👉 Shop now — sale ends 14 Dec.\n*T&C apply.",
+   "link_description": "Qubo Smart Video Doorbell Pro – 2K resolution doorbell with instant video calls, person detection and remote app control.",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 18
+   },
+   "product_key": "video_doorbell",
    "city": null
   }
  },

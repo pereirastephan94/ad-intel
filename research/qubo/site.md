@@ -124,3 +124,9 @@ Fetched with curl through the session proxy and read as page text. Pages: /pages
 - **No price on any sale ad**, although the pages show a 33 to 56 per cent saving against MRP on each product pictured.
 - **Select and Essential locks**: Rs. 13,990 and Rs. 9,490, so the earlier "Starting @ Rs 7,990" card (1011962618598558) is below both; the Optima price was noted on 23 Nov.
 
+
+## Re-read 12 Dec 2026 at build time (comparison page)
+Fetched with curl through the session proxy and read as page text: /pages/store and the eleven product pages the 18 sale ads land on (Dashcam Pro 3K STARVIS 2, 4G, Pro 4K, Pro 2K front and rear; Q1000, Q450, R250 (handle smart-air-purifier-r250-for-home-upto-250-sqft-white); Essential Black, Select Black, Ultra Wi-Fi lock; Video Doorbell Pro), all 200. Every page carries the header "Free Gift with Every Order* above Rs 6,000".
+- Prices against MRP: Pro 3K Rs. 12,990 (41% off, MRP 21,990); 4G Rs. 6,990 (56% off, 15,990); Pro 4K Rs. 13,990 (39% off, 22,990); Pro 2K F+R Rs. 6,990 (50% off, 13,990); Q1000 Rs. 19,990 (33% off, 29,990); Q450 Rs. 9,990 (50% off, 19,990); R250 Rs. 6,990 (56% off, 15,990); Essential Rs. 9,490 (53% off, 19,990); Select Rs. 13,990 (39% off, 22,990); Ultra Wi-Fi Rs. 19,990 (44% off, 35,990); Video Doorbell Pro Rs. 8,990 (40% off, 14,990). So the pages the sale ads land on run from Rs. 6,990 to Rs. 19,990 at 33 to 56% off, and every product shown is above the Rs 6,000 floor.
+- Another R250 handle (/products/r250-smart-air-purifier) shows Rs. 8,990 (44% off) against the same MRP; the sale ad's landing page shows Rs. 6,990.
+- No ad states the Rs 6,000 floor, a price or a percentage (ad text and the words on each image, checked by script).

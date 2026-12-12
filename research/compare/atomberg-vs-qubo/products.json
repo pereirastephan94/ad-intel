@@ -18,10 +18,11 @@
   "catalogue_card": "Catalogue cards, product not named",
   "kitchen_other": "Other mixers and fans",
   "room_heater": "Room heaters (Sunny)",
-  "cold_press_juicer": "Cold-press juicer (Althea)"
+  "cold_press_juicer": "Cold-press juicer (Althea)",
+  "sale_all_lines": "Sale card, four lines"
  },
  "site": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-12",
   "A": [
    {
     "key": "smart_lock",
@@ -82,7 +83,7 @@
   "B": [
    {
     "key": "smart_lock",
-    "claim": "Five locks from ₹7,990 (Optima) to ₹19,990 (Ultra Wi-Fi, 3 year warranty, 8 ways, free installation and COD, read 11 Dec); \"7 Ways to Unlock\", \"Free Installation in 60+ cities\", \"Trusted by 1,00,000+ LOCK USERS\"; Select ₹13,990 with a 2 year warranty, Nova 3 years",
+    "claim": "Five locks from ₹7,990 (Optima) to ₹19,990 (Ultra Wi-Fi, 3 year warranty, 8 ways, free installation and COD, read 11 Dec); \"7 Ways to Unlock\", \"Free Installation in 60+ cities\", \"Trusted by 1,00,000+ LOCK USERS\"; Select ₹13,990 with a 2 year warranty, Nova 3 years; on 12 Dec Essential ₹9,490 (53% off), Select ₹13,990 (39% off), Ultra Wi-Fi ₹19,990 (44% off), under a header \"Get Free Gift with Every Order* above Rs 6,000\"",
     "url": "https://www.quboworld.com/collections/smart-door-locks"
    },
    {
@@ -92,12 +93,12 @@
    },
    {
     "key": "air_purifier",
-    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec",
+    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec; R250 ₹6,990 (56% off) on 12 Dec",
     "url": "https://www.quboworld.com/products/q1000-smart-air-purifier"
    },
    {
     "key": "dashcam",
-    "claim": "\"India's #1 Brand of Dashcams\", no source; Pro 2K front and rear ₹6,990 (\"2K + 1080P\"), Pro 3K ₹12,990, 3-Channel Trio ₹10,990; the 4G Live ₹6,990 lists \"1920*1080 30fps\" and is sold with 1 or 3 years of CloudPlay",
+    "claim": "\"India's #1 Brand of Dashcams\", no source; Pro 2K front and rear ₹6,990 (\"2K + 1080P\"), Pro 3K ₹12,990, 3-Channel Trio ₹10,990; the 4G Live ₹6,990 lists \"1920*1080 30fps\" and is sold with 1 or 3 years of CloudPlay; on 12 Dec Pro 4K ₹13,990 (39% off), Pro 3K 41% off, 4G Live 56% off",
     "url": "https://www.quboworld.com/collections/dashcams"
    },
    {
@@ -119,6 +120,11 @@
     "key": "auto_other",
     "claim": "Tyre inflators, jump starters, car air purifiers, GPS trackers, smart bulbs and plugs, power banks",
     "url": "https://www.quboworld.com/"
+   },
+   {
+    "key": "sale_all_lines",
+    "claim": "The store page header on 12 Dec: \"Qubo Rewards Days Sale is Live. Get Free Gift with Every Order* above Rs 6,000\"; no gift list or sale terms in the page text",
+    "url": "https://www.quboworld.com/pages/store"
    }
   ]
  },
@@ -300,6 +306,24 @@
   "1153634123796001": "security_bundle",
   "2933754496992514": "dashcam",
   "1909383953390863": "room_heater",
-  "2418312845648219": "air_purifier"
+  "2418312845648219": "air_purifier",
+  "3588723287968188": "smart_lock",
+  "1164062893262968": "dashcam",
+  "2470056076862594": "air_purifier",
+  "1172451828722569": "air_purifier",
+  "1167835369183183": "air_purifier",
+  "1183328867483169": "air_purifier",
+  "2404754587014295": "smart_lock",
+  "1524628333049820": "smart_lock",
+  "853164491225140": "smart_lock",
+  "2312428866156404": "smart_lock",
+  "1148766327760319": "air_purifier",
+  "1141126782156100": "sale_all_lines",
+  "2683927728721435": "dashcam",
+  "1698337858691438": "dashcam",
+  "1546750317263214": "dashcam",
+  "1510271984358749": "dashcam",
+  "4515106905486283": "dashcam",
+  "2074828333216607": "video_doorbell"
  }
 }

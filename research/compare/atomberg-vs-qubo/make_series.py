@@ -71,7 +71,7 @@ series = {
         {"name": "Don't buy X reverse-psychology lists", "ads": by_c(cb, "QB", [16, 21, 29]),
          "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam or a purifier, in Hinglish; live 59 to 154 days."},
         {"name": "India's #1 brand of dashcams end line", "ads": by_c(cb, "QB", [21, 22, 23, 24, 25, 26, 40, 42]),
-         "note": "All eleven dashcam ads end on the same rank line, with no source or year: four presenters, five silent road clips (three started 16 to 25 November 2026), a voiceover install film and a service-centre film."},
+         "note": "All eleven dashcam videos end on the same rank line, with no source or year: four presenters, five silent road clips (three started 16 to 25 November 2026), a voiceover install film and a service-centre film. None of the six dashcam sale cards of 11 December carries it."},
         {"name": "Purifier winter push", "ads": by_c(cb, "QB", [27, 28]),
          "note": "Eight purifier ads started 16 October to 3 December 2026, seven of them the smoke demo; seven use the See details button and one collection page, and the eighth (27 November) sends a Smart Presence text to the Q450 page."},
         {"name": "Q450 pair", "ads": by_c(cb, "QB", [33, 34]),
@@ -82,6 +82,8 @@ series = {
          "note": "Five plain image ads started 16 to 21 October 2026: three lock cards (one for the Ultra Wi-Fi lock) and two camera cards."},
         {"name": "November doorbell pair", "ads": by_c(cb, "QB", [2, 3]),
          "note": "Two doorbell ads started 11 November 2026 share a rating and free installation line that neither video shows."},
+        {"name": "Rewards Days Sale, Winter Edition (11 to 14 Dec)", "ads": by_c(cb, "QB", range(43, 58)),
+         "note": "Eighteen image ads in one dark template, all started 11 December 2026 for a sale that ends 14 December: five cards promise an unnamed free gift with every order, ten name a wireless charger or power bank with one product, three carousels say charger or power bank. No price or saving on any of them."},
         {"name": "Q1000 living-room pair", "ads": by_c(cb, "QB", [30, 31]),
          "note": "Two Q1000 presenter ads started 27 October 2026 share one headline and ad text over two different scripts."},
     ],
@@ -92,7 +94,7 @@ expect = {"Zenova December set": 8, "Rishta skit and showroom presenter (Zenova)
           "₹1,500 a year on ceiling fans": 4, "No AMC and service cards (Intellon)": 8, "Live demo invitations": 4, "Gag box, then the real product": 3,
           "Doesn't just record. It protects.": 6, "Smart lock catalogue cards": 10, "Don't buy X reverse-psychology lists": 4,
           "India's #1 brand of dashcams end line": 11, "Purifier winter push": 8, "Q450 pair": 3, "Q450 combo triplet": 3, "October 2026 lock and camera images": 5,
-          "November doorbell pair": 2, "Q1000 living-room pair": 2}
+          "November doorbell pair": 2, "Q1000 living-room pair": 2, "Rewards Days Sale, Winter Edition (11 to 14 Dec)": 18}
 for side in ("A", "B"):
     for s in series[side]:
         n = len(s["ads"])
