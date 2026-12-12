@@ -107,3 +107,11 @@ Fetched 12 Dec 2026 with curl through the session proxy: https://mokobara.com/pr
 - **Jeanius premium**: the Easy Going Tote lists at ₹5,999 or ₹6,499 in the colours read on 11 Dec; the Jeanius version is ₹6,999, so the denim-look finish costs more, with no ad saying so.
 - **Material**: the ad copy says "classic, well stitched denim"; the pages describe reverse-coated nylon with vegan leather trims (backpack) and water-resistant vegan leather on the exterior (tote), not denim fabric. The pictures show a denim-look finish; "denim" is not a page claim.
 - **Sale tags**: the four cards name no sale; the 12 Dec site banner still reads Holiday Sale, up to 50%, and the struck prices here are 36 and 42 percent.
+
+## Re-read 12 Dec 2026 at build time (comparison rebuild on 79 ads)
+Fetched 12 Dec 2026 with curl through the session proxy: /products/transit-z-jeanius.js, /products/easy-going-tote-jeanius.js, /products/the-easy-going-tote.js, /products/the-astrid-tote.js, /products/the-belle-tote.js and the home page (all 200). /products/the-beetle-toggle-backpack.js and /products/the-boxer-studio-backpack.js returned 404 (handles not found; those pages were read on 11 Dec under other handles).
+- Jeanius pages unchanged from the morning read: Transit Z - Jeanius ₹6,999 (₹10,999), "Crafted with reverse-coated nylon, and vegan leather trims"; Easy Going Tote - Jeanius ₹6,999 (₹11,999), "Crafted with water-resistant vegan leather on the exterior". Neither page says denim.
+- Easy Going Tote, other colours: ₹5,999 or ₹6,499, all from ₹11,999 (Grape Expectations sold out).
+- Astrid Tote: ₹5,999 or ₹6,999 (MRP ₹8,999), 33.3 or 22.2 percent off, unchanged from 11 Dec.
+- Belle Tote: ₹6,499 or ₹7,999 (MRP ₹9,999), unchanged.
+- Home page banner: "HOLIDAY SALE - UPTO 50% OFF", with Holiday Sale Dec2026 collections for backpacks, totes, luggage, briefcases and accessories.

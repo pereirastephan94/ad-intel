@@ -4,7 +4,7 @@ Every series follows research/<brand>/concepts.md "Series and recurring devices"
 (the script stops if one differs). DailyObjects' c22 has no write-up, so its one ad is added by library id.
 Shared devices that cut across ideas are read in lines on the page and kept out of the leaning score:
 Mokobara's "Fridayest of Fridays" ad text (12 ads), DailyObjects' silent films, creator-style ad text
-and re-listed ads (3 pairs). Sixth version, 11 Dec 2026: Mokobara 75 ads in 42 ideas (8 image ads added from a meme view sorted by impressions), DailyObjects 83 ads
+and re-listed ads (3 pairs). Seventh version, 12 Dec 2026: Mokobara 79 ads in 44 ideas (4 Jeanius image cards added from a keyword search on 12 Dec; 8 image ads from a meme view sorted by impressions on 11 Dec), DailyObjects 83 ads
 in 79 ideas (15 new videos from an all-ads view sorted by impressions late on 11 Dec, and a re-run of the Loft carousel). The
 new DailyObjects sets follow concepts.md 'Added on 11 Dec' and extras.json: Node 7, watch bands 3, Loft 3; c69 joins the
 iPhone 18 set and c74 and c75 the Stack set by their landing pages. 'Product not named on screen' (5 new videos) cuts
@@ -61,6 +61,8 @@ series = {
          "note": "Five backpack image ads: a model and a small struck-through price, cuts of 29 to 44 percent; three launch cards from 13 and 18 Nov and two catalogue cards from May."},
         {"name": "Beetle Toggle creator videos", "ads": by_c(ca, "MK", [24, 31]),
          "note": "Two creator-style Beetle videos on 1 and 2 Dec 2026, an unboxing with sound and a hands-only film with bullet captions; no price."},
+        {"name": "Jeanius denim launch cards", "ads": by_c(ca, "MK", [43, 44]),
+         "note": "Four image ads started 11 Dec 2026 on two files, a western sunset shoot: the Transit Z backpack (two ads) and the Easy Going Tote (two ads), each at ₹6999 struck from ₹10999 or ₹11999, about 36 and 42 percent off, with no sale name; all four share one headline that names the Transit Z, and the ad text says denim where both pages say nylon or vegan leather."},
         {"name": "Whole-store sale, no product", "ads": by_c(ca, "MK", [18, 19]),
          "note": "A warehouse animation and two fake content-warning cards that name no product and no price, only up to 60% off."},
     ],
@@ -100,7 +102,7 @@ series = {
 
 expect = {"Holiday Sale cards": 21, "Going Places sale ads": 7, "Belle Tote films": 4, "Beetle Toggle creator videos": 2,
           "Black Friday receipt series": 9, "24k Mokogram collection": 8, "Black Friday voice reviews": 5,
-          "Model cards with a struck price": 5, "Catalogue placeholders": 8, "Whole-store sale, no product": 3,
+          "Model cards with a struck price": 5, "Catalogue placeholders": 8, "Whole-store sale, no product": 3, "Jeanius denim launch cards": 4,
           "Artist collections": 13, "Loop power banks": 9, "Stack ecosystem": 10, "iPhone 18 case set": 10,
           "Array desk organiser": 5, "Pivot studio pack-ups": 3, "Backpack creator films": 3, "Node ecosystem": 7,
           "Apple Watch bands": 3, "Loft charging station": 3,

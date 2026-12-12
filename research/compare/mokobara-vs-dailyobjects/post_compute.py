@@ -34,6 +34,7 @@ assert len(default_view) == 30 and sorted(raw[l]["sample_views"]["all"] for l in
 new = [l for l, a in raw.items() if pulled(a) == "2026-12-08"]
 assert len(new) == 28
 assert sum(1 for a in raw.values() if pulled(a) == "2026-12-11") == 16  # 8 videos (video view) and 8 image ads (meme view)
+assert sorted(l for l, a in raw.items() if pulled(a) == "2026-12-12") == sorted(["1200485455880553", "1716421936804832", "1574504888020246", "4715405065356664"])  # 12 Dec: 4 Jeanius cards (keyword view)
 ads = C["ads"]
 C["meta"]["brands"]["A"]["top30_all"] = {
     "video": sum(1 for l in default_view if ads[l]["medium"] == "video"),

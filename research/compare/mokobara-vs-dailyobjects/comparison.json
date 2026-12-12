@@ -1,18 +1,18 @@
 {
  "meta": {
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-12",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, pulled from the Ad Library on 22 to 23 Nov, 8 Dec, 10 Dec and 11 Dec 2026 (UTC). Mokobara: 75 ads, from five views, against about 73 live in the Library's header. On 22 Nov its all-ads view, in the Library's own default order, gave its first 30 (after two empty tries) and its image-only view one more on 23 Nov; on 8 Dec its all-ads view sorted by total impressions, high to low, gave 30 (it reported about 54), 28 of them new; on 11 Dec its video-only view sorted by impressions, high to low, gave 22 (it reported 22), 8 of them new and 14 already seen, and its meme view sorted by impressions, high to low, gave 15 (it reported 15), 8 of them new: all image ads, seven Holiday Sale cards started 3 to 8 Dec and one catalogue card started 6 Aug. Its video-only view returned no ads twice in default order (reporting about 61, then 33), once sorted by relevancy and twice by impressions low to high, and a first try sorted high to low also gave none; its meme view returned none five times before 11 Dec, its all-ads view none sorted by relevancy twice and by impressions low to high twice, and seven more image-only tries and two keyword searches gave nothing new. The views returned two more ads than the header's count, so the header lags or counts differently, and some live Mokobara ads may still be unseen. DailyObjects: 83 ads, from five views, against about 70 live in the Library's header. On 23 Nov its video-only view, in the Library's default order, gave its first 30 (it reported about 51); on 10 Dec the same video-only view sorted by relevancy gave 30 more (it reported about 70), all new and all started 7 to 9 Dec, three of them re-listed older videos; on 11 Dec its meme view sorted by relevancy gave 7 image ads (it reported about 8), all new, started 20 Jul to 9 Dec, the same view sorted by impressions, low to high, gave the same 7, and in default order it gave 7, one of them new (the Loft carousel re-run that day); late on 11 Dec (UTC) its all-ads view sorted by impressions, high to low, gave 29 (it reported about 70), 15 of them new videos started 21 Aug to 7 Dec. Before that its all-ads view had returned no ads three times in default order, once sorted by relevancy and four times sorted by impressions (twice each way); its image-only view returned none thirteen times; its video view sorted by impressions returned none three times; its meme view returned none once in default order and twice sorted by impressions, high to low. So its sample is 74 video ads on 71 videos, 8 image ads (one a re-run of another) and one dynamic-creative ad with no creative to read. The views returned 13 more ads than the header's count, so the header lags or counts differently. Days live are counted to the day each ad was pulled: 22 to 23 Nov for Mokobara's first 31 and DailyObjects' first 30, 8 Dec for Mokobara's 28, 10 Dec for DailyObjects' 30, 11 Dec for Mokobara's 8 new videos and 8 new image ads and DailyObjects' 7 image ads, and 12 Dec (India time) for DailyObjects' 16 added late on 11 Dec. Much of Mokobara's sample is ranked by impressions, a lifetime count that favours older ads, most of DailyObjects' newer ads come from relevancy views, which the Library does not explain, and its last 15 from a view ranked by impressions: shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, pulled from the Ad Library on 22 to 23 Nov, 8 Dec, 10 Dec, 11 Dec and 12 Dec 2026 (UTC). Mokobara: 79 ads, from six views, against about 73 live in the Library's header. On 22 Nov its all-ads view, in the Library's own default order, gave its first 30 (after two empty tries) and its image-only view one more on 23 Nov; on 8 Dec its all-ads view sorted by total impressions, high to low, gave 30 (it reported about 54), 28 of them new; on 11 Dec its video-only view sorted by impressions, high to low, gave 22 (it reported 22), 8 of them new and 14 already seen, and its meme view sorted by impressions, high to low, gave 15 (it reported 15), 8 of them new: all image ads, seven Holiday Sale cards started 3 to 8 Dec and one catalogue card started 6 Aug. Its video-only view returned no ads twice in default order (reporting about 61, then 33), once sorted by relevancy and twice by impressions low to high, and a first try sorted high to low also gave none; its meme view returned none five times before 11 Dec, its all-ads view none sorted by relevancy twice and by impressions low to high twice, and seven more image-only tries gave nothing new; on 11 and 12 Dec six keyword searches returned no ads, and a seventh, for \"tech\" on 12 Dec in the Library's default order, gave 7 (it reported 7), 4 of them new: Jeanius launch cards for the Transit Z backpack and the Easy Going Tote, started 11 Dec. The views returned six more ads than the header's count, so the header lags or counts differently, and some live Mokobara ads may still be unseen. DailyObjects: 83 ads, from five views, against about 70 live in the Library's header. On 23 Nov its video-only view, in the Library's default order, gave its first 30 (it reported about 51); on 10 Dec the same video-only view sorted by relevancy gave 30 more (it reported about 70), all new and all started 7 to 9 Dec, three of them re-listed older videos; on 11 Dec its meme view sorted by relevancy gave 7 image ads (it reported about 8), all new, started 20 Jul to 9 Dec, the same view sorted by impressions, low to high, gave the same 7, and in default order it gave 7, one of them new (the Loft carousel re-run that day); late on 11 Dec (UTC) its all-ads view sorted by impressions, high to low, gave 29 (it reported about 70), 15 of them new videos started 21 Aug to 7 Dec. Before that its all-ads view had returned no ads three times in default order, once sorted by relevancy and four times sorted by impressions (twice each way); its image-only view returned none thirteen times; its video view sorted by impressions returned none three times; its meme view returned none once in default order and twice sorted by impressions, high to low. So its sample is 74 video ads on 71 videos, 8 image ads (one a re-run of another) and one dynamic-creative ad with no creative to read. The views returned 13 more ads than the header's count, so the header lags or counts differently. Days live are counted to the day each ad was pulled: 22 to 23 Nov for Mokobara's first 31 and DailyObjects' first 30, 8 Dec for Mokobara's 28, 10 Dec for DailyObjects' 30, 11 Dec for Mokobara's 8 new videos and 8 new image ads and DailyObjects' 7 image ads, and 12 Dec for Mokobara's 4 Jeanius cards and (India time) DailyObjects' 16 added late on 11 Dec. Much of Mokobara's sample is ranked by impressions, a lifetime count that favours older ads, most of DailyObjects' newer ads come from relevancy views, which the Library does not explain, and its last 15 from a view ranked by impressions: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "Mokobara's first 30 in the Library's default order (22 Nov) plus views sorted by impressions (8 and 11 Dec); DailyObjects' first 30 in default order (23 Nov) plus views sorted by relevancy (10 and 11 Dec) and by impressions (11 Dec)",
+  "sample_short": "Mokobara's first 30 in the Library's default order (22 Nov) plus views sorted by impressions (8 and 11 Dec) and a keyword search (12 Dec); DailyObjects' first 30 in default order (23 Nov) plus views sorted by relevancy (10 and 11 Dec) and by impressions (11 Dec)",
   "brands": {
    "A": {
     "name": "Mokobara",
     "dir": "research/mokobara",
-    "n": 75,
+    "n": 79,
     "n_video": 33,
-    "n_image": 42,
+    "n_image": 46,
     "unique_videos": 30,
     "unclear": {
      "video": 0,
@@ -252,7 +252,7 @@
    "medium": "image",
    "A": {
     "n": 4,
-    "share": 0.3333,
+    "share": 0.25,
     "ideas": 2,
     "median_days": 4.5,
     "versions": 4,
@@ -291,11 +291,11 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 8,
-    "share": 0.6667,
-    "ideas": 8,
-    "median_days": 121.5,
-    "versions": 10,
+    "n": 12,
+    "share": 0.75,
+    "ideas": 10,
+    "median_days": 10.0,
+    "versions": 16,
     "founder": 0,
     "ad_ids": [
      "909923322059807",
@@ -305,7 +305,11 @@
      "1046920098205758",
      "1771069263997569",
      "1850971816029084",
-     "1163239279410812"
+     "1163239279410812",
+     "4715405065356664",
+     "1200485455880553",
+     "1574504888020246",
+     "1716421936804832"
     ]
    },
    "B": {
@@ -323,7 +327,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.5,
+   "ratio": 1.33,
    "evidence": "moderate",
    "small_base": true,
    "cards": {
@@ -643,7 +647,7 @@
    "medium": "image",
    "A": {
     "n": 26,
-    "share": 0.619,
+    "share": 0.5652,
     "ideas": 2,
     "median_days": 5.0,
     "versions": 28,
@@ -704,11 +708,11 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 16,
-    "share": 0.381,
-    "ideas": 13,
+    "n": 20,
+    "share": 0.4348,
+    "ideas": 15,
     "median_days": 30.0,
-    "versions": 23,
+    "versions": 29,
     "founder": 0,
     "ad_ids": [
      "909923322059807",
@@ -726,7 +730,11 @@
      "1850971816029084",
      "1163239279410812",
      "1713882737000808",
-     "1818147429651588"
+     "1818147429651588",
+     "4715405065356664",
+     "1200485455880553",
+     "1574504888020246",
+     "1716421936804832"
     ]
    },
    "B": {
@@ -804,10 +812,10 @@
   ],
   "brands": {
    "A": {
-    "n": 36,
+    "n": 40,
     "n_video": 24,
-    "n_image": 12,
-    "ideas": 29
+    "n_image": 16,
+    "ideas": 31
    },
    "B": {
     "n": 17,
@@ -820,7 +828,7 @@
  "products": {
   "counts": {
    "A": {
-    "bags": 36,
+    "bags": 40,
     "wallet": 16,
     "luggage": 16,
     "accessories": 4,
@@ -862,7 +870,7 @@
    "A": [
     {
      "key": "bags",
-     "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999) and Rogue ₹9,999 (₹13,999) on 3 Dec; on 11 Dec, under a Holiday Sale banner, the Astrid Tote ₹5,999 or ₹6,999 (₹8,999), Bliss Tote ₹6,799 (₹10,999), Belle Tote ₹6,499 to ₹7,999 (₹9,999), Studio Crossbody ₹4,999 (₹6,999); Marshal Terra Backpack ₹12,699 (₹15,999) and Take-out Lunch Bag ₹2,799 (₹4,999) on 11 Dec, as their Holiday cards print them",
+     "claim": "The bag pages: \"12 Months Warranty\", \"30 Day Return Policy\", \"Order and try mokobara for 30 days\". Beetle ₹8,999 (MRP ₹12,999) and Rogue ₹9,999 (₹13,999) on 3 Dec; on 11 Dec, under a Holiday Sale banner, the Astrid Tote ₹5,999 or ₹6,999 (₹8,999), Bliss Tote ₹6,799 (₹10,999), Belle Tote ₹6,499 to ₹7,999 (₹9,999), Studio Crossbody ₹4,999 (₹6,999); Marshal Terra Backpack ₹12,699 (₹15,999) and Take-out Lunch Bag ₹2,799 (₹4,999) on 11 Dec, as their Holiday cards print them; on 12 Dec the Jeanius Transit Z ₹6,999 (₹10,999), \"Crafted with reverse-coated nylon, and vegan leather trims\", and the Jeanius Easy Going Tote ₹6,999 (₹11,999), \"Crafted with water-resistant vegan leather on the exterior\", as their cards print the prices; neither page says denim",
      "url": "https://mokobara.com/collections/bags-and-backpacks/products/beetle-toggle-backpack"
     },
     {
@@ -965,8 +973,8 @@
  "lean": {
   "A": {
    "all": {
-    "n": 75,
-    "ideas_total": 42,
+    "n": 79,
+    "ideas_total": 44,
     "top": [
      {
       "n": 21,
@@ -1109,8 +1117,8 @@
      }
     ],
     "concentration": {
-     "top1": 0.28,
-     "top3": 0.36,
+     "top1": 0.2658,
+     "top3": 0.3418,
      "top1_n": 21,
      "top3_n": 27
     },
@@ -1160,7 +1168,7 @@
        "2424166721744661",
        "29313180181671387"
       ],
-      "share": 0.28
+      "share": 0.2658
      },
      {
       "n": 8,
@@ -1194,7 +1202,7 @@
        "28158097393784899",
        "909923322059807"
       ],
-      "share": 0.1067
+      "share": 0.1013
      },
      {
       "n": 9,
@@ -1230,7 +1238,7 @@
        "29041923218770272",
        "3514919895347383"
       ],
-      "share": 0.12
+      "share": 0.1139
      },
      {
       "n": 7,
@@ -1263,7 +1271,7 @@
        "1741754800300370",
        "28158097393784899"
       ],
-      "share": 0.0933
+      "share": 0.0886
      },
      {
       "n": 5,
@@ -1291,7 +1299,7 @@
        "1939849083329283",
        "909923322059807"
       ],
-      "share": 0.0667
+      "share": 0.0633
      },
      {
       "n": 8,
@@ -1325,7 +1333,7 @@
        "878789688629860",
        "933467106302386"
       ],
-      "share": 0.1067
+      "share": 0.1013
      },
      {
       "n": 5,
@@ -1355,7 +1363,34 @@
        "1945273759767684",
        "2279621895937402"
       ],
-      "share": 0.0667
+      "share": 0.0633
+     },
+     {
+      "n": 4,
+      "versions": 6,
+      "longest_days": 1,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 5.03,
+      "lead_ad": "1200485455880553",
+      "rows": {
+       "I2": 4
+      },
+      "media": {
+       "image": 4
+      },
+      "name": "Jeanius denim launch cards",
+      "note": "Four image ads started 11 Dec 2026 on two files, a western sunset shoot: the Transit Z backpack (two ads) and the Easy Going Tote (two ads), each at ₹6999 struck from ₹10999 or ₹11999, about 36 and 42 percent off, with no sale name; all four share one headline that names the Transit Z, and the ad text says denim where both pages say nylon or vegan leather.",
+      "ad_ids": [
+       "1200485455880553",
+       "1574504888020246",
+       "1716421936804832",
+       "4715405065356664"
+      ],
+      "share": 0.0506
      },
      {
       "n": 4,
@@ -1382,7 +1417,7 @@
        "29859224050380639",
        "4545861875685886"
       ],
-      "share": 0.0533
+      "share": 0.0506
      },
      {
       "n": 3,
@@ -1410,7 +1445,7 @@
        "1713882737000808",
        "1818147429651588"
       ],
-      "share": 0.04
+      "share": 0.038
      },
      {
       "n": 2,
@@ -1435,13 +1470,13 @@
        "1027588722978907",
        "1168035819138519"
       ],
-      "share": 0.0267
+      "share": 0.0253
      }
     ]
    },
    "focus": {
-    "n": 36,
-    "ideas_total": 29,
+    "n": 40,
+    "ideas_total": 31,
     "top": [
      {
       "n": 1,
@@ -1557,8 +1592,8 @@
      }
     ],
     "concentration": {
-     "top1": 0.0278,
-     "top3": 0.0833,
+     "top1": 0.025,
+     "top3": 0.075,
      "top1_n": 1,
      "top3_n": 3
     },
@@ -1595,7 +1630,7 @@
        "28158097393784899",
        "909923322059807"
       ],
-      "share": 0.2222
+      "share": 0.2
      },
      {
       "n": 7,
@@ -1628,7 +1663,7 @@
        "1741754800300370",
        "28158097393784899"
       ],
-      "share": 0.1944
+      "share": 0.175
      },
      {
       "n": 5,
@@ -1656,7 +1691,34 @@
        "1939849083329283",
        "909923322059807"
       ],
-      "share": 0.1389
+      "share": 0.125
+     },
+     {
+      "n": 4,
+      "versions": 6,
+      "longest_days": 1,
+      "products": [
+       "bags"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 5.03,
+      "lead_ad": "1200485455880553",
+      "rows": {
+       "I2": 4
+      },
+      "media": {
+       "image": 4
+      },
+      "name": "Jeanius denim launch cards",
+      "note": "Four image ads started 11 Dec 2026 on two files, a western sunset shoot: the Transit Z backpack (two ads) and the Easy Going Tote (two ads), each at ₹6999 struck from ₹10999 or ₹11999, about 36 and 42 percent off, with no sale name; all four share one headline that names the Transit Z, and the ad text says denim where both pages say nylon or vegan leather.",
+      "ad_ids": [
+       "1200485455880553",
+       "1574504888020246",
+       "1716421936804832",
+       "4715405065356664"
+      ],
+      "share": 0.1
      },
      {
       "n": 4,
@@ -1683,7 +1745,7 @@
        "29859224050380639",
        "4545861875685886"
       ],
-      "share": 0.1111
+      "share": 0.1
      },
      {
       "n": 4,
@@ -1712,7 +1774,7 @@
        "1489721833224639",
        "29041923218770272"
       ],
-      "share": 0.1111
+      "share": 0.1
      },
      {
       "n": 3,
@@ -1738,7 +1800,7 @@
        "1604519528026788",
        "2227700437817055"
       ],
-      "share": 0.0833
+      "share": 0.075
      },
      {
       "n": 2,
@@ -1763,7 +1825,7 @@
        "1027588722978907",
        "1168035819138519"
       ],
-      "share": 0.0556
+      "share": 0.05
      }
     ]
    },
@@ -4423,7 +4485,9 @@
    "MK-c39": "Candid shoot riff on the 24k Stash Bifold, \"replace sonpapdi\"",
    "MK-c40": "Rogue Toggle silent demo with two call-outs",
    "MK-c41": "\"The Bliss Tote\" on a built set with red boots and a bench",
-   "MK-c42": "Product-only catalogue card, slim dark green backpack, \"Going Places sale\" text"
+   "MK-c42": "Product-only catalogue card, slim dark green backpack, \"Going Places sale\" text",
+   "MK-c43": "Jeanius Collection, Transit Z Backpack on a cowboy shoot, ₹6999 from ₹10999",
+   "MK-c44": "Jeanius Collection, Easy Going Tote on a cowboy shoot, ₹6999 from ₹11999"
   },
   "B": {
    "DO-c01": "Silent studio pack-up, Taiga Backpack",
@@ -4519,8 +4583,12 @@
  ],
  "now": {
   "A": {
-   "n": 61,
+   "n": 65,
    "ad_ids": [
+    "4715405065356664",
+    "1574504888020246",
+    "1200485455880553",
+    "1716421936804832",
     "1604519528026788",
     "4632185090326527",
     "1130830353051118",
@@ -4584,12 +4652,12 @@
     "878789688629860"
    ],
    "by_row": {
+    "I2": 15,
     "I1": 26,
     "V2": 9,
     "V3": 9,
     "V1": 1,
-    "V4": 5,
-    "I2": 11
+    "V4": 5
    }
   },
   "B": {
@@ -4680,7 +4748,7 @@
    "2026-08": 8,
    "2026-10": 8,
    "2026-11": 29,
-   "2026-12": 27
+   "2026-12": 31
   },
   "B": {
    "2026-07": 2,
@@ -4693,12 +4761,12 @@
  },
  "creatives": {
   "A": {
-   "ads": 75,
-   "versions": 88,
+   "ads": 79,
+   "versions": 94,
    "video_ads": 33,
    "videos": 30,
-   "image_ads": 42,
-   "images": 37
+   "image_ads": 46,
+   "images": 39
   },
   "B": {
    "ads": 83,
@@ -4812,8 +4880,8 @@
    },
    {
     "from": "2026-11-29",
-    "to": "2026-12-08",
-    "n": 28,
+    "to": "2026-12-11",
+    "n": 32,
     "ad_ids": [
      "29859224050380639",
      "1168035819138519",
@@ -4842,14 +4910,18 @@
      "1622639582486620",
      "1722027479493044",
      "4632185090326527",
-     "1604519528026788"
+     "1604519528026788",
+     "1200485455880553",
+     "1574504888020246",
+     "1716421936804832",
+     "4715405065356664"
     ],
     "peak": [
      "2026-12-03",
      13
     ],
     "products": {
-     "bags": 10,
+     "bags": 14,
      "luggage": 9,
      "wallet": 5,
      "accessories": 4
@@ -5021,8 +5093,8 @@
     },
     "image": {
      "offer": 26,
-     "callout": 8,
-     "visual_only": 8
+     "visual_only": 12,
+     "callout": 8
     }
    },
    "B": {
@@ -5042,7 +5114,7 @@
   },
   "offer": {
    "A": {
-    "discount": 43,
+    "discount": 47,
     "none": 26,
     "price_from": 5,
     "free": 1
@@ -5058,7 +5130,7 @@
     "price_value": 35,
     "quality_design": 20,
     "feature": 16,
-    "identity": 3,
+    "identity": 7,
     "convenience_speed": 1
    },
    "B": {
@@ -5072,7 +5144,7 @@
   },
   "language": {
    "A": {
-    "english": 74,
+    "english": 78,
     "hinglish": 1
    },
    "B": {
@@ -5084,7 +5156,7 @@
   },
   "production": {
    "A": {
-    "designed_static": 42,
+    "designed_static": 46,
     "high_film": 12,
     "phone_lofi": 11,
     "studio": 5,
@@ -5101,7 +5173,7 @@
   },
   "face": {
    "A": {
-    "actor_model": 53,
+    "actor_model": 57,
     "none": 11,
     "presenter": 8,
     "creator": 3
@@ -5117,7 +5189,7 @@
   },
   "destination": {
    "A": {
-    "web": 75
+    "web": 79
    },
    "B": {
     "web": 83
@@ -7229,7 +7301,8 @@
    "asset": "730039376644377",
    "sample_views": {
     "all": 3,
-    "video": 5
+    "video": 5,
+    "keyword": 2
    },
    "product_key": "bags",
    "city": null
@@ -7283,7 +7356,8 @@
    "asset": "730039376644377",
    "sample_views": {
     "all": 4,
-    "video": 4
+    "video": 4,
+    "keyword": 1
    },
    "product_key": "bags",
    "city": null
@@ -8197,7 +8271,8 @@
    "asset": null,
    "sample_views": {
     "all": 23,
-    "meme": 9
+    "meme": 9,
+    "keyword": 3
    },
    "product_key": "bags",
    "city": null
@@ -9348,6 +9423,202 @@
     "meme": 15
    },
    "product_key": "luggage",
+   "city": null
+  },
+  "4715405065356664": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "Jeanius Collection",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c44",
+    "product": "Easy Going Tote in denim, ₹6999 from ₹11999",
+    "one_line": "A woman in a cowboy hat with flying braids holds a navy denim-look Easy Going Tote under a sunset sky, with the Jeanius Collection title and a price of ₹6999 against ₹11999.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=4715405065356664",
+   "still": "images/4715405065356664.jpg",
+   "hook_text": "Jeanius Collection",
+   "headline": "Introducing the Transit Z in Jeanius. Embedded in our age’s most inevitable fabric. A CMF LAB release.",
+   "body": "Worn by rebels, rockstars and our moms in the 90s, the Jeanius Edit brings modern daily-carry pieces in classic, well stitched denim.",
+   "link_description": "Crafted with water-resistant vegan leather on the exterior. Laptop sleeve fits up to a 14\" laptop. iPad sleeve fits up to an 11\" iPad Pro. Vegan leather trims on the drop handles to ensure easy carrying. Interior organisation system with a zippered pocket, a tech sleeve and a divider pocket. Tech sl...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 4
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1574504888020246": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "Jeanius Collection",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c44",
+    "product": "Easy Going Tote in denim, ₹6999 from ₹11999",
+    "one_line": "A woman in a cowboy hat with flying braids holds a navy denim-look Easy Going Tote under a sunset sky, with the Jeanius Collection title and a price of ₹6999 against ₹11999.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1574504888020246",
+   "still": "images/1574504888020246.jpg",
+   "hook_text": "Jeanius Collection",
+   "headline": "Introducing the Transit Z in Jeanius. Embedded in our age’s most inevitable fabric. A CMF LAB release.",
+   "body": "Worn by rebels, rockstars and our moms in the 90s, the Jeanius Edit brings modern daily-carry pieces in classic, well stitched denim.",
+   "link_description": "Crafted with water-resistant vegan leather on the exterior. Laptop sleeve fits up to a 14\" laptop. iPad sleeve fits up to an 11\" iPad Pro. Vegan leather trims on the drop handles to ensure easy carrying. Interior organisation system with a zippered pocket, a tech sleeve and a divider pocket. Tech sl...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 5
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1200485455880553": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "Jeanius Collection",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c43",
+    "product": "Transit Z Backpack in denim, ₹6999 from ₹10999",
+    "one_line": "A man in a cowboy hat and denim leans on a denim-look Transit Z backpack under a sunset sky, with the Jeanius Collection title and a price of ₹6999 against ₹10999.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 2,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1200485455880553",
+   "still": "images/1200485455880553.jpg",
+   "hook_text": "Jeanius Collection",
+   "headline": "Introducing the Transit Z in Jeanius. Embedded in our age’s most inevitable fabric. A CMF LAB release.",
+   "body": "Worn by rebels, rockstars and our moms in the 90s, the Jeanius Edit brings modern daily-carry pieces in classic, well stitched denim.",
+   "link_description": "Crafted with reverse-coated nylon, and vegan leather trims. Front bucket compartment houses a key holder, cardholder, pen pockets, slip pockets and a zipper pocket. Dedicated tech compartment with a laptop sleeve, iPad sleeve and a quick-grab charger pocket. Fits up to a 15.6’’ laptop. Cushioned...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 6
+   },
+   "product_key": "bags",
+   "city": null
+  },
+  "1716421936804832": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "Jeanius Collection",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c43",
+    "product": "Transit Z Backpack in denim, ₹6999 from ₹10999",
+    "one_line": "A man in a cowboy hat and denim leans on a denim-look Transit Z backpack under a sunset sky, with the Jeanius Collection title and a price of ₹6999 against ₹10999.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1716421936804832",
+   "still": "images/1716421936804832.jpg",
+   "hook_text": "Jeanius Collection",
+   "headline": "Introducing the Transit Z in Jeanius. Embedded in our age’s most inevitable fabric. A CMF LAB release.",
+   "body": "Worn by rebels, rockstars and our moms in the 90s, the Jeanius Edit brings modern daily-carry pieces in classic, well stitched denim.",
+   "link_description": "Crafted with reverse-coated nylon, and vegan leather trims. Front bucket compartment houses a key holder, cardholder, pen pockets, slip pockets and a zipper pocket. Dedicated tech compartment with a laptop sleeve, iPad sleeve and a quick-grab charger pocket. Fits up to a 15.6’’ laptop. Cushioned...",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "keyword": 7
+   },
+   "product_key": "bags",
    "city": null
   },
   "1587769119420000": {
