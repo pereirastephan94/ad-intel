@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "on-screen watermark: @SimpleGharTelugu",
+    "hook": "unclear",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "regional:telugu",
+    "production": "studio",
+    "concept_id": "AT-c90",
+    "product": "Intellon adaptive RO, no AMC in ad text",
+    "one_line": "A four-second clip from a Telugu home channel opens an animated Intellon brand film that ends on \"Pay for only what needs replacing\"; the speech was not readable.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "language",
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

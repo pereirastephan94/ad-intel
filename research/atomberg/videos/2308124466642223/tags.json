@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "This is a BLDC blender mixer grinder.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "AT-c84",
+    "product": "Zenova Flex blender mixer grinder, ₹7,399 on site",
+    "one_line": "A hands-only voiceover demo of a blender mixer grinder with blend-and-carry jars, a chopper jar and three lids, under ad text that sells Coarse Mode and safety.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

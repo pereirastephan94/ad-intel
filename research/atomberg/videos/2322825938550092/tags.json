@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c85",
+    "product": "SL 1 smart lock, ₹14,999 on site",
+    "one_line": "A paper-box-headed character hides keys around the door, then the SL 1 lock is shown with fingerprint, PIN, phone, remote access and logs, ending on a comment-LOCK ask.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "hook_text",
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

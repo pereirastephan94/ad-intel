@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Meet the Atomberg Pedestal Fan",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "regional:tamil",
+    "production": "high_film",
+    "concept_id": "AT-c82",
+    "product": "Renesa pedestal fan (white shown), up to ₹400 a summer",
+    "one_line": "A woman carries a white pedestal fan through five rooms to Tamil speech with English captions; the end card shows a black fan and up to ₹400 every summer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "language",
+      "hook",
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

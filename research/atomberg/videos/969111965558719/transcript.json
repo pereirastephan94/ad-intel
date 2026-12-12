@@ -69,6 +69,47 @@
   }
  ],
  "transcript": {
+  "language": "small-model second pass, language fixed to te",
+  "text": "15 years?흐 14 years? But we put Ricky on it.ben This video is?!? If you see the card",
+  "segments": [
+   {
+    "start": 0.1,
+    "end": 2.7,
+    "text": "15 years?"
+   },
+   {
+    "start": 2.7,
+    "end": 4.6,
+    "text": "흐"
+   },
+   {
+    "start": 4.6,
+    "end": 8.0,
+    "text": "14 years?"
+   },
+   {
+    "start": 19.6,
+    "end": 22.5,
+    "text": "But we put Ricky on it."
+   },
+   {
+    "start": 22.5,
+    "end": 22.6,
+    "text": "ben"
+   },
+   {
+    "start": 22.6,
+    "end": 25.7,
+    "text": "This video is?!?"
+   },
+   {
+    "start": 25.7,
+    "end": 28.4,
+    "text": "If you see the card"
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "te",
   "text": "பறwerk��을ычноwach parish自動 வால�wed ourselves cellphone Cuidvisualife stations prostu...",
   "segments": [

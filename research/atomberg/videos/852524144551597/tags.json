@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Yeh hai Atomberg ka Intellon water purifier, yeh normal RO nahi, adaptive RO hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c89",
+    "product": "Intellon adaptive RO, 2-year warranty, pay per part",
+    "one_line": "A man in a black polo unboxes the Intellon and says it is an adaptive RO with a 2-year warranty, pay-per-part after that, four modes and an app showing TDS.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

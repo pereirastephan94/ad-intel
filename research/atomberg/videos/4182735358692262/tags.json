@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "unclear",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "regional:malayalam",
+    "production": "phone_lofi",
+    "concept_id": "AT-c88",
+    "product": "Zenova BLDC mixer grinder, red, Coarse Mode",
+    "one_line": "A Kerala feast and a man tasting lead into a red Zenova grinding coconut in Coarse Mode for a vegetable dish; the speech was not readable.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "language",
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

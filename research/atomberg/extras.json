@@ -3,19 +3,19 @@
   "items": [
    [
     "Intellon adaptive RO water purifier",
-    32
+    37
    ],
    [
     "Smart BLDC ceiling fans",
-    9
+    11
    ],
    [
     "Zenova BLDC mixer grinder (incl. Zenova Fresh)",
-    32
+    35
    ],
    [
     "Renesa BLDC pedestal fan",
-    8
+    11
    ],
    [
     "BLDC wall fans",
@@ -27,7 +27,7 @@
    ],
    [
     "Atomberg smart lock (SL 1)",
-    4
+    5
    ],
    [
     "Zephyr nutri blender",
@@ -46,7 +46,7 @@
     2
    ]
   ],
-  "note": "The Intellon and the Zenova mixer grinders carry 32 of 114 ads each, ahead of ceiling fans (9), pedestal fans (8), the Althea juicer (7), the Velza (7), the Zephyr (6), the smart lock (4), wall fans (4) and exhaust fans (3). The 8 ads added on 12 Dec are one exhaust fan video, two Zenova Fresh juicer cards, one more Intellon statue card, one more compliments card and three more ads on the city tier-list and Velza videos. No ad, old or new, states a price; the nearest figures are the Zenova order screen at ₹7,399 (38% off) in two videos, the 15K a couple debate in an Althea video and the ₹5000 AMC complaint in three cards. On 12 Dec the site lists the Zenova Fresh at ₹6,999 and the Studio exhaust fan at ₹1,799 to ₹1,899."
+  "note": "The Intellon carries 37 of 128 ads, ahead of the Zenova family (35), ceiling fans (11), pedestal fans (11), the Althea juicer (7), the Velza (7), the Zephyr (6), the smart lock (5), wall fans (4) and exhaust fans (3). The 14 ads added on 12 Dec are 5 Intellon, 3 Zenova (one blender video shown under mixer-grinder ad text, two ads), 3 pedestal fan, 2 ceiling fan and 1 lock. No ad, old or new, states a price; the nearest figures are the Zenova order screen at ₹7,399 (38% off) in two videos, a quick-commerce screen at ₹3629 for the pedestal fan in two new videos, the 15K a couple debate in an Althea video and the ₹5000 AMC complaint in three cards. On 12 Dec the site lists the Zenova Flex at ₹7,399, the Aris Contour at ₹7,099, the Renesa Prime from ₹3,949, the pedestal fan at ₹3,799, the Intellon at ₹18,999, the SL 1 at ₹14,999, the Zenova Fresh at ₹6,999 and the Studio exhaust fan at ₹1,799 to ₹1,899."
  },
  "series": [
   {
@@ -54,9 +54,10 @@
    "ads": [
     "1042770985156535",
     "1985720855406501",
-    "2233034374286141"
+    "2233034374286141",
+    "1664902491904110"
    ],
-   "note": "Five ads share one headline and one long ad text, started between 2026-08-02 and 2026-08-10 and have run 102 to 110 days, in Tamil, Telugu or unreadable speech."
+   "note": "Six ads share one headline and one long ad text. Five started between 2026-08-02 and 2026-08-10 and a sixth, a Malayalam sadya film (c88), on 2026-09-17; they have run 86 to 110 days, in Tamil, Telugu, Malayalam or unreadable speech."
   },
   {
    "name": "Gag box, then the real product",
@@ -266,6 +267,34 @@
     "1133059369425087"
    ],
    "note": "Three ads on videos that already had write-ups: two city tier-list ads started 2026-12-11 (one for each cut) and a Velza ad started 2026-11-12, almost a month before the other Velza ad on that video."
+  },
+  {
+   "name": "Monsoon couple pedestal skit",
+   "ads": [
+    "1540833007086177",
+    "4622836738034156"
+   ],
+   "note": "Two cuts of one shoot (c80), both started 2026-08-14 with one text, headline and link description; one opens on the sofa, one on the balcony, and the pedestal-fan rundown repeats word for word. The end card says up to ₹400 every summer, the link description every season."
+  },
+  {
+   "name": "Intellon sixth-batch films",
+   "ads": [
+    "1640994004224405",
+    "2058235642240378",
+    "1117522517412863",
+    "2183846322173122",
+    "4580509622220135"
+   ],
+   "note": "Five Intellon ads on five videos: the Bengaluru water mix (c81), the saree skit where the water changes (c83), the 'not a normal RO' unboxing (c89), the Telugu channel clip into a pay-per-part card (c90) and a second ad on the technician's-bill video (c11). Two of them (c89, c90) and c11's video reuse one filter-housing cutaway."
+  },
+  {
+   "name": "Kerala and Telugu films",
+   "ads": [
+    "1785341275947810",
+    "1664902491904110",
+    "2183846322173122"
+   ],
+   "note": "Malayalam (c86 skit, c88 sadya film) is new to the sample; the speech of both and of the Telugu c90 could not be read, so c86 is scripted from English captions and c88 and c90 are not scripted."
   }
  ],
  "contradictions": [
@@ -474,6 +503,46 @@
    "ads": [
     "1133059369425087",
     "1473547564253001"
+   ]
+  },
+  {
+   "text": "2308124466642223 shows a blender mixer grinder (the Zenova Flex, with three lids and blend-and-carry jars) while the ad text, headline and link sell the Zenova mixer grinder's Coarse Mode, 'no auto-restarts' and chopper jar; the voice says none of the safety lines. The Flex page lists ₹7,399.",
+   "ads": [
+    "1470993575131521",
+    "2132254627390386"
+   ]
+  },
+  {
+   "text": "1629033565256962 shows a white pedestal fan throughout and ends on a card with a black one; the site sells both colours at ₹3,799.",
+   "ads": [
+    "1063457089567212"
+   ]
+  },
+  {
+   "text": "The two couple-skit pedestal videos show a quick-commerce search listing the Renesa 400mm fan at ₹3629 (45% off); the site lists ₹3,799 (list ₹6,700) on 12 Dec. The end card says up to ₹400 every summer, the link description every season.",
+   "ads": [
+    "1540833007086177",
+    "4622836738034156"
+   ]
+  },
+  {
+   "text": "The Bengaluru Intellon ad text says it switches mode on TDS and its graphic says 'Uses RO + UV when TDS > 300', while the voice says only that it analyzes water quality, and another Intellon video says TDS alone does not decide quality.",
+   "ads": [
+    "1640994004224405"
+   ]
+  },
+  {
+   "text": "Three Intellon warranty wordings in new ads: a spoken 2 years then pay only for the failed part (with 2 years on that part), '2-year unconditional warranty' in text and '2-Year no-cost warranty. No AMC.' in text; none shows terms.",
+   "ads": [
+    "1117522517412863",
+    "2058235642240378",
+    "2183846322173122"
+   ]
+  },
+  {
+   "text": "The Malayalam ceiling-fan skit's ad text promises up to ₹1,500 annual savings and heavy airflow; the captions say multiple speeds, modes and energy efficient. The Renesa Prime page says saves up to ₹1500 a year and lists ₹3,949 with remote.",
+   "ads": [
+    "1785341275947810"
    ]
   }
  ]

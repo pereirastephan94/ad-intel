@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "My day changes every few hours.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "AT-c87",
+    "product": "Aris Contour smart ceiling fan, ₹7,099 on site",
+    "one_line": "A ceiling-fan point of view follows one day (movie, recording, workout) and shows the remote, app dial and Alexa screen, with no price or offer.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

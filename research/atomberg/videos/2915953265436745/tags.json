@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "This fan has no cooling. [English caption; speech not readable]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "regional:malayalam",
+    "production": "phone_lofi",
+    "concept_id": "AT-c86",
+    "product": "Renesa Prime ceiling fan, remote, up to ₹1,500 a year in ad text",
+    "one_line": "A Malayalam skit: a woman complains her fan only spins, a Renesa Prime ceiling fan is unboxed and shown with remote, and a woman closes with a \"don't get too excited\" caution.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "language",
+      "hook_text",
+      "face",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

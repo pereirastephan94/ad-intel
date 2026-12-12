@@ -69,6 +69,57 @@
   }
  ],
  "transcript": {
+  "language": "small-model second pass, language fixed to hi",
+  "text": "Ab ghar ki chabi ko gamle ke niche, khidki ke piche, jute ke andar aur na jaane kaha kaha chupa ke rakhne ki zharat nahi hai. Actually chabi rakhne ki hi zharat nahi hai. Yeh hai Atomberg smart lock jisse aap fingerprint, pin, ya phone se bhi apna door unlock kar sakte ho. Madlab chabi kari karne ka janjati katam. Aur maan lo aap ghar pe nahi ho, but family, friend, ya koi guest aar hai, to aap unne remotely access bhi des sakte ho. Bhasi koti p share karke. Pin batane ki bhi zharat nahi. Plus, ghar mein multiple log hai to sab ke liye alag access set kar sakte ho.itter Jements",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 6.8,
+    "text": "Ab ghar ki chabi ko gamle ke niche, khidki ke piche, jute ke andar aur na jaane kaha kaha chupa ke rakhne ki zharat nahi hai."
+   },
+   {
+    "start": 6.8,
+    "end": 8.9,
+    "text": "Actually chabi rakhne ki hi zharat nahi hai."
+   },
+   {
+    "start": 8.9,
+    "end": 14.4,
+    "text": "Yeh hai Atomberg smart lock jisse aap fingerprint, pin, ya phone se bhi apna door unlock kar sakte ho."
+   },
+   {
+    "start": 14.4,
+    "end": 16.3,
+    "text": "Madlab chabi kari karne ka janjati katam."
+   },
+   {
+    "start": 16.3,
+    "end": 21.6,
+    "text": "Aur maan lo aap ghar pe nahi ho, but family, friend, ya koi guest aar hai, to aap unne remotely access bhi des sakte ho."
+   },
+   {
+    "start": 21.6,
+    "end": 23.0,
+    "text": "Bhasi koti p share karke."
+   },
+   {
+    "start": 23.0,
+    "end": 24.3,
+    "text": "Pin batane ki bhi zharat nahi."
+   },
+   {
+    "start": 24.3,
+    "end": 28.1,
+    "text": "Plus, ghar mein multiple log hai to sab ke liye alag access set kar sakte ho."
+   },
+   {
+    "start": 28.1,
+    "end": 42.2,
+    "text": "itter Jements"
+   }
+  ]
+ },
+ "transcript_raw": {
   "language": "hi",
   "text": "اب گھر کی چاہی کو گملے کے نیچے, کھڑ کی کے پیچھے, جو تکیں در اور نہ جانے کہاں کہاں چھپاں کرکھنے کی ضرط نہیں ہے ایکچلی چاہی رکھنے کی کی ضرط نہیں ہے یہ ہے اٹمبرک Smart Lock جس سے اپنگر پرینٹ, پینڈ یا فون سے بھی اپنا دورا نلوک کر سکتے ہو مدلک چاہی کری کرنے کا جنڈہ تک ہتم اور مالوں اب گھر پینڈ نہیں ہو اور مالک پرینڈ یا اپنا دورا نلوک کرنے کیا ہے تو آپ اُنے ریمورٹلی ایکسس بھی دے سکتے ہو بسے کوٹیپی شیر کر کر کے پینڈ بطانے کی بھی ضرط نہیں پلس گھر میں ملٹیپا لوگ ہے تو سبکلے اللہ گھرکسس سٹ کر سکتے ہو اور اپسے انٹری لوگس بھی چیک کر سکتے ہو تو آپ کو پتا رہتے ہیں کہ گھر میں کب کس کی انٹری ہوئی ہے اور یہ جو کس میں کس میں بھی اپسے لیسٹارلیشن بسکلی چابی دوننا دیپریگیٹ بنوانا کسی کلی چھپا کے رکنا یہ سارے حسلس اس ایک اپک گریڈ سے کافی زی ہو لاتے ہیں آپ کو بھی اس کا نگشی ہے تو کمیں دلوک اور اڈالسانیٹی",
   "segments": [

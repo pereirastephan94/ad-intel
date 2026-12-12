@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Your water quality can depend heavily on where you live in Bengaluru.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "AT-c81",
+    "product": "Intellon adaptive RO, Bengaluru water mix",
+    "one_line": "A voiceover over a satellite zoom and stock water shots says Bengaluru water differs by area and building, then presents the Intellon as an adaptive RO.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

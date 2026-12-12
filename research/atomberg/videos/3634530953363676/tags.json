@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Baby, baahar kitni zabardast baarish ho rahi hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c80",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a summer",
+    "one_line": "The same monsoon couple skit opened on the man at the window; he orders a pedestal fan and lists inverter run time, remote, swing, tilt and silence.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook",
+      "angle",
+      "language"
+    ],
+    "human_checked": false
+  }
+}

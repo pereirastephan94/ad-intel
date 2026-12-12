@@ -4,8 +4,9 @@
 - Length, shape: 62.6 s, vertical 9:16 (720 x 1280)
 - Language: English
 - Format: presenter to camera in the lower half, b-roll and app demo in the upper half
-- Ads using it: 1, earliest start 2026-11-06, total copies 2; links:
+- Ads using it: 2 (same ad text, headline, button and link), earliest start 2026-11-06, total copies 4; links:
   - https://www.facebook.com/ads/library/?id=28649458564750381
+  - https://www.facebook.com/ads/library/?id=4580509622220135 (also runs on Messenger)
 
 ## Script (verbatim)
 Machine transcript, English, used as it stands. Doubtful words marked [?].
@@ -27,7 +28,7 @@ Machine transcript, English, used as it stands. Doubtful words marked [?].
 | 55.4-62.2 | This is what water purifier maintenance looks like when you are in control. | |
 
 ## First 3 seconds
-Split screen. Top: hands twisting open a white filter housing. Bottom: a man in a maroon polo, small inset. Caption "EVERY WATER" appears word by word. Speech from 0 s. Hook: a flat statement of a pain (technician upselling). No logo, no offer.
+Split screen. Upper half: hands twisting open a white filter housing. Lower half: a man in a maroon polo, small inset. Caption "EVERY WATER" appears word by word. Speech from 0 s. Hook: a flat statement of a pain (technician upselling). No logo, no offer.
 
 ## Person on screen
 No name, lower-third or credit; the ad text names nobody. A man, apparent 30s, round glasses, full dark beard, maroon polo, red thread on one wrist. Open-hand gestures, looks at the lens throughout.
@@ -59,7 +60,7 @@ No spoken call to action, no offer. Button "Learn more", headline "Stop Taking Y
 Same script, reordered: 988278900406574.
 
 ## Why it may work, and where it is weak
-Works:
+Strong points:
 - Opens on a pain every RO owner knows, with a rupee figure.
 - Word-by-word captions suit sound-off viewing.
 
