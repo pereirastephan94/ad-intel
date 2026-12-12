@@ -1,0 +1,25 @@
+"""Blurred copies of Stable Money image ads that print a cardholder name on the card beside a face (92-ad build,
+12 Dec 2026). The page never shows a name beside a face: three card pictures show a woman next to a card whose name line
+is legible (a sample name). The band holding the name is blurred; the rest of the picture is unchanged. Card pictures
+with a printed name and no face (hands or a wallet only) are left as they are. Writes redacted/<library_id>.jpg.
+Usage: python3 make_redacted.py"""
+from pathlib import Path
+
+from PIL import Image, ImageFilter
+
+H = Path(__file__).resolve().parent
+SRC = H.parents[1] / "stable-money" / "images"
+# library id: (left, top, right, bottom) of the name band, in the source image's pixels
+BOXES = {
+    "1111323598488251": (385, 462, 485, 495),     # 1080 x 566, card at the left beside the seated woman
+    "1453015220310707": (1215, 430, 1335, 510),   # 2048 x 1071, card hanging from the walking woman's shoulder
+    "1022650000551778": (995, 765, 1110, 855),    # 2048 x 1071, card in front of the woman on the sofa
+}
+out = H / "redacted"
+out.mkdir(exist_ok=True)
+for lid, box in BOXES.items():
+    im = Image.open(SRC / f"{lid}.jpg").convert("RGB")
+    band = im.crop(box).filter(ImageFilter.GaussianBlur(9))
+    im.paste(band, box[:2])
+    im.save(out / f"{lid}.jpg", quality=90)
+    print("blurred", lid, box)

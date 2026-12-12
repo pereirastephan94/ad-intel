@@ -3,16 +3,16 @@
   "snapshot_date": "2026-12-12",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on four days; the two samples are close in size (Stable Money 63 ads, Wint Wealth 60) but not in make-up, so read shares, not counts. Stable Money: 63 of about 418 live ads (about 15%). 30 came from the video-only view sorted by impressions, highest first, and 3 more (its 3 image ads) from the all-ads view sorted the same way, which showed 30 ads, 27 of them already held (both read 19 Nov 2026, days counted to 20 Nov); its image-only view sorted by impressions returned no ads in 3 tries, and the video view in default order (7 tries) and the all-ads view in default order (10 Dec) returned none. 30 more came from the all-ads view sorted by relevancy (read 11 Dec 2026), an order the Library does not explain: all 30 are videos started 1 to 10 Dec 2026, so they show what Stable Money started in December, not what it shows most. Five more views returned none (11 and 12 Dec): all ads and video by lowest impressions, video by relevancy, image in default order and image by relevancy. Wint Wealth: 60 of about 396 live ads (about 15%). 30 came from the all-ads view sorted by impressions, highest first (read 19 Nov 2026, days counted to 20 Nov); its video-only and image-only views sorted by impressions returned none (2 tries each), and its video view in default order (7 tries), its all-ads view in default order and by relevancy (11 Dec) and by lowest impressions (12 Dec) returned none. 30 more came from the video-only view sorted by relevancy (read 12 Dec 2026, days counted to 12 Dec): all 30 are videos started 9 to 11 Dec 2026, so they show what Wint Wealth started in December, not what it shows most; no image view returned ads after 19 Nov, so no Wint Wealth image ad started later is in the sample. The top 30 line uses each brand's all-ads view sorted by impressions (19 Nov). Impressions are lifetime totals, so older ads are favoured; they are reach, not results. All 123 ads are written up.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on four days; the two samples differ in size and make-up (Stable Money 92 ads, Wint Wealth 60), so read shares, not counts. Stable Money: 92 of about 418 live ads (about 22%). 30 came from the video-only view sorted by impressions, highest first, and 3 more (all image ads) from the all-ads view sorted the same way, which showed 30 ads, 27 of them already held (both read 19 Nov 2026, days counted to 20 Nov); its image-only view sorted by impressions returned no ads in 3 tries, and the video view in default order (7 tries) and the all-ads view in default order (10 Dec) returned none. 30 more came from the all-ads view sorted by relevancy (read 11 Dec 2026), an order the Library does not explain: all 30 are videos started 1 to 10 Dec 2026, so they show what Stable Money started in December, not what it shows most. Six more views returned none (11 and 12 Dec): all ads and video by lowest impressions, video by relevancy, and image in default order, by relevancy and by lowest impressions. 29 more came from the image-and-meme view in the Library's default order (read 12 Dec 2026; it showed 30 of about 65, one already held): all 29 are image ads started 13 Jul to 18 Nov 2026 (days counted to 12 Dec), 16 selling the card, 8 FDs and 5 the RD, none bonds. So Stable Money's 32 image ads come from two orders: 3 from the impressions view (19 Nov) and 29 from the default order (12 Dec). Wint Wealth: 60 of about 396 live ads (about 15%). 30 came from the all-ads view sorted by impressions, highest first (read 19 Nov 2026, days counted to 20 Nov); its video-only and image-only views sorted by impressions returned none (2 tries each), and its video view in default order (7 tries), its all-ads view in default order and by relevancy (11 Dec) and by lowest impressions (12 Dec), its video view by lowest impressions and its image view in default order (12 Dec, after the video view below) returned none. 30 more came from the video-only view sorted by relevancy (read 12 Dec 2026, days counted to 12 Dec): all 30 are videos started 9 to 11 Dec 2026, so they show what Wint Wealth started in December, not what it shows most; no image view returned ads after 19 Nov, so no Wint Wealth image ad started later is in the sample. The top 30 line uses each brand's all-ads view sorted by impressions (19 Nov). Impressions are lifetime totals, so older ads are favoured; they are reach, not results. All 152 ads are written up.",
   "sample_order": "impressions",
-  "sample_short": "each brand's ads ranked highest by impressions (19 Nov) plus 30 December videos each in relevancy order (11, 12 Dec), about 15% of its live ads",
+  "sample_short": "Library views by impressions (19 Nov), by relevancy (December videos, 11 and 12 Dec) and in default order (Stable Money's image ads, 12 Dec); about 22% and 15% of live ads",
   "brands": {
    "A": {
     "name": "Stable Money",
     "dir": "research/stable-money",
-    "n": 63,
+    "n": 92,
     "n_video": 60,
-    "n_image": 3,
+    "n_image": 32,
     "unique_videos": 49,
     "unclear": {
      "video": 0,
@@ -56,9 +56,9 @@
    "small_base": 10
   },
   "unmeasured_note": "Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos.",
-  "days_note": "counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read 19 Nov, 11 Dec 2026 for Stable Money's 30 December videos and 12 Dec 2026 for Wint Wealth's 30 December videos.",
-  "snapshot_note": "Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money) and 12 Dec 2026 (Wint Wealth); an ad read on 19 Nov was not checked again later. Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos. Scripts come from readings checked by hand against the captions; [?] marks a word that could not be made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit).",
-  "order_note": "Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; Wint Wealth video only, read 12 Dec); everything else comes from views sorted by impressions, highest first, read 19 Nov.",
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read 19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that day and Wint Wealth's 30 December videos.",
+  "snapshot_note": "Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and 12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos); an ad read on 19 Nov keeps its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos. Scripts come from readings checked by hand against the captions; [?] marks a word that could not be made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit).",
+  "order_note": "Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme view in the Library's default order; everything else comes from views sorted by impressions, highest first, read 19 Nov.",
   "order_method": "",
   "doubtful_scripts": 93
  },
@@ -649,15 +649,24 @@
    "label": "Offer-led",
    "medium": "image",
    "A": {
-    "n": 2,
-    "share": 0.6667,
-    "ideas": 2,
-    "median_days": 158.0,
-    "versions": 2,
+    "n": 11,
+    "share": 0.3438,
+    "ideas": 6,
+    "median_days": 58,
+    "versions": 16,
     "founder": 0,
     "ad_ids": [
      "948406311403969",
-     "1022650000551778"
+     "1568442998239332",
+     "1056270816909185",
+     "2274454556659561",
+     "1022650000551778",
+     "1360779826133616",
+     "1130178269758626",
+     "1111323598488251",
+     "1124540186888454",
+     "1844745619893714",
+     "1843147880066782"
     ]
    },
    "B": {
@@ -672,15 +681,15 @@
      "1102709929308735"
     ]
    },
-   "status": "neither",
-   "lead": null,
+   "status": "only_A",
+   "lead": "A",
    "ratio": null,
-   "evidence": "thin",
-   "small_base": true,
+   "evidence": "strong",
+   "small_base": false,
    "cards": {
     "A": [
      "948406311403969",
-     "1022650000551778"
+     "1568442998239332"
     ],
     "B": [
      "955959980393839",
@@ -693,14 +702,33 @@
    "label": "Product or people",
    "medium": "image",
    "A": {
-    "n": 1,
-    "share": 0.3333,
-    "ideas": 1,
-    "median_days": 133,
-    "versions": 1,
+    "n": 20,
+    "share": 0.625,
+    "ideas": 15,
+    "median_days": 58.0,
+    "versions": 29,
     "founder": 0,
     "ad_ids": [
-     "2077379136540472"
+     "1226402066224990",
+     "1387786756536774",
+     "878936188242410",
+     "2785553591819461",
+     "3404012889759642",
+     "1043836498015685",
+     "2077379136540472",
+     "1076011868200246",
+     "1366823842229905",
+     "2238650030367038",
+     "1466546842036552",
+     "40104116149175314",
+     "29054333844192397",
+     "1575689494312440",
+     "1442423787867702",
+     "1407983828075104",
+     "1983572202600853",
+     "1453015220310707",
+     "1603714778177648",
+     "29310959018535355"
     ]
    },
    "B": {
@@ -722,14 +750,15 @@
      "2402074240326667"
     ]
    },
-   "status": "only_B",
-   "lead": "B",
-   "ratio": null,
-   "evidence": "moderate",
-   "small_base": true,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.31,
+   "evidence": "strong",
+   "small_base": false,
    "cards": {
     "A": [
-     "2077379136540472"
+     "1226402066224990",
+     "878936188242410"
     ],
     "B": [
      "1768821550864003",
@@ -742,13 +771,15 @@
    "label": "Proof",
    "medium": "image",
    "A": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 1,
+    "share": 0.0312,
+    "ideas": 1,
+    "median_days": 141,
+    "versions": 1,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "1751974699321326"
+    ]
    },
    "B": {
     "n": 0,
@@ -763,9 +794,11 @@
    "lead": null,
    "ratio": null,
    "evidence": "thin",
-   "small_base": true,
+   "small_base": false,
    "cards": {
-    "A": [],
+    "A": [
+     "1751974699321326"
+    ],
     "B": []
    }
   }
@@ -794,9 +827,9 @@
  "products": {
   "counts": {
    "A": {
-    "recurring_deposit": 18,
-    "fixed_deposit": 17,
-    "fd_backed_card": 17,
+    "fd_backed_card": 33,
+    "fixed_deposit": 25,
+    "recurring_deposit": 23,
     "bonds": 11
    },
    "B": {
@@ -815,12 +848,12 @@
    "A": [
     {
      "key": "fixed_deposit",
-     "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec); \"India's highest FD rates\"; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
+     "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec); \"India's highest FD rates\"; no standard and senior split in the text read; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
      "url": "https://stablemoney.in/"
     },
     {
      "key": "recurring_deposit",
-     "claim": "\"Earn up to 8.50% p.a. guaranteed\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example)",
+     "claim": "\"Earn up to 8.50% p.a. guaranteed\", where the bank list shows Shivalik SF Bank's \"Up to 8.50% p.a.\" as \"Coming soon\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example)",
      "url": "https://stablemoney.in/rd"
     },
     {
@@ -830,7 +863,7 @@
     },
     {
      "key": "fd_backed_card",
-     "claim": "\"Your lifetime free Travel card is ready\"; minimum FD ₹50,000; lounge on the physical card only; the terms PDF could not be read",
+     "claim": "\"Your lifetime free Travel card is ready\"; a benefits picture shows \"8 airport lounge visits\", \"Save ₹4,000 on Visa\" (no partner named) and \"0 Forex charges\"; minimum FD ₹50,000; lounge on the physical card only; no \"only free\", \"100% approval\", CIBIL or annual fee wording in the page text; the terms PDF could not be read",
      "url": "https://stablemoney.in/credit-card"
     },
     {
@@ -858,9 +891,33 @@
  "lean": {
   "A": {
    "all": {
-    "n": 63,
-    "ideas_total": 41,
+    "n": 92,
+    "ideas_total": 60,
     "top": [
+     {
+      "n": 3,
+      "versions": 3,
+      "longest_days": 200,
+      "products": [
+       "fd_backed_card"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 9.67,
+      "lead_ad": "948406311403969",
+      "rows": {
+       "I1": 3
+      },
+      "media": {
+       "image": 3
+      },
+      "idea": "SM-c24",
+      "ad_ids": [
+       "948406311403969",
+       "1056270816909185",
+       "2274454556659561"
+      ]
+     },
      {
       "n": 2,
       "versions": 3,
@@ -958,63 +1015,46 @@
        "1044985944652867",
        "1462158732420553"
       ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 200,
-      "products": [
-       "fd_backed_card"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 7.67,
-      "lead_ad": "948406311403969",
-      "rows": {
-       "I1": 1
-      },
-      "media": {
-       "image": 1
-      },
-      "idea": "SM-c24",
-      "ad_ids": [
-       "948406311403969"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.0317,
-     "top3": 0.1746,
-     "top1_n": 2,
-     "top3_n": 11
+     "top1": 0.0326,
+     "top3": 0.087,
+     "top1_n": 3,
+     "top3_n": 8
     },
     "series": [
      {
-      "n": 13,
-      "versions": 17,
+      "n": 16,
+      "versions": 20,
       "longest_days": 177,
       "products": [
        "recurring_deposit"
       ],
       "cities": 0,
-      "ideas": 11,
-      "score": 20.9,
+      "ideas": 12,
+      "score": 23.9,
       "lead_ad": "1294109162873838",
       "rows": {
        "V2": 7,
-       "V1": 6
+       "V1": 6,
+       "I2": 3
       },
       "media": {
-       "video": 13
+       "video": 13,
+       "image": 3
       },
       "name": "RD as the SIP of fixed deposits",
-      "note": "Eleven ideas explain the monthly RD as the fixed-deposit version of an SIP; eight of the 13 ads started 1 to 10 Dec 2026.",
+      "note": "Twelve ideas explain the monthly RD as the fixed-deposit version of an SIP: eleven films (eight of their 13 ads started 1 to 10 Dec 2026) and one picture, \"RD. The SIP your FD wished for\", run as 3 image ads from 19 Aug and 16 Oct (the write-up lists the picture under the image campaign; it is added here because it draws the same idea).",
       "ad_ids": [
        "1294109162873838",
        "991125217069138",
        "1044985944652867",
+       "1076011868200246",
        "1462158732420553",
        "2894685200924911",
+       "1575689494312440",
+       "1442423787867702",
        "1155359334087790",
        "1422473243018979",
        "1501556755168336",
@@ -1024,7 +1064,7 @@
        "2351990155577848",
        "4656155021378284"
       ],
-      "share": 0.2063
+      "share": 0.1739
      },
      {
       "n": 7,
@@ -1056,7 +1096,7 @@
        "2952841455054370",
        "1161043923066795"
       ],
-      "share": 0.1111
+      "share": 0.0761
      },
      {
       "n": 8,
@@ -1087,7 +1127,65 @@
        "1183267224436441",
        "1483893363699834"
       ],
-      "share": 0.127
+      "share": 0.087
+     },
+     {
+      "n": 6,
+      "versions": 9,
+      "longest_days": 152,
+      "products": [
+       "fd_backed_card"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 12.57,
+      "lead_ad": "1568442998239332",
+      "rows": {
+       "I1": 2,
+       "I2": 4
+      },
+      "media": {
+       "image": 6
+      },
+      "name": "Card set against other cards",
+      "note": "Four card pictures (6 image ads) set the FD-backed card against other cards: \"Your Credit Limit Earns\", \"I have two moods\" (a happy figure with the card, a sad one with OTHER CARDS), \"Let your FD card pay you\" and \"Real Cash Rewards. No Useless Coins\".",
+      "ad_ids": [
+       "1568442998239332",
+       "1226402066224990",
+       "1387786756536774",
+       "2785553591819461",
+       "1130178269758626",
+       "29310959018535355"
+      ],
+      "share": 0.0652
+     },
+     {
+      "n": 5,
+      "versions": 10,
+      "longest_days": 136,
+      "products": [
+       "fixed_deposit"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 12.03,
+      "lead_ad": "1043836498015685",
+      "rows": {
+       "I2": 5
+      },
+      "media": {
+       "image": 5
+      },
+      "name": "Gold and wallet look for FDs",
+      "note": "Four FD pictures (5 image ads, started 29 Jul to 16 Oct) share a brown and gold palette and a coin or notes motif, each with \"up to 8.50%*\" and small print saying the rate is a Senior Citizen rate.",
+      "ad_ids": [
+       "1043836498015685",
+       "1466546842036552",
+       "2238650030367038",
+       "29054333844192397",
+       "40104116149175314"
+      ],
+      "share": 0.0543
      },
      {
       "n": 5,
@@ -1116,7 +1214,7 @@
        "1696884795431012",
        "2826793054387425"
       ],
-      "share": 0.0794
+      "share": 0.0543
      },
      {
       "n": 5,
@@ -1145,7 +1243,7 @@
        "1606041777962871",
        "1905137347588517"
       ],
-      "share": 0.0794
+      "share": 0.0543
      },
      {
       "n": 2,
@@ -1170,7 +1268,7 @@
        "1098949122752977",
        "1115779077962422"
       ],
-      "share": 0.0317
+      "share": 0.0217
      }
     ]
    },
@@ -1361,203 +1459,173 @@
     ]
    },
    "by_product": {
-    "recurring_deposit": {
-     "n": 18,
-     "ideas_total": 14,
+    "fd_backed_card": {
+     "n": 33,
+     "ideas_total": 20,
      "top": [
       {
        "n": 3,
        "versions": 3,
-       "longest_days": 140,
+       "longest_days": 200,
        "products": [
-        "recurring_deposit"
+        "fd_backed_card"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 7.67,
-       "lead_ad": "991125217069138",
+       "score": 9.67,
+       "lead_ad": "948406311403969",
        "rows": {
-        "V1": 3
+        "I1": 3
        },
        "media": {
-        "video": 3
+        "image": 3
        },
-       "idea": "SM-c05",
+       "idea": "SM-c24",
        "ad_ids": [
-        "991125217069138",
-        "1044985944652867",
-        "1462158732420553"
+        "948406311403969",
+        "1056270816909185",
+        "2274454556659561"
        ]
       },
       {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 177,
+       "n": 6,
+       "versions": 9,
+       "longest_days": 8,
        "products": [
-        "recurring_deposit"
+        "fd_backed_card"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 6.9,
-       "lead_ad": "1294109162873838",
+       "score": 7.77,
+       "lead_ad": "4072829226355530",
        "rows": {
-        "V2": 1
+        "V1": 6
        },
        "media": {
-        "video": 1
+        "video": 6
        },
-       "idea": "SM-c21",
+       "idea": "SM-c32",
        "ad_ids": [
-        "1294109162873838"
+        "4072829226355530",
+        "3536792386490673",
+        "2810997605969519",
+        "2744739715986644",
+        "1142860428729475",
+        "29486914410918364"
        ]
       },
       {
-       "n": 3,
-       "versions": 4,
-       "longest_days": 10,
+       "n": 2,
+       "versions": 3,
+       "longest_days": 152,
        "products": [
-        "recurring_deposit"
+        "fd_backed_card"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 3.83,
-       "lead_ad": "4630467890564157",
+       "score": 7.57,
+       "lead_ad": "1568442998239332",
        "rows": {
-        "V1": 3
+        "I1": 2
        },
        "media": {
-        "video": 3
+        "image": 2
        },
-       "idea": "SM-c29",
+       "idea": "SM-c46",
        "ad_ids": [
-        "4630467890564157",
-        "4831036010375308",
-        "1501334121973385"
+        "1568442998239332",
+        "1130178269758626"
        ]
       },
       {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 73,
+       "n": 2,
+       "versions": 3,
+       "longest_days": 144,
        "products": [
-        "recurring_deposit"
+        "fd_backed_card"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 3.43,
-       "lead_ad": "2894685200924911",
+       "score": 7.3,
+       "lead_ad": "1226402066224990",
        "rows": {
-        "V2": 1
+        "I2": 2
        },
        "media": {
-        "video": 1
+        "image": 2
        },
-       "idea": "SM-c16",
+       "idea": "SM-c47",
        "ad_ids": [
-        "2894685200924911"
+        "1226402066224990",
+        "1387786756536774"
        ]
       },
       {
-       "n": 1,
+       "n": 2,
        "versions": 2,
-       "longest_days": 10,
+       "longest_days": 116,
        "products": [
-        "recurring_deposit"
+        "fd_backed_card"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 1.83,
-       "lead_ad": "1501556755168336",
+       "score": 5.87,
+       "lead_ad": "1022650000551778",
        "rows": {
-        "V2": 1
+        "I1": 2
        },
        "media": {
-        "video": 1
+        "image": 2
        },
-       "idea": "SM-c34",
+       "idea": "SM-c22",
        "ad_ids": [
-        "1501556755168336"
+        "1022650000551778",
+        "1111323598488251"
        ]
       }
      ],
      "concentration": {
-      "top1": 0.1667,
-      "top3": 0.3889,
+      "top1": 0.0909,
+      "top3": 0.3333,
       "top1_n": 3,
-      "top3_n": 7
+      "top3_n": 11
      },
      "series": [
       {
-       "n": 13,
-       "versions": 17,
-       "longest_days": 177,
+       "n": 6,
+       "versions": 9,
+       "longest_days": 152,
        "products": [
-        "recurring_deposit"
+        "fd_backed_card"
        ],
        "cities": 0,
-       "ideas": 11,
-       "score": 20.9,
-       "lead_ad": "1294109162873838",
+       "ideas": 4,
+       "score": 12.57,
+       "lead_ad": "1568442998239332",
        "rows": {
-        "V2": 7,
-        "V1": 6
+        "I1": 2,
+        "I2": 4
        },
        "media": {
-        "video": 13
+        "image": 6
        },
-       "name": "RD as the SIP of fixed deposits",
-       "note": "Eleven ideas explain the monthly RD as the fixed-deposit version of an SIP; eight of the 13 ads started 1 to 10 Dec 2026.",
+       "name": "Card set against other cards",
+       "note": "Four card pictures (6 image ads) set the FD-backed card against other cards: \"Your Credit Limit Earns\", \"I have two moods\" (a happy figure with the card, a sad one with OTHER CARDS), \"Let your FD card pay you\" and \"Real Cash Rewards. No Useless Coins\".",
        "ad_ids": [
-        "1294109162873838",
-        "991125217069138",
-        "1044985944652867",
-        "1462158732420553",
-        "2894685200924911",
-        "1155359334087790",
-        "1422473243018979",
-        "1501556755168336",
-        "1606041777962871",
-        "1725541922234831",
-        "1905137347588517",
-        "2351990155577848",
-        "4656155021378284"
+        "1568442998239332",
+        "1226402066224990",
+        "1387786756536774",
+        "2785553591819461",
+        "1130178269758626",
+        "29310959018535355"
        ],
-       "share": 0.7222
-      },
-      {
-       "n": 5,
-       "versions": 8,
-       "longest_days": 10,
-       "products": [
-        "recurring_deposit"
-       ],
-       "cities": 0,
-       "ideas": 5,
-       "score": 6.83,
-       "lead_ad": "1422473243018979",
-       "rows": {
-        "V1": 2,
-        "V2": 3
-       },
-       "media": {
-        "video": 5
-       },
-       "name": "RD end card with an FD label",
-       "note": "RD films that end on QTOPFD2Q with 8.30% or 8.50%; the small print on two of them says the rate is a Senior Citizen rate at one small finance bank.",
-       "ad_ids": [
-        "1155359334087790",
-        "1422473243018979",
-        "1501556755168336",
-        "1606041777962871",
-        "1905137347588517"
-       ],
-       "share": 0.2778
+       "share": 0.1818
       }
      ]
     },
     "fixed_deposit": {
-     "n": 17,
-     "ideas_total": 12,
+     "n": 25,
+     "ideas_total": 18,
      "top": [
       {
        "n": 3,
@@ -1629,56 +1697,85 @@
       },
       {
        "n": 1,
-       "versions": 2,
-       "longest_days": 38,
+       "versions": 1,
+       "longest_days": 136,
        "products": [
         "fixed_deposit"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 2.77,
-       "lead_ad": "1624124105890067",
+       "score": 5.53,
+       "lead_ad": "1043836498015685",
        "rows": {
-        "V1": 1
+        "I2": 1
        },
        "media": {
-        "video": 1
+        "image": 1
        },
-       "idea": "SM-c20",
+       "idea": "SM-c42",
        "ad_ids": [
-        "1624124105890067"
+        "1043836498015685"
        ]
       },
       {
-       "n": 1,
-       "versions": 2,
-       "longest_days": 38,
+       "n": 2,
+       "versions": 4,
+       "longest_days": 58,
        "products": [
         "fixed_deposit"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 2.77,
-       "lead_ad": "2826793054387425",
+       "score": 4.93,
+       "lead_ad": "1466546842036552",
        "rows": {
-        "V2": 1
+        "I2": 2
        },
        "media": {
-        "video": 1
+        "image": 2
        },
-       "idea": "SM-c03",
+       "idea": "SM-c52",
        "ad_ids": [
-        "2826793054387425"
+        "1466546842036552",
+        "29054333844192397"
        ]
       }
      ],
      "concentration": {
-      "top1": 0.1765,
-      "top3": 0.2941,
+      "top1": 0.12,
+      "top3": 0.2,
       "top1_n": 3,
       "top3_n": 5
      },
      "series": [
+      {
+       "n": 5,
+       "versions": 10,
+       "longest_days": 136,
+       "products": [
+        "fixed_deposit"
+       ],
+       "cities": 0,
+       "ideas": 4,
+       "score": 12.03,
+       "lead_ad": "1043836498015685",
+       "rows": {
+        "I2": 5
+       },
+       "media": {
+        "image": 5
+       },
+       "name": "Gold and wallet look for FDs",
+       "note": "Four FD pictures (5 image ads, started 29 Jul to 16 Oct) share a brown and gold palette and a coin or notes motif, each with \"up to 8.50%*\" and small print saying the rate is a Senior Citizen rate.",
+       "ad_ids": [
+        "1043836498015685",
+        "1466546842036552",
+        "2238650030367038",
+        "29054333844192397",
+        "40104116149175314"
+       ],
+       "share": 0.2
+      },
       {
        "n": 5,
        "versions": 8,
@@ -1706,7 +1803,7 @@
         "1696884795431012",
         "2826793054387425"
        ],
-       "share": 0.2941
+       "share": 0.2
       },
       {
        "n": 4,
@@ -1733,7 +1830,7 @@
         "2952841455054370",
         "1161043923066795"
        ],
-       "share": 0.2353
+       "share": 0.16
       },
       {
        "n": 2,
@@ -1758,137 +1855,208 @@
         "1098949122752977",
         "1115779077962422"
        ],
-       "share": 0.1176
+       "share": 0.08
       }
      ]
     },
-    "fd_backed_card": {
-     "n": 17,
-     "ideas_total": 10,
+    "recurring_deposit": {
+     "n": 23,
+     "ideas_total": 17,
      "top": [
       {
-       "n": 6,
-       "versions": 9,
-       "longest_days": 8,
+       "n": 3,
+       "versions": 3,
+       "longest_days": 140,
        "products": [
-        "fd_backed_card"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 7.77,
-       "lead_ad": "4072829226355530",
-       "rows": {
-        "V1": 6
-       },
-       "media": {
-        "video": 6
-       },
-       "idea": "SM-c32",
-       "ad_ids": [
-        "4072829226355530",
-        "3536792386490673",
-        "2810997605969519",
-        "2744739715986644",
-        "1142860428729475",
-        "29486914410918364"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 200,
-       "products": [
-        "fd_backed_card"
+        "recurring_deposit"
        ],
        "cities": 0,
        "ideas": 1,
        "score": 7.67,
-       "lead_ad": "948406311403969",
+       "lead_ad": "991125217069138",
        "rows": {
-        "I1": 1
+        "V1": 3
        },
        "media": {
-        "image": 1
+        "video": 3
        },
-       "idea": "SM-c24",
+       "idea": "SM-c05",
        "ad_ids": [
-        "948406311403969"
+        "991125217069138",
+        "1044985944652867",
+        "1462158732420553"
        ]
       },
       {
        "n": 1,
        "versions": 1,
-       "longest_days": 133,
+       "longest_days": 177,
        "products": [
-        "fd_backed_card"
+        "recurring_deposit"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 5.43,
-       "lead_ad": "2077379136540472",
-       "rows": {
-        "I2": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "SM-c23",
-       "ad_ids": [
-        "2077379136540472"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 116,
-       "products": [
-        "fd_backed_card"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 4.87,
-       "lead_ad": "1022650000551778",
-       "rows": {
-        "I1": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "SM-c22",
-       "ad_ids": [
-        "1022650000551778"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 93,
-       "products": [
-        "fd_backed_card"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 4.1,
-       "lead_ad": "1409564451139620",
+       "score": 6.9,
+       "lead_ad": "1294109162873838",
        "rows": {
         "V2": 1
        },
        "media": {
         "video": 1
        },
-       "idea": "SM-c06",
+       "idea": "SM-c21",
        "ad_ids": [
-        "1409564451139620"
+        "1294109162873838"
+       ]
+      },
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 115,
+       "products": [
+        "recurring_deposit"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.83,
+       "lead_ad": "1076011868200246",
+       "rows": {
+        "I2": 3
+       },
+       "media": {
+        "image": 3
+       },
+       "idea": "SM-c43",
+       "ad_ids": [
+        "1076011868200246",
+        "1575689494312440",
+        "1442423787867702"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 142,
+       "products": [
+        "recurring_deposit"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 5.73,
+       "lead_ad": "878936188242410",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "SM-c60",
+       "ad_ids": [
+        "878936188242410"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 115,
+       "products": [
+        "recurring_deposit"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 4.83,
+       "lead_ad": "1366823842229905",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "SM-c49",
+       "ad_ids": [
+        "1366823842229905"
        ]
       }
      ],
      "concentration": {
-      "top1": 0.3529,
-      "top3": 0.4706,
-      "top1_n": 6,
-      "top3_n": 8
+      "top1": 0.1304,
+      "top3": 0.3043,
+      "top1_n": 3,
+      "top3_n": 7
      },
-     "series": []
+     "series": [
+      {
+       "n": 16,
+       "versions": 20,
+       "longest_days": 177,
+       "products": [
+        "recurring_deposit"
+       ],
+       "cities": 0,
+       "ideas": 12,
+       "score": 23.9,
+       "lead_ad": "1294109162873838",
+       "rows": {
+        "V2": 7,
+        "V1": 6,
+        "I2": 3
+       },
+       "media": {
+        "video": 13,
+        "image": 3
+       },
+       "name": "RD as the SIP of fixed deposits",
+       "note": "Twelve ideas explain the monthly RD as the fixed-deposit version of an SIP: eleven films (eight of their 13 ads started 1 to 10 Dec 2026) and one picture, \"RD. The SIP your FD wished for\", run as 3 image ads from 19 Aug and 16 Oct (the write-up lists the picture under the image campaign; it is added here because it draws the same idea).",
+       "ad_ids": [
+        "1294109162873838",
+        "991125217069138",
+        "1044985944652867",
+        "1076011868200246",
+        "1462158732420553",
+        "2894685200924911",
+        "1575689494312440",
+        "1442423787867702",
+        "1155359334087790",
+        "1422473243018979",
+        "1501556755168336",
+        "1606041777962871",
+        "1725541922234831",
+        "1905137347588517",
+        "2351990155577848",
+        "4656155021378284"
+       ],
+       "share": 0.6957
+      },
+      {
+       "n": 5,
+       "versions": 8,
+       "longest_days": 10,
+       "products": [
+        "recurring_deposit"
+       ],
+       "cities": 0,
+       "ideas": 5,
+       "score": 6.83,
+       "lead_ad": "1422473243018979",
+       "rows": {
+        "V1": 2,
+        "V2": 3
+       },
+       "media": {
+        "video": 5
+       },
+       "name": "RD end card with an FD label",
+       "note": "RD films that end on QTOPFD2Q with 8.30% or 8.50%; the small print on two of them says the rate is a Senior Citizen rate at one small finance bank.",
+       "ad_ids": [
+        "1155359334087790",
+        "1422473243018979",
+        "1501556755168336",
+        "1606041777962871",
+        "1905137347588517"
+       ],
+       "share": 0.2174
+      }
+     ]
     }
    }
   },
@@ -2668,7 +2836,26 @@
    "SM-c38": "Clothes-shop skit: budget, then RD for the next trip",
    "SM-c39": "Barista: an empty cup never fills itself",
    "SM-c40": "Woman: you know your salary, not where it went",
-   "SM-c41": "\"Meet [name]\": payday story, narrated"
+   "SM-c41": "\"Meet [name]\": payday story, narrated",
+   "SM-c42": "Static: gold trophy, 8.50% FD",
+   "SM-c43": "Static: RD as the SIP your FD wished for",
+   "SM-c44": "Static: customer quote, 8 lounge visits",
+   "SM-c45": "Static: card on a door key, 8 free domestic lounge",
+   "SM-c46": "Static: \"Your Credit Limit Earns\"",
+   "SM-c47": "Static: stick-figure meme, two moods",
+   "SM-c48": "Static: crown over 8.50%, \"Top FD rates in India\"",
+   "SM-c49": "Static: dream car dial, RD 8.30%",
+   "SM-c50": "Static: mini statement, monthly FD income",
+   "SM-c51": "Static: \"Skip the line\" airport walk",
+   "SM-c52": "Static: wallet, \"Your account is ready. You're not.\"",
+   "SM-c53": "Static: wallet of notes, \"The 0 figure\"",
+   "SM-c54": "Static: 0 forex plus visa discount",
+   "SM-c55": "Static: armchair of notes, FD 8.50%",
+   "SM-c56": "Static: \"Let your FD card pay you\"",
+   "SM-c57": "Static: \"Real Cash Rewards. No Useless Coins\"",
+   "SM-c58": "Static: \"The only free credit card you need\"",
+   "SM-c59": "Static: pinching fingers, FD 8.50%",
+   "SM-c60": "Static: bricks, RD 8.50%"
   },
   "B": {
    "WW-c01": "Kitchen skit: Passive Source of Income",
@@ -2712,7 +2899,7 @@
  ],
  "now": {
   "A": {
-   "n": 38,
+   "n": 41,
    "ad_ids": [
     "2326904344601231",
     "1702488834906758",
@@ -2744,6 +2931,9 @@
     "4630467890564157",
     "2277528889485468",
     "1155359334087790",
+    "29310959018535355",
+    "1843147880066782",
+    "1844745619893714",
     "1115779077962422",
     "1098949122752977",
     "1780853883195705",
@@ -2755,7 +2945,9 @@
    ],
    "by_row": {
     "V1": 27,
-    "V2": 11
+    "V2": 11,
+    "I2": 1,
+    "I1": 2
    }
   },
   "B": {
@@ -2803,11 +2995,11 @@
   "A": {
    "2026-05": 3,
    "2026-06": 3,
-   "2026-07": 5,
-   "2026-08": 3,
+   "2026-07": 15,
+   "2026-08": 5,
    "2026-09": 3,
-   "2026-10": 14,
-   "2026-11": 2,
+   "2026-10": 25,
+   "2026-11": 8,
    "2026-12": 30
   },
   "B": {
@@ -2819,12 +3011,12 @@
  },
  "creatives": {
   "A": {
-   "ads": 63,
-   "versions": 78,
+   "ads": 92,
+   "versions": 121,
    "video_ads": 60,
    "videos": 49,
-   "image_ads": 3,
-   "images": 3
+   "image_ads": 32,
+   "images": 27
   },
   "B": {
    "ads": 60,
@@ -2838,9 +3030,72 @@
  "clusters": {
   "A": [
    {
+    "from": "2026-07-10",
+    "to": "2026-07-13",
+    "n": 3,
+    "ad_ids": [
+     "2077379136540472",
+     "1056270816909185",
+     "1568442998239332"
+    ],
+    "peak": [
+     "2026-07-13",
+     2
+    ],
+    "products": {
+     "fd_backed_card": 3
+    }
+   },
+   {
+    "from": "2026-07-21",
+    "to": "2026-07-29",
+    "n": 10,
+    "ad_ids": [
+     "1226402066224990",
+     "1387786756536774",
+     "878936188242410",
+     "1044985944652867",
+     "1751974699321326",
+     "2785553591819461",
+     "3404012889759642",
+     "1022650000551778",
+     "2274454556659561",
+     "1043836498015685"
+    ],
+    "peak": [
+     "2026-07-24",
+     4
+    ],
+    "products": {
+     "fd_backed_card": 7,
+     "recurring_deposit": 2,
+     "fixed_deposit": 1
+    }
+   },
+   {
+    "from": "2026-08-17",
+    "to": "2026-08-19",
+    "n": 4,
+    "ad_ids": [
+     "912443471919863",
+     "1076011868200246",
+     "1366823842229905",
+     "1409564451139620"
+    ],
+    "peak": [
+     "2026-08-19",
+     3
+    ],
+    "products": {
+     "recurring_deposit": 2,
+     "bonds": 1,
+     "fd_backed_card": 1
+    }
+   },
+   {
     "from": "2026-10-13",
     "to": "2026-10-16",
-    "n": 7,
+    "n": 13,
     "ad_ids": [
      "1414345880897775",
      "1422041222644076",
@@ -2848,38 +3103,54 @@
      "1650915419954369",
      "1696884795431012",
      "2826793054387425",
-     "1646669466828779"
+     "1360779826133616",
+     "1466546842036552",
+     "2238650030367038",
+     "1575689494312440",
+     "1646669466828779",
+     "29054333844192397",
+     "40104116149175314"
     ],
     "peak": [
      "2026-10-13",
      6
     ],
     "products": {
-     "fixed_deposit": 5,
-     "fd_backed_card": 2
+     "fixed_deposit": 10,
+     "fd_backed_card": 2,
+     "recurring_deposit": 1
     }
    },
    {
     "from": "2026-10-30",
-    "to": "2026-11-02",
-    "n": 7,
+    "to": "2026-11-05",
+    "n": 15,
     "ad_ids": [
      "1064086583323093",
+     "1111323598488251",
+     "1124540186888454",
+     "1130178269758626",
      "1158491436527705",
+     "1407983828075104",
+     "1442423787867702",
      "1684487993244481",
      "1780853883195705",
      "2952841455054370",
      "1098949122752977",
-     "1115779077962422"
+     "1115779077962422",
+     "1453015220310707",
+     "1603714778177648",
+     "1983572202600853"
     ],
     "peak": [
      "2026-10-30",
-     5
+     10
     ],
     "products": {
-     "fixed_deposit": 3,
-     "fd_backed_card": 2,
-     "bonds": 2
+     "fd_backed_card": 8,
+     "fixed_deposit": 4,
+     "bonds": 2,
+     "recurring_deposit": 1
     }
    },
    {
@@ -3062,7 +3333,11 @@
      "number_claim": 1
     },
     "image": {
-     "offer": 3
+     "callout": 15,
+     "offer": 12,
+     "story_open": 2,
+     "problem": 2,
+     "social_proof": 1
     }
    },
    "B": {
@@ -3082,10 +3357,11 @@
   },
   "offer": {
    "A": {
-    "rate_return": 46,
-    "free": 13,
-    "none": 3,
-    "cashback": 1
+    "rate_return": 59,
+    "free": 20,
+    "none": 10,
+    "cashback": 2,
+    "discount": 1
    },
    "B": {
     "rate_return": 50,
@@ -3094,10 +3370,10 @@
   },
   "angle": {
    "A": {
-    "outcome": 31,
-    "feature": 19,
+    "outcome": 43,
+    "feature": 34,
     "price_value": 7,
-    "trust_safety": 4,
+    "trust_safety": 6,
     "convenience_speed": 2
    },
    "B": {
@@ -3112,7 +3388,7 @@
   "language": {
    "A": {
     "hinglish": 60,
-    "english": 3
+    "english": 32
    },
    "B": {
     "hinglish": 41,
@@ -3122,9 +3398,10 @@
   "production": {
    "A": {
     "phone_lofi": 46,
+    "designed_static": 24,
     "studio": 8,
-    "high_film": 6,
-    "designed_static": 3
+    "ai_or_stock": 8,
+    "high_film": 6
    },
    "B": {
     "phone_lofi": 40,
@@ -3136,10 +3413,10 @@
   "face": {
    "A": {
     "presenter": 36,
-    "actor_model": 13,
+    "none": 27,
+    "actor_model": 16,
     "character": 10,
-    "customer": 3,
-    "none": 1
+    "customer": 3
    },
    "B": {
     "presenter": 32,
@@ -3151,7 +3428,7 @@
   },
   "destination": {
    "A": {
-    "app": 63
+    "app": 92
    },
    "B": {
     "app": 60
@@ -3585,7 +3862,7 @@
    "still": "videos/17868682956656308/still02_1s.jpg",
    "hook_text": "Papa, main aapka bank statement dekh raha tha, yeh paise credit hote jaa rahe hain baar-baar.",
    "headline": "",
-   "body": "Wealth बनानी है तो spread करो—एक जगह नहीं, हर asset में balance रखो Explained by Papa\n\nComment “Link” to get in your DM or Checkout in Bio 🔗",
+   "body": "(The ad's own text, written in Devanagari script, shown here in Roman letters:) Wealth banani hai to spread karo, ek jagah nahi, har asset mein balance rakho. Explained by Papa\n\nComment “Link” to get in your DM or Checkout in Bio 🔗",
    "link_description": "",
    "cta": "Install now",
    "destination": "app",
@@ -3633,7 +3910,7 @@
    "still": "videos/17868682956656308/still02_1s.jpg",
    "hook_text": "Papa, main aapka bank statement dekh raha tha, yeh paise credit hote jaa rahe hain baar-baar.",
    "headline": "",
-   "body": "Wealth बनानी है तो spread करो—एक जगह नहीं, हर asset में balance रखो Explained by Papa\n\nComment “Link” to get in your DM or Checkout in Bio 🔗",
+   "body": "(The ad's own text, written in Devanagari script, shown here in Roman letters:) Wealth banani hai to spread karo, ek jagah nahi, har asset mein balance rakho. Explained by Papa\n\nComment “Link” to get in your DM or Checkout in Bio 🔗",
    "link_description": "",
    "cta": "Install now",
    "destination": "app",
@@ -5079,7 +5356,7 @@
    "versions": 1,
    "start_date": "2026-07-27",
    "link": "https://www.facebook.com/ads/library/?id=1022650000551778",
-   "still": "images/1022650000551778.jpg",
+   "still": "../compare/stable-money-vs-wint-wealth/redacted/1022650000551778.jpg",
    "hook_text": "8 Free Airport Lounge Access",
    "headline": "",
    "body": "(catalogue field left unfilled, no ad text)",
@@ -5140,7 +5417,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 22
+    "all": 22,
+    "meme": 3
    },
    "product_key": "fd_backed_card",
    "city": null
@@ -6687,6 +6965,1397 @@
     "all": 30
    },
    "product_key": "recurring_deposit",
+   "city": null
+  },
+  "1111323598488251": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "8 FREE AIRPORT LOUNGE ACCESS",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c22",
+    "product": "FD-backed credit card, 8 free lounge visits",
+    "one_line": "A cream card with a woman relaxing in a lounge chair promises 8 free airport lounge visits, 0.5% cashback, up to 8% FD interest and 100% approval.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback",
+     "rate_return"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 43,
+   "versions": 1,
+   "start_date": "2026-10-30",
+   "link": "https://www.facebook.com/ads/library/?id=1111323598488251",
+   "still": "../compare/stable-money-vs-wint-wealth/redacted/1111323598488251.jpg",
+   "hook_text": "8 FREE AIRPORT LOUNGE ACCESS",
+   "headline": "100% Approval Credit Card",
+   "body": "Get a Stable Money FD-backed Credit Card with 100% approval\n✈️ 8 airport lounge visits\n💵 0.5% cashback\n🆓 Lifetime free, zero joining fee\n📈 FD earns up to 8.10% p.a. \n🚫 No CIBIL check needed",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 1
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1130178269758626": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Your Credit Limit Earns up to 8.50%* p.a.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c46",
+    "product": "FD-backed credit card, \"Your credit limit earns\" up to 8.50% or 8.10%",
+    "one_line": "Two purple cards under \"Your Credit Limit Earns up to 8.50%* p.a.\" with \"Most cards charge forex. This one charges 0.\" and a Senior Citizen versus Standard rate line.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 43,
+   "versions": 2,
+   "start_date": "2026-10-30",
+   "link": "https://www.facebook.com/ads/library/?id=1130178269758626",
+   "still": "images/1130178269758626.jpg",
+   "hook_text": "Your Credit Limit Earns up to 8.50%* p.a.",
+   "headline": "0% Forex Markup. 8 free airport lounge.",
+   "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 2
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1983572202600853": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "The 0 figure your wallet needs.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c53",
+    "product": "FD-backed credit card, 0 forex markup, 0 annual and joining fee",
+    "one_line": "A wallet crammed with foreign notes beside the purple card under \"The 0 figure your wallet needs\": 0 forex markup, 0 annual fee, 0 joining fee.",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 37,
+   "versions": 2,
+   "start_date": "2026-11-05",
+   "link": "https://www.facebook.com/ads/library/?id=1983572202600853",
+   "still": "images/1983572202600853.jpg",
+   "hook_text": "The 0 figure your wallet needs.",
+   "headline": "0% Forex Markup. 8 free airport lounge.",
+   "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 4
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1603714778177648": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "The 0 figure your wallet needs.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c53",
+    "product": "FD-backed credit card, 0 forex markup, 0 annual and joining fee",
+    "one_line": "A wallet crammed with foreign notes beside the purple card under \"The 0 figure your wallet needs\": 0 forex markup, 0 annual fee, 0 joining fee.",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 37,
+   "versions": 1,
+   "start_date": "2026-11-05",
+   "link": "https://www.facebook.com/ads/library/?id=1603714778177648",
+   "still": "images/1603714778177648.jpg",
+   "hook_text": "The 0 figure your wallet needs.",
+   "headline": "0% Forex Markup. 8 free airport lounge.",
+   "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 5
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1043836498015685": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Make your money's winning move.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c42",
+    "product": "FD up to 8.50%, trophy image",
+    "one_line": "A gold trophy with a rupee coin and the line \"Make your money's winning move\" sells FDs at up to 8.50%* p.a.",
+    "script_twin": null,
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 136,
+   "versions": 1,
+   "start_date": "2026-07-29",
+   "link": "https://www.facebook.com/ads/library/?id=1043836498015685",
+   "still": "images/1043836498015685.jpg",
+   "hook_text": "Make your money's winning move.",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 6
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1124540186888454": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get 8 free domestic lounge access",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c45",
+    "product": "FD-backed credit card, 8 free domestic lounge visits, 0 forex",
+    "one_line": "A purple card hangs from a door key under \"Get 8 free domestic lounge access\", with no minimum spend, lifetime free and 0 forex markup.",
+    "script_twin": null,
+    "offer_also": [
+     "none"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 43,
+   "versions": 1,
+   "start_date": "2026-10-30",
+   "link": "https://www.facebook.com/ads/library/?id=1124540186888454",
+   "still": "images/1124540186888454.jpg",
+   "hook_text": "Get 8 free domestic lounge access",
+   "headline": "0% Forex Markup. 8 free airport lounges",
+   "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 7
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1442423787867702": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "RD. The SIP your FD wished for",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c43",
+    "product": "Recurring deposit, up to 8.5% (text)",
+    "one_line": "A purple and green Venn diagram labels the recurring deposit as the overlap of SIP discipline and FD safety.",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 43,
+   "versions": 1,
+   "start_date": "2026-10-30",
+   "link": "https://www.facebook.com/ads/library/?id=1442423787867702",
+   "still": "images/1442423787867702.jpg",
+   "hook_text": "RD. The SIP your FD wished for",
+   "headline": "Start RD from ₹1,000 only",
+   "body": "Build your future fund effortlessly — earn up to 8.5% p.a. with Stable Money RD\n💰 Set once, grows automatically\n📲 Fully digital process\n🔒 DICGC insured\n📄 No paperwork, no branch visits",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 8
+   },
+   "product_key": "recurring_deposit",
+   "city": null
+  },
+  "1575689494312440": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "RD. The SIP your FD wished for",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c43",
+    "product": "Recurring deposit, up to 8.5% (text)",
+    "one_line": "A purple and green Venn diagram labels the recurring deposit as the overlap of SIP discipline and FD safety.",
+    "script_twin": null,
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 57,
+   "versions": 1,
+   "start_date": "2026-10-16",
+   "link": "https://www.facebook.com/ads/library/?id=1575689494312440",
+   "still": "images/1575689494312440.jpg",
+   "hook_text": "RD. The SIP your FD wished for",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 9
+   },
+   "product_key": "recurring_deposit",
+   "city": null
+  },
+  "1568442998239332": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Your Credit Limit Earns 8.10%* p.a.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c46",
+    "product": "FD-backed credit card, \"Your credit limit earns\" up to 8.50% or 8.10%",
+    "one_line": "Two purple cards under \"Your Credit Limit Earns 8.10%* p.a.\" with \"Most cards charge you. This one pays you.\" and lounge, cashback and lifetime free stats.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback"
+    ],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 152,
+   "versions": 1,
+   "start_date": "2026-07-13",
+   "link": "https://www.facebook.com/ads/library/?id=1568442998239332",
+   "still": "images/1568442998239332.jpg",
+   "hook_text": "Your Credit Limit Earns 8.10%* p.a.",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 10
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1076011868200246": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "RD. The SIP your FD wished for",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c43",
+    "product": "Recurring deposit, up to 8.5% (text)",
+    "one_line": "A purple and green Venn diagram labels the recurring deposit as the overlap of SIP discipline and FD safety.",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 115,
+   "versions": 1,
+   "start_date": "2026-08-19",
+   "link": "https://www.facebook.com/ads/library/?id=1076011868200246",
+   "still": "images/1076011868200246.jpg",
+   "hook_text": "RD. The SIP your FD wished for",
+   "headline": "Invest in RD",
+   "body": "📈 Earn up to 8.5 % with RD\n✅ Start small, grow big with monthly savings\n💰 Safe & insured by DICGC\n📲 100% digital – no paperwork",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 11
+   },
+   "product_key": "recurring_deposit",
+   "city": null
+  },
+  "1453015220310707": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Skip the line",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c51",
+    "product": "FD-backed credit card, 8 free domestic lounge visits, up to ₹4,000 off first visa",
+    "one_line": "A woman strides past an airport queue with the purple card as a shoulder bag under \"Skip the line\": 8 free lounge visits, 0 fees, 0 forex, up to ₹4,000 off a visa.",
+    "script_twin": null,
+    "offer_also": [
+     "discount"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 37,
+   "versions": 2,
+   "start_date": "2026-11-05",
+   "link": "https://www.facebook.com/ads/library/?id=1453015220310707",
+   "still": "../compare/stable-money-vs-wint-wealth/redacted/1453015220310707.jpg",
+   "hook_text": "Skip the line",
+   "headline": "0% Forex Markup. 8 free airport lounge.",
+   "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 12
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1226402066224990": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "I have two moods:",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c47",
+    "product": "FD-backed credit card, 8 free lounge visits, 0.5% cashback on UPI",
+    "one_line": "A stick-figure meme sets the purple card (\"HEHE\") against a grey \"OTHER CARDS\" (\"NOT HEHE\") with lounge, UPI cashback and lifetime-free pills.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback"
+    ],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 144,
+   "versions": 2,
+   "start_date": "2026-07-21",
+   "link": "https://www.facebook.com/ads/library/?id=1226402066224990",
+   "still": "images/1226402066224990.jpg",
+   "hook_text": "I have two moods:",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 13
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1387786756536774": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "I have two moods:",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c47",
+    "product": "FD-backed credit card, 8 free lounge visits, 0.5% cashback on UPI",
+    "one_line": "A stick-figure meme sets the purple card (\"HEHE\") against a grey \"OTHER CARDS\" (\"NOT HEHE\") with lounge, UPI cashback and lifetime-free pills.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback"
+    ],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 144,
+   "versions": 1,
+   "start_date": "2026-07-21",
+   "link": "https://www.facebook.com/ads/library/?id=1387786756536774",
+   "still": "images/1387786756536774.jpg",
+   "hook_text": "I have two moods:",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 14
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "2274454556659561": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Earn 8.10% p.a. on FD-backed credit card",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c24",
+    "product": "FD-backed credit card, 8.10% FD interest",
+    "one_line": "A dark lounge card ad puts \"Earn 8.10% p.a. on FD-backed credit card\" over a hand holding the card, with cashback and 100% approval.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback"
+    ],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 138,
+   "versions": 1,
+   "start_date": "2026-07-27",
+   "link": "https://www.facebook.com/ads/library/?id=2274454556659561",
+   "still": "images/2274454556659561.jpg",
+   "hook_text": "Earn 8.10% p.a. on FD-backed credit card",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 15
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1366823842229905": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Stop waiting for a bonus to get your dream car",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c49",
+    "product": "Recurring deposit, 8.30%, car goal",
+    "one_line": "A night drive and a \"MONEY SAVED\" dial sell an RD at 8.30% under \"Stop waiting for a bonus to get your dream car\".",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 115,
+   "versions": 1,
+   "start_date": "2026-08-19",
+   "link": "https://www.facebook.com/ads/library/?id=1366823842229905",
+   "still": "images/1366823842229905.jpg",
+   "hook_text": "Stop waiting for a bonus to get your dream car",
+   "headline": "Start RD from ₹1,000 only",
+   "body": "\"Build your future fund effortlessly — earn up to 8.3% with Stable Money RD\n💰 Set once, grows automatically\n📲 Fully digital process\n🔒 DICGC insured\n📄 No paperwork, no branch visits\"",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 16
+   },
+   "product_key": "recurring_deposit",
+   "city": null
+  },
+  "40104116149175314": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "You're this close to...",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c59",
+    "product": "Fixed deposit, up to 8.50% (Senior Citizen rate)",
+    "one_line": "A hand pinches the air with a \"Book your FD\" button in the gap under \"You're this close to... get up to 8.50%* p.a.\"",
+    "script_twin": null,
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 57,
+   "versions": 3,
+   "start_date": "2026-10-16",
+   "link": "https://www.facebook.com/ads/library/?id=40104116149175314",
+   "still": "images/40104116149175314.jpg",
+   "hook_text": "You're this close to...",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 17
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1056270816909185": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Earn 8.10% p.a. on FD-backed credit card",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c24",
+    "product": "FD-backed credit card, 8.10% FD interest",
+    "one_line": "A dark lounge card ad puts \"Earn 8.10% p.a. on FD-backed credit card\" over a hand holding the card, with cashback and 100% approval.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback"
+    ],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 152,
+   "versions": 1,
+   "start_date": "2026-07-13",
+   "link": "https://www.facebook.com/ads/library/?id=1056270816909185",
+   "still": "images/1056270816909185.jpg",
+   "hook_text": "Earn 8.10% p.a. on FD-backed credit card",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 18
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "29054333844192397": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Your account is ready. You're not.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c52",
+    "product": "Fixed deposit, up to 8.50% (Senior Citizen rate)",
+    "one_line": "A leather wallet with a gold coin under \"Your account is ready. You're not.\" sells FDs at up to 8.50%*, a Senior Citizen rate.",
+    "script_twin": null,
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 57,
+   "versions": 3,
+   "start_date": "2026-10-16",
+   "link": "https://www.facebook.com/ads/library/?id=29054333844192397",
+   "still": "images/29054333844192397.jpg",
+   "hook_text": "Your account is ready. You're not.",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 19
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1466546842036552": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Your account is ready. You're not.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c52",
+    "product": "Fixed deposit, up to 8.50% (Senior Citizen rate)",
+    "one_line": "A leather wallet with a gold coin under \"Your account is ready. You're not.\" sells FDs at up to 8.50%*, a Senior Citizen rate.",
+    "script_twin": null,
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 58,
+   "versions": 1,
+   "start_date": "2026-10-15",
+   "link": "https://www.facebook.com/ads/library/?id=1466546842036552",
+   "still": "images/1466546842036552.jpg",
+   "hook_text": "Your account is ready. You're not.",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 20
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "878936188242410": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Brick By Brick.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c60",
+    "product": "Recurring deposit, up to 8.50% (Senior Citizen rate)",
+    "one_line": "Three stamped bricks stacked in a step under \"Brick By Brick. That's how wealth gets built. RD returns up to 8.50%* p.a.\"",
+    "script_twin": null,
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 142,
+   "versions": 1,
+   "start_date": "2026-07-23",
+   "link": "https://www.facebook.com/ads/library/?id=878936188242410",
+   "still": "images/878936188242410.jpg",
+   "hook_text": "Brick By Brick.",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 21
+   },
+   "product_key": "recurring_deposit",
+   "city": null
+  },
+  "29310959018535355": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Real Cash Rewards. No Useless Coins",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c57",
+    "product": "FD-backed credit card, UPI card with cash rewards",
+    "one_line": "A ₹500 note folded round the purple card under \"Real Cash Rewards. No Useless Coins\" and \"UPI card that pays\".",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 24,
+   "versions": 2,
+   "start_date": "2026-11-18",
+   "link": "https://www.facebook.com/ads/library/?id=29310959018535355",
+   "still": "images/29310959018535355.jpg",
+   "hook_text": "Real Cash Rewards. No Useless Coins",
+   "headline": "FD-backed Credit Card with 100% Approval",
+   "body": "Book Stable Money FD backed Credit Card with 100% Approval:\n🛫 8 Airport Lounge Access\n💵Upto 8.5% p.a. Interest on FD\n💰0.5% Cashback\n🆓 Lifetime Free & ZERO joining fee\n✅ UPI enabled Rupay card \n⏱️Instant 100% Approval",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 22
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1407983828075104": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Get monthly income from FDs",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c50",
+    "product": "Monthly payout FD",
+    "one_line": "A paper mini statement showing a \"+₹25,000 Monthly Payout from FDs\" against greyed EMI, rent and bills.",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 43,
+   "versions": 1,
+   "start_date": "2026-10-30",
+   "link": "https://www.facebook.com/ads/library/?id=1407983828075104",
+   "still": "images/1407983828075104.jpg",
+   "hook_text": "Get monthly income from FDs",
+   "headline": "Invest in FD",
+   "body": "Grow your money safely with Stable Money FD\n📈 Earn up to 8.3% returns\n🔒 DICGC insured up to ₹5L\n📲 100% online, zero paperwork\n🏦 No branch visits required",
+   "link_description": "",
+   "cta": "Download",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 23
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "2785553591819461": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Let your FD card pay you",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c56",
+    "product": "FD-backed credit card, 0.5% cashback on UPI",
+    "one_line": "A glowing purple card under \"Let your FD card pay you\" offers 0.5% cashback on UPI spends and a \"Get your FD card\" button.",
+    "script_twin": null,
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 141,
+   "versions": 1,
+   "start_date": "2026-07-24",
+   "link": "https://www.facebook.com/ads/library/?id=2785553591819461",
+   "still": "images/2785553591819461.jpg",
+   "hook_text": "Let your FD card pay you",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 24
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "1751974699321326": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I3",
+   "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "social_proof",
+    "hook_text": "I travel maybe once a month, never enough to hit those crazy spend slabs other cards want.",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c44",
+    "product": "FD-backed credit card, quote about 8 free lounge visits",
+    "one_line": "A quote card from \"Vivek, 36, Mumbai\" praises 8 free lounge visits with no spend slabs, over a hand holding the card, with cashback and 8.10% FD stats.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback",
+     "rate_return"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "face"
+    ],
+    "human_checked": false
+   },
+   "days": 141,
+   "versions": 1,
+   "start_date": "2026-07-24",
+   "link": "https://www.facebook.com/ads/library/?id=1751974699321326",
+   "still": "images/1751974699321326.jpg",
+   "hook_text": "I travel maybe once a month, never enough to hit those crazy spend slabs other cards want.",
+   "headline": "Stable Money: FDs & Bonds",
+   "body": "Get a Stable Money FD-backed Credit Card with 100% approval\n✈️ 8 airport lounge visits\n💵 0.5% cashback\n🆓 Lifetime free, zero joining fee\n📈 FD earns up to 8.10% 🚫 No CIBIL check needed",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 25
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "3404012889759642": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "The only free credit card you need for domestic lounge access",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c58",
+    "product": "FD-backed credit card, 8 free domestic lounge visits, 0.5% UPI cashback, 8.1% return on FD",
+    "one_line": "Two hands hold the purple card against a blue sky under \"The only free credit card you need for domestic lounge access\", with three green toggles for lounge, UPI cashback and 8.1% FD return.",
+    "script_twin": null,
+    "offer_also": [
+     "cashback",
+     "rate_return"
+    ],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 141,
+   "versions": 1,
+   "start_date": "2026-07-24",
+   "link": "https://www.facebook.com/ads/library/?id=3404012889759642",
+   "still": "images/3404012889759642.jpg",
+   "hook_text": "The only free credit card you need for domestic lounge access",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 26
+   },
+   "product_key": "fd_backed_card",
+   "city": null
+  },
+  "2238650030367038": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Your money is ready when you are.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "SM-c55",
+    "product": "Fixed deposit, 8.50%, Shivalik Small Finance Bank",
+    "one_line": "An armchair draped in ₹500 notes beside the app screen under \"Your money is ready when you are.\" sells FDs at up to 8.50%*.",
+    "script_twin": null,
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 58,
+   "versions": 2,
+   "start_date": "2026-10-15",
+   "link": "https://www.facebook.com/ads/library/?id=2238650030367038",
+   "still": "images/2238650030367038.jpg",
+   "hook_text": "Your money is ready when you are.",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 27
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1360779826133616": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Top FD rates in India",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c48",
+    "product": "Fixed deposit, 8.50% Senior Citizen rate, 1Y 4M 15D",
+    "one_line": "A gold crown over a giant \"8.50%\" under \"Top FD rates in India\", with 100% digital booking and ₹5L DICGC insurance; the line below shows 8.50% is the Senior Citizen rate.",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 58,
+   "versions": 2,
+   "start_date": "2026-10-15",
+   "link": "https://www.facebook.com/ads/library/?id=1360779826133616",
+   "still": "images/1360779826133616.jpg",
+   "hook_text": "Top FD rates in India",
+   "headline": "Invest in FD's",
+   "body": "📈 Earn up to 8.5 % on FDs\n100% digital booking \n✅ ₹5L insured by DICGC \n💰 No paperwork – invest today.",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 28
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1843147880066782": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Top FD rates in India",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c48",
+    "product": "Fixed deposit, 8.50% Senior Citizen rate, 1Y 4M 15D",
+    "one_line": "A gold crown over a giant \"8.50%\" under \"Top FD rates in India\", with 100% digital booking and ₹5L DICGC insurance; the line below shows 8.50% is the Senior Citizen rate.",
+    "script_twin": null
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 24,
+   "versions": 1,
+   "start_date": "2026-11-18",
+   "link": "https://www.facebook.com/ads/library/?id=1843147880066782",
+   "still": "images/1843147880066782.jpg",
+   "hook_text": "Top FD rates in India",
+   "headline": "Invest in FD's",
+   "body": "📈 Earn up to 8.5 % on FDs\n100% digital booking \n✅ ₹5L insured by DICGC \n💰 No paperwork – invest today.",
+   "link_description": "",
+   "cta": "Book now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 29
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1844745619893714": {
+   "brand": "A",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "0 Forex Markup",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c54",
+    "product": "FD-backed credit card, 0 forex markup, up to ₹4,000 off first visa via Atlys",
+    "one_line": "A man holds the purple card in an airport under \"0 Forex Markup Plus Up to ₹4,000 off on first visa via Atlys\", with lifetime-free, UPI cashback and lounge stats.",
+    "script_twin": null,
+    "offer_also": [
+     "free"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 29,
+   "versions": 4,
+   "start_date": "2026-11-13",
+   "link": "https://www.facebook.com/ads/library/?id=1844745619893714",
+   "still": "images/1844745619893714.jpg",
+   "hook_text": "0 Forex Markup",
+   "headline": "0% Forex Markup. 8 free airport lounge.",
+   "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+   "link_description": "",
+   "cta": "Download",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 30
+   },
+   "product_key": "fd_backed_card",
    "city": null
   },
   "1953272729391464": {

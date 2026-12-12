@@ -37,3 +37,7 @@ Changed: "28 lakh+ users trust Wint Wealth" (page data totalUsers 2,887,201, tot
 | "Muthoot MCred 11% YTM, 11 months [?]" and "Navi Finserv 11% YTM, 3 months" on a c24 app list | c24 | The listing renders in the browser only; the rows could not be checked. |
 | "only 10% of Indians are aware of bonds" (SEBI Investor Survey 2025) | c23, c24 | Not on the site. |
 | "Zero defaults" | not in the new ads | On the site; none of the 60 ads uses it. |
+
+## Build-day re-read 12 Dec 2026 (for the 92 against 60 page)
+
+Fetched https://www.wintwealth.com/ again at build time (answered). Unchanged: title "Wint Wealth: Invest in Bonds with 9-12% fixed returns: Start with ₹1000"; "SEBI Registered Broker | Start with just ₹1,000 today | Sell anytime"; "Fixed returns do not constitute guaranteed or assured returns"; the liquidity line "subject to availability of buyer and prevailing interest rate at the time of sell"; "Our initial investment into a particular bond is minimum 2%". No card or deposit product in the text read.

@@ -1,7 +1,7 @@
 """Writes series.json for Stable Money (A) vs Wint Wealth (B) from concept ids.
 Every series follows research/<brand>/concepts.md "Series and recurring devices"; ids are listed in full here,
 and each count is checked against the figure concepts.md gives (the script stops if one differs).
-Left out on purpose: the FD-backed card "largest run" (it is the whole card product, 17 ads, so it would only repeat
+Left out on purpose: the FD-backed card "largest run" (it is the whole card product, 33 ads, so it would only repeat
 the product row) and "A trip as the saving goal" (five films across the card and the RD; as a series the score would
 count the card film's six ads as a re-cut for a second product). Both are named in the text instead.
 Usage: python3 make_series.py <out series.json>"""
@@ -39,12 +39,16 @@ series = {
          "note": "A son asks \"Papa, ...\" and Papa explains; same cast, product swapped between monthly payout FD, FDs at up to 8.3%, bonds and RD. The third ad of the monthly payout film started 5 Dec 2026."},
         {"name": "Idle-money bonds script, three performers", "ads": by_c(ca, "SM", [10, 12, 31], 8),
          "note": "One script (\"account mein idle paisa ... bonds on Stable Money\") told by a man after a couple's row, a man in a hoodie and, from 9 Dec 2026, a woman in three ads."},
-        {"name": "RD as the SIP of fixed deposits", "ads": by_c(ca, "SM", [5, 16, 21, 28, 30, 33, 34, 37, 38, 40, 41], 13),
-         "note": "Eleven ideas explain the monthly RD as the fixed-deposit version of an SIP; eight of the 13 ads started 1 to 10 Dec 2026."},
+        {"name": "RD as the SIP of fixed deposits", "ads": by_c(ca, "SM", [5, 16, 21, 28, 30, 33, 34, 37, 38, 40, 41, 43], 16),
+         "note": "Twelve ideas explain the monthly RD as the fixed-deposit version of an SIP: eleven films (eight of their 13 ads started 1 to 10 Dec 2026) and one picture, \"RD. The SIP your FD wished for\", run as 3 image ads from 19 Aug and 16 Oct (the write-up lists the picture under the image campaign; it is added here because it draws the same idea)."},
         {"name": "Savings rate against FD rate", "ads": by_c(ca, "SM", [3, 7, 13, 17, 20], 5),
          "note": "2 to 3% on savings, or 5 to 6% at your own bank, set against up to 8.5% (8.3% in one)."},
         {"name": "RD end card with an FD label", "ads": by_c(ca, "SM", [30, 33, 34, 37, 41], 5),
          "note": "RD films that end on QTOPFD2Q with 8.30% or 8.50%; the small print on two of them says the rate is a Senior Citizen rate at one small finance bank."},
+        {"name": "Gold and wallet look for FDs", "ads": by_c(ca, "SM", [42, 52, 55, 59], 5),
+         "note": "Four FD pictures (5 image ads, started 29 Jul to 16 Oct) share a brown and gold palette and a coin or notes motif, each with \"up to 8.50%*\" and small print saying the rate is a Senior Citizen rate."},
+        {"name": "Card set against other cards", "ads": by_c(ca, "SM", [46, 47, 56, 57], 6),
+         "note": "Four card pictures (6 image ads) set the FD-backed card against other cards: \"Your Credit Limit Earns\", \"I have two moods\" (a happy figure with the card, a sad one with OTHER CARDS), \"Let your FD card pay you\" and \"Real Cash Rewards. No Useless Coins\"."},
         {"name": "Nani Tuitions", "ads": by_c(ca, "SM", [2], 2),
          "note": "A grandmother learns to book an FD in the app; both ads started 2 Nov 2026."},
     ],

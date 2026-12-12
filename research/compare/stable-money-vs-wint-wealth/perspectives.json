@@ -14,15 +14,15 @@
    "start": [
     {
      "title": "Answer Wint Wealth's Monthly Interest cards with bond image ads.",
-     "why": "9 of its 11 image ads say Monthly Interest, and its 30 ads ranked highest by impressions include 11 images. All 11 of your bond ads are video.",
+     "why": "9 of its 11 image ads say Monthly Interest; its 30 ads ranked highest by impressions include 11 images. You run 32 image ads for the card, FDs and RD; none sells bonds.",
      "basis": "series:B:Earn Monthly Interest image set",
      "evidence": "strong",
      "effort": "Low",
-     "first_test": "Three cards: payout schedule as the largest text, 9-12% with tenure readable, broker line at the foot."
+     "first_test": "Three cards in your FD picture style: payout schedule as the largest text, 9-12% with tenure, broker line at the foot."
     },
     {
      "title": "Shoot a Papa Explaining bond episode on the buyer question.",
-     "why": "Its bond film has run 200 days in 2 ads, the longest-running bond ad in either sample (Wint Wealth's longest: 193). The series is 7 of your 63 ads.",
+     "why": "Its bond film has run 200 days in 2 ads, the longest-running bond ad in either sample (Wint Wealth's longest: 193). The series is 7 of your 92 ads.",
      "basis": "idea:A:SM-c14",
      "evidence": "strong",
      "effort": "Medium",
@@ -42,10 +42,10 @@
    "stop": [
     {
      "title": "Stop showing a senior-citizen rate as QTOPFD1Q.",
-     "why": "In 15 of your 63 ads the end-card small print says the 8.50% is a Senior Citizen rate; no voice says so, and five RD films end on an FD label.",
-     "basis": "ads:1905137347588517,1501556755168336,4656155021378284,1803160760774917,1862308931769531,1849296963075257,2326904344601231,1702488834906758,1422041222644076,2826793054387425,1696884795431012,1414345880897775,1019096030980624,1044985944652867,991125217069138",
+     "why": "In 24 of your 92 ads the small print calls the 8.50% a Senior Citizen rate: 15 films, no voice saying so, and 9 image ads. One picture puts QTOPFD3Q over 8.50% beside \"Standard 8.00%\".",
+     "basis": "ads:1360779826133616,1905137347588517,1501556755168336,4656155021378284,1803160760774917,1862308931769531,1849296963075257,2326904344601231,1702488834906758,1422041222644076,2826793054387425,1696884795431012,1414345880897775,1019096030980624,1044985944652867,991125217069138,1843147880066782,1043836498015685,1130178269758626,1466546842036552,29054333844192397,2238650030367038,40104116149175314,878936188242410",
      "effort": "Low",
-     "first_test": "Say \"senior citizen, [bank], [tenure]\" beside the rate in voice and card; RD films get an RD rate card."
+     "first_test": "Print \"senior citizen, [bank], [tenure]\" beside the rate in voice, card and picture; RD films get an RD rate card."
     },
     {
      "title": "Say \"after 7 days, with a penalty\" where the voice says any time.",
@@ -56,11 +56,11 @@
     }
    ]
   },
-  "workhorse_read": "You spread 63 ads over 41 ideas and lean on series: RD as the SIP of FDs (13 ads), Papa Explaining (7) and the idle-money bond script (8). Wint Wealth leans on one promise: second income carries 20 of its 60, its Rs 10,000 script 10 in two voices.",
-  "now_read": "30 of your 63 ads started 1 to 10 Dec: 13 RD, 8 card, 6 FD and 3 a new idle-money bond take. Wint Wealth started 30 of its 60 on 9 to 11 Dec, all bond videos: a man re-tells its Rs 10,000 script, and 23 end on a \"Sell Anytime\" button.",
+  "workhorse_read": "You spread 92 ads over 60 ideas and lean on series: RD as the SIP of FDs (16 ads), Papa Explaining (7) and the idle-money bond script (8). Your largest product is the FD-backed card (33 of 92), which Wint Wealth does not sell. Wint Wealth leans on one promise: second income carries 20 of its 60, its Rs 10,000 script 10 in two voices.",
+  "now_read": "Your 30 December films (1 to 10 Dec): 13 RD, 8 card, 6 FD and 3 a new idle-money bond take; your 29 image ads read 12 Dec started 13 Jul to 18 Nov, none for bonds. Wint Wealth started 30 of its 60 on 9 to 11 Dec, all bond videos: a man re-tells its Rs 10,000 script, and 23 end on a \"Sell Anytime\" button.",
   "india_read": [
-   "Language: video, you speak Hinglish in all 60 and Wint Wealth in 41 of 49 (8 in English); image, all 3 of yours and all 11 of its are in English.",
-   "Timing: Wint Wealth started 20 of its 60 on 7 and 8 Oct 2026, a month before Diwali (8 Nov), and 30 on 9 to 11 Dec; you started 30 of 63 on 1 to 10 Dec, and your oldest two started 4 May.",
+   "Language: video, you speak Hinglish in all 60 and Wint Wealth in 41 of 49 (8 in English); image, all 32 of yours and all 11 of its are in English.",
+   "Timing: Wint Wealth started 20 of its 60 on 7 and 8 Oct 2026, a month before Diwali (8 Nov), and 30 on 9 to 11 Dec; you started 14 image ads on 15 Oct to 5 Nov (none names Diwali) and 30 films on 1 to 10 Dec; your oldest two started 4 May.",
    "Destination: every sampled ad of both brands opens an app store listing (Google Play or the App Store); none uses a web page, WhatsApp or a form."
   ],
   "scripts": [
@@ -167,7 +167,7 @@
    {
     "title": "Papa Explaining, bond episode: \"bech na paaye toh?\"",
     "persona": "The 25 to 35 year old son or daughter who handles the family's money questions and asks a parent what a bond really is.",
-    "why": "Papa Explaining is 7 of your 63 ads across bonds, FDs and RD; its bond film has run 200 days, the longest-running bond ad in either sample. Its son already asks \"bonds mein paise atak to nahi jaate?\"",
+    "why": "Papa Explaining is 7 of your 92 ads across bonds, FDs and RD; its bond film has run 200 days, the longest-running bond ad in either sample. Its son already asks \"bonds mein paise atak to nahi jaate?\"",
     "evidence_ads": [
      "1359085176241049",
      "1690045142234207",
@@ -357,7 +357,7 @@
    {
     "title": "App walkthrough: pick a bond on screen in 30 seconds",
     "persona": "Someone who already uses the app for an FD, RD or the card and has never opened the Bonds tab.",
-    "why": "Product or app demo is open ground: 0 of your 11 bond videos and 0 of Wint Wealth's 49. 52 of your 63 ads sell FDs, RD or the card and send people into the same app.",
+    "why": "Product or app demo is open ground: 0 of your 11 bond videos and 0 of Wint Wealth's 49. 81 of your 92 ads sell FDs, RD or the card and send people into the same app.",
     "evidence_ads": [],
     "format": "Screen recording with voice-over and a thumb cursor, vertical",
     "length": "30 seconds",
@@ -444,10 +444,12 @@
     "title": "Founder to camera: what DICGC covers, and what a bond is not",
     "label": "Recommendation: neither brand's sampled ads show a declared founder, so this is untested in this sample.",
     "persona": "A cautious saver over 40 who trusts FDs and is weighing a bond for the first time.",
-    "why": "Your car film says DICGC cover is \"minimum 5 lakh\" and \"RBI ki guarantee\"; your own home page says DICGC \"insures up to ₹5 lakh per bank, per depositor\". A plain answer fixes the line and keeps bonds apart from deposits.",
+    "why": "Your car film says DICGC cover is \"minimum 5 lakh\" and \"RBI ki guarantee\"; two FD pictures print \"₹5L (per depositor) insured by DICGC\"; your home page says \"up to ₹5 lakh per bank, per depositor\". A plain answer fixes both and keeps bonds apart from deposits.",
     "evidence_ads": [
      "2326904344601231",
-     "1702488834906758"
+     "1702488834906758",
+     "1360779826133616",
+     "1843147880066782"
     ],
     "format": "Person to camera, office, one take, lower-third with name and \"Founder, Stable Money\"",
     "length": "40 seconds",
@@ -529,7 +531,7 @@
   ]
  },
  "B": {
-  "verdict": "On bonds, your edge is images: 11 of your 60 ads, Stable Money none of 11. Your gap: its Papa Explaining series, 7 of 63 ads, bond film 200 days.",
+  "verdict": "On bonds, your edge is images: 11 of your 60 ads, Stable Money none of 11. Your gap: its Papa Explaining series, 7 of 92 ads.",
   "plan": {
    "focus": {
     "title": "Give your second-income script a third take, one bond on screen.",
@@ -543,7 +545,7 @@
    "start": [
     {
      "title": "Answer Papa Explaining with a parent-and-child series.",
-     "why": "Papa Explaining is 7 of Stable Money's 63 ads across three products; its bond film has run 200 days, longer than any of yours. Your first-salary skit runs once.",
+     "why": "Papa Explaining is 7 of Stable Money's 92 ads across three products; its bond film has run 200 days, longer than any of yours. Your first-salary skit runs once.",
      "basis": "series:A:Papa Explaining",
      "evidence": "strong",
      "effort": "Medium",
@@ -552,7 +554,7 @@
     },
     {
      "title": "Add a creator \"who should not buy\" episode.",
-     "why": "Your creator's first paid post has run 193 days, your longest-running ad; Stable Money runs no creator-credited ad in 63.",
+     "why": "Your creator's first paid post has run 193 days, your longest-running ad; Stable Money runs no creator-credited ad in 92.",
      "basis": "idea:B:WW-c08",
      "evidence": "moderate",
      "effort": "Low",
@@ -586,11 +588,11 @@
     }
    ]
   },
-  "workhorse_read": "You lean on one promise: second income carries 20 of your 60 ads in seven ideas, its Rs 10,000 script 10 in two voices. Stable Money spreads 63 ads over 41 ideas and leans on series: RD as the SIP of FDs, Papa Explaining and its idle-money bond script.",
-  "now_read": "You started 30 of your 60 on 9 to 11 Dec, all video: four new ideas run as two uploads of identical footage, and a 6-ad director skit shows no rate, end card or SEBI strip. Stable Money started 30 of 63 on 1 to 10 Dec.",
+  "workhorse_read": "You lean on one promise: second income carries 20 of your 60 ads in seven ideas, its Rs 10,000 script 10 in two voices. Stable Money spreads 92 ads over 60 ideas and leans on series: RD as the SIP of FDs, Papa Explaining and its idle-money bond script; its largest product is an FD-backed card (33 of 92), which you do not sell.",
+  "now_read": "You started 30 of your 60 on 9 to 11 Dec, all video: four new ideas run as two uploads of identical footage, and a 6-ad director skit shows no rate, end card or SEBI strip. Stable Money started 30 films on 1 to 10 Dec; its 29 image ads read 12 Dec (13 Jul to 18 Nov) sell the card, FDs and RD, none bonds.",
   "india_read": [
-   "Language: video, you speak Hinglish in 41 of 49 (8 in English) and Stable Money in all 60; image, all 11 of yours and all 3 of its are in English.",
-   "Timing: you started 20 of your 60 on 7 and 8 Oct 2026, a month before Diwali (8 Nov), and 30 on 9 to 11 Dec; Stable Money started 30 of 63 on 1 to 10 Dec.",
+   "Language: video, you speak Hinglish in 41 of 49 (8 in English) and Stable Money in all 60; image, all 11 of yours and all 32 of its are in English.",
+   "Timing: you started 20 of your 60 on 7 and 8 Oct 2026, a month before Diwali (8 Nov), and 30 on 9 to 11 Dec; Stable Money started 14 image ads on 15 Oct to 5 Nov (none names Diwali) and 30 films on 1 to 10 Dec.",
    "Destination: every sampled ad of both brands opens an app store listing (Google Play or the App Store); none uses a web page, WhatsApp or a form."
   ],
   "scripts": [
@@ -697,7 +699,7 @@
    {
     "title": "A parent and an adult child on bonds, every episode the same pair",
     "persona": "The young professional who helps a parent move savings, and the parent who saved all their life in FDs.",
-    "why": "Stable Money's Papa Explaining runs 7 of its 63 ads across three products; its bond film has run 200 days, longer than any of yours (193). Your first-salary skit already has a son help his mother invest; it runs once.",
+    "why": "Stable Money's Papa Explaining runs 7 of its 92 ads across three products; its bond film has run 200 days, longer than any of yours (193). Your first-salary skit already has a son help his mother invest; it runs once.",
     "evidence_ads": [
      "1359085176241049",
      "2029258324332952",
@@ -787,7 +789,7 @@
    {
     "title": "Creator first person: \"I buy bonds on Wint Wealth, and here is who should not\"",
     "persona": "25 to 35, follows finance creators, distrusts paid posts, wants to hear the catch.",
-    "why": "Your creator's \"first paid post\" has run 193 days, your longest-running ad, and a creator skit carries the second-income promise. Stable Money runs no creator-credited ad in 63.",
+    "why": "Your creator's \"first paid post\" has run 193 days, your longest-running ad, and a creator skit carries the second-income promise. Stable Money runs no creator-credited ad in 92.",
     "evidence_ads": [
      "1452959666055721",
      "1953272729391464"
@@ -1055,28 +1057,28 @@
   ]
  },
  "extras": {
-  "source": "Read from each brand's ad text, transcripts, frames and end-card small print (research/<brand>/concepts.md and the breakdowns), and from each website, re-read 11 and 12 Dec 2026. 63 Stable Money ads (30 of them started 1 to 10 Dec) against 60 Wint Wealth ads (30 of them started 9 to 11 Dec); read shares, not counts.",
+  "source": "Read from each brand's ad text, transcripts, frames and end-card small print (research/<brand>/concepts.md and the breakdowns), and from each website, re-read 11 and 12 Dec 2026 (the card page's benefits picture included). 92 Stable Money ads (30 films started 1 to 10 Dec, 29 image ads read 12 Dec) against 60 Wint Wealth ads (30 of them started 9 to 11 Dec); read shares, not counts.",
   "product_mix": {
    "A": {
     "items": [
      [
-      "Recurring deposit (RD)",
-      18
+      "FD-backed credit card",
+      33
      ],
      [
       "Fixed deposits",
-      17
+      25
      ],
      [
-      "FD-backed credit card",
-      17
+      "Recurring deposit (RD)",
+      23
      ],
      [
       "Bonds",
       11
      ]
     ],
-    "note": "13 of the 30 December ads sell the RD, 8 the card, 6 FDs and 3 bonds."
+    "note": "The card is the largest product in the sample, 33 of 92 (14 videos, 19 image ads); Wint Wealth sells no card, so it is not compared, only shown. Of the 29 image ads read 12 Dec, 16 sell the card, 8 FDs and 5 the RD; of the 30 December films, 13 the RD, 8 the card, 6 FDs and 3 bonds."
    },
    "B": {
     "items": [
@@ -1091,11 +1093,12 @@
   "contradictions": {
    "A": [
     {
-     "text": "Rate labels: 15 of 63 ads end on \"8.50%\" with QTOPFD1Q (or the same card) while the small print says it is a Senior Citizen rate (at select banks, or for 2Y and 2Y 3M at one small finance bank); no voice says so. Five RD films end on an FD label (8.30% or 8.50%).",
+     "text": "Rate labels: 24 of 92 ads show 8.50% while the small print says it is a Senior Citizen rate (at select banks, or for 2Y and 2Y 3M at one small finance bank): 15 films on end cards labelled QTOPFD1Q or the same card, where no voice says so, and 9 image ads (8 pictures), one headlined QTOPFD3Q over 8.50% beside \"Standard 8.00%\". Five RD films end on an FD label. The site now says 8.70%, \"India's highest FD rates\"; one picture says \"RD returns up to 8.50%\" (Shivalik SFB in its small print), a rate the RD page lists as \"Coming soon\".",
      "ads": [
+      "1360779826133616",
+      "878936188242410",
       "1905137347588517",
       "1501556755168336",
-      "4656155021378284",
       "1155359334087790",
       "1606041777962871"
      ]
@@ -1112,11 +1115,13 @@
      ]
     },
     {
-     "text": "Card: the December card films say \"lifetime free\" and lounge access \"bina kisi minimum spend criteria ke\"; an October card film's small print says lifetime-free claims are \"subject to CC Limit Maintenance\", the site asks a minimum FD of ₹50,000, and one film says 0.5% cashback on every transaction where its ad text says UPI.",
+     "text": "Card: one picture says \"The only free credit card you need for domestic lounge access\" with no source; 12 of 33 card ads say \"100% approval\" (7 ad texts, 6 pictures) and 4 texts \"No CIBIL check needed\", where the card small print (on all but two card pictures) says approval is subject to the Bank's terms; the card page's text says neither. Films say \"lifetime free\" with no minimum spend; small print ties it to \"CC Limit Maintenance\". Lounge visits: 10 on one picture, 8 elsewhere and on the site.",
      "ads": [
-      "4072829226355530",
-      "1155704677294548",
-      "1646669466828779"
+      "3404012889759642",
+      "1111323598488251",
+      "1646669466828779",
+      "948406311403969",
+      "4072829226355530"
      ]
     },
     {
@@ -1128,10 +1133,12 @@
      ]
     },
     {
-     "text": "Deposit cover: the car film says DICGC pays \"minimum 5 lakh\" per depositor and \"woh RBI ki guarantee hai\"; the site says DICGC, \"owned by RBI\", \"insures up to ₹5 lakh per bank, per depositor\", a ceiling, not a minimum.",
+     "text": "Deposit cover: the car film says DICGC pays \"minimum 5 lakh\" per depositor and \"woh RBI ki guarantee hai\"; two FD pictures print \"₹5L (per depositor) insured by DICGC\", while their own small print adds per bank and banks only; the site says DICGC \"insures up to ₹5 lakh per bank, per depositor\", a ceiling, not a minimum.",
      "ads": [
       "2326904344601231",
-      "1702488834906758"
+      "1702488834906758",
+      "1360779826133616",
+      "1843147880066782"
      ]
     }
    ],

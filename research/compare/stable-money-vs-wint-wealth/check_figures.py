@@ -2,7 +2,11 @@
 own text and transcripts, breakdown.md files and site.md (COMPARE_RUNBOOK.md step 6). Stops at the first failure.
 12 Dec 2026: Wint Wealth grew from 30 to 60 ads (30 videos started 9 to 11 Dec, read 12 Dec); the new facts (same footage
 uploaded twice, Sell Anytime against the buyer print, secured against not risk-free, money back against not guaranteed in
-one frame, Rs 10,000 against the site's Rs 1,000, a man repeating the woman's script) are checked at the end.
+one frame, Rs 10,000 against the site's Rs 1,000, a man repeating the woman's script) are checked after the main block.
+12 Dec 2026, 92 ads: Stable Money grew from 63 to 92 with 29 image ads (24 pictures) from its image-and-meme view in the
+default order; their facts (products, dates, Senior Citizen small print, the "Top FD rates in India" picture, card claims
+against the card page, DICGC per depositor, blurred card names, Devanagari ad text shown in Roman letters, the built page
+scan) are checked at the end.
 Usage: python3 check_figures.py"""
 import json
 import re
@@ -33,16 +37,16 @@ cid = lambda l: ads[l]["tags"].get("concept_id")
 prod = json.loads((H / "products.json").read_text())["ads"]
 
 # sample and ideas
-ok(len(A) == 63 and len(B) == 60, "sample 63 v 60")
-ok(len({cid(l) for l in A}) == 41 and len({cid(l) for l in B}) == 29, "ideas 41 and 29")
-ok(Counter(prod[l] for l in A) == Counter({"recurring_deposit": 18, "fixed_deposit": 17, "fd_backed_card": 17, "bonds": 11}), "SM product counts")
+ok(len(A) == 92 and len(B) == 60, "sample 92 v 60")
+ok(len({cid(l) for l in A}) == 60 and len({cid(l) for l in B}) == 29, "ideas 60 and 29")
+ok(Counter(prod[l] for l in A) == Counter({"fd_backed_card": 33, "fixed_deposit": 25, "recurring_deposit": 23, "bonds": 11}), "SM product counts")
 ok(all(prod[l] == "bonds" for l in B), "WW all bonds")
 bA = [l for l in A if prod[l] == "bonds"]
 ok(len(bA) == 11 and all(A[l]["medium"] == "video" for l in bA), "SM 11 bond ads, all video")
 ok(sum(B[l]["medium"] == "image" for l in B) == 11 and sum(B[l]["medium"] == "video" for l in B) == 49, "WW 11 image, 49 video")
 ok(C["meta"]["brands"]["B"]["top30_all"]["image"] == 11, "WW top 30 holds 11 images")
 ok(C["meta"]["brands"]["A"]["top30_all"] == {"video": 27, "image": 3, "n": 30}, "SM top 30: 27 video, 3 image")
-ok(all(prod[l] == "fd_backed_card" for l in A if A[l]["medium"] == "image"), "SM's 3 image ads are all the card")
+ok(Counter(prod[l] for l in A if A[l]["medium"] == "image") == Counter({"fd_backed_card": 19, "fixed_deposit": 8, "recurring_deposit": 5}), "SM image ads: 19 card, 8 FD, 5 RD, no bonds")
 # idle-money series
 ser = {s["name"]: s for k in "AB" for s in C["lean"][k]["all"]["series"]}
 idle = ser["Idle-money bonds script, three performers"]
@@ -62,7 +66,7 @@ ok(papa["n"] == 7 and len(papa["products"]) == 3 and papa["longest_days"] == 200
 c14 = [l for l in A if cid(l) == "SM-c14"]
 ok(len(c14) == 2 and max(A[l]["days"] for l in c14) == 200, "Papa bond film 2 ads 200 days")
 ok(max(B[l]["days"] for l in B) == 193 and cid(max(B, key=lambda l: B[l]["days"])) == "WW-c08", "WW longest 193, creator post")
-ok(papa["n"] == 7 and len(A) == 63 and c14 and max(A[l]["days"] for l in c14) == 200, "B verdict: Papa 7 of 63, bond film 200 days")
+ok(papa["n"] == 7 and len(A) == 92 and c14 and max(A[l]["days"] for l in c14) == 200, "B verdict: Papa 7 of 92, bond film 200 days")
 ok(max(A[l]["days"] for l in bA) == 200, "longest bond ad in either sample")
 bd14 = (R / "stable-money/videos/17868682956656308/breakdown.md").read_text()
 ok("9.75% YTM" in bd14 and "8.50% YTM" in bd14, "Papa bond app screen 9.75% and 8.50% YTM")
@@ -95,9 +99,10 @@ SEN_ASSETS = {"1061581183380693", "1164032119285655", "1419759219573556", "21948
 for a in SEN_ASSETS:
     ok(re.search(r"senior citizen", (R / f"stable-money/videos/{a}/breakdown.md").read_text(), re.I), f"senior small print {a}")
 sen = [l for l in A if A[l].get("asset") in SEN_ASSETS]
-ok(len(sen) == 15, "15 ads with senior-citizen small print")
+ok(len(sen) == 15, "15 video ads with senior-citizen small print")
 stop1 = X["A"]["plan"]["stop"][0]["basis"][4:].split(",")
-ok(set(stop1) == set(sen), "stop 1 ads are the 15")
+ok(len(stop1) == 24 and set(sen) <= set(stop1), "stop 1 ads are the 15 films and 9 image ads")
+ok(stop1[0] == "1360779826133616", "stop 1 links the Top FD rates picture first")
 ok(not any(re.search(r"senior", A[l]["transcript"], re.I) for l in A), "no voice says senior citizen")
 ok(len(ser["RD end card with an FD label"]["ad_ids"]) == 5, "five RD films with FD label")
 # withdraw any time
@@ -129,10 +134,10 @@ ok(len(wdec) == 30 and min(B[l]["start_date"] for l in wdec) == "2026-12-09" and
 ok(all(B[l]["medium"] == "video" and prod[l] == "bonds" for l in wdec), "WW December all bond videos")
 ok(set(wdec) == {l for l in B if (raw["B"][l].get("sample_views") or {}).get("video")}, "WW December ads are the 12 Dec video view")
 ok(Counter(cid(l) for l in wdec)["WW-c11"] == 1 and len({cid(l) for l in wdec} - {"WW-c11"}) == 7, "29 on seven new ideas, one c11")
-ok(C["now"]["A"]["n"] == 38 and C["now"]["B"]["n"] == 31, "recent 38 and 31")
+ok(C["now"]["A"]["n"] == 41 and C["now"]["B"]["n"] == 31, "recent 41 and 31")
 # language by medium
 lang = lambda d, m: Counter(a["tags"].get("language") for a in d.values() if a["medium"] == m)
-ok(lang(A, "video") == Counter({"hinglish": 60}) and lang(A, "image") == Counter({"english": 3}), "SM language")
+ok(lang(A, "video") == Counter({"hinglish": 60}) and lang(A, "image") == Counter({"english": 32}), "SM language")
 ok(lang(B, "video") == Counter({"hinglish": 41, "english": 8}) and lang(B, "image") == Counter({"english": 11}), "WW language")
 ok(all(a["destination"] == "app" for a in ads.values()), "all to app")
 # WW contradictions and stops
@@ -220,4 +225,85 @@ for l in wdec:
 ok(B["2707367999779364"]["transcript"].count("[speech not recovered]") >= 1, "railway lost speech marked")
 # Stable Money site re-read 12 Dec
 ok("## Re-read 12 Dec 2026" in smsite and "Earn Up to 8.70%" in smsite, "SM site 12 Dec")
+# --- 12 Dec, 92 ads: Stable Money's 29 image ads from its image-and-meme view (default order) ---
+import hashlib  # noqa: E402
+import sys  # noqa: E402
+SMD = R / "stable-money"
+crawlA = json.loads((SMD / "crawl-state.json").read_text())
+ok(any('view {"media":"meme"} -> 30 ads (window total 65), 29 new, 92 unique' in l for l in crawlA["log"]), "meme view: 30 shown of about 65, 29 new")
+memeA = [l for l in A if "meme" in (raw["A"][l].get("sample_views") or {})]
+newA = [l for l in memeA if l != "948406311403969"]
+ok(len(memeA) == 30 and len(newA) == 29 and (raw["A"]["948406311403969"]["sample_views"] or {}).get("all") == 22, "29 new, one already held from 19 Nov")
+ok(all(A[l]["medium"] == "image" for l in newA), "all 29 are image ads")
+ok(min(A[l]["start_date"] for l in newA) == "2026-07-13" and max(A[l]["start_date"] for l in newA) == "2026-11-18", "started 13 Jul to 18 Nov")
+ok(Counter(prod[l] for l in newA) == Counter({"fd_backed_card": 16, "fixed_deposit": 8, "recurring_deposit": 5}), "16 card, 8 FD, 5 RD, no bonds")
+ok(len({hashlib.md5((SMD / f"images/{l}.jpg").read_bytes()).hexdigest() for l in newA}) == 24, "24 different pictures")
+ok(C["creatives"]["A"]["images"] == 27 and C["creatives"]["A"]["image_ads"] == 32, "27 pictures behind 32 image ads")
+ok(sum(l in C["now"]["A"]["ad_ids"] for l in newA) == 3, "3 of the new image ads had run 30 days or fewer")
+ok(sum("2026-10-15" <= A[l]["start_date"] <= "2026-11-05" for l in A if A[l]["medium"] == "image") == 14, "14 image ads started 15 Oct to 5 Nov")
+ok(not any(re.search(r"diwali|deepavali|festive", json.dumps(raw["A"][l]) + (SMD / f"statics/{l}.md").read_text(), re.I) for l in newA), "none names Diwali")
+ok(Counter((prod[l], A[l]["medium"]) for l in A if prod[l] == "fd_backed_card") == Counter({("fd_backed_card", "image"): 19, ("fd_backed_card", "video"): 14}), "card 14 videos, 19 image ads")
+ok(sum(prod[l] != "bonds" for l in A) == 81, "81 of 92 sell FDs, RD or the card")
+ok(len({cid(l) for l in A}) == 60 and sum(prod[l] == "bonds" for l in newA) == 0, "no bond ad among the new")
+def words(l):
+    md = (SMD / f"statics/{l}.md").read_text() if (SMD / f"statics/{l}.md").exists() else ""
+    m = re.search(r"## Words on the image\n(.*?)\n## ", md, re.S)
+    return m.group(1) if m else ""
+# Senior Citizen 8.50% on the pictures
+SEN_IMG = [l for l in A if A[l]["medium"] == "image" and re.search(r"senior citizen", words(l), re.I) and "8.50" in words(l)]
+ok(len(SEN_IMG) == 9 and len({hashlib.md5((SMD / f"images/{l}.jpg").read_bytes()).hexdigest() for l in SEN_IMG}) == 8, "8.50% with Senior Citizen small print: 9 image ads, 8 pictures")
+ok(set(stop1) == set(sen) | set(SEN_IMG), "stop 1 is the 15 films and the 9 image ads")
+c43 = [l for l in A if cid(l) == "SM-c43"]
+ok(len(c43) == 3 and all(re.search(r"senior citizen", words(l), re.I) and "8.5" not in words(l) for l in c43), "c43: Senior small print, no rate on the picture (not counted)")
+c48 = [l for l in A if cid(l) == "SM-c48"]
+ok(len(c48) == 2 and all("Top FD rates in India" in words(l) and "Standard 8.00% p.a." in words(l) and "Senior Citizen 8.50% p.a." in words(l) for l in c48), "Top FD rates in India over 8.50%, Standard 8.00%")
+ok(all("₹5L (per depositor) insured by DICGC" in words(l) for l in c48) and sum("per depositor" in words(l) for l in A) == 2, "two pictures: 5L per depositor")
+ok(all(re.search(r"per depositor per bank", (SMD / f"statics/{l}.md").read_text(), re.I) for l in c48), "their small print adds per bank")
+ok("RD returns up to 8.50%" in words("878936188242410") and "Shivalik" in words("878936188242410"), "RD picture 8.50% Shivalik")
+# card claims
+card = [l for l in A if prod[l] == "fd_backed_card"]
+txt = lambda l: (raw["A"][l].get("body") or "") + " " + (raw["A"][l].get("headline") or "")
+appr_t = [l for l in A if re.search(r"100\s?% approval", txt(l), re.I)]
+appr_i = [l for l in A if re.search(r"100\s?% approval", words(l), re.I)]
+ok(len(appr_t) == 7 and len(appr_i) == 6 and len(set(appr_t) | set(appr_i)) == 12 and set(appr_t) | set(appr_i) <= set(card), "100% approval: 12 of 33 card ads, 7 texts, 6 pictures")
+ok(len([l for l in A if re.search(r"no cibil check", txt(l), re.I)]) == 4, "4 texts: No CIBIL check needed")
+ok([l for l in A if "only free credit card" in words(l).lower()] == ["3404012889759642"], "one picture: only free credit card")
+ok([l for l in A if re.search(r"10 free", words(l), re.I)] == ["948406311403969"], "10 lounge visits on one picture")
+card_img = [l for l in card if A[l]["medium"] == "image"]
+noprint = [l for l in card_img if not re.search(r"small print|disclaimer", words(l), re.I) or "No small print" in words(l)]
+ok(sorted(noprint) == ["1111323598488251", "948406311403969"], "two card pictures with no small print")
+ok(all(re.search(r"approval[^.]*subject to|subject to[^.]*approval|Approval, rewards", (SMD / f"statics/{l}.md").read_text(), re.I) or l in noprint or "as in 1022650000551778" in words(l) or "same Suryoday SFB co-brand disclaimer" in words(l) or "same disclaimer" in words(l) for l in card_img), "card small print: approval subject to the Bank's terms")
+ok(len([l for l in A if re.search(r"0 forex|0 FOREX", words(l))]) >= 5, "0 forex on the pictures")
+ok(sorted(l for l in A if re.search(r"annual fee", words(l), re.I)) == sorted(["1453015220310707", "1603714778177648", "1983572202600853"]), "0 annual fee on 3 pictures")
+ok(sorted(l for l in A if re.search(r"visa", words(l), re.I)) == ["1453015220310707", "1844745619893714"] and [l for l in A if "Atlys" in words(l)] == ["1844745619893714"], "visa discount on 2 pictures, Atlys on 1")
+for q in ["India's highest FD rates", "Shivalik SF Bank Up to 8.50% p.a.\" with \"Coming soon\"", "\"Save ₹4,000 on Visa\"", "\"0 Forex charges\"",
+          "no Atlys anywhere in the page source", "No \"only free\", \"100% approval\", \"CIBIL\", \"annual fee\" or \"joining fee\" in the visible text",
+          "## Build-day re-read 12 Dec 2026"]:
+    ok(q in (SMD / "site.md").read_text(), f"site.md: {q}")
+# series and leaning after the pull
+ok(ser["RD as the SIP of fixed deposits"]["n"] == 16 and {cid(l) for l in ser["RD as the SIP of fixed deposits"]["ad_ids"]} >= {"SM-c43"}, "RD as SIP 16 with the c43 picture")
+ok(ser["Gold and wallet look for FDs"]["n"] == 5 and ser["Card set against other cards"]["n"] == 6, "new series 5 and 6")
+aser = sorted(C["lean"]["A"]["all"]["series"], key=lambda x: -x["score"])
+ok([x["name"] for x in aser[:3]] == ["RD as the SIP of fixed deposits", "Papa Explaining", "Idle-money bonds script, three performers"], "SM series ranking")
+ok(C["lean"]["A"]["focus"]["top"][0]["idea"] == "SM-c14", "bond workhorse still the Papa bond film")
+# Devanagari ad text in Roman letters, blurred card names
+ok(all(ads[l]["body"].startswith("(The ad's own text, written in Devanagari script, shown here in Roman letters:)") for l in ("1359085176241049", "1690045142234207")), "Devanagari ad text transliterated")
+RED = ("1111323598488251", "1453015220310707", "1022650000551778")
+ok(all(ads[l]["still"] == f"../compare/stable-money-vs-wint-wealth/redacted/{l}.jpg" for l in RED), "three card pictures use blurred copies")
+# built page scan
+PAGE = Path("/tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad/pages/stable-money-vs-wint-wealth/index.html")
+h = PAGE.read_text()
+vis = re.sub(r"data:[^\"')]+", "", re.sub(r"<script.*?</script>|<style.*?</style>", "", h, flags=re.S))
+ok(h.count("{{") == 0 and "product.name" not in h and "product.brand" not in h, "no template tokens on the page")
+ok(not re.search(r"[Ͱ-ϿЀ-ӿ؀-ۿऀ-෿぀-ヿ一-鿿]", h), "no non-Latin script on the page, appendix included")
+ok(not re.search(r"[–—]", vis), "no em or en dashes on the page")
+ok(not re.search(r"SAURABH|Saurabh|\bAnuj\b|Urvesh|Mohit|Divyanshu|Paulified", vis), "no names on the page")
+ok("92 ads" in vis and "about 22%" in vis and "63 ads" not in vis and "41 ideas" not in vis, "page counts are the 92-ad ones")
+sys.path.insert(0, str(R.parent / "teardown" / "compare"))
+from build import Images  # noqa: E402
+im_ = Images({"A": str(SMD)})
+emb = set(re.findall(r"data:image/jpeg;base64,[A-Za-z0-9+/=]+", h))
+W = (120, 160, 200, 240, 320, 360, 480)
+ok(not ({im_.uri("A", f"images/{l}.jpg", w) for l in RED for w in W} & emb), "no unblurred card-name picture embedded")
+ok(all({im_.uri("A", f"../compare/stable-money-vs-wint-wealth/redacted/{l}.jpg", w) for w in W} & emb for l in RED), "blurred copies embedded")
 print(f"check_figures: {n} checks passed")

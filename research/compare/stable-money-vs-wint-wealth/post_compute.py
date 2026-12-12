@@ -1,19 +1,21 @@
 """Pair-local fixes to comparison.json after compute.py (run by build.sh; no shared tool is changed).
-Rebuild of 12 Dec 2026: Stable Money 63 ads (33 read 19 Nov, 30 read 11 Dec), Wint Wealth 60 (30 read 19 Nov, 30 read
-12 Dec from its video-only view in relevancy order).
+Rebuild of 12 Dec 2026: Stable Money 92 ads (33 read 19 Nov, 30 read 11 Dec, 29 image ads read 12 Dec from its
+image-and-meme view in the default order), Wint Wealth 60 (30 read 19 Nov, 30 read 12 Dec from its video-only view in
+relevancy order).
 1. Top 30 line. The crawler records two Stable Money views under the same "all" key: the all-ads view sorted by
    impressions (19 Nov) and the all-ads view sorted by relevancy (11 Dec), so compute.py's top 30 mixes them. Here it is
    taken from the 19 Nov view only (ads read on 20 Nov with an "all" rank): 30 ads for each brand.
 2. Recent ads. compute.py counts "launched in the last 30 days" against one snapshot date (11 Dec), but the first 33
    Stable Money ads and all 30 Wint Wealth ads were read on 19 Nov (days counted to 20 Nov). An ad is recent here when it
    had run 30 days or fewer on the day it was read (its days live). Wint Wealth's 30 ads read 12 Dec started 9 to 11 Dec.
-3. Unfilled catalogue fields. 11 ads (10 Stable Money, 1 Wint Wealth) carry "{{product.name}}" as headline and/or
+3. Unfilled catalogue fields. 25 ads (24 Stable Money, 14 of them new image ads, and 1 Wint Wealth) carry "{{product.name}}" as headline and/or
    "{{product.brand}}" as ad text. The field is blanked; an ad left with no text shows a bracketed note. Opening lines
    come from the spoken first line or the words on the image, never from a placeholder.
 4. Names beside faces. Spoken or captioned first names of characters (a couple's row in SM-c10, a kitchen skit in
    WW-c01 and WW-c06) and a creator's name and channel in WW-c01's ad text are shown as [name]; the page never identifies
    a person from a face. SM-c38's still carries a captioned name under two faces, so the page shows a copy with the
-   caption band blurred (redacted/ in this folder).
+   caption band blurred (redacted/ in this folder). From the 92-ad build, three card pictures with a sample cardholder
+   name on the card beside a woman's face are shown as blurred copies too (make_redacted.py).
 5. Scripts in Roman script. Many machine transcripts are in Devanagari or Urdu script, and the standout frame lines came
    from those segments. Each video ad's script and each standout frame line is taken from the timed Roman-script reading
    in its breakdown.md ("Script (verbatim)"), which was checked by hand; [?] marks a word the reading is unsure of. A frame
@@ -29,6 +31,9 @@ Rebuild of 12 Dec 2026: Stable Money 63 ads (33 read 19 Nov, 30 read 11 Dec), Wi
 7. Method lines for three read dates and two Library orders (days_note, snapshot_note, order_note, order_method).
 8. Doubtful readings (12 Dec). A script holding [?] opens with "(Doubtful reading: ...)", and an opening line or frame
    line holding [?] is shown as "(doubtful) ..."; the method says what [?] means.
+9. Ad text in Devanagari (12 Dec, 92 ads). Two Papa Explaining ads (SM-c14) carry Stable Money's own ad text in
+   Devanagari script, which the 63-ad page showed in two appendix panels. It is shown in Roman letters, marked as the
+   ad's own words transliterated; no other ad text holds a non-Latin script (checked below).
 Usage: python3 post_compute.py <comparison.json>"""
 import datetime as dt
 import json
@@ -65,7 +70,7 @@ for k in "AB":
     recent = [l for l, a in ads.items() if a["brand"] == k and int(raw[k][l]["days_running"]) <= C["meta"]["thresholds"]["now_days"]]
     recent.sort(key=lambda l: ads[l]["start_date"], reverse=True)
     C["now"][k] = {"n": len(recent), "ad_ids": recent, "by_row": dict(Counter(ads[l]["row"] or "unclear" for l in recent))}
-assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (38, 31), (C["now"]["A"]["n"], C["now"]["B"]["n"])
+assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (41, 31), (C["now"]["A"]["n"], C["now"]["B"]["n"])
 
 # 3. Placeholders
 PH = re.compile(r"\{\{product\.\w+\}\}")
@@ -82,7 +87,7 @@ for l, a in ads.items():
         fixed.append(l)
         if not (a["headline"] or "").strip() and not (a["body"] or "").strip():
             a["body"] = NONE_TEXT
-assert len(fixed) == 11, len(fixed)
+assert len(fixed) == 25, len(fixed)
 assert not any("{{" in (a.get("hook_text") or "") for a in ads.values())
 
 
@@ -190,6 +195,12 @@ for l, a in ads.items():
 for side in "AB":
     for s in C["standouts"][side]:
         assert ads[s["ad_id"]].get("asset") != "2823870934645524"
+# 12 Dec, 92 ads: three card pictures print a cardholder name on the card beside a woman's face; make_redacted.py
+# writes copies with the name band blurred.
+for l in ("1111323598488251", "1453015220310707", "1022650000551778"):
+    assert (HERE / "redacted" / f"{l}.jpg").exists(), l
+    assert ads[l]["still"] == f"images/{l}.jpg", ads[l]["still"]
+    ads[l]["still"] = f"../compare/stable-money-vs-wint-wealth/redacted/{l}.jpg"
 
 # 6. Words a minute
 LOW = {"1164032119285655", "1395729735988861", "1402156101838563", "1509941644220457", "2034608053871587",
@@ -224,14 +235,17 @@ C["meta"]["unmeasured_note"] = (f"Wint Wealth's 11 videos started 9 to 11 Dec co
 # 7. Method lines
 m = C["meta"]
 m["days_note"] = ("counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read "
-                  "19 Nov, 11 Dec 2026 for Stable Money's 30 December videos and 12 Dec 2026 for Wint Wealth's 30 December videos.")
-m["snapshot_note"] = ("Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money) and 12 Dec 2026 (Wint "
-                      "Wealth); an ad read on 19 Nov was not checked again later. " + C["meta"]["unmeasured_note"] +
+                  "19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that "
+                  "day and Wint Wealth's 30 December videos.")
+m["snapshot_note"] = ("Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and "
+                      "12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos); an ad read on 19 Nov keeps "
+                      "its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. " + C["meta"]["unmeasured_note"] +
                       " Scripts come from readings checked by hand against the captions; [?] marks a word that could not be "
                       "made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks "
                       "stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit).")
 m["order_note"] = ("Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; "
-                   "Wint Wealth video only, read 12 Dec); everything else comes from views sorted by impressions, highest "
+                   "Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme "
+                   "view in the Library's default order; everything else comes from views sorted by impressions, highest "
                    "first, read 19 Nov.")
 m["order_method"] = ""
 # 8. Doubtful readings
@@ -251,6 +265,17 @@ for side in "AB":
             if "[?]" in (f.get("spoken") or "") and not f["spoken"].startswith("(doubtful)"):
                 f["spoken"] = "(doubtful) " + f["spoken"]
 m["doubtful_scripts"] = doubtful
+# 9. Devanagari ad text in Roman letters
+DEV_BODY = ("Wealth बनानी है तो spread करो—एक जगह नहीं, हर asset में balance रखो Explained by Papa\n\n"
+            "Comment “Link” to get in your DM or Checkout in Bio 🔗")
+ROMAN_BODY = ("(The ad's own text, written in Devanagari script, shown here in Roman letters:) Wealth banani hai to spread karo, "
+              "ek jagah nahi, har asset mein balance rakho. Explained by Papa\n\nComment “Link” to get in your DM or Checkout in Bio 🔗")
+dev = [l for l, a in ads.items() if NONLATIN.search(a.get("body") or "")]
+assert sorted(dev) == ["1359085176241049", "1690045142234207"], dev
+for l in dev:
+    assert ads[l]["body"] == DEV_BODY, ads[l]["body"]
+    ads[l]["body"] = ROMAN_BODY
+assert not NONLATIN.search(json.dumps(C, ensure_ascii=False)), "non-Latin script left in comparison.json"
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
 print("doubtful scripts", doubtful)
 print("post_compute: top30", m["brands"]["A"]["top30_all"], m["brands"]["B"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"],

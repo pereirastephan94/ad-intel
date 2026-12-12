@@ -60,3 +60,17 @@ Claims in the 29 new image ads worth checking, and what the pages say:
 | "The safest FD" (app screen inside the picture) | 2238650030367038 | Home: "Your security is DICGC's"; no page uses "safest". |
 
 Unchanged since the earlier 12 Dec read: RD "Withdraw anytime" and the FAQ "You can withdraw your RD anytime after 7 days of booking." with an early-withdrawal penalty example; "Over 60 lakh users" and "Trusted by 60 lakh+ customers"; bonds page title "Bonds: Secure Investments for Guaranteed Returns" with no rate; "FDs and Co-branded Credit Cards are not regulated by SEBI". None of the 29 new image ads is a bond ad, so the "up to 12%" bond finding is unchanged.
+
+## Build-day re-read 12 Dec 2026 (for the 92 against 60 page)
+
+Fetched 12 Dec 2026 with curl through the session proxy, at build time: https://stablemoney.in/, /rd, /credit-card, /bonds (all answered). The card page's benefits picture (https://stablemoney.in/_app/immutable/assets/credit-card-travel-benefits.BuATzXLy.webp) was downloaded and looked at. The card terms PDF was not tried (refused on 11 Dec).
+
+Checked against the claims handed to this build:
+- Home: title "Stable Money - Earn Up to 8.70% with High-Yield Fixed Deposits"; heading "8.70%" beside "India's highest FD rates". Unchanged since the earlier 12 Dec reads.
+- RD page: "Earn up to 8.50% p.a."; the bank list names "Shivalik SF Bank Up to 8.50% p.a." with "Coming soon" (twice on the page); "Withdraw anytime"; FAQ "You can withdraw your RD anytime after 7 days of booking." Unchanged.
+- Card page, visible text: "Cashback on transactions", "Lounge & 20+ RuPay benefits", "UPI based credit card", "Lounge access is available only on the physical card. Minimum FD of ₹50,000 required." No "only free", "100% approval", "CIBIL", "annual fee" or "joining fee" in the visible text, and no Atlys anywhere in the page source.
+- Card page, picture (correction to the earlier 12 Dec table, which said these were not on the card page): a "RuPay Travel benefits" picture, alt text "RuPay travel benefits: 8 airport lounge visits, save ₹4,000 on Visa, 0 forex charges", shows three tiles: "8 airport lounge visits" ("Enjoy domestic airport lounge visits every year"), "Save ₹4,000 on Visa" ("Unlock a discount on your visa application", marked NEWLY ADDED, with a "100% APPROVAL" seal drawn on the passport) and "0 Forex charges" ("Pay internationally without any forex charges", NEWLY ADDED). The page title also says "Zero Forex Benefits" and the meta description "zero forex markup on international spends". So 0 forex and the ₹4,000 visa saving are on the card page as a picture; the visa partner (Atlys in one ad) is not named, and no terms for either are on the page.
+- Annual fee: "no annual fee" appears only inside the page's app code (a sign-up step subtitle, "Lifetime free travel card, no annual fee"), not as page text. "0 ANNUAL FEE*" in three ads is therefore not stated on the page as read.
+- Bonds page: title "Bonds: Secure Investments for Guaranteed Returns", no rate. Unchanged.
+
+Faces and names: three card pictures in the ads (1111323598488251, 1453015220310707, 1022650000551778) print a sample cardholder name on the card beside a woman's face; the comparison page shows them with that band blurred.

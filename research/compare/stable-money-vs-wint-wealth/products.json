@@ -11,12 +11,12 @@
   "A": [
    {
     "key": "fixed_deposit",
-    "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec); \"India's highest FD rates\"; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
+    "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec); \"India's highest FD rates\"; no standard and senior split in the text read; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
     "url": "https://stablemoney.in/"
    },
    {
     "key": "recurring_deposit",
-    "claim": "\"Earn up to 8.50% p.a. guaranteed\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example)",
+    "claim": "\"Earn up to 8.50% p.a. guaranteed\", where the bank list shows Shivalik SF Bank's \"Up to 8.50% p.a.\" as \"Coming soon\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example)",
     "url": "https://stablemoney.in/rd"
    },
    {
@@ -26,7 +26,7 @@
    },
    {
     "key": "fd_backed_card",
-    "claim": "\"Your lifetime free Travel card is ready\"; minimum FD ₹50,000; lounge on the physical card only; the terms PDF could not be read",
+    "claim": "\"Your lifetime free Travel card is ready\"; a benefits picture shows \"8 airport lounge visits\", \"Save ₹4,000 on Visa\" (no partner named) and \"0 Forex charges\"; minimum FD ₹50,000; lounge on the physical card only; no \"only free\", \"100% approval\", CIBIL or annual fee wording in the page text; the terms PDF could not be read",
     "url": "https://stablemoney.in/credit-card"
    },
    {
@@ -114,6 +114,35 @@
   "4630467890564157": "recurring_deposit",
   "2277528889485468": "recurring_deposit",
   "1155359334087790": "recurring_deposit",
+  "1111323598488251": "fd_backed_card",
+  "1130178269758626": "fd_backed_card",
+  "1983572202600853": "fd_backed_card",
+  "1603714778177648": "fd_backed_card",
+  "1043836498015685": "fixed_deposit",
+  "1124540186888454": "fd_backed_card",
+  "1442423787867702": "recurring_deposit",
+  "1575689494312440": "recurring_deposit",
+  "1568442998239332": "fd_backed_card",
+  "1076011868200246": "recurring_deposit",
+  "1453015220310707": "fd_backed_card",
+  "1226402066224990": "fd_backed_card",
+  "1387786756536774": "fd_backed_card",
+  "2274454556659561": "fd_backed_card",
+  "1366823842229905": "recurring_deposit",
+  "40104116149175314": "fixed_deposit",
+  "1056270816909185": "fd_backed_card",
+  "29054333844192397": "fixed_deposit",
+  "1466546842036552": "fixed_deposit",
+  "878936188242410": "recurring_deposit",
+  "29310959018535355": "fd_backed_card",
+  "1407983828075104": "fixed_deposit",
+  "2785553591819461": "fd_backed_card",
+  "1751974699321326": "fd_backed_card",
+  "3404012889759642": "fd_backed_card",
+  "2238650030367038": "fixed_deposit",
+  "1360779826133616": "fixed_deposit",
+  "1843147880066782": "fixed_deposit",
+  "1844745619893714": "fd_backed_card",
   "1953272729391464": "bonds",
   "1375574504560912": "bonds",
   "1608750657392609": "bonds",

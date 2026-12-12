@@ -1,7 +1,8 @@
 """Pair-local wording fixes to the built page (run by build.sh after build.py; no shared tool is changed).
 build.py assumes one snapshot date and one sample order. Here Stable Money's first 33 ads and Wint Wealth's first 30 were
-read on 19 Nov 2026 from views sorted by impressions, Stable Money's other 30 on 11 Dec and Wint Wealth's other 30 on
-12 Dec from views sorted by relevancy, so the lines that say otherwise are reworded. The pacing note says how many Wint
+read on 19 Nov 2026 from views sorted by impressions, Stable Money's next 30 on 11 Dec and Wint Wealth's other 30 on
+12 Dec from views sorted by relevancy, and Stable Money's 29 image ads on 12 Dec from its image-and-meme view in the default
+order, so the lines that say otherwise are reworded. The pacing note says how many Wint
 Wealth videos are left out of the timing figures (no video file, so not measured). Each replacement must match exactly the stated number of times,
 else the script stops. A search of the page for template tokens ("{{") must come back empty.
 Usage: python3 fix_page.py <index.html>"""
@@ -17,13 +18,16 @@ FIX = [
      "Ads that had run 30 days or fewer on the day they were read. On 19 Nov the views were sorted by lifetime impressions, so a recent ad "
      "there had already reached many people; Stable Money's 30 December videos come from a view sorted by relevancy (11 Dec), so they show "
      "what it started in December, not what it shows most; Wint Wealth's 30 December videos come from its video view sorted by relevancy "
-     "(12 Dec), read the same way.", 1),
+     "(12 Dec), read the same way; Stable Money's 29 image ads read 12 Dec come from its image-and-meme view in the Library's default "
+     "order, so the 3 of them that had run 30 days or fewer show what it was running, not what it shows most.", 1),
     ("Ads still in the sample, by start month. Impressions add up over time, so older months are favoured.",
      "Ads in the sample, by start month. Impressions add up over time, so older months are favoured in the 19 Nov views; "
-     "each brand's December bar comes from a relevancy view (11 and 12 Dec).", 1),
+     "each brand's December bar comes from a relevancy view (11 and 12 Dec), and 29 of Stable Money's July to November ads "
+     "(all image ads) from its image-and-meme view in the default order (12 Dec).", 1),
     ("We use what is public: whether the Library ranks an ad highest by impressions, how long it has run, and how many versions run.",
      "We use what is public: whether the Library ranks an ad highest by impressions (19 Nov views), how long it has run, and how many "
-     "versions run. The 11 and 12 Dec relevancy views are the Library's own undocumented order, not a ranking by impressions or spend.", 1),
+     "versions run. The 11 and 12 Dec relevancy views and Stable Money's 12 Dec image-and-meme view in the default order are the "
+     "Library's own undocumented orders, not a ranking by impressions or spend.", 1),
     ("<b>Snapshot.</b> 12 December 2026.", "<b>Snapshots.</b> 19 November, 11 December and 12 December 2026.", 1),
     ("Built from the public Meta Ad Library on 12 December 2026.", "Built from the public Meta Ad Library, read 19 November, 11 December and 12 December 2026.", 1),
     ("Medians over distinct videos, not ads, so one video run in many versions counts once.",
@@ -41,7 +45,7 @@ for old, new, n in FIX:
     s = s.replace(old, new)
 # The end-card label is the ad's own words; it is marked as quoted ad content (class q), which the lint skips, as it
 # skips every other quoted ad line. The generators write a marker so that build.py's lint never sees the bare word.
-LABELS = {"QTOPFD1Q": "India&#x27;s Top FD Rates", "QTOPFD2Q": "India&#x27;s Top FD rates"}
+LABELS = {"QTOPFD1Q": "India&#x27;s Top FD Rates", "QTOPFD2Q": "India&#x27;s Top FD rates", "QTOPFD3Q": "Top FD rates in India"}
 for mk, lab in LABELS.items():
     if mk not in s:
         sys.exit(f"fix_page: marker {mk} missing")
