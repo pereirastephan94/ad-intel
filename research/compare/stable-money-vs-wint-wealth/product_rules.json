@@ -1,6 +1,22 @@
 {
- "fd_backed_card": ["credit card", "fd card", "lounge"],
- "recurring_deposit": ["recurring deposit", "rd"],
- "bonds": ["bond", "bonds"],
- "fixed_deposit": ["fixed deposit", "fixed deposits", "fd", "fds"]
+ "fd_backed_card": [
+  "credit card",
+  "fd card",
+  "lounge"
+ ],
+ "recurring_deposit": [
+  "recurring deposit",
+  "rd"
+ ],
+ "bonds": [
+  "bond",
+  "bonds",
+  "wint named once"
+ ],
+ "fixed_deposit": [
+  "fixed deposit",
+  "fixed deposits",
+  "fd",
+  "fds"
+ ]
 }

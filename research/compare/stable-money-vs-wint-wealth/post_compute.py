@@ -1,11 +1,12 @@
 """Pair-local fixes to comparison.json after compute.py (run by build.sh; no shared tool is changed).
-Rebuild of 11 Dec 2026: Stable Money 63 ads (33 read 19 Nov, 30 read 11 Dec), Wint Wealth 30 (read 19 Nov).
+Rebuild of 12 Dec 2026: Stable Money 63 ads (33 read 19 Nov, 30 read 11 Dec), Wint Wealth 60 (30 read 19 Nov, 30 read
+12 Dec from its video-only view in relevancy order).
 1. Top 30 line. The crawler records two Stable Money views under the same "all" key: the all-ads view sorted by
    impressions (19 Nov) and the all-ads view sorted by relevancy (11 Dec), so compute.py's top 30 mixes them. Here it is
    taken from the 19 Nov view only (ads read on 20 Nov with an "all" rank): 30 ads for each brand.
 2. Recent ads. compute.py counts "launched in the last 30 days" against one snapshot date (11 Dec), but the first 33
    Stable Money ads and all 30 Wint Wealth ads were read on 19 Nov (days counted to 20 Nov). An ad is recent here when it
-   had run 30 days or fewer on the day it was read (its days live).
+   had run 30 days or fewer on the day it was read (its days live). Wint Wealth's 30 ads read 12 Dec started 9 to 11 Dec.
 3. Unfilled catalogue fields. 11 ads (10 Stable Money, 1 Wint Wealth) carry "{{product.name}}" as headline and/or
    "{{product.brand}}" as ad text. The field is blanked; an ad left with no text shows a bracketed note. Opening lines
    come from the spoken first line or the words on the image, never from a placeholder.
@@ -17,9 +18,17 @@ Rebuild of 11 Dec 2026: Stable Money 63 ads (33 read 19 Nov, 30 read 11 Dec), Wi
    from those segments. Each video ad's script and each standout frame line is taken from the timed Roman-script reading
    in its breakdown.md ("Script (verbatim)"), which was checked by hand; [?] marks a word the reading is unsure of. A frame
    with no reading at its time shows no line. No film in this pair is silent (every breakdown reports speech).
+   12 Dec: the readings of Wint Wealth's 11 new videos hold notes where speech was lost (the first 27 to 28 s of three
+   videos, most of the director skit). A note cell is never shown as script: it becomes "[speech not recovered]", and a
+   read-out disclaimer copied from the first-pass transcript becomes the bracketed disclaimer note. Scripts and opening
+   lines holding [?] are labelled doubtful (8, new).
 6. Words a minute. For nine Stable Money files the software count used a first-pass transcript that missed most words
-   (breakdown.md says so for six); their rate is the second-pass transcript's words over the film's length.
+   (breakdown.md says so for six); their rate is the second-pass transcript's words over the film's length. Wint Wealth's
+   11 videos started 9 to 11 Dec could not be downloaded, so they have no metrics.json: they are left out of every timing
+   figure, and the method and pacing notes say how many (13 of its 24 distinct videos are measured).
 7. Method lines for three read dates and two Library orders (days_note, snapshot_note, order_note, order_method).
+8. Doubtful readings (12 Dec). A script holding [?] opens with "(Doubtful reading: ...)", and an opening line or frame
+   line holding [?] is shown as "(doubtful) ..."; the method says what [?] means.
 Usage: python3 post_compute.py <comparison.json>"""
 import datetime as dt
 import json
@@ -56,7 +65,7 @@ for k in "AB":
     recent = [l for l, a in ads.items() if a["brand"] == k and int(raw[k][l]["days_running"]) <= C["meta"]["thresholds"]["now_days"]]
     recent.sort(key=lambda l: ads[l]["start_date"], reverse=True)
     C["now"][k] = {"n": len(recent), "ad_ids": recent, "by_row": dict(Counter(ads[l]["row"] or "unclear" for l in recent))}
-assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (38, 1), (C["now"]["A"]["n"], C["now"]["B"]["n"])
+assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (38, 31), (C["now"]["A"]["n"], C["now"]["B"]["n"])
 
 # 3. Placeholders
 PH = re.compile(r"\{\{product\.\w+\}\}")
@@ -84,9 +93,19 @@ TIME = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*s?\s*$")
 DISCLAIMER = "[risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]"
 
 
+NOTE_ROW = re.compile(r"^\s*(?:\(no speech|not recovered|speech not recovered|caption only|\[doubtful:)", re.I)
+NOT_HEARD = "[speech not recovered]"
+
+
 def clean(txt):
     """Drops the write-up's notes (caption and machine-text asides in brackets), stray quotation marks, and replaces a
     read-out disclaimer whose machine text is garbled with a plain bracketed note."""
+    if NOTE_ROW.match(txt):
+        return NOT_HEARD
+    if re.match(r"\s*\(disclaimer, from the first-pass transcript\)", txt, re.I):
+        return DISCLAIMER
+    if re.fullmatch(r"\s*\[\?\]\s*Wint Wealth\s*\[\?\]\s*", txt):
+        return NOT_HEARD
     txt = re.sub(r"\s*\((?:caption|captions|machine text)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
     txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt)
     txt = txt.replace('"', "").strip()
@@ -106,7 +125,10 @@ def reading(asset_dir):
         t = TIME.match(cells[0]) if len(cells) >= 2 else None
         if t:
             txt = clean(cells[1])
-            rows.append((float(t.group(1)), float(t.group(2)), txt))
+            if rows and txt == NOT_HEARD and rows[-1][2] == NOT_HEARD:
+                rows[-1] = (rows[-1][0], float(t.group(2)), txt)
+            else:
+                rows.append((float(t.group(1)), float(t.group(2)), txt))
     return rows
 
 
@@ -117,7 +139,8 @@ for l, a in ads.items():
         continue
     d = DIRS[a["brand"]] / "videos" / a["asset"]
     rows = read_cache.setdefault(a["asset"], reading(d))
-    assert len(rows) >= 5, (a["asset"], len(rows))
+    assert len(rows) >= 4, (a["asset"], len(rows))
+    assert not any(NOTE_ROW.match(r[2]) or "first-pass" in r[2] or "Captions seen" in r[2] for r in rows), a["asset"]
     a["transcript"] = " ".join(r[2] for r in rows)
     assert not NONLATIN.search(a["transcript"]), a["asset"]
 for side in "AB":
@@ -171,11 +194,15 @@ for side in "AB":
 # 6. Words a minute
 LOW = {"1164032119285655", "1395729735988861", "1402156101838563", "1509941644220457", "2034608053871587",
        "2234426874179593", "2411352102712369", "25255254630838230", "966609952841691"}
+unmeasured = {}
 for side in "AB":
     vids = {}
     for a in ads.values():
         if a["brand"] == side and a["medium"] == "video" and a.get("asset"):
             d = DIRS[side] / "videos" / a["asset"]
+            if not (d / "metrics.json").exists():
+                unmeasured.setdefault(side, set()).add(a["asset"])
+                continue
             m = json.loads((d / "metrics.json").read_text())
             w = m.get("words_per_min")
             if a["asset"] in LOW:
@@ -185,17 +212,46 @@ for side in "AB":
     pc = C["pacing"][side]
     pc["all"]["wpm"] = round(median(v for _, v in vids.values()))
     for r, dd in pc["by_row"].items():
-        dd["wpm"] = round(median(v for row_, v in vids.values() if row_ == r))
+        ws = [v for row_, v in vids.values() if row_ == r]
+        dd["wpm"] = round(median(ws)) if ws else None
+assert "A" not in unmeasured and len(unmeasured["B"]) == 11, unmeasured
+nB = C["meta"]["brands"]["B"]["unique_videos"]
+assert C["pacing"]["B"]["all"]["videos"] == nB - 11 == 13, (nB, C["pacing"]["B"]["all"]["videos"])
+C["meta"]["unmeasured_note"] = (f"Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and "
+                                f"words a minute are not measured and are left out of every timing figure: its medians cover "
+                                f"{nB - 11} of its {nB} distinct videos.")
 
 # 7. Method lines
 m = C["meta"]
-m["days_note"] = ("counted to the day each ad was read: 20 Nov 2026 for all 30 Wint Wealth ads and Stable Money's first 33, "
-                  "11 Dec 2026 for Stable Money's 30 December videos.")
-m["snapshot_note"] = ("Ads were read live on 19 Nov (days counted to 20 Nov) and 11 Dec 2026; an ad read on 19 Nov was not "
-                      "checked again on 11 Dec, and Wint Wealth's views returned no new ads on 11 Dec.")
-m["order_note"] = ("Stable Money's 30 December videos come from a view sorted by relevancy, read 11 Dec; everything else "
-                   "comes from views sorted by impressions, highest first, read 19 Nov.")
+m["days_note"] = ("counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read "
+                  "19 Nov, 11 Dec 2026 for Stable Money's 30 December videos and 12 Dec 2026 for Wint Wealth's 30 December videos.")
+m["snapshot_note"] = ("Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money) and 12 Dec 2026 (Wint "
+                      "Wealth); an ad read on 19 Nov was not checked again later. " + C["meta"]["unmeasured_note"] +
+                      " Scripts come from readings checked by hand against the captions; [?] marks a word that could not be "
+                      "made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks "
+                      "stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit).")
+m["order_note"] = ("Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; "
+                   "Wint Wealth video only, read 12 Dec); everything else comes from views sorted by impressions, highest "
+                   "first, read 19 Nov.")
 m["order_method"] = ""
+# 8. Doubtful readings
+DOUBT = "(Doubtful reading: [?] marks a word that could not be made out.) "
+doubtful = 0
+for a in ads.values():
+    t = a.get("transcript") or ""
+    if "[?]" in t and not t.startswith(DOUBT):
+        a["transcript"] = DOUBT + t
+        doubtful += 1
+    h = a.get("hook_text") or ""
+    if "[?]" in h and not h.startswith("(doubtful)"):
+        a["hook_text"] = "(doubtful) " + h
+for side in "AB":
+    for s in C["standouts"][side]:
+        for f in s["frames"]:
+            if "[?]" in (f.get("spoken") or "") and not f["spoken"].startswith("(doubtful)"):
+                f["spoken"] = "(doubtful) " + f["spoken"]
+m["doubtful_scripts"] = doubtful
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
+print("doubtful scripts", doubtful)
 print("post_compute: top30", m["brands"]["A"]["top30_all"], m["brands"]["B"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"],
       "placeholders", len(fixed), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])

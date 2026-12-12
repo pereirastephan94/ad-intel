@@ -7,11 +7,11 @@
   "mutual_funds": "Mutual funds"
  },
  "site": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-12",
   "A": [
    {
     "key": "fixed_deposit",
-    "claim": "\"Earn Up to 8.60% with High-Yield Fixed Deposits\"; QTOPFD3Q; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
+    "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec); \"India's highest FD rates\"; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
     "url": "https://stablemoney.in/"
    },
    {
@@ -39,7 +39,7 @@
   "B": [
    {
     "key": "bonds",
-    "claim": "\"9-12% fixed returns: Start with ₹1000\"; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"",
+    "claim": "\"9-12% fixed returns: Start with ₹1000\"; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; no minimum of ₹10,000 or single 11% rate on the pages read",
     "url": "https://www.wintwealth.com/"
    },
    {
@@ -143,6 +143,36 @@
   "1637283661235770": "bonds",
   "1087294090969954": "bonds",
   "1122130514055415": "bonds",
-  "1452959666055721": "bonds"
+  "1452959666055721": "bonds",
+  "2222835171962184": "bonds",
+  "1632922038037727": "bonds",
+  "2318170695629754": "bonds",
+  "1948479789839633": "bonds",
+  "2378374249616807": "bonds",
+  "1690828056119849": "bonds",
+  "1178613091412203": "bonds",
+  "28942695338741891": "bonds",
+  "2106648713389088": "bonds",
+  "2259099091689631": "bonds",
+  "2707367999779364": "bonds",
+  "2461878131218956": "bonds",
+  "1116168614815630": "bonds",
+  "1472340687800411": "bonds",
+  "2097764487547944": "bonds",
+  "1681935813433146": "bonds",
+  "29645655915093002": "bonds",
+  "3340963756109879": "bonds",
+  "1557043622929718": "bonds",
+  "2685379238631968": "bonds",
+  "2069579327779808": "bonds",
+  "1693399985812517": "bonds",
+  "3340406486142467": "bonds",
+  "2185315722062261": "bonds",
+  "1192262223238986": "bonds",
+  "1867593614550948": "bonds",
+  "2928029234264890": "bonds",
+  "2409958773095222": "bonds",
+  "4648607855465510": "bonds",
+  "1833693687960470": "bonds"
  }
 }

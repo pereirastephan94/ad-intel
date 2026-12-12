@@ -49,16 +49,20 @@ series = {
          "note": "A grandmother learns to book an FD in the app; both ads started 2 Nov 2026."},
     ],
     "B": [
-        {"name": "Second source of income", "ads": by_c(cb, "WW", [1, 5, 9, 10, 11], 11),
-         "note": "The promise in five ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa."},
-        {"name": "\"Only 10% of Indians know bonds\"", "ads": by_c(cb, "WW", [4, 9, 10, 11], 9),
-         "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in three ideas and spoken with no source in the fourth."},
+        {"name": "Second source of income", "ads": by_c(cb, "WW", [1, 5, 9, 10, 11, 23, 27], 20),
+         "note": "The promise in seven ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa, and from 9 Dec the same Rs 10,000 script spoken by a man and a woman's selfie that opens on Rs 10,000."},
+        {"name": "Rs 10,000 second-income script, two presenters", "ads": by_c(cb, "WW", [10, 23], 10),
+         "note": "One script (\"10,000 rupiye se second source of income kaise banate hain?\") told by a woman drawing in a notebook (6 ads) and, from 9 Dec 2026, line for line by a man at a desk (4 ads on two uploads of the same footage)."},
+        {"name": "\"Only 10% of Indians know bonds\"", "ads": by_c(cb, "WW", [4, 9, 10, 11, 23, 24], 18),
+         "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in five ideas and spoken with no source in the sofa-couple film."},
         {"name": "Earn Monthly Interest image set", "ads": [k for k in by_c(cb, "WW", list(range(13, 23)), 11) if cb[k] not in ("WW-c14", "WW-c20")],
          "note": "Nine of the eleven image ads say Monthly Interest in the main text, over a card that says \"Maturity: 3 months\"."},
-        {"name": "Sell any time or easy exit", "ads": by_c(cb, "WW", [3, 5, 6, 7, 9, 12], 7),
-         "note": "Six ideas say the bond can be sold any time; one captions that a sale depends on a buyer."},
+        {"name": "Sell any time or easy exit", "ads": by_c(cb, "WW", [3, 5, 6, 7, 9, 12, 25, 26, 27], 18),
+         "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer."},
+        {"name": "Outdoor selfie, two openers", "ads": by_c(cb, "WW", [25, 26], 7),
+         "note": "One man, one outdoor set and one back half (a bond can be sold or traded on Wint Wealth), opened two ways from 10 Dec: a locked 12-month worry (4 ads) and a torn bond, 7 months before maturity (3 ads)."},
     ],
 }
-assert len(series["B"][2]["ads"]) == 9
+assert len(series["B"][3]["ads"]) == 9
 Path(sys.argv[1]).write_text(json.dumps(series, indent=1, ensure_ascii=False))
 print({s: [(x["name"], len(x["ads"])) for x in series[s]] for s in "AB"})
