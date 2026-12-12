@@ -96,3 +96,14 @@ Pages read (200): /products/the-aisle-trunk-check-in, /products/the-aisle-trunk-
 - **Marshal Terra**: the link description says "Airstrap technology uses a spring based system to absorb the weight of your carry"; the page says the same ("Airstrap technology uses a spring based system", 40 L, 16 inch laptop compartment, 12 Months Warranty). The card's 20.6 percent cut is the smallest of the 20 Holiday cards, yet it sits under the same "up to 50%" sticker.
 - **Sale name**: the site banner reads Holiday Sale, up to 50%. The cards 29313180181671387 and 1604519528026788 carry ad text for Black Friday, up to 60%, so the ad text and the banner name different sales on the same pages.
 - **Going Places sale**: the catalogue ad 1033935466087608 still says "Up to 50% off at the Going Places sale"; the banner on every page read names only the Holiday Sale.
+
+## Added 12 Dec 2026: Jeanius pages for the 4 new ads
+Fetched 12 Dec 2026 with curl through the session proxy: https://mokobara.com/products/transit-z-jeanius.js and https://mokobara.com/products/easy-going-tote-jeanius.js (both 200).
+- Transit Z - Jeanius: ₹6,999 (₹10,999), one variant, in stock. "Crafted with reverse-coated nylon, and vegan leather trims", "Fits up to a 15.6'' laptop", "Cushioned microsuede lining", "2x water bottle/umbrella compartments", "Secret magnetic pocket for passport, boarding pass and cellphone", "Luggage sleeve secures to any Mokobara suitcase", 47 x 31 x 19 cm, 30 litres, 1.3 kg.
+- Easy Going Tote - Jeanius: ₹6,999 (₹11,999), one variant, in stock. "Crafted with water-resistant vegan leather on the exterior", "Laptop sleeve fits up to a 14\" laptop", "iPad sleeve fits up to an 11\" iPad Pro", "Luggage sleeve", 30 x 42 x 14 cm.
+
+### How the Jeanius ads differ from the site
+- **Prices**: both cards match the pages (₹6999 from ₹10999 and from ₹11999), about 36 and 42 percent off. The headline's "Transit Z" belongs to the backpack page only; the tote cards carry it too.
+- **Jeanius premium**: the Easy Going Tote lists at ₹5,999 or ₹6,499 in the colours read on 11 Dec; the Jeanius version is ₹6,999, so the denim-look finish costs more, with no ad saying so.
+- **Material**: the ad copy says "classic, well stitched denim"; the pages describe reverse-coated nylon with vegan leather trims (backpack) and water-resistant vegan leather on the exterior (tote), not denim fabric. The pictures show a denim-look finish; "denim" is not a page claim.
+- **Sale tags**: the four cards name no sale; the 12 Dec site banner still reads Holiday Sale, up to 50%, and the struck prices here are 36 and 42 percent.

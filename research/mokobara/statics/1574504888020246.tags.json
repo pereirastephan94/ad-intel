@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "Jeanius Collection",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c44",
+    "product": "Easy Going Tote in denim, \u20b96999 from \u20b911999",
+    "one_line": "A woman in a cowboy hat with flying braids holds a navy denim-look Easy Going Tote under a sunset sky, with the Jeanius Collection title and a price of \u20b96999 against \u20b911999.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

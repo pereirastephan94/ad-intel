@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "Jeanius Collection",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "MK-c43",
+    "product": "Transit Z Backpack in denim, \u20b96999 from \u20b910999",
+    "one_line": "A man in a cowboy hat and denim leans on a denim-look Transit Z backpack under a sunset sky, with the Jeanius Collection title and a price of \u20b96999 against \u20b910999.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}
