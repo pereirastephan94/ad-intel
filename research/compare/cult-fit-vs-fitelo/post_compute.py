@@ -17,6 +17,9 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    payee on c103's cheque and the lettering on c98's coat) print a name, or text that may be one, beside a face (caption,
    lower-third, review card, a public figure's possessive line over the man holding the scale, payees on prop cheques).
    The 149-ad pull also adds three first names in ad texts (c96, c100, c102) and the payee on c103's cheque to the name list.
+   The 166-ad pull (12 Dec) adds three stills (38 in all): the lower-thirds of c105 and c107 and c112's caption naming a public
+   figure beside the presenter and a composite image; and to the name list two first names in ad texts (c104, c107), c107's
+   surname and the two public figures c112 names aloud (with the machine's misspellings).
    make_redacted.py writes copies with that band blurred to redacted/ in this folder; every ad still and standout frame
    that uses one of those files is pointed at the copy.
 5. Roman-script readings (Stable Money vs Wint Wealth rebuild, COMPARE_RUNBOOK.md step 6). 31 video assets' machine
@@ -24,6 +27,8 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    taken from the timed Roman-script reading in its breakdown.md ("Script (verbatim)"); [?] marks a word the reading is
    unsure of. Silent films (step 3) stay blank; a film whose reading has fewer than 3 timed lines keeps its transcript.
    Runs before step 2, so names in the readings become [name] too.
+6. Doubtful readings (12 Dec rebuild on 166 Fitelo ads). Scripts holding [?] get a "Doubtful reading" lead-in, and the
+   method line says what [?] means.
 Usage: python3 post_compute.py <comparison.json>"""
 import json
 import re
@@ -68,7 +73,7 @@ SILENT = {"1402061601673758",  # CF-c06
 def clean(txt):
     txt = re.sub(r"\s*\((?:caption|captions|machine text|first-pass)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
     txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt)
-    txt = txt.replace("[Name]", "[name]")
+    txt = txt.replace("[Name]", "[name]").replace("[celebrity name]", "[name]").replace("[named person]", "[name]")  # c112 names two public figures
     txt = txt.replace("[unclear]", "...")  # an unheard stretch inside a line (FT-c101) reads as a gap, not a stray full stop
     txt = re.sub(r"\[(?!\?\]|name\])[^\]]*\]\s*", "", txt)  # write-up notes in brackets; keep [?] and [name]
     txt = re.sub(r"End card, no speech\.?", "", txt)
@@ -142,11 +147,25 @@ for s in C["standouts"]["A"]:
             f["spoken"] = "It's always fun to try new formats." if f.get("t") is not None and 15 <= f["t"] < 23.2 else ""
             f["spoken_repeat"] = False
 
+# 6. Doubtful readings (12 Dec, 166 ads). Many of the new readings carry [?] where a word was not clearly heard. A script
+# with one or more [?] is shown with a lead-in that says so, and the method says what [?] means, so no doubtful line reads as
+# a sure quote. Opening lines and frame lines keep their [?] in place.
+DOUBT = "(Doubtful reading: [?] marks a word that could not be made out.) "
+doubtful = 0
+for a in ads.values():
+    t = a.get("transcript") or ""
+    if "[?]" in t and not t.startswith(DOUBT):
+        a["transcript"] = DOUBT + t
+        doubtful += 1
+C["meta"]["order_method"] = (C["meta"].get("order_method", "") + " Scripts come from a reading checked against the captions; "
+                             "[?] marks a word that could not be made out, and a script holding one is labelled doubtful.").strip()
+
 # 2. Names beside faces
 NAME = re.compile(
     r"\b(?:Milind Soman|Amanpreet Kaur|Amanpreet|Harpreet Kaur|Harpet Kaur|Harpreet|Harpet|Gurmeet Kaur|Gurmeet|"
     r"Ankita Chaturvedi|Ankita|Rupam Singh|Rupam|Kajal Shrougi|Kajal|Neha Tiwari|Gaurav Sharma|Gaurav|Divya Singh|Divya|"
     r"Jasminder|Sharmila Das|Sharmila|Aarshdeep|Arshdeep|Dhruv Mahajan|Mahajan|Malika|Mallika|Nistha|Nishtha|Ummi|Vishal|Simran|Bhawana|Samarth|Dhruv|Satinder|Abir|Kanika|Sunita|Meera|Tekkal|"
+    r"Neeru Bajwa|Bajwa|Millen Suman|Milin Suman|Milind|Soman|Prabhjot|Sachin Shinde|Sachin|Shinde|"
     r"(?<=Meet )Bright|Rashi|Neha|Mac Singh|Ajay Pal Singh|Ajay|Santoor Mumma|Dhruv|Bhawana|Bhawna|Bhavna|Charu|Anushka|Deepali|Kanika|Amanpreet)\b", re.I)
 
 
@@ -223,4 +242,4 @@ assert used == set(BOX), set(BOX) - used
 blob = json.dumps(C, ensure_ascii=False)
 assert not NAME.search(blob) and "{{" not in blob
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
+print("post_compute: doubtful scripts", doubtful, "placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
