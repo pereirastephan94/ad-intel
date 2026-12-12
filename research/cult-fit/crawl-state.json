@@ -104,6 +104,11 @@
    "media": "meme",
    "sort": "total_impressions",
    "dir": "desc"
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
+   "dir": "asc"
   }
  ],
  "total": 1356,
@@ -194,15 +199,13 @@
   "2026-12-12T18:12:12.765Z PAUSED: 120 unique ads of ~1356",
   "2026-12-12T18:17:35.624Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 120 unique of ~1356",
   "2026-12-12T18:17:35.628Z stopping after 1 view(s) as asked",
-  "2026-12-12T18:17:35.628Z PAUSED: 120 unique ads of ~1356"
+  "2026-12-12T18:17:35.628Z PAUSED: 120 unique ads of ~1356",
+  "2026-12-12T21:48:18.083Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 120 unique of ~1356",
+  "2026-12-12T21:48:18.086Z stopping after 1 view(s) as asked",
+  "2026-12-12T21:48:18.086Z PAUSED: 120 unique ads of ~1356"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "meme",
-   "sort": "total_impressions",
-   "dir": "asc"
-  },
   {
    "media": "all",
    "sort": "relevancy_monthly_grouped",
@@ -229,6 +232,12 @@
    "media": "meme",
    "sort": "total_impressions",
    "dir": "desc",
+   "retry": 1
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
+   "dir": "asc",
    "retry": 1
   }
  ],
