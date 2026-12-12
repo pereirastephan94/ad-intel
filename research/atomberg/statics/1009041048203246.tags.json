@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "YOU DESERVE BETTER JUICE, NOT BITTER JUICE",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "AT-c79",
+    "product": "Zenova Fresh juicer mixer grinder, Coarse Mode",
+    "one_line": "A grey card with a black Zenova Fresh jar, oranges and a juice glass says you deserve better juice, not bitter juice, with a no-seeds-crushed badge.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

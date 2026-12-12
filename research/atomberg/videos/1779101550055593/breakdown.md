@@ -4,8 +4,9 @@
 - Length, shape: 90.1 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish, with English tier labels
 - Format: animated tier-list explainer with voiceover, then product renders and app screens
-- Ads using it: 1, earliest start 2026-11-26, total copies 1; Facebook, Instagram, Threads; links:
+- Ads using it: 2, earliest start 2026-11-26, total copies 2; Facebook, Instagram, Threads; links:
   - https://www.facebook.com/ads/library/?id=2412974019530909
+  - https://www.facebook.com/ads/library/?id=2047862752568435 (started 2026-12-11, same ad text, headline and button)
 
 ## Script (verbatim)
 Second-pass transcript. Over 90 s, so the first 30 s and last 15 s are in full and the middle is summarised. Lines from 27.6 s came out in Devanagari and I romanised them [?]. Doubtful words [?].

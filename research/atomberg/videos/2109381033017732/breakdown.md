@@ -4,8 +4,9 @@
 - Length, shape: 93.5 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish (first-pass machine text came out as garbled English)
 - Format: animated tier-list explainer with voiceover, then product and app renders
-- Ads using it: 1, earliest start 2026-12-04, total copies 1; platforms FACEBOOK, INSTAGRAM, THREADS; links:
+- Ads using it: 2, earliest start 2026-12-04, total copies 2; platforms FACEBOOK, INSTAGRAM, THREADS; links:
   - https://www.facebook.com/ads/library/?id=1687402423176618
+  - https://www.facebook.com/ads/library/?id=1709760933914217 (started 2026-12-11, same ad text, headline and button)
 
 ## Script (verbatim)
 Second-pass transcript was not obtained and the first-pass text is a garbled English rendering of Hindi speech, so I give the gist of the first 30 s and the last 15 s from it and the on-screen words, not a verbatim script. [?] throughout.

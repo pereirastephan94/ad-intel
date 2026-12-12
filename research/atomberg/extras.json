@@ -3,7 +3,7 @@
   "items": [
    [
     "Intellon adaptive RO water purifier",
-    29
+    32
    ],
    [
     "Smart BLDC ceiling fans",
@@ -11,7 +11,7 @@
    ],
    [
     "Zenova BLDC mixer grinder (incl. Zenova Fresh)",
-    29
+    32
    ],
    [
     "Renesa BLDC pedestal fan",
@@ -23,7 +23,7 @@
    ],
    [
     "BLDC exhaust fans",
-    2
+    3
    ],
    [
     "Atomberg smart lock (SL 1)",
@@ -35,7 +35,7 @@
    ],
    [
     "Velza hand blender",
-    6
+    7
    ],
    [
     "Althea cold-press juicer",
@@ -46,7 +46,7 @@
     2
    ]
   ],
-  "note": "The Intellon and the Zenova mixer grinders carry 29 of 106 ads each, ahead of ceiling fans (9), pedestal fans (8), the Althea juicer (7), the Velza and Zephyr (6 each), the smart lock (4) and wall fans (4). The 29 ads added on 11 Dec are all image ads, 14 of them for the Intellon (service, AMC and live-demo cards), so cost of ownership and service are now the most repeated Intellon messages. No ad, old or new, states a price; the nearest figures are the Zenova order screen at ₹7,399 (38% off) in two videos, the 15K a couple debate in an Althea video and the ₹5000 AMC complaint in one card."
+  "note": "The Intellon and the Zenova mixer grinders carry 32 of 114 ads each, ahead of ceiling fans (9), pedestal fans (8), the Althea juicer (7), the Velza (7), the Zephyr (6), the smart lock (4), wall fans (4) and exhaust fans (3). The 8 ads added on 12 Dec are one exhaust fan video, two Zenova Fresh juicer cards, one more Intellon statue card, one more compliments card and three more ads on the city tier-list and Velza videos. No ad, old or new, states a price; the nearest figures are the Zenova order screen at ₹7,399 (38% off) in two videos, the 15K a couple debate in an Althea video and the ₹5000 AMC complaint in three cards. On 12 Dec the site lists the Zenova Fresh at ₹6,999 and the Studio exhaust fan at ₹1,799 to ₹1,899."
  },
  "series": [
   {
@@ -241,6 +241,31 @@
     "1129489633324731"
    ],
    "note": "Three Zephyr image ads started 2026-11-17 share one landing page; one picture is a wedding-gift scene, one a daily-routine kitchen and one a safety feature list."
+  },
+  {
+   "name": "Zenova Fresh juice cards",
+   "ads": [
+    "1009041048203246",
+    "973756478770684"
+   ],
+   "note": "Two ads started 2026-11-13 and 2026-11-14 run the same 'better juice, not bitter juice' card in 4:5 (with a badge) and 9:16 (plain text); one has filled ad text and one has placeholders."
+  },
+  {
+   "name": "Exhaust fan voiceover films",
+   "ads": [
+    "2196136394504676",
+    "1246300528558883"
+   ],
+   "note": "Two exhaust fan films with a first-person voiceover, a woman in a bathroom, a back-flap line and the 6.8 W claim, in different bathrooms and with different women. 1246300528558883 started 2026-07-13, 2196136394504676 on 2026-06-09."
+  },
+  {
+   "name": "Tier-list and Velza videos picked up again",
+   "ads": [
+    "2047862752568435",
+    "1709760933914217",
+    "1133059369425087"
+   ],
+   "note": "Three ads on videos that already had write-ups: two city tier-list ads started 2026-12-11 (one for each cut) and a Velza ad started 2026-11-12, almost a month before the other Velza ad on that video."
   }
  ],
  "contradictions": [
@@ -429,6 +454,26 @@
    "text": "The Zephyr card names \"One of the safest nutriblenders in the market\" with no asterisk, while the site title carries one on the same words.",
    "ads": [
     "1129489633324731"
+   ]
+  },
+  {
+   "text": "The exhaust fan film 1246300528558883 shows a black fan and ends on a silver-grey one; the voice says 6.8 W (by ear), and the Studio page agrees with 6.8 W but says 'Low Noise', not silent; the ad text promises 'powerful air suction' and 'compact spaces' that the voice never says.",
+   "ads": [
+    "1246300528558883"
+   ]
+  },
+  {
+   "text": "The Zenova Fresh juice cards claim 'No Seeds Crushed' (and, in the 4:5 cut, 'No bitter aftertaste') with a footnote limiting it to citrus in Coarse Mode, under 30 seconds, pulp cleared; the product page does not mention seeds or bitterness, and the 9:16 cut drops the asterisk beside the words.",
+   "ads": [
+    "1009041048203246",
+    "973756478770684"
+   ]
+  },
+  {
+   "text": "The Velza video 1673614004351449 runs in an ad started 2026-11-12 (1133059369425087), a month before the 2026-12-07 start used for the Velza launch set.",
+   "ads": [
+    "1133059369425087",
+    "1473547564253001"
    ]
   }
  ]

@@ -4,8 +4,9 @@
 - Length, shape: 47.1 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish with English captions
 - Format: presenter product review with demo b-roll
-- Ads using it: 1, earliest start 2026-12-07, total copies 2; platforms FACEBOOK, INSTAGRAM, THREADS, WHATSAPP; links:
-  - https://www.facebook.com/ads/library/?id=1473547564253001
+- Ads using it: 2, earliest start 2026-11-12, total copies 4; platforms FACEBOOK, INSTAGRAM, THREADS, WHATSAPP; links:
+  - https://www.facebook.com/ads/library/?id=1473547564253001 (2 copies, started 2026-12-07)
+  - https://www.facebook.com/ads/library/?id=1133059369425087 (2 copies, started 2026-11-12; same ad text, headline and button, no WhatsApp placement)
 
 ## Script (verbatim)
 Second-pass transcript was not obtained (machine busy). Hinglish below is my Roman-script reading of the first-pass text, checked against the burned-in English captions; lines are [?].
