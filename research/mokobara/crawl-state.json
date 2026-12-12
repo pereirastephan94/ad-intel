@@ -156,6 +156,9 @@
   },
   {
    "q": "business"
+  },
+  {
+   "q": "build"
   }
  ],
  "total": 73,
@@ -292,13 +295,13 @@
   "2026-12-11T19:45:40.321Z DONE: 75 unique ads of ~73",
   "2026-12-11T23:05:10.736Z view {\"q\":\"business\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
   "2026-12-11T23:05:10.740Z all reported ads collected",
-  "2026-12-11T23:05:10.740Z DONE: 75 unique ads of ~73"
+  "2026-12-11T23:05:10.740Z DONE: 75 unique ads of ~73",
+  "2026-12-12T04:12:53.887Z view {\"q\":\"build\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+  "2026-12-12T04:12:53.890Z all reported ads collected",
+  "2026-12-12T04:12:53.890Z DONE: 75 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "build"
-  },
   {
    "q": "tech"
   },
@@ -416,6 +419,10 @@
   },
   {
    "q": "business",
+   "retry": 1
+  },
+  {
+   "q": "build",
    "retry": 1
   }
  ],
