@@ -166,6 +166,9 @@
   },
   {
    "q": "business"
+  },
+  {
+   "q": "build"
   }
  ],
  "total": 34,
@@ -289,13 +292,13 @@
   "2026-12-11T22:43:24.477Z PAUSED: 32 unique ads of ~34",
   "2026-12-12T02:08:48.639Z view {\"q\":\"business\"} -> 0 ads (window total 0), 0 new, 32 unique of ~34",
   "2026-12-12T02:08:48.641Z stopping after 1 view(s) as asked",
-  "2026-12-12T02:08:48.642Z PAUSED: 32 unique ads of ~34"
+  "2026-12-12T02:08:48.642Z PAUSED: 32 unique ads of ~34",
+  "2026-12-12T06:15:35.856Z view {\"q\":\"build\"} -> 0 ads (window total 0), 0 new, 32 unique of ~34",
+  "2026-12-12T06:15:35.858Z stopping after 1 view(s) as asked",
+  "2026-12-12T06:15:35.858Z PAUSED: 32 unique ads of ~34"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "build"
-  },
   {
    "q": "tech"
   },
@@ -413,6 +416,10 @@
   },
   {
    "q": "business",
+   "retry": 1
+  },
+  {
+   "q": "build",
    "retry": 1
   }
  ],

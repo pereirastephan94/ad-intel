@@ -85,6 +85,10 @@
    "media": "video",
    "sort": "relevancy_monthly_grouped",
    "dir": "desc"
+  },
+  {
+   "q": "and",
+   "media": "meme"
   }
  ],
  "total": 214,
@@ -232,14 +236,13 @@
   "2026-12-12T02:51:51.243Z   video 1226582529928016 ok (59.2s, 14 stills)",
   "2026-12-12T02:51:51.244Z view {\"q\":\"and\",\"media\":\"video\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 30 ads (window total 70), 16 new, 166 unique of ~214",
   "2026-12-12T02:51:51.247Z stopping after 1 view(s) as asked",
-  "2026-12-12T02:51:51.247Z PAUSED: 166 unique ads of ~214"
+  "2026-12-12T02:51:51.247Z PAUSED: 166 unique ads of ~214",
+  "2026-12-12T06:37:11.199Z view {\"q\":\"and\",\"media\":\"meme\"} -> 2 ads (window total 2), 0 new, 166 unique of ~214",
+  "2026-12-12T06:37:11.203Z stopping after 1 view(s) as asked",
+  "2026-12-12T06:37:11.203Z PAUSED: 166 unique ads of ~214"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "and",
-   "media": "meme"
-  },
   {
    "q": "and",
    "media": "image"
