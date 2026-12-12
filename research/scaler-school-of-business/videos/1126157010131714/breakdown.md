@@ -4,8 +4,9 @@
 - Length, shape: 58.8 s, landscape 16:9 (1280 x 720)
 - Language: English
 - Format: seated talking head with word-by-word captions and one animated explainer insert
-- Ads using it: 1, earliest start 2026-11-18, total copies 1; link:
+- Ads using it: 2, earliest start 2026-11-18, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=1606603584081935
+  - https://www.facebook.com/ads/library/?id=3996470300494377
 
 ## Script (verbatim)
 Machine transcript; caption words ("A lot of people", "multi directed", "is not an issue", "combining practiced") match it. Doubtful words marked [?].
@@ -54,6 +55,8 @@ Measured by software, not heard, so genre and track cannot be named. 55 cuts (9.
 
 ## Offer and call to action
 No spoken call to action; end card button "Apply Now". Landing: scaler.com/school-of-business/minimal-landing/. Ad text: "At SSB, business isn't taught in theory. / It's learned by working on company sourced projects, building AI products, and working with Industry operators. / An MBA-equivalent PGP built for how business actually works today."
+
+Added 12 Dec 2026: 1 more ad use this video (3996470300494377, started 2026-12-05, 1 copy); the ad text and link description are the same as on the earlier ads. Differences: 3996470300494377 has headline "India’s Only B-School Designed by Industry Leaders" and landing https://www.scaler.com/school-of-business/minimal-landing/ (earlier ads: headline "(none)").
 
 ## Why it may work, and where it is weak
 Works:

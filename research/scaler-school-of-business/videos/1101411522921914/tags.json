@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Choosing an MBA in an AI-first world? Check these three things before you make a decision.",
+    "offer": "none",
+    "deadline": true,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "SSB-c18",
+    "product": "SSB live info session, Thursday 7 PM (PGP admissions)",
+    "one_line": "A presenter promotes a Thursday 7 pm info session on three things to check when choosing an MBA, citing teachers' roles, two businesses and a 3.2x salary jump.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "production",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

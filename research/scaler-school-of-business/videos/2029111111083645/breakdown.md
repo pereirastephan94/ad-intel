@@ -4,10 +4,11 @@
 - Length, shape: 42.3 s, square 1:1 (720 x 720)
 - Language: English
 - Format: interview talking head with b-roll and a lower-third
-- Ads using it: 3, earliest start 2026-11-13, total copies 5; links:
+- Ads using it: 4, earliest start 2026-11-13, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=2559185667923714
-  - https://www.facebook.com/ads/library/?id=3476645972514831
   - https://www.facebook.com/ads/library/?id=1702071564771479
+  - https://www.facebook.com/ads/library/?id=3476645972514831
+  - https://www.facebook.com/ads/library/?id=1143662324952986
 - Same script and footage in another shape: 29253950174255944 (landscape 1280 x 720, 42.2 s).
 
 ## Script (verbatim)
@@ -59,6 +60,8 @@ Measured by software, not heard, so genre and track are unknown. 20 cuts (4.7 pe
 
 ## Offer and call to action
 No spoken call to action; end card "Apply Now". Button "Apply now", headline "India's Only B-School Designed by Industry Leaders", landing page scaler.com/school-of-business/minimal-landing/. Ad text (all three): "At SSB, business isn't taught in theory. / It's learned by working on company sourced projects, building AI products, and working with Industry operators. / An MBA-equivalent PGP built for how business actually works today." Link description: "At Scaler School of Business, admissions aren't about perfect scores. / They're about clarity of thought, problem-solving, and decision-making. / The same skills that matter after college."
+
+Added 12 Dec 2026: 1 more ad use this video (1143662324952986, started 2026-12-05, 1 copy); the ad text and link description are the same as on the earlier ads.
 
 ## Why it may work, and where it is weak
 Works:

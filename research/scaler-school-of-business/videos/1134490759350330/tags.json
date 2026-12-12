@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Do you want to get into Founder's Office roles right after your MBA?",
+    "offer": "none",
+    "deadline": true,
+    "angle": "outcome",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "SSB-c19",
+    "product": "SSB live masterclass, Tue 15 Dec, 7 PM (Founder's Office roles)",
+    "one_line": "A presenter promotes a live masterclass on getting into Founder's Office roles after an MBA, led by a Chief of Staff at Slikk, with a printed 15 December date.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

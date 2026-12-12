@@ -4,9 +4,11 @@
 - Length, shape: 67.6 s, square 1:1 (720 x 720), native square, no bars
 - Language: English
 - Format: interview testimonial with b-roll and a podcast clip
-- Ads using it: 2, earliest start 2026-11-17, total copies 3; links:
+- Ads using it: 4, earliest start 2026-11-17, total copies 7; links:
   - https://www.facebook.com/ads/library/?id=1406583844890391
   - https://www.facebook.com/ads/library/?id=4572207989702796
+  - https://www.facebook.com/ads/library/?id=1674038534045604
+  - https://www.facebook.com/ads/library/?id=1988157539232937
 
 ## Script (verbatim)
 Machine text is poor in places; unsure words marked [?]; captions used where shown. Speakers not assigned.
@@ -64,6 +66,8 @@ Measured by software, not heard, so genre and track are unknown. 31 cuts (4.6 pe
 
 ## Offer and call to action
 No spoken call to action; end card "Apply Now". Button "Apply now", landing page scaler.com/school-of-business/minimal-landing/. Headlines: "India's Only B-School Designed by Industry Leaders" (1406583844890391); "Learn business by building one" (4572207989702796). Ad texts: (a) "At SSB, business isn't taught in theory. / It's learned by working on company sourced projects, building AI products, and working with Industry operators. / An MBA-equivalent PGP built for how business actually works today." (b) "Experience an immersive PGP with hands-on learning. Gain real-world skills, pitch to VCs & unlock top placements. Apply now!" Link description: "At Scaler School of Business, students don't wait for placements to learn business. / They work on GTMs, build products, and learn directly from people doing the job today. / The role comes later. The skills come first."
+
+Added 12 Dec 2026: 2 more ads use this video (1988157539232937, started 2026-12-09, 3 copies, 1674038534045604, started 2026-12-05, 1 copy); the ad text and link description are the same as on the earlier ads.
 
 ## Why it may work, and where it is weak
 Works:

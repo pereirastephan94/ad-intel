@@ -3,18 +3,22 @@
     "items": [
       [
         "PGP in Management & Tech (end card wording)",
-        22
+        43
       ],
       [
         "PG Program in Management & Technology (end card wording)",
-        2
+        6
       ],
       [
         "No programme named (logo-only end card)",
-        6
+        7
+      ],
+      [
+        "Info session or masterclass promotion (no programme end card)",
+        4
       ]
     ],
-    "note": "All 30 ads sell one full-time 18-month postgraduate programme in Bangalore, worded as 'MBA-equivalent PGP' in 29 ads' text (the 30th says 'immersive PGP'), 'PGP in Management & Tech' on 22 end cards, 'PG Program in Management & Technology' on 2 and no programme name on 6; 'MBA' is spoken in 22 ads and 'PGP' in none."
+    "note": "56 of 60 ads sell one full-time 18-month postgraduate programme in Bangalore, worded 'MBA-equivalent PGP' in 55 ads' text (the 56th says 'immersive PGP'), 'PGP in Management & Tech' on 43 end cards, 'PG Program in Management & Technology' on 6 and no programme name on 7; 4 ads promote a live info session or masterclass and link to registration pages. 'MBA' is spoken in 37 ads and 'PGP' in 6."
   },
   "series": [
     {
@@ -22,73 +26,157 @@
       "ads": [
         "1606603584081935",
         "954275137769376",
-        "902388459562279"
+        "902388459562279",
+        "3996470300494377",
+        "1146163508015726"
       ],
-      "note": "'If I was a student ... like an SSB today, I do think that exposure would have helped' is spoken in five videos and six ads (c03, c05, c08), none of which labels who speaks."
+      "note": "'If I was a student ... like an SSB today, I do think that exposure would have helped' is spoken in five videos and eleven ads (c03, c05, c08), none of which labels who speaks."
     },
     {
       "name": "Same footage in several shapes",
       "ads": [
         "1915321486513257",
         "1449287253327664",
-        "2559185667923714"
+        "2559185667923714",
+        "1603691031799227",
+        "2732321280534587"
       ],
-      "note": "Four ideas (c02, c03, c05, c10) run in two shapes each, 16:9 with 9:16, 4:5 or square; the first sentence is dropped or swapped in some cuts."
+      "note": "Five ideas (c02, c03, c05, c10, c12) run in two shapes each, 16:9 with 9:16, 4:5 or square; the first sentence is dropped or swapped in some cuts, and the 9:16 cut of c12 captions 320% where the 16:9 cut has no such frame."
     },
     {
       "name": "Early bird end card and headline",
       "ads": [
         "954275137769376",
         "1123141853818596",
-        "1406583844890391"
+        "2019165079057654",
+        "1484401833870017",
+        "1406583844890391",
+        "1988157539232937"
       ],
-      "note": "Four ads started on 17 and 19 Nov still carry 'Early Bird Deadline 1st November 2026', two in the headline and two on the end card."
+      "note": "Eight ads started between 17 Nov and 10 Dec still carry 'Early Bird Deadline 1st November 2026', four in the headline and four on the end card; the school's pages read on 12 Dec give 14 Dec and 20 Dec."
     },
     {
       "name": "Openings that run down the MBA",
       "ads": [
         "1520277566815599",
         "1171509055224316",
-        "1641897867684154"
+        "1641897867684154",
+        "1471613781838453",
+        "3198997213630235"
       ],
-      "note": "11 of 30 ads open by calling the MBA or college outdated, dead, not enough or its graduates underused; 3 of them say 'outdated' and 'unemployable'."
+      "note": "17 of 60 ads open by calling the MBA or college outdated, dead, not enough or its graduates underused (c01 5, c04 4, c05 5, one c03 cut, c17 2); 5 of them say 'outdated' and 'unemployable' and 2 say 'MBAs are outdated' with a 'negative' value."
     },
     {
       "name": "Shared ad text and headline",
       "ads": [
         "2559185667923714",
         "1915321486513257",
-        "1406583844890391"
+        "1406583844890391",
+        "1716214366749791"
       ],
-      "note": "27 ads share one main text and one link description, 18 share the headline 'India's Only B-School Designed by Industry Leaders', and all 30 press 'Apply now' to one landing page."
+      "note": "53 ads share one main text, 43 share one link description, 41 share the headline 'India's Only B-School Designed by Industry Leaders', and all 60 press 'Apply now'; 56 go to one of two programme landing pages and 4 to registration links."
     },
     {
-      "name": "50 lakh in three meanings",
+      "name": "50 lakh in four meanings",
       "ads": [
         "2559185667923714",
         "1171509055224316",
-        "1124686257016435"
+        "1124686257016435",
+        "1163126759438797",
+        "1944618703174779"
       ],
-      "note": "The figure sits in 12 ads as a brand's scale, a target for D2C businesses and an offer of funding."
+      "note": "The figure sits in 14 ads as a brand's scale, a D2C aim, an offer of funding (c14 adds it to the two funding ads of c11) and a D2C revenue target (c15)."
+    },
+    {
+      "name": "Recruitment calls built on '100'",
+      "ads": [
+        "1603691031799227",
+        "1716214366749791",
+        "1163126759438797",
+        "1944618703174779"
+      ],
+      "note": "Four ideas (c12 to c15, 8 ads) open 'We are looking for over 100', '100 special', 'just 100' and '100+ sharp' people; the /v1/ page says 150 seats, and 'only 4%' (6 ads) is on no page read."
+    },
+    {
+      "name": "Info-session promotions",
+      "ads": [
+        "1135797905959613",
+        "1685804489848288",
+        "2348493015942449",
+        "1200068779033432"
+      ],
+      "note": "Four ads on four videos (c18 to c21), all started on 9 or 10 Dec, promote a live session at 7 pm to registration links; one presenter fronts all four films and only one labels him. Three say 'this Thursday' without a date; one prints Tuesday 15 December."
+    },
+    {
+      "name": "One presenter, four info-session films",
+      "ads": [
+        "1135797905959613",
+        "1685804489848288",
+        "2348493015942449",
+        "1200068779033432"
+      ],
+      "note": "The same black-tee presenter at a white desk appears in c18 to c21 (link by set and clothing); only c20 gives a lower-third role, 'Head of Admissions, SSB'."
     }
   ],
   "contradictions": [
     {
-      "text": "The early bird deadline of 1 November 2026 is still in the headline of two ads started on 19 Nov and on the end card of two ads started on 17 Nov; the 4:5 cut of the same film has no date.",
+      "text": "The early bird deadline of 1 November 2026 is still in the headline of four ads (two started on 19 Nov, two on 7 and 10 Dec) and on the end card of four ads of one film (started 17 Nov, 5 and 9 Dec); the c05 4:5 cut has no date, and the school's pages give 14 Dec (home and admission) and 20 Dec (/v1/).",
       "ads": [
         "954275137769376",
         "1123141853818596",
+        "2019165079057654",
+        "1484401833870017",
         "1406583844890391",
-        "4572207989702796"
+        "1988157539232937"
       ]
     },
     {
-      "text": "50 lakh is a brand scaled to 50 lakh rupees (caption), heard as 50 lakh copies in one cut, a D2C aim of 50 lakhs in just 12 [?] and a funding offer to a student, with no source for any.",
+      "text": "The salary hike is '3.2x' in 8 ads and on the school's pages but '320%' in a caption of the 9:16 cut of c12 and aloud in c14; 3.2x is 220% more pay, 320% more is 4.2x.",
+      "ads": [
+        "1603691031799227",
+        "2732321280534587",
+        "1163126759438797",
+        "1135797905959613"
+      ]
+    },
+    {
+      "text": "Average pay for the last cohort is '21 lakhs' in c14, 19 LPA (cohort 1) and 23 LPA (cohort 2) on the landing page, 19L and 21L on the /v1/ page, and hiring partners are 'over 1000' in c14, '1200+' on the landing page and '500+' on the /v1/ page.",
+      "ads": [
+        "1163126759438797"
+      ]
+    },
+    {
+      "text": "'100', 'over 100' or 'just 100' seats in 8 ads, against '150 Seats' on the /v1/ page; 'only 4% of applicants get in' (6 ads) appears on no page read.",
+      "ads": [
+        "1716214366749791",
+        "1163126759438797",
+        "1944618703174779",
+        "1603691031799227"
+      ]
+    },
+    {
+      "text": "c13 says applicants send a video essay 'alongside an entrance test' and meet two industry leaders; the admission page lists a video essay and an interview round (a second only on request) and no test, and the FAQ says management test scores are not mandatory.",
+      "ads": [
+        "1716214366749791",
+        "1814706273125999",
+        "1854955898957349"
+      ]
+    },
+    {
+      "text": "c20 says '87% of our first cohort moved into roles at companies like Blinkit, Urban Company and Razorpay'; the info-session event page says 87% 'pivoted into new roles', the home page says '100% Placement Rate' and '68% Career Pivot'.",
+      "ads": [
+        "2348493015942449"
+      ]
+    },
+    {
+      "text": "50 lakh is a brand scaled to 50 lakh rupees (caption), heard as 50 lakh copies in one cut, a D2C aim of 50 lakhs in just 12 [?], a funding offer to a student (c11 and c14) and a D2C revenue target (c15), with no source for any; the /v1/ page says an investor offered to back one of four student start-ups in July 2026 and the D2C target elsewhere on the site is 5L+ in 6 weeks.",
       "ads": [
         "2559185667923714",
         "2128818651073533",
         "1171509055224316",
-        "1124686257016435"
+        "1124686257016435",
+        "1163126759438797",
+        "1944618703174779"
       ]
     },
     {
@@ -100,25 +188,43 @@
       ]
     },
     {
-      "text": "The programme is 'MBA student' and 'MBA graduates' in speech, 'MBA-equivalent PGP' in ad text, 'PGP in Management & Tech' on 22 end cards and 'PG Program in Management & Technology' on 2; PGP is never spoken.",
+      "text": "The programme is 'MBA student' and 'MBA graduates' in speech, 'MBA-equivalent PGP' in ad text, 'PGP in Management & Tech' on 43 end cards and 'PG Program in Management & Technology' on 6; PGP is spoken in only 6 ads; the /v1/ page says graduates were handed 'their degrees' while the legal line says the school confers no degrees.",
       "ads": [
         "2128818651073533",
         "1124686257016435",
-        "1406583844890391"
+        "1406583844890391",
+        "1716214366749791"
       ]
     },
     {
-      "text": "The headline says 'India's Only B-School Designed by Industry Leaders' over videos that never say it, while one end card says 'India's First Industry and AI-Led Business School'.",
+      "text": "The headline says 'India's Only B-School Designed by Industry Leaders' over videos that never say it, while two end cards say 'India's First Industry and AI-Led Business School'.",
       "ads": [
         "2559185667923714",
         "1406583844890391",
-        "4572207989702796"
+        "4572207989702796",
+        "1471613781838453"
       ]
     },
     {
-      "text": "The ad text of one ad promises to pitch to VCs and unlock placements; its video shows neither a placement figure nor a VC.",
+      "text": "c17 tells MBA aspirants 'MBAs are outdated' and the value is 'negative', then sells an 'MBA-equivalent PGP'; SSB's own script rules say not to do this.",
       "ads": [
-        "4572207989702796"
+        "1471613781838453",
+        "1174762548374144"
+      ]
+    },
+    {
+      "text": "The ad text of one ad promises to pitch to VCs and unlock placements; its video shows neither a placement figure nor a VC. The four info-session ads press 'Apply now' for a registration.",
+      "ads": [
+        "4572207989702796",
+        "1135797905959613"
+      ]
+    },
+    {
+      "text": "'This Thursday, 7 PM' carries no date; the ads started on Wednesday 9 and Thursday 10 Dec and were live on Saturday 12 Dec, so the Thursday is the start day or the next week.",
+      "ads": [
+        "2348493015942449",
+        "1135797905959613",
+        "1200068779033432"
       ]
     }
   ]

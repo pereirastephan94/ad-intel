@@ -4,10 +4,12 @@
 - Length, shape: 101.1 s, square 1:1 (720 x 720); b-roll clips letterboxed inside it
 - Language: English
 - Format: seated talking head (outside endorser) with b-roll
-- Ads using it: 3, earliest start 2026-11-19, total copies 5; links:
+- Ads using it: 5, earliest start 2026-11-19, total copies 9; links:
   - https://www.facebook.com/ads/library/?id=1520277566815599
   - https://www.facebook.com/ads/library/?id=1550037320477300
   - https://www.facebook.com/ads/library/?id=2584177385340569
+  - https://www.facebook.com/ads/library/?id=3107137116369907
+  - https://www.facebook.com/ads/library/?id=3198997213630235
 
 ## Script (verbatim)
 Machine transcript, with the burned-in caption words trusted where a frame shows them. Over 90 s, so the first 30 s and last 15 s are in full and the middle is summarised.
@@ -52,6 +54,8 @@ Measured by software, not heard, so genre and track cannot be named. 73 cuts (7.
 - The headline claim "Only B-School Designed by Industry Leaders" is not said; the wall shows only "Industry Leaders of Tomorrow".
 ## Offer and call to action
 Spoken: "do consider Scaler School". End card and button: "Apply Now". Landing: scaler.com/school-of-business/minimal-landing/. Headline: "India's Only B-School Designed by Industry Leaders". Ad text (identical on all three): "At SSB, business isn't taught in theory. / It's learned by working on company sourced projects, building AI products, and working with Industry operators. / An MBA-equivalent PGP built for how business actually works today."
+Added 12 Dec 2026: 2 more ads use this video (3198997213630235, started 2026-12-08, 3 copies, 3107137116369907, started 2026-12-05, 1 copy); the ad text and link description are the same as on the earlier ads.
+
 ## Why it may work, and where it is weak
 Works:
 - Statistic and caption word by 0.5 s.

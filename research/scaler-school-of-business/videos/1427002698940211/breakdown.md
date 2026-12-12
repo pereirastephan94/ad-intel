@@ -4,9 +4,11 @@
 - Length, shape: 61.6 s, landscape 16:9 (1280 x 720)
 - Language: English
 - Format: talking-head and podcast clips cut with campus b-roll, word-by-word captions
-- Ads using it: 2, earliest start 2026-11-19, total copies 3; links:
-  - https://www.facebook.com/ads/library/?id=954275137769376
+- Ads using it: 4, earliest start 2026-11-19, total copies 7; links:
   - https://www.facebook.com/ads/library/?id=1123141853818596
+  - https://www.facebook.com/ads/library/?id=954275137769376
+  - https://www.facebook.com/ads/library/?id=1484401833870017
+  - https://www.facebook.com/ads/library/?id=2019165079057654
 
 ## Script (verbatim)
 Machine transcript; speakers not assigned (the voice seems to change, but nothing labels it).
@@ -59,6 +61,8 @@ Measured by software, not heard, so genre and track cannot be named. 67 cuts (10
 - School named aloud as "SSB" at about 40 s; "PGP" only on the end card.
 ## Offer and call to action
 No spoken call to action. End card "Apply Now"; button "Apply now". Landing: scaler.com/school-of-business/minimal-landing/. Ad text (both ads): "At SSB, business isn't taught in theory. / It's learned by working on company sourced projects, building AI products, and working with Industry operators. / An MBA-equivalent PGP built for how business actually works today."
+
+Added 12 Dec 2026: 2 more ads use this video (2019165079057654, started 2026-12-10, 3 copies, 1484401833870017, started 2026-12-07, 1 copy); the ad text and link description are the same as on the earlier ads. Differences: 2019165079057654 has headline "Early Bird Deadline - 1st November 2026" and landing https://www.scaler.com/school-of-business/minimal-landing/v1/ (earlier ads: headline "Early Bird Deadline - 1st November 2026"). The headline still says 1st November 2026, which was 36 to 39 days earlier than these start dates; the school's pages read on 12 Dec give 14 Dec (home, admission) and 20 Dec (/v1/) for the early bird close.
 
 ## Why it may work, and where it is weak
 Works:

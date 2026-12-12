@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "We are choosing just 100 people for the next cohort of Scaler School of Business, where only 4% of applicants get in.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "SSB-c14",
+    "product": "PGP in Management & Tech, 18-month, Bangalore",
+    "one_line": "An unlabelled man says SSB picks 100 people at a 4% rate, then cites $500,000 revenue, a 50 lakh offer, a 320% hike and 21 lakh average CTC.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

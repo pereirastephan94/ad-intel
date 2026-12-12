@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "expert_or_staff",
+    "founder_evidence": "lower-third: '[name], Head of Admissions, SSB'",
+    "hook": "callout",
+    "hook_text": "CAT is done, but your percentile won't be the only thing that decides your MBA.",
+    "offer": "free",
+    "deadline": true,
+    "angle": "outcome",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "SSB-c20",
+    "product": "SSB free info session, Thursday 7 PM (PGP admissions)",
+    "one_line": "A lower-third-labelled Head of Admissions tells CAT takers recruiters look beyond percentile, claims 87% of the first cohort moved into roles and promotes a free Thursday info session.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "offer",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

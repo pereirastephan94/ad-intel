@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "We're looking for 100+ sharp, driven individuals to be a part of the next cohort at Scaler School of Business.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "SSB-c15",
+    "product": "PGP in Management & Tech, 18-month, Bangalore",
+    "one_line": "An unlabelled man in a pink polo recruits 100+ people and walks through three mechanisms: live brand briefs, AI sprints and the Hustle Program.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

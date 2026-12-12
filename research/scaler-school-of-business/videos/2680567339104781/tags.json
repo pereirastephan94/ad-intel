@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "In your 20s, you'll get a chance to learn business by building one. Take that chance.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "SSB-c22",
+    "product": "PGP in Management & Tech, 18-month, Bangalore",
+    "one_line": "A silent clip of a smiling woman at a market stall carries one caption urging people in their 20s to learn business by building one.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

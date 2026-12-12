@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "We are looking for over 100 ambitious people for the next PGP cohort of Scaler School of Business.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "SSB-c12",
+    "product": "PGP in Management & Tech, 18-month, Bangalore",
+    "one_line": "An unlabelled man in a black shirt recruits over 100 people, lists company projects, two businesses and VCs, and cites a 3.2x hike (a caption in the 9:16 cut says 320%).",
+    "script_twin": "3070164703336838",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

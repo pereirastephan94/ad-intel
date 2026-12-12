@@ -4,9 +4,10 @@
 - Length, shape: 80.0 s, vertical 9:16 (720 x 1280)
 - Language: English
 - Format: day-in-the-life vlog, first-person voiceover and phone calls over phone-shot clips
-- Ads using it: 2, earliest start 2026-11-17, total copies 4; links:
-  - https://www.facebook.com/ads/library/?id=2673709099725314
+- Ads using it: 3, earliest start 2026-11-17, total copies 7; links:
   - https://www.facebook.com/ads/library/?id=2266227914289675
+  - https://www.facebook.com/ads/library/?id=2673709099725314
+  - https://www.facebook.com/ads/library/?id=995620586545435
 
 ## Script (verbatim)
 Machine transcript, weak in places; fixed with captions and sense, doubtful words marked [?]. No line is assigned to a speaker; from 51 s the lines sound like phone calls.
@@ -75,6 +76,8 @@ Measured by software, not heard, so genre and track cannot be named. 51 cuts (6.
 
 ## Offer and call to action
 No spoken call to action. Button "Apply now". Landing: scaler.com/school-of-business/minimal-landing/. Headline "India's Only B-School Designed by Industry" (cut off). Ad text: "At SSB, business isn't taught in theory ... An MBA-equivalent PGP built for how business actually works today." (as 1104890822388076).
+
+Added 12 Dec 2026: 1 more ad use this video (995620586545435, started 2026-12-05, 3 copies); the ad text and link description are the same as on the earlier ads. Differences: 995620586545435 has headline "Learn business by building one." and landing https://www.scaler.com/school-of-business/minimal-landing/ (earlier ads: headline "India’s Only B-School Designed by Industry").
 
 ## Why it may work, and where it is weak
 Works:

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Are you wondering how to make your application stand out and get into Scaler School of Business?",
+    "offer": "none",
+    "deadline": true,
+    "angle": "outcome",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "SSB-c21",
+    "product": "SSB info session, Thursday 7 PM (application advice)",
+    "one_line": "A presenter invites viewers to a Thursday 7 pm info session about making an application stand out, with questions on placements, campus life and alumni.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

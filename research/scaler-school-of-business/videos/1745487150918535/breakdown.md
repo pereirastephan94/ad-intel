@@ -4,8 +4,10 @@
 - Length, shape: 68.4 s, square 1:1 (720 x 720); the b-roll runs as a 16:9 band inside the square with blurred bars above and below, the talking head fills the square
 - Language: English
 - Format: talking-head interview voice over event and campus b-roll, with graphics
-- Ads using it: 1, earliest start 2026-11-18, total copies 1; links:
+- Ads using it: 3, earliest start 2026-11-18, total copies 4; links:
   - https://www.facebook.com/ads/library/?id=902388459562279
+  - https://www.facebook.com/ads/library/?id=1897019691312350
+  - https://www.facebook.com/ads/library/?id=1146163508015726
 
 ## Script (verbatim)
 Machine text has errors; fixes come from captions and sound sense, marked [?] where doubtful. Speakers are not assigned.
@@ -57,6 +59,8 @@ Measured by software, not heard, so genre and track are unknown. 66 cuts (9.7 pe
 
 ## Offer and call to action
 No spoken call to action; end card "Apply Now". Button "Apply now", no headline, landing page scaler.com/school-of-business/minimal-landing/. Ad text: "At SSB, business isn't taught in theory. / It's learned by working on company sourced projects, building AI products, and working with Industry operators. / An MBA-equivalent PGP built for how business actually works today." Link description: "At Scaler School of Business, students don't wait for placements to learn business. / They work on GTMs, build products, and learn directly from people doing the job today. / The role comes later. The skills come first."
+
+Added 12 Dec 2026: 2 more ads use this video (1146163508015726, started 2026-12-07, 2 copies, 1897019691312350, started 2026-12-05, 1 copy); the ad text and link description are the same as on the earlier ads. Differences: 1146163508015726 has headline "India’s Only B-School Designed by Industry Leaders" and landing https://www.scaler.com/school-of-business/minimal-landing/; 1897019691312350 has headline "India’s Only B-School Designed by Industry Leaders" and landing https://www.scaler.com/school-of-business/minimal-landing/ (earlier ads: headline "(none)").
 
 ## Why it may work, and where it is weak
 Works:

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "B-school matlab business school, aur yahan business ke alawa sab kuch sikhate hain.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "SSB-c16",
+    "product": "PGP in Management & Tech, 18-month, Bangalore",
+    "one_line": "An unlabelled man says traditional MBAs teach everything but building a business, cites SSB students' ventures and hiring at Blinkit and Urban Company, and says check out SSB.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "angle",
+      "hook_text"
+    ],
+    "human_checked": false
+  }
+}
