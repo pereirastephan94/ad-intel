@@ -1,447 +1,417 @@
 {
- "done": [
-  {
-   "media": "all"
-  },
-  {
-   "media": "all",
-   "retry": 1
-  },
-  {
-   "media": "all",
-   "retry": 2
-  },
-  {
-   "media": "video"
-  },
-  {
-   "media": "image"
-  },
-  {
-   "media": "video",
-   "retry": 7
-  },
-  {
-   "media": "image",
-   "retry": 7
-  },
-  {
-   "media": "meme",
-   "retry": 7
-  },
-  {
-   "media": "meme",
-   "retry": 8
-  },
-  {
-   "media": "all",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc",
-   "retry": 7
-  },
-  {
-   "media": "all",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc",
-   "retry": 8
-  },
-  {
-   "media": "all",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
-  {
-   "media": "all",
-   "sort": "total_impressions",
-   "dir": "asc"
-  },
-  {
-   "media": "video",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
-  {
-   "media": "video",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
-  {
-   "media": "video",
-   "sort": "total_impressions",
-   "dir": "asc"
-  },
-  {
-   "media": "image",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
-  {
-   "media": "image",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
-  {
-   "media": "image",
-   "sort": "total_impressions",
-   "dir": "asc"
-  },
-  {
-   "media": "meme",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
-  {
-   "media": "meme",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
-  {
-   "media": "meme",
-   "sort": "total_impressions",
-   "dir": "asc"
-  },
-  {
-   "media": "all",
-   "sort": "total_impressions",
-   "dir": "asc",
-   "retry": 1
-  },
-  {
-   "media": "video",
-   "sort": "total_impressions",
-   "dir": "desc",
-   "retry": 1
-  },
-  {
-   "media": "video",
-   "sort": "total_impressions",
-   "dir": "asc",
-   "retry": 1
-  },
-  {
-   "media": "image",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc",
-   "retry": 1
-  },
-  {
-   "media": "image",
-   "sort": "total_impressions",
-   "dir": "asc",
-   "retry": 1
-  },
-  {
-   "media": "meme",
-   "sort": "total_impressions",
-   "dir": "desc",
-   "retry": 1
-  },
-  {
-   "media": "image",
-   "sort": "total_impressions",
-   "dir": "asc",
-   "retry": 2
-  },
-  {
-   "q": "Ascend"
-  },
-  {
-   "q": "PGP"
-  },
-  {
-   "q": "MBA"
-  },
-  {
-   "q": "AI"
-  },
-  {
-   "q": "business"
-  },
-  {
-   "q": "build"
-  },
-  {
-   "q": "tech"
-  },
-  {
-   "q": "sales"
-  },
-  {
-   "q": "marketing"
-  }
- ],
- "total": 73,
- "log": [
-  "2026-11-20T05:05:45.874Z view {\"media\":\"all\"} -> 0 ads (window total 0), 0 new, 0 unique of ~null",
-  "2026-11-20T05:05:45.874Z stopping after 1 view(s) as asked",
-  "2026-11-20T05:05:45.874Z PAUSED: 0 unique ads of ~null",
-  "2026-11-20T07:06:10.167Z view {\"media\":\"all\",\"retry\":1} -> 0 ads (window total 0), 0 new, 0 unique of ~null",
-  "2026-11-20T07:06:10.171Z stopping after 1 view(s) as asked",
-  "2026-11-20T07:06:10.171Z PAUSED: 0 unique ads of ~null",
-  "2026-11-22T23:03:18.060Z   video 1349114880556557 ok (31.7s, 16 stills)",
-  "2026-11-22T23:03:27.687Z   video 1822078485582348 ok (26.4s, 16 stills)",
-  "2026-11-22T23:03:38.687Z   video 1157391340074875 ok (35.2s, 16 stills)",
-  "2026-11-22T23:03:48.096Z   video 2928590640842919 ok (36.8s, 16 stills)",
-  "2026-11-22T23:03:52.750Z   video 1689901169384317 ok (5.1s, 6 stills)",
-  "2026-11-22T23:04:28.172Z   video 1172689801757881 ok (32.7s, 16 stills)",
-  "2026-11-22T23:05:04.784Z   video 1853192149343474 ok (5.2s, 6 stills)",
-  "2026-11-22T23:11:56.959Z   video 1063844683369237 ok (21.9s, 14 stills)",
-  "2026-11-22T23:14:24.227Z   video 2046440422736751 ok (35.2s, 14 stills)",
-  "2026-11-22T23:16:16.835Z   video 1134889155852216 ok (8s, 6 stills)",
-  "2026-11-22T23:17:07.863Z   video 1345187837646741 ok (7.7s, 6 stills)",
-  "2026-11-22T23:17:16.271Z   video 1120852310731483 ok (5.1s, 6 stills)",
-  "2026-11-22T23:17:16.551Z view {\"media\":\"all\",\"retry\":2} -> 30 ads (window total 73), 30 new, 30 unique of ~73",
-  "2026-11-22T23:17:16.555Z stopping after 1 view(s) as asked",
-  "2026-11-22T23:17:16.555Z PAUSED: 30 unique ads of ~73",
-  "2026-11-23T08:12:27.954Z view {\"media\":\"video\"} -> 0 ads (window total 61), 0 new, 30 unique of ~73",
-  "2026-11-23T08:12:27.958Z stopping after 1 view(s) as asked",
-  "2026-11-23T08:12:27.958Z PAUSED: 30 unique ads of ~73",
-  "2026-11-23T10:12:20.850Z view {\"media\":\"image\"} -> 1 ads (window total 1), 1 new, 31 unique of ~73",
-  "2026-11-23T10:12:20.851Z stopping after 1 view(s) as asked",
-  "2026-11-23T10:12:20.852Z DONE: 31 unique ads of ~73",
-  "2026-11-25T20:32:11.760Z view {\"media\":\"video\",\"retry\":7} -> 0 ads (window total 33), 0 new, 31 unique of ~73",
-  "2026-11-25T20:32:11.763Z stopping after 1 view(s) as asked",
-  "2026-11-25T20:32:11.763Z PAUSED: 31 unique ads of ~73",
-  "2026-12-03T08:22:58.083Z view {\"media\":\"image\",\"retry\":7} -> 1 ads (window total 1), 0 new, 31 unique of ~73",
-  "2026-12-03T08:22:58.084Z stopping after 1 view(s) as asked",
-  "2026-12-03T08:22:58.084Z PAUSED: 31 unique ads of ~73",
-  "2026-12-03T18:00:27.018Z view {\"media\":\"meme\",\"retry\":7} -> 0 ads (window total 0), 0 new, 31 unique of ~73",
-  "2026-12-03T18:00:27.020Z stopping after 1 view(s) as asked",
-  "2026-12-03T18:00:27.020Z PAUSED: 31 unique ads of ~73",
-  "2026-12-08T12:28:35.205Z view {\"media\":\"meme\",\"retry\":8} -> 0 ads (window total 16), 0 new, 31 unique of ~73",
-  "2026-12-08T12:28:35.212Z stopping after 1 view(s) as asked",
-  "2026-12-08T12:28:35.212Z PAUSED: 31 unique ads of ~73",
-  "2026-12-08T14:23:17.758Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":7} -> 0 ads (window total 0), 0 new, 31 unique of ~73",
-  "2026-12-08T14:23:17.765Z stopping after 1 view(s) as asked",
-  "2026-12-08T14:23:17.765Z PAUSED: 31 unique ads of ~73",
-  "2026-12-08T16:09:59.862Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":8} -> 0 ads (window total 0), 0 new, 31 unique of ~73",
-  "2026-12-08T16:09:59.865Z stopping after 1 view(s) as asked",
-  "2026-12-08T16:09:59.865Z PAUSED: 31 unique ads of ~73",
-  "2026-12-08T18:13:05.235Z   video 943644441693776 ok (45.4s, 16 stills)",
-  "2026-12-08T18:13:17.712Z   video 730039376644377 ok (38.1s, 16 stills)",
-  "2026-12-08T18:13:32.871Z   video 1373702911604232 ok (52.7s, 16 stills)",
-  "2026-12-08T18:13:49.382Z   video 1896570884099141 ok (46.5s, 16 stills)",
-  "2026-12-08T18:14:03.196Z   video 1097099073321525 ok (27.5s, 16 stills)",
-  "2026-12-08T18:14:13.022Z   video 4447409875507533 ok (26.9s, 16 stills)",
-  "2026-12-08T18:14:22.051Z   video 1130989469001850 ok (26.3s, 16 stills)",
-  "2026-12-08T18:14:31.706Z   video 1604768564729217 ok (24.2s, 16 stills)",
-  "2026-12-08T18:14:50.795Z   video 944762068719596 ok (37.2s, 16 stills)",
-  "2026-12-08T18:15:05.078Z   video 972685802304021 ok (24.2s, 16 stills)",
-  "2026-12-08T18:15:24.271Z   video 1132807083054988 ok (43.6s, 16 stills)",
-  "2026-12-08T18:15:25.400Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 30 ads (window total 54), 28 new, 59 unique of ~73",
-  "2026-12-08T18:15:25.403Z stopping after 1 view(s) as asked",
-  "2026-12-08T18:15:25.403Z PAUSED: 59 unique ads of ~73",
-  "2026-12-08T20:04:10.718Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
-  "2026-12-08T20:04:10.732Z stopping after 1 view(s) as asked",
-  "2026-12-08T20:04:10.732Z PAUSED: 59 unique ads of ~73",
-  "2026-12-10T10:35:41.613Z view {\"media\":\"video\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 10), 0 new, 59 unique of ~73",
-  "2026-12-10T10:35:41.616Z stopping after 1 view(s) as asked",
-  "2026-12-10T10:35:41.616Z PAUSED: 59 unique ads of ~73",
-  "2026-12-10T12:35:53.525Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
-  "2026-12-10T12:35:53.528Z stopping after 1 view(s) as asked",
-  "2026-12-10T12:35:53.528Z PAUSED: 59 unique ads of ~73",
-  "2026-12-10T14:36:39.451Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
-  "2026-12-10T14:36:39.454Z stopping after 1 view(s) as asked",
-  "2026-12-10T14:36:39.454Z PAUSED: 59 unique ads of ~73",
-  "2026-12-10T16:23:32.732Z view {\"media\":\"image\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
-  "2026-12-10T16:23:32.735Z stopping after 1 view(s) as asked",
-  "2026-12-10T16:23:32.735Z PAUSED: 59 unique ads of ~73",
-  "2026-12-10T18:19:39.115Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 1), 0 new, 59 unique of ~73",
-  "2026-12-10T18:19:39.123Z stopping after 1 view(s) as asked",
-  "2026-12-10T18:19:39.123Z PAUSED: 59 unique ads of ~73",
-  "2026-12-10T20:22:12.550Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
-  "2026-12-10T20:22:12.553Z stopping after 1 view(s) as asked",
-  "2026-12-10T20:22:12.554Z PAUSED: 59 unique ads of ~73",
-  "2026-12-10T22:07:32.630Z view {\"media\":\"meme\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 17), 0 new, 59 unique of ~73",
-  "2026-12-10T22:07:32.633Z stopping after 1 view(s) as asked",
-  "2026-12-10T22:07:32.633Z PAUSED: 59 unique ads of ~73",
-  "2026-12-11T00:08:41.697Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
-  "2026-12-11T00:08:41.699Z stopping after 1 view(s) as asked",
-  "2026-12-11T00:08:41.699Z PAUSED: 59 unique ads of ~73",
-  "2026-12-11T00:17:03.284Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 17), 0 new, 59 unique of ~73",
-  "2026-12-11T00:17:03.287Z stopping after 1 view(s) as asked",
-  "2026-12-11T00:17:03.287Z PAUSED: 59 unique ads of ~73",
-  "2026-12-11T00:49:57.457Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":1} -> 0 ads (window total 23), 0 new, 59 unique of ~73",
-  "2026-12-11T00:49:57.461Z stopping after 1 view(s) as asked",
-  "2026-12-11T00:49:57.461Z PAUSED: 59 unique ads of ~73",
-  "2026-12-11T02:56:29.932Z   video 2345251759622906 ok (16.6s, 8 stills)",
-  "2026-12-11T02:56:38.101Z   video 3546245215554315 ok (31.8s, 16 stills)",
-  "2026-12-11T02:56:50.063Z   video 2769144623485100 ok (26.6s, 16 stills)",
-  "2026-12-11T02:56:58.966Z   video 1138125292560004 ok (21.6s, 16 stills)",
-  "2026-12-11T02:57:07.236Z   video 1112298828467690 ok (35.2s, 16 stills)",
-  "2026-12-11T02:57:17.725Z   video 1174351468325328 ok (35.2s, 16 stills)",
-  "2026-12-11T02:57:25.883Z   video 1923300101546785 ok (16s, 10 stills)",
-  "2026-12-11T02:57:25.884Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"desc\",\"retry\":1} -> 22 ads (window total 22), 8 new, 67 unique of ~73",
-  "2026-12-11T02:57:25.886Z stopping after 1 view(s) as asked",
-  "2026-12-11T02:57:25.886Z PAUSED: 67 unique ads of ~73",
-  "2026-12-11T04:48:18.309Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":1} -> 0 ads (window total 22), 0 new, 67 unique of ~73",
-  "2026-12-11T04:48:18.311Z stopping after 1 view(s) as asked",
-  "2026-12-11T04:48:18.311Z PAUSED: 67 unique ads of ~73",
-  "2026-12-11T06:47:05.526Z view {\"media\":\"image\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":1} -> 1 ads (window total 1), 0 new, 67 unique of ~73",
-  "2026-12-11T06:47:05.528Z stopping after 1 view(s) as asked",
-  "2026-12-11T06:47:05.528Z PAUSED: 67 unique ads of ~73",
-  "2026-12-11T08:24:58.662Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":1} -> 0 ads (window total 0), 0 new, 67 unique of ~73",
-  "2026-12-11T08:24:58.670Z stopping after 1 view(s) as asked",
-  "2026-12-11T08:24:58.670Z PAUSED: 67 unique ads of ~73",
-  "2026-12-11T10:11:12.010Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"desc\",\"retry\":1} -> 15 ads (window total 15), 8 new, 75 unique of ~73",
-  "2026-12-11T10:11:12.012Z all reported ads collected",
-  "2026-12-11T10:11:12.012Z DONE: 75 unique ads of ~73",
-  "2026-12-11T12:26:40.405Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":2} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
-  "2026-12-11T12:26:40.408Z queue was empty: added 72 new view(s), first {\"q\":\"Ascend\"}",
-  "2026-12-11T12:26:40.411Z all reported ads collected",
-  "2026-12-11T12:26:40.411Z DONE: 75 unique ads of ~73",
-  "2026-12-11T14:25:32.076Z view {\"q\":\"Ascend\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
-  "2026-12-11T14:25:32.081Z all reported ads collected",
-  "2026-12-11T14:25:32.081Z DONE: 75 unique ads of ~73",
-  "2026-12-11T16:13:50.554Z view {\"q\":\"PGP\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
-  "2026-12-11T16:13:50.558Z all reported ads collected",
-  "2026-12-11T16:13:50.558Z DONE: 75 unique ads of ~73",
-  "2026-12-11T17:58:18.879Z view {\"q\":\"MBA\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
-  "2026-12-11T17:58:18.883Z all reported ads collected",
-  "2026-12-11T17:58:18.884Z DONE: 75 unique ads of ~73",
-  "2026-12-11T19:45:40.315Z view {\"q\":\"AI\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
-  "2026-12-11T19:45:40.321Z all reported ads collected",
-  "2026-12-11T19:45:40.321Z DONE: 75 unique ads of ~73",
-  "2026-12-11T23:05:10.736Z view {\"q\":\"business\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
-  "2026-12-11T23:05:10.740Z all reported ads collected",
-  "2026-12-11T23:05:10.740Z DONE: 75 unique ads of ~73",
-  "2026-12-12T04:12:53.887Z view {\"q\":\"build\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
-  "2026-12-12T04:12:53.890Z all reported ads collected",
-  "2026-12-12T04:12:53.890Z DONE: 75 unique ads of ~73",
-  "2026-12-12T07:53:05.567Z view {\"q\":\"tech\"} -> 7 ads (window total 7), 4 new, 79 unique of ~73",
-  "2026-12-12T07:53:05.570Z all reported ads collected",
-  "2026-12-12T07:53:05.570Z DONE: 79 unique ads of ~73",
-  "2026-12-12T11:12:05.781Z view {\"q\":\"sales\"} -> 0 ads (window total 0), 0 new, 79 unique of ~73",
-  "2026-12-12T11:12:05.784Z all reported ads collected",
-  "2026-12-12T11:12:05.784Z DONE: 79 unique ads of ~73",
-  "2026-12-12T15:54:30.087Z view {\"q\":\"marketing\"} -> 0 ads (window total 0), 0 new, 79 unique of ~73",
-  "2026-12-12T15:54:30.091Z all reported ads collected",
-  "2026-12-12T15:54:30.091Z DONE: 79 unique ads of ~73"
- ],
- "keywordsQueued": true,
- "queue": [
-  {
-   "q": "product"
-  },
-  {
-   "q": "finance"
-  },
-  {
-   "q": "experience"
-  },
-  {
-   "q": "learn"
-  },
-  {
-   "q": "school"
-  },
-  {
-   "q": "year"
-  },
-  {
-   "q": "work"
-  },
-  {
-   "q": "why"
-  },
-  {
-   "q": "how"
-  },
-  {
-   "q": "you"
-  },
-  {
-   "q": "your"
-  },
-  {
-   "q": "the"
-  },
-  {
-   "q": "not"
-  },
-  {
-   "q": "from"
-  },
-  {
-   "q": "with"
-  },
-  {
-   "q": "for"
-  },
-  {
-   "q": "and"
-  },
-  {
-   "q": "is"
-  },
-  {
-   "q": "to"
-  },
-  {
-   "q": "in"
-  },
-  {
-   "q": "of"
-  },
-  {
-   "q": "a"
-  },
-  {
-   "q": "I"
-  },
-  {
-   "q": "we"
-  },
-  {
-   "q": "our"
-  },
-  {
-   "q": "this"
-  },
-  {
-   "q": "what"
-  },
-  {
-   "q": "who"
-  },
-  {
-   "q": "India"
-  },
-  {
-   "q": "real"
-  },
-  {
-   "q": "world"
-  },
-  {
-   "q": "join"
-  },
-  {
-   "q": "now"
-  },
-  {
-   "q": "today"
-  },
-  {
-   "q": "AI",
-   "retry": 1
-  },
-  {
-   "q": "business",
-   "retry": 1
-  },
-  {
-   "q": "build",
-   "retry": 1
-  },
-  {
-   "q": "sales",
-   "retry": 1
-  },
-  {
-   "q": "marketing",
-   "retry": 1
-  }
- ],
- "stage": 2
+  "done": [
+    {
+      "media": "all"
+    },
+    {
+      "media": "all",
+      "retry": 1
+    },
+    {
+      "media": "all",
+      "retry": 2
+    },
+    {
+      "media": "video"
+    },
+    {
+      "media": "image"
+    },
+    {
+      "media": "video",
+      "retry": 7
+    },
+    {
+      "media": "image",
+      "retry": 7
+    },
+    {
+      "media": "meme",
+      "retry": 7
+    },
+    {
+      "media": "meme",
+      "retry": 8
+    },
+    {
+      "media": "all",
+      "sort": "relevancy_monthly_grouped",
+      "dir": "desc",
+      "retry": 7
+    },
+    {
+      "media": "all",
+      "sort": "relevancy_monthly_grouped",
+      "dir": "desc",
+      "retry": 8
+    },
+    {
+      "media": "all",
+      "sort": "total_impressions",
+      "dir": "desc"
+    },
+    {
+      "media": "all",
+      "sort": "total_impressions",
+      "dir": "asc"
+    },
+    {
+      "media": "video",
+      "sort": "relevancy_monthly_grouped",
+      "dir": "desc"
+    },
+    {
+      "media": "video",
+      "sort": "total_impressions",
+      "dir": "desc"
+    },
+    {
+      "media": "video",
+      "sort": "total_impressions",
+      "dir": "asc"
+    },
+    {
+      "media": "image",
+      "sort": "relevancy_monthly_grouped",
+      "dir": "desc"
+    },
+    {
+      "media": "image",
+      "sort": "total_impressions",
+      "dir": "desc"
+    },
+    {
+      "media": "image",
+      "sort": "total_impressions",
+      "dir": "asc"
+    },
+    {
+      "media": "meme",
+      "sort": "relevancy_monthly_grouped",
+      "dir": "desc"
+    },
+    {
+      "media": "meme",
+      "sort": "total_impressions",
+      "dir": "desc"
+    },
+    {
+      "media": "meme",
+      "sort": "total_impressions",
+      "dir": "asc"
+    },
+    {
+      "media": "all",
+      "sort": "total_impressions",
+      "dir": "asc",
+      "retry": 1
+    },
+    {
+      "media": "video",
+      "sort": "total_impressions",
+      "dir": "desc",
+      "retry": 1
+    },
+    {
+      "media": "video",
+      "sort": "total_impressions",
+      "dir": "asc",
+      "retry": 1
+    },
+    {
+      "media": "image",
+      "sort": "relevancy_monthly_grouped",
+      "dir": "desc",
+      "retry": 1
+    },
+    {
+      "media": "image",
+      "sort": "total_impressions",
+      "dir": "asc",
+      "retry": 1
+    },
+    {
+      "media": "meme",
+      "sort": "total_impressions",
+      "dir": "desc",
+      "retry": 1
+    },
+    {
+      "media": "image",
+      "sort": "total_impressions",
+      "dir": "asc",
+      "retry": 2
+    },
+    {
+      "q": "Ascend"
+    },
+    {
+      "q": "PGP"
+    },
+    {
+      "q": "MBA"
+    },
+    {
+      "q": "AI"
+    },
+    {
+      "q": "business"
+    },
+    {
+      "q": "build"
+    },
+    {
+      "q": "tech"
+    },
+    {
+      "q": "sales"
+    },
+    {
+      "q": "marketing"
+    }
+  ],
+  "total": 73,
+  "log": [
+    "2026-11-20T05:05:45.874Z view {\"media\":\"all\"} -> 0 ads (window total 0), 0 new, 0 unique of ~null",
+    "2026-11-20T05:05:45.874Z stopping after 1 view(s) as asked",
+    "2026-11-20T05:05:45.874Z PAUSED: 0 unique ads of ~null",
+    "2026-11-20T07:06:10.167Z view {\"media\":\"all\",\"retry\":1} -> 0 ads (window total 0), 0 new, 0 unique of ~null",
+    "2026-11-20T07:06:10.171Z stopping after 1 view(s) as asked",
+    "2026-11-20T07:06:10.171Z PAUSED: 0 unique ads of ~null",
+    "2026-11-22T23:03:18.060Z   video 1349114880556557 ok (31.7s, 16 stills)",
+    "2026-11-22T23:03:27.687Z   video 1822078485582348 ok (26.4s, 16 stills)",
+    "2026-11-22T23:03:38.687Z   video 1157391340074875 ok (35.2s, 16 stills)",
+    "2026-11-22T23:03:48.096Z   video 2928590640842919 ok (36.8s, 16 stills)",
+    "2026-11-22T23:03:52.750Z   video 1689901169384317 ok (5.1s, 6 stills)",
+    "2026-11-22T23:04:28.172Z   video 1172689801757881 ok (32.7s, 16 stills)",
+    "2026-11-22T23:05:04.784Z   video 1853192149343474 ok (5.2s, 6 stills)",
+    "2026-11-22T23:11:56.959Z   video 1063844683369237 ok (21.9s, 14 stills)",
+    "2026-11-22T23:14:24.227Z   video 2046440422736751 ok (35.2s, 14 stills)",
+    "2026-11-22T23:16:16.835Z   video 1134889155852216 ok (8s, 6 stills)",
+    "2026-11-22T23:17:07.863Z   video 1345187837646741 ok (7.7s, 6 stills)",
+    "2026-11-22T23:17:16.271Z   video 1120852310731483 ok (5.1s, 6 stills)",
+    "2026-11-22T23:17:16.551Z view {\"media\":\"all\",\"retry\":2} -> 30 ads (window total 73), 30 new, 30 unique of ~73",
+    "2026-11-22T23:17:16.555Z stopping after 1 view(s) as asked",
+    "2026-11-22T23:17:16.555Z PAUSED: 30 unique ads of ~73",
+    "2026-11-23T08:12:27.954Z view {\"media\":\"video\"} -> 0 ads (window total 61), 0 new, 30 unique of ~73",
+    "2026-11-23T08:12:27.958Z stopping after 1 view(s) as asked",
+    "2026-11-23T08:12:27.958Z PAUSED: 30 unique ads of ~73",
+    "2026-11-23T10:12:20.850Z view {\"media\":\"image\"} -> 1 ads (window total 1), 1 new, 31 unique of ~73",
+    "2026-11-23T10:12:20.851Z stopping after 1 view(s) as asked",
+    "2026-11-23T10:12:20.852Z DONE: 31 unique ads of ~73",
+    "2026-11-25T20:32:11.760Z view {\"media\":\"video\",\"retry\":7} -> 0 ads (window total 33), 0 new, 31 unique of ~73",
+    "2026-11-25T20:32:11.763Z stopping after 1 view(s) as asked",
+    "2026-11-25T20:32:11.763Z PAUSED: 31 unique ads of ~73",
+    "2026-12-03T08:22:58.083Z view {\"media\":\"image\",\"retry\":7} -> 1 ads (window total 1), 0 new, 31 unique of ~73",
+    "2026-12-03T08:22:58.084Z stopping after 1 view(s) as asked",
+    "2026-12-03T08:22:58.084Z PAUSED: 31 unique ads of ~73",
+    "2026-12-03T18:00:27.018Z view {\"media\":\"meme\",\"retry\":7} -> 0 ads (window total 0), 0 new, 31 unique of ~73",
+    "2026-12-03T18:00:27.020Z stopping after 1 view(s) as asked",
+    "2026-12-03T18:00:27.020Z PAUSED: 31 unique ads of ~73",
+    "2026-12-08T12:28:35.205Z view {\"media\":\"meme\",\"retry\":8} -> 0 ads (window total 16), 0 new, 31 unique of ~73",
+    "2026-12-08T12:28:35.212Z stopping after 1 view(s) as asked",
+    "2026-12-08T12:28:35.212Z PAUSED: 31 unique ads of ~73",
+    "2026-12-08T14:23:17.758Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":7} -> 0 ads (window total 0), 0 new, 31 unique of ~73",
+    "2026-12-08T14:23:17.765Z stopping after 1 view(s) as asked",
+    "2026-12-08T14:23:17.765Z PAUSED: 31 unique ads of ~73",
+    "2026-12-08T16:09:59.862Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":8} -> 0 ads (window total 0), 0 new, 31 unique of ~73",
+    "2026-12-08T16:09:59.865Z stopping after 1 view(s) as asked",
+    "2026-12-08T16:09:59.865Z PAUSED: 31 unique ads of ~73",
+    "2026-12-08T18:13:05.235Z   video 943644441693776 ok (45.4s, 16 stills)",
+    "2026-12-08T18:13:17.712Z   video 730039376644377 ok (38.1s, 16 stills)",
+    "2026-12-08T18:13:32.871Z   video 1373702911604232 ok (52.7s, 16 stills)",
+    "2026-12-08T18:13:49.382Z   video 1896570884099141 ok (46.5s, 16 stills)",
+    "2026-12-08T18:14:03.196Z   video 1097099073321525 ok (27.5s, 16 stills)",
+    "2026-12-08T18:14:13.022Z   video 4447409875507533 ok (26.9s, 16 stills)",
+    "2026-12-08T18:14:22.051Z   video 1130989469001850 ok (26.3s, 16 stills)",
+    "2026-12-08T18:14:31.706Z   video 1604768564729217 ok (24.2s, 16 stills)",
+    "2026-12-08T18:14:50.795Z   video 944762068719596 ok (37.2s, 16 stills)",
+    "2026-12-08T18:15:05.078Z   video 972685802304021 ok (24.2s, 16 stills)",
+    "2026-12-08T18:15:24.271Z   video 1132807083054988 ok (43.6s, 16 stills)",
+    "2026-12-08T18:15:25.400Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 30 ads (window total 54), 28 new, 59 unique of ~73",
+    "2026-12-08T18:15:25.403Z stopping after 1 view(s) as asked",
+    "2026-12-08T18:15:25.403Z PAUSED: 59 unique ads of ~73",
+    "2026-12-08T20:04:10.718Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
+    "2026-12-08T20:04:10.732Z stopping after 1 view(s) as asked",
+    "2026-12-08T20:04:10.732Z PAUSED: 59 unique ads of ~73",
+    "2026-12-10T10:35:41.613Z view {\"media\":\"video\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 10), 0 new, 59 unique of ~73",
+    "2026-12-10T10:35:41.616Z stopping after 1 view(s) as asked",
+    "2026-12-10T10:35:41.616Z PAUSED: 59 unique ads of ~73",
+    "2026-12-10T12:35:53.525Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
+    "2026-12-10T12:35:53.528Z stopping after 1 view(s) as asked",
+    "2026-12-10T12:35:53.528Z PAUSED: 59 unique ads of ~73",
+    "2026-12-10T14:36:39.451Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
+    "2026-12-10T14:36:39.454Z stopping after 1 view(s) as asked",
+    "2026-12-10T14:36:39.454Z PAUSED: 59 unique ads of ~73",
+    "2026-12-10T16:23:32.732Z view {\"media\":\"image\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
+    "2026-12-10T16:23:32.735Z stopping after 1 view(s) as asked",
+    "2026-12-10T16:23:32.735Z PAUSED: 59 unique ads of ~73",
+    "2026-12-10T18:19:39.115Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 1), 0 new, 59 unique of ~73",
+    "2026-12-10T18:19:39.123Z stopping after 1 view(s) as asked",
+    "2026-12-10T18:19:39.123Z PAUSED: 59 unique ads of ~73",
+    "2026-12-10T20:22:12.550Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
+    "2026-12-10T20:22:12.553Z stopping after 1 view(s) as asked",
+    "2026-12-10T20:22:12.554Z PAUSED: 59 unique ads of ~73",
+    "2026-12-10T22:07:32.630Z view {\"media\":\"meme\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 17), 0 new, 59 unique of ~73",
+    "2026-12-10T22:07:32.633Z stopping after 1 view(s) as asked",
+    "2026-12-10T22:07:32.633Z PAUSED: 59 unique ads of ~73",
+    "2026-12-11T00:08:41.697Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 59 unique of ~73",
+    "2026-12-11T00:08:41.699Z stopping after 1 view(s) as asked",
+    "2026-12-11T00:08:41.699Z PAUSED: 59 unique ads of ~73",
+    "2026-12-11T00:17:03.284Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 17), 0 new, 59 unique of ~73",
+    "2026-12-11T00:17:03.287Z stopping after 1 view(s) as asked",
+    "2026-12-11T00:17:03.287Z PAUSED: 59 unique ads of ~73",
+    "2026-12-11T00:49:57.457Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":1} -> 0 ads (window total 23), 0 new, 59 unique of ~73",
+    "2026-12-11T00:49:57.461Z stopping after 1 view(s) as asked",
+    "2026-12-11T00:49:57.461Z PAUSED: 59 unique ads of ~73",
+    "2026-12-11T02:56:29.932Z   video 2345251759622906 ok (16.6s, 8 stills)",
+    "2026-12-11T02:56:38.101Z   video 3546245215554315 ok (31.8s, 16 stills)",
+    "2026-12-11T02:56:50.063Z   video 2769144623485100 ok (26.6s, 16 stills)",
+    "2026-12-11T02:56:58.966Z   video 1138125292560004 ok (21.6s, 16 stills)",
+    "2026-12-11T02:57:07.236Z   video 1112298828467690 ok (35.2s, 16 stills)",
+    "2026-12-11T02:57:17.725Z   video 1174351468325328 ok (35.2s, 16 stills)",
+    "2026-12-11T02:57:25.883Z   video 1923300101546785 ok (16s, 10 stills)",
+    "2026-12-11T02:57:25.884Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"desc\",\"retry\":1} -> 22 ads (window total 22), 8 new, 67 unique of ~73",
+    "2026-12-11T02:57:25.886Z stopping after 1 view(s) as asked",
+    "2026-12-11T02:57:25.886Z PAUSED: 67 unique ads of ~73",
+    "2026-12-11T04:48:18.309Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":1} -> 0 ads (window total 22), 0 new, 67 unique of ~73",
+    "2026-12-11T04:48:18.311Z stopping after 1 view(s) as asked",
+    "2026-12-11T04:48:18.311Z PAUSED: 67 unique ads of ~73",
+    "2026-12-11T06:47:05.526Z view {\"media\":\"image\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":1} -> 1 ads (window total 1), 0 new, 67 unique of ~73",
+    "2026-12-11T06:47:05.528Z stopping after 1 view(s) as asked",
+    "2026-12-11T06:47:05.528Z PAUSED: 67 unique ads of ~73",
+    "2026-12-11T08:24:58.662Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":1} -> 0 ads (window total 0), 0 new, 67 unique of ~73",
+    "2026-12-11T08:24:58.670Z stopping after 1 view(s) as asked",
+    "2026-12-11T08:24:58.670Z PAUSED: 67 unique ads of ~73",
+    "2026-12-11T10:11:12.010Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"desc\",\"retry\":1} -> 15 ads (window total 15), 8 new, 75 unique of ~73",
+    "2026-12-11T10:11:12.012Z all reported ads collected",
+    "2026-12-11T10:11:12.012Z DONE: 75 unique ads of ~73",
+    "2026-12-11T12:26:40.405Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":2} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+    "2026-12-11T12:26:40.408Z queue was empty: added 72 new view(s), first {\"q\":\"Ascend\"}",
+    "2026-12-11T12:26:40.411Z all reported ads collected",
+    "2026-12-11T12:26:40.411Z DONE: 75 unique ads of ~73",
+    "2026-12-11T14:25:32.076Z view {\"q\":\"Ascend\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+    "2026-12-11T14:25:32.081Z all reported ads collected",
+    "2026-12-11T14:25:32.081Z DONE: 75 unique ads of ~73",
+    "2026-12-11T16:13:50.554Z view {\"q\":\"PGP\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+    "2026-12-11T16:13:50.558Z all reported ads collected",
+    "2026-12-11T16:13:50.558Z DONE: 75 unique ads of ~73",
+    "2026-12-11T17:58:18.879Z view {\"q\":\"MBA\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+    "2026-12-11T17:58:18.883Z all reported ads collected",
+    "2026-12-11T17:58:18.884Z DONE: 75 unique ads of ~73",
+    "2026-12-11T19:45:40.315Z view {\"q\":\"AI\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+    "2026-12-11T19:45:40.321Z all reported ads collected",
+    "2026-12-11T19:45:40.321Z DONE: 75 unique ads of ~73",
+    "2026-12-11T23:05:10.736Z view {\"q\":\"business\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+    "2026-12-11T23:05:10.740Z all reported ads collected",
+    "2026-12-11T23:05:10.740Z DONE: 75 unique ads of ~73",
+    "2026-12-12T04:12:53.887Z view {\"q\":\"build\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
+    "2026-12-12T04:12:53.890Z all reported ads collected",
+    "2026-12-12T04:12:53.890Z DONE: 75 unique ads of ~73",
+    "2026-12-12T07:53:05.567Z view {\"q\":\"tech\"} -> 7 ads (window total 7), 4 new, 79 unique of ~73",
+    "2026-12-12T07:53:05.570Z all reported ads collected",
+    "2026-12-12T07:53:05.570Z DONE: 79 unique ads of ~73",
+    "2026-12-12T11:12:05.781Z view {\"q\":\"sales\"} -> 0 ads (window total 0), 0 new, 79 unique of ~73",
+    "2026-12-12T11:12:05.784Z all reported ads collected",
+    "2026-12-12T11:12:05.784Z DONE: 79 unique ads of ~73",
+    "2026-12-12T15:54:30.087Z view {\"q\":\"marketing\"} -> 0 ads (window total 0), 0 new, 79 unique of ~73",
+    "2026-12-12T15:54:30.091Z all reported ads collected",
+    "2026-12-12T15:54:30.091Z DONE: 79 unique ads of ~73"
+  ],
+  "keywordsQueued": true,
+  "queue": [
+    {
+      "q": "why"
+    },
+    {
+      "q": "how"
+    },
+    {
+      "q": "you"
+    },
+    {
+      "q": "your"
+    },
+    {
+      "q": "the"
+    },
+    {
+      "q": "not"
+    },
+    {
+      "q": "from"
+    },
+    {
+      "q": "with"
+    },
+    {
+      "q": "for"
+    },
+    {
+      "q": "and"
+    },
+    {
+      "q": "is"
+    },
+    {
+      "q": "to"
+    },
+    {
+      "q": "in"
+    },
+    {
+      "q": "of"
+    },
+    {
+      "q": "a"
+    },
+    {
+      "q": "I"
+    },
+    {
+      "q": "we"
+    },
+    {
+      "q": "our"
+    },
+    {
+      "q": "this"
+    },
+    {
+      "q": "what"
+    },
+    {
+      "q": "who"
+    },
+    {
+      "q": "India"
+    },
+    {
+      "q": "now"
+    },
+    {
+      "q": "today"
+    },
+    {
+      "q": "AI",
+      "retry": 1
+    },
+    {
+      "q": "business",
+      "retry": 1
+    },
+    {
+      "q": "build",
+      "retry": 1
+    },
+    {
+      "q": "sales",
+      "retry": 1
+    },
+    {
+      "q": "marketing",
+      "retry": 1
+    }
+  ],
+  "stage": 2
 }

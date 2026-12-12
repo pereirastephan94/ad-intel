@@ -44,10 +44,11 @@ const SSB_WORDS = ['Ascend', 'PGP', 'MBA', 'undergraduate', 'CAT', 'XAT', 'found
   'students', 'class', 'program', 'programme', 'founder', 'CEO', 'leaders', 'batch']
 // Generic words that return ads for any brand (the same family rr-pull.sh refills with).
 const GENERIC_WORDS = ['you', 'your', 'the', 'and', 'for', 'with', 'now', 'get', 'new', 'free', 'best', 'offer', 'app', 'today', 'aap', 'hai',
-  'ke', 'se', 'ka', 'to', 'in', 'a', 'is', 'of', 'not', 'from', 'we', 'our', 'this', 'what', 'who', 'how', 'why', 'I', 'India', 'join', 'AI',
-  'business', 'build', 'tech', 'sales', 'marketing', 'product', 'finance', 'experience', 'learn', 'school', 'year', 'work', 'real', 'world']
+  'ke', 'se', 'ka', 'to', 'in', 'a', 'is', 'of', 'not', 'from', 'we', 'our', 'this', 'what', 'who', 'how', 'why', 'I', 'India']
+// MBA-flavoured words, searched for SSB and Mesa only (they returned nothing for other brands on 12 Dec)
+const SSB_EXTRA = ['join', 'AI', 'business', 'build', 'tech', 'sales', 'marketing', 'product', 'finance', 'experience', 'learn', 'school', 'year', 'work', 'real', 'world']
 const IS_SSB = /(^|[\\/])(scaler-school-of-business|mesa)$/i.test(path.resolve(OUT))
-const WORDS = IS_SSB ? [...SSB_WORDS, ...GENERIC_WORDS] : GENERIC_WORDS
+const WORDS = IS_SSB ? [...SSB_WORDS, ...SSB_EXTRA, ...GENERIC_WORDS] : GENERIC_WORDS
 const EXTRA = (process.env.EXTRA_WORDS || '').split(',').map((w) => w.trim()).filter(Boolean)
 
 if (!state.queue) {
