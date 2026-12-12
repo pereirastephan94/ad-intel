@@ -1027,7 +1027,7 @@
   "cta": "Install now",
   "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
   "video_url": null,
-  "thumbnail_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/688263197_1368892051737523_3441469513273591168_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=g64XoUGNRa8Q7kNvwFVgTBM&_nc_oc=Adol2aPakZjAMMD3OrcYW_jO1LrZ2R-x1s_GxoWpoKZzv_YFkuooqAmFOT1Y2zIudvI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=IkAt1BaibSwqC3IVdR0Zeg&_nc_ss=7b289&oh=00_AQSuKwZUdbLjC7wyZ7fCpZqJyHADWiSGzo4z65-pSmev4g&oe=6B053A02",
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/688263197_1368892051737523_3441469513273591168_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yjFcUjBaJrgQ7kNvwGGtm5v&_nc_oc=AdpR3fSZiFvpGoIGbtHO0lJznAm9O0bg85tIGUgOvHp84CtbytLGms_Zo9I_j3KMSKc&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQX-0TjbVN1bhGijTU8Kd8VyHsCsYpmK9-9ONVNZrp1qCw&oe=6B22E3C2",
   "copies": 1,
   "platforms": [
    "FACEBOOK",
@@ -1041,7 +1041,8 @@
    ]
   },
   "sample_views": {
-   "all": 22
+   "all": 22,
+   "meme": 3
   }
  },
  "2077379136540472": {
@@ -2068,5 +2069,944 @@
    "all": 30
   },
   "video_asset": "1552865266535870"
+ },
+ "1111323598488251": {
+  "library_id": "1111323598488251",
+  "link": "https://www.facebook.com/ads/library/?id=1111323598488251",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-30",
+  "days_running": 43,
+  "media_type": "DCO",
+  "body": "Get a Stable Money FD-backed Credit Card with 100% approval\n✈️ 8 airport lounge visits\n💵 0.5% cashback\n🆓 Lifetime free, zero joining fee\n📈 FD earns up to 8.10% p.a. \n🚫 No CIBIL check needed",
+  "headline": "100% Approval Credit Card",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://itunes.apple.com/app/id1663244497",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/868245275_1779789579739269_5116374617326951507_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=B7wk_Xv3i1IQ7kNvwHtqaZE&_nc_oc=AdroHz2uP2hbVUrz3l82U4RALmgO3J-G-SaWu3o-JMRY5BuFoFN3VJk2DddNwqFYvwY&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQWca9ptiFOMots92GQilDXyh19oPA1_iqk-oBFqqt8ykw&oe=6B22DCB7",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 1
+  }
+ },
+ "1130178269758626": {
+  "library_id": "1130178269758626",
+  "link": "https://www.facebook.com/ads/library/?id=1130178269758626",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-30",
+  "days_running": 43,
+  "media_type": "DCO",
+  "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+  "headline": "0% Forex Markup. 8 free airport lounge.",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://itunes.apple.com/app/id1663244497",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/866986541_1460111539537867_1232885095200227993_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=47BhXPzkWKgQ7kNvwH1NiyN&_nc_oc=AdprmIZfX_RF_4a3tR5DxGI3JT_CFeBXxbGgFxt-sX6XRVqMeYlktgBAHGakD6os7cc&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQX2kVOoeIL9TOfRwXT0i4rqPJg0gfbWMdV7Ssr-HpgkIQ&oe=6B22D7A1",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 2
+  }
+ },
+ "1983572202600853": {
+  "library_id": "1983572202600853",
+  "link": "https://www.facebook.com/ads/library/?id=1983572202600853",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-11-05",
+  "days_running": 37,
+  "media_type": "DCO",
+  "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+  "headline": "0% Forex Markup. 8 free airport lounge.",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://itunes.apple.com/app/id1663244497",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/890459311_1499753008636497_3809292669462641201_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HtL6tAZxXHoQ7kNvwGY-wIz&_nc_oc=AdojgjhQYfJXUG3jCdzzukKZQXUzztmJbkwHiPiVdo0QjKYXB-5H3dq2Xy37RvVsHAc&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQVZe7m7I9xcuAYB9rE6nR-P77a46FhU9zu_50cjj_XphA&oe=6B2308E1",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 4
+  }
+ },
+ "1603714778177648": {
+  "library_id": "1603714778177648",
+  "link": "https://www.facebook.com/ads/library/?id=1603714778177648",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-11-05",
+  "days_running": 37,
+  "media_type": "DCO",
+  "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+  "headline": "0% Forex Markup. 8 free airport lounge.",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/890294519_1666455991552688_812973581084814901_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iq7a7hX4QnIQ7kNvwEvwmli&_nc_oc=AdpuTaJqldfYSVpJ5W1GXEoY-DkLtCgTHXu44Cak9-HbIh0bC2AYMa_48v483l0B8bI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXnlA45JY8uK1LM0R2icoZqsncNl3WnW-rypyyohZWf1g&oe=6B22E971",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 5
+  }
+ },
+ "1043836498015685": {
+  "library_id": "1043836498015685",
+  "link": "https://www.facebook.com/ads/library/?id=1043836498015685",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-29",
+  "days_running": 136,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/758964100_1253482620136640_2322335559137142989_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=cinouH8Vo9sQ7kNvwG17PIP&_nc_oc=Adq0N9G93QXDOOsVv-PWDemXwXdU_Cb2LMcyZg2R6VrkznRUSY5INtUmI-VVxCIzry0&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQU_l5_jchRNiZmtHBy26Vjut1BWCIiTIk1q3gExZ7lx2w&oe=6B22D408",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 6
+  }
+ },
+ "1124540186888454": {
+  "library_id": "1124540186888454",
+  "link": "https://www.facebook.com/ads/library/?id=1124540186888454",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-30",
+  "days_running": 43,
+  "media_type": "DCO",
+  "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+  "headline": "0% Forex Markup. 8 free airport lounges",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://itunes.apple.com/app/id1663244497",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/867455949_990518340107455_243205043419213017_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=F4Hwgm5Ei9YQ7kNvwF6-vdg&_nc_oc=AdoSZdUQp5WTKcv42JsUFhvDuwFs4xeD776CggoHHp-RBqNUq3yVnetY15hZIobXYdo&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXLEXRfRaXorh3ENtIztgxxAHZx_MCgsuQuJDTrnPPpcw&oe=6B22DB68",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 7
+  }
+ },
+ "1442423787867702": {
+  "library_id": "1442423787867702",
+  "link": "https://www.facebook.com/ads/library/?id=1442423787867702",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-30",
+  "days_running": 43,
+  "media_type": "DCO",
+  "body": "Build your future fund effortlessly — earn up to 8.5% p.a. with Stable Money RD\n💰 Set once, grows automatically\n📲 Fully digital process\n🔒 DICGC insured\n📄 No paperwork, no branch visits",
+  "headline": "Start RD from ₹1,000 only",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/876793613_1693806842260964_6047797453525848237_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HflYG-SQn-UQ7kNvwFrRnsJ&_nc_oc=AdralXBXUi9Pzj3YvGsRvEaYz__Eyc3uhxYQxKV-W8AKHJXpqwsPFufKs3JXeKSRmmw&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQVtzWgpemYbFkGv5326914IJN5AdPjvBM2tUsm7NyisQQ&oe=6B22DFA6",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 8
+  }
+ },
+ "1575689494312440": {
+  "library_id": "1575689494312440",
+  "link": "https://www.facebook.com/ads/library/?id=1575689494312440",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-16",
+  "days_running": 57,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/730608564_887019221128749_4039013363198551663_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8W5JnMSw9FAQ7kNvwFCsnlS&_nc_oc=AdoAiBRxDBITJwdOYgrouK566SoSytXD6MkqpQrRAn33rjzlPXfkz4KH8_1x8FnaY4Y&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXuhmHLs5mrR9GfUpaDFUYL4IVClTjOYa_OqILzwvITJQ&oe=6B22FA8A",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 9
+  }
+ },
+ "1568442998239332": {
+  "library_id": "1568442998239332",
+  "link": "https://www.facebook.com/ads/library/?id=1568442998239332",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-13",
+  "days_running": 152,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/745442015_2372381746925977_1189144482890159532_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ZkpPwxJ33woQ7kNvwHPQxJY&_nc_oc=AdpAUYrP9vkowZgU5SR8WF3-LhAakPqYyH_bVvp-uybhIXDjiU_Qfq_YUTW4oOb41j8&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXEKd8GUMEVVghWiXBAGah8PrYYyN5yUbtxBuBunoHZnw&oe=6B2307E8",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 10
+  }
+ },
+ "1076011868200246": {
+  "library_id": "1076011868200246",
+  "link": "https://www.facebook.com/ads/library/?id=1076011868200246",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-08-19",
+  "days_running": 115,
+  "media_type": "DCO",
+  "body": "📈 Earn up to 8.5 % with RD\n✅ Start small, grow big with monthly savings\n💰 Safe & insured by DICGC\n📲 100% digital – no paperwork",
+  "headline": "Invest in RD",
+  "link_description": "",
+  "cta": "Book now",
+  "landing_url": "http://itunes.apple.com/app/id1663244497",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/777447980_2153485965589173_1274398614335820719_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_LPlRNVOg2kQ7kNvwFK0rlh&_nc_oc=AdrS7fK3JE_gcfQl4hf-QXKXfrcDrkBLfkqdxyLUC_TRMNKfu3-c90D0uluK-xxcZdQ&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXunEb8bOfGVrPrKfPMOM_ox8l24XOFjTJpCtKNELLHtg&oe=6B22EACA",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 11
+  }
+ },
+ "1453015220310707": {
+  "library_id": "1453015220310707",
+  "link": "https://www.facebook.com/ads/library/?id=1453015220310707",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-11-05",
+  "days_running": 37,
+  "media_type": "DCO",
+  "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+  "headline": "0% Forex Markup. 8 free airport lounge.",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://itunes.apple.com/app/id1663244497",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/890607510_4581321445485981_4331125071471051124_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ipc1tHswAyIQ7kNvwE6HnUG&_nc_oc=Adr3x2LD8ulfVgzkOYJEJnWKEwuaeT6-yGheIgfwHlro282PFXHZCFPj0hJ7L_YCMqs&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQU5yKicO512cFah_mlhKjOinihWz8g6SJQoe3iONdzgLA&oe=6B22E86B",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 12
+  }
+ },
+ "1226402066224990": {
+  "library_id": "1226402066224990",
+  "link": "https://www.facebook.com/ads/library/?id=1226402066224990",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-21",
+  "days_running": 144,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/753647267_1076165968312975_5502559658557063921_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3vVwhtLGBN4Q7kNvwF1gaE9&_nc_oc=AdpJZC70bLANUh-QoDVFlFyoyIIkbTaKpcqw43Q2NUulnNrktc2O7pcBQVG2xv7jqsU&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXY3LYHvRXIVuWRkjnHSr-FBZjCZJKqJ_xgrhqh4XAR4g&oe=6B22E8CF",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 13
+  }
+ },
+ "1387786756536774": {
+  "library_id": "1387786756536774",
+  "link": "https://www.facebook.com/ads/library/?id=1387786756536774",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-21",
+  "days_running": 144,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/750775548_894856163664794_4105400480484016853_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oQjcL8wGRuoQ7kNvwFriMgl&_nc_oc=Adpo49weh6rkBcN0clG4GlzRx9EJ50AV7nTUp0nkZgkusix0bPly1t0OCU0UpTWbhrI&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQVkIixEMZqBb9XdZ9RRWEyNX2xo-C79odicqTciQoHDnQ&oe=6B22E4A6",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 14
+  }
+ },
+ "2274454556659561": {
+  "library_id": "2274454556659561",
+  "link": "https://www.facebook.com/ads/library/?id=2274454556659561",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-27",
+  "days_running": 138,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/758553851_1045733518446520_7779267487603198127_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=7w0CQWH4OpEQ7kNvwGIS37n&_nc_oc=AdqnOfdqb_8TfPtswTR1xGrLurbCbGHSnARN1F4TIYMdXtGv8nHeiE-u12M2YXa29W4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQWXMK7helI99wqBnXAap1yRJsWa8EAkJW2s9rBWRNLpfw&oe=6B2308DE",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 15
+  }
+ },
+ "1366823842229905": {
+  "library_id": "1366823842229905",
+  "link": "https://www.facebook.com/ads/library/?id=1366823842229905",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-08-19",
+  "days_running": 115,
+  "media_type": "DCO",
+  "body": "\"Build your future fund effortlessly — earn up to 8.3% with Stable Money RD\n💰 Set once, grows automatically\n📲 Fully digital process\n🔒 DICGC insured\n📄 No paperwork, no branch visits\"",
+  "headline": "Start RD from ₹1,000 only",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/777447966_1067029779026019_513609669141820840_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=caH5dAimeoMQ7kNvwEmsZ8O&_nc_oc=Adr6NSFjDHq-_aWarZHCC2FRN8TfUjsVEwVZR0ODKUNduiOLhLAYJnR9HhMs-Vsbb10&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQX_9lcthGlNt4LY6yPqy7cF2aV-vmaHuZi-BYSrTXPh1g&oe=6B22D93C",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 16
+  }
+ },
+ "40104116149175314": {
+  "library_id": "40104116149175314",
+  "link": "https://www.facebook.com/ads/library/?id=40104116149175314",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-16",
+  "days_running": 57,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/727551174_1576303344211119_2459477640005587297_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ixa637ViCOkQ7kNvwGq7ir4&_nc_oc=Ado4H-Bj6LK4ut1uVYs4LTLCc9r7So0vlOvFX8xbfN2Gk7Z1BdgEZJ_wNW310yNdMIs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQU1q0fp_fCfwOVrGi9dQN81IU2NKDPGdzXTQiSKNqS4Hg&oe=6B22FE0A",
+  "copies": 3,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 17
+  }
+ },
+ "1056270816909185": {
+  "library_id": "1056270816909185",
+  "link": "https://www.facebook.com/ads/library/?id=1056270816909185",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-13",
+  "days_running": 152,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/744783806_2829804784062076_3151994523468097511_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=C3M_pcypozcQ7kNvwFasBnc&_nc_oc=AdoSWBvyEMrZ0KlI0can2TDn4p-efVu7PYBD5pc18wVcMZYHgDH1RpOpQsrmAuc0Dds&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQU7qlytBq9OTe9sudRCgcfKGMuvoj1YQyAVYK9XSHGJOA&oe=6B23006E",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 18
+  }
+ },
+ "29054333844192397": {
+  "library_id": "29054333844192397",
+  "link": "https://www.facebook.com/ads/library/?id=29054333844192397",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-16",
+  "days_running": 57,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/733095570_1544765187383014_5492201681519456730_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2XzDbGN2UN8Q7kNvwEJhy6p&_nc_oc=Adrv3JJ609ADUBaW8hPbwHUKvrwRe_jYPT2mye6nYOdcbrO_LgoljFstaKVmlzNBuR8&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQWC3ZytP2PSLxVUh6zdjIsSuuprWx_gjqr-NeBJDqxH5Q&oe=6B23044C",
+  "copies": 3,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 19
+  }
+ },
+ "1466546842036552": {
+  "library_id": "1466546842036552",
+  "link": "https://www.facebook.com/ads/library/?id=1466546842036552",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-15",
+  "days_running": 58,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/729179385_2482392742273415_5426728425549729434_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=fU0MFE7QCsoQ7kNvwHgAOLm&_nc_oc=AdqQkhiBNiWkxW7MrqYh0s5F6cI37PqvyA9R7gQ1CL1_w07ZJYq8L6JAkQpcujJBQQA&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQVjJJTXlpJna1rQqPJuekLUJIN_L91RJ5R8sUEqBKBoCw&oe=6B22FBA2",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 20
+  }
+ },
+ "878936188242410": {
+  "library_id": "878936188242410",
+  "link": "https://www.facebook.com/ads/library/?id=878936188242410",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-23",
+  "days_running": 142,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/753970644_1367497245471648_6176439786090761440_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nZ_ir1F_M9QQ7kNvwG5dgsT&_nc_oc=AdprXcJwAKCiBqnKj1-ykJyZquboCHqZ3w9Hgf9_WZxFObSZmtCYkhmLFMdEUlggI0U&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXhC5GHxuBSb2R8SR1yGpL5FPTgTBfGr91trOX80b7E9Q&oe=6B22D77B",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 21
+  }
+ },
+ "29310959018535355": {
+  "library_id": "29310959018535355",
+  "link": "https://www.facebook.com/ads/library/?id=29310959018535355",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-11-18",
+  "days_running": 24,
+  "media_type": "DCO",
+  "body": "Book Stable Money FD backed Credit Card with 100% Approval:\n🛫 8 Airport Lounge Access\n💵Upto 8.5% p.a. Interest on FD\n💰0.5% Cashback\n🆓 Lifetime Free & ZERO joining fee\n✅ UPI enabled Rupay card \n⏱️Instant 100% Approval",
+  "headline": "FD-backed Credit Card with 100% Approval",
+  "link_description": "",
+  "cta": "Book now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/907556890_3041103252902827_585617263451984272_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GkYn3F-MzOMQ7kNvwG_baFp&_nc_oc=Adol7CLxjww6SVqvHnHtGOaPPSyC1Ciyu26csijzNDrUZipJGiR37eWzqXN5SCI7vuY&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXJthdtZMwfR6iqHfczdqJv4yRuKsvY_IpaG_z0cFWltg&oe=6B22DC0B",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 22
+  }
+ },
+ "1407983828075104": {
+  "library_id": "1407983828075104",
+  "link": "https://www.facebook.com/ads/library/?id=1407983828075104",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-30",
+  "days_running": 43,
+  "media_type": "DCO",
+  "body": "Grow your money safely with Stable Money FD\n📈 Earn up to 8.3% returns\n🔒 DICGC insured up to ₹5L\n📲 100% online, zero paperwork\n🏦 No branch visits required",
+  "headline": "Invest in FD",
+  "link_description": "",
+  "cta": "Download",
+  "landing_url": "http://itunes.apple.com/app/id1663244497",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/876399450_1766510977776066_3729252019192388531_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vyvJ5zs8214Q7kNvwGT2wO6&_nc_oc=AdqBwaQf_1wSiyJ1J3znYxGHxVmw2aMs_M-ZlSk5dWdX7GdrkIGb3vbWOWQ2ZPmnXFQ&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQU4V7YgkOov0YIxz9IK8ivTuu9pPxShRz66Jj2uT5h3OQ&oe=6B22D9AE",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 23
+  }
+ },
+ "2785553591819461": {
+  "library_id": "2785553591819461",
+  "link": "https://www.facebook.com/ads/library/?id=2785553591819461",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-24",
+  "days_running": 141,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/753488102_1620090912807722_2552386001276803689_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-7THhFNkla0Q7kNvwFmpXAz&_nc_oc=AdqzX7Q0abHP7t5mhfThVZ3ek6jzq4YTvGvLHPNQ207DQ75rOrbhltaYqKhlRHPjr3I&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQUD4SmxDtERlAF5egk62UP6Od-Uv8X3236eXZj6f9_mMw&oe=6B22EAE2",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 24
+  }
+ },
+ "1751974699321326": {
+  "library_id": "1751974699321326",
+  "link": "https://www.facebook.com/ads/library/?id=1751974699321326",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-24",
+  "days_running": 141,
+  "media_type": "CAROUSEL",
+  "body": "Get a Stable Money FD-backed Credit Card with 100% approval\n✈️ 8 airport lounge visits\n💵 0.5% cashback\n🆓 Lifetime free, zero joining fee\n📈 FD earns up to 8.10% 🚫 No CIBIL check needed",
+  "headline": "Stable Money: FDs & Bonds",
+  "link_description": "",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/752484598_1577709630415584_4578093494974606737_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wveqfAl8fYEQ7kNvwEpG30p&_nc_oc=Adr8t46fxQ2jIxnlRk8Hp1BVW_kdJ2fn-aIioHaGeC5DLflLkPgHP2CXi2MeCUJ7bZI&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQU3ir1THkcRVIytKeGurwIael9hVoebs4fdtn7TUMt1Qw&oe=6B230263",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "CAROUSEL",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 25
+  }
+ },
+ "3404012889759642": {
+  "library_id": "3404012889759642",
+  "link": "https://www.facebook.com/ads/library/?id=3404012889759642",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-07-24",
+  "days_running": 141,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Install now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/753188268_1591074255763416_8288627858120248814_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mjYXRCVDn4QQ7kNvwH0yf4n&_nc_oc=Adq6wz3a73EQ_O7c6FEIF-1aA5n2o1M2MMsv-8Lqex0faZdYgWo4qgYnW1f5DpCNkwY&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQXWjlI_fBepSfVEC6ug6Cj8I3b_By4UQBgrqbOxK0bZUQ&oe=6B230034",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 3,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 26
+  }
+ },
+ "2238650030367038": {
+  "library_id": "2238650030367038",
+  "link": "https://www.facebook.com/ads/library/?id=2238650030367038",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-15",
+  "days_running": 58,
+  "media_type": "DCO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Book now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/731754338_1554345416335372_5228022035408039091_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=unhvCgG052IQ7kNvwGzp_8_&_nc_oc=AdqA0tG8j01dkTffPRm_oZlTEEwJgeg04eiSTLA_1sa9HjHcjza0t8o-Q0XtMSZ7YFI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQUIAW5T9Oy2Rn1yV_FxgAd-AiSxiU3yIfNEiRMotvOI4w&oe=6B22D67A",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 27
+  }
+ },
+ "1360779826133616": {
+  "library_id": "1360779826133616",
+  "link": "https://www.facebook.com/ads/library/?id=1360779826133616",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-10-15",
+  "days_running": 58,
+  "media_type": "DCO",
+  "body": "📈 Earn up to 8.5 % on FDs\n100% digital booking \n✅ ₹5L insured by DICGC \n💰 No paperwork – invest today.",
+  "headline": "Invest in FD's",
+  "link_description": "",
+  "cta": "Book now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/829970076_2286544538773276_8616250064376941076_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PCp5CLxjErAQ7kNvwHBhhcN&_nc_oc=AdqH_DoNMQ87JBPHTF2Y89V-beiQ1gJjekA91TXdgIeS5Ue6QpkHP_3C-4o0iUYIayA&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQW7DEh-ErU_gmNGbGJ3Dlqv6O21q2M4eLhkvvwx6tXhTg&oe=6B22E630",
+  "copies": 2,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 28
+  }
+ },
+ "1843147880066782": {
+  "library_id": "1843147880066782",
+  "link": "https://www.facebook.com/ads/library/?id=1843147880066782",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-11-18",
+  "days_running": 24,
+  "media_type": "DCO",
+  "body": "📈 Earn up to 8.5 % on FDs\n100% digital booking \n✅ ₹5L insured by DICGC \n💰 No paperwork – invest today.",
+  "headline": "Invest in FD's",
+  "link_description": "",
+  "cta": "Book now",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/829738140_2104698787072952_1004087350673800464_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=KrN1jxyFy3kQ7kNvwGE3MRC&_nc_oc=AdpPyMr7qC8UCpKQBJOc7Nde4rZVZWQblC0zLkNAYPB25w_m1onYaHtSL8hdeGbskd0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQViTL6vCCi2hO3WCKaM3O4IRzF2Y5m-x9uC3JLC2lRRow&oe=6B22F768",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 29
+  }
+ },
+ "1844745619893714": {
+  "library_id": "1844745619893714",
+  "link": "https://www.facebook.com/ads/library/?id=1844745619893714",
+  "page_id": "107538592238547",
+  "page_name": "Stable Money",
+  "is_active": true,
+  "start_date": "2026-11-13",
+  "days_running": 29,
+  "media_type": "DCO",
+  "body": "Get a Stable Money FD-backed Credit Card\n✈️ 8 free airport lounge\n🌍 0 forex on eligible international spends\n🆓 Lifetime free, zero joining fee\n💵 0.5% cashback on UPI",
+  "headline": "0% Forex Markup. 8 free airport lounge.",
+  "link_description": "",
+  "cta": "Download",
+  "landing_url": "http://play.google.com/store/apps/details?id=in.stablemoney.app",
+  "video_url": null,
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/897874459_1437391428558110_8437281260060900669_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2A22qUeOREsQ7kNvwFFXnFh&_nc_oc=AdqxCGvaZnrkKvDDi8266-g_6tgQMlKl8IIkdiDFzVLyyG7ewpyR7nGNJ423yxkDCxE&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=ooLpo0LScYBOGsfmebJ3lA&_nc_ss=7b389&oh=00_AQX6v9JkiuDkpansB_qpiEhrtjchElY3JPaPT3xVqwRq3g&oe=6B2302CB",
+  "copies": 4,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "extra": {
+   "cards": 2,
+   "display_format": "DCO",
+   "categories": [
+    "Financial Service"
+   ]
+  },
+  "sample_views": {
+   "meme": 30
+  }
  }
 }
