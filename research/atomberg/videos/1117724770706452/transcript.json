@@ -1,0 +1,147 @@
+{
+ "asset": "1117724770706452",
+ "first_seen_in": "1640994004224405",
+ "duration_s": 59.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 6.3,
+   "why": "scene change"
+  },
+  {
+   "t": 8.2,
+   "why": "scene change"
+  },
+  {
+   "t": 30.8,
+   "why": "scene change"
+  },
+  {
+   "t": 32.1,
+   "why": "scene change"
+  },
+  {
+   "t": 42.8,
+   "why": "scene change"
+  },
+  {
+   "t": 46.1,
+   "why": "scene change"
+  },
+  {
+   "t": 49.7,
+   "why": "scene change"
+  },
+  {
+   "t": 51.4,
+   "why": "scene change"
+  },
+  {
+   "t": 53.3,
+   "why": "scene change"
+  },
+  {
+   "t": 55.4,
+   "why": "scene change"
+  },
+  {
+   "t": 59.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Your water quality can depend heavily on where you live in Bengaluru. For example, in areas like Kauramangla and HSA layout, residents often get a mix of Kaveri and Bo-Well water. While areas like Electronic City and Belandur can rely more heavily on Bo-Well water. And in many apartment communities, the water mix can be different altogether, depending on the building's own water system. So your water source and quality can change with your location, your building, and even the season. That's why a one-size-fits-all approach to water purification may not always be enough. What you need is purification that can adapt to your water. Meet the Atemberg Interlone. An adaptive RO that analyzes your water quality and automatically chooses the ideal purification mode. So you don't have to worry, guess, or second guess your water. Upgrade to smarter purification. Atemberg Interlone.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3.8,
+    "text": "Your water quality can depend heavily on where you live in Bengaluru."
+   },
+   {
+    "start": 3.8,
+    "end": 8,
+    "text": "For example, in areas like Kauramangla and HSA layout,"
+   },
+   {
+    "start": 8,
+    "end": 11.3,
+    "text": "residents often get a mix of Kaveri and Bo-Well water."
+   },
+   {
+    "start": 11.3,
+    "end": 16.6,
+    "text": "While areas like Electronic City and Belandur can rely more heavily on Bo-Well water."
+   },
+   {
+    "start": 16.6,
+    "end": 21.2,
+    "text": "And in many apartment communities, the water mix can be different altogether,"
+   },
+   {
+    "start": 21.2,
+    "end": 23.6,
+    "text": "depending on the building's own water system."
+   },
+   {
+    "start": 23.6,
+    "end": 27.3,
+    "text": "So your water source and quality can change with your location,"
+   },
+   {
+    "start": 27.3,
+    "end": 29.8,
+    "text": "your building, and even the season."
+   },
+   {
+    "start": 29.8,
+    "end": 35.3,
+    "text": "That's why a one-size-fits-all approach to water purification may not always be enough."
+   },
+   {
+    "start": 36.2,
+    "end": 40.6,
+    "text": "What you need is purification that can adapt to your water."
+   },
+   {
+    "start": 40.6,
+    "end": 43,
+    "text": "Meet the Atemberg Interlone."
+   },
+   {
+    "start": 43,
+    "end": 49.4,
+    "text": "An adaptive RO that analyzes your water quality and automatically chooses the ideal purification mode."
+   },
+   {
+    "start": 49.4,
+    "end": 53.2,
+    "text": "So you don't have to worry, guess, or second guess your water."
+   },
+   {
+    "start": 53.2,
+    "end": 56.6,
+    "text": "Upgrade to smarter purification. Atemberg Interlone."
+   }
+  ]
+ }
+}

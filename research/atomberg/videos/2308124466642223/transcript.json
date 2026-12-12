@@ -1,0 +1,132 @@
+{
+ "asset": "2308124466642223",
+ "first_seen_in": "1470993575131521",
+ "duration_s": 56,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 6,
+   "why": "scene change"
+  },
+  {
+   "t": 6.1,
+   "why": "scene change"
+  },
+  {
+   "t": 10.7,
+   "why": "scene change"
+  },
+  {
+   "t": 12.7,
+   "why": "scene change"
+  },
+  {
+   "t": 17.9,
+   "why": "scene change"
+  },
+  {
+   "t": 24.3,
+   "why": "scene change"
+  },
+  {
+   "t": 25.9,
+   "why": "scene change"
+  },
+  {
+   "t": 29.4,
+   "why": "scene change"
+  },
+  {
+   "t": 34.8,
+   "why": "scene change"
+  },
+  {
+   "t": 38.5,
+   "why": "scene change"
+  },
+  {
+   "t": 55.7,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "This is a BLDC blender mixer grinder. It has two blend and carry jars that can be used with the same mixer grinder that can be used for making chutneys with a coarse texture, ripping food with a chopper jar and tough grinding at 18,000 api. This blender can be used to make protein shakes, smoothies, buttermilk, chuck, dips, baby food and even slushies. For it comes with three separate licks, one sip and go lid that can turn the jar into a shaker for your protein shakes or smoothies, a spilfie lid that can turn the jar into a storage jar and an easy sip lip ring that converts the jar into a ready to use glass so you can sip directly from the jar. This is the atom box Zinoma Flix blender mixer grinder.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 8.6,
+    "text": "This is a BLDC blender mixer grinder."
+   },
+   {
+    "start": 8.6,
+    "end": 13.2,
+    "text": "It has two blend and carry jars that can be used with the same mixer grinder that can"
+   },
+   {
+    "start": 13.2,
+    "end": 18.6,
+    "text": "be used for making chutneys with a coarse texture, ripping food with a chopper jar and tough"
+   },
+   {
+    "start": 18.6,
+    "end": 20.8,
+    "text": "grinding at 18,000 api."
+   },
+   {
+    "start": 20.8,
+    "end": 25.8,
+    "text": "This blender can be used to make protein shakes, smoothies, buttermilk, chuck, dips, baby"
+   },
+   {
+    "start": 25.8,
+    "end": 27.3,
+    "text": "food and even slushies."
+   },
+   {
+    "start": 27.5,
+    "end": 32.1,
+    "text": "For it comes with three separate licks, one sip and go lid that can turn the jar into"
+   },
+   {
+    "start": 32.1,
+    "end": 37.1,
+    "text": "a shaker for your protein shakes or smoothies, a spilfie lid that can turn the jar into a"
+   },
+   {
+    "start": 37.1,
+    "end": 43.1,
+    "text": "storage jar and an easy sip lip ring that converts the jar into a ready to use glass so you"
+   },
+   {
+    "start": 43.1,
+    "end": 45.1,
+    "text": "can sip directly from the jar."
+   },
+   {
+    "start": 45.1,
+    "end": 48.8,
+    "text": "This is the atom box Zinoma Flix blender mixer grinder."
+   }
+  ]
+ }
+}
