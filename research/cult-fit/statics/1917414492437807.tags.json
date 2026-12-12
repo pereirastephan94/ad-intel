@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Did you know You Can Own a cult Gym",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c24",
+    "product": "Gym franchise, from ₹1.5 Cr, 20-30% ROI",
+    "one_line": "Five posed gym-goers over the question \"Did you know you can own a cult gym\", with 20-30% ROI, from ₹1.5 Cr and revenue before launch.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "ENDS TONIGHT",
+    "offer": "none",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c13",
+    "product": "cultpass ELITE, Power Up Sale, no price",
+    "one_line": "A silent four-second square Power Up Sale card with a dumbbell-curl photo, an ENDS TONIGHT line and the year-end pill, with no price.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "offer",
+      "face",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

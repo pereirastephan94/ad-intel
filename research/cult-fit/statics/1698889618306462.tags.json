@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "cult gym is coming to Wagholi",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c20",
+    "product": "Gym franchise, Wagholi Pune, from ₹2.8 Cr, 25% avg. return",
+    "one_line": "The Wagholi franchise tiles over a dark street map with gym pins, asking whether the viewer would like to own it.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

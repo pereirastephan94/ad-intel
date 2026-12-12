@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Your wealth should grow without altering your work-life balance",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c26",
+    "product": "Neo gym franchise, from ₹1.8 Cr, avg. 20-30% ROI",
+    "one_line": "A smiling gym pair over \"Your wealth should grow without altering your work-life balance\", with ₹1.8 Cr, 20-30% ROI and cult-run operations.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

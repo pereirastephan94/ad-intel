@@ -3,11 +3,11 @@
     "items": [
       [
         "cultpass ELITE gym pass",
-        55
+        56
       ],
       [
         "Cult gym and group workouts, no pass named",
-        10
+        14
       ],
       [
         "cultpass PLAY sports pass",
@@ -18,15 +18,27 @@
         2
       ],
       [
-        "New centre launch, no pass or price",
-        1
+        "Power Up static, cultpass tier not named",
+        8
+      ],
+      [
+        "Renewal of ELITE or PRO",
+        2
+      ],
+      [
+        "Gym franchise for investors",
+        11
+      ],
+      [
+        "New centre launch or pre-launch offer",
+        5
       ],
       [
         "Not seen",
         1
       ]
     ],
-    "note": "Fifty-five of 90 ads sell the ELITE gym pass, 21 the PLAY sports pass and 2 the PRO pass (the first PRO ads in the sample); ten sell Cult gym and group classes with no pass named, one is a new-centre tour with no pass, and one ad (1891868971786839) has no video captured."
+    "note": "Of 120 ads, 91 are video and 29 are image (9 single images, 1 carousel, 19 dynamic-creative ads; first card only). The 29 images are the first image ads in the sample: 11 sell a franchise to investors, 8 are the Power Up Sale as a static with four prices, 2 are renewal offers, 4 are launch or pre-launch cards and 4 are a wordless still of the break-up gag man. Fifty-six ads sell ELITE, 21 PLAY and 2 PRO; one ad (1891868971786839) has no video captured."
   },
   "series": [
     {
@@ -117,6 +129,49 @@
         "1554864516697158"
       ],
       "note": "Nine ads headlined 'Request A Callback' sit over PLAY price cards with no call mentioned in the video; the text says a team will help choose the plan."
+    },
+    {
+      "name": "Franchise run (c19 to c27)",
+      "ads": [
+        "1110726211999954",
+        "1698889618306462",
+        "1197525526106648",
+        "1804295587293081",
+        "1882017099599138",
+        "1917414492437807",
+        "1964582681653490",
+        "2051209195570679",
+        "2526243634532307"
+      ],
+      "note": "Eleven image ads for would-be franchise owners started 10 and 11 December: investment from ₹1.5 Cr, ₹1.8 Cr or ₹2.8 Cr, a 20-30% return (25% avg. on the Wagholi pair, up to 30% on one), and one card says \"Assured Passive Income\". Six go to business.cult.fit/franchise/fb1 and five to /fb-emerging-cities; three carry placeholder text."
+    },
+    {
+      "name": "Power Up Sale static, four prices (c28)",
+      "ads": [
+        "1127893670241018",
+        "1184440607855294",
+        "1484223417244730",
+        "2321602551745642"
+      ],
+      "note": "Eight image ads started 11 December share one dumbbell-curl picture, \"ENDS TODAY\" and \"FREE 1 month Extension on cultpass\": Starting ₹1,099 (3 ads), ₹625 (3), ₹1,249 (1), ₹949 (1). No pass or unit is shown; the button installs the app."
+    },
+    {
+      "name": "Renewal cards (c29)",
+      "ads": [
+        "1175615474878658",
+        "2705247036581968"
+      ],
+      "note": "The first ads for existing members: a golden \"Some perks are only for members\" ticket with \"Extra ₹1,250 OFF on renewal\" (ELITE) or \"Extra ₹750 OFF on renewal\" (PRO)."
+    },
+    {
+      "name": "Centre and pre-launch cards (c31 to c34)",
+      "ads": [
+        "1492209449690066",
+        "29763346553296121",
+        "1819925619261269",
+        "4603766209863465"
+      ],
+      "note": "Four cards for Viman Nagar (two, same text), RS Puram, Coimbatore (₹16,490 less ₹2,000 = ₹14,490) and Mall Road, Amritsar (flat ₹2,000 off); one man in a black cap printed \"HRX\" is on two of them and on a franchise card, never named."
     }
   ],
   "contradictions": [
@@ -238,6 +293,60 @@
       "ads": [
         "1178315918019044",
         "1944219560276581"
+      ]
+    },
+    {
+      "text": "Franchise investment is ₹1.5 Cr on one card, ₹1.8 Cr on most and ₹2.8 Cr for Wagholi, Pune, while a second Pune ad says from ₹1.8 Cr; the franchise page read on 12 Dec says \"1.8 - 3Cr\".",
+      "ads": [
+        "1917414492437807",
+        "1964582681653490",
+        "1110726211999954"
+      ]
+    },
+    {
+      "text": "\"Assured Passive Income\" and \"ROI up to 30%\" on one card, \"potential 20-30% ROI\" in the text of another, \"25% avg.\" on the Wagholi pair; a payback of 36-42 months on level profit is a yearly return of about 29 to 33%, at or above the stated range.",
+      "ads": [
+        "2526243634532307",
+        "1804295587293081",
+        "1964582681653490",
+        "1110726211999954"
+      ]
+    },
+    {
+      "text": "\"700+ gyms across 40+ cities\" on a card; the franchise page says \"700+ gyms, 60+ cities\" in one place and \"580+ gyms, across 50+ cities\" in another; \"150+ franchise partners\" is not on the page.",
+      "ads": [
+        "1197525526106648",
+        "1964582681653490"
+      ]
+    },
+    {
+      "text": "Power Up statics say \"12+1 Month Free Extension\" and \"Starting ₹625 / ₹949 / ₹1,099 / ₹1,249\" with no unit; 12-month ELITE packs on 12 Dec divide to about ₹1,474 (Pune), ₹1,483 (Coimbatore) and ₹1,733 (Amritsar) a month, and the site offers a membership pause, not an extension, on ELITE.",
+      "ads": [
+        "1127893670241018",
+        "1184440607855294",
+        "1484223417244730",
+        "2321602551745642"
+      ]
+    },
+    {
+      "text": "\"Offer ends today\" on ads started 11 December and \"ENDS TONIGHT\" on a video started 9 December were all still listed as active on 12 December.",
+      "ads": [
+        "1127893670241018",
+        "1143885071600837"
+      ]
+    },
+    {
+      "text": "Renewal discounts (₹1,250 ELITE, ₹750 PRO) are about 57% and 58% of the \"Extra ₹2,200 OFF\" and \"Extra ₹1,300 OFF\" new buyers saw on the site on 12 December; neither card names a pass or deadline.",
+      "ads": [
+        "1175615474878658",
+        "2705247036581968"
+      ]
+    },
+    {
+      "text": "RS Puram ₹14,490 and Mall Road \"Flat ₹2000 off\" match no pack or discount read on the site for Coimbatore or Amritsar; neither card names a pass or tenure.",
+      "ads": [
+        "1819925619261269",
+        "4603766209863465"
       ]
     }
   ]

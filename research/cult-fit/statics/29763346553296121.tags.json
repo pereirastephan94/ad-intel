@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Viman Nagar's Best Gym | Group Classes LAUNCHING SOON",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c33",
+    "product": "New cult centre Viman Nagar, pre-launch, no price",
+    "one_line": "A pale card with a man in a black cap says Viman Nagar's Best Gym and Group Classes is launching soon; WhatsApp for pre-launch offers.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "face",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

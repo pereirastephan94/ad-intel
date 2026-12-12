@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Own a cult gym franchise in Lucknow",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "popularity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c21",
+    "product": "Gym franchise, Lucknow, 20-30% ROI, from ₹1.8 Cr (text)",
+    "one_line": "A white card for a Lucknow cult gym franchise: 700+ gyms across 40+ cities, 20-30% ROI and full operational support.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

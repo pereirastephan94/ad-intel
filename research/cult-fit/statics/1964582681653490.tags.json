@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Own a cult Gym FRANCHISE",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c25",
+    "product": "Gym franchise, 20-30% ROI, payback 36-42 months*",
+    "one_line": "A man curls a dumbbell beside four franchise claims: 20-30% ROI, payback in 36-42 months*, revenue before launch, cult handles setup.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

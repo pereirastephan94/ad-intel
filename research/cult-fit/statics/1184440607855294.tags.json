@@ -1,0 +1,31 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "POWER UP SALE",
+    "offer": "price_from",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "CF-c28",
+    "product": "cultpass, Power Up Sale, starting ₹1,249, free 1 month extension",
+    "one_line": "A dark gym card: Power Up Sale, ends today, starting ₹1,249 and a free one-month extension on cultpass, with a man curling a dumbbell.",
+    "script_twin": null,
+    "offer_also": [
+      "free"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "face",
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

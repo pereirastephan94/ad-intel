@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "cult Gym Franchise can be your next passive income stream",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c23",
+    "product": "Gym franchise, ₹1.8 Cr investment, 20-30% ROI",
+    "one_line": "A dimmed barbell photo with a pink ₹1.8 Crore block, 20-30% ROI and \"start your passive income now\".",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

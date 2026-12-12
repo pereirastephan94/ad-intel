@@ -1,0 +1,31 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Assured Passive Income with a cult Gym FRANCHISE.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c27",
+    "product": "Gym franchise, ROI up to 30%, from ₹1.8 Cr",
+    "one_line": "A man in a black cap above \"Assured Passive Income with a cult Gym FRANCHISE\", ROI up to 30%, from ₹1.8 Cr, revenue before launch.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

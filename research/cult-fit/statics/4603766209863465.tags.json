@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "social_proof",
+    "hook_text": "INDIA'S MOST-LOVED FITNESS CHAIN",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "popularity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c34",
+    "product": "cult Mall Road Amritsar, flat ₹2,000 off",
+    "one_line": "A woman squats under a barbell beneath \"India's most-loved fitness chain\", Mall Road Amritsar and a limited-time flat ₹2,000 off.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

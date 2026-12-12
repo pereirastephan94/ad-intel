@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "PRICE HIKE ALERT!",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c32",
+    "product": "cult gym RS Puram Coimbatore, pre-launch ₹14,490 after ₹2,000 off",
+    "one_line": "A hazard-tape card warns of a price hike: pre-launch offer for cult gym RS Puram, ₹16,490 less ₹2,000 equals ₹14,490.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

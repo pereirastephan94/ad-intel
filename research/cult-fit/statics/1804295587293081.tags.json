@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "cult gym franchise can be your next passive income stream",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c22",
+    "product": "Gym franchise, 20-30% ROI, from ₹1.8 crore",
+    "one_line": "A man points at a panel saying a cult gym franchise can be a passive income stream: full operational support, 20-30% return, from ₹1.8 crore.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "face",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

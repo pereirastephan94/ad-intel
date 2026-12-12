@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Some perks are only for members",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "CF-c29",
+    "product": "cultpass ELITE renewal, extra ₹1,250 off on renewal",
+    "one_line": "A glowing golden ticket reads \"Some perks are only for members\" above an extra ₹1,250 off on renewal and a Renew Now label.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

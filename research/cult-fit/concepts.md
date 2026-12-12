@@ -1,6 +1,6 @@
 # Cult.fit: concepts
 
-90 ads (all video; the 30 new ones were pulled from an image view but are all video, so Cult.fit still has no image ad in this sample and there is no statics folder) fall into 18 concepts, with one ad (1891868971786839) whose video was never captured. Counts are ads in ads.json whose `video_asset` equals the asset id; the counts add up to 90 (8 + 9 + 8 + 8 + 1 + 7 + 3 + 4 + 1 + 10 + 1 + 1 + 11 + 12 + 2 + 1 + 1 + 1 = 89, plus the one unassigned ad). The first twelve concepts are the earlier passes; c03 gained a square cut, and c13 to c18 are the December 2026 run (ads started 8 to 12 December). Rules: the same footage in another shape or length, or with another price or city on the end card, is one concept. A new person, picture or sale name is a new concept; the Power Up Sale cards are split by picture and pass (c13 ELITE dumbbell, c14 PLAY swimmer, c15 PRO kettlebell). The December videos could not be downloaded, so their cuts, tempo and music are not measured.
+120 ads fall into 34 concepts: 91 video and 29 image. The 30 ads added on 12 December came from Meta's "meme" (image) view and 29 of them are images, so these are Cult.fit's first image ads in the sample (an earlier note that all 30 were video was wrong); the 30th is a 4.1 s video (1143885071600837). The 29 images are 9 single images, 1 six-card carousel and 19 dynamic-creative (DCO) ads of two to five cards; only the first card of each was captured. One ad (1891868971786839) has no captured video and no concept id. Counts are ads in ads.json: video concepts count ads whose `video_asset` equals the asset id, image concepts count ads whose captured image is the same picture. The counts add up: 90 (c01 to c18, with c13 now 12) + 29 (c19 to c34) + 1 unassigned = 120. Rules: the same footage in another shape or length, or with another price or city on the end card, is one concept; a new person, picture or sale name is a new concept; the Power Up Sale cards are split by picture and pass (c13 ELITE dumbbell, c14 PLAY swimmer, c15 PRO kettlebell). For images (c19 to c34) the same layout with another price or amount stays one concept (c28 carries four prices, c29 two amounts), a new picture or a new headline claim is a new concept, and a new row is a new concept, so the c30 still of the c03 film is its own concept. c01 to c12 are the earlier passes (c03 gained a square cut); c13 to c18 and the video 1143885071600837 are the December run. December videos could not be downloaded, so their cuts, tempo and music are not measured.
 
 | Concept | Short name | Row | Assets | Ads | Idea |
 |---|---|---|---|---|---|
@@ -16,12 +16,28 @@
 | CF-c10 | "The hardest part at cult is picking today's workout" | V2 | 2474498146331108 (10) | 10 | Captions say the hardest part is choosing the day's workout while a woman moves through kettlebell, plate and rope work; one spoken line says it is always fun to try new formats. |
 | CF-c11 | "Mom life is a full body workout" | V2 | 841027129018077 (1) | 1 | A mother says a traditional gym felt intimidating, tries a strength plus group class nervously, and tells viewers one membership gives many formats and to come as you are. |
 | CF-c12 | "Okay, quick confession" | V1 | 935631775778423 (1) | 1 | A man who trains says he changed the room, not the workout, and that a group class pushes him harder; he asks viewers to sign up. |
-| CF-c13 | "Power Up Sale": dumbbell curl, cultpass ELITE | V4 | 1202062189162909 (1, ₹1,099), 1204766692081607 (2, ₹1,727), 1447985973732304 (2, ₹1,198*), 29254324077556750 (2, ₹1,221), 1497066075822001 (2, square, ₹1,099), 1635894741024550 (2, square, no price) | 11 | A silent six-second card: a posed dumbbell-curl photo, a glitching "POWER UP SALE" title, a "year-end fitness boost" pill and an ELITE "starting at" price that changes by city. |
+| CF-c13 | "Power Up Sale": dumbbell curl, cultpass ELITE | V4 | 1202062189162909 (1, ₹1,099), 1204766692081607 (2, ₹1,727), 1447985973732304 (2, ₹1,198*), 29254324077556750 (2, ₹1,221), 1497066075822001 (2, square, ₹1,099), 1635894741024550 (2, square, no price), 1117949984623495 (1, square, "ENDS TONIGHT", no price, 4.1 s) | 12 | A silent four- to six-second card: a posed dumbbell-curl photo, a glitching "POWER UP SALE" title, a "year-end fitness boost" pill and an ELITE "starting at" price that changes by city. |
 | CF-c14 | "Power Up Sale": butterfly swimmer, cultpass PLAY | V4 | 1153188803969941 (6, ₹1,104), 1703097818216865 (6, ₹1,145) | 12 | The same title and pill over a swimmer, teal colour code, PLAY from ₹1,104 or ₹1,145 with callback ad texts. |
 | CF-c15 | "Power Up Sale": kettlebell, cultpass PRO | V4 | 1178220318246971 (1, ₹699), 1472595077612759 (1, ₹625) | 2 | The same card in purple with a kettlebell photo: cultpass PRO from ₹699 (Lucknow pre-launch) or ₹625 (Vijayawada); the first PRO price in the sample. |
 | CF-c16 | "Price Drop Sale": swimmer in a coin tunnel | V4 | 1495162452375902 (1) | 1 | PRICE and DROP assemble over a swimmer between inward arrows and coins; PLAY from ₹1,104. |
 | CF-c17 | "Goal Rush Sale": 3D weights | V4 | 1967886830762227 (1) | 1 | Rendered dumbbells and kettlebells tumble round "GOAL RUSH SALE"; ELITE from ₹1,233* for a Thane centre. |
 | CF-c18 | Empty-gym tour: "This place will change you if you let it" | V4 | 1299756541308215 (1) | 1 | A silent 44.6 s landscape walk through a new Viman Nagar centre, labelled Cardio, Free Weight and Machine zones, no people and no price in the stills seen (only to 28.4 s). |
+| CF-c19 | Franchise: Wagholi building photo, "And you can own it" | I3 | statics 1110726211999954 (1), 1758301602616688 (1) | 2 | A navy card with a cult gym building and three colour tiles: franchise coming to Wagholi, from ₹2.8 Cr, 25% average return, 100% brand support (FOCO). |
+| CF-c20 | Franchise: Wagholi map, "Would you like to own it?" | I3 | statics 1698889618306462 (1), 1732170405152112 (1) | 2 | The same tiles and figures over a dark street map with gym pins, asking the question. |
+| CF-c21 | Franchise: Lucknow, "700+ gyms across 40+ cities" | I3 | statics 1197525526106648 (1) | 1 | A white card: own a cult gym franchise in Lucknow, 700+ gyms, 20-30% ROI, full operational support. |
+| CF-c22 | Franchise: man pointing, "next passive income stream" | I3 | statics 1804295587293081 (1) | 1 | An unlabelled man points at a panel: passive income, 100% operational support, 20-30% ROI, ₹1.8 crore. |
+| CF-c23 | Franchise: barbell, "INVESTMENT REQUIRED OF ₹1.8 Crore" | I3 | statics 1882017099599138 (1) | 1 | The passive-income line over a plate-loaded barbell photo with a pink ₹1.8 Crore block and "START YOUR PASSIVE INCOME NOW". |
+| CF-c24 | Franchise: five people, "Did you know You Can Own a cult Gym" | I2 | statics 1917414492437807 (1) | 1 | A posed group of five under a question; 20-30% ROI, investment from ₹1.5 Cr, revenue before launch. |
+| CF-c25 | Franchise: dumbbell curl, "Payback in 36-42 months*" | I3 | statics 1964582681653490 (1) | 1 | A man curls a dumbbell beside four lines: 20-30% ROI, payback 36-42 months*, revenue pre-launch, cult handles setup; "T&C Apply". |
+| CF-c26 | Franchise: cult neo gym, "Your wealth should grow" | I2 | statics 2051209195570679 (1) | 1 | A smiling gym pair over a work-life-balance line, with a boxed list: avg. 20-30% ROI, from ₹1.8 Cr, cult-managed. |
+| CF-c27 | Franchise: "Assured Passive Income" | I2 | statics 2526243634532307 (1) | 1 | A man in a black cap above "Assured Passive Income with a cult Gym FRANCHISE.", ROI up to 30%, from ₹1.8 Cr. |
+| CF-c28 | Power Up Sale static: "ENDS TODAY", "Starting ₹X", free month | I1 | statics 1127893670241018 (3, ₹1,099), 1484223417244730 (3, ₹625, square), 1184440607855294 (1, ₹1,249), 2321602551745642 (1, ₹949) | 8 | The dumbbell-curl picture as a static: Power Up Sale, year-end pill, a "Starting" price and "FREE 1 month Extension on cultpass"; one layout, four prices. |
+| CF-c29 | Renewal: golden "Some perks are only for members" ticket | I1 | statics 1175615474878658 (1, ₹1,250 ELITE), 2705247036581968 (1, ₹750 PRO) | 2 | A glowing ticket over a dark gym: extra ₹1,250 (ELITE) or ₹750 (PRO) off on renewal, "RENEW NOW". |
+| CF-c30 | No-text still of the break-up gag man | I2 | statics 1357444726445260 (1), 1858362758701204 (1, 20 copies), 2347874095999771 (1), 2773819289746470 (1) | 4 | A wide-eyed bearded man, hands on head, no words, as the first card of a five-card "India's Top Fitness Spot!" ad. |
+| CF-c31 | "Don't have a workout plan? PERFECT!" | I2 | statics 1492209449690066 (1) | 1 | Brush-lettered black card: unlimited trainer-led classes, "Best prices + bonus offers", Join cult, over a neon class photo; the text names Viman Nagar, the image names no place. |
+| CF-c32 | "PRICE HIKE ALERT!": RS Puram pre-launch | I1 | statics 1819925619261269 (1) | 1 | Hazard tape and an original, discount and offer price box: ₹16,490 less ₹2,000 equals ₹14,490 at cult gym RS Puram, Coimbatore. |
+| CF-c33 | "Viman Nagar's Best Gym, Group Classes, LAUNCHING SOON" | I2 | statics 29763346553296121 (1) | 1 | A pale card with a man in a black cap: launching soon, WhatsApp for pre-launch offers; first card of a six-card Instagram carousel. |
+| CF-c34 | "INDIA'S MOST-LOVED FITNESS CHAIN": Mall Road, Amritsar | I2 | statics 4603766209863465 (1) | 1 | A woman at the bottom of a squat under the chain claim, the place and "Limited time offer" with "Flat ₹2000 off". |
 
 One ad is not in the table: 1891868971786839 (asset 830649150093682, headline "Train Your Way with cult", two-card dynamic ad from 2026-09-25, 4 copies). Its video was never captured (no folder, stills or transcript), so its write-up is from the ad text only and it has no concept id. The ad text ("fun formats, flexible timings") is closest to the many-formats ideas (c07, c10), a guess from words alone.
 
@@ -47,6 +63,13 @@ The same idea is not claimed across c07, c10 and c12 although all three answer b
 - **"Top Fitness Spot!" headline set**: 9 ads (c13 x6, c03 x2, c17 x1) carry "<place>'s Top Fitness Spot!" over "Your fitness upgrade is here! ... a state-of-the-art fitness destination designed to help you crush your goals", with a centre in the text (Lokhandwala, Kalyan, Thubarahalli, Emom_Fitness Jakkur, T Nagar, Alwarpet, Thane Anand Nagar) or none ("India's Top Fitness Spot!" on the c03 square cut).
 - **Callback headlines**: 9 ads (c14 x8, c16) say "Request A Callback" over a price card that never mentions a call; three more c14 ads say "Sale is Live" and one "Ready, Set, Play!".
 - **Dynamic creative, December**: 22 of the 30 new ads are multi-card ads (two cards, 17 ads: c14 x12, c13 x4 for Mumbai and Chennai, c16; five cards, 5 ads: c13 x2 for Bengaluru, c03 x2, c17); only the first card is tagged. The 8 single-video ads are five c13 ads (the ₹1,099 vertical and four square cuts), the two c15 PRO ads and the c18 Viman Nagar tour (Instagram only).
+
+- **Image run, December (c19 to c34)**: 29 ads started 9 to 11 December, 20 of them multi-card (19 DCO, 1 carousel; first card only). The jobs differ from the video run: 11 sell a franchise to investors (c19 to c27), 8 sell the Power Up Sale as a static (c28), 2 sell renewals (c29), 4 are centre or pre-launch cards (c31 to c34) and 4 show the gag man with no words (c30). No image names a person; the same unlabelled man in a black cap printed "HRX" appears on c27, c32 and c33, and "HRX" is text on his clothing.
+- **Franchise run (c19 to c27)**: 11 ads, started 10 and 11 December. Six go to business.cult.fit/franchise/fb1 ("Learn more") and five to /franchise/fb-emerging-cities ("Get quote" on two, "Learn more" on three). All but the Wagholi pair share the link description "Join 150+ franchise partners building gym business with cult across India", and the cards share the FOCO model, "operational support" and a 20-30% return (25% avg. on the Wagholi pair, "up to 30%" on c27). Three (c24, c26, c27) carry placeholder text.
+- **One picture, four prices (c28)**: eight static Power Up ads started 11 December with the headline "12+1 Month Free Extension", the text "Offer ends today" and a "Download" button to the Play Store: "Starting ₹1,099" (3 ads), "₹625" (3, square), "₹1,249" (1) and "₹949" (1). The pass is never named; the burst is blue on all four, unlike the video run where colour codes the pass.
+- **First renewal ads (c29)**: two cards with the same artwork, "Extra ₹1,250 OFF on renewal" (text: ELITE) and "Extra ₹750 OFF on renewal" (text: "Cultpass pro renewal"); they are the first ads in the sample aimed at existing members.
+- **Same text, different first card**: the Viman Nagar text sits on 1492209449690066 (c31, a class photo with no place) and 29763346553296121 (c33, a man in a cap with the place name); the "India's Top Fitness Spot!" text sits on four ads whose first card is a wordless still of the c03 gag man (c30) and on two whose card is the c03 square video.
+- **Catalogue placeholder text, December**: three more ads (c24, c26, c27) carry "{{product.brand}}", so 19 ads in all now show placeholders.
 
 ## Numbers that disagree across ads
 
@@ -78,17 +101,31 @@ The same idea is not claimed across c07, c10 and c12 although all three answer b
 - **Top Fitness Spot, no proof**: nine headlines claim "<place>'s Top Fitness Spot!", and the c03 square film behind two of them shows only a shopfront with a Kannada-script sign.
 - **Trainers promised, none shown (c18)**: ad text says "elite trainers", the frames to 28.4 s show no person.
 
+- **Franchise investment, three figures (c19 to c27)**: ₹1.5 Cr (c24, 1917414492437807), ₹1.8 Cr (c21 text, c22, c23, c25 headline, c26, c27), ₹2.8 Cr (c19 and c20, Wagholi). One Pune ad says "Own a cult Franchise in Pune ... from ₹1.8 Cr" (1964582681653490) while the Wagholi, Pune pair say ₹2.8 Cr. The franchise page read on 12 Dec says "1.8 - 3Cr", so ₹1.5 Cr is below its own range.
+- **Franchise return, four wordings**: "20-30% ROI" (most cards), "25% avg." (c19, c20; page: "Avg. 25%"), "ROI up to 30%" (c27), and "potential 20-30% ROI" or "Projected ROI of 20–30%" in text over cards that print it with no qualifier. c27 adds "Assured Passive Income" with no terms; c25 adds "Payback in 36-42 months*" ("*T&C Apply", no terms), which on level profit is a yearly return of about 29 to 33%, at or above the 20-30% range.
+- **Network size, three versions**: "700+ gyms across 40+ cities" (c21 card), "700+ centres nationwide" (c25 text), the page's "700+ gyms, 60+ cities" in its header and "580+ gyms, across 50+ cities" lower down; "150+ franchise partners" (link description) is not on the page read.
+- **Power Up statics (c28)**: "Starting ₹625 / ₹949 / ₹1,099 / ₹1,249" has no unit or pass, and the headline "12+1 Month Free Extension" implies a 12-month pack, whose ELITE price on 12 Dec was about ₹1,474 a month in Pune, ₹1,483 in Coimbatore and ₹1,733 in Amritsar, above all four. The site's ELITE offer is "1 Month of membership pause", not an extension.
+- **"Ends today" and "Ends tonight" against the dates**: c28 ads started 11 December and say "Offer ends today"; the video card 1143885071600837 started 9 December and says "ENDS TONIGHT"; all were listed as active at the 12 December pull.
+- **Renewal against new-buyer discounts (c29)**: ₹1,250 (ELITE) and ₹750 (PRO) off on renewal are 57% and 58% of the "Extra ₹2,200 OFF" and "Extra ₹1,300 OFF" the site showed new buyers on 12 Dec; the cards name no pass, base price or deadline.
+- **Price cards against packs (c32, c34)**: RS Puram ₹16,490 less ₹2,000 = ₹14,490 matches no Coimbatore ELITE pack read (₹5,850, ₹9,430, ₹12,690, ₹17,790, ₹29,650); Mall Road's "Flat ₹2000 off" matches none of the Amritsar pack pages ("Extra ₹1,360", "₹1,800" and "₹2,200 OFF applied"). Neither card names a pass or tenure.
+- **Unsourced superlatives**: "India's Most-Loved Fitness Chain" (c34), "Best Gym | Group Classes" for an unopened centre (c33), "India's Top Fitness Spot!" (c30 and the video ads), "Best prices + bonus offers" (c31, no figure).
+- **Image against text**: the Viman Nagar text sits over a card with no place (c31); c30 has no words at all under a headline claiming a ranking; the renewal artwork names no pass while its texts name ELITE and PRO.
+- **Brand-level numbers not in any ad**: the franchise page says "5M+ Monthly Active Users" and "1M+ Paid Customers"; no ad repeats them.
+
 ## Products advertised
 
-The 60 fb.me ads (30 from October and November, 30 from December) are lead-style ("Get offer" button to fb.me, "we'll call you"); 29 app-link ads use "Learn more", "Download" or "See details" and one sends "Install now" to Google Play. The split below is by what the creative sells.
+The 68 fb.me ads (30 from October and November, 30 from the first December pass, 8 from the image pass) are lead-style ("Get offer" button to fb.me, "we'll call you"); 29 September app-link ads, the Power Up carousel and the two renewal cards use "Learn more", "Download" or "See details" to the app link; 11 franchise ads go to business.cult.fit; the eight Power Up statics ("Download") and c09 ("Install now") go to Google Play. The split below is by what the creative sells.
 
 | Product | Ads | Concepts |
 |---|---|---|
-| cultpass ELITE gym pass (tour, break-up gags, Fitstart barbell, trek montage, format explainers, train anywhere, group truths, workout picker, Power Up dumbbell card, Goal Rush) | 55 | c02 (9), c03 (8), c05 (1), c06 (7), c07 (3), c08 (4), c09 (1), c10 (10), c13 (11), c17 (1) |
-| Cult gym and group workouts, no pass named | 10 | c01 (8, two free classes), c11 (1), c12 (1) |
+| cultpass ELITE gym pass (tour, break-up gags, Fitstart barbell, trek montage, format explainers, train anywhere, group truths, workout picker, Power Up dumbbell card, Goal Rush) | 56 | c02 (9), c03 (8), c05 (1), c06 (7), c07 (3), c08 (4), c09 (1), c10 (10), c13 (12), c17 (1) |
+| Cult gym and group workouts, no pass named (includes the wordless gag still, c30) | 14 | c01 (8, two free classes), c11 (1), c12 (1), c30 (4) |
 | cultpass PLAY sports pass (Fitstart Days, Power Up swimmer, Price Drop) | 21 | c04 (8), c14 (12), c16 (1) |
 | cultpass PRO (kettlebell card) | 2 | c15 |
-| New centre launch, no pass or price | 1 | c18 |
+| Power Up static, "cultpass" with no tier, free month | 8 | c28 |
+| Renewal of ELITE or PRO | 2 | c29 |
+| Gym franchise for investors (not members) | 11 | c19 (2), c20 (2), c21 to c27 (1 each) |
+| New centre launch or pre-launch offer | 5 | c18 (1), c31, c32, c33, c34 |
 | Not seen (ad text: fun formats, flexible timings) | 1 | none (1891868971786839) |
 
 ## Price shown, by city or centre
@@ -136,3 +173,20 @@ The 60 fb.me ads (30 from October and November, 30 from December) are lead-style
 | Cult Eluru Road, Vijayawada | cultpass PRO from ₹625/month | card only | c15 | 1152570931000380 |
 | Viman Nagar (new centre) | None | none | c18 | 1944219560276581 |
 | No centre ("India's Top Fitness Spot!") | None | none | c03 | 1178315918019044, 1199284319429123 |
+| No city (Power Up static, vertical) | "Starting ₹1,099" + FREE 1 month Extension, no unit | card only | c28 | 1127893670241018, 1130742193288817, 1862424124876336 |
+| No city (Power Up static, vertical) | "Starting ₹1,249" + FREE 1 month Extension | card only | c28 | 1184440607855294 |
+| No city (Power Up static, vertical) | "Starting ₹949" + FREE 1 month Extension | card only | c28 | 2321602551745642 |
+| No city (Power Up static, square) | "Starting ₹625" + FREE 1 month Extension | card only | c28 | 1484223417244730, 1618956370034825, 1800497537701747 |
+| No city (Power Up carousel video) | None ("ENDS TONIGHT") | none | c13 | 1143885071600837 |
+| Existing members (renewal) | Extra ₹1,250 OFF (ELITE) | card and text | c29 | 1175615474878658 |
+| Existing members (renewal) | Extra ₹750 OFF (PRO) | card and text | c29 | 2705247036581968 |
+| Cult gym RS Puram, Coimbatore | ₹16,490 less ₹2,000 = ₹14,490 (pass and tenure not named) | card only | c32 | 1819925619261269 |
+| Cult Mall Road, Amritsar | Flat ₹2,000 off | card and text | c34 | 4603766209863465 |
+| Viman Nagar (pre-launch) | None ("pre-launch offers" by WhatsApp) | none | c33 | 29763346553296121 |
+| Viman Nagar (text only; image names no place) | None | none | c31 | 1492209449690066 |
+| No centre ("India's Top Fitness Spot!", wordless still) | None | none | c30 | 1357444726445260, 1858362758701204, 2347874095999771, 2773819289746470 |
+| Franchise, Wagholi, Pune | investment from ₹2.8 Cr, 25% avg. return | card and text | c19, c20 | 1110726211999954, 1758301602616688, 1698889618306462, 1732170405152112 |
+| Franchise, Lucknow | investment from ₹1.8 Cr (text), 20-30% ROI | text and card | c21 | 1197525526106648 |
+| Franchise, Pune | investment from ₹1.8 Cr, 20-30% ROI | text | c25 | 1964582681653490 |
+| Franchise, no city | investment from ₹1.8 Cr, 20-30% ROI (ROI up to 30% on c27; avg. 20-30% on c26) | card and text | c22, c23, c26, c27 | 1804295587293081, 1882017099599138, 2051209195570679, 2526243634532307 |
+| Franchise, no city | investment from ₹1.5 Cr, 20-30% ROI | card only | c24 | 1917414492437807 |
