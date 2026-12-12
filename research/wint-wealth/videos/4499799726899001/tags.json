@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "directing for a living",
+    "offer": "none",
+    "deadline": false,
+    "angle": "unclear",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "WW-c29",
+    "product": "Not stated (Wint named once in speech [?])",
+    "one_line": "A skit: a young man who 'directs for a living' coaches an older man on a park bench through a rehearsed question and answer about investing in Wint; no rate or offer is stated.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "angle",
+      "hook_text",
+      "language",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

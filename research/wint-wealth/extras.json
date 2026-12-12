@@ -1,0 +1,184 @@
+{
+ "product_mix": {
+  "items": [
+   [
+    "Bonds for second or monthly income (video)",
+    20
+   ],
+   [
+    "Bonds, 11% fixed on a short Navi Bond or with easy exit (video)",
+    7
+   ],
+   [
+    "Bonds, you can sell or trade before maturity (video)",
+    7
+   ],
+   [
+    "Bond education, 11% fixed and a Rs 10,000 start (video)",
+    8
+   ],
+   [
+    "Brand and creator story, bond education (video)",
+    1
+   ],
+   [
+    "Skit, Wint named once, no product claim in the frames (video)",
+    6
+   ],
+   [
+    "Bonds, \"Earn Monthly Interest\" (static)",
+    11
+   ]
+  ],
+  "note": "All 60 ads sell Wint Wealth bonds through the app. Twenty video ads sell bonds as a second or monthly income (seven concepts), seven sell an 11% fixed short bond or easy exit, seven are about selling or trading a bond before maturity, eight are education with a Rs 10,000 start, one is a creator story, six are a skit that names Wint once, and eleven are \"Earn Monthly Interest\" statics."
+ },
+ "series": [
+  {
+   "name": "Only 10% of Indians know bonds",
+   "ads": [
+    "1577736273613796",
+    "1608750657392609",
+    "2928029234264890"
+   ],
+   "note": "A line or a caption citing the SEBI Investor Survey 2025 opens or sits early in 18 ads across six concepts (c04, c09, c10, c11, c23, c24)."
+  },
+  {
+   "name": "Second source of income from Rs 10,000",
+   "ads": [
+    "1608750657392609",
+    "2928029234264890",
+    "2106648713389088"
+   ],
+   "note": "Twenty ads promise a second income; c23 repeats the c10 script in a man's voice and c27 opens on the same Rs 10,000 figure."
+  },
+  {
+   "name": "Sell Anytime end card",
+   "ads": [
+    "2928029234264890",
+    "1690828056119849",
+    "3340406486142467"
+   ],
+   "note": "Every new video except the skit ends on a green ticket 'up to 11% p.a.' with a 'Sell Anytime' button, while the print on the same card says a sale depends on a buyer and the rate on the day."
+  },
+  {
+   "name": "3L+ trusted investors headline",
+   "ads": [
+    "2928029234264890",
+    "1178613091412203",
+    "2106648713389088"
+   ],
+   "note": "The same 'Start your monthly interest today with bonds. No lock-in. Invest now.' text and '3L+ trusted investors.' headline runs on 25 ads, 15 of them new."
+  },
+  {
+   "name": "Same footage uploaded twice",
+   "ads": [
+    "1632922038037727",
+    "1948479789839633",
+    "2097764487547944"
+   ],
+   "note": "Four new concepts (c23, c25, c26, c27) each run as two video assets with identical stills and length, two ads each (three on c26)."
+  },
+  {
+   "name": "Same outdoor set-up, new opener",
+   "ads": [
+    "1178613091412203",
+    "1690828056119849",
+    "28942695338741891"
+   ],
+   "note": "c25 opens on the locked-in-for-12-months worry and c26 on a paper and the title 'Why I tore my bond'; the back halves share one script."
+  },
+  {
+   "name": "Read-out risk disclaimer",
+   "ads": [
+    "1690828056119849",
+    "2106648713389088",
+    "2259099091689631"
+   ],
+   "note": "c26 and c27 end with the risk wording read aloud in the first-pass transcript; the older videos print it only."
+  },
+  {
+   "name": "Earn Monthly Interest statics",
+   "ads": [
+    "1078474831621182",
+    "1102709929308735",
+    "1637283661235770"
+   ],
+   "note": "Eleven static cards, nine with 'Monthly Interest' in the main text, all sharing the Navi Bond foot line."
+  },
+  {
+   "name": "Couples",
+   "ads": [
+    "1042794292127507",
+    "1010246932113130",
+    "1122130514055415"
+   ],
+   "note": "Three couple concepts (c06, c07, c11); c11 now runs as two ads, one with an App Store link."
+  }
+ ],
+ "contradictions": [
+  {
+   "text": "The voice says the money you put in comes back ('woh bhi WAPAS MILTA HAI') while a banner in the same frame reads '*Fixed returns are not guaranteed or assured.'",
+   "ads": [
+    "2928029234264890",
+    "29645655915093002",
+    "3340963756109879"
+   ]
+  },
+  {
+   "text": "The voice says 'asset-backed ... So yes, secured', while the ad text says 'Secured bonds are not risk-free' and warns of delays or loss of capital.",
+   "ads": [
+    "3340406486142467",
+    "2185315722062261",
+    "1192262223238986"
+   ]
+  },
+  {
+   "text": "Every new end card has a 'Sell Anytime' button and 15 ads say 'No lock-in', but the print says a sale is 'subject to availability of buyer and prevailing interest rate at the time of sell'.",
+   "ads": [
+    "1690828056119849",
+    "2106648713389088",
+    "1178613091412203"
+   ]
+  },
+  {
+   "text": "The ad text promises 'monthly interest' while the film talks about a 12-month bond (c25) or does not mention interest at all (c26, c27).",
+   "ads": [
+    "1178613091412203",
+    "28942695338741891",
+    "1690828056119849"
+   ]
+  },
+  {
+   "text": "The new ads say 'start from Rs 10,000' (voice, app cards, ad text); the Wint site says 'Start with just ₹1,000' on 12 Dec.",
+   "ads": [
+    "2106648713389088",
+    "2707367999779364",
+    "3340406486142467"
+   ]
+  },
+  {
+   "text": "A man says '10% [?]' fixed return over app cards that show 11% YTM, and the caption gives 9-12%.",
+   "ads": [
+    "2707367999779364",
+    "2461878131218956",
+    "1116168614815630"
+   ]
+  },
+  {
+   "text": "A title says 'Why I tore my bond, 7 months before maturity' and the card says 'Sell Anytime', but no amount, price or result is shown, and the print says the sale price depends on a buyer.",
+   "ads": [
+    "1690828056119849",
+    "1632922038037727",
+    "2318170695629754"
+   ]
+  },
+  {
+   "text": "Spoken '3 lakh+ investors' and the headline '3L+ trusted investors' against the Wint site's '28 lakh+ users' and about 4.2 lakh investors in its page data.",
+   "ads": [
+    "2928029234264890",
+    "1178613091412203",
+    "2106648713389088"
+   ]
+  }
+ ]
+}

@@ -17,3 +17,23 @@ Against the sampled ads: the ads say "3 lakh+ investors" (site data: about 4.1 l
 ## Re-read 11 Dec 2026
 
 Fetched 11 Dec 2026 with curl through the session proxy: https://www.wintwealth.com/ (title "Wint Wealth: Invest in Bonds with 9-12% fixed returns: Start with ₹1000"), https://www.wintwealth.com/bonds/ and https://www.wintwealth.com/bonds/listing/ (both now answer, but the listings render in the browser and only the titles came back as text). Unchanged from 20 Nov: "SEBI Registered Broker | Start with just ₹1,000 today | Sell anytime"; "Zero defaults till date" with the note "this does not guarantee that defaults will not occur in the future"; "Fixed returns do not constitute guaranteed or assured returns."; "The inventories offered on the platform offer interest ranging from 9% to 12% fixed returns p.a."; a sale before maturity is "subject to availability of buyer and prevailing interest rate at the time of sell"; "Our initial investment into a particular bond is minimum 2%"; "28 lakh+ users trust Wint Wealth". Footer PRODUCTS: Bonds only. The Ad Library's all-ads view for Wint Wealth returned no ads on 11 Dec, so no ad started after 20 Nov is in the sample.
+
+## Re-read 12 Dec 2026
+
+Fetched 12 Dec 2026 with curl through the session proxy: https://www.wintwealth.com/ (answered, 715 KB including page data) and https://www.wintwealth.com/bonds/ (answered; the listing renders in the browser, only the title "Wint Wealth | Invest in Bonds with 9-12% fixed returns: Start with ₹1000" came back as text). Nothing failed. Read to check the claims in the 30 ads that started on 9 to 11 Dec (concepts c23 to c29).
+
+Unchanged: "SEBI Registered Broker | Start with just ₹1,000 today | Sell anytime"; "Zero defaults till date", with the note that this "does not guarantee that defaults will not occur in the future"; "The inventories offered on the platform offer interest ranging from 9% to 12% fixed returns p.a."; the liquidity line "You are choosing to sell before maturity date therefore the sell transaction will be executed at the rates mentioned above subject to availability of buyer and prevailing interest rate at the time of sell"; "Our initial investment into a particular bond is minimum 2%"; footer PRODUCTS: Bonds only. The FAQ questions (Senior Secured Bonds, minimum amount to invest) are headings only in the fetched text; the answers did not come back, so "asset backed", "secured" and the minimum amount could not be checked against site wording.
+
+Changed: "28 lakh+ users trust Wint Wealth" (page data totalUsers 2,887,201, totalInvestors 417,716, bonds sold about ₹13,684 crore); app ratings shown as 4.5 (Google Play) and 4.7 (App Store) in the text, while the page data holds 4.4 for both.
+
+| Claim in the new ads | Where | On the site (12 Dec) |
+|---|---|---|
+| "11% fixed", "up to 11% p.a." on every new end card; "10% [?]" spoken in c24 | c23 to c28 | Site range is 9% to 12% fixed; no single 11% rate is stated on the pages read. The ad print repeats the 9-12% line. |
+| "Start from Rs 10,000", app cards "Min. ₹10k", ad texts "starting from ₹10,000" | c23, c24, c27, c28 | Site says "Start with just ₹1,000". The ads give a minimum 10 times higher. |
+| "Sell Anytime" button; "No lock-in" in 15 ad texts; "Need money back? Sell Anytime" | c23 to c28 | Site says "Sell anytime" in its headline and carries the buyer-dependent liquidity line. |
+| "asset backed ... So yes, secured" (c27, c28) against the ad text "Secured bonds are not risk-free" (c28) | c27, c28 | Site says "Senior Secured Bonds"; its risk text says fixed returns are not guaranteed; no wording on "secured" was readable. |
+| "3 lakh+ investors", headline "3L+ trusted investors" | c23, c25 to c28 | About 4.2 lakh investors and 28 lakh+ users in the page data; "3 lakh" is an old figure. |
+| "Rating A" on the c24 app list; "A rating" on older end cards | c24 | No rating or agency is on the pages read. |
+| "Muthoot MCred 11% YTM, 11 months [?]" and "Navi Finserv 11% YTM, 3 months" on a c24 app list | c24 | The listing renders in the browser only; the rows could not be checked. |
+| "only 10% of Indians are aware of bonds" (SEBI Investor Survey 2025) | c23, c24 | Not on the site. |
+| "Zero defaults" | not in the new ads | On the site; none of the 60 ads uses it. |

@@ -4,8 +4,9 @@
 - Length, shape: 53.4 s, vertical 9:16 (720 x 1280)
 - Language: English
 - Format: couple talking head (one speaks, one listens), end card
-- Ads using it: 1, earliest start 2026-11-05, total copies 5; links:
+- Ads using it: 2, earliest start 2026-11-05, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=1122130514055415
+  - https://www.facebook.com/ads/library/?id=2222835171962184 (Apple App Store link, started 2026-12-11, same ad text)
 
 ## Script (verbatim)
 English machine text with brand names corrected (it heard "wind wealth", "severe registered broker", "3 lack", "bag by assets"). Speakers not assigned.
@@ -54,7 +55,7 @@ Measured by software, not heard, so genre and track cannot be named. 1 cut in 53
 - "Backed by assets": the card says "Senior Secured Bond"; the disclaimer lists default risk.
 
 ## Offer and call to action
-Spoken: "check Wint Wealth now". Button "Install now" (Google Play). Ad text: "Managing money as a couple is not just about saving more, it's about making smarter investment choices and building multiple income streams. [emoji] One thing we've been exploring is investments that can generate regular monthly income [...] We recently came across Wint Wealth, which offers bond investment opportunities [...] As always, do your own research, understand the risks involved, and invest according to your financial goals. #WintWealth #Bonds"
+Spoken: "check Wint Wealth now". Button "Install now" (Google Play; the second ad links to the Apple App Store). Ad text (both ads the same): "Managing money as a couple is not just about saving more, it's about making smarter investment choices and building multiple income streams. [emoji] One thing we've been exploring is investments that can generate regular monthly income [...] We recently came across Wint Wealth, which offers bond investment opportunities [...] As always, do your own research, understand the risks involved, and invest according to your financial goals. #WintWealth #Bonds"
 
 ## Why it may work, and where it is weak
 Works: a relatable couple, a plain "monthly second income" label, one clean take.

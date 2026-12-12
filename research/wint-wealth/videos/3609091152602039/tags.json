@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Ek stage ke baad na, problem sirf paisa kamane ki nahi hoti. Problem yeh hoti hai ki jo paisa kamaya, ab uska karna kya hai?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "WW-c28",
+    "product": "Corporate bonds, 11% fixed, from Rs 10,000",
+    "one_line": "A man in a car says earning is not enough, says corporate bonds give 11% fixed return, are asset backed ('yes, secured'), start at Rs 10,000 and come in 3 to 6 month options.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

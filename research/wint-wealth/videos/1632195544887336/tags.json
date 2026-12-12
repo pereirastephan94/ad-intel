@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Why I tore my bond. 7 months before maturity",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "WW-c26",
+    "product": "Bonds, sell before maturity, up to 11%",
+    "one_line": "The same man holds up a paper under a title about tearing his bond 7 months early, then explains that bonds can be sold or traded on Wint Wealth, then a read-out risk disclaimer.",
+    "script_twin": "1897754734731148",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "face",
+      "hook",
+      "hook_text",
+      "angle",
+      "language"
+    ],
+    "human_checked": false
+  }
+}
