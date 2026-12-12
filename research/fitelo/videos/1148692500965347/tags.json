@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "Maine total 20.5 kgs weight loss kiya.",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c108",
+    "product": "Weight-loss plan, win up to ₹5,00,000 (first 100)",
+    "one_line": "A Delhi man captioned with his name says he lost 20.5 kg (about 79.4 kg after 100 days [?]), blames travel and junk food, then a first-100 prize card; same story as 1821874905746760 with a different opener and end card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

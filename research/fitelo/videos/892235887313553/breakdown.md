@@ -4,8 +4,9 @@
 - Length, shape: 41.3 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: customer testimonial to camera with photo cutaways and an offer end card
-- Ads using it: 1, earliest start 2026-12-09, total copies 1; links:
+- Ads using it: 2, earliest start 2026-12-09, total copies 3; links:
   - https://www.facebook.com/ads/library/?id=1663088048606271
+  - https://www.facebook.com/ads/library/?id=1991568508486718
 
 ## Script (verbatim)
 Roman-script reading of the second-pass Whisper (medium) transcript. Where the machine wrote Devanagari I romanised it from sound and captions and marked doubts [?]. The customer's spoken name is replaced by [name] because it is said over her face.

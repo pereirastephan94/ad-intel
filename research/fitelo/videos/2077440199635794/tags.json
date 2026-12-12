@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Yeh scale jo [celebrity name] use karte hain, ab aapko mil raha hai 80% off pe.",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c112",
+    "product": "Fitelo Smart Scale 2.0 at ₹960",
+    "one_line": "A woman says the scale used by a named public figure is now 80% off, lists 18 plus 7 new metrics, cites a 4.2 Amazon rating and two named backers, and ends on ₹960 struck from ₹4999.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

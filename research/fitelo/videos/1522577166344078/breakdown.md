@@ -4,9 +4,10 @@
 - Length, shape: 38.9 s, vertical 9:16 (720 x 1280); film clips boxed with black bars
 - Language: Hinglish
 - Format: influencer-style reaction skit to camera with meme cutaways from a film
-- Ads using it: 2, earliest start 2026-10-16, total copies 4; links:
+- Ads using it: 3, earliest start 2026-10-16, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=1577870316987974
   - https://www.facebook.com/ads/library/?id=1707836640729621
+  - https://www.facebook.com/ads/library/?id=987776184132502
 
 ## Script (verbatim)
 The machine text is poor, so lines are rebuilt from burned-in captions and sound; [?] marks doubt. Captions seen: "yeh kya", "chhapi", "ab", "ab weight kam karne ke", "utne wapas.", "woh to purana ho gaya.", "weight", "loss warranty.".

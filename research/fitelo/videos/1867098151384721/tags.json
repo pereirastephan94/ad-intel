@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "If you don't lose weight, don't pay.",
+    "offer": "other",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c109",
+    "product": "Weight-loss coaching with a 100% money-back guarantee",
+    "one_line": "A woman fans cash and says if you do not lose weight you do not pay, a 100% money-back guarantee, and up to 10 kg before New Year, then a Guaranteed Weight loss card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

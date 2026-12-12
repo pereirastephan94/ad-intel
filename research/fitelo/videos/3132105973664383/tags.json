@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Best compliment mujhe apne sasur ji se mila ki aap toh ekdum college going student ki tarah lag rahe ho!",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c107",
+    "product": "Weight-loss plan, win up to ₹5,00,000 (first 100)",
+    "one_line": "A CA from Guntur, named by a lower-third, says his father-in-law complimented him, he went from 94 kg to about 70 kg (no timeframe) with weekly follow-ups, then a first-100 prize card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

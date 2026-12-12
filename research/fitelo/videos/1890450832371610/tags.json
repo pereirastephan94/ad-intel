@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Healthy khana choose karna difficult hai, khud ke liye time nikalna difficult hai.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c113",
+    "product": "Weight-loss plan from ₹1800 a month",
+    "one_line": "A woman in a parked car lists why weight loss is hard, says Fitelo gives a right plan from 2 lakh transformations with \"zero guesswork, 100% results\", and ends on ₹1800 a month.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

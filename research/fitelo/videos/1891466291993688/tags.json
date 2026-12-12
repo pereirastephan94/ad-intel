@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Unke ads toh main do saal se dekh rahi thi, but kabhi trust nahi hua.",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c110",
+    "product": "Weight-loss plan from ₹60 a day, win up to 5 lakh rupees",
+    "one_line": "A woman says she saw Fitelo ads for two years without trusting them, lost 13 kg in 6 months [?] with weekly dietitian follow-ups, then a 5 lakh prize line and a ₹60 a day card.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "production",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

@@ -3,7 +3,7 @@
   "items": [
    [
     "Weight-loss coaching with a cashback offer or prize",
-    34
+    44
    ],
    [
     "Body Map Review at ₹199",
@@ -11,7 +11,7 @@
    ],
    [
     "Fitelo smart scale at ₹949, ₹960 or ₹999",
-    36
+    37
    ],
    [
     "Weight-loss plans, up to 30% off",
@@ -19,18 +19,18 @@
    ],
    [
     "Weight-loss plans from ₹1800 a month or ₹60 a day",
-    24
+    27
    ],
    [
     "Weight loss with a 100% money-back guarantee",
-    5
+    7
    ],
    [
     "Weight-loss coaching, no offer in the creative",
-    13
+    14
    ]
   ],
-  "note": "Thirty-four of 149 ads sell weight-loss coaching with a cashback offer or prize, thirty the ₹199 Body Map Review, thirty-six the smart scale (twenty-one at ₹949, five at ₹960 or ₹999 on 11 December, and the earlier ₹999 ads), and the other forty-nine sell plans from ₹1800 a month or ₹60 a day (twenty-four), plans up to 30% off (seven), a 100% money-back guarantee (five) or coaching with no offer in the creative (thirteen)."
+  "note": "Forty-four of 166 ads sell weight-loss coaching with a cashback offer or prize, thirty the ₹199 Body Map Review, thirty-seven the smart scale (twenty-one at ₹949, six at ₹960 or ₹999 on 11 December, and the earlier ₹999 ads), and the other fifty-five sell plans from ₹1800 a month or ₹60 a day (twenty-seven), plans up to 30% off (seven), a 100% money-back guarantee (seven) or coaching with no offer in the creative (fourteen)."
  },
  "series": [
   {
@@ -210,6 +210,43 @@
     "1513844857309096"
    ],
    "note": "A presenter opens, a customer gives a result with no unit or no timeframe in the middle, and the grey-haired man closes on a button or a price card."
+  },
+  {
+   "name": "Same shoot, two openers",
+   "ads": [
+    "2327304661176046",
+    "1837072045088979"
+   ],
+   "note": "One Mumbai customer is cut twice: one edit opens on his own distrust line, the other on a grey-haired man asking 'What can happen in 30 days?'. The first gives 15 kg in 6 months, the second 26 kg in 4 months [?]."
+  },
+  {
+   "name": "Grey-haired man hand-off opener",
+   "ads": [
+    "2691180654658830",
+    "1837072045088979",
+    "3358973224311193"
+   ],
+   "note": "A grey-haired man in a Fitelo polo asks a number question ('Want to lose 10 kgs by New Year?', 'What can happen in 30 days?', 'Want to lose 20kg?') and hands over to a customer; each edit swaps the number and the customer."
+  },
+  {
+   "name": "Distrust opener",
+   "ads": [
+    "2327304661176046",
+    "1681827516731559"
+   ],
+   "note": "A customer opens on not trusting online plans or Fitelo's own ads for two years; a 100% money-back presenter ad (1699502211561725) answers the same worry with a guarantee."
+  },
+  {
+   "name": "Prize or price card after a customer story, 11 December",
+   "ads": [
+    "1154104250725270",
+    "2829692677462980",
+    "1319110903791240",
+    "2691180654658830",
+    "2327304661176046",
+    "1681827516731559"
+   ],
+   "note": "Six customer stories end on a maroon card with the grey-haired man pointing: 'win upto ₹5,00,000/-, first 100 customers only' (three) or '₹60 /DAY' (three)."
   }
  ],
  "contradictions": [
@@ -442,6 +479,44 @@
    "text": "Body fat 30% to 24% and a doctor's claim are the whole result; no kilos or timeframe are given, over ad text that sells 10X cashback and a diet plan.",
    "ads": [
     "2003910090996121"
+   ]
+  },
+  {
+   "text": "The same Mumbai customer says 15 kg in 6 months in one edit and 26 kg in 4 months [?] in another, both after '8 kg in the first month', against small print of 2-3 kg in 4 weeks.",
+   "ads": [
+    "2327304661176046",
+    "1837072045088979"
+   ]
+  },
+  {
+   "text": "A caption says 20.5 kg lost; the same client-facing-work, junk-food story in another ad is 99.6 kg to 79.4 kg (20.2 kg) in 100 days with a ₹1800 a month card instead of a prize card.",
+   "ads": [
+    "2829692677462980",
+    "1766138788026622"
+   ]
+  },
+  {
+   "text": "One video names the cashback three ways: '100% cashback' in the voice, '10X CASHBACK OFFER' on the cheque and 'win upto ₹5,00,000/-' on the end card.",
+   "ads": [
+    "1319110903791240"
+   ]
+  },
+  {
+   "text": "'100% money back guarantee', 'if you don't lose weight, don't pay' and 'up to 10 kgs before New Year' (about three weeks) with no terms, over small print of 2-3 kg in 4 weeks; the Fitelo terms read on 11 December say it claims no guarantee of results.",
+   "ads": [
+    "1699502211561725"
+   ]
+  },
+  {
+   "text": "A scale video says '80% off' and shows ₹960 struck from ₹4999 (80.8%), while its own Amazon screen shows '72% off'; two public figures are named beside images that look generated.",
+   "ads": [
+    "1516675790385071"
+   ]
+  },
+  {
+   "text": "A December ad shows the Fitelo app with a 'Diwali MEGA SALE 50% OFF' banner on screen next to a ₹60 a day card.",
+   "ads": [
+    "1681827516731559"
    ]
   }
  ]

@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Mujhe khud ko bura lag raha tha ki mere bete ke first birthday ki dress ki pictures main post nahi kar pa rahi thi.",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "FT-c111",
+    "product": "Weight-loss plan, 10X cashback, win up to ₹5,00,000 (first 100)",
+    "one_line": "A C-section mum says she could not post her son's birthday-dress photos, tried apps, joined Fitelo, then shows a cashback cheque; figures are unclear.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production",
+      "angle",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

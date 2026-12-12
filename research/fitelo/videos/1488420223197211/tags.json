@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "What can happen in 30 days?",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c106",
+    "product": "Weight-loss plan from ₹60 a day",
+    "one_line": "A grey-haired man asks \"What can happen in 30 days?\", a Mumbai customer captioned with his name says 8 kg in the first month and 26 kg in 4 months [?], then a ₹60 a day card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

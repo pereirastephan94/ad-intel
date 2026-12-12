@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Online plans pe mujhe bilkul bhi trust nahi tha.",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c105",
+    "product": "Weight-loss plan from ₹60 a day, win up to 5 lakh rupees",
+    "one_line": "A Mumbai customer captioned with his name says he distrusted online plans, lost 8 kg in a month [?] and 15 kg in 6 months, then a 5 lakh prize line and a ₹60 a day card.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

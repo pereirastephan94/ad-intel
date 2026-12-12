@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Want to lose 10 kgs by New Year?",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c104",
+    "product": "Weight-loss plan from ₹60 a day, win up to 5 lakh rupees",
+    "one_line": "A grey-haired man asks \"Want to lose 10 kgs by New Year?\", a Delhi customer captioned with his name is shown in silence, says 18 to 20 kg lost (no timeframe), then a ₹60 a day end card.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "row",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

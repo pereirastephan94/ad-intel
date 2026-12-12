@@ -4,9 +4,10 @@
 - Length, shape: 55.4 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: customer testimonial to camera with b-roll, cheque photo, end card
-- Ads using it: 2, earliest start 2026-11-23, total copies 3; links:
+- Ads using it: 3, earliest start 2026-11-23, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=1688368072797079
   - https://www.facebook.com/ads/library/?id=1848289789851160
+  - https://www.facebook.com/ads/library/?id=1510461357674245
 
 ## Script (verbatim)
 Second-pass transcript (small model), corrected by hand against the on-screen captions. Where the machine text looped or failed, the line is taken from the first-pass transcript and marked, or marked [unclear]. Doubtful words carry [?]. Names are replaced by [name].

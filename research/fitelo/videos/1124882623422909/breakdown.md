@@ -4,9 +4,10 @@
 - Length, shape: 49.0 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish (English opener and outro, Hindi captions)
 - Format: presenter opener, customer story over captions with b-roll, cheque collage, end card
-- Ads using it: 2, earliest start 2026-10-19, total copies 3; links:
+- Ads using it: 3, earliest start 2026-10-19, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=3358973224311193
   - https://www.facebook.com/ads/library/?id=2973283006377132
+  - https://www.facebook.com/ads/library/?id=1899386748086564
 
 ## Script (verbatim)
 The machine heard speech only at 0-3 s and 30-48 s. From 3 s to 30 s the picture shows a man in a light shirt and a dark shirt with Hinglish captions, but the software found no speech there (it measured a music or sound bed at the same level as the voice, gaps at -17.2 dB against speech at -18.2 dB). The captions below are what is on screen; I have not assigned them to a heard voice. The machine second pass produced only noise for this file and was discarded.

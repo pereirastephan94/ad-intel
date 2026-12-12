@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "You eating less, walking more, phir bhi weight stuck hai.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c114",
+    "product": "Weight-loss plan from ₹1800 a month",
+    "one_line": "Two unlabelled women talk on a night balcony about why weight gets stuck (leptin, ghrelin, less movement), then say Fitelo makes a plan from ₹1800 a month.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "row",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

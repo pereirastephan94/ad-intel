@@ -4,8 +4,9 @@
 - Length, shape: 46.1 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: customer testimonial to camera with b-roll, then a presenter offer outro
-- Ads using it: 2, earliest start 2026-10-22, total copies 4; links:
+- Ads using it: 3, earliest start 2026-10-22, total copies 5; links:
   - https://www.facebook.com/ads/library/?id=1637013901394490
+  - https://www.facebook.com/ads/library/?id=1920286686070316
   - https://www.facebook.com/ads/library/?id=1130206799365682
 
 ## Script (verbatim)
