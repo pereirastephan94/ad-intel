@@ -3,17 +3,17 @@
   "snapshot_date": "2026-12-12",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on five days. Atomberg: 114 of about 308 live ads. 30 are the first 30 of all ads in the Library's default order (read 20 Nov 2026; 29 video, 1 image); 30 more came from the all-ads view sorted by relevancy (read 8 Dec; all started 3 to 8 Dec); 7 more from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 23 were already in the sample); 10 more from the video view sorted by relevancy (read 10 Dec; the 10 new ones started 9 or 10 Dec); and 29 more from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 57, of which 1 was already in the sample; all 29 are image or catalogue ads started 3 Mar to 30 Nov 2026); and 8 more from a keyword search for \"you\" in the Library's default order (read 12 Dec; it showed 23, of which 15 were already in the sample; the 8 started 13 Jul to 11 Dec 2026: an exhaust fan video, two Zenova Fresh juicer cards, two more ads on image files already held, and three more ads on videos already held). The all-ads and video views sorted by impressions, highest first, returned no ads; the video-only and image-only views in default order returned none (3 and 9 tries); the image-only views in the relevancy order and sorted by impressions either way returned none (3 tries each), as did the video view sorted by impressions, lowest first (2 tries), and the image-and-meme view in default order (1 try) and in the relevancy order (3 tries); so about 194 Atomberg ads are unseen, most of them videos. Qubo: 90 of about 110 live ads. 30 came from the all-ads view in default order and 12 more from the video view in default order (both read 20 Nov 2026); 13 more came from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 17 were already in the sample); 5 more came from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it listed 18 ads in all, 13 of them already in the sample, so all 18 are in the sample); and 12 more from the video view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 70, of which 18 were already in the sample; the 12 started 16 Nov to 11 Dec, 5 of them heater ads); and 18 more from the image-and-meme view in the relevancy order (read 12 Dec; it showed 30 of about 36, of which 12 were already in the sample; all 18 are Rewards Days Sale image ads started 11 Dec). Qubo's relevancy views (all-ads and video, two tries each), its all-ads view sorted by impressions highest first (two tries), its video view sorted by impressions lowest first, its image-only views (10 tries in default order, twice in each sort) and its other image-and-meme views (default order twice, relevancy once before 12 Dec, impressions lowest first) returned none, and its video view sorted by impressions highest first returned none on 10 Dec before it returned 30 on 11 Dec. So three views sorted by most impressions returned ads, all read 11 Dec (Qubo's 18 sale cards of 12 Dec come from a relevancy view, which says nothing about impressions): Atomberg's 29 new image ads plus the one already held are its 30 most shown image-and-meme ads that day; the 18 image ads Qubo's view listed that day are all in the sample; and Qubo's 12 new videos are among its 30 most shown video ads that day (the other 18 were already held and the crawler did not mark them). All Atomberg's videos come from orders that say nothing about most impressions; the 7 Atomberg and 13 Qubo ads from the lowest-impressions view are among each brand's least shown. Days live are counted to the day each ad was read; an ad read on an earlier day was not checked again. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on five days. Atomberg: 128 of about 308 live ads. 30 are the first 30 of all ads in the Library's default order (read 20 Nov 2026; 29 video, 1 image); 30 more came from the all-ads view sorted by relevancy (read 8 Dec; all started 3 to 8 Dec); 7 more from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 23 were already in the sample); 10 more from the video view sorted by relevancy (read 10 Dec; the 10 new ones started 9 or 10 Dec); and 29 more from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 57, of which 1 was already in the sample; all 29 are image or catalogue ads started 3 Mar to 30 Nov 2026); and 8 more from a keyword search for \"you\" in the Library's default order (read 12 Dec; it showed 23, of which 15 were already in the sample; the 8 started 13 Jul to 11 Dec 2026: an exhaust fan video, two Zenova Fresh juicer cards, two more ads on image files already held, and three more ads on videos already held); and 14 more from a keyword search for \"your\" among video ads in the Library's default order (read 12 Dec; it showed 30 of about 149, of which 16 were already in the sample; the 14 started 2 Jun to 1 Dec 2026: 12 new videos and a second ad on a technician film already held). The all-ads and video views sorted by impressions, highest first, returned no ads; the video-only and image-only views in default order returned none (3 and 9 tries); the image-only views in the relevancy order and sorted by impressions either way returned none (3 tries each), as did the video view sorted by impressions, lowest first (2 tries), and the image-and-meme view in default order (1 try) and in the relevancy order (3 tries), and a keyword search for \"your\" among all ads (1 try, 12 Dec); so about 180 Atomberg ads are unseen, most of them videos. Qubo: 90 of about 110 live ads. 30 came from the all-ads view in default order and 12 more from the video view in default order (both read 20 Nov 2026); 13 more came from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 17 were already in the sample); 5 more came from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it listed 18 ads in all, 13 of them already in the sample, so all 18 are in the sample); and 12 more from the video view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 70, of which 18 were already in the sample; the 12 started 16 Nov to 11 Dec, 5 of them heater ads); and 18 more from the image-and-meme view in the relevancy order (read 12 Dec; it showed 30 of about 36, of which 12 were already in the sample; all 18 are Rewards Days Sale image ads started 11 Dec). Qubo's relevancy views (all-ads and video, two tries each), its all-ads view sorted by impressions highest first (two tries), its video view sorted by impressions lowest first, its image-only views (10 tries in default order, twice in each sort) and its other image-and-meme views (default order twice, relevancy once before 12 Dec, impressions lowest first) returned none, and its video view sorted by impressions highest first returned none on 10 Dec before it returned 30 on 11 Dec. So three views sorted by most impressions returned ads, all read 11 Dec (Qubo's 18 sale cards of 12 Dec come from a relevancy view, which says nothing about impressions): Atomberg's 29 new image ads plus the one already held are its 30 most shown image-and-meme ads that day; the 18 image ads Qubo's view listed that day are all in the sample; and Qubo's 12 new videos are among its 30 most shown video ads that day (the other 18 were already held and the crawler did not mark them). All Atomberg's videos come from orders that say nothing about most impressions; the 7 Atomberg and 13 Qubo ads from the lowest-impressions view are among each brand's least shown. Days live are counted to the day each ad was read; an ad read on an earlier day was not checked again. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "Atomberg's are 114 of about 308 live ads, Qubo's 90 of about 110, read 20 Nov to 12 Dec; only some ads read 11 Dec come from views sorted by most impressions",
+  "sample_short": "Atomberg's are 128 of about 308 live ads, Qubo's 90 of about 110, read 20 Nov to 12 Dec; only some ads read 11 Dec come from views sorted by most impressions",
   "brands": {
    "A": {
     "name": "Atomberg",
     "dir": "research/atomberg",
-    "n": 114,
-    "n_video": 75,
+    "n": 128,
+    "n_video": 89,
     "n_image": 39,
-    "unique_videos": 67,
+    "unique_videos": 79,
     "unclear": {
      "video": 0,
      "image": 0
@@ -55,11 +55,11 @@
    "now_days": 30,
    "small_base": 10
   },
-  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, 8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the next 17 of Atomberg and 13 of Qubo, and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view and the 12 Qubo videos from the video view sorted by impressions, and 12 Dec 2026 for Qubo's 18 sale cards from the image-and-meme view in the relevancy order and Atomberg's 8 ads from a keyword search for \"you\" in the default order (an ad started the day before it was read counts as 1 day live).",
-  "snapshot_note": "Ads were read live on 20 Nov, 8 Dec, 10 Dec, 11 Dec and 12 Dec 2026 (Qubo's 18 sale cards and Atomberg's 8 keyword-search ads); an ad read on an earlier day was not checked again, even when a later view showed it.",
-  "order_note": "Atomberg's videos come from the Library's default and relevancy orders (4 of them, read 12 Dec, from a keyword search for \"you\" in the default order) and, for 7 Atomberg and 13 Qubo ads, impressions lowest first; three views read 11 Dec are sorted by impressions, highest first: Atomberg's 29 and Qubo's 5 new image ads, and Qubo's 12 video ads of that day; Qubo's 18 sale cards come from its image-and-meme view in the relevancy order, read 12 Dec.",
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, 8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the next 17 of Atomberg and 13 of Qubo, and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view and the 12 Qubo videos from the video view sorted by impressions, and 12 Dec 2026 for Qubo's 18 sale cards from the image-and-meme view in the relevancy order and Atomberg's 8 ads from a keyword search for \"you\" and 14 from a search for \"your\" among video ads, both in the default order (an ad started the day before it was read counts as 1 day live).",
+  "snapshot_note": "Ads were read live on 20 Nov, 8 Dec, 10 Dec, 11 Dec and 12 Dec 2026 (Qubo's 18 sale cards and Atomberg's 22 keyword-search ads); an ad read on an earlier day was not checked again, even when a later view showed it.",
+  "order_note": "Atomberg's videos come from the Library's default and relevancy orders (18 of them, read 12 Dec, from keyword searches for \"you\" and \"your\" in the default order) and, for 7 Atomberg and 13 Qubo ads, impressions lowest first; three views read 11 Dec are sorted by impressions, highest first: Atomberg's 29 and Qubo's 5 new image ads, and Qubo's 12 video ads of that day; Qubo's 18 sale cards come from its image-and-meme view in the relevancy order, read 12 Dec.",
   "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; the ads from the lowest-impressions view are among each brand's least shown, and the 11 Dec image-and-meme views and Qubo's 11 Dec video view rank ads by Library impressions, which is reach, not results. Scripts come from each write-up's reading checked against the captions; [?] marks a word that could not be made out, and a script, opening line or frame line holding one is labelled doubtful.",
-  "doubtful_scripts": 108
+  "doubtful_scripts": 119
  },
  "rows": [
   {
@@ -99,15 +99,16 @@
    "label": "Scene or story",
    "medium": "video",
    "A": {
-    "n": 2,
+    "n": 3,
     "share": 1.0,
-    "ideas": 1,
-    "median_days": 73.0,
-    "versions": 3,
+    "ideas": 2,
+    "median_days": 73,
+    "versions": 5,
     "founder": 0,
     "ad_ids": [
      "2607900756305385",
-     "1847305846649162"
+     "1847305846649162",
+     "1424827643175333"
     ]
    },
    "B": {
@@ -123,14 +124,15 @@
      "1503675450757339"
     ]
    },
-   "status": "only_B",
-   "lead": "B",
-   "ratio": null,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.0,
    "evidence": "thin",
    "small_base": true,
    "cards": {
     "A": [
-     "2607900756305385"
+     "2607900756305385",
+     "1424827643175333"
     ],
     "B": [
      "1789087895202463",
@@ -334,19 +336,21 @@
    "label": "Person to camera",
    "medium": "video",
    "A": {
-    "n": 19,
-    "share": 0.2533,
-    "ideas": 13,
+    "n": 21,
+    "share": 0.236,
+    "ideas": 14,
     "median_days": 14,
-    "versions": 26,
+    "versions": 29,
     "founder": 0,
     "ad_ids": [
      "1984592862185202",
      "1087130470664197",
      "1042770985156535",
+     "1117522517412863",
      "1820644579124274",
      "3985465295083487",
      "1100991832415673",
+     "4580509622220135",
      "1443134857996098",
      "1133059369425087",
      "28649458564750381",
@@ -398,9 +402,9 @@
      "1909383953390863"
     ]
    },
-   "status": "even",
-   "lead": null,
-   "ratio": 1.9,
+   "status": "B_lead",
+   "lead": "B",
+   "ratio": 2,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -419,15 +423,16 @@
    "label": "Scene or story",
    "medium": "video",
    "A": {
-    "n": 31,
-    "share": 0.4133,
-    "ideas": 22,
-    "median_days": 34,
-    "versions": 34,
+    "n": 37,
+    "share": 0.4157,
+    "ideas": 27,
+    "median_days": 46,
+    "versions": 43,
     "founder": 0,
     "ad_ids": [
      "1707854647238748",
      "2103045740590870",
+     "2058235642240378",
      "1024253483886747",
      "2386372728528714",
      "794075307105430",
@@ -435,11 +440,16 @@
      "2196136394504676",
      "1246300528558883",
      "982554518140882",
+     "4622836738034156",
+     "1540833007086177",
+     "1063457089567212",
      "1090290693943316",
      "2607900756305385",
      "1847305846649162",
+     "1785341275947810",
      "985790447890966",
      "903369339373221",
+     "1424827643175333",
      "1753637709267652",
      "1657983009011783",
      "1821826982190361",
@@ -485,7 +495,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.59,
+   "ratio": 1.6,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -504,11 +514,11 @@
    "label": "Product or app demo",
    "medium": "video",
    "A": {
-    "n": 21,
-    "share": 0.28,
-    "ideas": 14,
-    "median_days": 1,
-    "versions": 24,
+    "n": 26,
+    "share": 0.2921,
+    "ideas": 18,
+    "median_days": 13.5,
+    "versions": 31,
     "founder": 0,
     "ad_ids": [
      "962040276504976",
@@ -517,9 +527,14 @@
      "1985720855406501",
      "2233034374286141",
      "28024802573817859",
+     "2183846322173122",
+     "1664902491904110",
      "1393478602160610",
+     "1470993575131521",
+     "2132254627390386",
      "1448549386633875",
      "1771966834102683",
+     "2040115793315626",
      "1716525729972457",
      "1092527247145312",
      "1559234352715591",
@@ -554,7 +569,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.89,
+   "ratio": 1.97,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -573,13 +588,14 @@
    "label": "Text and motion",
    "medium": "video",
    "A": {
-    "n": 4,
-    "share": 0.0533,
-    "ideas": 1,
-    "median_days": 2.5,
-    "versions": 4,
+    "n": 5,
+    "share": 0.0562,
+    "ideas": 2,
+    "median_days": 4,
+    "versions": 5,
     "founder": 0,
     "ad_ids": [
+     "1640994004224405",
      "2412974019530909",
      "1687402423176618",
      "2047862752568435",
@@ -602,13 +618,14 @@
      "1457136399076624"
     ]
    },
-   "status": "B_lead",
-   "lead": "B",
-   "ratio": 2,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.98,
    "evidence": "moderate",
    "small_base": false,
    "cards": {
     "A": [
+     "1640994004224405",
      "2412974019530909"
     ],
     "B": [
@@ -813,10 +830,10 @@
   ],
   "brands": {
    "A": {
-    "n": 4,
-    "n_video": 2,
+    "n": 5,
+    "n_video": 3,
     "n_image": 2,
-    "ideas": 2
+    "ideas": 3
    },
    "B": {
     "n": 19,
@@ -829,14 +846,14 @@
  "products": {
   "counts": {
    "A": {
-    "mixer_grinder": 32,
-    "water_purifier": 32,
-    "ceiling_fan": 9,
-    "pedestal_fan": 8,
+    "water_purifier": 37,
+    "mixer_grinder": 35,
+    "ceiling_fan": 11,
+    "pedestal_fan": 11,
     "hand_blender": 7,
     "cold_press_juicer": 7,
     "nutri_blender": 6,
-    "smart_lock": 4,
+    "smart_lock": 5,
     "wall_fan": 4,
     "exhaust_fan": 3,
     "catalogue_card": 2
@@ -879,17 +896,17 @@
    "A": [
     {
      "key": "smart_lock",
-     "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, \"5 Stainless Steel Bolt\", 2 year warranty; ₹14,999 (list ₹25,000) on 11 Dec, EMI from ₹1,667 a month; free installation. No \"5 deadbolts\" on the lock pages. Azhero and Cypheo Elite also listed",
+     "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, \"5 Stainless Steel Bolt\", 2 year warranty; ₹14,999 (list ₹25,000) on 11 and 12 Dec, EMI from ₹1,667 a month; free installation. No \"5 deadbolts\" on the lock pages. Azhero and Cypheo Elite also listed",
      "url": "https://atomberg.com/smart-lock-sl-1"
     },
     {
      "key": "water_purifier",
-     "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"TDS-Based Filtration\"; \"2-year No Service Cost warranty\"; \"No fixed AMC after warranty. Pay only when parts actually need replacement\"; a Join Live Demo button; ₹18,999 (list ₹27,999) on 11 Dec. No service-pincode count",
+     "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"4 Modes | TDS-Based Filtration\"; the FAQ: below 300 mg/litre TDS the Adaptive Flow Mode purifies by UF and UV, not RO; \"2-year No Service Cost warranty\"; \"No fixed AMC after warranty. Pay only when parts actually need replacement\" (8 Dec); a Join Live Demo button; ₹18,999 (list ₹27,999) on 11 and 12 Dec, ₹17,999 on 8 Dec. No service-pincode count",
      "url": "https://atomberg.com/products/intellon-waterpurifier"
     },
     {
      "key": "mixer_grinder",
-     "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration), a Join Demo button; ₹7,399 (list ₹11,999) on 11 Dec; the Zenova Fresh juicer mixer at ₹6,999 (list ₹10,999) on 12 Dec, Coarse Mode \"for Silbatta-like Texture\", no line on seeds or bitterness",
+     "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration), a Join Demo button; ₹7,399 (list ₹11,999) on 11 Dec; the Zenova Fresh juicer mixer at ₹6,999 (list ₹10,999) on 12 Dec, Coarse Mode \"for Silbatta-like Texture\", no line on seeds or bitterness; the Zenova Flex blender mixer grinder (5 jars with Blend & Carry jars and three lids) at ₹7,399 (list ₹11,999) on 12 Dec, no \"18,000 rpm\" in the page text",
      "url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode"
     },
     {
@@ -904,12 +921,12 @@
     },
     {
      "key": "ceiling_fan",
-     "claim": "\"Save Up to 65% on Electricity\", a BEE 5-star motor; fan tiles say up to ₹1,500 a year; fans from ₹3,599. No \"3 times longer on an inverter\"",
+     "claim": "\"Save Up to 65% on Electricity\", a BEE 5-star motor; fan tiles say up to ₹1,500 a year; fans from ₹3,599. On 12 Dec the Renesa Prime ₹3,949 with remote, \"Saves Up To ₹1500/Year\"; the Aris Contour ₹7,099 (list ₹12,300), \"Silent Operation\" at under 50 dB. No \"3 times longer on an inverter\"",
      "url": "https://atomberg.com/collections/atomberg-ceiling-fans"
     },
     {
      "key": "pedestal_fan",
-     "claim": "The Renesa pedestal fan: \"up to 65% less energy compared to regular fans\", 35W, 1500 RPM, remote; ₹3,799. No ₹400 saving on the page",
+     "claim": "The Renesa pedestal fan: \"up to 65% less energy compared to regular fans\", 35W, 1500 RPM, remote; Midnight Black and Snow White, both ₹3,799 (list ₹6,700) on 12 Dec. No ₹400 saving, no 2x on an inverter and no 90 degree swing or 45 degree tilt in the page text",
      "url": "https://atomberg.com/collections/pedestal-fans"
     },
     {
@@ -985,8 +1002,8 @@
  "lean": {
   "A": {
    "all": {
-    "n": 114,
-    "ideas_total": 79,
+    "n": 128,
+    "ideas_total": 90,
     "top": [
      {
       "n": 3,
@@ -1105,34 +1122,35 @@
      }
     ],
     "concentration": {
-     "top1": 0.0263,
-     "top3": 0.0526,
+     "top1": 0.0234,
+     "top3": 0.0469,
      "top1_n": 3,
      "top3_n": 6
     },
     "series": [
      {
-      "n": 12,
-      "versions": 13,
+      "n": 15,
+      "versions": 17,
       "longest_days": 168,
       "products": [
        "pedestal_fan",
        "wall_fan"
       ],
       "cities": 0,
-      "ideas": 7,
-      "score": 20.1,
+      "ideas": 9,
+      "score": 23.6,
       "lead_ad": "1324690546431376",
       "rows": {
-       "V1": 5,
-       "V2": 7
+       "V2": 10,
+       "V1": 5
       },
       "media": {
-       "video": 12
+       "video": 15
       },
       "name": "Saving line on pedestal and wall fans",
-      "note": "Twelve fan ads (eight pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026.",
+      "note": "Fifteen fan ads (eleven pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026, and the three monsoon pedestal films of 14 August and 8 September give it on the end card, never aloud.",
       "ad_ids": [
+       "1063457089567212",
        "1087130470664197",
        "1090290693943316",
        "1110042225397916",
@@ -1140,13 +1158,15 @@
        "1480962217329995",
        "1486010713665550",
        "1513899883925813",
+       "1540833007086177",
        "1838029863936128",
        "2227837814497192",
        "2440848363118987",
        "2620132648428677",
+       "4622836738034156",
        "982554518140882"
       ],
-      "share": 0.1053
+      "share": 0.1172
      },
      {
       "n": 9,
@@ -1179,37 +1199,69 @@
        "3306463139525661",
        "4505043589707988"
       ],
-      "share": 0.0789
+      "share": 0.0703
      },
      {
-      "n": 5,
-      "versions": 7,
+      "n": 6,
+      "versions": 9,
       "longest_days": 242,
       "products": [
        "water_purifier"
       ],
       "cities": 0,
       "ideas": 4,
-      "score": 14.07,
+      "score": 15.57,
       "lead_ad": "962040276504976",
       "rows": {
-       "V1": 3,
+       "V1": 4,
        "V2": 1,
        "V3": 1
       },
       "media": {
-       "video": 5
+       "video": 6
       },
       "name": "Technician and AMC trust (Intellon)",
-      "note": "Five Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; the newest (2 December 2026) plays the technician as a comic ex.",
+      "note": "Six Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; the newest (2 December 2026) plays the technician as a comic ex.",
       "ad_ids": [
        "1769808607610025",
        "1820644579124274",
        "2857852751252677",
        "28649458564750381",
+       "4580509622220135",
        "962040276504976"
       ],
-      "share": 0.0439
+      "share": 0.0469
+     },
+     {
+      "n": 5,
+      "versions": 5,
+      "longest_days": 214,
+      "products": [
+       "ceiling_fan"
+      ],
+      "cities": 0,
+      "ideas": 5,
+      "score": 12.13,
+      "lead_ad": "1707854647238748",
+      "rows": {
+       "V3": 1,
+       "I2": 1,
+       "V2": 3
+      },
+      "media": {
+       "video": 4,
+       "image": 1
+      },
+      "name": "₹1,500 a year on ceiling fans",
+      "note": "Five ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box, headline and ad text: on a fan catalogue card of 30 November 2026 under a picture of an exhaust fan, and in the text of the Malayalam Renesa Prime skit, whose captions give no figure.",
+      "ad_ids": [
+       "1322308182660958",
+       "1700453278334466",
+       "1707854647238748",
+       "1785341275947810",
+       "903369339373221"
+      ],
+      "share": 0.0391
      },
      {
       "n": 4,
@@ -1237,7 +1289,7 @@
        "3306463139525661",
        "3826703214143772"
       ],
-      "share": 0.0351
+      "share": 0.0312
      },
      {
       "n": 3,
@@ -1264,7 +1316,7 @@
        "2103045740590870",
        "985790447890966"
       ],
-      "share": 0.0263
+      "share": 0.0234
      },
      {
       "n": 7,
@@ -1298,66 +1350,37 @@
        "1691521475936945",
        "1838588890592279"
       ],
-      "share": 0.0614
+      "share": 0.0547
      },
      {
-      "n": 4,
-      "versions": 4,
-      "longest_days": 214,
-      "products": [
-       "ceiling_fan"
-      ],
-      "cities": 0,
-      "ideas": 4,
-      "score": 11.13,
-      "lead_ad": "1707854647238748",
-      "rows": {
-       "V3": 1,
-       "I2": 1,
-       "V2": 2
-      },
-      "media": {
-       "video": 3,
-       "image": 1
-      },
-      "name": "₹1,500 a year on ceiling fans",
-      "note": "Four ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box, headline and, on a fan catalogue card of 30 November 2026, ad text under a picture of an exhaust fan.",
-      "ad_ids": [
-       "1322308182660958",
-       "1700453278334466",
-       "1707854647238748",
-       "903369339373221"
-      ],
-      "share": 0.0351
-     },
-     {
-      "n": 5,
-      "versions": 5,
+      "n": 6,
+      "versions": 6,
       "longest_days": 110,
       "products": [
        "mixer_grinder"
       ],
       "cities": 0,
-      "ideas": 4,
-      "score": 8.67,
+      "ideas": 5,
+      "score": 9.67,
       "lead_ad": "1976667336337869",
       "rows": {
        "V1": 1,
-       "V3": 4
+       "V3": 5
       },
       "media": {
-       "video": 5
+       "video": 6
       },
       "name": "Zenova regional demo set",
-      "note": "Five mixer ads with one headline and one long ad text, started 2 to 10 August 2026; four in Tamil or Telugu, none with a price.",
+      "note": "Six mixer ads with one headline and one long ad text: five started 2 to 10 August 2026, four of them in Tamil or Telugu, and a Malayalam sadya film on 17 September; none with a price.",
       "ad_ids": [
        "1042770985156535",
+       "1664902491904110",
        "1976667336337869",
        "1985720855406501",
        "2233034374286141",
        "28024802573817859"
       ],
-      "share": 0.0439
+      "share": 0.0469
      },
      {
       "n": 8,
@@ -1390,7 +1413,35 @@
        "29528257043534372",
        "4724666681137937"
       ],
-      "share": 0.0702
+      "share": 0.0625
+     },
+     {
+      "n": 4,
+      "versions": 6,
+      "longest_days": 94,
+      "products": [
+       "water_purifier"
+      ],
+      "cities": 0,
+      "ideas": 3,
+      "score": 8.13,
+      "lead_ad": "2183846322173122",
+      "rows": {
+       "V1": 3,
+       "V3": 1
+      },
+      "media": {
+       "video": 4
+      },
+      "name": "One filter cutaway, pay for the part (Intellon)",
+      "note": "Three Intellon videos, run as four ads, reuse one filter-housing cutaway: the technician film, a man unboxing it as \"not a normal RO\" (2 years, then pay only for the failed part) and a Telugu clip that ends on \"Pay for only what needs replacing\".",
+      "ad_ids": [
+       "1117522517412863",
+       "2183846322173122",
+       "28649458564750381",
+       "4580509622220135"
+      ],
+      "share": 0.0312
      },
      {
       "n": 2,
@@ -1415,7 +1466,32 @@
        "1246300528558883",
        "2196136394504676"
       ],
-      "share": 0.0175
+      "share": 0.0156
+     },
+     {
+      "n": 2,
+      "versions": 3,
+      "longest_days": 120,
+      "products": [
+       "pedestal_fan"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 6.5,
+      "lead_ad": "4622836738034156",
+      "rows": {
+       "V2": 2
+      },
+      "media": {
+       "video": 2
+      },
+      "name": "Monsoon couple skit, cut two ways",
+      "note": "One pedestal fan skit in two cuts, both started 14 August 2026 on one text: one opens on the sofa, one on the balcony, and the rundown after the skit repeats word for word. A phone screen in both lists the fan at ₹3629; the site says ₹3,799.",
+      "ad_ids": [
+       "1540833007086177",
+       "4622836738034156"
+      ],
+      "share": 0.0156
      },
      {
       "n": 6,
@@ -1445,7 +1521,7 @@
        "2647846785717110",
        "3692540840911606"
       ],
-      "share": 0.0526
+      "share": 0.0469
      },
      {
       "n": 3,
@@ -1473,7 +1549,7 @@
        "1515037817397216",
        "4159987167465028"
       ],
-      "share": 0.0263
+      "share": 0.0234
      },
      {
       "n": 3,
@@ -1499,7 +1575,7 @@
        "1697685665383179",
        "1740918924118283"
       ],
-      "share": 0.0263
+      "share": 0.0234
      },
      {
       "n": 2,
@@ -1524,13 +1600,13 @@
        "1009041048203246",
        "973756478770684"
       ],
-      "share": 0.0175
+      "share": 0.0156
      }
     ]
    },
    "focus": {
-    "n": 4,
-    "ideas_total": 2,
+    "n": 5,
+    "ideas_total": 3,
     "top": [
      {
       "n": 2,
@@ -1577,287 +1653,42 @@
        "2416326155874013",
        "1812135203416995"
       ]
+     },
+     {
+      "n": 1,
+      "versions": 2,
+      "longest_days": 45,
+      "products": [
+       "smart_lock"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 3.0,
+      "lead_ad": "1424827643175333",
+      "rows": {
+       "V2": 1
+      },
+      "media": {
+       "video": 1
+      },
+      "idea": "AT-c85",
+      "ad_ids": [
+       "1424827643175333"
+      ]
      }
     ],
     "concentration": {
-     "top1": 0.5,
+     "top1": 0.4,
      "top3": 1.0,
      "top1_n": 2,
-     "top3_n": 4
+     "top3_n": 5
     },
     "series": []
    },
    "by_product": {
-    "mixer_grinder": {
-     "n": 32,
-     "ideas_total": 20,
-     "top": [
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 283,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 10.43,
-       "lead_ad": "1290968476423703",
-       "rows": {
-        "I3": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "AT-c61",
-       "ad_ids": [
-        "1290968476423703"
-       ]
-      },
-      {
-       "n": 2,
-       "versions": 3,
-       "longest_days": 233,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 10.27,
-       "lead_ad": "1815499553189360",
-       "rows": {
-        "I2": 2
-       },
-       "media": {
-        "image": 2
-       },
-       "idea": "AT-c58",
-       "ad_ids": [
-        "1815499553189360",
-        "1130728039370399"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 183,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 7.1,
-       "lead_ad": "3826703214143772",
-       "rows": {
-        "I2": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "AT-c55",
-       "ad_ids": [
-        "3826703214143772"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 183,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 7.1,
-       "lead_ad": "2229400957872551",
-       "rows": {
-        "I2": 1
-       },
-       "media": {
-        "image": 1
-       },
-       "idea": "AT-c56",
-       "ad_ids": [
-        "2229400957872551"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 178,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 6.93,
-       "lead_ad": "1024253483886747",
-       "rows": {
-        "V2": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c25",
-       "ad_ids": [
-        "1024253483886747"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 0.0312,
-      "top3": 0.125,
-      "top1_n": 1,
-      "top3_n": 4
-     },
-     "series": [
-      {
-       "n": 5,
-       "versions": 5,
-       "longest_days": 110,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 4,
-       "score": 8.67,
-       "lead_ad": "1976667336337869",
-       "rows": {
-        "V1": 1,
-        "V3": 4
-       },
-       "media": {
-        "video": 5
-       },
-       "name": "Zenova regional demo set",
-       "note": "Five mixer ads with one headline and one long ad text, started 2 to 10 August 2026; four in Tamil or Telugu, none with a price.",
-       "ad_ids": [
-        "1042770985156535",
-        "1976667336337869",
-        "1985720855406501",
-        "2233034374286141",
-        "28024802573817859"
-       ],
-       "share": 0.1562
-      },
-      {
-       "n": 8,
-       "versions": 8,
-       "longest_days": 4,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 3,
-       "score": 8.13,
-       "lead_ad": "1056682517458166",
-       "rows": {
-        "V2": 3,
-        "V3": 3,
-        "V1": 2
-       },
-       "media": {
-        "video": 8
-       },
-       "name": "Zenova December set",
-       "note": "Eight mixer ads on one ad text and one headline, started 4 and 8 December 2026: a chutney film in three cuts, a man and his old 1000 W mixer in two, a Diwali clean-up skit in three.",
-       "ad_ids": [
-        "1056682517458166",
-        "1153564520868595",
-        "1164191323007732",
-        "1204283752273376",
-        "1795840945050719",
-        "2489411161591082",
-        "29528257043534372",
-        "4724666681137937"
-       ],
-       "share": 0.25
-      },
-      {
-       "n": 2,
-       "versions": 2,
-       "longest_days": 183,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 2,
-       "score": 8.1,
-       "lead_ad": "2229400957872551",
-       "rows": {
-        "I2": 2
-       },
-       "media": {
-        "image": 2
-       },
-       "name": "Live demo invitations",
-       "note": "Four catalogue cards invite viewers to a live online demo, two for the mixer grinder and two for the Intellon; no card gives a time.",
-       "ad_ids": [
-        "2229400957872551",
-        "3826703214143772"
-       ],
-       "share": 0.0625
-      },
-      {
-       "n": 6,
-       "versions": 6,
-       "longest_days": 1,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 2,
-       "score": 6.03,
-       "lead_ad": "1494601506115953",
-       "rows": {
-        "V2": 3,
-        "V3": 3
-       },
-       "media": {
-        "video": 6
-       },
-       "name": "Rishta skit and showroom presenter (Zenova)",
-       "note": "Six mixer ads started 9 December 2026 under the same headline and collection page: a rishta skit and a showroom presenter, three cuts each, both saying 550 W and that watts are not what matters.",
-       "ad_ids": [
-        "1494601506115953",
-        "1589347576554298",
-        "1754539192680425",
-        "2156801711636525",
-        "2647846785717110",
-        "3692540840911606"
-       ],
-       "share": 0.1875
-      },
-      {
-       "n": 2,
-       "versions": 2,
-       "longest_days": 29,
-       "products": [
-        "mixer_grinder"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 2.97,
-       "lead_ad": "973756478770684",
-       "rows": {
-        "I2": 2
-       },
-       "media": {
-        "image": 2
-       },
-       "name": "Zenova Fresh juice cards",
-       "note": "One card in two shapes, started 13 and 14 November 2026: \"No Seeds Crushed\" over a black Zenova Fresh jar, 4:5 with a badge and 9:16 with plain text; one ad has filled text, one placeholders.",
-       "ad_ids": [
-        "1009041048203246",
-        "973756478770684"
-       ],
-       "share": 0.0625
-      }
-     ]
-    },
     "water_purifier": {
-     "n": 32,
-     "ideas_total": 22,
+     "n": 37,
+     "ideas_total": 26,
      "top": [
       {
        "n": 3,
@@ -1975,8 +1806,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.0938,
-      "top3": 0.2188,
+      "top1": 0.0811,
+      "top3": 0.1892,
       "top1_n": 3,
       "top3_n": 7
      },
@@ -2012,37 +1843,38 @@
         "3306463139525661",
         "4505043589707988"
        ],
-       "share": 0.2812
+       "share": 0.2432
       },
       {
-       "n": 5,
-       "versions": 7,
+       "n": 6,
+       "versions": 9,
        "longest_days": 242,
        "products": [
         "water_purifier"
        ],
        "cities": 0,
        "ideas": 4,
-       "score": 14.07,
+       "score": 15.57,
        "lead_ad": "962040276504976",
        "rows": {
-        "V1": 3,
+        "V1": 4,
         "V2": 1,
         "V3": 1
        },
        "media": {
-        "video": 5
+        "video": 6
        },
        "name": "Technician and AMC trust (Intellon)",
-       "note": "Five Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; the newest (2 December 2026) plays the technician as a comic ex.",
+       "note": "Six Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; the newest (2 December 2026) plays the technician as a comic ex.",
        "ad_ids": [
         "1769808607610025",
         "1820644579124274",
         "2857852751252677",
         "28649458564750381",
+        "4580509622220135",
         "962040276504976"
        ],
-       "share": 0.1562
+       "share": 0.1622
       },
       {
        "n": 2,
@@ -2067,7 +1899,35 @@
         "2103045740590870",
         "985790447890966"
        ],
-       "share": 0.0625
+       "share": 0.0541
+      },
+      {
+       "n": 4,
+       "versions": 6,
+       "longest_days": 94,
+       "products": [
+        "water_purifier"
+       ],
+       "cities": 0,
+       "ideas": 3,
+       "score": 8.13,
+       "lead_ad": "2183846322173122",
+       "rows": {
+        "V1": 3,
+        "V3": 1
+       },
+       "media": {
+        "video": 4
+       },
+       "name": "One filter cutaway, pay for the part (Intellon)",
+       "note": "Three Intellon videos, run as four ads, reuse one filter-housing cutaway: the technician film, a man unboxing it as \"not a normal RO\" (2 years, then pay only for the failed part) and a Telugu clip that ends on \"Pay for only what needs replacing\".",
+       "ad_ids": [
+        "1117522517412863",
+        "2183846322173122",
+        "28649458564750381",
+        "4580509622220135"
+       ],
+       "share": 0.1081
       },
       {
        "n": 2,
@@ -2092,13 +1952,281 @@
         "1658006098825217",
         "3306463139525661"
        ],
-       "share": 0.0625
+       "share": 0.0541
+      }
+     ]
+    },
+    "mixer_grinder": {
+     "n": 35,
+     "ideas_total": 22,
+     "top": [
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 283,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 10.43,
+       "lead_ad": "1290968476423703",
+       "rows": {
+        "I3": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c61",
+       "ad_ids": [
+        "1290968476423703"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 233,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 10.27,
+       "lead_ad": "1815499553189360",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "idea": "AT-c58",
+       "ad_ids": [
+        "1815499553189360",
+        "1130728039370399"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 183,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 7.1,
+       "lead_ad": "3826703214143772",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c55",
+       "ad_ids": [
+        "3826703214143772"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 183,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 7.1,
+       "lead_ad": "2229400957872551",
+       "rows": {
+        "I2": 1
+       },
+       "media": {
+        "image": 1
+       },
+       "idea": "AT-c56",
+       "ad_ids": [
+        "2229400957872551"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 178,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.93,
+       "lead_ad": "1024253483886747",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c25",
+       "ad_ids": [
+        "1024253483886747"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.0286,
+      "top3": 0.1143,
+      "top1_n": 1,
+      "top3_n": 4
+     },
+     "series": [
+      {
+       "n": 6,
+       "versions": 6,
+       "longest_days": 110,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 5,
+       "score": 9.67,
+       "lead_ad": "1976667336337869",
+       "rows": {
+        "V1": 1,
+        "V3": 5
+       },
+       "media": {
+        "video": 6
+       },
+       "name": "Zenova regional demo set",
+       "note": "Six mixer ads with one headline and one long ad text: five started 2 to 10 August 2026, four of them in Tamil or Telugu, and a Malayalam sadya film on 17 September; none with a price.",
+       "ad_ids": [
+        "1042770985156535",
+        "1664902491904110",
+        "1976667336337869",
+        "1985720855406501",
+        "2233034374286141",
+        "28024802573817859"
+       ],
+       "share": 0.1714
+      },
+      {
+       "n": 8,
+       "versions": 8,
+       "longest_days": 4,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 3,
+       "score": 8.13,
+       "lead_ad": "1056682517458166",
+       "rows": {
+        "V2": 3,
+        "V3": 3,
+        "V1": 2
+       },
+       "media": {
+        "video": 8
+       },
+       "name": "Zenova December set",
+       "note": "Eight mixer ads on one ad text and one headline, started 4 and 8 December 2026: a chutney film in three cuts, a man and his old 1000 W mixer in two, a Diwali clean-up skit in three.",
+       "ad_ids": [
+        "1056682517458166",
+        "1153564520868595",
+        "1164191323007732",
+        "1204283752273376",
+        "1795840945050719",
+        "2489411161591082",
+        "29528257043534372",
+        "4724666681137937"
+       ],
+       "share": 0.2286
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 183,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 8.1,
+       "lead_ad": "2229400957872551",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "name": "Live demo invitations",
+       "note": "Four catalogue cards invite viewers to a live online demo, two for the mixer grinder and two for the Intellon; no card gives a time.",
+       "ad_ids": [
+        "2229400957872551",
+        "3826703214143772"
+       ],
+       "share": 0.0571
+      },
+      {
+       "n": 6,
+       "versions": 6,
+       "longest_days": 1,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 2,
+       "score": 6.03,
+       "lead_ad": "1494601506115953",
+       "rows": {
+        "V2": 3,
+        "V3": 3
+       },
+       "media": {
+        "video": 6
+       },
+       "name": "Rishta skit and showroom presenter (Zenova)",
+       "note": "Six mixer ads started 9 December 2026 under the same headline and collection page: a rishta skit and a showroom presenter, three cuts each, both saying 550 W and that watts are not what matters.",
+       "ad_ids": [
+        "1494601506115953",
+        "1589347576554298",
+        "1754539192680425",
+        "2156801711636525",
+        "2647846785717110",
+        "3692540840911606"
+       ],
+       "share": 0.1714
+      },
+      {
+       "n": 2,
+       "versions": 2,
+       "longest_days": 29,
+       "products": [
+        "mixer_grinder"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.97,
+       "lead_ad": "973756478770684",
+       "rows": {
+        "I2": 2
+       },
+       "media": {
+        "image": 2
+       },
+       "name": "Zenova Fresh juice cards",
+       "note": "One card in two shapes, started 13 and 14 November 2026: \"No Seeds Crushed\" over a black Zenova Fresh jar, 4:5 with a badge and 9:16 with plain text; one ad has filled text, one placeholders.",
+       "ad_ids": [
+        "1009041048203246",
+        "973756478770684"
+       ],
+       "share": 0.0571
       }
      ]
     },
     "ceiling_fan": {
-     "n": 9,
-     "ideas_total": 7,
+     "n": 11,
+     "ideas_total": 9,
      "top": [
       {
        "n": 1,
@@ -2142,6 +2270,28 @@
        "idea": "AT-c06",
        "ad_ids": [
         "1322308182660958"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 68,
+       "products": [
+        "ceiling_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 3.27,
+       "lead_ad": "1785341275947810",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "AT-c86",
+       "ad_ids": [
+        "1785341275947810"
        ]
       },
       {
@@ -2189,72 +2339,51 @@
         "1448549386633875",
         "1771966834102683"
        ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 46,
-       "products": [
-        "ceiling_fan"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 2.53,
-       "lead_ad": "903369339373221",
-       "rows": {
-        "V2": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c05",
-       "ad_ids": [
-        "903369339373221"
-       ]
       }
      ],
      "concentration": {
-      "top1": 0.1111,
-      "top3": 0.4444,
+      "top1": 0.0909,
+      "top3": 0.2727,
       "top1_n": 1,
-      "top3_n": 4
+      "top3_n": 3
      },
      "series": [
       {
-       "n": 4,
-       "versions": 4,
+       "n": 5,
+       "versions": 5,
        "longest_days": 214,
        "products": [
         "ceiling_fan"
        ],
        "cities": 0,
-       "ideas": 4,
-       "score": 11.13,
+       "ideas": 5,
+       "score": 12.13,
        "lead_ad": "1707854647238748",
        "rows": {
         "V3": 1,
         "I2": 1,
-        "V2": 2
+        "V2": 3
        },
        "media": {
-        "video": 3,
+        "video": 4,
         "image": 1
        },
        "name": "₹1,500 a year on ceiling fans",
-       "note": "Four ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box, headline and, on a fan catalogue card of 30 November 2026, ad text under a picture of an exhaust fan.",
+       "note": "Five ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box, headline and ad text: on a fan catalogue card of 30 November 2026 under a picture of an exhaust fan, and in the text of the Malayalam Renesa Prime skit, whose captions give no figure.",
        "ad_ids": [
         "1322308182660958",
         "1700453278334466",
         "1707854647238748",
+        "1785341275947810",
         "903369339373221"
        ],
-       "share": 0.4444
+       "share": 0.4545
       }
      ]
     },
     "pedestal_fan": {
-     "n": 8,
-     "ideas_total": 5,
+     "n": 11,
+     "ideas_total": 7,
      "top": [
       {
        "n": 1,
@@ -2276,6 +2405,29 @@
        "idea": "AT-c08",
        "ad_ids": [
         "1324690546431376"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 120,
+       "products": [
+        "pedestal_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.5,
+       "lead_ad": "4622836738034156",
+       "rows": {
+        "V2": 2
+       },
+       "media": {
+        "video": 2
+       },
+       "idea": "AT-c80",
+       "ad_ids": [
+        "4622836738034156",
+        "1540833007086177"
        ]
       },
       {
@@ -2328,86 +2480,92 @@
       {
        "n": 1,
        "versions": 1,
-       "longest_days": 88,
+       "longest_days": 95,
        "products": [
         "pedestal_fan"
        ],
        "cities": 0,
        "ideas": 1,
-       "score": 3.93,
-       "lead_ad": "1090290693943316",
+       "score": 4.17,
+       "lead_ad": "1063457089567212",
        "rows": {
         "V2": 1
        },
        "media": {
         "video": 1
        },
-       "idea": "AT-c07",
+       "idea": "AT-c82",
        "ad_ids": [
-        "1090290693943316"
-       ]
-      },
-      {
-       "n": 1,
-       "versions": 1,
-       "longest_days": 4,
-       "products": [
-        "pedestal_fan"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 1.13,
-       "lead_ad": "2440848363118987",
-       "rows": {
-        "V2": 1
-       },
-       "media": {
-        "video": 1
-       },
-       "idea": "AT-c45",
-       "ad_ids": [
-        "2440848363118987"
+        "1063457089567212"
        ]
       }
      ],
      "concentration": {
-      "top1": 0.125,
-      "top3": 0.75,
+      "top1": 0.0909,
+      "top3": 0.6364,
       "top1_n": 1,
-      "top3_n": 6
+      "top3_n": 7
      },
      "series": [
       {
-       "n": 8,
-       "versions": 9,
+       "n": 11,
+       "versions": 13,
        "longest_days": 168,
        "products": [
         "pedestal_fan"
        ],
        "cities": 0,
-       "ideas": 5,
-       "score": 14.1,
+       "ideas": 7,
+       "score": 17.6,
        "lead_ad": "1324690546431376",
        "rows": {
-        "V1": 5,
-        "V2": 3
+        "V2": 6,
+        "V1": 5
        },
        "media": {
-        "video": 8
+        "video": 11
        },
        "name": "Saving line on pedestal and wall fans",
-       "note": "Twelve fan ads (eight pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026.",
+       "note": "Fifteen fan ads (eleven pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026, and the three monsoon pedestal films of 14 August and 8 September give it on the end card, never aloud.",
        "ad_ids": [
+        "1063457089567212",
         "1087130470664197",
         "1090290693943316",
         "1324690546431376",
         "1486010713665550",
         "1513899883925813",
+        "1540833007086177",
         "1838029863936128",
         "2227837814497192",
-        "2440848363118987"
+        "2440848363118987",
+        "4622836738034156"
        ],
        "share": 1.0
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 120,
+       "products": [
+        "pedestal_fan"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 6.5,
+       "lead_ad": "4622836738034156",
+       "rows": {
+        "V2": 2
+       },
+       "media": {
+        "video": 2
+       },
+       "name": "Monsoon couple skit, cut two ways",
+       "note": "One pedestal fan skit in two cuts, both started 14 August 2026 on one text: one opens on the sofa, one on the balcony, and the rundown after the skit repeats word for word. A phone screen in both lists the fan at ₹3629; the site says ₹3,799.",
+       "ad_ids": [
+        "1540833007086177",
+        "4622836738034156"
+       ],
+       "share": 0.1818
       }
      ]
     },
@@ -2951,7 +3109,7 @@
         "video": 4
        },
        "name": "Saving line on pedestal and wall fans",
-       "note": "Twelve fan ads (eight pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026.",
+       "note": "Fifteen fan ads (eleven pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026, and the three monsoon pedestal films of 14 August and 8 September give it on the end card, never aloud.",
        "ad_ids": [
         "1110042225397916",
         "1480962217329995",
@@ -4845,7 +5003,18 @@
    "AT-c76": "Intellon, \"Stuck With Us for All the Right Reasons.\"",
    "AT-c77": "Fan catalogue, white exhaust fan under ceiling-fan copy",
    "AT-c78": "Mural bathroom, \"That's why I love the Atomberg exhaust fan\"",
-   "AT-c79": "Zenova Fresh, \"You deserve better juice, not bitter juice\""
+   "AT-c79": "Zenova Fresh, \"You deserve better juice, not bitter juice\"",
+   "AT-c80": "Monsoon couple skit, \"Baby, baahar kitni baarish ho rahi hai?\"",
+   "AT-c81": "\"Your water quality can depend on where you live in Bengaluru\"",
+   "AT-c82": "\"This literally follows me wherever I go\" (Tamil voice, English captions)",
+   "AT-c83": "New bride films a reel, the Intellon adjusts to a water change",
+   "AT-c84": "Zenova Flex blender mixer grinder, hands-only demo",
+   "AT-c85": "\"Chabi kahan kahan chupate ho?\" smart lock",
+   "AT-c86": "\"This fan has no cooling\" (Malayalam)",
+   "AT-c87": "Aris Contour, \"My day changes every few hours\"",
+   "AT-c88": "Kerala sadya and a red Zenova in Coarse Mode (Malayalam)",
+   "AT-c89": "\"Yeh normal RO nahi, adaptive RO hai\" unboxing",
+   "AT-c90": "Telugu home-channel clip, then \"Pay for only what needs replacing\""
   },
   "B": {
    "QB-c01": "Woman reviews the Video Doorbell Pro",
@@ -4912,10 +5081,12 @@
   "recut_points": 2,
   "small_base": 10
  },
- "table_stakes": [],
+ "table_stakes": [
+  "V2"
+ ],
  "now": {
   "A": {
-   "n": 55,
+   "n": 57,
    "ad_ids": [
     "2047862752568435",
     "1709760933914217",
@@ -4960,6 +5131,7 @@
     "1486010713665550",
     "1716525729972457",
     "2857852751252677",
+    "2040115793315626",
     "1155894097412500",
     "1700453278334466",
     "2412974019530909",
@@ -4971,12 +5143,13 @@
     "1009041048203246",
     "1130728039370399",
     "973756478770684",
+    "2132254627390386",
     "1133059369425087"
    ],
    "by_row": {
     "V4": 4,
     "V2": 14,
-    "V3": 12,
+    "V3": 14,
     "V1": 10,
     "I2": 13,
     "I3": 2
@@ -5048,13 +5221,13 @@
    "2026-03": 3,
    "2026-04": 4,
    "2026-05": 4,
-   "2026-06": 8,
+   "2026-06": 9,
    "2026-07": 2,
-   "2026-08": 10,
-   "2026-09": 12,
-   "2026-10": 9,
-   "2026-11": 19,
-   "2026-12": 43
+   "2026-08": 12,
+   "2026-09": 17,
+   "2026-10": 11,
+   "2026-11": 22,
+   "2026-12": 44
   },
   "B": {
    "2025-03": 2,
@@ -5071,10 +5244,10 @@
  },
  "creatives": {
   "A": {
-   "ads": 114,
-   "versions": 137,
-   "video_ads": 75,
-   "videos": 67,
+   "ads": 128,
+   "versions": 157,
+   "video_ads": 89,
+   "videos": 79,
    "image_ads": 39,
    "images": 31
   },
@@ -5109,6 +5282,24 @@
     }
    },
    {
+    "from": "2026-06-02",
+    "to": "2026-06-05",
+    "n": 3,
+    "ad_ids": [
+     "2058235642240378",
+     "794075307105430",
+     "1324690546431376"
+    ],
+    "peak": [
+     "2026-06-02",
+     2
+    ],
+    "products": {
+     "water_purifier": 2,
+     "pedestal_fan": 1
+    }
+   },
+   {
     "from": "2026-06-09",
     "to": "2026-06-12",
     "n": 6,
@@ -5134,7 +5325,7 @@
    {
     "from": "2026-08-07",
     "to": "2026-08-17",
-    "n": 8,
+    "n": 10,
     "ad_ids": [
      "1087130470664197",
      "1042770985156535",
@@ -5142,7 +5333,9 @@
      "2233034374286141",
      "28024802573817859",
      "982554518140882",
+     "1540833007086177",
      "4505043589707988",
+     "4622836738034156",
      "1969923633722485"
     ],
     "peak": [
@@ -5151,71 +5344,95 @@
     ],
     "products": {
      "mixer_grinder": 4,
+     "pedestal_fan": 3,
      "water_purifier": 2,
-     "pedestal_fan": 1,
      "wall_fan": 1
     }
    },
    {
     "from": "2026-09-08",
     "to": "2026-09-10",
-    "n": 4,
+    "n": 6,
     "ad_ids": [
+     "1063457089567212",
      "1847305846649162",
      "2607900756305385",
      "1393478602160610",
+     "2183846322173122",
      "2571147786638285"
     ],
     "peak": [
      "2026-09-08",
-     2
+     3
     ],
     "products": {
+     "water_purifier": 3,
      "smart_lock": 2,
-     "water_purifier": 2
+     "pedestal_fan": 1
     }
    },
    {
     "from": "2026-09-17",
     "to": "2026-09-17",
-    "n": 5,
+    "n": 7,
     "ad_ids": [
      "1062084809957046",
+     "1117522517412863",
      "1417659113795019",
+     "1664902491904110",
      "1748723459716297",
      "1820644579124274",
      "985790447890966"
     ],
     "peak": [
      "2026-09-17",
-     5
+     7
     ],
     "products": {
-     "water_purifier": 5
+     "water_purifier": 6,
+     "mixer_grinder": 1
+    }
+   },
+   {
+    "from": "2026-09-25",
+    "to": "2026-09-25",
+    "n": 3,
+    "ad_ids": [
+     "1078778181562285",
+     "1640994004224405",
+     "28098474333186217"
+    ],
+    "peak": [
+     "2026-09-25",
+     3
+    ],
+    "products": {
+     "water_purifier": 3
     }
    },
    {
     "from": "2026-09-30",
     "to": "2026-10-08",
-    "n": 6,
+    "n": 7,
     "ad_ids": [
      "1106418838551921",
      "1100991832415673",
      "1098587432759678",
+     "1785341275947810",
      "903369339373221",
      "1812135203416995",
      "2416326155874013"
     ],
     "peak": [
-     "2026-10-08",
+     "2026-10-05",
      2
     ],
     "products": {
+     "ceiling_fan": 2,
      "smart_lock": 2,
      "cold_press_juicer": 1,
      "water_purifier": 1,
-     "mixer_grinder": 1,
-     "ceiling_fan": 1
+     "mixer_grinder": 1
     }
    },
    {
@@ -5237,34 +5454,38 @@
     }
    },
    {
-    "from": "2026-11-04",
+    "from": "2026-11-01",
     "to": "2026-11-06",
-    "n": 7,
+    "n": 9,
     "ad_ids": [
+     "1470993575131521",
      "1448549386633875",
      "1771966834102683",
      "1821826982190361",
      "1443134857996098",
      "1657983009011783",
      "1769808607610025",
-     "28649458564750381"
+     "28649458564750381",
+     "4580509622220135"
     ],
     "peak": [
      "2026-11-06",
-     4
+     5
     ],
     "products": {
      "ceiling_fan": 4,
-     "water_purifier": 3
+     "water_purifier": 4,
+     "mixer_grinder": 1
     }
    },
    {
     "from": "2026-11-12",
     "to": "2026-11-17",
-    "n": 7,
+    "n": 8,
     "ad_ids": [
      "1133059369425087",
      "1130728039370399",
+     "2132254627390386",
      "973756478770684",
      "1009041048203246",
      "1129489633324731",
@@ -5272,11 +5493,11 @@
      "4508923849437151"
     ],
     "peak": [
-     "2026-11-17",
+     "2026-11-13",
      3
     ],
     "products": {
-     "mixer_grinder": 3,
+     "mixer_grinder": 4,
      "nutri_blender": 3,
      "hand_blender": 1
     }
@@ -5302,10 +5523,11 @@
    {
     "from": "2026-11-30",
     "to": "2026-12-11",
-    "n": 45,
+    "n": 46,
     "ad_ids": [
      "1155894097412500",
      "1700453278334466",
+     "2040115793315626",
      "2857852751252677",
      "1716525729972457",
      "1056682517458166",
@@ -5359,10 +5581,10 @@
      "hand_blender": 6,
      "water_purifier": 5,
      "pedestal_fan": 5,
+     "ceiling_fan": 3,
      "nutri_blender": 3,
      "wall_fan": 3,
      "cold_press_juicer": 3,
-     "ceiling_fan": 2,
      "catalogue_card": 2,
      "exhaust_fan": 1
     }
@@ -5600,12 +5822,12 @@
   "hook": {
    "A": {
     "video": {
-     "story_open": 33,
-     "callout": 15,
-     "problem": 14,
+     "story_open": 37,
+     "callout": 20,
+     "problem": 17,
      "question": 8,
+     "unclear": 4,
      "visual_only": 2,
-     "unclear": 2,
      "number_claim": 1
     },
     "image": {
@@ -5638,7 +5860,7 @@
   },
   "offer": {
    "A": {
-    "none": 109,
+    "none": 123,
     "discount": 3,
     "other": 1,
     "free": 1
@@ -5654,9 +5876,9 @@
   },
   "angle": {
    "A": {
-    "feature": 41,
+    "feature": 53,
     "trust_safety": 19,
-    "convenience_speed": 16,
+    "convenience_speed": 18,
     "outcome": 15,
     "quality_design": 13,
     "price_value": 7,
@@ -5674,11 +5896,13 @@
   },
   "language": {
    "A": {
-    "hinglish": 56,
-    "english": 48,
-    "regional:tamil": 5,
-    "regional:telugu": 3,
-    "unclear": 2
+    "hinglish": 60,
+    "english": 53,
+    "regional:tamil": 6,
+    "regional:telugu": 4,
+    "unclear": 2,
+    "regional:malayalam": 2,
+    "hindi": 1
    },
    "B": {
     "english": 50,
@@ -5687,11 +5911,11 @@
   },
   "production": {
    "A": {
+    "phone_lofi": 48,
     "designed_static": 43,
-    "phone_lofi": 41,
-    "high_film": 16,
-    "studio": 13,
-    "ai_or_stock": 1
+    "high_film": 18,
+    "studio": 17,
+    "ai_or_stock": 2
    },
    "B": {
     "designed_static": 37,
@@ -5703,12 +5927,12 @@
   },
   "face": {
    "A": {
-    "none": 48,
-    "actor_model": 31,
-    "presenter": 24,
+    "none": 52,
+    "actor_model": 38,
+    "presenter": 26,
     "customer": 5,
     "character": 4,
-    "creator": 2
+    "creator": 3
    },
    "B": {
     "none": 40,
@@ -5719,7 +5943,7 @@
   },
   "destination": {
    "A": {
-    "web": 114
+    "web": 128
    },
    "B": {
     "web": 90
@@ -5737,6 +5961,10 @@
     ],
     [
      "ET-Fans-027-CBO-Focused-Location-Sales",
+     3
+    ],
+    [
+     "ET-Fans-041-ABO-Focused-Location-Sales",
      2
     ],
     [
@@ -5746,10 +5974,6 @@
     [
      "ET-Fans-007-TOF-ASC-Broad-Purchase",
      2
-    ],
-    [
-     "ET-Fans-041-ABO-Focused-Location-Sales",
-     1
     ]
    ],
    "B": []
@@ -5758,40 +5982,40 @@
  "pacing": {
   "A": {
    "all": {
-    "videos": 67,
-    "duration_s": 47.1,
+    "videos": 79,
+    "duration_s": 46.4,
     "cuts_per_10s": 4.3,
     "wpm": 173,
     "first_cut_s": 1.9
    },
    "by_row": {
     "V1": {
-     "videos": 17,
-     "duration_s": 55.3,
-     "cuts_per_10s": 3.62,
+     "videos": 18,
+     "duration_s": 54.35,
+     "cuts_per_10s": 3.26,
      "wpm": 163,
-     "first_cut_s": 3.6
+     "first_cut_s": 3.42
     },
     "V2": {
-     "videos": 28,
+     "videos": 34,
      "duration_s": 44.05,
-     "cuts_per_10s": 4.5,
-     "wpm": 175.0,
-     "first_cut_s": 1.19
+     "cuts_per_10s": 4.72,
+     "wpm": 173,
+     "first_cut_s": 1.56
     },
     "V3": {
-     "videos": 20,
-     "duration_s": 45.5,
+     "videos": 24,
+     "duration_s": 44.3,
      "cuts_per_10s": 4.68,
      "wpm": 176.5,
-     "first_cut_s": 1.55
+     "first_cut_s": 1.73
     },
     "V4": {
-     "videos": 2,
-     "duration_s": 91.8,
-     "cuts_per_10s": 1.25,
-     "wpm": 211.0,
-     "first_cut_s": 2.96
+     "videos": 3,
+     "duration_s": 90.1,
+     "cuts_per_10s": 1.39,
+     "wpm": 210,
+     "first_cut_s": 3.03
     }
    }
   },
@@ -5943,16 +6167,107 @@
     ]
    },
    {
-    "ad_id": "2416326155874013",
-    "row": "I2",
-    "idea": "AT-c68",
-    "score": 4.63,
+    "ad_id": "1424827643175333",
+    "row": "V2",
+    "idea": "AT-c85",
+    "score": 3.0,
     "why": "",
     "frames": [
      {
-      "t": null,
-      "still": "images/2416326155874013.jpg",
-      "spoken": ""
+      "t": 0,
+      "still": "videos/2322825938550092/still00_0s.jpg",
+      "spoken": "Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai.",
+      "spoken_repeat": false
+     },
+     {
+      "t": 0.5,
+      "still": "videos/2322825938550092/still01_0.5s.jpg",
+      "spoken": "Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 1,
+      "still": "videos/2322825938550092/still02_1s.jpg",
+      "spoken": "Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 2,
+      "still": "videos/2322825938550092/still03_2s.jpg",
+      "spoken": "Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 3,
+      "still": "videos/2322825938550092/still04_3s.jpg",
+      "spoken": "Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai.",
+      "spoken_repeat": true
+     },
+     {
+      "t": 3.4,
+      "still": "videos/2322825938550092/still05_3.4s.jpg",
+      "spoken": "",
+      "spoken_repeat": false
+     },
+     {
+      "t": 5.8,
+      "still": "videos/2322825938550092/still06_5.8s.jpg",
+      "spoken": "",
+      "spoken_repeat": false
+     },
+     {
+      "t": 8.8,
+      "still": "videos/2322825938550092/still07_8.8s.jpg",
+      "spoken": "Actually chabi rakhne ki hi zaroorat nahi hai.",
+      "spoken_repeat": false
+     },
+     {
+      "t": 11.9,
+      "still": "videos/2322825938550092/still08_11.9s.jpg",
+      "spoken": "Yeh hai Atomberg smart lock jisse aap fingerprint, pin, ya phone se bhi apna door unlock kar sakte ho.",
+      "spoken_repeat": false
+     },
+     {
+      "t": 16.2,
+      "still": "videos/2322825938550092/still09_16.2s.jpg",
+      "spoken": "(doubtful) Matlab chabi gum hone ka jhanjhat khatam [?].",
+      "spoken_repeat": false
+     },
+     {
+      "t": 25.3,
+      "still": "videos/2322825938550092/still10_25.3s.jpg",
+      "spoken": "Plus, ghar mein multiple log hain toh sab ke liye alag access set kar sakte ho.",
+      "spoken_repeat": false
+     },
+     {
+      "t": 30.2,
+      "still": "videos/2322825938550092/still11_30.2s.jpg",
+      "spoken": "(doubtful) Aur aap entry logs bhi check kar sakte ho, toh aapko pata rehta hai ghar mein kab kiski entry hui hai [?].",
+      "spoken_repeat": false
+     },
+     {
+      "t": 32.9,
+      "still": "videos/2322825938550092/still12_32.9s.jpg",
+      "spoken": "",
+      "spoken_repeat": false
+     },
+     {
+      "t": 35.4,
+      "still": "videos/2322825938550092/still13_35.4s.jpg",
+      "spoken": "(doubtful) Chabi kho jaana, duplicate banwana, kahin chhupa ke rakhna, yeh saare hassle is ek upgrade se khatam ho jaate hain [?].",
+      "spoken_repeat": false
+     },
+     {
+      "t": 40.2,
+      "still": "videos/2322825938550092/still14_40.2s.jpg",
+      "spoken": "(doubtful) Aapko bhi iski zaroorat hai toh comment karo LOCK [?].",
+      "spoken_repeat": false
+     },
+     {
+      "t": 44.1,
+      "still": "videos/2322825938550092/still15_44.1s.jpg",
+      "spoken": "",
+      "spoken_repeat": false
      }
     ]
    }
@@ -6177,7 +6492,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Uncle, abhi isme bioshield technology hai. Matlab matka andar andar paani ke bacteria ko maarta rehta hai [?]. Aap ek saal bhi isme paani rakhoge na toh woh purana nahi hota. unintelligible [?] naya water purifier aaya. Yeh hai Atomberg ka Intellon water purifier. Yeh normal RO nahi, adaptive RO hai. Isme aapko zyada dimaag lagane ki zaroorat nahi hai. Yeh paani ki quality check karke, khud se decide karta hai ki usko purify kaise karna hai. Aur isme 2 saal ki warranty bhi hai. Uske baad bhi agar koi part kharab ho jaye, toh aapko sirf us part ke paise dene [?]. Aur us part pe bhi aapko do saal ki warranty milti hai [?].",
    "asset": "980681457968242",
    "sample_views": {
-    "all": 2
+    "all": 2,
+    "keyword": 1
    },
    "product_key": "water_purifier",
    "city": null
@@ -6322,7 +6638,7 @@
    "start_date": "2026-08-10",
    "link": "https://www.facebook.com/ads/library/?id=28024802573817859",
    "still": "videos/1734208864565390/still02_1s.jpg",
-   "hook_text": "Yeh la lo stone grinders paati chetan kustan kada ndi?",
+   "hook_text": "(doubtful) Yeh la lo stone grinders paati chetan kustan kada ndi? [?]",
    "headline": "Upgrade To The Powerful And Intelligent: Atomberg Zenova BLDC",
    "body": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures, enhanced safety, and a sleek, modern look!\n\n⚡ Powerful BLDC Motor – Energy-efficient yet high-performance grinding\n✨ Coarse Mode™ – Perfect textures for chutneys, masalas & dips\n🛡 Advanced Safety Features – No accidental spills, no auto-restarts after power cuts\n💨 Sleek & Ventless Design – Compact, easy to clean & fits any kitchen\n\nElevate your cooking game today! Shop Now.",
    "link_description": "",
@@ -6483,10 +6799,11 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(No script: the speech could not be read.)",
    "asset": "4557774807878977",
    "sample_views": {
-    "all": 8
+    "all": 8,
+    "keyword": 5
    },
    "product_key": "mixer_grinder",
    "city": null
@@ -6739,10 +7056,11 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(No script: the speech could not be read.)",
    "asset": "29404366079252584",
    "sample_views": {
-    "all": 13
+    "all": 13,
+    "keyword": 6
    },
    "product_key": "mixer_grinder",
    "city": null
@@ -6889,7 +7207,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Are jab pehle se RO tha, toh naya kyun le aaye tum? Bhaiya, woh kya hai ki pichhle kuch samay se yahan paani ki badi takleef hai [?]. Abhi borewell ka paani aata hai toh abhi tanker aa jaata hai. garbled [?] Tumko wahi padega, main bata raha hoon [?]. Bhaiya, yeh Smart Water Purifier hai. App pe dikhata hai, kaun sa filter kharab hai aur kya badalna hai. Phir aapko real time mein [?], app pe TDS bhi dikhata hai. Hum toh kehte hain bhaiya, aap bhi yahi lagwa lijiye. Paani toh achha hai iska! garbled [?]",
    "asset": "1293325629580327",
    "sample_views": {
-    "all": 16
+    "all": 16,
+    "keyword": 3
    },
    "product_key": "water_purifier",
    "city": null
@@ -6938,7 +7257,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) For years , water purifier maintenance has worked like a black box. A technician opens the purifier, tells you what needs to be changed and you are expected to trust the bill. Every water purifier technician who walked in your house has probably said the same thing. Sir, everything needs changing. 5,000 to 6,000 rupees charge. And you just pay because what choice do you have? You don't know which filter is actually degraded. You don't know how much life it has left with and you have no proof of what actually needs the replacing. At Atomberg [?], Intellon breaks the black box. This app gives you real time filter by filter help. So you can actually see what is happening inside your purifier. Instead of blindly replacing everything, you know exactly what needs attention and what doesn't. No blind servicing, no unnecessary replacements, no paying for filters who still have life left. You get the data, you stay in control. And you only spend what is actually needed. This is what water purifier maintenance looks like when you are in control.",
    "asset": "988278900406574",
    "sample_views": {
-    "all": 17
+    "all": 17,
+    "keyword": 2
    },
    "product_key": "water_purifier",
    "city": null
@@ -6989,7 +7309,8 @@
    "transcript": "",
    "asset": "1319508746204797",
    "sample_views": {
-    "all": 18
+    "all": 18,
+    "keyword": 8
    },
    "product_key": "water_purifier",
    "city": null
@@ -7079,7 +7400,7 @@
    "start_date": "2026-10-01",
    "link": "https://www.facebook.com/ads/library/?id=1100991832415673",
    "still": "videos/1595681835364631/still02_1s.jpg",
-   "hook_text": "Dekhiye, aapke ghar ka water source hamesha same ho, zaroori nahi.",
+   "hook_text": "(doubtful) Dekhiye, aapke ghar ka water source hamesha same ho, zaroori nahi. [?]",
    "headline": "RO That Adapts to Your Water",
    "body": "Tanker in summer. Borewell in a shortage. Muddy supply in monsoon. Why should your RO treat all of it the same way? 💧\nAtomberg Intellon is an Adaptive RO. It analyses your source water and picks the purification it needs: UV+UF for low TDS, RO+UV for high TDS.\n✅ Essential minerals retained\n✅ Less water wasted\n✅ 2 years, no service cost",
    "link_description": "",
@@ -7089,7 +7410,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Dekhiye, aapke ghar ka water source hamesha same ho, zaroori nahi. [?] Society mein municipal supply hoti hai. Lekin garmi mein tanker ya borewell water use ho sakta hai. Aur monsoon mein water quality badal sakti hai. Phir aapka purifier har pani ko same tarike se kyun treat kare? Unnecessary RO use se pani mein minerals kam ho sakte hain. Pani waste hota hai aur maintenance cost badhti hai. Atomberg Intellon ek adaptive RO hai jo source water ke hisaab se purification select karta hai. Low TDS water ho to UV plus UF. [?] Aur high TDS water ya heavy metal ka risk ho to RO plus UV. [?] Matlab jaisa paani, waisi purification. [?] Isse minerals retain rehte hain. [?] Aur filter ki life extend ho sakti hai. [?] Maintenance mein bhi same logic hai. [?] Pehle do saal no service cost warranty hai. [?] Aur 8 saal mein maintenance par lagbhag pachchis hazaar tak ki saving ho sakti hai. [?] Toh purification bhi zaroorat ke hisaab se aur maintenance bhi. [?]",
    "asset": "1595681835364631",
    "sample_views": {
-    "all": 20
+    "all": 20,
+    "keyword": 7
    },
    "product_key": "water_purifier",
    "city": null
@@ -7240,10 +7562,11 @@
    "cta": "Shop now",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(No script: the speech could not be read.)",
    "asset": "1675193090238607",
    "sample_views": {
-    "all": 23
+    "all": 23,
+    "keyword": 10
    },
    "product_key": "mixer_grinder",
    "city": null
@@ -7285,7 +7608,7 @@
    "start_date": "2026-08-07",
    "link": "https://www.facebook.com/ads/library/?id=1087130470664197",
    "still": "videos/1865179750802854/still02_1s.jpg",
-   "hook_text": "Inno 2020, normal fan tha use pan rengal, pa itha kanti pa bakanam.",
+   "hook_text": "(doubtful) Inno 2020, normal fan tha use pan rengal, pa itha kanti pa bakanam. [?]",
    "headline": "Looking For A Pedestal Fan?",
    "body": "Electricity bill climbing every summer? 🌡️\n\nMost pedestal fans only move air.\nThis one also saves electricity.\n\nMeet the Atomberg Pedestal Fan — built with energy-efficient technology that can save up to ₹400 every summer.\n\nYou also get:\n• Powerful air delivery for real cooling\n• A sleek digital speed display\n• Smooth 45° tilt adjustment\n\nSmart cooling. Less power. More comfort.\n\nOnce you try it, ordinary fans feel outdated.",
    "link_description": "Save up to ₹400 every summer",
@@ -7338,7 +7661,7 @@
    "start_date": "2026-08-02",
    "link": "https://www.facebook.com/ads/library/?id=1976667336337869",
    "still": "videos/2280223146057872/still02_1s.jpg",
-   "hook_text": "Yeh la metha ka grind chesku naaka, vepuku naati vanti kobrai, taginaani neelu cherch kundu course mode lu grind chiye.",
+   "hook_text": "(doubtful) Yeh la metha ka grind chesku naaka, vepuku naati vanti kobrai, taginaani neelu cherch kundu course mode lu grind chiye. [?]",
    "headline": "Upgrade To The Powerful And Intelligent: Atomberg Zenova BLDC",
    "body": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures, enhanced safety, and a sleek, modern look!\n\n⚡ Powerful BLDC Motor – Energy-efficient yet high-performance grinding\n✨ Coarse Mode™ – Perfect textures for chutneys, masalas & dips\n🛡 Advanced Safety Features – No accidental spills, no auto-restarts after power cuts\n💨 Sleek & Ventless Design – Compact, easy to clean & fits any kitchen\n\nElevate your cooking game today! Shop Now.",
    "link_description": "",
@@ -7348,7 +7671,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Yeh la metha ka grind chesku naaka, vepuku naati vanti kobrai, taginaani neelu cherch kundu course mode lu grind chiye. [?] Aaliyal la anta mandi ka chayala ka pati stone grinders wadi rubbi chestaru. [?] Yeh la la stone grinders wadi chetam kastam ka dhani? [?] Alant appude Atomberg Xenove mixer grinder perfect ka upiyog padutu. [?] Yeh la la course mode lu grind chesu the road la noornai vanti texture ustu. [?] Yeh la la powerful BLDC motor, yeh laanthi katina vaina blending, chopping aina solubham ka cheya galdu. [?] Yeh la la advanced safety features kuda ondai. [?] Like no auto restart, inka jar lock avvagane ila detect avutundi. [?] perfect coarse texture lo meeru intlo try cheyandi. [?]",
    "asset": "2280223146057872",
    "sample_views": {
-    "all": 25
+    "all": 25,
+    "keyword": 13
    },
    "product_key": "mixer_grinder",
    "city": null
@@ -7388,7 +7712,7 @@
    "start_date": "2026-11-05",
    "link": "https://www.facebook.com/ads/library/?id=1821826982190361",
    "still": "videos/1025275167252391/still02_1s.jpg",
-   "hook_text": "Yeh sa ki aap jaante ho, humari har mein hi koshish rahe the ki parents ke khad jaaye.",
+   "hook_text": "(doubtful) Yeh sa ki aap jaante ho, humari har mein hi koshish rahe the ki parents ke khad jaaye [?].",
    "headline": "",
    "body": "Why settle for ordinary fans when you can upgrade to Atomberg smart fans? Easy to control with a remote, phone or voice. Make everyday comfort smarter. Buy now!",
    "link_description": "",
@@ -7551,7 +7875,7 @@
    "start_date": "2026-06-05",
    "link": "https://www.facebook.com/ads/library/?id=1324690546431376",
    "still": "videos/1745125229788707/still02_1s.jpg",
-   "hook_text": "Miliye mere Atomberg ke Renesa Pedestal Fan se.",
+   "hook_text": "(doubtful) Miliye mere Atomberg ke Renesa Pedestal Fan se. [?]",
    "headline": "",
    "body": "(catalogue placeholder, no text)",
    "link_description": "",
@@ -7618,7 +7942,8 @@
    "transcript": "Mein hindi ka kuda RO water purifier vartana ra? Kaani kada oka chinna question, asal meikku continue ka RO aavsaram hain? Kaani gurthu betkundi, TDS okkate water quality ni decide jayal. Akkade ye atomberg inta lanu meku use hotu hindi. Indu launana adaptive flow technology mein hindi ka chit water quality ni detect jayasi dhani ki taggattu ka sarayana purification path ni automatica choose chaustu hain. Pratisari RO ni use chaikunna, aavsaram hundapada matrami RO ni use chaustu hain.",
    "asset": "1270558241802020",
    "sample_views": {
-    "all": 30
+    "all": 30,
+    "keyword": 12
    },
    "product_key": "water_purifier",
    "city": null
@@ -7708,7 +8033,7 @@
    "start_date": "2026-12-08",
    "link": "https://www.facebook.com/ads/library/?id=4724666681137937",
    "still": "videos/1837495070515641/still02_1s.jpg",
-   "hook_text": "Silbatta kuch hi din mein museum mein nazar aane wala hai, kyonki 14 saal purani company ka mixer bilkul silbatte jaisi chatni pees deta hai.",
+   "hook_text": "(doubtful) Silbatta kuch hi din mein museum mein nazar aane wala hai, kyonki 14 saal purani company ka mixer bilkul silbatte jaisi chatni pees deta hai. [?]",
    "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
    "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
    "link_description": "",
@@ -7758,7 +8083,7 @@
    "start_date": "2026-12-08",
    "link": "https://www.facebook.com/ads/library/?id=1164191323007732",
    "still": "videos/1177977108496049/still02_1s.jpg",
-   "hook_text": "Chatni peesne ke liye roz silbatta ghisna padta hai, to aapki yeh problem 14 saal purani company solve kar sakti hai.",
+   "hook_text": "(doubtful) Chatni peesne ke liye roz silbatta ghisna padta hai, to aapki yeh problem 14 saal purani company solve kar sakti hai. [?]",
    "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
    "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
    "link_description": "",
@@ -9109,7 +9434,7 @@
    "start_date": "2026-12-03",
    "link": "https://www.facebook.com/ads/library/?id=1716525729972457",
    "still": "videos/1034510183027775/still02_1s.jpg",
-   "hook_text": "Atomberg Efficio exhaust fan, iski design bhi kaafi minimal aur modern hai.",
+   "hook_text": "(doubtful) Atomberg Efficio [?] exhaust fan, iski design bhi kaafi minimal aur modern hai.",
    "headline": "Say Goodbye To Odour & Dust",
    "body": "Atomberg BLDC exhaust fans have high air suction, silent operation, and a back-flap to keep dust and insects away! The ultimate aesthetic home upgrade. Buy now.",
    "link_description": "Upgrade to Atomberg BLDC exhaust fans",
@@ -9219,7 +9544,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Ji? Anniversary gift! Anniversary? Do saal pehle maine purifier diya tha sir ko, bhool gaye aap mujhe! [?] Is weekend kuch naya try karte hain? [?] Arre sir, kuch naya try karna hai toh water purifier ka filter badal lo na! [?] Bhaiya, humne purifier badal liya hai! Atomberg Intellon adaptive water purifier. Do saal tak zero maintenance! Aur uske baad bhi AMC ka no jhanjhat! Jao na! / Chalo! [?]",
    "asset": "1622855965667716",
    "sample_views": {
-    "all": 19
+    "all": 19,
+    "keyword": 9
    },
    "product_key": "water_purifier",
    "city": null
@@ -9259,7 +9585,7 @@
    "start_date": "2026-11-06",
    "link": "https://www.facebook.com/ads/library/?id=1657983009011783",
    "still": "videos/1025275167252391/still02_1s.jpg",
-   "hook_text": "Yeh sa ki aap jaante ho, humari har mein hi koshish rahe the ki parents ke khad jaaye.",
+   "hook_text": "(doubtful) Yeh sa ki aap jaante ho, humari har mein hi koshish rahe the ki parents ke khad jaaye [?].",
    "headline": "Upgrade To Atomberg",
    "body": "Why settle for ordinary fans when you can upgrade to Atomberg smart fans? Easy to control with a remote, phone or voice. Make everyday comfort smarter. Buy now!",
    "link_description": "Best-in-class air delivery with whisper-quiet motor",
@@ -9370,7 +9696,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) This juicer mixer grinder is the perfect purchase for modern households. Here are 5 reasons why. 1. It does it all. Chopper, juicer, blender, grinder in one machine, so your counter is cleared. Perfect for modern kitchens. 2. Compact and gorgeous. Easy to store. Fits [?] the whole kitchen. [?] 3. [?] Chutney, hummus, salsa, no seed crushing while juicing [?]. Perfect bite every time. 4. Safety. Jar lock detection means no lock, no start [?]. Lid locks mean a hands-free experience. Lock it, turn, walk away. 5. Ventless. So no cockroaches [?] sneaking in and a breeze to clean. And what makes all 5 possible? The BLDC motor. The advanced motor behind the range, the compactness, the safety. Over 2 lakh families have already made the switch. And it's among the highest rated out there. This festive season, upgrade to the Atomberg Zenova Fresh juicer mixer grinder.",
    "asset": "1121092240405931",
    "sample_views": {
-    "all": 27
+    "all": 27,
+    "keyword": 15
    },
    "product_key": "mixer_grinder",
    "city": null
@@ -9469,7 +9796,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hum log kuch din pehle hi mummy papa ke ghar aaye the. Aane se pehle humne gifts ke taur pe papa ke liye t-shirt li, jo ki aisi dikhti hai. [?] Mummy ke liye shawl, par is baar kuch aur bhi hai mummy ke liye. Apne wall fan lagwa liya hai. [?] Ab isse ye hua ki kitchen mein proper hawa aati hai, woh aaram se kaam kar paati hain, kyunki hawa achhi aati hai toh mood bhi fresh rehta hai. Ab yehi fan kyun liya, kyunki isme remote control hai, aur 45 degree tilt hai [?] aur 90 degree oscillation se kitchen ke har kone tak hawa pahunch jaati hai. Kyunki isme BLDC motor hai toh summer ke liye 400 rupaye tak saving bhi kar sakte hain.",
    "asset": "2312509616168619",
    "sample_views": {
-    "all": 30
+    "all": 30,
+    "keyword": 16
    },
    "product_key": "wall_fan",
    "city": null
@@ -9609,7 +9937,7 @@
    "start_date": "2026-12-09",
    "link": "https://www.facebook.com/ads/library/?id=2156801711636525",
    "still": "videos/1572344771414933/still02_1s.jpg",
-   "hook_text": "Beta, tumhari shaadi ke liye ye do ladke decide kiye hain, pasand kar lo tum.",
+   "hook_text": "(doubtful) Beta, tumhari shaadi ke liye ye do ladke decide kiye hain, pasand kar lo tum. [?]",
    "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
    "body": "Mixer grinder toh har kitchen mein hota hai, par kya aapke paas sahi wala hai?\n\nMeet Atomberg Zenova – a BLDC Mixer Grinder designed to make everyday cooking better.\n\n🥣 Coarse Mode™ for silbatta-like chutneys\n⚡ Powerful BLDC Technology for everyday grinding\n🔒 Advanced Safety with Jar-Lock Detection & No Auto-Restart\n🛡️ 3-Year Warranty for added peace of mind\n\nIss baar mixer grinder sirf badlo nahi, upgrade karo!",
    "link_description": "",
@@ -11874,6 +12202,714 @@
     "link_description"
    ]
   },
+  "1664902491904110": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "unclear",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "regional:malayalam",
+    "production": "phone_lofi",
+    "concept_id": "AT-c88",
+    "product": "Zenova BLDC mixer grinder, red, Coarse Mode",
+    "one_line": "A Kerala feast and a man tasting lead into a red Zenova grinding coconut in Coarse Mode for a vegetable dish; the speech was not readable.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "language",
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 86,
+   "versions": 1,
+   "start_date": "2026-09-17",
+   "link": "https://www.facebook.com/ads/library/?id=1664902491904110",
+   "still": "videos/4182735358692262/still02_1s.jpg",
+   "hook_text": "Upgrade To The Powerful And Intelligent: Atomberg Zenova BLDC",
+   "headline": "Upgrade To The Powerful And Intelligent: Atomberg Zenova BLDC",
+   "body": "Introducing Atomberg Mixer Grinder -  India’s first BLDC Mixer Grinder – designed for better textures, enhanced safety, and a sleek, modern look!\n\n⚡ Powerful BLDC Motor – Energy-efficient yet high-performance grinding\n✨ Coarse Mode™ – Perfect textures for chutneys, masalas & dips\n🛡 Advanced Safety Features – No accidental spills, no auto-restarts after power cuts\n💨 Sleek & Ventless Design – Compact, easy to clean & fits any kitchen\n\nElevate your cooking game today! Shop Now.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(No script: the speech could not be read.)",
+   "asset": "4182735358692262",
+   "sample_views": {
+    "keyword": 17
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "2040115793315626": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "My day changes every few hours.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "high_film",
+    "concept_id": "AT-c87",
+    "product": "Aris Contour smart ceiling fan, ₹7,099 on site",
+    "one_line": "A ceiling-fan point of view follows one day (movie, recording, workout) and shows the remote, app dial and Alexa screen, with no price or offer.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 11,
+   "versions": 2,
+   "start_date": "2026-12-01",
+   "link": "https://www.facebook.com/ads/library/?id=2040115793315626",
+   "still": "videos/3073490532983047/still02_1s.jpg",
+   "hook_text": "My day changes every few hours.",
+   "headline": "",
+   "body": "Your day changes every few hours, and Atomberg Aris Contour keeps up effortlessly! Enjoy silent motor operation, ambient ring light, and app/voice automation. Shop today.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ET-Fans-027-CBO-Focused-Location-Sales",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) My day changes every few hours. Somehow, the same fan keeps up. Movie time, I'm not getting up just to change the speed. When I'm recording, I just need air. Not the noise. And after workout though, I want all the air I can get. Alexa [?] increased the speed. And as rain died, they changed [?]. Through different moves in different moments, one thing stays constant. At Atomberg , Smart Fan.",
+   "asset": "3073490532983047",
+   "sample_views": {
+    "keyword": 18
+   },
+   "product_key": "ceiling_fan",
+   "city": null
+  },
+  "2183846322173122": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "creator",
+    "founder_evidence": "on-screen watermark: [name]",
+    "hook": "unclear",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "regional:telugu",
+    "production": "studio",
+    "concept_id": "AT-c90",
+    "product": "Intellon adaptive RO, no AMC in ad text",
+    "one_line": "A four-second clip from a Telugu home channel opens an animated Intellon brand film that ends on \"Pay for only what needs replacing\"; the speech was not readable.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "language",
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 94,
+   "versions": 1,
+   "start_date": "2026-09-09",
+   "link": "https://www.facebook.com/ads/library/?id=2183846322173122",
+   "still": "../compare/atomberg-vs-qubo/redacted/969111965558719_still02_1s.jpg",
+   "hook_text": "Right Purification. Every Time.",
+   "headline": "Right Purification. Every Time.",
+   "body": "Upgrade to Atomberg Intellon — India's first Adaptive Water Purifier. 💧\nIt analyses your input water TDS first, then chooses the right purification mode automatically. Something your regular RO simply cannot do. 🔬\n2-Year no-cost warranty. No AMC. Lowest Service Costs. ✅",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(No script: the speech could not be read.)",
+   "asset": "969111965558719",
+   "sample_views": {
+    "keyword": 19
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "4622836738034156": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Baby, baahar kitni zabardast baarish ho rahi hai?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c80",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a summer",
+    "one_line": "The same monsoon couple skit opened on the man at the window; he orders a pedestal fan and lists inverter run time, remote, swing, tilt and silence.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle",
+     "language"
+    ],
+    "human_checked": false
+   },
+   "days": 120,
+   "versions": 2,
+   "start_date": "2026-08-14",
+   "link": "https://www.facebook.com/ads/library/?id=4622836738034156",
+   "still": "videos/3634530953363676/still02_1s.jpg",
+   "hook_text": "(doubtful) Baby, baahar kitni zabardast [?] baarish ho rahi hai?",
+   "headline": "Fresh Breeze In Sticky Weather",
+   "body": "Monsoon humidity making your rooms feel sticky? Atomberg BLDC pedestal fans deliver a powerful breeze in every corner of your room. Shop today.",
+   "link_description": "Save up to ₹400 every season with Atomberg BLDC pedestal fans",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Baby, baahar kitni zabardast [?] baarish ho rahi hai? Chai pakode ho jaaye? Yeh light ko bhi abhi jaana tha kya? Aur kya? Chai aur pakode? Ghar [?] ka temperature dekh. Saara romance garmi se hi mar jaata hai [?]. Accha, theek hai. Bas mujhe 10 minute de [?], okay? Yeh dekh, Atomberg ka pedestal fan. Reel pe [?] kaafi logon ne recommend kiya tha. Aaj mauka mila toh maine order kar liya. Ab power cut ki koi tension nahi. Yeh baaki pankhon se inverter pe 2 guna zyada chalega, woh bhi consistent speed pe. Upar se yeh remote se chalta hai, toh baar baar uthne ki zaroorat nahi. Ekdum light weight hai, isliye kisi bhi jagah pe ise carry kar sakte ho [?]. 90 degree swing karta hai, aur 45 degree tilt hota hai. Aur hai ekdum silent, hai na? Arre wah, tu toh bada sensible kaam kiya tumne [?].",
+   "asset": "3634530953363676",
+   "sample_views": {
+    "keyword": 20
+   },
+   "product_key": "pedestal_fan",
+   "city": null
+  },
+  "1540833007086177": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Kya kar rahe ho?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c80",
+    "product": "Renesa pedestal fan, remote, up to ₹400 a summer",
+    "one_line": "A couple spoil a sticky monsoon evening; the man orders a pedestal fan and lists inverter run time, remote, swing, tilt and silence, ending on an up to ₹400 end card.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle",
+     "language"
+    ],
+    "human_checked": false
+   },
+   "days": 120,
+   "versions": 1,
+   "start_date": "2026-08-14",
+   "link": "https://www.facebook.com/ads/library/?id=1540833007086177",
+   "still": "videos/1032789716134333/still02_1s.jpg",
+   "hook_text": "Kya kar rahe ho?",
+   "headline": "Fresh Breeze In Sticky Weather",
+   "body": "Monsoon humidity making your rooms feel sticky? Atomberg BLDC pedestal fans deliver a powerful breeze in every corner of your room. Shop today.",
+   "link_description": "Save up to ₹400 every season with Atomberg BLDC pedestal fans",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Kya kar rahe ho? Tera [?] romantic scene chalu hai na? Already itni baarish ho rahi hai, itna chipchip [?] ho raha hai. Tu na [?] chipak mat, door reh [?]. Tu chill kar [?], mujhe 10 minutes de, okay? Yeh dekh, Atomberg ka pedestal fan. Reel pe [?] kaafi logon ne recommend kiya tha. Aaj mauka mila toh maine order kar liya. Ab power cut ki koi tension nahi. Yeh baaki pankhon se inverter pe 2 guna zyada chalega, woh bhi consistent speed pe. Upar se yeh remote se chalta hai, toh baar baar uthne ki zaroorat nahi. Ekdum light weight hai, isliye kisi bhi jagah pe ise carry kar sakte ho [?]. 90 degree swing karta hai, aur 45 degree tilt hota hai. Aur hai ekdum silent, hai na? Arre wah, tu toh bada sensible kaam kiya tumne [?].",
+   "asset": "1032789716134333",
+   "sample_views": {
+    "keyword": 21
+   },
+   "product_key": "pedestal_fan",
+   "city": null
+  },
+  "1063457089567212": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Meet the Atomberg Pedestal Fan",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "regional:tamil",
+    "production": "high_film",
+    "concept_id": "AT-c82",
+    "product": "Renesa pedestal fan (white shown), up to ₹400 a summer",
+    "one_line": "A woman carries a white pedestal fan through five rooms to Tamil speech with English captions; the end card shows a black fan and up to ₹400 every summer.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "hook",
+     "face",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 95,
+   "versions": 1,
+   "start_date": "2026-09-08",
+   "link": "https://www.facebook.com/ads/library/?id=1063457089567212",
+   "still": "videos/1629033565256962/still02_1s.jpg",
+   "hook_text": "Meet the Atomberg Pedestal Fan",
+   "headline": "Portable Fan For Modern Homes",
+   "body": "Keep every corner of your home breezy and comfortable. Atomberg BLDC pedestal fans combine high air delivery, smooth oscillation, and remote convenience. Shop today.",
+   "link_description": "Easy-to-carry pedestal fans for Indian homes",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(From the burned-in English captions; the Tamil speech could not be read.) Meet the Atomberg Pedestal Fan This literally follows me wherever I go When I cook now, the air is very cool Because of the 90 degree swing in this corner, the air reaches this corner which usually doesn't get any air And the best part, powerful air flow with low noise So, now [name]'s bed time ... peaceful Remote control with 6 speed You can tilt or swing. Basically, you can do whatever you want Plus, its energy efficient BLDC motor takes care of electricity consumption without worrying",
+   "asset": "1629033565256962",
+   "sample_views": {
+    "keyword": 22
+   },
+   "product_key": "pedestal_fan",
+   "city": null
+  },
+  "1785341275947810": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "This fan has no cooling. [English caption; speech not readable]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "regional:malayalam",
+    "production": "phone_lofi",
+    "concept_id": "AT-c86",
+    "product": "Renesa Prime ceiling fan, remote, up to ₹1,500 a year in ad text",
+    "one_line": "A Malayalam skit: a woman complains her fan only spins, a Renesa Prime ceiling fan is unboxed and shown with remote, and a woman closes with a \"don't get too excited\" caution.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "language",
+     "hook_text",
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 68,
+   "versions": 1,
+   "start_date": "2026-10-05",
+   "link": "https://www.facebook.com/ads/library/?id=1785341275947810",
+   "still": "videos/2915953265436745/still02_1s.jpg",
+   "hook_text": "This fan has no cooling.",
+   "headline": "Adjust Speed & Timer Via Remote",
+   "body": "Why get up to change the fan speed when you can just click a button? Upgrade your comfort with Atomberg BLDC fans: remote control comfort, heavy airflow, and up to ₹1,500 annual savings on energy bills. Shop now.",
+   "link_description": "Looking for a premium upgrade? You NEED this!",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": "ET-Fans-041-ABO-Focused-Location-Sales",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) (From the burned-in English captions; the Malayalam speech could not be read.) This fan has no cooling. It is only making a spinning sound. Let's buy a new fan. Instagram. [?] No. With a remote. I don't believe in your ... We can control it with this remote. It has multiple speeds and different modes. energy efficient. We will get a great ... It's good that you asked this question. This is really a good product. But don't get too excited. Don't think that you have taken a good decision and everything should be like that.",
+   "asset": "2915953265436745",
+   "sample_views": {
+    "keyword": 23
+   },
+   "product_key": "ceiling_fan",
+   "city": null
+  },
+  "1117522517412863": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Yeh hai Atomberg ka Intellon water purifier, yeh normal RO nahi, adaptive RO hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c89",
+    "product": "Intellon adaptive RO, 2-year warranty, pay per part",
+    "one_line": "A man in a black polo unboxes the Intellon and says it is an adaptive RO with a 2-year warranty, pay-per-part after that, four modes and an app showing TDS.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 86,
+   "versions": 1,
+   "start_date": "2026-09-17",
+   "link": "https://www.facebook.com/ads/library/?id=1117522517412863",
+   "still": "videos/852524144551597/still02_1s.jpg",
+   "hook_text": "Yeh hai Atomberg ka Intellon water purifier, yeh normal RO nahi, adaptive RO hai.",
+   "headline": "India’s 1st Adaptive Water Purifier",
+   "body": "Atomberg Intellon Water Purifier adapts to your water! So, you get safe drinking water, longer filter life, and lower maintenance costs. Buy now",
+   "link_description": "Water that’s safe, pure, and right for you",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Yeh hai Atomberg ka Intellon water purifier, yeh normal RO nahi, adaptive RO hai. Isme aapko zyada dimaag lagane ki zaroorat nahi hai. Yeh paani ki quality check karke khud decide karta hai ki usko purify kaise karna hai. Aur isme 2 saal ki warranty bhi hai. Uske baad bhi agar koi part kharab ho jaaye toh aapko sirf us part ke paise dene hain. Aur us part pe bhi aapko 2 saal ki warranty milti hai. Aur isme 4 alag alag mode hain. Apne mood ke hisaab se set kar sakte ho [?]. Iske app mein sab kuch dikhta hai, TDS level se lekar filter health tak. Pura transparency wala maamla hai. Atomberg ka maanna hai [?] ki jo dil mein wahi zubaan pe, aur jo zubaan pe wahi filter mein. In teenon ke beech kuch bhi chhupane ki jagah nahi hai [?].",
+   "asset": "852524144551597",
+   "sample_views": {
+    "keyword": 24
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "1640994004224405": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Your water quality can depend heavily on where you live in Bengaluru.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "AT-c81",
+    "product": "Intellon adaptive RO, Bengaluru water mix",
+    "one_line": "A voiceover over a satellite zoom and stock water shots says Bengaluru water differs by area and building, then presents the Intellon as an adaptive RO.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 78,
+   "versions": 1,
+   "start_date": "2026-09-25",
+   "link": "https://www.facebook.com/ads/library/?id=1640994004224405",
+   "still": "videos/1117724770706452/still02_1s.jpg",
+   "hook_text": "Your water quality can depend heavily on where you live in Bengaluru.",
+   "headline": "Upgrade to Adaptive RO",
+   "body": "Not all water in Bengaluru is the same. Kaveri water in some zones, borewell in others — your purifier needs to know the difference.\n\nAtomberg Intellon does:\n\n✔ Automatically switches purification mode based on your water's TDS\n✔ Smarter filtration means less waste, better output\n✔ Track filter health on the app, always know what's going on\n\nUpgrade to a purifier that actually adapts to where you live.",
+   "link_description": "",
+   "cta": "Learn more",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Your water quality can depend heavily on where you live in Bengaluru. For example, in areas like Koramangala [?] and HSR Layout [?] , residents often get a mix of Kaveri and borewell water. While areas like Electronic City and Belandur can rely more heavily on borewell water. And in many apartment communities, the water mix can be different altogether, depending on the building's own water system. So your water source and quality can change with your location, your building, and even the season. That's why a one-size-fits-all approach to water purification may not always be enough. What you need is purification that can adapt to your water. Meet the Atomberg Intellon . An adaptive RO that analyzes your water quality and automatically chooses the ideal purification mode. So you don't have to worry, guess, or second guess your water. Upgrade to smarter purification. Atomberg Intellon.",
+   "asset": "1117724770706452",
+   "sample_views": {
+    "keyword": 25
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "2058235642240378": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Bahu, kya kar rahi ho? [?]",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hindi",
+    "production": "phone_lofi",
+    "concept_id": "AT-c83",
+    "product": "Intellon adaptive RO, app, 2-year warranty",
+    "one_line": "A woman in a saree films a reel beside her mother-in-law, then the wall Intellon adjusts to a changed water supply and the app shows filter health; most speech was not readable.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "hook_text",
+     "language",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 193,
+   "versions": 2,
+   "start_date": "2026-06-02",
+   "link": "https://www.facebook.com/ads/library/?id=2058235642240378",
+   "still": "videos/1712781976519585/still02_1s.jpg",
+   "hook_text": "India’s 1st Adaptive Water Purifier",
+   "headline": "India’s 1st Adaptive Water Purifier",
+   "body": "Meet Atomberg Intellon - India’s 1st Adaptive Water Purifier. Track your purifier in real time on the app, enjoy a 2-year unconditional warranty, and save big with the lowest maintenance costs.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) (Partial reading: most of the Hindi speech could not be made out; only the lines below were.) Mummy ji, [?] ka paani badal gaya, tanker aaya hai [?]. Toh sab kuch automatic, khud ko adjust kar lega. Aur toh aur, yeh dekho. Filter health, TDS, [?] ... sab app pe dikh jaata hai. Toh service ke liye koi tension lene ki zaroorat nahi [?]. Arre yeh toh bahut accha hai. [?] Atomberg Intellon ...",
+   "asset": "1712781976519585",
+   "sample_views": {
+    "keyword": 26
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
+  "1470993575131521": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "This is a BLDC blender mixer grinder.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "AT-c84",
+    "product": "Zenova Flex blender mixer grinder, ₹7,399 on site",
+    "one_line": "A hands-only voiceover demo of a blender mixer grinder with blend-and-carry jars, a chopper jar and three lids, under ad text that sells Coarse Mode and safety.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 41,
+   "versions": 2,
+   "start_date": "2026-11-01",
+   "link": "https://www.facebook.com/ads/library/?id=1470993575131521",
+   "still": "videos/2308124466642223/still02_1s.jpg",
+   "hook_text": "This is a BLDC blender mixer grinder.",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Atomberg Mixer Grinder – The next-gen upgrade your kitchen deserves!\n\n✅ Coarse Mode™ – Perfect chutney, dip, salsa & masala with authentic Sil-Batta texture\n✅ Advanced Safety – No accidental spills, no auto-restarts after power cuts\n✅Unique Chopper Jar – Precise chopping without squashing ingredients\n\nDon't settle for less—elevate your cooking game now! 🔥 Shop Today.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) This is a BLDC blender mixer grinder. It has two blend and carry jars that can be used with the same mixer grinder that can be used for making chutneys with a coarse texture, grinding food with a chopper jar and tough grinding at 18,000 rpm [?] . This blender can be used to make protein shakes, smoothies, buttermilk, chutney , dips, baby food and even slushies. It comes with three separate lids, one Sip-N-Go lid that can turn the jar into a shaker for your protein shakes or smoothies, a spill-free [?] lid that can turn the jar into a storage jar and an easy sip lip ring that converts the jar into a ready to use glass so you can sip directly from the jar. This is the Atomberg Zenova Flex [?] blender mixer grinder.",
+   "asset": "2308124466642223",
+   "sample_views": {
+    "keyword": 27
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "2132254627390386": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V3",
+   "tags": {
+    "row": "V3",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "This is a BLDC blender mixer grinder.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "AT-c84",
+    "product": "Zenova Flex blender mixer grinder, ₹7,399 on site",
+    "one_line": "A hands-only voiceover demo of a blender mixer grinder with blend-and-carry jars, a chopper jar and three lids, under ad text that sells Coarse Mode and safety.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 29,
+   "versions": 1,
+   "start_date": "2026-11-13",
+   "link": "https://www.facebook.com/ads/library/?id=2132254627390386",
+   "still": "videos/2308124466642223/still02_1s.jpg",
+   "hook_text": "This is a BLDC blender mixer grinder.",
+   "headline": "Upgrade to Atomberg's BLDC Mixer Grinder",
+   "body": "Atomberg Mixer Grinder – The next-gen upgrade your kitchen deserves!\n\n✅ Coarse Mode™ – Perfect chutney, dip, salsa & masala with authentic Sil-Batta texture\n✅ Advanced Safety – No accidental spills, no auto-restarts after power cuts\n✅Unique Chopper Jar – Precise chopping without squashing ingredients\n\nDon't settle for less—elevate your cooking game now! 🔥 Shop Today.",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) This is a BLDC blender mixer grinder. It has two blend and carry jars that can be used with the same mixer grinder that can be used for making chutneys with a coarse texture, grinding food with a chopper jar and tough grinding at 18,000 rpm [?] . This blender can be used to make protein shakes, smoothies, buttermilk, chutney , dips, baby food and even slushies. It comes with three separate lids, one Sip-N-Go lid that can turn the jar into a shaker for your protein shakes or smoothies, a spill-free [?] lid that can turn the jar into a storage jar and an easy sip lip ring that converts the jar into a ready to use glass so you can sip directly from the jar. This is the Atomberg Zenova Flex [?] blender mixer grinder.",
+   "asset": "2308124466642223",
+   "sample_views": {
+    "keyword": 28
+   },
+   "product_key": "mixer_grinder",
+   "city": null
+  },
+  "1424827643175333": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "AT-c85",
+    "product": "SL 1 smart lock, ₹14,999 on site",
+    "one_line": "A paper-box-headed character hides keys around the door, then the SL 1 lock is shown with fingerprint, PIN, phone, remote access and logs, ending on a comment-LOCK ask.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "hook_text",
+     "face",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 45,
+   "versions": 2,
+   "start_date": "2026-10-28",
+   "link": "https://www.facebook.com/ads/library/?id=1424827643175333",
+   "still": "videos/2322825938550092/still02_1s.jpg",
+   "hook_text": "Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai.",
+   "headline": "Unlock Doors Via Your Phone",
+   "body": "Go key-free with Atomberg Smart Locks! Share access and get complete visibility with activity log entries right from your phone. Switch to advanced security today!",
+   "link_description": "Get Atomberg Smart Locks for your home today",
+   "cta": "See details",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Ab ghar ki chabi ko gamle ke neeche, khidki ke peeche, joote ke andar aur na jaane kahan kahan chhupa ke rakhne ki zaroorat nahi hai. Actually chabi rakhne ki hi zaroorat nahi hai. Yeh hai Atomberg smart lock jisse aap fingerprint, pin, ya phone se bhi apna door unlock kar sakte ho. Matlab chabi gum hone ka jhanjhat khatam [?]. Aur maan lo aap ghar pe nahi ho, but family, friend, ya koi guest aa raha hai, toh aap unhe remotely access bhi de sakte ho. Bas code share karke [?]. Pin batane ki bhi zaroorat nahi. Plus, ghar mein multiple log hain toh sab ke liye alag access set kar sakte ho. Aur aap entry logs bhi check kar sakte ho, toh aapko pata rehta hai ghar mein kab kiski entry hui hai [?]. Chabi kho jaana, duplicate banwana, kahin chhupa ke rakhna, yeh saare hassle is ek upgrade se khatam ho jaate hain [?]. Aapko bhi iski zaroorat hai toh comment karo LOCK [?].",
+   "asset": "2322825938550092",
+   "sample_views": {
+    "keyword": 29
+   },
+   "product_key": "smart_lock",
+   "city": null
+  },
+  "4580509622220135": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Every water purifier technician who walked in your house has probably said the same thing.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "studio",
+    "concept_id": "AT-c11",
+    "product": "Intellon Adaptive RO, app filter monitoring",
+    "one_line": "A bearded presenter says technicians upsell filter changes at 5,000 to 6,000 rupees and shows the Intellon app tracking each filter, with no price or offer.",
+    "script_twin": "988278900406574",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 36,
+   "versions": 2,
+   "start_date": "2026-11-06",
+   "link": "https://www.facebook.com/ads/library/?id=4580509622220135",
+   "still": "videos/2292270328233544/still02_1s.jpg",
+   "hook_text": "Every water purifier technician who walked in your house has probably said the same thing.",
+   "headline": "Stop Taking Your RO Technician's Word for It!",
+   "body": "Your RO technician says your filters need replacing. But how do you know if they actually do? 🤔\n\nWith most traditional RO purifiers, you have no visibility into your filters' actual condition.\n\nSo when the technician recommends a replacement, you're left with no choice but to take their word for it. And pay whatever the servicing bill comes to.\n\nBut shouldn't you have a say in what you're paying for?\n\nIntroducing Atomberg Intellon Adaptive RO! 💧\n\nWith app-based filter health monitoring, you can track your filters' condition and understand when they need replacing.\n\nNo more blindly trusting recommendations. Get transparency into what your RO actually needs.",
+   "link_description": "India's 1st Adaptive Water Purifier",
+   "cta": "Learn more",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Every water purifier technician who walked in your house has probably said the same thing. Sir, everything needs changing. 5,000 to 6,000 rupees charge. And you just pay because what choice do you have? You don't know which filter is actually degraded. You don't know how much life it has left with and you have no proof of what actually needs the replacing. For years , water purifier maintenance has worked like a black box. A technician opens the purifier, tells you what needs to be changed and you are expected to trust the bill. At Atomberg [?], Intellon breaks the black box. This app gives you real time filter by filter help. So you can actually see what is happening inside your purifier. So instead of blindly replacing everything, you know exactly what needs attention and what doesn't. No blind servicing, no unnecessary replacements, no paying for filters who still have life left. You get the data, you stay in control and you only spend what is actually needed. This is what water purifier maintenance looks like when you are in control.",
+   "asset": "2292270328233544",
+   "sample_views": {
+    "keyword": 30
+   },
+   "product_key": "water_purifier",
+   "city": null
+  },
   "1859211195067641": {
    "brand": "B",
    "medium": "video",
@@ -14022,7 +15058,7 @@
    "start_date": "2026-06-23",
    "link": "https://www.facebook.com/ads/library/?id=1669828470973849",
    "still": "videos/1355670179767202/still02_1s.jpg",
-   "hook_text": "40°C, 43°C aur dheere dheere temperature 50°C tak pahunch raha hai.",
+   "hook_text": "(doubtful) 40°C, 43°C aur dheere dheere temperature 50°C tak pahunch raha hai [?].",
    "headline": "",
    "body": "Lithium ion Vs Supercapacitor! \n\nQubo Dashcam✨\n\n#heat #supercapacitor #battery #vs",
    "link_description": "",

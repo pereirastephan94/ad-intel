@@ -26,17 +26,17 @@
   "A": [
    {
     "key": "smart_lock",
-    "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, \"5 Stainless Steel Bolt\", 2 year warranty; ₹14,999 (list ₹25,000) on 11 Dec, EMI from ₹1,667 a month; free installation. No \"5 deadbolts\" on the lock pages. Azhero and Cypheo Elite also listed",
+    "claim": "The SL 1: \"6 Ways Unlocking\", data stored in India, \"5 Stainless Steel Bolt\", 2 year warranty; ₹14,999 (list ₹25,000) on 11 and 12 Dec, EMI from ₹1,667 a month; free installation. No \"5 deadbolts\" on the lock pages. Azhero and Cypheo Elite also listed",
     "url": "https://atomberg.com/smart-lock-sl-1"
    },
    {
     "key": "water_purifier",
-    "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"TDS-Based Filtration\"; \"2-year No Service Cost warranty\"; \"No fixed AMC after warranty. Pay only when parts actually need replacement\"; a Join Live Demo button; ₹18,999 (list ₹27,999) on 11 Dec. No service-pincode count",
+    "claim": "The Intellon, \"India's 1st Adaptive Water Purifier*\", \"4 Modes | TDS-Based Filtration\"; the FAQ: below 300 mg/litre TDS the Adaptive Flow Mode purifies by UF and UV, not RO; \"2-year No Service Cost warranty\"; \"No fixed AMC after warranty. Pay only when parts actually need replacement\" (8 Dec); a Join Live Demo button; ₹18,999 (list ₹27,999) on 11 and 12 Dec, ₹17,999 on 8 Dec. No service-pincode count",
     "url": "https://atomberg.com/products/intellon-waterpurifier"
    },
    {
     "key": "mixer_grinder",
-    "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration), a Join Demo button; ₹7,399 (list ₹11,999) on 11 Dec; the Zenova Fresh juicer mixer at ₹6,999 (list ₹10,999) on 12 Dec, Coarse Mode \"for Silbatta-like Texture\", no line on seeds or bitterness",
+    "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration), a Join Demo button; ₹7,399 (list ₹11,999) on 11 Dec; the Zenova Fresh juicer mixer at ₹6,999 (list ₹10,999) on 12 Dec, Coarse Mode \"for Silbatta-like Texture\", no line on seeds or bitterness; the Zenova Flex blender mixer grinder (5 jars with Blend & Carry jars and three lids) at ₹7,399 (list ₹11,999) on 12 Dec, no \"18,000 rpm\" in the page text",
     "url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode"
    },
    {
@@ -51,12 +51,12 @@
    },
    {
     "key": "ceiling_fan",
-    "claim": "\"Save Up to 65% on Electricity\", a BEE 5-star motor; fan tiles say up to ₹1,500 a year; fans from ₹3,599. No \"3 times longer on an inverter\"",
+    "claim": "\"Save Up to 65% on Electricity\", a BEE 5-star motor; fan tiles say up to ₹1,500 a year; fans from ₹3,599. On 12 Dec the Renesa Prime ₹3,949 with remote, \"Saves Up To ₹1500/Year\"; the Aris Contour ₹7,099 (list ₹12,300), \"Silent Operation\" at under 50 dB. No \"3 times longer on an inverter\"",
     "url": "https://atomberg.com/collections/atomberg-ceiling-fans"
    },
    {
     "key": "pedestal_fan",
-    "claim": "The Renesa pedestal fan: \"up to 65% less energy compared to regular fans\", 35W, 1500 RPM, remote; ₹3,799. No ₹400 saving on the page",
+    "claim": "The Renesa pedestal fan: \"up to 65% less energy compared to regular fans\", 35W, 1500 RPM, remote; Midnight Black and Snow White, both ₹3,799 (list ₹6,700) on 12 Dec. No ₹400 saving, no 2x on an inverter and no 90 degree swing or 45 degree tilt in the page text",
     "url": "https://atomberg.com/collections/pedestal-fans"
    },
    {
@@ -243,6 +243,20 @@
   "1709760933914217": "water_purifier",
   "1009041048203246": "mixer_grinder",
   "973756478770684": "mixer_grinder",
+  "1664902491904110": "mixer_grinder",
+  "2040115793315626": "ceiling_fan",
+  "2183846322173122": "water_purifier",
+  "4622836738034156": "pedestal_fan",
+  "1540833007086177": "pedestal_fan",
+  "1063457089567212": "pedestal_fan",
+  "1785341275947810": "ceiling_fan",
+  "1117522517412863": "water_purifier",
+  "1640994004224405": "water_purifier",
+  "2058235642240378": "water_purifier",
+  "1470993575131521": "mixer_grinder",
+  "2132254627390386": "mixer_grinder",
+  "1424827643175333": "smart_lock",
+  "4580509622220135": "water_purifier",
   "1859211195067641": "air_purifier",
   "3010177869346117": "air_purifier",
   "2326755088112721": "air_purifier",

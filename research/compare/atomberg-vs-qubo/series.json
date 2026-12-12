@@ -43,6 +43,7 @@
   {
    "name": "Saving line on pedestal and wall fans",
    "ads": [
+    "1063457089567212",
     "1087130470664197",
     "1090290693943316",
     "1110042225397916",
@@ -50,13 +51,15 @@
     "1480962217329995",
     "1486010713665550",
     "1513899883925813",
+    "1540833007086177",
     "1838029863936128",
     "2227837814497192",
     "2440848363118987",
     "2620132648428677",
+    "4622836738034156",
     "982554518140882"
    ],
-   "note": "Twelve fan ads (eight pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026."
+   "note": "Fifteen fan ads (eleven pedestal, four wall) give a saving of up to ₹400, worded every season, every summer, per season or almost 400; the oldest started 11 August 2026, and the three monsoon pedestal films of 14 August and 8 September give it on the end card, never aloud."
   },
   {
    "name": "Technician and AMC trust (Intellon)",
@@ -65,20 +68,22 @@
     "1820644579124274",
     "2857852751252677",
     "28649458564750381",
+    "4580509622220135",
     "962040276504976"
    ],
-   "note": "Five Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; the newest (2 December 2026) plays the technician as a comic ex."
+   "note": "Six Intellon ads built on distrust of RO service visits and bills, all showing the filter-health app; the newest (2 December 2026) plays the technician as a comic ex."
   },
   {
    "name": "Zenova regional demo set",
    "ads": [
     "1042770985156535",
+    "1664902491904110",
     "1976667336337869",
     "1985720855406501",
     "2233034374286141",
     "28024802573817859"
    ],
-   "note": "Five mixer ads with one headline and one long ad text, started 2 to 10 August 2026; four in Tamil or Telugu, none with a price."
+   "note": "Six mixer ads with one headline and one long ad text: five started 2 to 10 August 2026, four of them in Tamil or Telugu, and a Malayalam sadya film on 17 September; none with a price."
   },
   {
    "name": "Zephyr nutri blender set",
@@ -95,9 +100,10 @@
     "1322308182660958",
     "1700453278334466",
     "1707854647238748",
+    "1785341275947810",
     "903369339373221"
    ],
-   "note": "Four ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box, headline and, on a fan catalogue card of 30 November 2026, ad text under a picture of an exhaust fan."
+   "note": "Five ceiling fan ads give up to ₹1,500, as a year, a season or with no period, across voice, box, headline and ad text: on a fan catalogue card of 30 November 2026 under a picture of an exhaust fan, and in the text of the Malayalam Renesa Prime skit, whose captions give no figure."
   },
   {
    "name": "No AMC and service cards (Intellon)",
@@ -148,6 +154,24 @@
     "973756478770684"
    ],
    "note": "One card in two shapes, started 13 and 14 November 2026: \"No Seeds Crushed\" over a black Zenova Fresh jar, 4:5 with a badge and 9:16 with plain text; one ad has filled text, one placeholders."
+  },
+  {
+   "name": "Monsoon couple skit, cut two ways",
+   "ads": [
+    "1540833007086177",
+    "4622836738034156"
+   ],
+   "note": "One pedestal fan skit in two cuts, both started 14 August 2026 on one text: one opens on the sofa, one on the balcony, and the rundown after the skit repeats word for word. A phone screen in both lists the fan at ₹3629; the site says ₹3,799."
+  },
+  {
+   "name": "One filter cutaway, pay for the part (Intellon)",
+   "ads": [
+    "1117522517412863",
+    "2183846322173122",
+    "28649458564750381",
+    "4580509622220135"
+   ],
+   "note": "Three Intellon videos, run as four ads, reuse one filter-housing cutaway: the technician film, a man unboxing it as \"not a normal RO\" (2 years, then pay only for the failed part) and a Telugu clip that ends on \"Pay for only what needs replacing\"."
   },
   {
    "name": "Althea cold-press juicer launch",

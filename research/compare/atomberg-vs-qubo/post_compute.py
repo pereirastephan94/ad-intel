@@ -24,6 +24,9 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    Roman-script reading in its breakdown.md ("Script (verbatim)"); [?] marks a word the reading is unsure of; write-up
    notes in brackets or parentheses are dropped. Silent and unreadable films (step 3) stay blank. Runs before step 2, so
    names in the readings become [name] too.
+7. (128-ad rebuild, 12 Dec evening) Speech the machine could not read: AT-c88 and AT-c90 show "(No script: ...)", never
+   machine text, and open on their ad text's first line; AT-c82 and AT-c86 are scripted from burned-in English captions and
+   AT-c83 in part, each labelled before the first line; all five are left out of the words a minute medians.
 6. (114-ad rebuild, 12 Dec) Doubtful readings: scripts, opening lines and standout frame lines holding [?] are labelled
    doubtful, as on the Stable Money vs Wint Wealth rebuild; the method says what [?] means.
 Usage: python3 post_compute.py <comparison.json>"""
@@ -74,6 +77,10 @@ for k, a in ads.items():
 assert ads["1098587432759678"]["still"] == "images/1098587432759678.jpg"
 assert (Path(__file__).resolve().parent / "redacted" / "1098587432759678.jpg").exists()
 ads["1098587432759678"]["still"] = "../compare/atomberg-vs-qubo/redacted/1098587432759678.jpg"
+# (128-ad pull) A channel handle watermarked beside a man's face in the Telugu Intellon film's still (make_redacted.py)
+assert ads["2183846322173122"]["still"] == "videos/969111965558719/still02_1s.jpg"
+assert (Path(__file__).resolve().parent / "redacted" / "969111965558719_still02_1s.jpg").exists()
+ads["2183846322173122"]["still"] = "../compare/atomberg-vs-qubo/redacted/969111965558719_still02_1s.jpg"
 
 # 5. Roman-script readings from breakdown.md (before the name pass)
 TIME = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*s?\s*$")
@@ -81,15 +88,26 @@ NONLATIN = re.compile(r"[\u0600-\u06ff\u0900-\u0dff]")
 DIRS = {"A": R / "atomberg", "B": R / "qubo"}
 SILENT = {"1319508746204797", "905488495942553", "1323906797467619", "1579443713377183", "1526726438372330",
           "1434575702182418", "1460594576049356", "793609329730468"}  # QB-c25, QB-c26, QB-c18: text over road clips or a card, no voice
-UNREADABLE = {"1675193090238607", "4557774807878977", "29404366079252584"}  # AT-c24 Tamil cut: "No full script" in breakdown.md
+UNREADABLE = {"1675193090238607", "4557774807878977", "29404366079252584",  # AT-c24 Tamil cut: "No full script" in breakdown.md
+              "4182735358692262", "969111965558719"}  # 128-ad pull: AT-c88 (Malayalam) and AT-c90 (Telugu), "Speech lost", no script
+# 128-ad pull: speech the machine could not read, scripted from the burned-in English captions (AT-c82 Tamil voice, AT-c86
+# Malayalam), and the Hindi skit AT-c83 recovered only in part. Their scripts say so before the first line.
+CAPTIONED = {"1629033565256962": "(From the burned-in English captions; the Tamil speech could not be read.) ",
+             "2915953265436745": "(From the burned-in English captions; the Malayalam speech could not be read.) "}
+PARTIAL = {"1712781976519585": "(Partial reading: most of the Hindi speech could not be made out; only the lines below were.) "}
+NO_SCRIPT = "(No script: the speech could not be read.)"
+OPEN_FROM_TEXT = {"4182735358692262", "969111965558719", "1712781976519585"}  # no readable first line: the headline
 # Reading cells that mix a caption with a stage direction, and a bleeped brand name: the words heard or read, exactly.
 CELL_FIX = {("1371336388298948", '"Oh, it\'s so hot." The young man on the sofa scrolls his phone; she asks for the fan to be switched on. [?]'): "Oh, it's so hot. [?]",
             ("29121706244188212", '"Oh, it\'s so hot." [Hinglish line unclear] Then: "Hey, switch on the fan." [?]'): "Oh, it's so hot. Hey, switch on the fan. [?]",
-            ("1387116693404534", "Oh, same, main bhi 10,000 ka liya hai. [Brand] ka hai?"): "Oh, same, main bhi 10,000 ka liya hai. (beep) brand ka hai?"}
-NOSPEECH = re.compile(r"^(no (spoken|clear|text|speech|usable)|none$|end card|on screen:|\(no |music)", re.I)
+            ("1387116693404534", "Oh, same, main bhi 10,000 ka liya hai. [Brand] ka hai?"): "Oh, same, main bhi 10,000 ka liya hai. (beep) brand ka hai?",
+            ("2915953265436745", "I don't believe in your [... cut off]"): "I don't believe in your ...",
+            ("2915953265436745", "We will get a great [... cut off]"): "We will get a great ...",
+            ("2915953265436745", "Let's buy a new fan. / Instagram. [?] / No. / with a remote."): "Let's buy a new fan. Instagram. [?] No. With a remote."}
+NOSPEECH = re.compile(r"^(no (spoken|clear|text|speech|usable)|none$|end card|on screen:|\(no |music|lost\b|not recovered)", re.I)
 
 
-GUESS = re.compile(r"\[([A-Za-z]+)\??\](?!\w)")
+GUESS = re.compile(r"\[(?!name\])([A-Za-z]+)\??\](?!\w)")  # [name] stays [name] (128-ad pull: a caption in AT-c82)
 
 
 def clean(txt):
@@ -128,7 +146,7 @@ for k, a in ads.items():
     if len(rows) < 3:
         assert not NONLATIN.search(a.get("transcript") or ""), (k, a["asset"])
         continue
-    a["transcript"] = " ".join(r[2] for r in rows)
+    a["transcript"] = CAPTIONED.get(a["asset"], "") + PARTIAL.get(a["asset"], "") + " ".join(r[2] for r in rows)
     romanised.add(a["asset"])
     assert not NONLATIN.search(a["transcript"]), a["asset"]
 for side in "AB":
@@ -154,6 +172,15 @@ for k, a in ads.items():
     h = a.get("hook_text") or ""
     if re.search(r"\[(?!\?\]|name\])|\(", h):
         a["hook_text"] = clean(h)
+# (128-ad pull) An opening line tagged without the [?] its reading carries ("zabardast [?]" in the monsoon skit) takes the
+# reading's line, so it is labelled doubtful below and never reads as a sure quote.
+UNSURE = 0
+for k, a in ads.items():
+    rows = read_cache.get(a.get("asset"))
+    h = a.get("hook_text") or ""
+    if rows and "[?]" in rows[0][2] and "[?]" not in h and re.sub(r"\s+", " ", rows[0][2].replace(" [?]", "")) == h:
+        a["hook_text"] = rows[0][2]
+        UNSURE += 1
 
 # 2. Names beside faces
 named = [k for k, a in ads.items() if a["tags"].get("face") == "celebrity_named"]
@@ -163,7 +190,7 @@ for k in named:
 for side in "AB":
     C["breakdowns"]["face"][side] = dict(Counter(a["tags"].get("face") for a in ads.values()
                                                  if a["brand"] == side and a["tags"].get("face")).most_common())
-NAME = re.compile(r"Rajiv Makhni|\bKishore ji\b|\bRohan\b|(?<=door )Anna\b|\bRasika\b|\bKristin\b|\bMoses\b|\bPayal\b", re.I)
+NAME = re.compile(r"Rajiv Makhni|\bKishore ji\b|\bRohan\b|(?<=door )Anna\b|\bRasika\b|\bKristin\b|\bMoses\b|\bPayal\b|@?SimpleGharTelugu", re.I)  # the last: AT-c90's watermark handle (128-ad pull)
 
 
 def unname(o, key=""):
@@ -182,7 +209,9 @@ ads = C["ads"]
 # 3. Machine text without speech (SILENT and UNREADABLE are defined in step 5)
 for k, a in ads.items():
     if a.get("asset") in SILENT | UNREADABLE:
-        a["transcript"] = ""
+        a["transcript"] = NO_SCRIPT if a.get("asset") in UNREADABLE else ""
+    if a.get("asset") in OPEN_FROM_TEXT:  # the headline: words the viewer reads, with no dash or emoji from the long text
+        a["hook_text"] = a["headline"] or first_line(a["body"])
     h = (a.get("hook_text") or "").strip()
     if a.get("asset") in UNREADABLE | {"1319508746204797"} and (h.startswith(("[unintelligible", "unclear (")) or h == "theme"):
         a["hook_text"] = first_line(a["body"]) or a["headline"]
@@ -199,12 +228,14 @@ for side, b in (("A", "atomberg"), ("B", "qubo")):
     for a in ads.values():
         if a["brand"] == side and a["medium"] == "video" and a.get("asset"):
             m = json.loads((R / b / "videos" / a["asset"] / "metrics.json").read_text())
-            if m.get("has_audio", True):
+            # 128-ad pull: speech that was not read (UNREADABLE, CAPTIONED, PARTIAL) has no reliable words a minute; left out
+            if m.get("has_audio", True) and a["asset"] not in UNREADABLE | set(CAPTIONED) | set(PARTIAL):
                 vids[a["asset"]] = (a["row"], 0 if a["asset"] in SILENT else m.get("words_per_min"))
     pc = C["pacing"][side]
     pc["all"]["wpm"] = median(v for _, v in vids.values())
     for r, d in pc["by_row"].items():
-        d["wpm"] = median(v for row_, v in vids.values() if row_ == r)
+        vs = [v for row_, v in vids.values() if row_ == r]
+        d["wpm"] = median(vs) if vs else None
 
 # 6. Doubtful readings (12 Dec, 114 Atomberg ads; ported from the Stable Money and Cult.fit rebuilds). A script holding [?]
 # opens with a lead-in saying so; an opening line or standout frame line holding [?] is shown as "(doubtful) ...";
@@ -233,4 +264,4 @@ assert not left, left
 assert "{{" not in json.dumps(C, ensure_ascii=False)
 assert not NONLATIN.search(json.dumps(C["ads"], ensure_ascii=False) + json.dumps(C["standouts"], ensure_ascii=False))
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: doubtful scripts", doubtful, "romanised assets", len(romanised), "placeholders", fixed_ph, "named-face ads", len(named), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
+print("post_compute: doubtful scripts", doubtful, "unsure openings", UNSURE, "romanised assets", len(romanised), "placeholders", fixed_ph, "named-face ads", len(named), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
