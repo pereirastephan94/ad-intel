@@ -159,6 +159,9 @@
   },
   {
    "q": "build"
+  },
+  {
+   "q": "tech"
   }
  ],
  "total": 73,
@@ -298,13 +301,13 @@
   "2026-12-11T23:05:10.740Z DONE: 75 unique ads of ~73",
   "2026-12-12T04:12:53.887Z view {\"q\":\"build\"} -> 0 ads (window total 0), 0 new, 75 unique of ~73",
   "2026-12-12T04:12:53.890Z all reported ads collected",
-  "2026-12-12T04:12:53.890Z DONE: 75 unique ads of ~73"
+  "2026-12-12T04:12:53.890Z DONE: 75 unique ads of ~73",
+  "2026-12-12T07:53:05.567Z view {\"q\":\"tech\"} -> 7 ads (window total 7), 4 new, 79 unique of ~73",
+  "2026-12-12T07:53:05.570Z all reported ads collected",
+  "2026-12-12T07:53:05.570Z DONE: 79 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "tech"
-  },
   {
    "q": "sales"
   },

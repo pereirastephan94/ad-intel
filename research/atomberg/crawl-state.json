@@ -165,6 +165,9 @@
    "sort": "relevancy_monthly_grouped",
    "dir": "desc",
    "retry": 2
+  },
+  {
+   "q": "you"
   }
  ],
  "total": 308,
@@ -340,13 +343,14 @@
   "2026-12-12T04:53:13.586Z view {\"media\":\"meme\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":2} -> 0 ads (window total 0), 0 new, 106 unique of ~308",
   "2026-12-12T04:53:13.588Z queue was empty: added 51 new view(s), first {\"q\":\"you\"}",
   "2026-12-12T04:53:13.590Z stopping after 1 view(s) as asked",
-  "2026-12-12T04:53:13.590Z PAUSED: 106 unique ads of ~308"
+  "2026-12-12T04:53:13.590Z PAUSED: 106 unique ads of ~308",
+  "2026-12-12T07:25:32.813Z   video 1031930405891844 ok (48.4s, 16 stills)",
+  "2026-12-12T07:25:33.289Z view {\"q\":\"you\"} -> 23 ads (window total 23), 8 new, 114 unique of ~308",
+  "2026-12-12T07:25:33.291Z stopping after 1 view(s) as asked",
+  "2026-12-12T07:25:33.292Z PAUSED: 114 unique ads of ~308"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "you"
-  },
   {
    "q": "your"
   },
