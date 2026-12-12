@@ -1,0 +1,102 @@
+{
+ "asset": "1551123756853539",
+ "first_seen_in": "1200068779033432",
+ "duration_s": 21.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.4,
+   "why": "scene change"
+  },
+  {
+   "t": 4.2,
+   "why": "scene change"
+  },
+  {
+   "t": 8.8,
+   "why": "scene change"
+  },
+  {
+   "t": 9.6,
+   "why": "scene change"
+  },
+  {
+   "t": 10.8,
+   "why": "scene change"
+  },
+  {
+   "t": 12.1,
+   "why": "scene change"
+  },
+  {
+   "t": 13.6,
+   "why": "scene change"
+  },
+  {
+   "t": 14.2,
+   "why": "scene change"
+  },
+  {
+   "t": 16.3,
+   "why": "scene change"
+  },
+  {
+   "t": 16.9,
+   "why": "scene change"
+  },
+  {
+   "t": 20.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Are you wondering how to make your application stand out and get into scalarskul of business? SSB is hosting an info session this Thursday at 7pm with our program director who will explain what we look for and how you can make your application strong. Ask anything about the program, placements, campus life and talk to our alumni directly. Register for the info session this Thursday at 7pm. We will see you there.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.2,
+    "text": "Are you wondering how to make your application stand out and get into scalarskul of business?"
+   },
+   {
+    "start": 4.2,
+    "end": 9.5,
+    "text": "SSB is hosting an info session this Thursday at 7pm with our program director who will explain"
+   },
+   {
+    "start": 9.5,
+    "end": 13.5,
+    "text": "what we look for and how you can make your application strong. Ask anything about the program,"
+   },
+   {
+    "start": 13.5,
+    "end": 18.9,
+    "text": "placements, campus life and talk to our alumni directly. Register for the info session this Thursday"
+   },
+   {
+    "start": 18.9,
+    "end": 20.9,
+    "text": "at 7pm. We will see you there."
+   }
+  ]
+ }
+}

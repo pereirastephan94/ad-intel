@@ -1,0 +1,222 @@
+{
+ "asset": "29413768624944252",
+ "first_seen_in": "1471613781838453",
+ "duration_s": 81.7,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 19.1,
+   "why": "scene change"
+  },
+  {
+   "t": 31,
+   "why": "scene change"
+  },
+  {
+   "t": 37.8,
+   "why": "scene change"
+  },
+  {
+   "t": 40.4,
+   "why": "scene change"
+  },
+  {
+   "t": 43.6,
+   "why": "scene change"
+  },
+  {
+   "t": 46,
+   "why": "scene change"
+  },
+  {
+   "t": 48.6,
+   "why": "scene change"
+  },
+  {
+   "t": 49.6,
+   "why": "scene change"
+  },
+  {
+   "t": 60.2,
+   "why": "scene change"
+  },
+  {
+   "t": 65.5,
+   "why": "scene change"
+  },
+  {
+   "t": 81.4,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "What does MBA stand for? Master of Business Administration. It implies you're an expert. The day you become an expert is the day you die. And that's why I think MBAs are outdated. Not only is the value zero, it is negative because of the opportunity cost associated. A moment you think you know everything about business, you stop growing. And most MBA programs train you to just feel like an expert. Crumbing lecture after lecture, memorizing textbooks, and giving exams before graduating. But the real world doesn't care about experts. They want builders, which is why SSB is different. With a 4% selection rate, SSB brings in the sharpest minds from across the country and students build actual real businesses from scratch and pitch it to actual investors, getting direct feedback from founders. And even if they fail, they would have learnt everything about how businesses work, which no lectures could ever teach you. And that shows in the businesses our students have built, which students doing crores and revenue, but even sharks are investing in our startups. Team will fund you, which I'll stop making it in the equity day. And others are moving into high impact roles in companies like Urban Company, Blinkit and Razer Pay, with an average salary jump of 3.2x. Real experience makes the difference, and that's what an MBA should have always been.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2,
+    "text": "What does MBA stand for?"
+   },
+   {
+    "start": 2,
+    "end": 4,
+    "text": "Master of Business Administration."
+   },
+   {
+    "start": 4,
+    "end": 6,
+    "text": "It implies you're an expert."
+   },
+   {
+    "start": 6,
+    "end": 10,
+    "text": "The day you become an expert is the day you die."
+   },
+   {
+    "start": 10,
+    "end": 12,
+    "text": "And that's why I think MBAs are outdated."
+   },
+   {
+    "start": 12,
+    "end": 16,
+    "text": "Not only is the value zero, it is negative"
+   },
+   {
+    "start": 16,
+    "end": 19,
+    "text": "because of the opportunity cost associated."
+   },
+   {
+    "start": 19,
+    "end": 21,
+    "text": "A moment you think you know everything about business,"
+   },
+   {
+    "start": 21,
+    "end": 22,
+    "text": "you stop growing."
+   },
+   {
+    "start": 22,
+    "end": 26,
+    "text": "And most MBA programs train you to just feel like an expert."
+   },
+   {
+    "start": 26,
+    "end": 28,
+    "text": "Crumbing lecture after lecture, memorizing textbooks,"
+   },
+   {
+    "start": 28,
+    "end": 31,
+    "text": "and giving exams before graduating."
+   },
+   {
+    "start": 31,
+    "end": 34,
+    "text": "But the real world doesn't care about experts."
+   },
+   {
+    "start": 34,
+    "end": 37,
+    "text": "They want builders, which is why SSB is different."
+   },
+   {
+    "start": 37,
+    "end": 40,
+    "text": "With a 4% selection rate, SSB brings in the sharpest minds"
+   },
+   {
+    "start": 40,
+    "end": 44,
+    "text": "from across the country and students build actual real businesses"
+   },
+   {
+    "start": 44,
+    "end": 46,
+    "text": "from scratch and pitch it to actual investors,"
+   },
+   {
+    "start": 46,
+    "end": 49,
+    "text": "getting direct feedback from founders."
+   },
+   {
+    "start": 49,
+    "end": 52,
+    "text": "And even if they fail, they would have learnt everything"
+   },
+   {
+    "start": 52,
+    "end": 55,
+    "text": "about how businesses work, which no lectures could ever teach you."
+   },
+   {
+    "start": 56,
+    "end": 58,
+    "text": "And that shows in the businesses our students have built,"
+   },
+   {
+    "start": 58,
+    "end": 60,
+    "text": "which students doing crores and revenue,"
+   },
+   {
+    "start": 60,
+    "end": 62,
+    "text": "but even sharks are investing in our startups."
+   },
+   {
+    "start": 62,
+    "end": 65,
+    "text": "Team will fund you, which I'll stop making it in the equity day."
+   },
+   {
+    "start": 65,
+    "end": 68,
+    "text": "And others are moving into high impact roles in companies"
+   },
+   {
+    "start": 68,
+    "end": 70,
+    "text": "like Urban Company, Blinkit and Razer Pay,"
+   },
+   {
+    "start": 70,
+    "end": 73,
+    "text": "with an average salary jump of 3.2x."
+   },
+   {
+    "start": 73,
+    "end": 75,
+    "text": "Real experience makes the difference,"
+   },
+   {
+    "start": 75,
+    "end": 77,
+    "text": "and that's what an MBA should have always been."
+   }
+  ]
+ }
+}

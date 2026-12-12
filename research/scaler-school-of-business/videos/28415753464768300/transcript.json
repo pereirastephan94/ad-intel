@@ -1,0 +1,132 @@
+{
+ "asset": "28415753464768300",
+ "first_seen_in": "1163126759438797",
+ "duration_s": 56.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.3,
+   "why": "scene change"
+  },
+  {
+   "t": 5.8,
+   "why": "scene change"
+  },
+  {
+   "t": 13.8,
+   "why": "scene change"
+  },
+  {
+   "t": 18.8,
+   "why": "scene change"
+  },
+  {
+   "t": 21.9,
+   "why": "scene change"
+  },
+  {
+   "t": 27.2,
+   "why": "scene change"
+  },
+  {
+   "t": 31.6,
+   "why": "scene change"
+  },
+  {
+   "t": 39.8,
+   "why": "scene change"
+  },
+  {
+   "t": 42.2,
+   "why": "scene change"
+  },
+  {
+   "t": 50.2,
+   "why": "scene change"
+  },
+  {
+   "t": 55.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "We are choosing just 100 people for the next cohort of Scala School of Business, where only 4% of applicants get in. We are selective because the people next to you matter as much as the people teaching you. Some of our students build startups. At the Scala Innovation startup lab, SSB students recently held startups drive over $500,000 in revenue, and they pitched the ideas to sharks like Anupamital right here on campus, where one student was even offered 50 lakhs from him. Others move into leadership roles like Founders Office, Strategy and Product Roles and Companies like, Linkit, Urban Company and Emergence Lab. What has helped our students through this is the decade of experience our Founders have built through Scala. With over 1000 partner MNC's and startups, some of the most exciting leaders in the country teaching our students, which has led to our students getting an average hike of 320% and our last cohort receive an average CTC of 21 lakhs. At SSB we believe we only succeed if our students succeed.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 5.9,
+    "text": "We are choosing just 100 people for the next cohort of Scala School of Business, where only 4% of applicants get in."
+   },
+   {
+    "start": 5.9,
+    "end": 10.2,
+    "text": "We are selective because the people next to you matter as much as the people teaching you."
+   },
+   {
+    "start": 10.2,
+    "end": 13.6,
+    "text": "Some of our students build startups. At the Scala Innovation startup lab,"
+   },
+   {
+    "start": 13.6,
+    "end": 19.8,
+    "text": "SSB students recently held startups drive over $500,000 in revenue, and they pitched the ideas to sharks like"
+   },
+   {
+    "start": 19.8,
+    "end": 24.6,
+    "text": "Anupamital right here on campus, where one student was even offered 50 lakhs from him."
+   },
+   {
+    "start": 24.6,
+    "end": 29.3,
+    "text": "Others move into leadership roles like Founders Office, Strategy and Product Roles and Companies"
+   },
+   {
+    "start": 29.3,
+    "end": 33.9,
+    "text": "like, Linkit, Urban Company and Emergence Lab. What has helped our students through this is the"
+   },
+   {
+    "start": 33.9,
+    "end": 39.1,
+    "text": "decade of experience our Founders have built through Scala. With over 1000 partner MNC's and startups,"
+   },
+   {
+    "start": 39.1,
+    "end": 44.1,
+    "text": "some of the most exciting leaders in the country teaching our students, which has led to our students"
+   },
+   {
+    "start": 44.1,
+    "end": 49.4,
+    "text": "getting an average hike of 320% and our last cohort receive an average CTC of 21 lakhs."
+   },
+   {
+    "start": 49.4,
+    "end": 53.2,
+    "text": "At SSB we believe we only succeed if our students succeed."
+   }
+  ]
+ }
+}

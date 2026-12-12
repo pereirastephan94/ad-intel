@@ -1,0 +1,122 @@
+{
+ "asset": "1134490759350330",
+ "first_seen_in": "1685804489848288",
+ "duration_s": 33.7,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.1,
+   "why": "scene change"
+  },
+  {
+   "t": 7.5,
+   "why": "scene change"
+  },
+  {
+   "t": 9.4,
+   "why": "scene change"
+  },
+  {
+   "t": 11.4,
+   "why": "scene change"
+  },
+  {
+   "t": 13.5,
+   "why": "scene change"
+  },
+  {
+   "t": 15.6,
+   "why": "scene change"
+  },
+  {
+   "t": 19,
+   "why": "scene change"
+  },
+  {
+   "t": 21.9,
+   "why": "scene change"
+  },
+  {
+   "t": 23.8,
+   "why": "scene change"
+  },
+  {
+   "t": 26.1,
+   "why": "scene change"
+  },
+  {
+   "t": 33.4,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Do you want to get into Founders Office roles right after your MBA? Learn how at Scala School of Businesses like Masterclass this Tuesday at 7pm. These roles are rarely posted and have no fixed job description, but you work right beside the Founder and own their toughest problems. Shelley and I am Calcutta Allen and Chief of Staff at Slick. India's 60-minute fashion delivery startup will take you through this step-by-step. She'll show you what the role looks like day-to-day and the skills founders hire for. To find out exactly what it takes to get into Founders Office roles straight after your MBA. Register now.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "Do you want to get into Founders Office roles right after your MBA?"
+   },
+   {
+    "start": 3,
+    "end": 7.6,
+    "text": "Learn how at Scala School of Businesses like Masterclass this Tuesday at 7pm."
+   },
+   {
+    "start": 7.6,
+    "end": 11.5,
+    "text": "These roles are rarely posted and have no fixed job description,"
+   },
+   {
+    "start": 11.5,
+    "end": 15.7,
+    "text": "but you work right beside the Founder and own their toughest problems."
+   },
+   {
+    "start": 15.7,
+    "end": 19.6,
+    "text": "Shelley and I am Calcutta Allen and Chief of Staff at Slick."
+   },
+   {
+    "start": 19.6,
+    "end": 23.8,
+    "text": "India's 60-minute fashion delivery startup will take you through this step-by-step."
+   },
+   {
+    "start": 23.8,
+    "end": 28.1,
+    "text": "She'll show you what the role looks like day-to-day and the skills founders hire for."
+   },
+   {
+    "start": 28.1,
+    "end": 32.6,
+    "text": "To find out exactly what it takes to get into Founders Office roles straight after your MBA."
+   },
+   {
+    "start": 32.6,
+    "end": 33.6,
+    "text": "Register now."
+   }
+  ]
+ }
+}

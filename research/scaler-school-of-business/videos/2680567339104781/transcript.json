@@ -1,0 +1,42 @@
+{
+ "asset": "2680567339104781",
+ "first_seen_in": "1742353207255371",
+ "duration_s": 15.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 14.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "And probably will be for life",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3,
+    "text": "And probably will be for life"
+   }
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "asset": "1406365544907552",
+ "first_seen_in": "2348493015942449",
+ "duration_s": 34.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.1,
+   "why": "scene change"
+  },
+  {
+   "t": 5.4,
+   "why": "scene change"
+  },
+  {
+   "t": 7.7,
+   "why": "scene change"
+  },
+  {
+   "t": 11.3,
+   "why": "scene change"
+  },
+  {
+   "t": 12.7,
+   "why": "scene change"
+  },
+  {
+   "t": 14.9,
+   "why": "scene change"
+  },
+  {
+   "t": 16.8,
+   "why": "scene change"
+  },
+  {
+   "t": 17.8,
+   "why": "scene change"
+  },
+  {
+   "t": 22.6,
+   "why": "scene change"
+  },
+  {
+   "t": 29.4,
+   "why": "scene change"
+  },
+  {
+   "t": 34.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Cat is done, but your personal style won't be the only thing that decides your MBA. SSB's info session this Thursday at 7pm shows you exactly what recruiters look for. Most colleges treat your cat score as the cut off, recruiters don't. They hire for leadership, problem solving and communication, and most MBAs never evaluate that. That's the gap that we close from day one. 87% of our first cohort moved into roles at companies like Plinkit, Urban Company and Razor Pay. Register for the info session this Thursday at 7pm. You do not want to miss this.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.2,
+    "text": "Cat is done, but your personal style won't be the only thing that decides your MBA."
+   },
+   {
+    "start": 4.2,
+    "end": 8.9,
+    "text": "SSB's info session this Thursday at 7pm shows you exactly what recruiters look for."
+   },
+   {
+    "start": 8.9,
+    "end": 12.7,
+    "text": "Most colleges treat your cat score as the cut off, recruiters don't."
+   },
+   {
+    "start": 12.7,
+    "end": 18,
+    "text": "They hire for leadership, problem solving and communication, and most MBAs never evaluate that."
+   },
+   {
+    "start": 18,
+    "end": 20.2,
+    "text": "That's the gap that we close from day one."
+   },
+   {
+    "start": 20.8,
+    "end": 26.7,
+    "text": "87% of our first cohort moved into roles at companies like Plinkit, Urban Company and Razor Pay."
+   },
+   {
+    "start": 26.7,
+    "end": 29.5,
+    "text": "Register for the info session this Thursday at 7pm."
+   },
+   {
+    "start": 29.5,
+    "end": 31.5,
+    "text": "You do not want to miss this."
+   }
+  ]
+ }
+}

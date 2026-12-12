@@ -1,0 +1,127 @@
+{
+ "asset": "1101411522921914",
+ "first_seen_in": "1135797905959613",
+ "duration_s": 36.6,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.3,
+   "why": "scene change"
+  },
+  {
+   "t": 5.8,
+   "why": "scene change"
+  },
+  {
+   "t": 10.1,
+   "why": "scene change"
+  },
+  {
+   "t": 11.5,
+   "why": "scene change"
+  },
+  {
+   "t": 14.4,
+   "why": "scene change"
+  },
+  {
+   "t": 17.7,
+   "why": "scene change"
+  },
+  {
+   "t": 22.6,
+   "why": "scene change"
+  },
+  {
+   "t": 24.9,
+   "why": "scene change"
+  },
+  {
+   "t": 27.2,
+   "why": "scene change"
+  },
+  {
+   "t": 30.7,
+   "why": "scene change"
+  },
+  {
+   "t": 36.3,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Choosing an MBA in an AI First World, check these three things before you make a decision. Our program director walks through all three, this Thursday at 7pm. You might have questions like, who will teach me, what will I build and where will I be placed? At Scalers School of Business, you learn from a senior product director at Rezope, the CMO of Epigarmia and a McKinsey Engagement Manager. You build two businesses and pitch them to investors. Our founding cohort has moved into roles at Blinkit, Urban Company, Rezope and many more, with an average salary jump of 3.2x. Register for the info session this Thursday at 7pm and ask us anything. See you there.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.6,
+    "text": "Choosing an MBA in an AI First World, check these three things before you make a decision."
+   },
+   {
+    "start": 4.6,
+    "end": 8.9,
+    "text": "Our program director walks through all three, this Thursday at 7pm."
+   },
+   {
+    "start": 8.9,
+    "end": 12.5,
+    "text": "You might have questions like, who will teach me, what will I build and where will I be placed?"
+   },
+   {
+    "start": 12.5,
+    "end": 16,
+    "text": "At Scalers School of Business, you learn from a senior product director at Rezope,"
+   },
+   {
+    "start": 16,
+    "end": 19.9,
+    "text": "the CMO of Epigarmia and a McKinsey Engagement Manager."
+   },
+   {
+    "start": 19.9,
+    "end": 22.6,
+    "text": "You build two businesses and pitch them to investors."
+   },
+   {
+    "start": 22.6,
+    "end": 27.9,
+    "text": "Our founding cohort has moved into roles at Blinkit, Urban Company, Rezope and many more,"
+   },
+   {
+    "start": 27.9,
+    "end": 30.6,
+    "text": "with an average salary jump of 3.2x."
+   },
+   {
+    "start": 30.6,
+    "end": 35.3,
+    "text": "Register for the info session this Thursday at 7pm and ask us anything."
+   },
+   {
+    "start": 35.3,
+    "end": 36.2,
+    "text": "See you there."
+   }
+  ]
+ }
+}

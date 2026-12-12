@@ -81,6 +81,11 @@
    "media": "video",
    "sort": "total_impressions",
    "dir": "asc"
+  },
+  {
+   "media": "image",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
   }
  ],
  "total": 1356,
@@ -141,15 +146,27 @@
   "2026-12-12T03:51:52.874Z PAUSED: 60 unique ads of ~1356",
   "2026-12-12T07:04:45.727Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 60 unique of ~1356",
   "2026-12-12T07:04:45.730Z stopping after 1 view(s) as asked",
-  "2026-12-12T07:04:45.730Z PAUSED: 60 unique ads of ~1356"
+  "2026-12-12T07:04:45.730Z PAUSED: 60 unique ads of ~1356",
+  "2026-12-12T11:30:35.863Z   video 1447985973732304 ok (6.1s, 6 stills)",
+  "2026-12-12T11:30:43.869Z   video 3742534512553975 ok (15.8s, 11 stills)",
+  "2026-12-12T11:30:52.429Z   video 1299756541308215 ok (44.6s, 15 stills)",
+  "2026-12-12T11:30:56.929Z   video 1204766692081607 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:01.591Z   video 29254324077556750 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:06.605Z   video 1967886830762227 ok (6s, 6 stills)",
+  "2026-12-12T11:31:12.586Z   video 1202062189162909 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:17.310Z   video 1497066075822001 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:22.274Z   video 1635894741024550 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:26.868Z   video 1178220318246971 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:31.574Z   video 1472595077612759 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:36.344Z   video 1703097818216865 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:42.037Z   video 1153188803969941 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:46.694Z   video 1495162452375902 ok (6.1s, 6 stills)",
+  "2026-12-12T11:31:46.694Z view {\"media\":\"image\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 30 ads (window total 121), 30 new, 90 unique of ~1356",
+  "2026-12-12T11:31:46.696Z stopping after 1 view(s) as asked",
+  "2026-12-12T11:31:46.696Z PAUSED: 90 unique ads of ~1356"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "image",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
   {
    "media": "image",
    "sort": "total_impressions",
