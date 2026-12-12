@@ -91,3 +91,13 @@ Pages read: /school-of-business/ (home), /admission/, /faq/, /minimal-landing/, 
 - **Programme length.** End cards: "18-Month"; the timeline ads promise results "by month 3" and "in less than a year", which the site's terms (5 terms, then internship) do not contradict but do not state.
 - **"50 lakh".** Ads use it four ways (brand scale, D2C aim, funding offer, D2C revenue target); the site's 50 lakh is the curriculum video title above (a dropshipping challenge) and the /v1/ line "Offered 50 lakh to a student startup", and its D2C target is "₹5L+ revenue within 6 weeks".
 - **Working professionals.** Scaler's own online PGP promises "Upskill without having to quit your job" and "Weekends only", the line Mesa's Ascend ads lead on; no sampled SSB ad is for it.
+
+## Build-day check, 12 Dec 2026 (comparison with Mesa)
+Read again at build time with curl (home, /admission/, /faq/, /minimal-landing/, /minimal-landing/v1/):
+- Home and admission: "Early Bird Intake Deadline : 14th Dec 2026"; /v1/: "Early Bird Intake Application Deadline - 20th Dec 2026", "Early bird closes 20 Dec". Unchanged from the reading above.
+- /v1/: "150 Seats" (twice). No other page gives a seat count.
+- Home: "3.2× Average Salary Hike"; /v1/: "A 3.2x average hike for the founding cohort, and 500+ hiring partners across two cohorts". No page says 320%.
+- No page read states "4%" as a selection rate (searched all five pages).
+- Admission steps: application, "Submit a video essay as part of the Application flow", "Industry leaders interview round" with a case study, "may request an additional" round, results in 3 to 5 days. No entrance test. The words "entrance tests" appear only as a scholarship criterion ("Top rank in national/international management entrance tests"); the FAQ: "management test scores are not mandatory".
+- Landing page: "1200+ hiring partners", "19 LPA", "23 LPA" (unchanged).
+- Home: "Launch 3 Real AI products", "Target ₹5L+ revenue within 6 weeks", "Work with 100+ industry leaders on company-sourced projects", "Includes a 3-6 Months Internship", "Scaler's Online Legacy: Since 2016".

@@ -5,15 +5,21 @@
   "undergraduate": "Undergraduate programme",
   "online_pgp": "Scaler Online PGP, weekends",
   "venture_building": "PGP in Venture Building (freshers)",
-  "summer_school": "Future Founders Summer School"
+  "summer_school": "Future Founders Summer School",
+  "info_session": "Info session or masterclass"
  },
  "site": {
-  "fetched": "2026-11-22",
+  "fetched": "2026-12-12",
   "A": [
    {
     "key": "pgp_fulltime",
-    "claim": "The PGP in Management & Tech: \"India's only B-school built by industry leaders for India's future leaders\"; 18 months, Bengaluru, ₹23,00,000; early bird closes 29 Nov 2026; \"19 LPA Avg. CTC (Cohort 1)\", \"1200+ hiring partners\"",
+    "claim": "The PGP in Management & Tech: \"India's only B-school built by industry leaders for India's future leaders\"; 18 months, Bengaluru, ₹23,00,000; \"3.2× Average Salary Hike\"; early bird closes 14 Dec 2026 (home, admission) or 20 Dec (the /v1/ page, which also says \"150 Seats\"); no entrance test",
     "url": "https://www.scaler.com/school-of-business/"
+   },
+   {
+    "key": "info_session",
+    "claim": "The event page for the 15 December masterclass (\"Tue, 15 December, 7:00 to 8:00 PM\", live, online); no page found for the Thursday info sessions",
+    "url": "https://www.scaler.com/event/how-to-get-into-a-founders-office-role-after-mba---c4is6/"
    },
    {
     "key": "online_pgp",
@@ -24,12 +30,12 @@
   "B": [
    {
     "key": "pgp_fulltime",
-    "claim": "The PGP in Startup Leadership & Entrepreneurship: \"The business school where you build real businesses\"; 12 months, 175 seats, ₹25,35,000 early bird plus GST; \"26L Average CTC\", \"2.8X\", \"100% Placement rate\"",
+    "claim": "The PGP in Startup Leadership & Entrepreneurship: \"The business school where you build real businesses\"; 12 months, ₹25,35,000 early bird plus GST; \"26L Average CTC\" (\"audited by B2K Analytics across Cohorts 1 and 2\"), \"2.8X\"; \"Round 1 closes 20 Dec\"; 175 seats on 19 Nov, no seat count on 12 Dec",
     "url": "https://mesaschool.co/pgp/"
    },
    {
     "key": "ascend",
-    "claim": "The Ascend hybrid PGP: \"Keep your job\"; 12 months of weekends, about 10 hours a week, ₹22,00,000 early bird to 29 Nov 2026",
+    "claim": "The Ascend hybrid PGP: \"Keep your job\"; 12 months of weekends, about 10 hours a week, ₹22,00,000; early bird closed 29 Nov 2026, Round 1 closes 22 Dec 2026 (read 12 Dec)",
     "url": "https://mesaschool.co/ascend"
    },
    {
@@ -82,6 +88,36 @@
   "1124686257016435": "pgp_fulltime",
   "2072772623441868": "pgp_fulltime",
   "1868107184215645": "pgp_fulltime",
+  "1135797905959613": "info_session",
+  "2019165079057654": "pgp_fulltime",
+  "1484401833870017": "pgp_fulltime",
+  "1716214366749791": "pgp_fulltime",
+  "1814706273125999": "pgp_fulltime",
+  "1854955898957349": "pgp_fulltime",
+  "1685804489848288": "info_session",
+  "1200068779033432": "info_session",
+  "2348493015942449": "info_session",
+  "1944618703174779": "pgp_fulltime",
+  "1742353207255371": "pgp_fulltime",
+  "1163126759438797": "pgp_fulltime",
+  "1516129923702060": "pgp_fulltime",
+  "1988157539232937": "pgp_fulltime",
+  "1674038534045604": "pgp_fulltime",
+  "1603691031799227": "pgp_fulltime",
+  "1852827639172471": "pgp_fulltime",
+  "1471613781838453": "pgp_fulltime",
+  "1174762548374144": "pgp_fulltime",
+  "2732321280534587": "pgp_fulltime",
+  "1638529574691829": "pgp_fulltime",
+  "1102275855916341": "pgp_fulltime",
+  "3198997213630235": "pgp_fulltime",
+  "3107137116369907": "pgp_fulltime",
+  "1146163508015726": "pgp_fulltime",
+  "1897019691312350": "pgp_fulltime",
+  "995620586545435": "pgp_fulltime",
+  "3996470300494377": "pgp_fulltime",
+  "1143662324952986": "pgp_fulltime",
+  "1532959028894332": "pgp_fulltime",
   "2199957264231150": "pgp_fulltime",
   "1133899169019919": "pgp_fulltime",
   "1847179944074246": "pgp_fulltime",
@@ -332,5 +368,5 @@
   "1191387163223292": "pgp_fulltime",
   "1886211892822968": "ascend"
  },
- "_note": "One key per ad. SSB: all 30 sell the full-time PGP. Mesa: keyword rules (product_rules.json) agree with the landing page for 248 of 249; 1970342450594518 (untagged image) placed by its landing page. Eight Mesa image ads have no tags file (1869528954041204, 1732065028482602, 2128138734496082, 906608125797374, 1696700812173178, 1970342450594518, 1191387163223292, 1886211892822968) and are placed by headline and landing page."
+ "_note": "One key per ad. SSB (60 ads, 12 Dec): 56 sell the full-time PGP, 4 promote a live info session or masterclass (c18 to c21, set by fix_products.py). Mesa: keyword rules (product_rules.json) agree with the landing page for 248 of 249; 1970342450594518 (untagged image) placed by its landing page. Eight Mesa image ads have no tags file (1869528954041204, 1732065028482602, 2128138734496082, 906608125797374, 1696700812173178, 1970342450594518, 1191387163223292, 1886211892822968) and are placed by headline and landing page."
 }

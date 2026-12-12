@@ -1,50 +1,83 @@
 {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series. SSB's shared ad text and headline (53 and 41 ads) is a template on nearly every ad, not an idea, and is left out so it does not outrank the ideas.",
  "A": [
   {
    "name": "Openings that run down the MBA",
    "ads": [
     "1123141853818596",
     "1171509055224316",
+    "1174762548374144",
+    "1471613781838453",
+    "1484401833870017",
     "1520277566815599",
     "1537759174845618",
     "1550037320477300",
     "1641897867684154",
+    "2019165079057654",
     "2220191705516119",
     "2584177385340569",
     "30428598886741065",
+    "3107137116369907",
+    "3198997213630235",
     "954275137769376",
     "1150917287446121"
    ],
-   "note": "11 of 30 ads open by calling the MBA or college outdated, dead, not enough or its graduates underused; 3 of them say \"outdated\" and \"unemployable\"."
+   "note": "17 of 60 ads open by calling the MBA or college outdated, dead, not enough or its graduates underused (c01 5, c04 4, c05 5, one c03 cut, c17 2); 5 say \"outdated\" and \"unemployable\", 2 open \"What does MBA stand for?\" and call its value negative."
   },
   {
    "name": "Same footage in several shapes",
    "ads": [
     "1123141853818596",
+    "1143662324952986",
     "1150917287446121",
     "1449287253327664",
+    "1484401833870017",
+    "1532959028894332",
+    "1603691031799227",
     "1606603584081935",
     "1641897867684154",
     "1702071564771479",
+    "1852827639172471",
     "1915321486513257",
+    "2019165079057654",
     "2128818651073533",
     "2160336601279943",
     "2559185667923714",
+    "2732321280534587",
     "3476645972514831",
+    "3996470300494377",
     "954275137769376"
    ],
-   "note": "Four ideas run in two shapes each (16:9 with 9:16, 4:5 or square); some cuts drop or swap the first sentence."
+   "note": "Five ideas run in two shapes each (16:9 with 9:16, 4:5 or square); some cuts drop or swap the first sentence, and the 9:16 cut of one recruitment film captions 320% where the speech says 3.2x."
+  },
+  {
+   "name": "Recruitment calls built on 100",
+   "ads": [
+    "1163126759438797",
+    "1603691031799227",
+    "1716214366749791",
+    "1814706273125999",
+    "1852827639172471",
+    "1854955898957349",
+    "1944618703174779",
+    "2732321280534587"
+   ],
+   "note": "Four December ideas, 8 ads, open on a call for \"over 100\", \"100 special\", \"just 100\" or \"100+\" people; the /v1/ page says 150 seats, and the \"only 4%\" three of them add is on no page read."
   },
   {
    "name": "Named companies in the story",
    "ads": [
+    "1143662324952986",
     "1171509055224316",
     "1406583844890391",
     "1449287253327664",
+    "1532959028894332",
     "1537759174845618",
+    "1674038534045604",
     "1702071564771479",
     "1915321486513257",
+    "1944618703174779",
+    "1988157539232937",
     "2128818651073533",
     "2160336601279943",
     "2220191705516119",
@@ -53,16 +86,19 @@
     "3476645972514831",
     "4572207989702796"
    ],
-   "note": "Mokobara is spoken or captioned in three ideas (8 ads); the timeline film names Sequoia, McKinsey, Zomato, Razorpay and Apple (5 ads), spoken only."
+   "note": "Mokobara is spoken or captioned in four ideas (12 ads); the timeline film names Sequoia, McKinsey, Zomato, Razorpay and Apple (6 ads), spoken only."
   },
   {
-   "name": "50 lakh in three meanings",
+   "name": "50 lakh in four meanings",
    "ads": [
     "1124686257016435",
+    "1143662324952986",
+    "1163126759438797",
     "1171509055224316",
     "1537759174845618",
     "1702071564771479",
     "1868107184215645",
+    "1944618703174779",
     "2072772623441868",
     "2128818651073533",
     "2160336601279943",
@@ -71,29 +107,63 @@
     "30428598886741065",
     "3476645972514831"
    ],
-   "note": "50 lakh is a brand's revenue, a D2C aim or a funding offer to a student, with no source or student named."
+   "note": "50 lakh is a brand's scale, a D2C aim, a funding offer to a student and a D2C revenue target, in 15 ads by a search of the readings, with no student named or document shown."
   },
   {
    "name": "One interview closing line, three scripts",
    "ads": [
     "1123141853818596",
+    "1146163508015726",
     "1150917287446121",
+    "1484401833870017",
     "1606603584081935",
     "1641897867684154",
+    "1897019691312350",
+    "2019165079057654",
+    "3996470300494377",
     "902388459562279",
     "954275137769376"
    ],
-   "note": "\"If I was a student ... like an SSB today, I do think that exposure would have helped\" closes three scripts; none labels who speaks."
+   "note": "\"If I was a student ... like an SSB today, I do think that exposure would have helped\" closes three scripts in 11 ads; none labels who speaks."
   },
   {
    "name": "Early bird date after the date",
    "ads": [
     "954275137769376",
     "1123141853818596",
+    "2019165079057654",
+    "1484401833870017",
     "1406583844890391",
-    "4572207989702796"
+    "4572207989702796",
+    "1988157539232937",
+    "1674038534045604"
    ],
-   "note": "Four ads started 17 to 19 Nov still show \"Early Bird Deadline 1st November 2026\", two in the headline and two on the end card."
+   "note": "Eight ads started 17 Nov to 10 Dec still show \"Early Bird Deadline 1st November 2026\", four in the headline and four on the end card; the school's pages say 14 Dec or 20 Dec."
+  },
+  {
+   "name": "Hinglish films",
+   "ads": [
+    "1102275855916341",
+    "1124686257016435",
+    "1158472623424651",
+    "1171956518634001",
+    "1465550381588400",
+    "1516129923702060",
+    "1638529574691829",
+    "1868107184215645",
+    "2072772623441868"
+   ],
+   "note": "Three ideas, 9 ads, speak Hinglish with Roman-script captions (an endorsement, a 15-second funding clip, a fast B-school critique); none of Mesa's 126 videos is in Hinglish. No speaker is labelled with a role."
+  },
+  {
+   "name": "Info-session promotions",
+   "ads": [
+    "1135797905959613",
+    "1200068779033432",
+    "1685804489848288",
+    "2348493015942449"
+   ],
+   "note": "Four films started 9 or 10 Dec, one presenter at one desk (linked by set and clothing), each to a registration link; three say \"this Thursday at 7pm\" with no date, one prints Tuesday 15 December."
   }
  ],
  "B": [

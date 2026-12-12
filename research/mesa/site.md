@@ -44,3 +44,11 @@ Text fetched by the Mesa teardown on 19 and 20 Nov 2026 (saved as research/mesa/
 - Ascend ads repeat the site's "keep your job" promise almost word for word in image headlines; the Ascend speech never says "Ascend".
 - No sampled ad states a fee. Ascend image ads name an early bird close (26 November 2026 on one idea) while the site says 29 Nov 2026.
 - "MBA" appears mainly as the thing Mesa is not ("Not another MBA" image ads).
+
+## Re-read on 12 Dec 2026 (SSB comparison rebuild)
+Fetched with curl: https://mesaschool.co/, /pgp/, /pgp-sle1, /ascend, /ug/ (all 200). The ads were not pulled again; only the pages.
+- PGP page: no seat count anywhere (the 19 Nov text said "175 seats" and "enrols 175 students per cohort"); "Seats are typically 80% full by the end of Round 2" remains. Rounds: Early Bird Oct 25, 2026; Round 1 Dec 20, 2026; Round 2 Feb 28, 2027; Round 3 May 2, 2027; Round 4 July 4, 2027; fees ₹25,35,000 to ₹27,85,000 plus GST, unchanged.
+- /pgp-sle1: "Free to apply · Round 1 closes 20 Dec" (19 Nov: 27 Dec).
+- Home and /pgp-sle1: "Graduates of Mesa's PGP in Startup Leadership & Entrepreneurship report an average CTC of ₹26 lakh, audited by B2K Analytics across Cohorts 1 and 2 — an average 2.8X jump over pre-Mesa compensation. The top 25% of graduates average ₹36.5 lakh, and 58% are placed in founder-facing roles." Strip: 26L, 58%, 2.8X, 500+ partner startups, 36.5L.
+- Ascend: First Movers Oct 26, Early Bird Nov 29, Round 1 Dec 22, 2026, Round 2 Jan 22, Round 3 Feb 21, 2027; ₹22,00,000 to ₹23,00,000; "Your typical week: about 10 hours"; "Your target: ₹5L+ in sales revenue in the first 8 weeks"; six scholarships (no amount read). The image ads' "26 November 2026" and the page's 29 Nov have both passed.
+- UG: "Early Bird Deadline: 28th December, 2026" (unchanged).

@@ -23,23 +23,31 @@ def by_c(c, ids):
 def by_asset(ads, assets):
     return [k for k in sorted(ads) if ads[k].get("video_asset") in assets]
 
-mba_down = by_c(ca, {"SSB-c01", "SSB-c04", "SSB-c05"}) + ["1150917287446121"]
-early = ["954275137769376", "1123141853818596", "1406583844890391", "4572207989702796"]
+# 12 Dec 2026, SSB on 60 ads: every count below follows concepts.md and was recounted with a script (check_figures.py).
+mba_down = by_c(ca, {"SSB-c01", "SSB-c04", "SSB-c05", "SSB-c17"}) + ["1150917287446121"]
+early = ["954275137769376", "1123141853818596", "2019165079057654", "1484401833870017",
+         "1406583844890391", "4572207989702796", "1988157539232937", "1674038534045604"]
 series = {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series. SSB's shared ad text and headline (53 and 41 ads) is a template on nearly every ad, not an idea, and is left out so it does not outrank the ideas.",
  "A": [
   {"name": "Openings that run down the MBA", "ads": mba_down,
-   "note": "11 of 30 ads open by calling the MBA or college outdated, dead, not enough or its graduates underused; 3 of them say \"outdated\" and \"unemployable\"."},
-  {"name": "Same footage in several shapes", "ads": by_c(ca, {"SSB-c02", "SSB-c03", "SSB-c05", "SSB-c10"}),
-   "note": "Four ideas run in two shapes each (16:9 with 9:16, 4:5 or square); some cuts drop or swap the first sentence."},
-  {"name": "Named companies in the story", "ads": by_c(ca, {"SSB-c02", "SSB-c04", "SSB-c07", "SSB-c10"}),
-   "note": "Mokobara is spoken or captioned in three ideas (8 ads); the timeline film names Sequoia, McKinsey, Zomato, Razorpay and Apple (5 ads), spoken only."},
-  {"name": "50 lakh in three meanings", "ads": by_c(ca, {"SSB-c04", "SSB-c10", "SSB-c11"}),
-   "note": "50 lakh is a brand's revenue, a D2C aim or a funding offer to a student, with no source or student named."},
+   "note": "17 of 60 ads open by calling the MBA or college outdated, dead, not enough or its graduates underused (c01 5, c04 4, c05 5, one c03 cut, c17 2); 5 say \"outdated\" and \"unemployable\", 2 open \"What does MBA stand for?\" and call its value negative."},
+  {"name": "Same footage in several shapes", "ads": by_c(ca, {"SSB-c02", "SSB-c03", "SSB-c05", "SSB-c10", "SSB-c12"}),
+   "note": "Five ideas run in two shapes each (16:9 with 9:16, 4:5 or square); some cuts drop or swap the first sentence, and the 9:16 cut of one recruitment film captions 320% where the speech says 3.2x."},
+  {"name": "Recruitment calls built on 100", "ads": by_c(ca, {"SSB-c12", "SSB-c13", "SSB-c14", "SSB-c15"}),
+   "note": "Four December ideas, 8 ads, open on a call for \"over 100\", \"100 special\", \"just 100\" or \"100+\" people; the /v1/ page says 150 seats, and the \"only 4%\" three of them add is on no page read."},
+  {"name": "Named companies in the story", "ads": by_c(ca, {"SSB-c02", "SSB-c04", "SSB-c07", "SSB-c10", "SSB-c15"}),
+   "note": "Mokobara is spoken or captioned in four ideas (12 ads); the timeline film names Sequoia, McKinsey, Zomato, Razorpay and Apple (6 ads), spoken only."},
+  {"name": "50 lakh in four meanings", "ads": by_c(ca, {"SSB-c04", "SSB-c10", "SSB-c11", "SSB-c14", "SSB-c15"}),
+   "note": "50 lakh is a brand's scale, a D2C aim, a funding offer to a student and a D2C revenue target, in 15 ads by a search of the readings, with no student named or document shown."},
   {"name": "One interview closing line, three scripts", "ads": by_c(ca, {"SSB-c03", "SSB-c05", "SSB-c08"}),
-   "note": "\"If I was a student ... like an SSB today, I do think that exposure would have helped\" closes three scripts; none labels who speaks."},
+   "note": "\"If I was a student ... like an SSB today, I do think that exposure would have helped\" closes three scripts in 11 ads; none labels who speaks."},
   {"name": "Early bird date after the date", "ads": early,
-   "note": "Four ads started 17 to 19 Nov still show \"Early Bird Deadline 1st November 2026\", two in the headline and two on the end card."},
+   "note": "Eight ads started 17 Nov to 10 Dec still show \"Early Bird Deadline 1st November 2026\", four in the headline and four on the end card; the school's pages say 14 Dec or 20 Dec."},
+  {"name": "Hinglish films", "ads": by_c(ca, {"SSB-c09", "SSB-c11", "SSB-c16"}),
+   "note": "Three ideas, 9 ads, speak Hinglish with Roman-script captions (an endorsement, a 15-second funding clip, a fast B-school critique); none of Mesa's 126 videos is in Hinglish. No speaker is labelled with a role."},
+  {"name": "Info-session promotions", "ads": by_c(ca, {"SSB-c18", "SSB-c19", "SSB-c20", "SSB-c21"}),
+   "note": "Four films started 9 or 10 Dec, one presenter at one desk (linked by set and clothing), each to a registration link; three say \"this Thursday at 7pm\" with no date, one prints Tuesday 15 December."},
  ],
  "B": [
   {"name": "The Ascend shoot, cut into six ideas", "ads": by_c(cb, {"MS-c03", "MS-c13", "MS-c15", "MS-c16", "MS-c18", "MS-c20"}),
