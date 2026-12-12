@@ -159,6 +159,12 @@
    "sort": "total_impressions",
    "dir": "asc",
    "retry": 2
+  },
+  {
+   "media": "meme",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc",
+   "retry": 2
   }
  ],
  "total": 308,
@@ -330,15 +336,166 @@
   "2026-12-12T00:12:05.042Z PAUSED: 106 unique ads of ~308",
   "2026-12-12T01:46:43.959Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":2} -> 0 ads (window total 0), 0 new, 106 unique of ~308",
   "2026-12-12T01:46:43.962Z stopping after 1 view(s) as asked",
-  "2026-12-12T01:46:43.962Z PAUSED: 106 unique ads of ~308"
+  "2026-12-12T01:46:43.962Z PAUSED: 106 unique ads of ~308",
+  "2026-12-12T04:53:13.586Z view {\"media\":\"meme\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":2} -> 0 ads (window total 0), 0 new, 106 unique of ~308",
+  "2026-12-12T04:53:13.588Z queue was empty: added 51 new view(s), first {\"q\":\"you\"}",
+  "2026-12-12T04:53:13.590Z stopping after 1 view(s) as asked",
+  "2026-12-12T04:53:13.590Z PAUSED: 106 unique ads of ~308"
  ],
  "keywordsQueued": true,
  "queue": [
   {
-   "media": "meme",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc",
-   "retry": 2
+   "q": "you"
+  },
+  {
+   "q": "your"
+  },
+  {
+   "q": "the"
+  },
+  {
+   "q": "and"
+  },
+  {
+   "q": "for"
+  },
+  {
+   "q": "with"
+  },
+  {
+   "q": "now"
+  },
+  {
+   "q": "get"
+  },
+  {
+   "q": "new"
+  },
+  {
+   "q": "free"
+  },
+  {
+   "q": "best"
+  },
+  {
+   "q": "offer"
+  },
+  {
+   "q": "app"
+  },
+  {
+   "q": "today"
+  },
+  {
+   "q": "aap"
+  },
+  {
+   "q": "hai"
+  },
+  {
+   "q": "ke"
+  },
+  {
+   "q": "se"
+  },
+  {
+   "q": "ka"
+  },
+  {
+   "q": "to"
+  },
+  {
+   "q": "in"
+  },
+  {
+   "q": "a"
+  },
+  {
+   "q": "is"
+  },
+  {
+   "q": "of"
+  },
+  {
+   "q": "not"
+  },
+  {
+   "q": "from"
+  },
+  {
+   "q": "we"
+  },
+  {
+   "q": "our"
+  },
+  {
+   "q": "this"
+  },
+  {
+   "q": "what"
+  },
+  {
+   "q": "who"
+  },
+  {
+   "q": "how"
+  },
+  {
+   "q": "why"
+  },
+  {
+   "q": "I"
+  },
+  {
+   "q": "India"
+  },
+  {
+   "q": "join"
+  },
+  {
+   "q": "AI"
+  },
+  {
+   "q": "business"
+  },
+  {
+   "q": "build"
+  },
+  {
+   "q": "tech"
+  },
+  {
+   "q": "sales"
+  },
+  {
+   "q": "marketing"
+  },
+  {
+   "q": "product"
+  },
+  {
+   "q": "finance"
+  },
+  {
+   "q": "experience"
+  },
+  {
+   "q": "learn"
+  },
+  {
+   "q": "school"
+  },
+  {
+   "q": "year"
+  },
+  {
+   "q": "work"
+  },
+  {
+   "q": "real"
+  },
+  {
+   "q": "world"
   }
  ],
  "stage": 1
