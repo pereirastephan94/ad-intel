@@ -24,6 +24,8 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    Roman-script reading in its breakdown.md ("Script (verbatim)"); [?] marks a word the reading is unsure of; write-up
    notes in brackets or parentheses are dropped. Silent and unreadable films (step 3) stay blank. Runs before step 2, so
    names in the readings become [name] too.
+6. (114-ad rebuild, 12 Dec) Doubtful readings: scripts, opening lines and standout frame lines holding [?] are labelled
+   doubtful, as on the Stable Money vs Wint Wealth rebuild; the method says what [?] means.
 Usage: python3 post_compute.py <comparison.json>"""
 import json
 import re
@@ -62,7 +64,7 @@ for k, a in ads.items():
         fixed_ph += 1
         if not (a["headline"] or "").strip() and not (a["body"] or "").strip():
             a["body"] = NONE_TEXT
-assert fixed_ph == 30, fixed_ph
+assert fixed_ph == 32, fixed_ph  # 32 since the 114-ad pull: two new Atomberg catalogue cards (c58 twin, a c79 juice card)
 for k, a in ads.items():
     if "{{" in (a.get("hook_text") or ""):
         assert k in ("1155894097412500", "1700453278334466"), k
@@ -204,9 +206,31 @@ for side, b in (("A", "atomberg"), ("B", "qubo")):
     for r, d in pc["by_row"].items():
         d["wpm"] = median(v for row_, v in vids.values() if row_ == r)
 
+# 6. Doubtful readings (12 Dec, 114 Atomberg ads; ported from the Stable Money and Cult.fit rebuilds). A script holding [?]
+# opens with a lead-in saying so; an opening line or standout frame line holding [?] is shown as "(doubtful) ...";
+# the method says what [?] means. No line with an unsure word reads as a sure quote.
+DOUBT = "(Doubtful reading: [?] marks a word that could not be made out.) "
+doubtful = 0
+for a in ads.values():
+    t = a.get("transcript") or ""
+    if "[?]" in t and not t.startswith(DOUBT):
+        a["transcript"] = DOUBT + t
+        doubtful += 1
+    h = a.get("hook_text") or ""
+    if "[?]" in h and not h.startswith("(doubtful)"):
+        a["hook_text"] = "(doubtful) " + h
+for side in "AB":
+    for s in C["standouts"][side]:
+        for f in s["frames"]:
+            if "[?]" in (f.get("spoken") or "") and not f["spoken"].startswith("(doubtful)"):
+                f["spoken"] = "(doubtful) " + f["spoken"]
+C["meta"]["order_method"] = (C["meta"].get("order_method", "") + " Scripts come from each write-up's reading checked against the captions; "
+                             "[?] marks a word that could not be made out, and a script, opening line or frame line holding one is labelled doubtful.").strip()
+C["meta"]["doubtful_scripts"] = doubtful
+
 left = [m.group(0) for m in NAME.finditer(json.dumps(C, ensure_ascii=False))]
 assert not left, left
 assert "{{" not in json.dumps(C, ensure_ascii=False)
 assert not NONLATIN.search(json.dumps(C["ads"], ensure_ascii=False) + json.dumps(C["standouts"], ensure_ascii=False))
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: romanised assets", len(romanised), "placeholders", fixed_ph, "named-face ads", len(named), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
+print("post_compute: doubtful scripts", doubtful, "romanised assets", len(romanised), "placeholders", fixed_ph, "named-face ads", len(named), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])

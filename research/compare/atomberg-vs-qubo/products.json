@@ -36,7 +36,7 @@
    },
    {
     "key": "mixer_grinder",
-    "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration), a Join Demo button; ₹7,399 (list ₹11,999) on 11 Dec",
+    "claim": "The Zenova: \"Unique Coarse Mode for Silbatta-like Texture\", a 550W BLDC motor, 4 jars with chopper, \"2+1* Year Warranty\" (the third year on registration), a Join Demo button; ₹7,399 (list ₹11,999) on 11 Dec; the Zenova Fresh juicer mixer at ₹6,999 (list ₹10,999) on 12 Dec, Coarse Mode \"for Silbatta-like Texture\", no line on seeds or bitterness",
     "url": "https://atomberg.com/atomberg-zenova-mixer-grinder-with-coarse-mode"
    },
    {
@@ -66,8 +66,8 @@
    },
    {
     "key": "exhaust_fan",
-    "claim": "Studio and Efficio exhaust fans, \"Say goodbye to fumes and odours\"; ₹1,249 to ₹2,099",
-    "url": "https://atomberg.com/exhaust-fans"
+    "claim": "The Studio exhaust fan: \"6.8W| Low Noise | 2000 RPM\" in its title (\"silent\" appears only in customer reviews on the page), \"1 + 1 Year\" warranty, ₹1,799 to ₹1,899 (list ₹3,300 to ₹3,400) on 12 Dec; the collection runs ₹1,249 to ₹2,099, \"Say goodbye to fumes and odours\"",
+    "url": "https://atomberg.com/products/atomberg-studio-exhaust-fan-with-bldc-motor"
    },
    {
     "key": "cold_press_juicer",
@@ -76,7 +76,7 @@
    },
    {
     "key": "kitchen_other",
-    "claim": "The Zenova Fresh juicer mixer, the Yulia and Tavi mixer grinders, table and personal fans",
+    "claim": "The Yulia and Tavi mixer grinders, table and personal fans",
     "url": "https://atomberg.com/"
    }
   ],
@@ -235,6 +235,14 @@
   "4512475462348435": "cold_press_juicer",
   "4505043589707988": "water_purifier",
   "1700453278334466": "ceiling_fan",
+  "2047862752568435": "water_purifier",
+  "1130728039370399": "mixer_grinder",
+  "1417659113795019": "water_purifier",
+  "1246300528558883": "exhaust_fan",
+  "1133059369425087": "hand_blender",
+  "1709760933914217": "water_purifier",
+  "1009041048203246": "mixer_grinder",
+  "973756478770684": "mixer_grinder",
   "1859211195067641": "air_purifier",
   "3010177869346117": "air_purifier",
   "2326755088112721": "air_purifier",
