@@ -132,6 +132,9 @@
   },
   {
    "q": "tech"
+  },
+  {
+   "q": "sales"
   }
  ],
  "total": 349,
@@ -270,13 +273,13 @@
   "2026-12-12T02:28:33.203Z PAUSED: 130 unique ads of ~349",
   "2026-12-12T05:57:07.660Z view {\"q\":\"tech\"} -> 0 ads (window total 0), 0 new, 130 unique of ~349",
   "2026-12-12T05:57:07.663Z stopping after 1 view(s) as asked",
-  "2026-12-12T05:57:07.663Z PAUSED: 130 unique ads of ~349"
+  "2026-12-12T05:57:07.663Z PAUSED: 130 unique ads of ~349",
+  "2026-12-12T09:03:20.486Z view {\"q\":\"sales\"} -> 0 ads (window total 0), 0 new, 130 unique of ~349",
+  "2026-12-12T09:03:20.489Z stopping after 1 view(s) as asked",
+  "2026-12-12T09:03:20.489Z PAUSED: 130 unique ads of ~349"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "sales"
-  },
   {
    "q": "marketing"
   },
@@ -392,6 +395,10 @@
   },
   {
    "q": "tech",
+   "retry": 1
+  },
+  {
+   "q": "sales",
    "retry": 1
   }
  ],
