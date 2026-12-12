@@ -79,6 +79,12 @@
   {
    "q": "and",
    "media": "video"
+  },
+  {
+   "q": "and",
+   "media": "video",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
   }
  ],
  "total": 214,
@@ -212,16 +218,24 @@
   "2026-12-11T21:14:49.363Z PAUSED: 149 unique ads of ~214",
   "2026-12-12T00:31:42.872Z view {\"q\":\"and\",\"media\":\"video\"} -> 30 ads (window total 70), 1 new, 150 unique of ~214",
   "2026-12-12T00:31:42.875Z stopping after 1 view(s) as asked",
-  "2026-12-12T00:31:42.875Z PAUSED: 150 unique ads of ~214"
+  "2026-12-12T00:31:42.875Z PAUSED: 150 unique ads of ~214",
+  "2026-12-12T02:49:39.261Z   video 1135880589337238 ok (45.5s, 16 stills)",
+  "2026-12-12T02:49:51.640Z   video 3476598952522200 ok (45.1s, 16 stills)",
+  "2026-12-12T02:50:07.393Z   video 3132105973664383 ok (58.5s, 16 stills)",
+  "2026-12-12T02:50:19.750Z   video 1148692500965347 ok (58.7s, 16 stills)",
+  "2026-12-12T02:50:29.072Z   video 1488420223197211 ok (51.3s, 16 stills)",
+  "2026-12-12T02:50:38.167Z   video 1867098151384721 ok (39.6s, 16 stills)",
+  "2026-12-12T02:50:48.384Z   video 1891466291993688 ok (61.5s, 16 stills)",
+  "2026-12-12T02:51:07.224Z   video 1615852860340945 ok (65.6s, 16 stills)",
+  "2026-12-12T02:51:16.956Z   video 2077440199635794 ok (37.5s, 16 stills)",
+  "2026-12-12T02:51:26.642Z   video 1890450832371610 ok (46.8s, 9 stills)",
+  "2026-12-12T02:51:51.243Z   video 1226582529928016 ok (59.2s, 14 stills)",
+  "2026-12-12T02:51:51.244Z view {\"q\":\"and\",\"media\":\"video\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 30 ads (window total 70), 16 new, 166 unique of ~214",
+  "2026-12-12T02:51:51.247Z stopping after 1 view(s) as asked",
+  "2026-12-12T02:51:51.247Z PAUSED: 166 unique ads of ~214"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "and",
-   "media": "video",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc"
-  },
   {
    "q": "and",
    "media": "meme"

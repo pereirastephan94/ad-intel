@@ -1,0 +1,107 @@
+{
+ "asset": "1135880589337238",
+ "first_seen_in": "2691180654658830",
+ "duration_s": 45.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.4,
+   "why": "scene change"
+  },
+  {
+   "t": 5.8,
+   "why": "scene change"
+  },
+  {
+   "t": 11.1,
+   "why": "scene change"
+  },
+  {
+   "t": 14.9,
+   "why": "scene change"
+  },
+  {
+   "t": 20,
+   "why": "scene change"
+  },
+  {
+   "t": 24.4,
+   "why": "scene change"
+  },
+  {
+   "t": 26.5,
+   "why": "scene change"
+  },
+  {
+   "t": 32,
+   "why": "scene change"
+  },
+  {
+   "t": 34.9,
+   "why": "scene change"
+  },
+  {
+   "t": 38.2,
+   "why": "scene change"
+  },
+  {
+   "t": 45.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Want to lose 10 kg by New Year? Listen to his story. 18 to 20 kg is lost. I have come to large with 5 kg. I can't even describe this feeling. Join now.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.2,
+    "text": "Want to lose 10 kg by New Year?"
+   },
+   {
+    "start": 2.2,
+    "end": 3.3,
+    "text": "Listen to his story."
+   },
+   {
+    "start": 30,
+    "end": 32,
+    "text": "18 to 20 kg is lost."
+   },
+   {
+    "start": 32,
+    "end": 35,
+    "text": "I have come to large with 5 kg."
+   },
+   {
+    "start": 35,
+    "end": 37,
+    "text": "I can't even describe this feeling."
+   },
+   {
+    "start": 37,
+    "end": 38.2,
+    "text": "Join now."
+   }
+  ]
+ }
+}
