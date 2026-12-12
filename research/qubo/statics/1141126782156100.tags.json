@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c43",
+    "product": "Sale, free gift with every order, four product lines",
+    "one_line": "A dark winter card announces the Rewards Days Sale, 11 to 14 Dec, with a free gift on every order and shows a heater, purifier, dashcam and lock.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

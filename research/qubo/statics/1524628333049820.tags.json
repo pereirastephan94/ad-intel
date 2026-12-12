@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Power Bank with Smart Door Lock Ultra Wi-Fi",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c50",
+    "product": "Door lock Ultra Wi-Fi, free wireless power bank",
+    "one_line": "A dark winter card offering a free wireless power bank with the Ultra Wi-Fi door lock, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

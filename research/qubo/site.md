@@ -109,3 +109,18 @@ Rendered in Playwright (Chromium 1243) through the session proxy and read as pag
 - **SD card price**: the video says a 128 GB card now costs about 2,500; the page's calculator uses Rs. 3,000 per card. "Cloud Backup" at "just rupees 149" is not on the page, which calls the plan AI Guard (Pro, Elite) and shows a two-camera two-year price of Rs. 4,100.
 - **Heater ad text and link**: the five ads of 11 Dec link to the heaters collection, which backs "70° swing", "4 heating modes", tip-over and overheat protection and the flame-retardant body; the 12-hour timer was not seen in the text read. The page says "Smart Presence" is a reminder, not an automatic switch.
 - **New Smart Presence purifier ad**: 2418312845648219 lands on the Q450 page, which lists 300 m3/h and app and voice control, not Smart Presence or AI Sense. The Q400, not the Q450, is the 330 m3/h model, so the earlier "330 CADR" Q450 skit (1387116693404534) points at the wrong model.
+
+## Added 12 Dec 2026: pages read for the 18 Rewards Days Sale ads
+Fetched with curl through the session proxy and read as page text. Pages: /pages/store and the product pages for the R250, Q450, Q1000, Ultra Wi-Fi lock, Select Black, Essential Black, Dashcam Pro 4K, Dashcam Pro 3K STARVIS 2 and the Video Doorbell Pro (all 200). Header bar on every page: "Qubo Rewards Days Sale is Live. Get Free Gift with Every Order* above Rs 6,000. Shop Now". The text read carries no list of gifts or terms for the sale.
+
+- R250: Rs. 6,990 against MRP Rs. 15,990 (56% off), 250 sq. ft., 150 m3/h CADR, App & Voice Control; the "True HEPA H13, 99.99%" in the ad's link description is not in the page text read.
+- Q450: Rs. 9,990 (50% off), 450 sq. ft., 300 m3/h (read 11 Dec). Q1000: Rs. 19,990 against Rs. 29,990 (33% off), 1000 sq. ft., 600 m3/h CADR, 4.6 (424 reviews).
+- Ultra Wi-Fi lock: Rs. 19,990 against Rs. 35,990 (44% off); "Wi-Fi Connectivity, Electric Mortise, App Control, Deadbolt Protection"; the ad's "8 ways to unlock" and "India's most advanced smart lock" are not in the page text read. Select Black: Rs. 13,990 against Rs. 22,990 (39% off), "7 Ways to Unlock". Essential Black: Rs. 9,490 against Rs. 19,990 (53% off), "7 Ways to Unlock", "12+ Months Battery Life".
+- Dashcam Pro 4K 2026 [F+R]: Rs. 13,990 against Rs. 22,990 (39% off), "4K UHD+ Resolution", "Built-In Supercapacitor", "Up to 1TB Storage"; the link description's ADAS and night vision are not in the text read. Pro 3K STARVIS 2: Rs. 12,990 against Rs. 21,990 (41% off).
+- Video Doorbell Pro 2K: Rs. 8,990 against Rs. 14,990 (40% off), "Instant Visitor Video Call", "AI Person Detection & Alerts", 4.5 (704 reviews). Pro 2K F+R and 4G Live prices are as read on 11 Dec (Rs. 6,990 each).
+
+### How the new ads differ from the site
+- **Gift floor**: the 18 ads say a free gift with every order; the header says "above Rs 6,000". Every product shown is above that (the lowest, the R250 and the 2K and 4G dashcams, are Rs. 6,990).
+- **No price on any sale ad**, although the pages show a 33 to 56 per cent saving against MRP on each product pictured.
+- **Select and Essential locks**: Rs. 13,990 and Rs. 9,490, so the earlier "Starting @ Rs 7,990" card (1011962618598558) is below both; the Optima price was noted on 23 Nov.
+

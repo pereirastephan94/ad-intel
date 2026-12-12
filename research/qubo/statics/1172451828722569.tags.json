@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FREE Wireless Charger with Smart Air Purifier Q450",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c47",
+    "product": "Purifier Q450, free wireless charger",
+    "one_line": "A dark winter card offering a free wireless charger with the Q450 air purifier, 11 to 14 Dec.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

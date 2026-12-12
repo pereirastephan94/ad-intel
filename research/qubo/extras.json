@@ -3,11 +3,11 @@
   "items": [
    [
     "Smart door locks",
-    14
+    19
    ],
    [
     "Smart air purifiers",
-    16
+    21
    ],
    [
     "Smart security cameras",
@@ -19,18 +19,22 @@
    ],
    [
     "Dashcams",
-    11
+    17
    ],
    [
     "Video doorbell Pro",
-    5
+    6
    ],
    [
     "Security bundle (cameras, doorbell, cloud backup)",
     2
+   ],
+   [
+    "Several lines on one card",
+    1
    ]
   ],
-  "note": "Sixteen of 72 ads sell air purifiers and fourteen sell smart door locks, fourteen sell the Sunny room heaters (one video, one ad text), eleven sell dashcams, ten sell security cameras, five the video doorbell and two a camera bundle (one with a doorbell, one with Cloud Backup and AI Guard); the twelve ads added on 11 Dec are five more heater ads, four more dashcam ads on existing clips, one more purifier ad and two new dashcam videos plus an SD card and Cloud Backup video. Eight ads show or state a price, plus a bundle saving of up to ₹3,000 on three cards and \"Up to 44% off\" on the c41 end card; the new dashcam ads state none."
+  "note": "Sixteen of 72 ads sell air purifiers and fourteen sell smart door locks, fourteen sell the Sunny room heaters (one video, one ad text), eleven sell dashcams, ten sell security cameras, five the video doorbell and two a camera bundle (one with a doorbell, one with Cloud Backup and AI Guard); the twelve ads added on 11 Dec are five more heater ads, four more dashcam ads on existing clips, one more purifier ad and two new dashcam videos plus an SD card and Cloud Backup video. Eight ads show or state a price, plus a bundle saving of up to ₹3,000 on three cards and \"Up to 44% off\" on the c41 end card; the new dashcam ads state none. 12 Dec pass: eighteen Rewards Days Sale cards (11 to 14 Dec) add five lock, five purifier, six dashcam and one doorbell ad and one all-lines card; none states a price."
  },
  "series": [
   {
@@ -147,6 +151,30 @@
     "1153634123796001"
    ],
    "note": "One 65-second ad (c41, started 2026-11-17) argues from rising SD card prices to Cloud Backup and AI Guard bundles; the spoken old price (1,200) and the chart (995) disagree and the forecast points are unsourced."
+  },
+  {
+   "name": "Rewards Days Sale, Winter Edition (11 to 14 Dec)",
+   "ads": [
+    "1141126782156100",
+    "1148766327760319",
+    "2470056076862594",
+    "1164062893262968",
+    "4515106905486283",
+    "1167835369183183",
+    "1172451828722569",
+    "1183328867483169",
+    "1510271984358749",
+    "1524628333049820",
+    "1546750317263214",
+    "1698337858691438",
+    "2074828333216607",
+    "2312428866156404",
+    "3588723287968188",
+    "2404754587014295",
+    "2683927728721435",
+    "853164491225140"
+   ],
+   "note": "Eighteen Facebook and Instagram ads started 2026-12-11 in one dark template with a free gift and dates 11 to 14 Dec: five \"Exciting\" unnamed-gift category cards (three also as carousels) and ten product cards naming a wireless charger or a wireless power bank; no price or discount figure on any."
   }
  ],
  "contradictions": [
@@ -275,6 +303,71 @@
    "ads": [
     "1375728744637449",
     "2418312845648219"
+   ]
+  },
+  {
+   "text": "All 18 sale ads say a free gift with every order with only \"T&C Apply.\"; the site header says the gift needs an order above Rs 6,000.",
+   "ads": [
+    "1141126782156100",
+    "1148766327760319",
+    "2470056076862594",
+    "1164062893262968",
+    "4515106905486283",
+    "1167835369183183",
+    "1172451828722569",
+    "1183328867483169",
+    "1510271984358749",
+    "1524628333049820",
+    "1546750317263214",
+    "1698337858691438",
+    "2074828333216607",
+    "2312428866156404",
+    "3588723287968188",
+    "2404754587014295",
+    "2683927728721435",
+    "853164491225140"
+   ]
+  },
+  {
+   "text": "Category cards say an unnamed \"Exciting\" gift beside a camera, charger and power bank; product cards name a charger or a power bank by product with no stated rule, and three carousels say charger or power bank.",
+   "ads": [
+    "1141126782156100",
+    "1148766327760319",
+    "1164062893262968",
+    "2074828333216607",
+    "2312428866156404",
+    "2470056076862594",
+    "3588723287968188"
+   ]
+  },
+  {
+   "text": "The dashcam carousel text lists 2K, 3K STARVIS 2, 4K and 4G Live while its button lands on the 3K page; the single dashcam card names the Pro 3K and 4K over two unnamed dashcams, landing on the same 3K page.",
+   "ads": [
+    "1164062893262968",
+    "4515106905486283"
+   ]
+  },
+  {
+   "text": "None of the 18 sale ads shows a price or discount; the pages list Rs 6,990 to Rs 19,990 at 33 to 56 per cent off MRP.",
+   "ads": [
+    "1141126782156100",
+    "1148766327760319",
+    "2470056076862594",
+    "1164062893262968",
+    "4515106905486283",
+    "1167835369183183",
+    "1172451828722569",
+    "1183328867483169",
+    "1510271984358749",
+    "1524628333049820",
+    "1546750317263214",
+    "1698337858691438",
+    "2074828333216607",
+    "2312428866156404",
+    "3588723287968188",
+    "2404754587014295",
+    "2683927728721435",
+    "853164491225140"
    ]
   }
  ]

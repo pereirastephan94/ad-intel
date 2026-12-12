@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Get an Exciting FREE Gift with Every Order",
+    "offer": "free",
+    "deadline": true,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "QB-c53",
+    "product": "Video doorbell, sale, free gift",
+    "one_line": "A dark winter card for the Rewards Days Sale with a free gift on every order and a video doorbell showing a visitor call.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}
