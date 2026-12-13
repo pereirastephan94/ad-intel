@@ -4,6 +4,8 @@ and each count is checked against the figure concepts.md gives (the script stops
 Left out on purpose: the FD-backed card "largest run" (it is the whole card product, 33 ads, so it would only repeat
 the product row) and "A trip as the saving goal" (five films across the card and the RD; as a series the score would
 count the card film's six ads as a re-cut for a second product). Both are named in the text instead.
+13 Dec 2026 (100 Stable Money ads): "Compare FD rates before you book" added from concepts.md (c20, c63, c64, c68); the
+other Stable Money series are unchanged by the 8 new films (none joins Papa Explaining, the SIP set or the RD end cards).
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -49,6 +51,8 @@ series = {
          "note": "Four FD pictures (5 image ads, started 29 Jul to 16 Oct) share a brown and gold palette and a coin or notes motif, each with \"up to 8.50%*\" and small print saying the rate is a Senior Citizen rate."},
         {"name": "Card set against other cards", "ads": by_c(ca, "SM", [46, 47, 56, 57], 6),
          "note": "Four card pictures (6 image ads) set the FD-backed card against other cards: \"Your Credit Limit Earns\", \"I have two moods\" (a happy figure with the card, a sad one with OTHER CARDS), \"Let your FD card pay you\" and \"Real Cash Rewards. No Useless Coins\"."},
+        {"name": "Compare FD rates before you book", "ads": by_c(ca, "SM", [20, 63, 64, 68], 4),
+         "note": "Four presenters, four scripts, no shared lines: comparing FD rates across banks is the step people skip. Three of the films (13 to 30 Oct, read 13 Dec) call the rate they book India's highest: 8.3% in two, 8.5% in the one set against flights and phones."},
         {"name": "Nani Tuitions", "ads": by_c(ca, "SM", [2], 2),
          "note": "A grandmother learns to book an FD in the app; both ads started 2 Nov 2026."},
     ],

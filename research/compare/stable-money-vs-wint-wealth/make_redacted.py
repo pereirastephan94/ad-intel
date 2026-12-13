@@ -15,6 +15,11 @@ BOXES = {
     "1453015220310707": (1215, 430, 1335, 510),   # 2048 x 1071, card hanging from the walking woman's shoulder
     "1022650000551778": (995, 765, 1110, 855),    # 2048 x 1071, card in front of the woman on the sofa
 }
+# 13 Dec 2026 (100 ads): SM-c66's opening stills show a viewer's comment card printing a first name and town beside the
+# presenter's face (0.5 to 3 s). The card's name line is blurred in each still the page may use; 480 x 480 stills.
+VID = H.parents[1] / "stable-money" / "videos" / "1440232277965477"
+VBOX = (10, 106, 165, 148)
+VSTILLS = ["still01_0.5s.jpg", "still02_1s.jpg", "still03_2s.jpg", "still04_3s.jpg"]
 out = H / "redacted"
 out.mkdir(exist_ok=True)
 for lid, box in BOXES.items():
@@ -23,3 +28,9 @@ for lid, box in BOXES.items():
     im.paste(band, box[:2])
     im.save(out / f"{lid}.jpg", quality=90)
     print("blurred", lid, box)
+for f in VSTILLS:
+    im = Image.open(VID / f).convert("RGB")
+    band = im.crop(VBOX).filter(ImageFilter.GaussianBlur(7))
+    im.paste(band, VBOX[:2])
+    im.save(out / f"1440232277965477_{f}", quality=90)
+    print("blurred", f, VBOX)

@@ -1,19 +1,19 @@
 {
  "meta": {
-  "snapshot_date": "2026-12-12",
+  "snapshot_date": "2026-12-13",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on four days; the two samples differ in size and make-up (Stable Money 92 ads, Wint Wealth 60), so read shares, not counts. Stable Money: 92 of about 418 live ads (about 22%). 30 came from the video-only view sorted by impressions, highest first, and 3 more (all image ads) from the all-ads view sorted the same way, which showed 30 ads, 27 of them already held (both read 19 Nov 2026, days counted to 20 Nov); its image-only view sorted by impressions returned no ads in 3 tries, and the video view in default order (7 tries) and the all-ads view in default order (10 Dec) returned none. 30 more came from the all-ads view sorted by relevancy (read 11 Dec 2026), an order the Library does not explain: all 30 are videos started 1 to 10 Dec 2026, so they show what Stable Money started in December, not what it shows most. Six more views returned none (11 and 12 Dec): all ads and video by lowest impressions, video by relevancy, and image in default order, by relevancy and by lowest impressions. 29 more came from the image-and-meme view in the Library's default order (read 12 Dec 2026; it showed 30 of about 65, one already held): all 29 are image ads started 13 Jul to 18 Nov 2026 (days counted to 12 Dec), 16 selling the card, 8 FDs and 5 the RD, none bonds. So Stable Money's 32 image ads come from two orders: 3 from the impressions view (19 Nov) and 29 from the default order (12 Dec). Wint Wealth: 60 of about 396 live ads (about 15%). 30 came from the all-ads view sorted by impressions, highest first (read 19 Nov 2026, days counted to 20 Nov); its video-only and image-only views sorted by impressions returned none (2 tries each), and its video view in default order (7 tries), its all-ads view in default order and by relevancy (11 Dec) and by lowest impressions (12 Dec), its video view by lowest impressions and its image view in default order (12 Dec, after the video view below) returned none. 30 more came from the video-only view sorted by relevancy (read 12 Dec 2026, days counted to 12 Dec): all 30 are videos started 9 to 11 Dec 2026, so they show what Wint Wealth started in December, not what it shows most; no image view returned ads after 19 Nov, so no Wint Wealth image ad started later is in the sample. The top 30 line uses each brand's all-ads view sorted by impressions (19 Nov). Impressions are lifetime totals, so older ads are favoured; they are reach, not results. All 152 ads are written up.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on five days; the two samples differ in size and make-up (Stable Money 100 ads, Wint Wealth 60), so read shares, not counts. Stable Money: 100 of about 418 live ads (about 24%). 30 came from the video-only view sorted by impressions, highest first, and 3 more (all image ads) from the all-ads view sorted the same way, which showed 30 ads, 27 of them already held (both read 19 Nov 2026, days counted to 20 Nov); its image-only view sorted by impressions returned no ads in 3 tries, and the video view in default order (7 tries) and the all-ads view in default order (10 Dec) returned none. 30 more came from the all-ads view sorted by relevancy (read 11 Dec 2026), an order the Library does not explain: all 30 are videos started 1 to 10 Dec 2026, so they show what Stable Money started in December, not what it shows most. Six more views returned none (11 and 12 Dec): all ads and video by lowest impressions, video by relevancy, and image in default order, by relevancy and by lowest impressions. 29 more came from the image-and-meme view in the Library's default order (read 12 Dec 2026; it showed 30 of about 65, one already held): all 29 are image ads started 13 Jul to 18 Nov 2026 (days counted to 12 Dec), 16 selling the card, 8 FDs and 5 the RD, none bonds. So Stable Money's 32 image ads come from two orders: 3 from the impressions view (19 Nov) and 29 from the default order (12 Dec). Four more views returned none (12 Dec): the image-and-meme view by relevancy, by highest and by lowest impressions, and the all-ads view in default order. 8 more came from the all-ads view sorted by lowest impressions, fewest first (read 13 Dec 2026, days counted to 13 Dec; it returned none on 11 Dec): it showed 30 ads, 22 already held, and the 8 new ones are all videos started 13 Oct to 27 Nov 2026 (6 FD, 2 RD), so they are among the ads the Library shows least, not most. Wint Wealth: 60 of about 396 live ads (about 15%). 30 came from the all-ads view sorted by impressions, highest first (read 19 Nov 2026, days counted to 20 Nov); its video-only and image-only views sorted by impressions returned none (2 tries each), and its video view in default order (7 tries), its all-ads view in default order and by relevancy (11 Dec) and by lowest impressions (12 Dec), its video view by lowest impressions, its image view in default order, by relevancy and by lowest impressions, and its image-and-meme view in default order and by relevancy (12 Dec, after the video view below), and its image-and-meme view by highest impressions (13 Dec) returned none. 30 more came from the video-only view sorted by relevancy (read 12 Dec 2026, days counted to 12 Dec): all 30 are videos started 9 to 11 Dec 2026, so they show what Wint Wealth started in December, not what it shows most; no image view returned ads after 19 Nov, so no Wint Wealth image ad started later is in the sample. The top 30 line uses each brand's all-ads view sorted by impressions (19 Nov). Impressions are lifetime totals, so older ads are favoured; they are reach, not results. All 160 ads are written up.",
   "sample_order": "impressions",
-  "sample_short": "Library views by impressions (19 Nov), by relevancy (December videos, 11 and 12 Dec) and in default order (Stable Money's image ads, 12 Dec); about 22% and 15% of live ads",
+  "sample_short": "Library views by impressions (19 Nov), relevancy (11, 12 Dec), default order (12 Dec) and fewest impressions (13 Dec); about 24% and 15% of live ads",
   "brands": {
    "A": {
     "name": "Stable Money",
     "dir": "research/stable-money",
-    "n": 92,
-    "n_video": 60,
+    "n": 100,
+    "n_video": 68,
     "n_image": 32,
-    "unique_videos": 49,
+    "unique_videos": 57,
     "unclear": {
      "video": 0,
      "image": 0
@@ -56,11 +56,11 @@
    "small_base": 10
   },
   "unmeasured_note": "Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos.",
-  "days_note": "counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read 19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that day and Wint Wealth's 30 December videos.",
-  "snapshot_note": "Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and 12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos); an ad read on 19 Nov keeps its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos. Scripts come from readings checked by hand against the captions; [?] marks a word that could not be made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit).",
-  "order_note": "Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme view in the Library's default order; everything else comes from views sorted by impressions, highest first, read 19 Nov.",
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read 19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos read that day.",
+  "snapshot_note": "Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and 12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos) and 13 Dec 2026 (Stable Money's 8 videos from its all-ads view sorted by lowest impressions); an ad read on 19 Nov keeps its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos. Scripts come from readings checked by hand against the captions; [?] marks a word that could not be made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit). Stable Money's 5 s RD card has no speech, so it shows no script and no words a minute.",
+  "order_note": "Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme view in the Library's default order; Stable Money's 8 videos read 13 Dec come from its all-ads view sorted by lowest impressions, fewest first, so they are among the ads it shows least; everything else comes from views sorted by impressions, highest first, read 19 Nov.",
   "order_method": "",
-  "doubtful_scripts": 93
+  "doubtful_scripts": 99
  },
  "rows": [
   {
@@ -392,11 +392,11 @@
    "label": "Person to camera",
    "medium": "video",
    "A": {
-    "n": 38,
-    "share": 0.6333,
-    "ideas": 20,
-    "median_days": 10.0,
-    "versions": 46,
+    "n": 43,
+    "share": 0.6324,
+    "ideas": 25,
+    "median_days": 10,
+    "versions": 51,
     "founder": 0,
     "ad_ids": [
      "1019096030980624",
@@ -405,6 +405,10 @@
      "1318322580372486",
      "912443471919863",
      "1462158732420553",
+     "2602060886903458",
+     "1673939567425617",
+     "1612823406974879",
+     "1153974680463849",
      "1624124105890067",
      "1422041222644076",
      "1650915419954369",
@@ -415,6 +419,7 @@
      "1684487993244481",
      "1064086583323093",
      "1158491436527705",
+     "1625743432027538",
      "4630467890564157",
      "4831036010375308",
      "1501334121973385",
@@ -502,11 +507,11 @@
    "label": "Scene or story",
    "medium": "video",
    "A": {
-    "n": 22,
-    "share": 0.3667,
-    "ideas": 18,
-    "median_days": 29.5,
-    "versions": 29,
+    "n": 23,
+    "share": 0.3382,
+    "ideas": 19,
+    "median_days": 38,
+    "versions": 30,
     "founder": 0,
     "ad_ids": [
      "1359085176241049",
@@ -517,6 +522,7 @@
      "1409564451139620",
      "1059291876995172",
      "2894685200924911",
+     "28376893855321482",
      "2826793054387425",
      "1414345880897775",
      "1696884795431012",
@@ -559,7 +565,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.28,
+   "ratio": 1.18,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -610,13 +616,16 @@
    "label": "Text and motion",
    "medium": "video",
    "A": {
-    "n": 0,
-    "share": 0.0,
-    "ideas": 0,
-    "median_days": null,
-    "versions": 0,
+    "n": 2,
+    "share": 0.0294,
+    "ideas": 2,
+    "median_days": 38.5,
+    "versions": 2,
     "founder": 0,
-    "ad_ids": []
+    "ad_ids": [
+     "1263314566242667",
+     "1134375615639638"
+    ]
    },
    "B": {
     "n": 3,
@@ -637,7 +646,10 @@
    "evidence": "thin",
    "small_base": false,
    "cards": {
-    "A": [],
+    "A": [
+     "1263314566242667",
+     "1134375615639638"
+    ],
     "B": [
      "1577736273613796",
      "1574326737333320"
@@ -828,8 +840,8 @@
   "counts": {
    "A": {
     "fd_backed_card": 33,
-    "fixed_deposit": 25,
-    "recurring_deposit": 23,
+    "fixed_deposit": 31,
+    "recurring_deposit": 25,
     "bonds": 11
    },
    "B": {
@@ -844,16 +856,16 @@
    "mutual_funds": "Mutual funds"
   },
   "site": {
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "A": [
     {
      "key": "fixed_deposit",
-     "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec); \"India's highest FD rates\"; no standard and senior split in the text read; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
+     "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec; unchanged 12 and 13 Dec); \"India's highest FD rates\" beside 8.70%; no standard and senior split in the text read; 12 banks and 3 NBFCs; \"Over 60 lakh users\"; DICGC \"insures up to ₹5 lakh per bank, per depositor\"; no booking time and no \"30-40%\" figure on the pages read",
      "url": "https://stablemoney.in/"
     },
     {
      "key": "recurring_deposit",
-     "claim": "\"Earn up to 8.50% p.a. guaranteed\", where the bank list shows Shivalik SF Bank's \"Up to 8.50% p.a.\" as \"Coming soon\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example)",
+     "claim": "\"Earn up to 8.50% p.a. guaranteed\", where the bank list shows Shivalik SF Bank's \"Up to 8.50% p.a.\" as \"Coming soon\" (four times on 13 Dec); \"Rate stays locked\", and money added later earns \"the same locked-in rate\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example); no \"pause\"",
      "url": "https://stablemoney.in/rd"
     },
     {
@@ -891,8 +903,8 @@
  "lean": {
   "A": {
    "all": {
-    "n": 92,
-    "ideas_total": 60,
+    "n": 100,
+    "ideas_total": 68,
     "top": [
      {
       "n": 3,
@@ -1018,8 +1030,8 @@
      }
     ],
     "concentration": {
-     "top1": 0.0326,
-     "top3": 0.087,
+     "top1": 0.03,
+     "top3": 0.08,
      "top1_n": 3,
      "top3_n": 8
     },
@@ -1064,7 +1076,7 @@
        "2351990155577848",
        "4656155021378284"
       ],
-      "share": 0.1739
+      "share": 0.16
      },
      {
       "n": 7,
@@ -1096,7 +1108,7 @@
        "2952841455054370",
        "1161043923066795"
       ],
-      "share": 0.0761
+      "share": 0.07
      },
      {
       "n": 8,
@@ -1127,7 +1139,7 @@
        "1183267224436441",
        "1483893363699834"
       ],
-      "share": 0.087
+      "share": 0.08
      },
      {
       "n": 6,
@@ -1157,7 +1169,7 @@
        "1130178269758626",
        "29310959018535355"
       ],
-      "share": 0.0652
+      "share": 0.06
      },
      {
       "n": 5,
@@ -1185,7 +1197,7 @@
        "29054333844192397",
        "40104116149175314"
       ],
-      "share": 0.0543
+      "share": 0.05
      },
      {
       "n": 5,
@@ -1214,7 +1226,7 @@
        "1696884795431012",
        "2826793054387425"
       ],
-      "share": 0.0543
+      "share": 0.05
      },
      {
       "n": 5,
@@ -1243,7 +1255,34 @@
        "1606041777962871",
        "1905137347588517"
       ],
-      "share": 0.0543
+      "share": 0.05
+     },
+     {
+      "n": 4,
+      "versions": 5,
+      "longest_days": 61,
+      "products": [
+       "fixed_deposit"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 6.53,
+      "lead_ad": "2602060886903458",
+      "rows": {
+       "V1": 4
+      },
+      "media": {
+       "video": 4
+      },
+      "name": "Compare FD rates before you book",
+      "note": "Four presenters, four scripts, no shared lines: comparing FD rates across banks is the step people skip. Three of the films (13 to 30 Oct, read 13 Dec) call the rate they book India's highest: 8.3% in two, 8.5% in the one set against flights and phones.",
+      "ad_ids": [
+       "2602060886903458",
+       "1612823406974879",
+       "1153974680463849",
+       "1624124105890067"
+      ],
+      "share": 0.04
      },
      {
       "n": 2,
@@ -1268,7 +1307,7 @@
        "1098949122752977",
        "1115779077962422"
       ],
-      "share": 0.0217
+      "share": 0.02
      }
     ]
    },
@@ -1624,8 +1663,8 @@
      ]
     },
     "fixed_deposit": {
-     "n": 25,
-     "ideas_total": 18,
+     "n": 31,
+     "ideas_total": 24,
      "top": [
       {
        "n": 3,
@@ -1742,8 +1781,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.12,
-      "top3": 0.2,
+      "top1": 0.0968,
+      "top3": 0.1613,
       "top1_n": 3,
       "top3_n": 5
      },
@@ -1774,7 +1813,7 @@
         "29054333844192397",
         "40104116149175314"
        ],
-       "share": 0.2
+       "share": 0.1613
       },
       {
        "n": 5,
@@ -1803,7 +1842,7 @@
         "1696884795431012",
         "2826793054387425"
        ],
-       "share": 0.2
+       "share": 0.1613
       },
       {
        "n": 4,
@@ -1830,7 +1869,34 @@
         "2952841455054370",
         "1161043923066795"
        ],
-       "share": 0.16
+       "share": 0.129
+      },
+      {
+       "n": 4,
+       "versions": 5,
+       "longest_days": 61,
+       "products": [
+        "fixed_deposit"
+       ],
+       "cities": 0,
+       "ideas": 4,
+       "score": 6.53,
+       "lead_ad": "2602060886903458",
+       "rows": {
+        "V1": 4
+       },
+       "media": {
+        "video": 4
+       },
+       "name": "Compare FD rates before you book",
+       "note": "Four presenters, four scripts, no shared lines: comparing FD rates across banks is the step people skip. Three of the films (13 to 30 Oct, read 13 Dec) call the rate they book India's highest: 8.3% in two, 8.5% in the one set against flights and phones.",
+       "ad_ids": [
+        "2602060886903458",
+        "1612823406974879",
+        "1153974680463849",
+        "1624124105890067"
+       ],
+       "share": 0.129
       },
       {
        "n": 2,
@@ -1855,13 +1921,13 @@
         "1098949122752977",
         "1115779077962422"
        ],
-       "share": 0.08
+       "share": 0.0645
       }
      ]
     },
     "recurring_deposit": {
-     "n": 23,
-     "ideas_total": 17,
+     "n": 25,
+     "ideas_total": 19,
      "top": [
       {
        "n": 3,
@@ -1979,8 +2045,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.1304,
-      "top3": 0.3043,
+      "top1": 0.12,
+      "top3": 0.28,
       "top1_n": 3,
       "top3_n": 7
      },
@@ -2025,7 +2091,7 @@
         "2351990155577848",
         "4656155021378284"
        ],
-       "share": 0.6957
+       "share": 0.64
       },
       {
        "n": 5,
@@ -2054,7 +2120,7 @@
         "1606041777962871",
         "1905137347588517"
        ],
-       "share": 0.2174
+       "share": 0.2
       }
      ]
     }
@@ -2855,7 +2921,15 @@
    "SM-c57": "Static: \"Real Cash Rewards. No Useless Coins\"",
    "SM-c58": "Static: \"The only free credit card you need\"",
    "SM-c59": "Static: pinching fingers, FD 8.50%",
-   "SM-c60": "Static: bricks, RD 8.50%"
+   "SM-c60": "Static: bricks, RD 8.50%",
+   "SM-c61": "Presenter: dad's FD file beat the Nifty",
+   "SM-c62": "Back-seat skit: Diwali-sale phone paid by an RD",
+   "SM-c63": "Outside the office: \"I booked 8.3%\"",
+   "SM-c64": "Auto-rickshaw: \"one mistake people make with FDs\"",
+   "SM-c65": "Motion card: lock 8.50% for every future deposit",
+   "SM-c66": "Tier list: where to put 1 lakh",
+   "SM-c67": "Animated traffic: \"a faster lane called a fixed deposit\"",
+   "SM-c68": "Table presenter: we compare flights, not FDs"
   },
   "B": {
    "WW-c01": "Kitchen skit: Passive Source of Income",
@@ -2899,7 +2973,7 @@
  ],
  "now": {
   "A": {
-   "n": 41,
+   "n": 42,
    "ad_ids": [
     "2326904344601231",
     "1702488834906758",
@@ -2931,6 +3005,7 @@
     "4630467890564157",
     "2277528889485468",
     "1155359334087790",
+    "1625743432027538",
     "29310959018535355",
     "1843147880066782",
     "1844745619893714",
@@ -2944,7 +3019,7 @@
     "3115844495284358"
    ],
    "by_row": {
-    "V1": 27,
+    "V1": 28,
     "V2": 11,
     "I2": 1,
     "I1": 2
@@ -2998,8 +3073,8 @@
    "2026-07": 15,
    "2026-08": 5,
    "2026-09": 3,
-   "2026-10": 25,
-   "2026-11": 8,
+   "2026-10": 29,
+   "2026-11": 12,
    "2026-12": 30
   },
   "B": {
@@ -3011,10 +3086,10 @@
  },
  "creatives": {
   "A": {
-   "ads": 92,
-   "versions": 121,
-   "video_ads": 60,
-   "videos": 49,
+   "ads": 100,
+   "versions": 129,
+   "video_ads": 68,
+   "videos": 57,
    "image_ads": 32,
    "images": 27
   },
@@ -3095,13 +3170,14 @@
    {
     "from": "2026-10-13",
     "to": "2026-10-16",
-    "n": 13,
+    "n": 14,
     "ad_ids": [
      "1414345880897775",
      "1422041222644076",
      "1624124105890067",
      "1650915419954369",
      "1696884795431012",
+     "2602060886903458",
      "2826793054387425",
      "1360779826133616",
      "1466546842036552",
@@ -3113,23 +3189,43 @@
     ],
     "peak": [
      "2026-10-13",
-     6
+     7
     ],
     "products": {
-     "fixed_deposit": 10,
+     "fixed_deposit": 11,
      "fd_backed_card": 2,
      "recurring_deposit": 1
     }
    },
    {
+    "from": "2026-10-20",
+    "to": "2026-10-23",
+    "n": 4,
+    "ad_ids": [
+     "1094477860035639",
+     "1612823406974879",
+     "1673939567425617",
+     "3115844495284358"
+    ],
+    "peak": [
+     "2026-10-20",
+     3
+    ],
+    "products": {
+     "bonds": 2,
+     "fixed_deposit": 2
+    }
+   },
+   {
     "from": "2026-10-30",
     "to": "2026-11-05",
-    "n": 15,
+    "n": 19,
     "ad_ids": [
      "1064086583323093",
      "1111323598488251",
      "1124540186888454",
      "1130178269758626",
+     "1153974680463849",
      "1158491436527705",
      "1407983828075104",
      "1442423787867702",
@@ -3138,19 +3234,22 @@
      "2952841455054370",
      "1098949122752977",
      "1115779077962422",
+     "28376893855321482",
+     "1263314566242667",
+     "1134375615639638",
      "1453015220310707",
      "1603714778177648",
      "1983572202600853"
     ],
     "peak": [
      "2026-10-30",
-     10
+     11
     ],
     "products": {
      "fd_backed_card": 8,
-     "fixed_deposit": 4,
-     "bonds": 2,
-     "recurring_deposit": 1
+     "fixed_deposit": 6,
+     "recurring_deposit": 3,
+     "bonds": 2
     }
    },
    {
@@ -3326,11 +3425,12 @@
   "hook": {
    "A": {
     "video": {
-     "story_open": 32,
-     "question": 14,
-     "problem": 11,
+     "story_open": 34,
+     "question": 17,
+     "problem": 13,
      "callout": 2,
-     "number_claim": 1
+     "number_claim": 1,
+     "offer": 1
     },
     "image": {
      "callout": 15,
@@ -3357,7 +3457,7 @@
   },
   "offer": {
    "A": {
-    "rate_return": 59,
+    "rate_return": 67,
     "free": 20,
     "none": 10,
     "cashback": 2,
@@ -3370,8 +3470,8 @@
   },
   "angle": {
    "A": {
-    "outcome": 43,
-    "feature": 34,
+    "outcome": 50,
+    "feature": 35,
     "price_value": 7,
     "trust_safety": 6,
     "convenience_speed": 2
@@ -3387,8 +3487,8 @@
   },
   "language": {
    "A": {
-    "hinglish": 60,
-    "english": 32
+    "hinglish": 66,
+    "english": 34
    },
    "B": {
     "hinglish": 41,
@@ -3397,11 +3497,12 @@
   },
   "production": {
    "A": {
-    "phone_lofi": 46,
-    "designed_static": 24,
-    "studio": 8,
+    "phone_lofi": 48,
+    "designed_static": 25,
+    "studio": 11,
     "ai_or_stock": 8,
-    "high_film": 6
+    "high_film": 7,
+    "animation_craft": 1
    },
    "B": {
     "phone_lofi": 40,
@@ -3412,9 +3513,9 @@
   },
   "face": {
    "A": {
-    "presenter": 36,
-    "none": 27,
-    "actor_model": 16,
+    "presenter": 41,
+    "none": 29,
+    "actor_model": 17,
     "character": 10,
     "customer": 3
    },
@@ -3428,7 +3529,7 @@
   },
   "destination": {
    "A": {
-    "app": 92
+    "app": 100
    },
    "B": {
     "app": 60
@@ -3446,26 +3547,33 @@
  "pacing": {
   "A": {
    "all": {
-    "videos": 49,
+    "videos": 57,
     "duration_s": 60.2,
-    "cuts_per_10s": 1.46,
-    "wpm": 201,
-    "first_cut_s": 5.44
+    "cuts_per_10s": 1.44,
+    "wpm": 198,
+    "first_cut_s": 4.87
    },
    "by_row": {
     "V1": {
-     "videos": 29,
-     "duration_s": 58.1,
-     "cuts_per_10s": 1.44,
-     "wpm": 212,
-     "first_cut_s": 7.4
+     "videos": 34,
+     "duration_s": 59.1,
+     "cuts_per_10s": 1.43,
+     "wpm": 211,
+     "first_cut_s": 5.21
     },
     "V2": {
-     "videos": 20,
-     "duration_s": 71.6,
-     "cuts_per_10s": 1.47,
-     "wpm": 187,
+     "videos": 21,
+     "duration_s": 72.9,
+     "cuts_per_10s": 1.48,
+     "wpm": 186,
      "first_cut_s": 2.97
+    },
+    "V4": {
+     "videos": 2,
+     "duration_s": 17.15,
+     "cuts_per_10s": 0.0,
+     "wpm": 150,
+     "first_cut_s": null
     }
    }
   },
@@ -7011,7 +7119,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 1
+    "meme": 1,
+    "all": 12
    },
    "product_key": "fd_backed_card",
    "city": null
@@ -7059,7 +7168,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 2
+    "meme": 2,
+    "all": 16
    },
    "product_key": "fd_backed_card",
    "city": null
@@ -7104,7 +7214,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 4
+    "meme": 4,
+    "all": 21
    },
    "product_key": "fd_backed_card",
    "city": null
@@ -8358,6 +8469,398 @@
    "product_key": "fd_backed_card",
    "city": null
   },
+  "1673939567425617": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Mere savings account mein 1 lakh rupaye hain, mujhe kahan invest karna chahiye?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "SM-c66",
+    "product": "Fixed deposits, 8.5% against 5-6% at banks",
+    "one_line": "A man answers a 1 lakh question by ranking savings, funds, gold and FDs in a tier list, placing an 8.5% FD in S tier.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 54,
+   "versions": 1,
+   "start_date": "2026-10-20",
+   "link": "https://www.facebook.com/ads/library/?id=1673939567425617",
+   "still": "../compare/stable-money-vs-wint-wealth/redacted/1440232277965477_still02_1s.jpg",
+   "hook_text": "Mere savings account mein 1 lakh rupaye hain, mujhe kahan invest karna chahiye?",
+   "headline": "Earn Up to 8.5% p.a. on FD",
+   "body": "Book a Stable Money FD at up to 8.5% p.a. returns\n📲 100% digital booking\n🛡️ ₹5L insured by DICGC\n📄 No paperwork needed\n⏱️ Done in under 10 minutes",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Mere savings account mein 1 lakh rupaye hain, mujhe kahan invest karna chahiye? Aap jaante hain. [?] Sabse pehle agar aap is amount ko rakhte ho ek regular savings account mein, jispe aapko milta hai 2-3% ka interest rate, woh bhi poore saal bhar ka, toh isiliye ise main daalunga D tier mein. Ab mutual funds, dekho inhe main daalunga A tier mein. Kyun? Yeh long-term wealth creation ke liye achha hai, lekin ismein 2 bade issues hain. Pehla, kaunse fund mein invest karna hai, yeh pata lagana bahut confusing hota hai. Doosra, short term mein market volatile hota hai. Isliye agar aapko kam time ke liye invest karna hai ya emergency mein zaroorat pad sakti hai, toh yahan loss ho sakta hai. Phir aata hai gold. Yahan log aksar jewellery mein invest karte hain, us par making charges [?] dete hain, aur purity ki bhi tension rehti hai. Isiliye main ise rakhunga C tier mein. Phir aati hain hamari FDs. FD ka sabse bada faayda hai zero market risk aur guaranteed returns. Bas issue yeh hai ki jo traditional banks hain woh aajkal 5-6% ka interest rate dete hain. Isliye ise hum daalenge B tier mein. Lekin agar isi FD par aapko mile 8.5% ka interest rate, toh yeh FD chali jaati hai seedhe S tier mein. Aur aisi S tier waali fixed deposit ke liye aap Stable Money app download kar sakte ho. Yahan par aap alag-alag RBI regulated banks mein direct FD book kara sakte ho. Aur 5 lakh rupaye tak ka paisa per bank insured hota hai, DICGC [?]. Koi naya savings account nahi kholna hai aapko, apne phone se digitally book hogi. Aur isi app par aap kabhi bhi withdraw bhi kar sakte ho. Toh download karo aur paanch [?] minute mein apni FD book karo.",
+   "asset": "1440232277965477",
+   "sample_views": {
+    "all": 13
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1134375615639638": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "What if your savings earned up to 8.50% per annum?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "SM-c67",
+    "product": "Fixed deposits, up to 8.50% p.a. fixed",
+    "one_line": "An animated road scene: savings are stuck in slow traffic, a fixed deposit is the faster lane, up to 8.50% fixed for the tenure.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 38,
+   "versions": 1,
+   "start_date": "2026-11-05",
+   "link": "https://www.facebook.com/ads/library/?id=1134375615639638",
+   "still": "videos/1899355434573575/still02_1s.jpg",
+   "hook_text": "What if your savings earned up to 8.50% per annum?",
+   "headline": "Earn Up to 8.5% p.a. on FD",
+   "body": "Book a Stable Money FD at up to 8.5% p.a. returns\n📲 100% digital booking\n🛡️ ₹5L insured by DICGC\n📄 No paperwork needed\n⏱️ Done in under 10 minutes",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) What if your savings earned up to 8.50% per annum? Most savings are stuck in slow moving traffic. But there's a faster lane. It's called a fixed deposit. Your savings just got the green light. Returns up to 8.50% per annum. Map your money's route. Pick a bank. Choose a tenure. Lock your rate. DICGC insured [?] up to 5 lakh rupees per bank. India's top FD rates. Now on Stable Money. Invest now.",
+   "asset": "1899355434573575",
+   "sample_views": {
+    "all": 22
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "2602060886903458": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Aapka fixed deposit aapko kya return de raha hai?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c63",
+    "product": "Fixed deposits, 8.3% spoken, up to 8.5% in text",
+    "one_line": "A man outside an office says he booked the highest FD rate, 8.3%, in an RBI regulated bank through Stable Money in minutes.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 61,
+   "versions": 1,
+   "start_date": "2026-10-13",
+   "link": "https://www.facebook.com/ads/library/?id=2602060886903458",
+   "still": "videos/1377615337478973/still02_1s.jpg",
+   "hook_text": "Aapka fixed deposit aapko kya return de raha hai?",
+   "headline": "Earn Up to 8.5% p.a. on FD",
+   "body": "Book a Stable Money FD at up to 8.5% p.a. returns\n📲 100% digital booking\n🛡️ ₹5L insured by DICGC\n📄 No paperwork needed\n⏱️ Done in under 10 minutes",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Aapka fixed deposit aapko kya return de raha hai? 4, 5, chalo 6%? Maine book kari India ki highest FD rate, 8.3%. Ab aap soch rahe honge itne zyada returns ke liye, maine bahut zyada risk liya hoga. Aisa kuch nahi. Mera FD bhi RBI regulated bank mein hai, jahan 5 lakh tak per bank paisa insured hai. Farak sirf itna hai ki maine apna FD Stable Money par book kiya, jahan alag-alag RBI regulated banks ke rates compare kiye, best rate choose kiya aur app se hi minto [?] mein FD book kar li. Koi naya savings account nahi kholna pada aur main apna paisa kabhi bhi withdraw kar sakta hoon. Aur yeh koi chhoti ya nayi app nahi hai. 7000 crore se zyada ka already investment ho chuka hai Stable Money ke through. Aap bhi Stable Money download karo aur apna FD upgrade karo.",
+   "asset": "1377615337478973",
+   "sample_views": {
+    "all": 23
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "28376893855321482": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Hey, Bali chale kya?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "SM-c62",
+    "product": "Recurring deposit, up to 8.5% p.a.",
+    "one_line": "Two men in a car: one bought a phone in the Diwali sale without EMI, using an RD; the other will start one.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 40,
+   "versions": 1,
+   "start_date": "2026-11-03",
+   "link": "https://www.facebook.com/ads/library/?id=28376893855321482",
+   "still": "videos/1149078200900902/still02_1s.jpg",
+   "hook_text": "Hey, Bali chale kya?",
+   "headline": "RD at Up to 8.5% p.a. returns",
+   "body": "Save monthly and earn up to 8.5% p.a. with a Stable Money RD\n📈 Start small, grow big\n🛡️ DICGC insured deposits\n📲 100% digital, no paperwork\n💰 Build wealth one month at a time",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hey, Bali chale kya? Bali abhi kahan se jaayenge, yaar? [speech not recovered] [name], tune naya phone kab liya? Bas abhi liya, Diwali sale mein. Achha, discount mila hoga. Yaar mujhe bhi lena tha, par mere pichle phone ki EMI complete nahi hui abhi. Toh tu kitni EMI de raha hai? [?] Koi EMI nahi, yaar. / Koi EMI nahi? Phone ke prices itne aa gaye hain aur tune bina EMI ke phone le liya? Kaise? RD karayi thi na. / RD matlab? / RD matlab FD ka monthly version. Mujhe pata tha sale aane wali hai, toh main salary se thoda thoda paisa bachata tha aur RD mein daalta tha, aur jaise hi sale aayi, meri RD mature ho gayi. iPhone le liya. RD mein toh tere paise faltu mein lock ho gaye honge na, bhai! Account mein hi rehne deta! Nahi, aisa nahi hai! Meri RD directly [?] Stable Money se book hui thi. [?] Savings account mein do-teen percent milte hain, yahan saade aath percent mil rahe the, aur main jab chaahta, RD pause kar sakta tha aur paisa bhi withdraw kar sakta tha. [?] Meri RD na directly RBI regulated bank mein book hui thi, aur 5 lakh tak ka paisa hai na, toh DICGC waise bhi insure karta hi hai. Toh yaar, agli sale se pehle main bhi RD karwa leta hoon phir. Yeh achha idea hai, bhai, kar le, naya phone le lio. [?] Agar aapko bhi apni savings journey discipline tareeke se shuru karni hai na, toh Stable Money Download now.",
+   "asset": "1149078200900902",
+   "sample_views": {
+    "all": 24
+   },
+   "product_key": "recurring_deposit",
+   "city": null
+  },
+  "1612823406974879": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Log FD karte waqt ek galti hamesha karte hain.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c64",
+    "product": "Fixed deposits, 8.3% spoken and in text",
+    "one_line": "A man leaning on an auto-rickshaw says people only compare their own bank's FD rates and should use Stable Money to compare and book 8.3%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 54,
+   "versions": 1,
+   "start_date": "2026-10-20",
+   "link": "https://www.facebook.com/ads/library/?id=1612823406974879",
+   "still": "videos/1383687157143472/still02_1s.jpg",
+   "hook_text": "Log FD karte waqt ek galti hamesha karte hain.",
+   "headline": "Higher-Return FDs in 3 Minutes",
+   "body": "Grow your money safely with Stable Money FD\n📈 Earn up to 8.3% returns\n🔒 DICGC insured up to ₹5L\n📲 100% online, zero paperwork\n🏦 No branch visits required",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "Log FD karte waqt ek galti hamesha karte hain. Rates sirf apne bank ke compare karte hain. Unhe pata hi nahi hota ki bahar kya mil raha hai. Agar aapko bhi nahi pata ki India ki highest FD rates kya hain, aap bhi yeh galti kar rahe ho. Iska ek hi simple solution hai. Download Stable Money app today. Wahan India ke top RBI regulated banks ki FD rates ek hi jagah par compare kar sakte hain aur highest rates book kar sakte hain, jo abhi hai 8.3%. FD directly bank mein hi book hoti hai, aur per bank 5 lakh tak paise insured hote hain. Aur koi naya savings account kholne ki zaroorat bhi nahi. Bas Stable Money app download karo, rates compare karo aur best FD book karo.",
+   "asset": "1383687157143472",
+   "sample_views": {
+    "all": 25
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1625743432027538": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Pichle 2 saalon se stock market ne humein sirf rulaya hai.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "SM-c61",
+    "product": "Fixed deposits, up to 8.5% p.a.",
+    "one_line": "A man says his dad's FD file beat the Nifty, then pitches Stable Money's 8.5% FDs as a way to skip the paperwork.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 16,
+   "versions": 1,
+   "start_date": "2026-11-27",
+   "link": "https://www.facebook.com/ads/library/?id=1625743432027538",
+   "still": "videos/1145587241405640/still02_1s.jpg",
+   "hook_text": "Pichle 2 saalon se stock market ne humein sirf rulaya hai.",
+   "headline": "Earn Up to 8.5% p.a. on FD",
+   "body": "Book a Stable Money FD at up to 8.5% p.a. returns\n📲 100% digital booking\n🛡️ ₹5L insured by DICGC\n📄 No paperwork needed\n⏱️ Done in under 10 minutes",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Pichle 2 saalon se stock market ne humein sirf rulaya hai. Lekin meri family mein koi hai, jinka portfolio kabhi negative nahi jaata. My dad. Aur yeh hain unka portfolio. Huh? So my dad does not believe in stocks or mutual funds. Bilkul nahi. Arey, savings mein kya rakha hai, uncle? [?] Fixed deposit, FD. Not ideal, especially jab main khud duniya ko diversification of portfolio sikhata hoon. Lekin pichle kuch samay se mere dad ke portfolio ne Nifty ko beat kiya hai. Aur yeh unki infamous file, jismein hain sau se zyada [?] FD ke paper, alag-alag bank, alag-alag tenure mein, jise manage karna mere liye toh impossible hai. Alag-alag bank jao, wahan account khulwao, renewal aur withdrawal ke liye chakkar lagao. Papa, ek app hai, Stable Money. Mujhe app par bharosa nahi hai. Bola mujhe bhi nahi hai. Lekin Stable bas intermediary hai. [?] Stable Money ke through aap directly RBI regulated banks mein FD book kar sakte hain, woh bhi bina savings account khulwaye, bina paperwork, up to 8.5% interest rate ke saath. Aur yeh aata hai DICGC ki 5 lakh tak ki insurance ke saath, jo RBI ki hi subsidiary hai. [?] Toh ghar baithe banwaiye apni manpasand FD, aur aapko is file ki koi zaroorat nahi. [?] Download Stable Money app now.",
+   "asset": "1145587241405640",
+   "sample_views": {
+    "all": 26
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
+  "1263314566242667": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V4",
+   "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Lock up to 8.50% p.a. for every future deposit.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c65",
+    "product": "Recurring deposit, up to 8.50% p.a. locked",
+    "one_line": "A five-second card with a giant 3D 8.5% on a purple sofa, selling an RD whose rate is locked for the full tenure.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 39,
+   "versions": 1,
+   "start_date": "2026-11-04",
+   "link": "https://www.facebook.com/ads/library/?id=1263314566242667",
+   "still": "videos/1435550015445157/still02_1s.jpg",
+   "hook_text": "Lock up to 8.50% p.a. for every future deposit.",
+   "headline": "RD at Up to 8.5% p.a. returns",
+   "body": "Save monthly and earn up to 8.5% p.a. with a Stable Money RD\n📈 Start small, grow big\n🛡️ DICGC insured deposits\n📲 100% digital, no paperwork\n💰 Build wealth one month at a time",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": "1435550015445157",
+   "sample_views": {
+    "all": 27
+   },
+   "product_key": "recurring_deposit",
+   "city": null
+  },
+  "1153974680463849": {
+   "brand": "A",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Hum Indians ko best deal chahiye, flight ya hotel book karna ho toh 4-5 platform check karke deal hunt karte hain.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "SM-c68",
+    "product": "Fixed deposits, 8.5%, compare 11+ banks",
+    "one_line": "A man says Indians hunt deals for flights and phones but book FDs without comparing, and pitches comparing 11-plus banks for 8.5% on Stable Money.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 44,
+   "versions": 1,
+   "start_date": "2026-10-30",
+   "link": "https://www.facebook.com/ads/library/?id=1153974680463849",
+   "still": "videos/26668288382868376/still02_1s.jpg",
+   "hook_text": "Hum Indians ko best deal chahiye, flight ya hotel book karna ho toh 4-5 platform check karke deal hunt karte hain.",
+   "headline": "Earn Up to 8.5% p.a. on FD",
+   "body": "Book a Stable Money FD at up to 8.5% p.a. returns\n📲 100% digital booking\n🛡️ ₹5L insured by DICGC\n📄 No paperwork needed\n⏱️ Done in under 10 minutes",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hum Indians ko best deal chahiye, flight ya hotel book karna ho toh 4-5 platform check karke deal hunt karte hain. Agar mobile lena ho toh mahino research karte hain. Magar FD lete waqt kuch nahi, jis bank mein account hai, us bank se jaakar seedhe FD banwa lete hain. Kabhi rates compare nahi karte hain, jabki wahi paisa, sirf compare karne ki wajah se aapko 30-40% zyada return de sakta hai. Iske liye alag-alag bank jaane ki zaroorat nahi, sirf Stable Money app download karo. Yahan gyarah se zyada [?] RBI regulated banks ke rates compare kar sakte ho aur India ki highest return waali FD book kar sakte ho, aapko 8.5%, aur woh bhi koi naya savings account khole bina, aapki FDs seedhe bank se book hoti hain, Stable Money aapke paise ko touch bhi nahi karta aur aapko milta hai 5 lakh tak ka insurance per bank. Sabse achhi baat, yeh poori journey digital hai, koi bhi paperwork nahi. Aap paanch [?] minute mein apni FD book kar sakte ho aur jab chaaho apna paisa withdraw kar sakte ho. Aapko sab mein best deal chahiye, toh FD mein kyun nahi? Download Stable Money app now.",
+   "asset": "26668288382868376",
+   "sample_views": {
+    "all": 30
+   },
+   "product_key": "fixed_deposit",
+   "city": null
+  },
   "1953272729391464": {
    "brand": "B",
    "medium": "video",
@@ -9231,7 +9734,7 @@
    "cta": "Install now",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [unclear; machine text Dhol mein mere hain, possibly music] First week salary, finally I can order that dream laptop. Beta, husband [?], eating properly? Yes ma, everything is good. Don't spend too much, save some, okay? Okay ma. Bye, take care. Bye ma. She's been saving her entire life for me. When was the last time she invested on herself? Never. So I did something different. End card, no speech heard",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] First week salary, finally I can order that dream laptop. Beta, husband [?], eating properly? Yes ma, everything is good. Don't spend too much, save some, okay? Okay ma. Bye, take care. Bye ma. She's been saving her entire life for me. When was the last time she invested on herself? Never. So I did something different. End card, no speech heard",
    "asset": "28008431572111270",
    "sample_views": {
     "all": 18

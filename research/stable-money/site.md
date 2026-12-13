@@ -99,3 +99,5 @@ Claims in the 8 new video ads worth checking, and what the pages say:
 | "7000 crore", "60 Lakh+ Customers" | 1377615337478973, 26668288382868376 | Site: "Over 60 lakh users"; an animated FD investment counter could not be read as text. |
 
 No new card, bond or safety claim appears in these 8 ads; the card claims from the 12 Dec read ("only free credit card", "100% approval", "No CIBIL check needed") are unchanged and none is repeated in the video ads added today.
+
+Build-day check, 13 Dec 2026 (comparison rebuild on 100 ads): home and /rd fetched again with curl. Home title still "Stable Money - Earn Up to 8.70% with High-Yield Fixed Deposits" with "8.70%" beside "India's highest FD rates"; the RD page still lists Shivalik SF Bank "Up to 8.50% p.a." as "Coming soon" (four times) and "You can withdraw your RD anytime after 7 days of booking." No page read states a booking time or a "30-40%" gain from comparing.

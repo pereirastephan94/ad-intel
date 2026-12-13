@@ -19,7 +19,7 @@ relevancy order).
 5. Scripts in Roman script. Many machine transcripts are in Devanagari or Urdu script, and the standout frame lines came
    from those segments. Each video ad's script and each standout frame line is taken from the timed Roman-script reading
    in its breakdown.md ("Script (verbatim)"), which was checked by hand; [?] marks a word the reading is unsure of. A frame
-   with no reading at its time shows no line. No film in this pair is silent (every breakdown reports speech).
+   with no reading at its time shows no line. No film in this pair was silent before 13 Dec (see 10).
    12 Dec: the readings of Wint Wealth's 11 new videos hold notes where speech was lost (the first 27 to 28 s of three
    videos, most of the director skit). A note cell is never shown as script: it becomes "[speech not recovered]", and a
    read-out disclaimer copied from the first-pass transcript becomes the bracketed disclaimer note. Scripts and opening
@@ -34,6 +34,14 @@ relevancy order).
 9. Ad text in Devanagari (12 Dec, 92 ads). Two Papa Explaining ads (SM-c14) carry Stable Money's own ad text in
    Devanagari script, which the 63-ad page showed in two appendix panels. It is shown in Roman letters, marked as the
    ad's own words transliterated; no other ad text holds a non-Latin script (checked below).
+10. Rebuild of 13 Dec 2026, 100 Stable Money ads: 8 videos (SM-c61 to c68, 6 FD and 2 RD, started 13 Oct to 27 Nov) from
+   the all-ads view sorted by lowest impressions, read 13 Dec. The crawler records that view under the same "all" key
+   again, so step 1 keeps the first-30 line to ads read on 20 Nov (it marked 3 earlier image ads with an "all" rank too;
+   they were read 12 Dec and stay out). One of the eight, the 5 s RD card (1435550015445157), is silent: its breakdown
+   "script" is the on-screen text and its machine text was cleared, so it shows no script, no frame lines and no words a
+   minute (the software's 246 a minute counts nothing heard). SM-c66 opens on a viewer's comment card that prints a first
+   name and town beside the presenter's face: its stills are shown with that line blurred (make_redacted.py) and the
+   name is [name] in every text. Recent ads: 42 (SM-c61, started 27 Nov, had run 16 days when read).
 Usage: python3 post_compute.py <comparison.json>"""
 import datetime as dt
 import json
@@ -70,7 +78,7 @@ for k in "AB":
     recent = [l for l, a in ads.items() if a["brand"] == k and int(raw[k][l]["days_running"]) <= C["meta"]["thresholds"]["now_days"]]
     recent.sort(key=lambda l: ads[l]["start_date"], reverse=True)
     C["now"][k] = {"n": len(recent), "ad_ids": recent, "by_row": dict(Counter(ads[l]["row"] or "unclear" for l in recent))}
-assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (41, 31), (C["now"]["A"]["n"], C["now"]["B"]["n"])
+assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (42, 31), (C["now"]["A"]["n"], C["now"]["B"]["n"])
 
 # 3. Placeholders
 PH = re.compile(r"\{\{product\.\w+\}\}")
@@ -98,7 +106,7 @@ TIME = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*s?\s*$")
 DISCLAIMER = "[risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]"
 
 
-NOTE_ROW = re.compile(r"^\s*(?:\(no speech|not recovered|speech not recovered|caption only|\[doubtful:)", re.I)
+NOTE_ROW = re.compile(r"^\s*(?:\(no speech|not recovered|speech not recovered|caption only|\[doubtful:|\[unclear;)", re.I)  # 13 Dec: "[unclear; ...]" in SM-c62
 NOT_HEARD = "[speech not recovered]"
 
 
@@ -138,9 +146,13 @@ def reading(asset_dir):
 
 
 NONLATIN = re.compile(r"[؀-ۿऀ-ॿ]")
-read_cache = {}
+SILENT = {"1435550015445157"}  # 13 Dec: the 5 s RD card; no speech, machine text cleared, on-screen text only
+read_cache = {a: [] for a in SILENT}
 for l, a in ads.items():
     if a["medium"] != "video" or not a.get("asset"):
+        continue
+    if a["asset"] in SILENT:
+        a["transcript"] = ""
         continue
     d = DIRS[a["brand"]] / "videos" / a["asset"]
     rows = read_cache.setdefault(a["asset"], reading(d))
@@ -169,7 +181,7 @@ for side in "AB":
         assert not any(NONLATIN.search(f["spoken"]) for f in s["frames"])
 
 # 4. Names beside faces
-NAME = re.compile(r"Anuj Paul|Finance Paulified|\bPaulified\b|\bAnuj\b|\bUrvesh\b|\bMohit\b|\bMoe\b|\bDivyanshu\b")
+NAME = re.compile(r"Anuj Paul|Finance Paulified|\bPaulified\b|\bAnuj\b|\bUrvesh\b|\bMohit\b|\bMoe\b|\bDivyanshu\b|\bRaj\b")
 
 
 def unname(o, key=""):
@@ -201,6 +213,31 @@ for l in ("1111323598488251", "1453015220310707", "1022650000551778"):
     assert (HERE / "redacted" / f"{l}.jpg").exists(), l
     assert ads[l]["still"] == f"images/{l}.jpg", ads[l]["still"]
     ads[l]["still"] = f"../compare/stable-money-vs-wint-wealth/redacted/{l}.jpg"
+# 13 Dec, 100 ads: SM-c66's opening stills print a viewer's first name and town on a comment card beside the presenter.
+C66 = "1440232277965477"
+C66_RED = {f"videos/{C66}/{f}": f"../compare/stable-money-vs-wint-wealth/redacted/{C66}_{f}"
+           for f in ("still01_0.5s.jpg", "still02_1s.jpg", "still03_2s.jpg", "still04_3s.jpg")}
+for v in C66_RED.values():
+    assert (HERE / "redacted" / Path(v).name).exists(), v
+c66_swapped = 0
+
+
+def swap_c66(o):
+    global c66_swapped
+    if isinstance(o, dict):
+        return {k: swap_c66(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [swap_c66(v) for v in o]
+    if isinstance(o, str) and o in C66_RED:
+        c66_swapped += 1
+        return C66_RED[o]
+    return o
+
+
+C = swap_c66(C)
+ads = C["ads"]
+assert c66_swapped >= 1, c66_swapped
+assert not any(k in json.dumps(C) for k in C66_RED), "an unblurred SM-c66 opening still is left"
 
 # 6. Words a minute
 LOW = {"1164032119285655", "1395729735988861", "1402156101838563", "1509941644220457", "2034608053871587",
@@ -216,6 +253,8 @@ for side in "AB":
                 continue
             m = json.loads((d / "metrics.json").read_text())
             w = m.get("words_per_min")
+            if a["asset"] in SILENT:
+                continue  # no speech: no words a minute
             if a["asset"] in LOW:
                 tr = json.loads((d / "transcript.json").read_text())["transcript"]["text"]
                 w = round(len(tr.split()) / m["duration_s"] * 60)
@@ -236,17 +275,20 @@ C["meta"]["unmeasured_note"] = (f"Wint Wealth's 11 videos started 9 to 11 Dec co
 m = C["meta"]
 m["days_note"] = ("counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read "
                   "19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that "
-                  "day and Wint Wealth's 30 December videos.")
+                  "day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos read that day.")
 m["snapshot_note"] = ("Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and "
-                      "12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos); an ad read on 19 Nov keeps "
+                      "12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos) and 13 Dec 2026 (Stable Money's 8 videos from its "
+                      "all-ads view sorted by lowest impressions); an ad read on 19 Nov keeps "
                       "its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. " + C["meta"]["unmeasured_note"] +
                       " Scripts come from readings checked by hand against the captions; [?] marks a word that could not be "
                       "made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks "
-                      "stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit).")
+                      "stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit). Stable Money's 5 s RD "
+                      "card has no speech, so it shows no script and no words a minute.")
 m["order_note"] = ("Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; "
                    "Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme "
-                   "view in the Library's default order; everything else comes from views sorted by impressions, highest "
-                   "first, read 19 Nov.")
+                   "view in the Library's default order; Stable Money's 8 videos read 13 Dec come from its all-ads view sorted by lowest "
+                   "impressions, fewest first, so they are among the ads it shows least; everything else comes from views sorted by "
+                   "impressions, highest first, read 19 Nov.")
 m["order_method"] = ""
 # 8. Doubtful readings
 DOUBT = "(Doubtful reading: [?] marks a word that could not be made out.) "

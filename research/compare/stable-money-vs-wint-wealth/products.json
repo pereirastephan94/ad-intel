@@ -7,16 +7,16 @@
   "mutual_funds": "Mutual funds"
  },
  "site": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-13",
   "A": [
    {
     "key": "fixed_deposit",
-    "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec); \"India's highest FD rates\"; no standard and senior split in the text read; 12 banks and 3 NBFCs; DICGC \"insures up to ₹5 lakh per bank, per depositor\"",
+    "claim": "\"Earn Up to 8.70% with High-Yield Fixed Deposits\" (8.60% on 11 Dec; unchanged 12 and 13 Dec); \"India's highest FD rates\" beside 8.70%; no standard and senior split in the text read; 12 banks and 3 NBFCs; \"Over 60 lakh users\"; DICGC \"insures up to ₹5 lakh per bank, per depositor\"; no booking time and no \"30-40%\" figure on the pages read",
     "url": "https://stablemoney.in/"
    },
    {
     "key": "recurring_deposit",
-    "claim": "\"Earn up to 8.50% p.a. guaranteed\", where the bank list shows Shivalik SF Bank's \"Up to 8.50% p.a.\" as \"Coming soon\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example)",
+    "claim": "\"Earn up to 8.50% p.a. guaranteed\", where the bank list shows Shivalik SF Bank's \"Up to 8.50% p.a.\" as \"Coming soon\" (four times on 13 Dec); \"Rate stays locked\", and money added later earns \"the same locked-in rate\"; \"Withdraw anytime\", which the FAQ makes \"anytime after 7 days of booking\", minus an early withdrawal penalty (1% in its example); no \"pause\"",
     "url": "https://stablemoney.in/rd"
    },
    {
@@ -143,6 +143,14 @@
   "1360779826133616": "fixed_deposit",
   "1843147880066782": "fixed_deposit",
   "1844745619893714": "fd_backed_card",
+  "1673939567425617": "fixed_deposit",
+  "1134375615639638": "fixed_deposit",
+  "2602060886903458": "fixed_deposit",
+  "28376893855321482": "recurring_deposit",
+  "1612823406974879": "fixed_deposit",
+  "1625743432027538": "fixed_deposit",
+  "1263314566242667": "recurring_deposit",
+  "1153974680463849": "fixed_deposit",
   "1953272729391464": "bonds",
   "1375574504560912": "bonds",
   "1608750657392609": "bonds",
