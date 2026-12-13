@@ -1,0 +1,33 @@
+{
+  "tags": {
+    "row": "unclear",
+    "face": "unclear",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "From beats to breathing",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "unclear",
+    "product": "Cult yoga and group classes, no price",
+    "one_line": "Ad text only: yoga classes are sold as calm mind and strong body with a push to try a group class; video not seen.",
+    "concept_id": "CF-c41",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false,
+    "video_not_seen": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "production",
+      "concept_id",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

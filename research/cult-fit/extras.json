@@ -3,11 +3,11 @@
     "items": [
       [
         "cultpass ELITE gym pass",
-        64
+        74
       ],
       [
         "Cult gym and group workouts, no pass named",
-        14
+        17
       ],
       [
         "cultpass PLAY sports pass",
@@ -34,11 +34,23 @@
         5
       ],
       [
+        "Centre cards for Delhi-region gyms, no pass or price (video not seen)",
+        8
+      ],
+      [
+        "Brand video with no product named (video not seen)",
+        2
+      ],
+      [
+        "Sports membership (swimming, badminton, table tennis), pass not named (video not seen)",
+        1
+      ],
+      [
         "Not seen",
         1
       ]
     ],
-    "note": "Of 150 ads, 121 are video and 29 are image (9 single images, 1 carousel, 19 dynamic-creative ads; first card only). The 29 images are the first image ads in the sample: 11 sell a franchise to investors, 8 are the Power Up Sale as a static with four prices, 2 are renewal offers, 4 are launch or pre-launch cards and 4 are a wordless still of the break-up gag man. Sixty-four ads sell ELITE, 34 PLAY and 11 PRO (the 30 ads added on 13 December are all Year End Sale video cards: 13 PLAY, 8 ELITE, 9 PRO); one ad (1891868971786839) has no video captured."
+    "note": "Of 174 ads, 145 are video and 29 are image (9 single images, 1 carousel, 19 dynamic-creative ads; first card only). The 29 images are the first image ads in the sample: 11 sell a franchise to investors, 8 are the Power Up Sale as a static with four prices, 2 are renewal offers, 4 are launch or pre-launch cards and 4 are a wordless still of the break-up gag man. Sixty-four ads sell ELITE, 34 PLAY and 11 PRO (the 30 ads added on 13 December are all Year End Sale video cards: 13 PLAY, 8 ELITE, 9 PRO); one ad (1891868971786839) has no video captured. The 24 ads added on 13 December are all video and none could be downloaded: 11 reuse four earlier videos (c03, c06, c10, c12, so they join ELITE or no-pass counts) and 13 are written up from the ad record only (8 centre cards, 2 brand, 1 swim, 1 yoga, 1 Sweat Squad)."
   },
   "series": [
     {
@@ -191,6 +203,36 @@
         "931924163341534"
       ],
       "note": "The four PRO ads at ₹670 carry \"Power Up Sale\" text over a card that reads YEAR END SALE."
+    },
+    {
+      "name": "Centre cards, Delhi region (c42)",
+      "ads": [
+        "1138270535586234",
+        "29334490719526262",
+        "1774299601367670",
+        "29252107371107986",
+        "1468533175224902",
+        "2191513174778754",
+        "2124059788316707",
+        "1889192198934268"
+      ],
+      "note": "Eight single videos started 26 November, each headed \"<place>'s Top Fitness Spot!\" over the same text with a different centre (Gurugram 1, Noida 3, Ghaziabad 3, Faridabad 1); the button is \"Download\" to the app link and the video was not seen."
+    },
+    {
+      "name": "First tracked brand ad (c38)",
+      "ads": [
+        "2450491432430497",
+        "2681829188990030"
+      ],
+      "note": "\"Proud sponsor of small wins\" started 9 December with utm_campaign=cultfit_brand_nov2026 and utm_content=reach_frequency, Audience Network among its placements; the only Cult.fit ads with utm values."
+    },
+    {
+      "name": "Squad headlines (c12, c40)",
+      "ads": [
+        "1459589436355802",
+        "2964778107212428"
+      ],
+      "note": "\"Join the Fitness Squad\" (with text, c12) and \"Join the Sweat Squad\" (no text, c40), both started 26 November."
     }
   ],
   "contradictions": [
@@ -403,6 +445,35 @@
       "ads": [
         "2523289791532594",
         "1932178124895219"
+      ]
+    },
+    {
+      "text": "Eight centre ads say 'Sign up today and we'll call you', but the button is Download to the app link, not a lead form.",
+      "ads": [
+        "1138270535586234",
+        "29334490719526262",
+        "1889192198934268"
+      ]
+    },
+    {
+      "text": "\"<Place>'s Top Fitness Spot!\" is claimed for eight more centres (three in Noida, three in Ghaziabad) with no ranking, source or date.",
+      "ads": [
+        "1138270535586234",
+        "1468533175224902",
+        "29252107371107986"
+      ]
+    },
+    {
+      "text": "Try Swimming for FREE (headline) over unlimited access to swimming, badminton and table tennis (text) with an Install now button: no limit, price or centre; the site's /fitness page on 13 Dec names none of the three sports.",
+      "ads": [
+        "1129988176106848"
+      ]
+    },
+    {
+      "text": "A brand ad with a Sign up button names no product, price or offer; it is the only reach-and-frequency buy in the sample.",
+      "ads": [
+        "2450491432430497",
+        "2681829188990030"
       ]
     }
   ]

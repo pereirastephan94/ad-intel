@@ -1,0 +1,33 @@
+{
+  "tags": {
+    "row": "unclear",
+    "face": "unclear",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Try Swimming for FREE",
+    "offer": "free",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "unclear",
+    "product": "Sports membership: swimming, badminton, table tennis",
+    "one_line": "Ad text only: a free swim headline over unlimited access to swimming, badminton and table tennis, with an install button; video not seen.",
+    "concept_id": "CF-c39",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false,
+    "video_not_seen": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "production",
+      "concept_id",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

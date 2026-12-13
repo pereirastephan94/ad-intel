@@ -4,7 +4,7 @@
 - Length, shape: 23.5 s, vertical 9:16 (720 x 1280)
 - Language: English
 - Format: acted gym montage with captions and one spoken line
-- Ads using it: 10, earliest start 2026-09-08, total copies 20 (11+1x9), dynamic-creative; links (ids): 1644316817619217, 1088713540807221, 2580009365745961, 1071699242138573, 3777167249097356, 1538544364972905, 1103691235330977, 1411563457759054, 1994434544566484, 978478648611022, each at https://www.facebook.com/ads/library/?id=<id>
+- Ads using it: 13, earliest start 2026-09-08, total copies 28 (11+1x9, then 6+1+1 added 13 December), dynamic-creative; links (ids): 1644316817619217, 1088713540807221, 2580009365745961, 1071699242138573, 3777167249097356, 1538544364972905, 1103691235330977, 1411563457759054, 1994434544566484, 978478648611022, 4500935493383399, 4238122606478446, 1149215877490455, each at https://www.facebook.com/ads/library/?id=<id>
 
 ## Script (verbatim)
 Weak transcript: first pass only, one line stamped 0 to 23.4 s, which cannot be right. The woman speaks to camera at 15.3 s, so the line probably comes late. The rest is captions.
@@ -45,7 +45,7 @@ Measured by software, not heard, so genre and track cannot be named. 8 cuts (3.4
 - "Best prices + Bonus offers": no price.
 
 ## Offer and call to action
-No spoken ask. Button "Learn more". Nine of ten ads are catalogue ads: ad text is filled in by Facebook when the ad is shown; it is not in the Library data. The tenth reads: "Too many options? 😵‍💫 Yoga 🧘 Boxing 🥊 Dance 💃 Strength 🏋️ / Good 😏 you’ll never get bored here"
+No spoken ask. Button "Learn more". Nine of ten ads are catalogue ads: ad text is filled in by Facebook when the ad is shown; it is not in the Library data. The tenth reads (and so do the three added on 13 December, started 2026-11-26, one of them with 6 copies, all button "Learn more", app link, Facebook, Instagram, WhatsApp and Threads): "Too many options? 😵‍💫 Yoga 🧘 Boxing 🥊 Dance 💃 Strength 🏋️ / Good 😏 you’ll never get bored here"
 
 ## Why it may work, and where it is weak
 Works:

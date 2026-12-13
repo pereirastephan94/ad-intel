@@ -1,0 +1,33 @@
+{
+  "tags": {
+    "row": "unclear",
+    "face": "unclear",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Join the Sweat Squad",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "unclear",
+    "product": "Cult app, group workouts (inferred)",
+    "one_line": "Headline only: an invitation to join the Sweat Squad with an install button; no body text and video not seen.",
+    "concept_id": "CF-c40",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false,
+    "video_not_seen": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "production",
+      "concept_id",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

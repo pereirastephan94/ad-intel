@@ -4,7 +4,7 @@
 - Length, shape: 58.0 s, vertical 9:16 (720 x 1280)
 - Language: English
 - Format: presenter talking to camera while training, with cutaways
-- Ads using it: 1, start 2026-09-25, total copies 2; link: https://www.facebook.com/ads/library/?id=1376362647553567
+- Ads using it: 2, earliest start 2026-09-25, total copies 5 (2+3); links: https://www.facebook.com/ads/library/?id=1376362647553567 and https://www.facebook.com/ads/library/?id=1459589436355802 (added 13 December, started 2026-11-26, same text, headline and button)
 
 ## Script (verbatim)
 Weak transcript: first pass only. Captions used where visible; guesses marked [?].

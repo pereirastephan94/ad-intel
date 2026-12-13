@@ -1,0 +1,33 @@
+{
+  "tags": {
+    "row": "unclear",
+    "face": "unclear",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Your fitness upgrade is here!",
+    "offer": "none",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "unclear",
+    "product": "Cult Wave One, Sec-18, centre promo, no pass or price",
+    "one_line": "Ad text only: a Noida centre (Cult Wave One, Sec-18) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
+    "concept_id": "CF-c42",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false,
+    "video_not_seen": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "production",
+      "concept_id",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

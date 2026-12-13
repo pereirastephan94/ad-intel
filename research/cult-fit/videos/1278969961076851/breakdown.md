@@ -4,9 +4,11 @@
 - Length, shape: 15.3 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: one man to camera in quick gags, then an end card
-- Ads using it: 2, earliest start 2026-09-25, total copies 12 (11+1), dynamic-creative; links:
+- Ads using it: 4, earliest start 2026-09-25, total copies 14 (11+1+1+1), dynamic-creative; links:
   - https://www.facebook.com/ads/library/?id=1533712601774060
   - https://www.facebook.com/ads/library/?id=1091108850133335
+  - https://www.facebook.com/ads/library/?id=1919114345894040 (started 2026-11-26)
+  - https://www.facebook.com/ads/library/?id=1740343217659724 (started 2026-11-26)
 - Script twin: same footage, script, cuts and end card as 1775031486837424 (and 4706620686235689); only ad text, headline, button and link differ.
 
 ## Script (verbatim)
@@ -49,7 +51,7 @@ Measured by software, not heard, so genre and track cannot be named. 7 cuts (4.5
 - Kannada script on the sign, yet no centre or city is named; the link is an app link, not a centre page.
 
 ## Offer and call to action
-Spoken invite, then end card. Button "See details". Ad text: "Life happens ✨ / Tough days 💔 New beginnings 🌱 Big moments 🎉 / Whatever it is, Cult keeps you moving forward 💪🔥". The second ad is a catalogue ad: ad text is filled in by Facebook when the ad is shown; it is not in the Library data.
+Spoken invite, then end card. Button "See details". Ad text: "Life happens ✨ / Tough days 💔 New beginnings 🌱 Big moments 🎉 / Whatever it is, Cult keeps you moving forward 💪🔥". The second ad is a catalogue ad: ad text is filled in by Facebook when the ad is shown; it is not in the Library data. Two more ads added on 13 December (1919114345894040 and 1740343217659724, started 2026-11-26) carry the same text and headline with button "See details" and the app link; they run on Facebook, Instagram, WhatsApp and Threads, and are the first of this film's ads to list WhatsApp and Threads. The new ads' own record gives no sign that the footage changed; the video file was not re-downloaded (host blocked), so this is from the ad record only.
 
 ## Why it may work, and where it is weak
 Works:

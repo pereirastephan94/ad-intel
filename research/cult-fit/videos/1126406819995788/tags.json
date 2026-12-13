@@ -1,0 +1,33 @@
+{
+  "tags": {
+    "row": "unclear",
+    "face": "unclear",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Consistency is just small wins on repeat.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "identity",
+    "language": "english",
+    "production": "unclear",
+    "product": "Cult brand, no pass or price",
+    "one_line": "Ad text only: a brand line about small wins and Cult cheering you on, bought as reach and frequency; video not seen.",
+    "concept_id": "CF-c38",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false,
+    "video_not_seen": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "production",
+      "concept_id",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

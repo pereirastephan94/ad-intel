@@ -4,7 +4,7 @@
 - Length, shape: 40.3 s, vertical 9:16 (720 x 1280)
 - Language: English (captions; no speech)
 - Format: photo and video montage with timed captions and music
-- Ads using it: 7, earliest start 2026-09-08, total copies 17, dynamic-creative; links (ids): 1018165951266899, 1630996375334902, 2546809982481655, 1078845298197942, 1241821461451508, 2255850804958365, 4479660248969408, each at https://www.facebook.com/ads/library/?id=<id>
+- Ads using it: 12, earliest start 2026-09-08, total copies 27 (17 + 10 added 13 December), dynamic-creative; links (ids): 1018165951266899, 1630996375334902, 2546809982481655, 1078845298197942, 1241821461451508, 2255850804958365, 4479660248969408, 1819571305831568, 4251541404979355, 1844911209880001, 1109210078598829, 2636742530098029, each at https://www.facebook.com/ads/library/?id=<id>
 
 ## Script (verbatim)
 Weak transcript: first pass only, two words ("resistance commission.") matching nothing on screen, so ignored. This is the on-screen text; captions from 3 s to 18 s are not visible in the stills.
@@ -52,7 +52,7 @@ Measured by software, not heard, so genre and track cannot be named. 26 cuts (6.
 - "Best prices ... +Exciting Deals": no price, deal or deadline.
 
 ## Offer and call to action
-Silent, no ask. Buttons "Download" and "Learn more". One ad has text: "From low endurance to peak performance 🚀 cult helped him crush his mountain goal 🏔️ / This is your sign to start training for your big goal with Cultfit 🎯🔥". The other six are catalogue ads: ad text is filled in by Facebook when the ad is shown; it is not in the Library data.
+Silent, no ask. Buttons "Download" and "Learn more". One ad has text: "From low endurance to peak performance 🚀 cult helped him crush his mountain goal 🏔️ / This is your sign to start training for your big goal with Cultfit 🎯🔥". Five more ads added on 13 December (1819571305831568 with 6 copies, 4251541404979355, 1844911209880001, 1109210078598829, 2636742530098029; started 2026-11-26) carry this same text with headline "Start Strong. Start with cult 💪"; four use "Learn more" and 4251541404979355 uses "Download". The other six of the first seven are catalogue ads: ad text is filled in by Facebook when the ad is shown; it is not in the Library data.
 
 ## Why it may work, and where it is weak
 Works:
