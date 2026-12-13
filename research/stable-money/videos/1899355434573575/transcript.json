@@ -1,0 +1,92 @@
+{
+ "asset": "1899355434573575",
+ "first_seen_in": "1134375615639638",
+ "duration_s": 29.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 28.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "What if your savings earned up to 8.50% per annum? Most savings are stuck in slow moving traffic. But there's a faster lane. It's called a fixed deposit. Your savings just got the green light. Returns up to 8.50% per annum. Map your money's route. Pick a bank. Choose a tenure. Lock your rate. DICGC ensured up to 5 lakh rupees per bank. India's top FD rates. Now on stable money. Invest now.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 4.2,
+    "text": "What if your savings earned up to 8.50% per annum?"
+   },
+   {
+    "start": 4.2,
+    "end": 7.2,
+    "text": "Most savings are stuck in slow moving traffic."
+   },
+   {
+    "start": 7.2,
+    "end": 11,
+    "text": "But there's a faster lane. It's called a fixed deposit."
+   },
+   {
+    "start": 11,
+    "end": 13.4,
+    "text": "Your savings just got the green light."
+   },
+   {
+    "start": 13.4,
+    "end": 16.7,
+    "text": "Returns up to 8.50% per annum."
+   },
+   {
+    "start": 16.7,
+    "end": 19,
+    "text": "Map your money's route. Pick a bank."
+   },
+   {
+    "start": 19,
+    "end": 21.1,
+    "text": "Choose a tenure. Lock your rate."
+   },
+   {
+    "start": 21.1,
+    "end": 24.2,
+    "text": "DICGC ensured up to 5 lakh rupees per bank."
+   },
+   {
+    "start": 25,
+    "end": 26.7,
+    "text": "India's top FD rates."
+   },
+   {
+    "start": 26.7,
+    "end": 28.3,
+    "text": "Now on stable money."
+   },
+   {
+    "start": 28.3,
+    "end": 30.3,
+    "text": "Invest now."
+   }
+  ]
+ }
+}

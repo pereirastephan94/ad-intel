@@ -1,0 +1,52 @@
+{
+ "asset": "1435550015445157",
+ "first_seen_in": "1263314566242667",
+ "duration_s": 5.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 4.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "I'm not a fan of the game. I'm not a fan of the game. I'm not a fan of the game.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2,
+    "text": "I'm not a fan of the game."
+   },
+   {
+    "start": 2,
+    "end": 4,
+    "text": "I'm not a fan of the game."
+   },
+   {
+    "start": 4,
+    "end": 6,
+    "text": "I'm not a fan of the game."
+   }
+  ]
+ }
+}
