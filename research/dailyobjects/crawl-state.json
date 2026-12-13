@@ -191,6 +191,10 @@
   {
    "q": "your",
    "media": "video"
+  },
+  {
+   "q": "your",
+   "media": "meme"
   }
  ],
  "total": 70,
@@ -386,14 +390,13 @@
   "2026-12-12T23:03:39.842Z DONE: 84 unique ads of ~70",
   "2026-12-13T02:42:03.325Z view {\"q\":\"your\",\"media\":\"video\"} -> 0 ads (window total 0), 0 new, 84 unique of ~70",
   "2026-12-13T02:42:03.328Z all reported ads collected",
-  "2026-12-13T02:42:03.328Z DONE: 84 unique ads of ~70"
+  "2026-12-13T02:42:03.328Z DONE: 84 unique ads of ~70",
+  "2026-12-13T06:02:36.306Z view {\"q\":\"your\",\"media\":\"meme\"} -> 0 ads (window total 0), 0 new, 84 unique of ~70",
+  "2026-12-13T06:02:36.309Z all reported ads collected",
+  "2026-12-13T06:02:36.309Z DONE: 84 unique ads of ~70"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "your",
-   "media": "meme"
-  },
   {
    "q": "your",
    "media": "image"
@@ -509,6 +512,11 @@
   {
    "q": "your",
    "media": "video",
+   "retry": 1
+  },
+  {
+   "q": "your",
+   "media": "meme",
    "retry": 1
   }
  ],
