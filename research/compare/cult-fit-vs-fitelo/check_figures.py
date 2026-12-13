@@ -1,7 +1,10 @@
 """Checks the figures make_persp.py uses against comparison.json, the ads, concepts.md and the built page (run after build.sh).
 Usage: python3 research/compare/cult-fit-vs-fitelo/check_figures.py  (from the repo root). Prints FAIL lines and a count.
-Version for the later 13 Dec 2026 rebuild on 174 Cult.fit ads (145 video, 29 image; its 24 newest checked against 118c31b, the
-150-ad build, 13 of them on 12 videos not seen and left out of every figure that needs frames, a script or timing). Earlier: the 13 Dec 2026 rebuild on 150 Cult.fit ads (121 video, 29 image; its 60 ads of 12 and 13 Dec checked against e307d6d,
+Version for the 13 Dec 2026 refresh after bde57fb (no new ads): the 12 videos first seen 13 Dec (13 ads) are now written up from
+their stills and readings and the eight Delhi centre cards split into three cuts (c42 to c44, 44 ideas), so they count in rows,
+stills and scripts and only the timing figures leave them out; the series ranking is recomputed with the centre cards as their own
+series. Before that, the later 13 Dec 2026 rebuild on 174 Cult.fit ads (145 video, 29 image; its 24 newest checked against 118c31b,
+the 150-ad build). Earlier: the 13 Dec 2026 rebuild on 150 Cult.fit ads (121 video, 29 image; its 60 ads of 12 and 13 Dec checked against e307d6d,
 the 90-ad build, and its 90-ad checks against 5306cfb kept where they still hold), Fitelo 175 (128 video, 47 image; its 9 new ads
 checked against e307d6d); the 149-ad checks are kept where they still hold, with the 20 ads of the "the" search taken against
 ef3746d, the 11 of the "and" search against 4d5cfb3 and the 17 of the two 12 Dec searches for "and" among video ads against 72e87e1.
@@ -46,7 +49,7 @@ def has(i, s):
 row = {r["id"]: r for r in c["rows"]}
 mb = c["meta"]["brands"]
 # sample
-ok(mb["A"]["n"] == 174 and mb["A"]["n_video"] == 145 and mb["A"]["n_image"] == 29 and mb["A"]["unclear"]["video"] == 14, "Cult.fit 174 = 145 video + 29 image, 14 videos with no row (not seen)")
+ok(mb["A"]["n"] == 174 and mb["A"]["n_video"] == 145 and mb["A"]["n_image"] == 29 and mb["A"]["unclear"]["video"] == 1, "Cult.fit 174 = 145 video + 29 image, 1 video ad with no row (the September ad never captured)")
 ok(mb["B"]["n"] == 175 and mb["B"]["n_video"] == 128 and mb["B"]["n_image"] == 47, "Fitelo 175 = 128 + 47")
 ok(len(raw) == 175 and sum(1 for a in raw.values() if "keyword" in (a.get("sample_views") or {})) == 90, "90 marked from the six keyword views (81 + 9 new)")
 _git = lambda rev: json.loads(__import__("subprocess").run(["git", "show", rev + ":research/compare/cult-fit-vs-fitelo/comparison.json"], capture_output=True, text=True).stdout)["ads"]
@@ -88,8 +91,9 @@ newassets = {B[i]["asset"] for i in new20 if B[i]["asset"]} - {a["asset"] for a 
 ok(len(newassets) == 10 and sum(1 for i in new20 if B[i]["asset"] in newassets) == 14, "15 ads on 10 new videos and 1 image")
 ok(c["meta"]["brands"]["B"]["top30_all"] == {"video": 26, "image": 4, "n": 30}, "first 30 split")
 # verdicts
-ok(row["V1"]["B"]["n"] == 89 and row["V1"]["A"]["n"] == 15, "V1 89 of 128, 15 of 145")
-ok(row["V2"]["A"]["n"] == 36 and row["V2"]["B"]["n"] == 9 and row["V2"]["A"]["ideas"] == 6, "V2 36 of 145, 6 ideas; 9 of 128")
+ok(row["V1"]["B"]["n"] == 89 and row["V1"]["A"]["n"] == 17 and row["V1"]["A"]["ideas"] == 4, "V1 89 of 128, 17 of 145 (the small-wins pair joins)")
+ok(row["V2"]["A"]["n"] == 47 and row["V2"]["B"]["n"] == 9 and row["V2"]["A"]["ideas"] == 12, "V2 47 of 145, 12 ideas (eleven late ads join); 9 of 128")
+ok(row["V1"]["status"] == "B_lead" and row["V2"]["status"] == "A_lead", "verdict rows keep their status")
 ok("2377383802801054" in row["V2"]["B"]["ad_ids"] and B["2377383802801054"]["start_date"] == "2026-12-09", "balcony dialogue in the scene row, 9 Dec")
 ok(row["V2"]["evidence"] == "strong", "V2 strong")
 ok(all(ads[i]["start_date"] >= "2026-12-01" for i in row["V2"]["B"]["ad_ids"]), "Fitelo V2 all December")
@@ -131,7 +135,7 @@ ok(city["n"] == 11 and city["cities"] == 7 and city["longest_days"] == 38, "city
 conc = c["lean"]["B"]["all"]["concentration"]
 ok(conc["top1_n"] == 7 and conc["top3_n"] == 14 and round(conc["top3"] * 100) == 8 and round(conc["top1"] * 100) == 4 and c["lean"]["B"]["all"]["ideas_total"] == 116, "B concentration 7 (4%), 14 (8%), 116 ideas")
 conA = c["lean"]["A"]["all"]["concentration"]
-ok(conA["top1_n"] == 12 and conA["top3_n"] == 35 and round(conA["top1"] * 100) == 7 and round(conA["top3"] * 100) == 20 and c["lean"]["A"]["all"]["ideas_total"] == 43, "A concentration 12 (7%), 35 (20%), 43 ideas")
+ok(conA["top1_n"] == 12 and conA["top3_n"] == 35 and round(conA["top1"] * 100) == 7 and round(conA["top3"] * 100) == 20 and c["lean"]["A"]["all"]["ideas_total"] == 45, "A concentration 12 (7%), 35 (20%), 45 ideas (44 and the September ad)")
 top = c["lean"]["B"]["all"]["top"][0]
 ok(top["idea"] == "FT-c05" and top["n"] == 7, "nursing officer 7 ads")
 ok(any(ads[i]["tags"]["concept_id"] == "FT-c84" and ads[i]["start_date"] == "2026-12-09" for i in B), "nursing officer re-cut 9 Dec")
@@ -249,7 +253,7 @@ DOUBT = "(Doubtful reading: [?] marks a word that could not be made out.) "
 ok(all(a["transcript"].startswith(DOUBT) for a in ads.values() if "[?]" in (a.get("transcript") or "")), "every script holding [?] is labelled doubtful")
 ok(not any("celebrity name" in (a.get("transcript") or "") + (a.get("hook_text") or "") for a in ads.values()), "no [celebrity name] marks")
 SILENT = set(re.findall(r'"(\d{12,17})"', re.search(r"SILENT = \{(.*?)\}", (P / "post_compute.py").read_text(), re.S).group(1)))
-ok(len(SILENT) == 40 and len([s for s in SILENT if (Path("research/cult-fit/videos") / s).exists()]) == 28, "40 silent assets, 28 of them Cult.fit (27 December cards and tour, the 4.1 s card among them, and c06)")
+ok(len(SILENT) == 42 and len([s for s in SILENT if (Path("research/cult-fit/videos") / s).exists()]) == 30, "42 silent assets, 30 of them Cult.fit (27 December cards and tour, the 4.1 s card among them, c06, and the late pool montage and class card)")
 ok(all(not a["transcript"] for a in ads.values() if a.get("asset") in SILENT), "no machine text on silent films")
 # every id in perspectives resolves
 ids = set(re.findall(r'"(\d{14,17})"', json.dumps(pp))) | {x for s in "AB" for it in [pp[s]["plan"]["focus"]] + pp[s]["plan"]["start"] + pp[s]["plan"]["stop"]
@@ -300,14 +304,14 @@ cid = lambda i: A[i]["tags"].get("concept_id")
 ok(len(prevA) == 60 and len(new30) == 30 and all(A[i]["medium"] == "video" for i in new30), "30 new Cult.fit ads of the 90-ad pull, all video")
 ok(min(A[i]["start_date"] for i in new30) == "2026-12-08" and max(A[i]["start_date"] for i in new30) == "2026-12-12", "new Cult.fit ads started 8 to 12 Dec")
 ok(Counter(cid(i) for i in new30) == Counter({"CF-c14": 12, "CF-c13": 11, "CF-c15": 2, "CF-c03": 2, "CF-c16": 1, "CF-c17": 1, "CF-c18": 1}), "new 30 by idea: c13 11, c14 12, c15 2, c16, c17, c18, c03 square 2")
-ok(len({cid(i) for i in A} - {"unclear"}) == 42 and sum(1 for i in A if cid(i) == "unclear") == 1, "42 ideas plus one ad not assigned")
+ok(len({cid(i) for i in A} - {"unclear"}) == 44 and sum(1 for i in A if cid(i) == "unclear") == 1, "44 ideas plus one ad not assigned")
 ok(A["1891868971786839"]["tags"].get("video_not_seen") is True or json.loads(Path("research/cult-fit/videos/830649150093682/tags.json").read_text())["tags"].get("video_not_seen") is True, "1891868971786839 written from ad text only")
 ok(not list(Path("research/cult-fit/videos/830649150093682").glob("still*")), "no stills for the unseen video")
 newassets_A = {A[i]["asset"] for i in new30}
 ok(len(newassets_A) == 14 and not any((Path("research/cult-fit/videos") / a / "metrics.json").exists() for a in newassets_A), "14 new Cult.fit videos, none measured")
 unmeasured = {a for a in {x["asset"] for x in A.values() if x.get("asset")} if not (Path("research/cult-fit/videos") / a / "metrics.json").exists()}
 ok(c["pacing"]["A"]["all"]["videos"] == 22 and len(list(Path("research/cult-fit/videos").glob("*/metrics.json"))) == 22 and len(list(Path("research/cult-fit/videos").iterdir())) == 63 and mb["A"]["unique_videos"] == 63, "22 of 63 Cult.fit videos measured")
-ok(len(unmeasured) == 41 and sum(1 for i, x in A.items() if x.get("asset") in unmeasured and x["start_date"] >= "2026-12" and not x["tags"].get("video_not_seen")) == 61 and len({a for a in unmeasured if any(x.get("asset") == a and x["start_date"] >= "2026-12" and not x["tags"].get("video_not_seen") for x in A.values())}) == 28 and len({x["asset"] for x in A.values() if x["tags"].get("video_not_seen")}) == 13, "61 December Cult.fit video ads on 28 videos not measured, plus 12 videos not seen and the September video never captured")
+ok(len(unmeasured) == 41 and sum(1 for i, x in A.items() if x.get("asset") in unmeasured and x["start_date"] >= "2026-12" and cid(i) != "CF-c38") == 61 and len({a for a in unmeasured if any(x.get("asset") == a and x["start_date"] >= "2026-12" and x["tags"].get("concept_id") != "CF-c38" for x in A.values())}) == 28 and len({x["asset"] for x in A.values() if x["tags"].get("video_not_seen")}) == 1 and len({A[i]["asset"] for i in A if A[i]["start_date"] == "2026-11-26" or cid(i) == "CF-c38"} & unmeasured) == 12, "61 December Cult.fit video ads on 28 videos not measured, plus the 12 videos first seen 13 Dec and the September video never captured")
 ok(c["pacing"]["B"]["all"]["videos"] == 89 and sum(1 for x in B.values() if x.get("asset") and not (Path("research/fitelo/videos") / x["asset"] / "metrics.json").exists()) == 4, "Fitelo 89 of 91 measured, 4 ads not")
 ok("cuts, tempo and music" in (P / "sample_rule.txt").read_text() and "not measured" in (P / "sample_rule.txt").read_text(), "sample rule says the December timing is not measured")
 ok("not measured" in vis and "22 of its 63" in vis and "89 of its 91" in vis and "22 of its 51" not in vis, "page says 22 of 63 Cult.fit and 89 of 91 Fitelo videos measured")
@@ -315,11 +319,14 @@ ok(c["products"]["counts"]["A"] == {"cultpass_elite": 74, "cult_membership": 17,
 sp = sa["Power Up Sale, video cards and image statics"]
 ok(sp["n"] == 34 and c["lean"]["A"]["all"]["series"][0]["name"] == sp["name"] and Counter(cid(i) for i in sp["ad_ids"]) == Counter({"CF-c14": 12, "CF-c13": 12, "CF-c28": 8, "CF-c15": 2}), "Power Up 34 ads (12, 12, 8 images, 2), Cult.fit's highest series")
 ye = sa["Year End Sale, one card per pass"]
-ok(ye["n"] == 30 and c["lean"]["A"]["all"]["series"][2]["name"] == ye["name"] and Counter(cid(i) for i in ye["ad_ids"]) == Counter({"CF-c35": 13, "CF-c37": 9, "CF-c36": 8}), "Year End 30 ads (PLAY 13, PRO 9, ELITE 8), Cult.fit's third series")
-fsp = sa["Fitness-spot headline over a centre name"]
-ok(fsp["n"] == 21 and c["lean"]["A"]["all"]["series"][1]["name"] == fsp["name"] and sum(1 for i in fsp["ad_ids"] if cid(i) == "CF-c42") == 8, "place-first headline 21 ads, second series, 8 of them CF-c42")
-_s_wo = (fsp["n"] - 8, fsp["versions"] - sum(int(A[i]["versions"] or 1) for i in fsp["ad_ids"] if cid(i) == "CF-c42"))
-ok(_s_wo == (13, 34), f"without CF-c42 the series is the 150-ad build's 13 ads, 34 versions ({_s_wo}), so its second place rests on the unseen cards")
+ok(ye["n"] == 30 and c["lean"]["A"]["all"]["series"][1]["name"] == ye["name"] and Counter(cid(i) for i in ye["ad_ids"]) == Counter({"CF-c35": 13, "CF-c37": 9, "CF-c36": 8}), "Year End 30 ads (PLAY 13, PRO 9, ELITE 8), Cult.fit's second series")
+fsp = sa["Fitness-spot headline on sale cards and the gag"]
+dcc = sa["Delhi centre cards, one presenter script in three cuts"]
+ok(fsp["n"] == 13 and fsp["versions"] == 34 and round(fsp["score"], 1) == 35.6 and Counter(cid(i) for i in fsp["ad_ids"]) == Counter({"CF-c13": 6, "CF-c30": 4, "CF-c03": 2, "CF-c17": 1}), "place-first headline set 13 ads, 34 versions, 35.6 (sale cards, gag cut, wordless stills)")
+ok(dcc["n"] == 8 and dcc["cities"] == 8 and round(dcc["score"], 2) == 22.57 and Counter(cid(i) for i in dcc["ad_ids"]) == Counter({"CF-c43": 4, "CF-c42": 3, "CF-c44": 1}), "Delhi centre cards 8 ads, 8 named centres, 22.57 (c43 4, c42 3, c44 1)")
+ok(all(CRAW[i]["headline"].endswith("Top Fitness Spot!") for i in dcc["ad_ids"]) and not set(dcc["ad_ids"]) & set(fsp["ad_ids"]), "the centre cards carry the same headline and are counted in their own series only")
+ok([x["name"] for x in c["lean"]["A"]["all"]["series"][:4]] == [sp["name"], ye["name"], mf["name"], fsp["name"]] and round(ye["score"], 1) == 42.5 and round(mf["score"], 1) == 42.4 and round(sp["score"], 1) == 59.1, "series ranking: Power Up 59.1, Year End 42.5, class variety 42.4, place-first headline 35.6 fourth")
+ok(round(fsp["score"] + 8 + 0.57 + 2 * 8, 2) > ye["score"] and fsp["score"] < ye["score"], "with the centre cards inside it the headline set would score second again; split, it is fourth")
 ok(c["lean"]["A"]["all"]["top"][0]["idea"] == "CF-c13" and c["lean"]["A"]["all"]["top"][0]["n"] == 12 and c["lean"]["A"]["all"]["top"][1]["idea"] == "CF-c03" and c["lean"]["A"]["all"]["top"][1]["versions"] == 22 and c["lean"]["A"]["all"]["top"][1]["n"] == 10, "Power Up dumbbell highest idea (12 ads), break-up gag second (10 ads, 22 versions)")
 pr13 = {i: re.search(r"₹(1,\d{3})\*?/month", A[i]["hook_text"] or "") for i in A if cid(i) == "CF-c13"}
 got = Counter(m.group(1) if m else None for m in pr13.values())
@@ -356,16 +363,16 @@ sale = [i for i in A if cid(i) in ("CF-c04", "CF-c05", "CF-c13", "CF-c14", "CF-c
 SALE = ("CF-c04", "CF-c05", "CF-c13", "CF-c14", "CF-c15", "CF-c16", "CF-c17", "CF-c35", "CF-c36", "CF-c37")
 sale = [i for i in A if cid(i) in SALE]
 lAv = Counter(a["tags"].get("language") for a in A.values() if a["medium"] == "video")
-ok(Counter(a["tags"].get("language") for a in A.values() if a["medium"] == "video" and not a["tags"].get("video_not_seen")) == Counter({"english": 103, "hinglish": 28}) and lAv == Counter({"english": 117, "hinglish": 28}) and len(sale) == 67 and all(A[i]["tags"]["language"] == "english" and A[i]["medium"] == "video" for i in sale), "Cult.fit videos 28 Hinglish, 104 English (103 seen and 1891868971786839), 13 from ad text only, 67 sale cards")
+ok(Counter(a["tags"].get("language") for a in A.values() if a["medium"] == "video" and not a["tags"].get("video_not_seen")) == Counter({"english": 116, "hinglish": 28}) and lAv == Counter({"english": 117, "hinglish": 28}) and len(sale) == 67 and all(A[i]["tags"]["language"] == "english" and A[i]["medium"] == "video" for i in sale), "Cult.fit videos 28 Hinglish, 117 English (116 seen and 1891868971786839), 67 sale cards")
 ok(all(a["tags"].get("language") == "english" for a in A.values() if a["medium"] == "image"), "all 29 Cult.fit image ads in English")
 ok(sum(1 for i in c["now"]["A"]["ad_ids"] if cid(i) in SALE) == 67 and sum(1 for i in c["now"]["A"]["ad_ids"] if A[i]["start_date"] < "2026-12") == 32 and sum(1 for i in c["now"]["A"]["ad_ids"] if A[i]["start_date"] == "2026-11-26") == 22, "now: 67 sale cards, 32 in November (22 on 26 Nov)")
 dec = [i for i in A if A[i]["start_date"] >= "2026-12"]
 ok(len(dec) == 92 and sum(1 for i in dec if cid(i) in SALE) == 58 and sum(1 for i in dec if A[i]["medium"] == "image") == 29 and sum(1 for i in dec if cid(i) == "CF-c38") == 2 and min(A[i]["start_date"] for i in dec) == "2026-12-08" and max(A[i]["start_date"] for i in dec) == "2026-12-12", "92 December ads, 8 to 12 Dec: 58 video sale cards, 29 images, the small-wins pair, 3 other videos")
 ok(c["launches"]["A"] == {"2026-09": 28, "2026-10": 10, "2026-11": 44, "2026-12": 92}, "Cult.fit launches")
 ok(max(A[i]["days"] for i in dec) == 4 and min(A[i]["days"] for i in dec) == 1, "December ads 1 to 4 days")
-ok(all(not A[i]["transcript"] for i in dec if A[i]["medium"] == "video" and cid(i) != "CF-c03"), "silent December cards show no script")
-ok(not any(A[i]["tags"].get("face") in ("customer",) for i in dec) and sum(1 for i in dec if not A[i]["tags"].get("video_not_seen")) == 90, "no member in the 90 December ads seen")
-ok(all(sa[n]["n"] == k for n, k in (("Break-up gag, same answer each time", 10), ("Fitness-spot headline over a centre name", 21), ("Request A Callback over a price card", 11))), "Cult.fit series counts 10, 21, 11")
+ok(all(not A[i]["transcript"] for i in dec if A[i]["medium"] == "video" and cid(i) not in ("CF-c03", "CF-c38")) and all(A[i]["transcript"] for i in dec if cid(i) == "CF-c38"), "silent December cards show no script; the small-wins pair shows its reading")
+ok(not any(A[i]["tags"].get("face") in ("customer",) for i in dec) and not any(A[i]["tags"].get("video_not_seen") for i in dec) and "Not named" in Path("research/cult-fit/videos/1126406819995788/breakdown.md").read_text(), "no member named or shown as a customer in the 92 December ads, all seen")
+ok(all(sa[n]["n"] == k for n, k in (("Break-up gag, same answer each time", 10), ("Fitness-spot headline on sale cards and the gag", 13), ("Delhi centre cards, one presenter script in three cuts", 8), ("Request A Callback over a price card", 11))), "Cult.fit series counts 10, 13, 8, 11")
 # 150-ad Cult.fit pulls (12 and 13 Dec) and 175-ad Fitelo pull: the new facts the page quotes
 ok(len(new60) == 60 and Counter(A[i]["medium"] for i in new60) == Counter({"video": 31, "image": 29}), "60 new Cult.fit ads: 31 video, 29 image")
 ok(Counter(A[i]["product_key"] for i in A if A[i]["medium"] == "image") == Counter({"franchise": 11, "power_up_static": 8, "cult_membership": 4, "centre_launch": 4, "renewal": 2}), "29 images: 11 franchise, 8 Power Up, 4 wordless stills, 4 centre, 2 renewal")
@@ -398,40 +405,61 @@ ok(all(has(i, "15 kgs") and has(i, "3 months") for i in ("1166338922940451", "20
 ok(ser["₹60 a day end card"]["n"] == 17 and ser["Grey-haired man asks, a customer answers"]["n"] == 6, "₹60 card 17, grey-haired openers 6")
 # 174-ad Cult.fit pull (later on 13 Dec): 24 ads from its video-only view sorted by fewest impressions
 new24 = [i for i in A if i not in b150]
-NS = [i for i in A if A[i]["tags"].get("video_not_seen") and i != "1891868971786839"]
+NS = [i for i in A if i in new24 and A[i]["asset"] not in {x["asset"] for x in b150.values() if x.get("asset")}]  # the 13 late ads
 ok(len(new24) == 24 and all(A[i]["medium"] == "video" for i in new24) and Counter(A[i]["start_date"] for i in new24) == Counter({"2026-11-26": 22, "2026-12-09": 2}), "24 new Cult.fit ads, all video: 22 started 26 Nov, 2 on 9 Dec")
 old_assets = {x["asset"] for i, x in b150.items() if x.get("asset")}
 ok(Counter(cid(i) for i in new24 if A[i]["asset"] in old_assets) == Counter({"CF-c06": 5, "CF-c10": 3, "CF-c03": 2, "CF-c12": 1}), "11 on four older videos: c06 +5, c10 +3, c03 +2, c12 +1")
-ok(sorted(NS) == sorted(i for i in new24 if A[i]["asset"] not in old_assets) and len(NS) == 13 and len({A[i]["asset"] for i in NS}) == 12, "13 ads on 12 new videos, all marked not seen")
-ok(Counter(cid(i) for i in NS) == Counter({"CF-c42": 8, "CF-c38": 2, "CF-c39": 1, "CF-c40": 1, "CF-c41": 1}), "not-seen ideas: c42 8, c38 2, c39, c40, c41")
-ok(all(A[i]["still"] is None and not A[i]["transcript"] and A[i]["row"] is None for i in NS), "no still, no script and no row for the 13 not-seen ads")
-ok(not any(x["ad_id"] in NS for s_ in "AB" for x in c["standouts"][s_]) and not any((Path("research/cult-fit/videos") / A[i]["asset"] / "metrics.json").exists() for i in NS), "not-seen ads are never standouts and have no metrics")
+ok(len(NS) == 13 and len({A[i]["asset"] for i in NS}) == 12 and not any(A[i]["tags"].get("video_not_seen") for i in NS), "13 ads on 12 new videos, none marked not seen any more (bde57fb)")
+ok(Counter(cid(i) for i in NS) == Counter({"CF-c43": 4, "CF-c42": 3, "CF-c38": 2, "CF-c44": 1, "CF-c39": 1, "CF-c40": 1, "CF-c41": 1}), "late ideas: c42 3, c43 4, c44 1, c38 2, c39, c40, c41")
+ok(Counter(A[i]["row"] for i in NS) == Counter({"V2": 11, "V1": 2}) and all(A[i]["still"] and A[i]["still"].startswith("videos/" + A[i]["asset"]) for i in NS), "the 13 late ads have rows (V1 2, V2 11) and their own stills")
+ok(sum(1 for i in NS if A[i]["transcript"]) == 11 and all(not A[i]["transcript"] for i in NS if cid(i) in ("CF-c39", "CF-c40")), "11 late ads carry a reading; the silent pool montage and class card none")
+ok(all(A[i]["transcript"].startswith("(Doubtful reading") for i in NS if A[i]["transcript"]), "every late reading holds a [?] and is labelled doubtful")
+ok(not any((Path("research/cult-fit/videos") / A[i]["asset"] / "metrics.json").exists() for i in NS) and not any(x["ad_id"] in NS for s_ in "AB" for x in c["standouts"][s_]), "late ads have no metrics (out of the timing figures) and are not standouts")
 ok(any('{"media":"video","sort":"total_impressions","dir":"asc","retry":1} -> 30 ads (window total 937), 24 new, 174 unique' in x for x in CS["log"]) and any('{"media":"video","sort":"total_impressions","dir":"asc"} -> 0 ads' in x for x in CS["log"]), "13 Dec video view by fewest impressions: 30 of about 937, 24 new; empty on 12 Dec")
 ok(all(CRAW[i]["sample_views"].get("video") for i in new24), "the 24 are recorded under the video key (no first-30 line reads it)")
 ok(round(174 / 1356 * 100) == 13 and "174 of about 1,356 live ads, about 13%" in (P / "sample_rule.txt").read_text() and "fewest first" in (P / "sample_rule.txt").read_text(), "174 of about 1,356 is about 13%; sample rule names the fewest-first view")
-c42 = [i for i in A if cid(i) == "CF-c42"]
+c42 = [i for i in A if cid(i) in ("CF-c42", "CF-c43", "CF-c44")]
 place = Counter(CRAW[i]["headline"].split("'s ")[0] for i in c42)
-ok(place == Counter({"Noida": 3, "Ghaziabad": 3, "Gurugram": 1, "Faridabad": 1}) and all(CRAW[i]["headline"].endswith("Top Fitness Spot!") for i in c42), f"c42 headlines: Noida 3, Ghaziabad 3, Gurugram, Faridabad ({place})")
-ok(all("we\u2019ll call you" in CRAW[i]["body"] or "we'll call you" in CRAW[i]["body"] for i in c42) and all(CRAW[i]["cta"] == "Download" and "cure.app.link" in CRAW[i]["landing_url"] for i in c42), "c42: text says we'll call you, button Download to the app link")
-ok(sum(1 for x in CRAW.values() if "Top Fitness Spot" in (x.get("headline") or "")) == 23 and len(c42) == 8, "23 fitness-spot headlines in all, 8 of them c42")
-ok("may split once frames exist" in CFCM and "Grouped on text alone" in CFCM, "concepts.md: c42 grouped on text alone, may split")
+ok(place == Counter({"Noida": 3, "Ghaziabad": 3, "Gurugram": 1, "Faridabad": 1}) and all(CRAW[i]["headline"].endswith("Top Fitness Spot!") for i in c42), f"centre card headlines: Noida 3, Ghaziabad 3, Gurugram, Faridabad ({place})")
+ok(all("we\u2019ll call you" in CRAW[i]["body"] or "we'll call you" in CRAW[i]["body"] for i in c42) and all(CRAW[i]["cta"] == "Download" and "cure.app.link" in CRAW[i]["landing_url"] for i in c42), "centre cards: text says we'll call you, button Download to the app link")
+ok(sum(1 for x in CRAW.values() if "Top Fitness Spot" in (x.get("headline") or "")) == 23 and len(c42) == 8, "23 fitness-spot headlines in all, 8 of them centre cards")
+ok("174 ads fall into 44 concepts" in CFCM and "c42 (3), c43 (4), c44 (1)" in CFCM and "may split once frames exist" not in CFCM, "concepts.md: 44 concepts, centre cards split 3, 4, 1")
+BDC = lambda a: Path(f"research/cult-fit/videos/{a}/breakdown.md").read_text()
+CARDS = ["1464305952558944", "1526049099581777", "1839950230484512", "1157070366720375", "1408678058007591", "2194586124532271", "905322355934805", "1129010933447659"]
+ok({A[i]["asset"] for i in c42} == set(CARDS), "the eight cards' videos")
+ok(all('"Visit the centers for / Best Offer"' in BDC(a) and "No price or date" in BDC(a) and "Three asks disagree" in BDC(a) for a in CARDS), "all eight end on Visit the centers for Best Offer with no figure: three asks (call, Download, Best Offer)")
+_body = lambda a: [l.split("|")[2].strip() for l in BDC(a).split("## Script")[1].split("## First")[0].splitlines() if l.startswith("| ") and re.match(r"\| [\d.]+-", l) and not l.split("|")[2].strip().startswith("(")]
+ok(all(_body(a)[-5:] == _body(CARDS[0])[-5:] for a in CARDS) and _body(CARDS[0])[-5] == "There's the gym with all the best equipment.", "one presenter script after the opening line in all eight")
+ok(all("sage-green zip jacket" in BDC(a) and "Not named or labelled" in BDC(a) for a in CARDS), "one unnamed presenter in all eight")
+ok(all("b-roll" in BDC(a).lower() for a in CARDS) and "Same presenter script and b-roll as c42" in CFCM, "one set of gym footage, three edits (concepts.md)")
 sw = CRAW["1129988176106848"]
 ok(sw["headline"] == "Try Swimming for FREE" and "unlimited access" in sw["body"] and not re.search(r"\d+ (session|day|class)|\blimit\b", sw["body"], re.I) and "play.google.com" in sw["landing_url"], "free swim: no limit stated, Play Store")
+SWB = BDC("1658393145914205")
+ok("| 15.6 | Get cultpass PLAY / Buy now |" in SWB and "only swimming is in the 16 stills" in SWB and "No speech" in SWB, "swim film ends on Buy now, shows only swimming, silent")
+YOG = BDC("2988554681353579")
+ok("Book your free sessions now at Cult in Pune." in YOG and "free" not in (CRAW["1143121995193400"]["body"] + CRAW["1143121995193400"]["headline"]).lower() and CRAW["1143121995193400"]["cta"] == "Learn more", "Pune yoga: free sessions in the voice only, button Learn more")
+ok('small white "VN"' in YOG and "editing-app watermark" in YOG and Path("research/cult-fit/videos/2988554681353579/still14_46.9s.jpg").exists(), "VN mark on the yoga video's last frame (46.9 s)")
+ok("BOOK A FREE CLASS NOW" in BDC("477865905086828") and CRAW["2964778107212428"]["cta"] == "Install now", "Sweat Squad: free class card over Install now")
+ok(A["29334490719526262"]["hook_text"] == "Hey guys, I'm at the cult gym in Noida." and "same same [?]," in A["1468533175224902"]["hook_text"] and "a little same [?]," in A["1889192198934268"]["hook_text"], "centre card opening lines keep the reading's [?]")
 ok('"swim", "badminton", "table tennis"' in CFSITE and "appear nowhere on it" in CFSITE, "site.md: /fitness names none of the three sports")
 utm = [i for i, x in CRAW.items() if "utm_" in (x.get("landing_url") or "")]
 aud = [i for i, x in CRAW.items() if "AUDIENCE_NETWORK" in (x.get("platforms") or [])]
 ok(sorted(utm) == sorted(aud) == sorted(["2450491432430497", "2681829188990030"]) and all("utm_content=reach_frequency" in CRAW[i]["landing_url"] and CRAW[i]["start_date"] == "2026-12-09" for i in utm), "small-wins pair: only utm links (reach_frequency) and only Audience Network, 9 Dec")
 ok("Bangalore and Hyderabad ₹27,890 or ₹1,162 a month" in CFSITE and "Nothing moved since the earlier 13 Dec re-check" in CFSITE, "site.md later 13 Dec: packs at 25 Nov prices, Bangalore ₹27,890 (₹1,162)")
 ok("24 months ₹27,890 (₹1,162 a month" in CFSITE and "Delhi NCR pack page (₹33,050)" in CFSITE and round(27890 / 24) == 1162, "Indirapuram ₹27,890 against Delhi NCR ₹33,050")
-ok(not any(cid(i) in ("CF-c38", "CF-c39", "CF-c40", "CF-c41", "CF-c42") and "₹" in (CRAW[i]["body"] or "") + (CRAW[i]["headline"] or "") for i in A) and not any("₹" in (CRAW[i]["body"] or "") + (CRAW[i]["headline"] or "") for i in new24), "none of the 24 new ads states a price")
+ok(not any(cid(i) in ("CF-c38", "CF-c39", "CF-c40", "CF-c41", "CF-c42", "CF-c43", "CF-c44") and "₹" in (CRAW[i]["body"] or "") + (CRAW[i]["headline"] or "") for i in A) and not any("₹" in (CRAW[i]["body"] or "") + (CRAW[i]["headline"] or "") for i in new24), "none of the 24 new ads states a price")
 ok(not any(re.search(r"transform", (CRAW[i]["body"] or "") + (CRAW[i]["headline"] or ""), re.I) for i in A), "cult Transform in none of the 174")
 ok(Counter(cid(i) for i in A)["CF-c06"] == 12 and Counter(cid(i) for i in A)["CF-c03"] == 10, "trek montage 12 ads, break-up gag 10")
 ok("QTOPSPOT" not in h and h.count('<span class="q">&quot;Top Fitness Spot&quot;</span>') >= 2, "the centre cards' headline is shown only as quoted ad words")
 ok(not re.search(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]", vis), "no Chinese, Japanese or Korean script on the page")
-ok(not any(w in vis for w in ("Kull gym", "Whoopeeuesta", "Dancing is where I always find myself", "really big on the s")), "no machine transcript of a not-seen video on the page")
+ok(not any(w in vis for w in ("Kull", "Whoopeeuesta", "small winds", "Tray back", "machine:")), "no machine text of the late videos on the page")
+ok(all(w in vis for w in ("Dancing is where I always find myself", "really big on the small wins", "If you live in Faridabad")), "the late videos' readings are on the page")
 im_A = Images({"A": "research/cult-fit"})
-ns_uris = {im_A.uri("A", st.relative_to(Path("research/cult-fit")).as_posix(), w) for i in NS for st in (Path("research/cult-fit/videos") / A[i]["asset"]).glob("still*.jpg") for w in (120, 160, 240)}
-ok(not (ns_uris & emb), "no still of a not-seen video embedded")
-ok(pp["A"]["verdict"].count("15 of 145") == 1 and "36 of 145" in pp["A"]["verdict"] and "36 of its 145" in pp["B"]["verdict"], "verdicts on 145 Cult.fit videos")
+ns_uris = [{im_A.uri("A", A[i]["still"], w) for w in (120, 160, 240, 320, 480)} for i in NS]
+ok(all(u & emb for u in ns_uris), "every late ad's still is embedded")
+ok(pp["A"]["verdict"].count("17 of 145") == 1 and "47 of 145" in pp["A"]["verdict"] and "47 of its 145" in pp["B"]["verdict"], "verdicts on 145 Cult.fit videos")
+_sept = sum(1 for i in A if not A[i].get("still"))
+ok(not re.search(r"not seen|nobody saw|ad record only", json.dumps(pp, ensure_ascii=False)) and _sept == 1 and 1 <= vis.count("Video not seen") <= 3, f"no not-seen wording left for the 12 late videos (one ad without a still; {vis.count('Video not seen')} tiles)")
+ok("92 December ads" in pp["A"]["plan"]["focus"]["why"] and "Best Offer" in json.dumps(pp["extras"]["contradictions"]["A"]) and "Buy now" in json.dumps(pp["extras"]["contradictions"]["A"]) and "voice only" in json.dumps(pp["extras"]["contradictions"]["A"]), "plan and contradictions carry the new facts")
 ok(len(pp["extras"]["contradictions"]["A"]) == 5 and len(pp["extras"]["contradictions"]["B"]) == 5, "five contradictions each")
 print(f"{n} checks, {fails} failures")

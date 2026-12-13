@@ -32,13 +32,13 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    Runs before step 2, so names in the readings become [name] too.
 6. Doubtful readings (12 Dec rebuild on 166 Fitelo ads). Scripts holding [?] get a "Doubtful reading" lead-in, and the
    method line says what [?] means.
-8. Videos not seen (13 Dec, 174 Cult.fit ads). The 24 ads of the later 13 Dec pass include 13 ads on 12 videos new to the sample
-   (CF-c38 to c42). The write-up could not download them (the video host answered 403), so it was made from the ad record only and
-   marks them "video not seen"; the puller's earlier pass had left stills and a machine transcript in each folder, but nobody has
-   looked at those frames or checked those words (one transcript is a single Chinese character, another a nonsense word). So these
-   13 ads show no still and no script, are never a standout and have no metrics.json (out of the timing figures); their
-   opening line is the ad text's, as tagged. The 11 ads on four videos already written up (c03, c06, c10, c12) keep those videos'
-   stills, scripts and metrics.
+8. The 12 videos first seen on 13 Dec (174 Cult.fit ads, 13 ads, CF-c38 to c44). The first 174-ad build blanked them as "video not
+   seen" (no file could be downloaded; the puller had left stills and a machine transcript, never checked). bde57fb rewrote their
+   write-ups from those stills and transcripts (captions checked, [?] for doubtful words) and split the eight Delhi centre cards
+   into three cuts (c42 Noida 3, c43 Ghaziabad and Gurugram 4, c44 Faridabad 1). So they now count in rows, stills, opening lines
+   and scripts; their scripts come from the breakdowns' readings (step 5), two silent ones (c39 pool montage, c40 class card) stay
+   blank like the other silent cards, and a reading note "(machine: ...)" is dropped. They still have no metrics.json, so they stay
+   out of every timing figure (pacing, words a minute) and are counted there by name.
 7. Near-duplicate standout frames (12 Dec rebuild on 120 Cult.fit ads): a Cult.fit standout frame that repeats the last kept
    frame is dropped (the 4.1 s Power Up carousel card, now the lead ad of the highest-scoring idea, settles at 2 s).
 Usage: python3 post_compute.py <comparison.json>"""
@@ -97,12 +97,16 @@ SILENT = {"1402061601673758",  # CF-c06
           # Cult.fit, 13 Dec (150 ads): the 13 silent six-second Year End Sale cards (CF-c35 PLAY, c36 ELITE, c37 PRO)
           "995458093296635", "1040564261664071", "1204370922022607", "2300526330845245",  # CF-c35
           "1559079196020440", "2395697477866233", "1217053994120979", "1172069061983662", "1687009479568606",  # CF-c36
-          "1031515949939417", "1188246220283944", "3265922960269506", "2029101588051304"}  # CF-c37
+          "1031515949939417", "1188246220283944", "3265922960269506", "2029101588051304",  # CF-c37
+          # Cult.fit, 13 Dec (174 ads, write-ups redone from stills in bde57fb): the silent pool montage (CF-c39, machine text
+          # "Whoopeeuesta") and the silent class card (CF-c40, machine text one Chinese character); their readings are on-screen text
+          "1658393145914205", "477865905086828"}
 
 
 def clean(txt):
     txt = re.sub(r"\s*\((?:caption|captions|machine text|first-pass)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
     txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt)
+    txt = re.sub(r"\s*\(machine: [^()]*\)", "", txt)  # CF-c38: "(machine: \"Tray back to back meetings\"; no caption in the 3 s still)"
     txt = txt.replace("[Name]", "[name]").replace("[celebrity name]", "[name]").replace("[named person]", "[name]")  # c112 names two public figures
     txt = txt.replace("[unclear]", "...")  # an unheard stretch inside a line (FT-c101) reads as a gap, not a stray full stop
     txt = re.sub(r"\[(?!\?\]|name\])[^\]]*\]\s*", "", txt)  # write-up notes in brackets; keep [?] and [name]
@@ -305,28 +309,35 @@ for s in C["standouts"]["A"]:
     s["frames"] = kept
 assert dropped == 2, dropped
 
-# 8. Videos not seen (13 Dec, 174 ads): no still, no machine transcript, never a standout
-NOT_SEEN = {"905322355934805", "1464305952558944", "1526049099581777", "1839950230484512", "1408678058007591",
-            "2194586124532271", "1157070366720375", "1129010933447659",  # CF-c42, eight Delhi-region centre cards
-            "1126406819995788", "1658393145914205", "477865905086828", "2988554681353579"}  # CF-c38 to c41
-unseen = 0
+# 8. The 12 videos first seen 13 Dec (174 ads): written up from stills and readings in bde57fb, so they keep their stills, rows and
+# readings; no video file, so no metrics and no timing figure; never a standout here (compute.py ranks them below the workhorses)
+LATE = {"905322355934805", "1464305952558944", "1526049099581777", "1839950230484512", "1408678058007591",
+        "2194586124532271", "1157070366720375", "1129010933447659",  # CF-c42 to c44, eight Delhi-region centre cards
+        "1126406819995788", "1658393145914205", "477865905086828", "2988554681353579"}  # CF-c38 to c41
+late = 0
 for k, a in ads.items():
-    if a["brand"] == "A" and a.get("asset") in NOT_SEEN:
-        assert a["tags"].get("video_not_seen") and a.get("row") is None, k
+    if a["brand"] == "A" and a.get("asset") in LATE:
+        assert not a["tags"].get("video_not_seen") and a.get("row") in ("V1", "V2") and a.get("still"), k
         assert not (R / "cult-fit" / "videos" / a["asset"] / "metrics.json").exists(), k
-        a["still"], a["transcript"] = None, ""
-        unseen += 1
-assert unseen == 13, unseen
-assert not any(ads[s["ad_id"]].get("asset") in NOT_SEEN for s in C["standouts"]["A"])
-# Their idea names say the video was not seen; CF-c42's name quotes the ad's ranking headline, which the lint reads as the
-# page's own word, so it is described instead (as the series note does).
+        assert (a["asset"] in SILENT) == (not a["transcript"]), k
+        late += 1
+assert late == 13, late
+assert sum(1 for a in ads.values() if a.get("asset") in LATE and a["transcript"]) == 11
+assert not any("Kull" in (a.get("transcript") or "") or "machine:" in (a.get("transcript") or "") for a in ads.values())
+assert not any(ads[s["ad_id"]].get("asset") in LATE for s in C["standouts"]["A"])
+# Opening lines take the reading's [?]: the Ghaziabad and Gurugram cut hears "same same" and the Faridabad cut "a little same", which
+# no still shows (the Noida cut's first line, "Hey guys, I'm at the cult gym in Noida.", is sure).
+hookq = 0
+for a in ads.values():
+    if a.get("asset") in LATE:
+        h0 = a["hook_text"] or ""
+        a["hook_text"] = h0.replace("same same,", "same same [?],").replace("a little same,", "a little same [?],")
+        hookq += a["hook_text"] != h0
+assert hookq == 5, hookq
 IN = C["idea_names"]["A"]
-assert IN["CF-c42"].startswith('"<Place>\'s Top Fitness Spot!"'), IN["CF-c42"]
-IN["CF-c42"] = "Place-first fitness headline: eight centre cards, Gurugram, Noida, Ghaziabad, Faridabad"
-for cid_ in ("CF-c38", "CF-c39", "CF-c40", "CF-c41", "CF-c42"):
-    IN[cid_] += " (video not seen)"
+assert not any("Top" in IN[k] for k in ("CF-c42", "CF-c43", "CF-c44")), [IN[k] for k in ("CF-c42", "CF-c43", "CF-c44")]
 
 blob = json.dumps(C, ensure_ascii=False)
 assert not NAME.search(blob) and "{{" not in blob
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: not-seen ads blanked", unseen, "wordless image hooks", noword, "doubtful scripts", doubtful, "placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
+print("post_compute: late videos with stills and readings", late, "wordless image hooks", noword, "doubtful scripts", doubtful, "placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])

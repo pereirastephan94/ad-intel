@@ -3,7 +3,7 @@
   "snapshot_date": "2026-12-13",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Per brand, the first ads the Ad Library shows for the page, pulled 19 Nov to 13 Dec 2026 (UTC); the only view that returned ads sorted by impressions was sorted by fewest first, so this sample is not a ranking by impressions. Cult.fit (pulled 19 and 20 Nov, twice on 12 Dec and twice on 13 Dec; 174 of about 1,356 live ads, about 13%, so its sample says little about the rest): its views sorted by most impressions came back empty six times on 19 Nov, so it was pulled in the Library's default order: 30 ads from its image filter on 19 Nov (it listed 35 ads, all of them video) and 30 from its video-only view on 20 Nov (about 796); its all-ads view came back empty three times and its video-only view twice before that, and its image filter once more on 20 Nov. Four later tries came back empty: its all-ads view in the relevance order on 11 Dec, its all-ads view sorted by fewest impressions on 12 Dec (which reported about 1,356 live ads), and its video-only view in the relevance order and sorted by fewest impressions on 12 Dec. Then on 12 Dec its image-only view in the relevance order gave the first 30 of about 121, all new and all video, started 8 to 12 Dec (27 sale cards, a square cut of the break-up gag twice and a new-centre tour); the crawler records their ranks under the same image key as the 19 Nov view. Later on 12 Dec its image-only view sorted by fewest impressions and its images-and-memes view in the default order came back empty, its images-and-memes view in the relevance order gave the first 30 of about 609, all new and started 9 to 11 Dec: 29 image ads (11 franchise cards for investors, 8 Power Up Sale images, 2 renewal cards, 4 centre or pre-launch cards, 4 wordless stills of the break-up gag man) and a 4.1 s Power Up card, and the same view sorted by most and by fewest impressions came back empty. On 13 Dec its all-ads view in the relevance order gave the first 30 of about 1,355, all new, all video and all started 12 Dec: one silent six-second \"Year End Sale\" card in three colours (13 PLAY, 8 ELITE, 9 PRO ads); its video-only view in the relevance order then came back empty again. Later on 13 Dec its video-only view sorted by fewest impressions (empty on 12 Dec) gave the first 30 of about 937, 24 of them new and all video: 22 started 26 Nov and 2 on 9 Dec, 11 ads on four videos already held and 13 ads on 12 videos not seen before. That view lists the ads the Library shows least, fewest first, so these 24 carry no sign of weight. So all 29 of its image ads come from one view on one day, and 20 of them are multi-card ads of which only the first card was captured. All 174 are written up; one ad's video was never captured, so it is written up from its ad text only, and the 61 December video ads (28 videos) could not be fetched for timing, so their cuts, tempo and music are not measured. The 12 videos first seen in the fewest-impressions view (13 ads) could not be downloaded either: they are written up from the ad record only, with no frames, script or timing, and are left out of every figure that needs them. Fitelo: 175 ads, 128 video and 47 image, never tried sorted by impressions. In the default order on 19 Nov: the first 30 of about 182 in the all-ads view and 4 more from the first 30 of its video-only view (about 150); its image-only view came back empty three times, so 24 image ads come from its images-and-memes view on 23 Nov (28 listed, 24 of them new; empty once the same day). Then its all-ads view in the Library's relevance order: empty on 25 Nov, and on 3 Dec the first 30 of about 214, all new and all started 1 to 3 Dec (20 video, 10 image). Then keyword searches of its ads (\"you\" on 8 Dec, \"your\" from 10 Dec) came back empty six times, and on 11 Dec a search for \"your\" in the relevance order gave the first 30 of about 143, all new and all started 9 Dec (22 video, 8 image); later on 11 Dec a search for \"the\" in the default order gave 23 ads, 20 of them new (19 video, 1 image, started 14 Oct to 11 Dec: 15 ads on 10 videos and 1 image not seen before, 5 more on older videos); late on 11 Dec (UTC) a search for \"and\" in the default order gave the first 30 of about 72, 11 of them new (all video, started 19 Oct to 9 Dec: 8 ads on 8 videos not seen before, 3 more on older videos). On 12 Dec (UTC) a search for \"and\" among its video ads gave the first 30 of about 70 in the default order (1 new: a third ad on an older video) and the first 30 of about 70 in the relevance order (16 new, started 9 to 11 Dec: 11 ads on 11 videos not seen before, 5 more on older videos). Later on 12 Dec a search for \"and\" among images and memes gave 2 ads, none new; the same search among image ads and in the relevance order across all ads, and a search for \"for\" in the default order and among video ads, came back empty; a search for \"for\" among video ads in the relevance order gave the first 30 of about 34, 9 new (started 7 to 11 Dec: 4 ads on 2 videos not seen before, 5 more on older videos); the same search among images and memes (12 Dec) and among image ads (13 Dec) came back empty. So 117 of Fitelo's 175 ads come from its seven newest views, and its sample leans to its latest work. All 175 are written up; the 2 new videos could not be fetched for timing. Days live run to each ad's own pull date: 20 Nov for Cult.fit's first 60 and Fitelo's first 34, 12 Dec for Cult.fit's next 60, 13 Dec for its newest 54, 23 Nov for 24 Fitelo image ads, 3 Dec for 30, 11 Dec for 61 and 12 Dec for Fitelo's newest 26.",
+  "sample_rule": "Per brand, the first ads the Ad Library shows for the page, pulled 19 Nov to 13 Dec 2026 (UTC); the only view that returned ads sorted by impressions was sorted by fewest first, so this sample is not a ranking by impressions. Cult.fit (pulled 19 and 20 Nov, twice on 12 Dec and twice on 13 Dec; 174 of about 1,356 live ads, about 13%, so its sample says little about the rest): its views sorted by most impressions came back empty six times on 19 Nov, so it was pulled in the Library's default order: 30 ads from its image filter on 19 Nov (it listed 35 ads, all of them video) and 30 from its video-only view on 20 Nov (about 796); its all-ads view came back empty three times and its video-only view twice before that, and its image filter once more on 20 Nov. Four later tries came back empty: its all-ads view in the relevance order on 11 Dec, its all-ads view sorted by fewest impressions on 12 Dec (which reported about 1,356 live ads), and its video-only view in the relevance order and sorted by fewest impressions on 12 Dec. Then on 12 Dec its image-only view in the relevance order gave the first 30 of about 121, all new and all video, started 8 to 12 Dec (27 sale cards, a square cut of the break-up gag twice and a new-centre tour); the crawler records their ranks under the same image key as the 19 Nov view. Later on 12 Dec its image-only view sorted by fewest impressions and its images-and-memes view in the default order came back empty, its images-and-memes view in the relevance order gave the first 30 of about 609, all new and started 9 to 11 Dec: 29 image ads (11 franchise cards for investors, 8 Power Up Sale images, 2 renewal cards, 4 centre or pre-launch cards, 4 wordless stills of the break-up gag man) and a 4.1 s Power Up card, and the same view sorted by most and by fewest impressions came back empty. On 13 Dec its all-ads view in the relevance order gave the first 30 of about 1,355, all new, all video and all started 12 Dec: one silent six-second \"Year End Sale\" card in three colours (13 PLAY, 8 ELITE, 9 PRO ads); its video-only view in the relevance order then came back empty again. Later on 13 Dec its video-only view sorted by fewest impressions (empty on 12 Dec) gave the first 30 of about 937, 24 of them new and all video: 22 started 26 Nov and 2 on 9 Dec, 11 ads on four videos already held and 13 ads on 12 videos not seen before. That view lists the ads the Library shows least, fewest first, so these 24 carry no sign of weight. So all 29 of its image ads come from one view on one day, and 20 of them are multi-card ads of which only the first card was captured. All 174 are written up; one ad's video was never captured, so it is written up from its ad text only, and the 61 December video ads (28 videos) could not be fetched for timing, so their cuts, tempo and music are not measured. The 12 videos first seen in the fewest-impressions view (13 ads) could not be downloaded either: they are written up from the stills and transcript the puller left, captions checked, so they count in the rows, stills, opening lines and scripts, and only their timing (13 ads on 12 videos) is left out. Fitelo: 175 ads, 128 video and 47 image, never tried sorted by impressions. In the default order on 19 Nov: the first 30 of about 182 in the all-ads view and 4 more from the first 30 of its video-only view (about 150); its image-only view came back empty three times, so 24 image ads come from its images-and-memes view on 23 Nov (28 listed, 24 of them new; empty once the same day). Then its all-ads view in the Library's relevance order: empty on 25 Nov, and on 3 Dec the first 30 of about 214, all new and all started 1 to 3 Dec (20 video, 10 image). Then keyword searches of its ads (\"you\" on 8 Dec, \"your\" from 10 Dec) came back empty six times, and on 11 Dec a search for \"your\" in the relevance order gave the first 30 of about 143, all new and all started 9 Dec (22 video, 8 image); later on 11 Dec a search for \"the\" in the default order gave 23 ads, 20 of them new (19 video, 1 image, started 14 Oct to 11 Dec: 15 ads on 10 videos and 1 image not seen before, 5 more on older videos); late on 11 Dec (UTC) a search for \"and\" in the default order gave the first 30 of about 72, 11 of them new (all video, started 19 Oct to 9 Dec: 8 ads on 8 videos not seen before, 3 more on older videos). On 12 Dec (UTC) a search for \"and\" among its video ads gave the first 30 of about 70 in the default order (1 new: a third ad on an older video) and the first 30 of about 70 in the relevance order (16 new, started 9 to 11 Dec: 11 ads on 11 videos not seen before, 5 more on older videos). Later on 12 Dec a search for \"and\" among images and memes gave 2 ads, none new; the same search among image ads and in the relevance order across all ads, and a search for \"for\" in the default order and among video ads, came back empty; a search for \"for\" among video ads in the relevance order gave the first 30 of about 34, 9 new (started 7 to 11 Dec: 4 ads on 2 videos not seen before, 5 more on older videos); the same search among images and memes (12 Dec) and among image ads (13 Dec) came back empty. So 117 of Fitelo's 175 ads come from its seven newest views, and its sample leans to its latest work. All 175 are written up; the 2 new videos could not be fetched for timing. Days live run to each ad's own pull date: 20 Nov for Cult.fit's first 60 and Fitelo's first 34, 12 Dec for Cult.fit's next 60, 13 Dec for its newest 54, 23 Nov for 24 Fitelo image ads, 3 Dec for 30, 11 Dec for 61 and 12 Dec for Fitelo's newest 26.",
   "sample_order": "default",
   "sample_short": "the first the Library shows, never by most impressions, pulled 19 Nov to 13 Dec; Cult.fit's 174 are about 13% of its 1,356 or so live ads",
   "brands": {
@@ -15,7 +15,7 @@
     "n_image": 29,
     "unique_videos": 63,
     "unclear": {
-     "video": 14,
+     "video": 1,
      "image": 0
     },
     "top30_all": null
@@ -62,11 +62,11 @@
    "label": "Person to camera",
    "medium": "video",
    "A": {
-    "n": 15,
-    "share": 0.1034,
-    "ideas": 3,
-    "median_days": 38,
-    "versions": 36,
+    "n": 17,
+    "share": 0.1172,
+    "ideas": 4,
+    "median_days": 17,
+    "versions": 46,
     "founder": 0,
     "ad_ids": [
      "1391597625770579",
@@ -81,7 +81,9 @@
      "1919114345894040",
      "1740343217659724",
      "1763133728096239",
+     "2450491432430497",
      "1182726674293191",
+     "2681829188990030",
      "1199284319429123",
      "1178315918019044"
     ]
@@ -187,7 +189,7 @@
    },
    "status": "B_lead",
    "lead": "B",
-   "ratio": 6,
+   "ratio": 5,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -206,11 +208,11 @@
    "label": "Scene or story",
    "medium": "video",
    "A": {
-    "n": 36,
-    "share": 0.2483,
-    "ideas": 6,
-    "median_days": 32.5,
-    "versions": 67,
+    "n": 47,
+    "share": 0.3241,
+    "ideas": 12,
+    "median_days": 17,
+    "versions": 85,
     "founder": 0,
     "ad_ids": [
      "1411563457759054",
@@ -236,8 +238,19 @@
      "1141867424988014",
      "3743836662431497",
      "4500935493383399",
+     "1129988176106848",
+     "2964778107212428",
      "4238122606478446",
      "1149215877490455",
+     "1138270535586234",
+     "29334490719526262",
+     "1468533175224902",
+     "1774299601367670",
+     "2191513174778754",
+     "29252107371107986",
+     "1143121995193400",
+     "2124059788316707",
+     "1889192198934268",
      "1153711787290276",
      "986842284018835",
      "2404800830259411",
@@ -272,7 +285,7 @@
    },
    "status": "A_lead",
    "lead": "A",
-   "ratio": 3,
+   "ratio": 4,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -716,9 +729,9 @@
    "franchise": "Gym franchise, for investors",
    "renewal": "Renewal offers for members",
    "power_up_static": "Power Up Sale image, no pass named",
-   "centre_card": "Centre cards, Delhi region (video not seen)",
-   "brand_video": "Brand video, no product (video not seen)",
-   "sports_membership": "Sports membership, free swim (video not seen)"
+   "centre_card": "Centre cards, Delhi region",
+   "brand_video": "Brand video, no product",
+   "sports_membership": "Sports membership, free swim"
   },
   "site": {
    "fetched": "2026-12-13",
@@ -843,7 +856,7 @@
   "A": {
    "all": {
     "n": 174,
-    "ideas_total": 43,
+    "ideas_total": 45,
     "top": [
      {
       "n": 12,
@@ -1080,56 +1093,6 @@
       "share": 0.1954
      },
      {
-      "n": 21,
-      "versions": 42,
-      "longest_days": 17,
-      "products": [
-       "centre_card",
-       "cult_membership",
-       "cultpass_elite"
-      ],
-      "cities": 7,
-      "ideas": 5,
-      "score": 44.07,
-      "lead_ad": "1138270535586234",
-      "rows": {
-       "V4": 7,
-       "V1": 2,
-       "I2": 4,
-       "unclear": 8
-      },
-      "media": {
-       "video": 17,
-       "image": 4
-      },
-      "name": "Fitness-spot headline over a centre name",
-      "note": "Twenty-one ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\". Thirteen from December name a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice, and four image ads whose first card is a wordless still of the same man); the price card never names the centre. Eight more, single videos started 26 November, name centres in Gurugram (1), Noida (3), Ghaziabad (3) and Faridabad (1), so three Noida and three Ghaziabad centres each get the same headline; their text says sign up and we will call you, the button says Download. Their videos were not seen, and they are grouped as one idea on identical text alone, which may split once frames exist.",
-      "ad_ids": [
-       "1563410295600247",
-       "4481249495520442",
-       "1880219726494131",
-       "3827847477363142",
-       "2313800742808787",
-       "2070777043894497",
-       "2199437447451896",
-       "1178315918019044",
-       "1199284319429123",
-       "1357444726445260",
-       "1858362758701204",
-       "2347874095999771",
-       "2773819289746470",
-       "1138270535586234",
-       "29334490719526262",
-       "1774299601367670",
-       "29252107371107986",
-       "1468533175224902",
-       "2191513174778754",
-       "2124059788316707",
-       "1889192198934268"
-      ],
-      "share": 0.1207
-     },
-     {
       "n": 30,
       "versions": 47,
       "longest_days": 1,
@@ -1233,6 +1196,46 @@
       "share": 0.1322
      },
      {
+      "n": 13,
+      "versions": 34,
+      "longest_days": 3,
+      "products": [
+       "cult_membership",
+       "cultpass_elite"
+      ],
+      "cities": 7,
+      "ideas": 4,
+      "score": 35.6,
+      "lead_ad": "2199437447451896",
+      "rows": {
+       "V4": 7,
+       "V1": 2,
+       "I2": 4
+      },
+      "media": {
+       "video": 9,
+       "image": 4
+      },
+      "name": "Fitness-spot headline on sale cards and the gag",
+      "note": "Thirteen December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\": sale cards naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar), the break-up gag's square cut twice with no place, and four image ads whose first card is a wordless still of the same man; the price card never names the centre. Eight Delhi-region centre videos of 26 November carry the same headline and text but are their own creative, so they are counted as the next series, not this one.",
+      "ad_ids": [
+       "1563410295600247",
+       "4481249495520442",
+       "1880219726494131",
+       "3827847477363142",
+       "2313800742808787",
+       "2070777043894497",
+       "2199437447451896",
+       "1178315918019044",
+       "1199284319429123",
+       "1357444726445260",
+       "1858362758701204",
+       "2347874095999771",
+       "2773819289746470"
+      ],
+      "share": 0.0747
+     },
+     {
       "n": 11,
       "versions": 11,
       "longest_days": 38,
@@ -1300,6 +1303,37 @@
        "1740343217659724"
       ],
       "share": 0.0575
+     },
+     {
+      "n": 8,
+      "versions": 8,
+      "longest_days": 17,
+      "products": [
+       "centre_card"
+      ],
+      "cities": 8,
+      "ideas": 3,
+      "score": 22.57,
+      "lead_ad": "1138270535586234",
+      "rows": {
+       "V2": 8
+      },
+      "media": {
+       "video": 8
+      },
+      "name": "Delhi centre cards, one presenter script in three cuts",
+      "note": "Eight single videos started 26 November, one per centre (Gurugram 1, Noida 3, Ghaziabad 3, Faridabad 1), each under the place-first fitness headline. The frames show one presenter's selfie script and one set of gym footage cut three ways: a Noida cut (3 ads), a Ghaziabad cut that the Gurugram ad shares after its own opening take (4) and a Faridabad cut with its own first line (1); after the opening line the words and footage are the same in all eight, so nothing on screen is tied to the centre named. Each says \"we'll call you\" in the text, \"Download\" on the button and \"Visit the centers for Best Offer\" with no figure on the end card. All eight come from the view of the ads the Library shows least.",
+      "ad_ids": [
+       "1138270535586234",
+       "29334490719526262",
+       "1774299601367670",
+       "29252107371107986",
+       "1468533175224902",
+       "2191513174778754",
+       "2124059788316707",
+       "1889192198934268"
+      ],
+      "share": 0.046
      },
      {
       "n": 9,
@@ -1709,8 +1743,8 @@
        "media": {
         "video": 9
        },
-       "name": "Fitness-spot headline over a centre name",
-       "note": "Twenty-one ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\". Thirteen from December name a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice, and four image ads whose first card is a wordless still of the same man); the price card never names the centre. Eight more, single videos started 26 November, name centres in Gurugram (1), Noida (3), Ghaziabad (3) and Faridabad (1), so three Noida and three Ghaziabad centres each get the same headline; their text says sign up and we will call you, the button says Download. Their videos were not seen, and they are grouped as one idea on identical text alone, which may split once frames exist.",
+       "name": "Fitness-spot headline on sale cards and the gag",
+       "note": "Thirteen December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\": sale cards naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar), the break-up gag's square cut twice with no place, and four image ads whose first card is a wordless still of the same man; the price card never names the centre. Eight Delhi-region centre videos of 26 November carry the same headline and text but are their own creative, so they are counted as the next series, not this one.",
        "ad_ids": [
         "1563410295600247",
         "4481249495520442",
@@ -2150,7 +2184,7 @@
        "score": 3.07,
        "lead_ad": "2964778107212428",
        "rows": {
-        "unclear": 1
+        "V2": 1
        },
        "media": {
         "video": 1
@@ -2207,8 +2241,8 @@
        "media": {
         "image": 4
        },
-       "name": "Fitness-spot headline over a centre name",
-       "note": "Twenty-one ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\". Thirteen from December name a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice, and four image ads whose first card is a wordless still of the same man); the price card never names the centre. Eight more, single videos started 26 November, name centres in Gurugram (1), Noida (3), Ghaziabad (3) and Faridabad (1), so three Noida and three Ghaziabad centres each get the same headline; their text says sign up and we will call you, the button says Download. Their videos were not seen, and they are grouped as one idea on identical text alone, which may split once frames exist.",
+       "name": "Fitness-spot headline on sale cards and the gag",
+       "note": "Thirteen December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\": sale cards naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar), the break-up gag's square cut twice with no place, and four image ads whose first card is a wordless still of the same man; the price card never names the centre. Eight Delhi-region centre videos of 26 November carry the same headline and text but are their own creative, so they are counted as the next series, not this one.",
        "ad_ids": [
         "1357444726445260",
         "1858362758701204",
@@ -2633,42 +2667,84 @@
     },
     "centre_card": {
      "n": 8,
-     "ideas_total": 1,
+     "ideas_total": 3,
      "top": [
       {
-       "n": 8,
-       "versions": 8,
+       "n": 4,
+       "versions": 4,
        "longest_days": 17,
        "products": [
         "centre_card"
        ],
-       "cities": 0,
+       "cities": 4,
        "ideas": 1,
-       "score": 8.57,
+       "score": 10.57,
        "lead_ad": "1138270535586234",
        "rows": {
-        "unclear": 8
+        "V2": 4
        },
        "media": {
-        "video": 8
+        "video": 4
+       },
+       "idea": "CF-c43",
+       "ad_ids": [
+        "1138270535586234",
+        "1468533175224902",
+        "2191513174778754",
+        "2124059788316707"
+       ]
+      },
+      {
+       "n": 3,
+       "versions": 3,
+       "longest_days": 17,
+       "products": [
+        "centre_card"
+       ],
+       "cities": 3,
+       "ideas": 1,
+       "score": 7.57,
+       "lead_ad": "29334490719526262",
+       "rows": {
+        "V2": 3
+       },
+       "media": {
+        "video": 3
        },
        "idea": "CF-c42",
        "ad_ids": [
-        "1138270535586234",
         "29334490719526262",
-        "1468533175224902",
         "1774299601367670",
-        "2191513174778754",
-        "29252107371107986",
-        "2124059788316707",
+        "29252107371107986"
+       ]
+      },
+      {
+       "n": 1,
+       "versions": 1,
+       "longest_days": 17,
+       "products": [
+        "centre_card"
+       ],
+       "cities": 1,
+       "ideas": 1,
+       "score": 1.57,
+       "lead_ad": "1889192198934268",
+       "rows": {
+        "V2": 1
+       },
+       "media": {
+        "video": 1
+       },
+       "idea": "CF-c44",
+       "ad_ids": [
         "1889192198934268"
        ]
       }
      ],
      "concentration": {
-      "top1": 1.0,
+      "top1": 0.5,
       "top3": 1.0,
-      "top1_n": 8,
+      "top1_n": 4,
       "top3_n": 8
      },
      "series": [
@@ -2679,18 +2755,18 @@
        "products": [
         "centre_card"
        ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 8.57,
+       "cities": 8,
+       "ideas": 3,
+       "score": 22.57,
        "lead_ad": "1138270535586234",
        "rows": {
-        "unclear": 8
+        "V2": 8
        },
        "media": {
         "video": 8
        },
-       "name": "Fitness-spot headline over a centre name",
-       "note": "Twenty-one ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\". Thirteen from December name a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice, and four image ads whose first card is a wordless still of the same man); the price card never names the centre. Eight more, single videos started 26 November, name centres in Gurugram (1), Noida (3), Ghaziabad (3) and Faridabad (1), so three Noida and three Ghaziabad centres each get the same headline; their text says sign up and we will call you, the button says Download. Their videos were not seen, and they are grouped as one idea on identical text alone, which may split once frames exist.",
+       "name": "Delhi centre cards, one presenter script in three cuts",
+       "note": "Eight single videos started 26 November, one per centre (Gurugram 1, Noida 3, Ghaziabad 3, Faridabad 1), each under the place-first fitness headline. The frames show one presenter's selfie script and one set of gym footage cut three ways: a Noida cut (3 ads), a Ghaziabad cut that the Gurugram ad shares after its own opening take (4) and a Faridabad cut with its own first line (1); after the opening line the words and footage are the same in all eight, so nothing on screen is tied to the centre named. Each says \"we'll call you\" in the text, \"Download\" on the button and \"Visit the centers for Best Offer\" with no figure on the end card. All eight come from the view of the ads the Library shows least.",
        "ad_ids": [
         "1138270535586234",
         "29334490719526262",
@@ -2880,7 +2956,7 @@
        "score": 6.13,
        "lead_ad": "2450491432430497",
        "rows": {
-        "unclear": 2
+        "V1": 2
        },
        "media": {
         "video": 2
@@ -2951,7 +3027,7 @@
        "score": 3.57,
        "lead_ad": "1129988176106848",
        "rows": {
-        "unclear": 1
+        "V2": 1
        },
        "media": {
         "video": 1
@@ -5407,11 +5483,13 @@
    "CF-c35": "\"Year End Sale\": swimmer photo strip, cultpass PLAY",
    "CF-c36": "\"Year End Sale\": class and kettlebell photo strip, cultpass ELITE",
    "CF-c37": "\"Year End Sale\": barbell photo strip, cultpass PRO",
-   "CF-c38": "\"Proud sponsor of small wins\": brand video, reach and frequency (video not seen)",
-   "CF-c39": "\"Try Swimming for FREE\": unlimited swimming, badminton, table tennis (video not seen)",
-   "CF-c40": "\"Join the Sweat Squad\" (video not seen)",
-   "CF-c41": "\"Calm Mind. Strong Body.\": yoga, \"From beats to breathing\" (video not seen)",
-   "CF-c42": "Place-first fitness headline: eight centre cards, Gurugram, Noida, Ghaziabad, Faridabad (video not seen)"
+   "CF-c38": "\"Proud sponsor of small wins\": brand video, reach and frequency",
+   "CF-c39": "\"Try Swimming for FREE\": unlimited swimming, badminton, table tennis",
+   "CF-c40": "\"Join the Sweat Squad\"",
+   "CF-c41": "\"Calm Mind. Strong Body.\": yoga, \"From beats to breathing\"",
+   "CF-c42": "Noida selfie cut: \"Hey guys, I'm at the cult gym in Noida\"",
+   "CF-c43": "Ghaziabad and Gurugram selfie cut: \"if you think all gyms are same same\"",
+   "CF-c44": "Faridabad selfie cut: \"If you live in Faridabad ...\""
   },
   "B": {
    "FT-c01": "Smart scale, \"5000 ka scale ab only at triple 9\"",
@@ -5672,12 +5750,11 @@
    ],
    "by_row": {
     "V4": 73,
-    "V1": 6,
+    "V1": 8,
     "I3": 8,
     "I1": 11,
     "I2": 10,
-    "unclear": 13,
-    "V2": 3
+    "V2": 14
    }
   },
   "B": {
@@ -6408,11 +6485,12 @@
   "hook": {
    "A": {
     "video": {
-     "offer": 65,
-     "story_open": 31,
-     "callout": 25,
+     "offer": 64,
+     "story_open": 34,
+     "callout": 21,
      "problem": 14,
-     "question": 10
+     "question": 10,
+     "visual_only": 2
     },
     "image": {
      "callout": 15,
@@ -6443,8 +6521,8 @@
   "offer": {
    "A": {
     "price_from": 80,
-    "none": 65,
-    "free": 13,
+    "none": 63,
+    "free": 15,
     "rate_return": 11,
     "discount": 4,
     "other": 1
@@ -6461,10 +6539,10 @@
   "angle": {
    "A": {
     "price_value": 78,
-    "outcome": 27,
     "feature": 26,
+    "outcome": 26,
     "quality_design": 19,
-    "identity": 13,
+    "identity": 14,
     "convenience_speed": 5,
     "unclear": 4,
     "popularity": 2
@@ -6489,11 +6567,11 @@
   "production": {
    "A": {
     "animation_craft": 67,
-    "phone_lofi": 37,
-    "high_film": 31,
+    "phone_lofi": 46,
+    "high_film": 35,
     "designed_static": 15,
-    "unclear": 14,
-    "ai_or_stock": 10
+    "ai_or_stock": 10,
+    "unclear": 1
    },
    "B": {
     "phone_lofi": 87,
@@ -6506,11 +6584,11 @@
   },
   "face": {
    "A": {
-    "actor_model": 92,
-    "presenter": 37,
+    "actor_model": 95,
+    "presenter": 47,
     "none": 19,
-    "unclear": 14,
-    "customer": 12
+    "customer": 12,
+    "unclear": 1
    },
    "B": {
     "customer": 76,
@@ -15056,35 +15134,29 @@
   "1138270535586234": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
     "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook_text": "Hey, I'm at the cult gym in Gurugram, and if you think all gyms are same same, take a look at this.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult Universal trade tower, centre promo, no pass or price",
-    "one_line": "Ad text only: a Gurugram centre (Cult Universal trade tower) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
-    "concept_id": "CF-c42",
-    "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "production": "phone_lofi",
+    "product": "Cult centre card, Gurugram, no price",
+    "one_line": "A presenter's selfie opener names Gurugram, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
+    "concept_id": "CF-c43",
+    "script_twin": "1408678058007591",
+    "offer_also": []
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
-     "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "hook"
     ],
     "human_checked": false
    },
@@ -15092,54 +15164,50 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=1138270535586234",
-   "still": null,
-   "hook_text": "Your fitness upgrade is here!",
+   "still": "videos/905322355934805/still02_1s.jpg",
+   "hook_text": "Hey, I'm at the cult gym in Gurugram, and if you think all gyms are same same [?], take a look at this.",
    "headline": "Gurugram's Top Fitness Spot!",
    "body": "Your fitness upgrade is here! 🎉\nCult Universal trade tower – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
    "link_description": "",
    "cta": "Download",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hey, I'm at the cult gym in Gurugram, and if you think all gyms are same same [?], take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness, yoga, strength and more. At cult you won't have to pick one. You can do it all.",
    "asset": "905322355934805",
    "sample_views": {
     "video": 18
    },
    "product_key": "centre_card",
-   "city": null
+   "city": "Universal trade tower, Gurugram"
   },
   "2450491432430497": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V1",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
+    "row": "V1",
+    "face": "presenter",
     "hook": "callout",
-    "hook_text": "Consistency is just small wins on repeat.",
+    "hook_text": "Here at Cult, we are really big on the small wins.",
     "offer": "none",
-    "deadline": false,
     "angle": "identity",
     "language": "english",
-    "production": "unclear",
+    "production": "high_film",
     "product": "Cult brand, no pass or price",
-    "one_line": "Ad text only: a brand line about small wins and Cult cheering you on, bought as reach and frequency; video not seen.",
+    "one_line": "A man in a gym says Cult is big on the small wins, a short office cutaway, then a trophy end card saying proud sponsor of small wins and download the app; the button says Sign up.",
     "concept_id": "CF-c38",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
      "face",
-     "production",
-     "concept_id",
      "hook",
-     "angle"
+     "production"
     ],
     "human_checked": false
    },
@@ -15147,15 +15215,15 @@
    "versions": 9,
    "start_date": "2026-12-09",
    "link": "https://www.facebook.com/ads/library/?id=2450491432430497",
-   "still": null,
-   "hook_text": "Consistency is just small wins on repeat.",
+   "still": "videos/1126406819995788/still02_1s.jpg",
+   "hook_text": "Here at Cult, we are really big on the small wins.",
    "headline": "Proud sponsor of small wins",
    "body": "Consistency is just small wins on repeat. You keep them coming, and Cult will keep cheering you on.",
    "link_description": "Here’s to your next win!",
    "cta": "Sign up",
    "destination": "app",
    "campaign_tag": "cultfit_brand_nov2026",
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Here at cult, we are really big on the small wins. [?] back to back meetings trying to make me quit. Cult, proud sponsor of small wins.",
    "asset": "1126406819995788",
    "sample_views": {
     "video": 19
@@ -15166,35 +15234,31 @@
   "2681829188990030": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V1",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
+    "row": "V1",
+    "face": "presenter",
     "hook": "callout",
-    "hook_text": "Consistency is just small wins on repeat.",
+    "hook_text": "Here at Cult, we are really big on the small wins.",
     "offer": "none",
-    "deadline": false,
     "angle": "identity",
     "language": "english",
-    "production": "unclear",
+    "production": "high_film",
     "product": "Cult brand, no pass or price",
-    "one_line": "Ad text only: a brand line about small wins and Cult cheering you on, bought as reach and frequency; video not seen.",
+    "one_line": "A man in a gym says Cult is big on the small wins, a short office cutaway, then a trophy end card saying proud sponsor of small wins and download the app; the button says Sign up.",
     "concept_id": "CF-c38",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
      "face",
-     "production",
-     "concept_id",
      "hook",
-     "angle"
+     "production"
     ],
     "human_checked": false
    },
@@ -15202,15 +15266,15 @@
    "versions": 1,
    "start_date": "2026-12-09",
    "link": "https://www.facebook.com/ads/library/?id=2681829188990030",
-   "still": null,
-   "hook_text": "Consistency is just small wins on repeat.",
+   "still": "videos/1126406819995788/still02_1s.jpg",
+   "hook_text": "Here at Cult, we are really big on the small wins.",
    "headline": "Proud sponsor of small wins",
    "body": "Consistency is just small wins on repeat. You keep them coming, and Cult will keep cheering you on.",
    "link_description": "Here’s to your next win!",
    "cta": "Sign up",
    "destination": "app",
    "campaign_tag": "cultfit_brand_nov2026",
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Here at cult, we are really big on the small wins. [?] back to back meetings trying to make me quit. Cult, proud sponsor of small wins.",
    "asset": "1126406819995788",
    "sample_views": {
     "video": 20
@@ -15221,35 +15285,29 @@
   "29334490719526262": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
-    "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook": "story_open",
+    "hook_text": "Hey guys, I'm at the cult gym in Noida.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult Hazipur, Sector 104, centre promo, no pass or price",
-    "one_line": "Ad text only: a Noida centre (Cult Hazipur, Sector 104) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
+    "production": "phone_lofi",
+    "product": "Cult centre card, Noida, no price",
+    "one_line": "A presenter's selfie opener names Noida, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
     "concept_id": "CF-c42",
-    "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": "1526049099581777",
+    "offer_also": []
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
-     "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "hook"
     ],
     "human_checked": false
    },
@@ -15257,54 +15315,48 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=29334490719526262",
-   "still": null,
-   "hook_text": "Your fitness upgrade is here!",
+   "still": "videos/1464305952558944/still02_1s.jpg",
+   "hook_text": "Hey guys, I'm at the cult gym in Noida.",
    "headline": "Noida's Top Fitness Spot!",
    "body": "Your fitness upgrade is here! 🎉\nCult Hazipur, Sector 104, Noida – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
    "link_description": "",
    "cta": "Download",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hey guys, I'm at the cult gym in Noida. If you think all gyms are same, same [?], take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness, yoga, strength and more. At cult you won't have to pick one. You can do it all.",
    "asset": "1464305952558944",
    "sample_views": {
     "video": 21
    },
    "product_key": "centre_card",
-   "city": null
+   "city": "Hazipur, Sector 104, Noida"
   },
   "1468533175224902": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
     "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook_text": "Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same, take a look at this.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult RDC Ghaziabad, centre promo, no pass or price",
-    "one_line": "Ad text only: a Ghaziabad centre (Cult RDC Ghaziabad) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
-    "concept_id": "CF-c42",
-    "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "production": "phone_lofi",
+    "product": "Cult centre card, Ghaziabad, no price",
+    "one_line": "A presenter's selfie opener names Ghaziabad, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
+    "concept_id": "CF-c43",
+    "script_twin": "2194586124532271",
+    "offer_also": []
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
-     "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "hook"
     ],
     "human_checked": false
    },
@@ -15312,54 +15364,48 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=1468533175224902",
-   "still": null,
-   "hook_text": "Your fitness upgrade is here!",
+   "still": "videos/1408678058007591/still02_1s.jpg",
+   "hook_text": "Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same [?], take a look at this.",
    "headline": "Ghaziabad's Top Fitness Spot!",
    "body": "Your fitness upgrade is here! 🎉\nCult RDC Ghaziabad – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
    "link_description": "",
    "cta": "Download",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same [?], take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness, yoga, strength and more. At cult you won't have to pick one. You can do it all.",
    "asset": "1408678058007591",
    "sample_views": {
     "video": 22
    },
    "product_key": "centre_card",
-   "city": null
+   "city": "RDC, Ghaziabad"
   },
   "1774299601367670": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
-    "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook": "story_open",
+    "hook_text": "Hey guys, I'm at the cult gym in Noida.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult Wave One, Sec-18, centre promo, no pass or price",
-    "one_line": "Ad text only: a Noida centre (Cult Wave One, Sec-18) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
+    "production": "phone_lofi",
+    "product": "Cult centre card, Noida, no price",
+    "one_line": "A presenter's selfie opener names Noida, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
     "concept_id": "CF-c42",
-    "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": "1464305952558944",
+    "offer_also": []
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
-     "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "hook"
     ],
     "human_checked": false
    },
@@ -15367,54 +15413,48 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=1774299601367670",
-   "still": null,
-   "hook_text": "Your fitness upgrade is here!",
+   "still": "videos/1526049099581777/still02_1s.jpg",
+   "hook_text": "Hey guys, I'm at the cult gym in Noida.",
    "headline": "Noida's Top Fitness Spot!",
    "body": "Your fitness upgrade is here! 🎉\nCult Wave One, Sec-18, Noida – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
    "link_description": "",
    "cta": "Download",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hey guys, I'm at the cult gym in Noida. If you think all gyms are same, same [?], take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness, yoga, strength and more. At cult you won't have to pick one. You can do it all.",
    "asset": "1526049099581777",
    "sample_views": {
     "video": 23
    },
    "product_key": "centre_card",
-   "city": null
+   "city": "Wave One, Sec-18, Noida"
   },
   "2191513174778754": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
     "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook_text": "Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same, take a look at this.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult Indirapuram - Hybrid, centre promo, no pass or price",
-    "one_line": "Ad text only: a Ghaziabad centre (Cult Indirapuram - Hybrid) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
-    "concept_id": "CF-c42",
-    "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "production": "phone_lofi",
+    "product": "Cult centre card, Ghaziabad, no price",
+    "one_line": "A presenter's selfie opener names Ghaziabad, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
+    "concept_id": "CF-c43",
+    "script_twin": "1408678058007591",
+    "offer_also": []
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
-     "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "hook"
     ],
     "human_checked": false
    },
@@ -15422,54 +15462,48 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=2191513174778754",
-   "still": null,
-   "hook_text": "Your fitness upgrade is here!",
+   "still": "videos/2194586124532271/still02_1s.jpg",
+   "hook_text": "Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same [?], take a look at this.",
    "headline": "Ghaziabad's Top Fitness Spot!",
    "body": "Your fitness upgrade is here! 🎉\nCult Indirapuram - Hybrid, Ghaziabad – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
    "link_description": "",
    "cta": "Download",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same [?], take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness, yoga, strength and more. At cult you won't have to pick one. You can do it all.",
    "asset": "2194586124532271",
    "sample_views": {
     "video": 24
    },
    "product_key": "centre_card",
-   "city": null
+   "city": "Indirapuram, Ghaziabad"
   },
   "29252107371107986": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
-    "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook": "story_open",
+    "hook_text": "Hey guys, I'm at the cult gym in Noida.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult City Center 150, centre promo, no pass or price",
-    "one_line": "Ad text only: a Noida centre (Cult City Center 150) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
+    "production": "phone_lofi",
+    "product": "Cult centre card, Noida, no price",
+    "one_line": "A presenter's selfie opener names Noida, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
     "concept_id": "CF-c42",
-    "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": "1464305952558944",
+    "offer_also": []
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
-     "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "hook"
     ],
     "human_checked": false
    },
@@ -15477,54 +15511,50 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=29252107371107986",
-   "still": null,
-   "hook_text": "Your fitness upgrade is here!",
+   "still": "videos/1839950230484512/still02_1s.jpg",
+   "hook_text": "Hey guys, I'm at the cult gym in Noida.",
    "headline": "Noida's Top Fitness Spot!",
    "body": "Your fitness upgrade is here! 🎉\nCult City Center 150, Noida – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
    "link_description": "",
    "cta": "Download",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hey guys, I'm at the cult gym in Noida. If you think all gyms are same, same [?], take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness, yoga, strength and more. At cult you won't have to pick one. You can do it all.",
    "asset": "1839950230484512",
    "sample_views": {
     "video": 25
    },
    "product_key": "centre_card",
-   "city": null
+   "city": "City Center 150, Noida"
   },
   "1143121995193400": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
+    "row": "V2",
+    "face": "actor_model",
     "hook": "story_open",
-    "hook_text": "From beats to breathing",
-    "offer": "none",
-    "deadline": false,
-    "angle": "outcome",
+    "hook_text": "Dancing is where I always find myself.",
+    "offer": "free",
+    "angle": "identity",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult yoga and group classes, no price",
-    "one_line": "Ad text only: yoga classes are sold as calm mind and strong body with a push to try a group class; video not seen.",
+    "production": "phone_lofi",
+    "product": "Cult yoga and group classes, free sessions in Pune",
+    "one_line": "A first-person voiceover over a home dance clip and a yoga class, ending on a spoken invitation to book free sessions at Cult in Pune; the button says Learn more.",
     "concept_id": "CF-c41",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
      "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "angle",
+     "offer"
     ],
     "human_checked": false
    },
@@ -15532,15 +15562,15 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=1143121995193400",
-   "still": null,
-   "hook_text": "From beats to breathing",
+   "still": "videos/2988554681353579/still02_1s.jpg",
+   "hook_text": "Dancing is where I always find myself.",
    "headline": "Calm Mind. Strong Body. ✨",
    "body": "From beats to breathing 🌿\nCult yoga classes brought a whole new kind of feel-good energy.\ntry Cult Group class today 💫",
    "link_description": "",
    "cta": "Learn more",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Dancing is where I always find myself. This is where I feel free. Balance, stability, control, that's always the goal. So, I track [?] this. Way harder to hold than I thought. No one's trying to get it perfect. Everyone's just doing what feels right. It's small things and holding it steady. You start to notice more. Book your free sessions now at Cult in Pune.",
    "asset": "2988554681353579",
    "sample_views": {
     "video": 26
@@ -15551,35 +15581,29 @@
   "2124059788316707": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
     "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook_text": "Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same, take a look at this.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult Sanjay Nagar, centre promo, no pass or price",
-    "one_line": "Ad text only: a Ghaziabad centre (Cult Sanjay Nagar) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
-    "concept_id": "CF-c42",
-    "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "production": "phone_lofi",
+    "product": "Cult centre card, Ghaziabad, no price",
+    "one_line": "A presenter's selfie opener names Ghaziabad, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
+    "concept_id": "CF-c43",
+    "script_twin": "1408678058007591",
+    "offer_also": []
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
-     "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "hook"
     ],
     "human_checked": false
    },
@@ -15587,54 +15611,50 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=2124059788316707",
-   "still": null,
-   "hook_text": "Your fitness upgrade is here!",
+   "still": "videos/1157070366720375/still02_1s.jpg",
+   "hook_text": "Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same [?], take a look at this.",
    "headline": "Ghaziabad's Top Fitness Spot!",
    "body": "Your fitness upgrade is here! 🎉\nCult Sanjay Nagar, Ghaziabad – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
    "link_description": "",
    "cta": "Download",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same [?], take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness, yoga, strength and more. At cult you won't have to pick one. You can do it all.",
    "asset": "1157070366720375",
    "sample_views": {
     "video": 27
    },
    "product_key": "centre_card",
-   "city": null
+   "city": "Sanjay Nagar, Ghaziabad"
   },
   "1129988176106848": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
-    "hook": "offer",
-    "hook_text": "Try Swimming for FREE",
+    "row": "V2",
+    "face": "actor_model",
+    "hook": "visual_only",
+    "hook_text": "cult.fit",
     "offer": "free",
-    "deadline": false,
     "angle": "feature",
     "language": "english",
-    "production": "unclear",
-    "product": "Sports membership: swimming, badminton, table tennis",
-    "one_line": "Ad text only: a free swim headline over unlimited access to swimming, badminton and table tennis, with an install button; video not seen.",
+    "production": "high_film",
+    "product": "cultpass PLAY, swimming and sports membership",
+    "one_line": "A silent pool montage with a heated-pools card and a Buy now end card; the headline offers a free swim try and the text adds badminton and table tennis, which the video does not show.",
     "concept_id": "CF-c39",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
      "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "angle",
+     "offer"
     ],
     "human_checked": false
    },
@@ -15642,8 +15662,8 @@
    "versions": 5,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=1129988176106848",
-   "still": null,
-   "hook_text": "Try Swimming for FREE",
+   "still": "videos/1658393145914205/still02_1s.jpg",
+   "hook_text": "cult.fit",
    "headline": "Try Swimming for FREE",
    "body": "Say hello to the only sports membership, you’ll ever need.\nGet unlimited access to - Swimming | Badminton | Table Tennis",
    "link_description": "",
@@ -15661,35 +15681,29 @@
   "1889192198934268": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
     "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook_text": "If you live in Faridabad and your workouts are starting to feel a little same, take a look at this.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult Gym Sector 28 Faridabad, centre promo, no pass or price",
-    "one_line": "Ad text only: a Faridabad centre (Cult Gym Sector 28 Faridabad) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
-    "concept_id": "CF-c42",
+    "production": "phone_lofi",
+    "product": "Cult centre card, Faridabad, no price",
+    "one_line": "A presenter's selfie opener names Faridabad, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
+    "concept_id": "CF-c44",
     "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "offer_also": []
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
-     "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "hook"
     ],
     "human_checked": false
    },
@@ -15697,54 +15711,49 @@
    "versions": 1,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=1889192198934268",
-   "still": null,
-   "hook_text": "Your fitness upgrade is here!",
+   "still": "videos/1129010933447659/still02_1s.jpg",
+   "hook_text": "If you live in Faridabad and your workouts are starting to feel a little same [?], take a look at this.",
    "headline": "Faridabad's Top Fitness Spot!",
    "body": "Your fitness upgrade is here! 🎉\nCult Gym Sector 28 Faridabad – a state-of-the-art fitness destination designed to help you crush your goals.\n👉 Sign up today and we’ll call you with all the details. Let's get moving!",
    "link_description": "",
    "cta": "Download",
    "destination": "app",
    "campaign_tag": null,
-   "transcript": "",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) If you live in Faridabad and your workouts are starting to feel a little same [?], take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness, yoga, strength and more. At cult you won't have to pick one. You can do it all.",
    "asset": "1129010933447659",
    "sample_views": {
     "video": 29
    },
    "product_key": "centre_card",
-   "city": null
+   "city": "Sector 28, Faridabad"
   },
   "2964778107212428": {
    "brand": "A",
    "medium": "video",
-   "row": null,
+   "row": "V2",
    "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
-    "hook": "callout",
-    "hook_text": "Join the Sweat Squad",
-    "offer": "none",
-    "deadline": false,
+    "row": "V2",
+    "face": "actor_model",
+    "hook": "visual_only",
+    "hook_text": "Push your fitness limits with like-minded people.",
+    "offer": "free",
     "angle": "identity",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult app, group workouts (inferred)",
-    "one_line": "Headline only: an invitation to join the Sweat Squad with an install button; no body text and video not seen.",
+    "production": "high_film",
+    "product": "Cult group classes, free first class",
+    "one_line": "Six silent seconds of people in a dark class room, then a card saying push your fitness limits with like-minded people and book a free class now; the button says Install now.",
     "concept_id": "CF-c40",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
    },
    "tagging": {
     "model": "sonnet",
     "unsure": [
      "row",
      "face",
-     "production",
-     "concept_id",
-     "hook",
-     "angle"
+     "production"
     ],
     "human_checked": false
    },
@@ -15752,8 +15761,8 @@
    "versions": 4,
    "start_date": "2026-11-26",
    "link": "https://www.facebook.com/ads/library/?id=2964778107212428",
-   "still": null,
-   "hook_text": "Join the Sweat Squad",
+   "still": "videos/477865905086828/still02_1s.jpg",
+   "hook_text": "Push your fitness limits with like-minded people.",
    "headline": "Join the Sweat Squad",
    "body": "",
    "link_description": "",

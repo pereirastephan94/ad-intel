@@ -1,5 +1,5 @@
 {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from its 174-ad concepts.md (13 Dec 2026; 29 image ads and one video joined from its images-and-memes view on 12 Dec, 30 Year End cards from its all-ads view on 13 Dec, 24 video ads from its video-only view sorted by fewest impressions later on 13 Dec, whose videos were not seen), Fitelo from its 175-ad concepts.md (all written up; the 11 ads of the late 11 Dec search for \"and\" joined on the third pass, the 17 of the 12 Dec searches for \"and\" among video ads on the fourth, 9 more on 13 Dec); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from its 174-ad concepts.md (13 Dec 2026; 29 image ads and one video joined from its images-and-memes view on 12 Dec, 30 Year End cards from its all-ads view on 13 Dec, 24 video ads from its video-only view sorted by fewest impressions later on 13 Dec; the 12 new videos among them were written up from stills and transcripts on 13 Dec, bde57fb, which split the eight Delhi centre cards into three cuts, c42 to c44, so they form their own series here), Fitelo from its 175-ad concepts.md (all written up; the 11 ads of the late 11 Dec search for \"and\" joined on the third pass, the 17 of the 12 Dec searches for \"and\" among video ads on the fourth, 9 more on 13 Dec); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
  "A": [
   {
    "name": "Fitstart Days sale card",
@@ -155,7 +155,7 @@
    "note": "A silent six-second card, \"cult YEAR END SALE\" on paper over a photo strip, carries 30 ads started 12 December, one colour per pass: teal swimmers for PLAY (13 ads, ₹1,104 or ₹1,145), blue classes for ELITE (8, ₹1,162*, ₹1,185, ₹1,377 or ₹1,691) and purple barbells for PRO (9, ₹670, ₹691*, ₹966 or ₹979). No card names a city; the ELITE figures equal 24-month packs divided by 24 as they stood on 13 December. Four PRO ads carry \"Power Up Sale\" headline and text over the Year End picture. 19 go to the Play Store, 11 PLAY ads to a lead form."
   },
   {
-   "name": "Fitness-spot headline over a centre name",
+   "name": "Fitness-spot headline on sale cards and the gag",
    "ads": [
     "1563410295600247",
     "4481249495520442",
@@ -169,7 +169,13 @@
     "1357444726445260",
     "1858362758701204",
     "2347874095999771",
-    "2773819289746470",
+    "2773819289746470"
+   ],
+   "note": "Thirteen December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\": sale cards naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar), the break-up gag's square cut twice with no place, and four image ads whose first card is a wordless still of the same man; the price card never names the centre. Eight Delhi-region centre videos of 26 November carry the same headline and text but are their own creative, so they are counted as the next series, not this one."
+  },
+  {
+   "name": "Delhi centre cards, one presenter script in three cuts",
+   "ads": [
     "1138270535586234",
     "29334490719526262",
     "1774299601367670",
@@ -179,7 +185,7 @@
     "2124059788316707",
     "1889192198934268"
    ],
-   "note": "Twenty-one ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\". Thirteen from December name a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice, and four image ads whose first card is a wordless still of the same man); the price card never names the centre. Eight more, single videos started 26 November, name centres in Gurugram (1), Noida (3), Ghaziabad (3) and Faridabad (1), so three Noida and three Ghaziabad centres each get the same headline; their text says sign up and we will call you, the button says Download. Their videos were not seen, and they are grouped as one idea on identical text alone, which may split once frames exist."
+   "note": "Eight single videos started 26 November, one per centre (Gurugram 1, Noida 3, Ghaziabad 3, Faridabad 1), each under the place-first fitness headline. The frames show one presenter's selfie script and one set of gym footage cut three ways: a Noida cut (3 ads), a Ghaziabad cut that the Gurugram ad shares after its own opening take (4) and a Faridabad cut with its own first line (1); after the opening line the words and footage are the same in all eight, so nothing on screen is tied to the centre named. Each says \"we'll call you\" in the text, \"Download\" on the button and \"Visit the centers for Best Offer\" with no figure on the end card. All eight come from the view of the ads the Library shows least."
   },
   {
    "name": "Request A Callback over a price card",

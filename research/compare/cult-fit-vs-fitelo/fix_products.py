@@ -17,7 +17,8 @@ card only gives a starting price (c106, the same Mumbai shoot as c105 with no pr
 The 175-ad pull (13 Dec) adds FT-c115 (1393589586024839): a customer says his fee came back as "100% cashback", a voice says
 "win up to 5 lakh", the ad text sells 10X cashback and the card gives ₹60 a day; concepts.md puts it under cashback (49 ads).
 This sets the seven ads to coaching_cashback and checks Fitelo's counts against that table. It also checks Cult.fit's 150-ad
-counts (13 Dec, 174 ads: centre_card, brand_video and sports_membership keys first in product_rules.json; 12 Dec: franchise, renewal and Power Up static keys added in product_rules.json, before the pass keys; 13 Dec: the 30
+counts (13 Dec, 174 ads: centre_card, brand_video and sports_membership keys first in product_rules.json; after bde57fb rewrote
+the 12 late videos' tags, centre_card also matches "cult centre card" and the no-pass key "cult group classes" (the Sweat Squad card); 12 Dec: franchise, renewal and Power Up static keys added in product_rules.json, before the pass keys; 13 Dec: the 30
 Year End cards fall under the PLAY, ELITE and PRO keys, 13, 8 and 9 ads).
 """
 import json
