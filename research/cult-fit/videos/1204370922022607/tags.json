@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "cultpass PLAY starting at ₹1,145/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c35",
+    "product": "cultpass PLAY from ₹1,145/month, Year End Sale",
+    "one_line": "A silent six-second PLAY sale card: a photo strip slides over a paper card reading Year End Sale, with cultpass PLAY from ₹1,145 a month and no city.",
+    "script_twin": "2300526330845245",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

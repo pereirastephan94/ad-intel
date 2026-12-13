@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "cultpass ELITE starting at ₹1,377/month + Exciting Daily Deals",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "CF-c36",
+    "product": "cultpass ELITE from ₹1,377/month, Year End Sale",
+    "one_line": "A silent six-second ELITE sale card: a photo strip slides over a paper card reading Year End Sale, with cultpass ELITE from ₹1,377 a month and no city.",
+    "script_twin": "1559079196020440",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

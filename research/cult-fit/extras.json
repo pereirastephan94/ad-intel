@@ -3,7 +3,7 @@
     "items": [
       [
         "cultpass ELITE gym pass",
-        56
+        64
       ],
       [
         "Cult gym and group workouts, no pass named",
@@ -11,11 +11,11 @@
       ],
       [
         "cultpass PLAY sports pass",
-        21
+        34
       ],
       [
         "cultpass PRO",
-        2
+        11
       ],
       [
         "Power Up static, cultpass tier not named",
@@ -38,7 +38,7 @@
         1
       ]
     ],
-    "note": "Of 120 ads, 91 are video and 29 are image (9 single images, 1 carousel, 19 dynamic-creative ads; first card only). The 29 images are the first image ads in the sample: 11 sell a franchise to investors, 8 are the Power Up Sale as a static with four prices, 2 are renewal offers, 4 are launch or pre-launch cards and 4 are a wordless still of the break-up gag man. Fifty-six ads sell ELITE, 21 PLAY and 2 PRO; one ad (1891868971786839) has no video captured."
+    "note": "Of 150 ads, 121 are video and 29 are image (9 single images, 1 carousel, 19 dynamic-creative ads; first card only). The 29 images are the first image ads in the sample: 11 sell a franchise to investors, 8 are the Power Up Sale as a static with four prices, 2 are renewal offers, 4 are launch or pre-launch cards and 4 are a wordless still of the break-up gag man. Sixty-four ads sell ELITE, 34 PLAY and 11 PRO (the 30 ads added on 13 December are all Year End Sale video cards: 13 PLAY, 8 ELITE, 9 PRO); one ad (1891868971786839) has no video captured."
   },
   "series": [
     {
@@ -172,6 +172,25 @@
         "4603766209863465"
       ],
       "note": "Four cards for Viman Nagar (two, same text), RS Puram, Coimbatore (₹16,490 less ₹2,000 = ₹14,490) and Mall Road, Amritsar (flat ₹2,000 off); one man in a black cap printed \"HRX\" is on two of them and on a franchise card, never named."
+    },
+    {
+      "name": "Year End Sale card, three passes (c35 to c37)",
+      "ads": [
+        "2523289791532594",
+        "1147900271456268",
+        "1719942523128486"
+      ],
+      "note": "Thirty ads started 12 December carry one silent six-second card in teal (PLAY, 13 ads), blue (ELITE, 8) and purple (PRO, 9), each over a photo strip and a price: PLAY ₹1,104 or ₹1,145, ELITE ₹1,162*, ₹1,185, ₹1,377 or ₹1,691, PRO ₹670, ₹691*, ₹966 or ₹979. No city is named."
+    },
+    {
+      "name": "Same card, two sale names (c37)",
+      "ads": [
+        "3599698933522387",
+        "1022622390345911",
+        "2665240417244894",
+        "931924163341534"
+      ],
+      "note": "The four PRO ads at ₹670 carry \"Power Up Sale\" text over a card that reads YEAR END SALE."
     }
   ],
   "contradictions": [
@@ -347,6 +366,43 @@
       "ads": [
         "1819925619261269",
         "4603766209863465"
+      ]
+    },
+    {
+      "text": "ELITE \"starting at\" prices on the Year End cards (₹1,162*, ₹1,185, ₹1,377, ₹1,691) equal the 24-month packs for Bangalore or Hyderabad, Chennai or Pune, Delhi NCR and Mumbai divided by 24 on 13 December, but Ahmedabad (₹1,062) and Indore (₹1,065) are lower; no card names a city.",
+      "ads": [
+        "4594286684048237",
+        "1874618030422952",
+        "1869852760873210",
+        "1044012265425475"
+      ]
+    },
+    {
+      "text": "The site's 24-month ELITE packs fell by ₹860 on 13 December after rising by ₹860 on 11 and 12 December, so the Power Up Mumbai card (₹1,727) and the Year End Mumbai card (₹1,691) both say \"starting at\" within days.",
+      "ads": [
+        "1869852760873210"
+      ]
+    },
+    {
+      "text": "One PRO card, four prices: ₹670, ₹691*, ₹966 and ₹979 a month on the same picture, with no city or footnote; the Power Up PRO cards said ₹625 and ₹699.",
+      "ads": [
+        "3599698933522387",
+        "29711854895100379",
+        "1719942523128486",
+        "1650064600191604"
+      ]
+    },
+    {
+      "text": "The card says YEAR END SALE but the headline and text of four PRO ads say Power Up Sale.",
+      "ads": [
+        "3599698933522387"
+      ]
+    },
+    {
+      "text": "PLAY ad text promises expert coaches, guaranteed partners and temperature-controlled pools; the silent card shows swimmer photos only.",
+      "ads": [
+        "2523289791532594",
+        "1932178124895219"
       ]
     }
   ]
