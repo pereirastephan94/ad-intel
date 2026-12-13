@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "EARN 11% FIXED RETURNS",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c30",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A white square says Earn 11% Fixed Returns in huge green type above a black card repeating 11% and a 3 month maturity.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

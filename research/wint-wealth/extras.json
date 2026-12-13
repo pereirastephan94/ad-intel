@@ -26,11 +26,11 @@
     6
    ],
    [
-    "Bonds, \"Earn Monthly Interest\" (static)",
-    11
+    "Bonds, \"Earn Monthly Interest\" or \"Earn Fixed Returns\" (static)",
+    34
    ]
   ],
-  "note": "All 60 ads sell Wint Wealth bonds through the app. Twenty video ads sell bonds as a second or monthly income (seven concepts), seven sell an 11% fixed short bond or easy exit, seven are about selling or trading a bond before maturity, eight are education with a Rs 10,000 start, one is a creator story, six are a skit that names Wint once, and eleven are \"Earn Monthly Interest\" statics."
+  "note": "All 83 ads sell Wint Wealth bonds through the app. Twenty video ads sell bonds as a second or monthly income (seven concepts), seven sell an 11% fixed short bond or easy exit, seven are about selling or trading a bond before maturity, eight are education with a Rs 10,000 start, one is a creator story, six are a skit that names Wint once, and thirty-four are statics (\"Earn Monthly Interest\", \"Earn Fixed Returns\", \"Get Monthly Payouts\"; 23 added on 12 to 13 Dec, all dynamic-creative image ads)."
  },
  "series": [
   {
@@ -67,7 +67,7 @@
     "1178613091412203",
     "2106648713389088"
    ],
-   "note": "The same 'Start your monthly interest today with bonds. No lock-in. Invest now.' text and '3L+ trusted investors.' headline runs on 25 ads, 15 of them new."
+   "note": "The same 'Start your monthly interest today with bonds. No lock-in. Invest now.' text and '3L+ trusted investors.' headline runs on 39 ads, 29 of them new (15 on 9 to 11 Dec videos, 14 on the 12 to 13 Dec statics); 2578523755982480 keeps the text with the headline 'Transparent Investing Always'. Eight of the 23 new statics carry unfilled placeholders instead."
   },
   {
    "name": "Same footage uploaded twice",
@@ -103,7 +103,7 @@
     "1102709929308735",
     "1637283661235770"
    ],
-   "note": "Eleven static cards, nine with 'Monthly Interest' in the main text, all sharing the Navi Bond foot line."
+   "note": "Thirty-four static cards in one family: a Wint logo, a short English headline ('Earn Monthly Interest', 'Earn Fixed Returns', 'Earn 11% Fixed Returns', 'Get Monthly Payouts'), a gradient card with a giant 11% and 'Maturity: 3 months', and a foot line naming one bond. 23 were added on 12 to 13 Dec (concepts c30 to c40, plus more ads on c15, c16, c22)."
   },
   {
    "name": "Couples",
@@ -113,6 +113,15 @@
     "1122130514055415"
    ],
    "note": "Three couple concepts (c06, c07, c11); c11 now runs as two ads, one with an App Store link."
+  },
+  {
+   "name": "Earn Fixed Returns statics",
+   "ads": [
+    "1302346611958754",
+    "1381715597095726",
+    "1840303343988634"
+   ],
+   "note": "One headline and card in five ads (c31): square blue, landscape orange, 9:16 blue and 9:16 orange (two ads). The card carries the 11%; the headline has no figure."
   }
  ],
  "contradictions": [
@@ -178,6 +187,36 @@
     "2928029234264890",
     "1178613091412203",
     "2106648713389088"
+   ]
+  },
+  {
+   "text": "A static table says 'Sell Anytime' beside 'Payout Monthly', 'Min Investment ₹ 10,000' and 'Rating AA-', while the smallest line under it says a sale is 'subject to availability of buyer and prevailing interest rate at the time of sell'; the Wint site gives the same buyer wording and 'Start with just ₹1,000'.",
+   "ads": [
+    "950483237878001",
+    "1408416960927836",
+    "1379417083963336"
+   ]
+  },
+  {
+   "text": "A static carves '11% FIXED RETURNS' in stone, but its disclaimer drops the sentence 'Fixed returns do not constitute guaranteed or assured returns' that every other card keeps, and says only 'subject to risks'.",
+   "ads": [
+    "2119782825596262"
+   ]
+  },
+  {
+   "text": "The same 'Navi Bond' foot line says 3 months and 'A rating' on 21 new statics, but 6 months and 'AA- rating' on one; a 14 month 'Midland Bond' at 11.75% sits under a 'Get Monthly Interest' headline.",
+   "ads": [
+    "950483237878001",
+    "1379417083963336",
+    "1119086460654775"
+   ]
+  },
+  {
+   "text": "Static cards promise 'monthly interest' or 'Monthly Payouts' on a bond whose card says 'Maturity: 3 months'; one picture shows five month labels over a 3 month bond.",
+   "ads": [
+    "1475318671441666",
+    "1417419656412368",
+    "2154558845942948"
    ]
   }
  ]

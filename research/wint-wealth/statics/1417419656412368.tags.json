@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn MONTHLY INTEREST",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c34",
+    "product": "Bonds, monthly interest, 3, 6, 12 months",
+    "one_line": "A white square says Earn Monthly Interest in huge crimson type above three fanned cards for 3, 6 and 12 months, only the first showing 11%.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

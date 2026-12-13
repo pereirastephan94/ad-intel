@@ -41,3 +41,22 @@ Changed: "28 lakh+ users trust Wint Wealth" (page data totalUsers 2,887,201, tot
 ## Build-day re-read 12 Dec 2026 (for the 92 against 60 page)
 
 Fetched https://www.wintwealth.com/ again at build time (answered). Unchanged: title "Wint Wealth: Invest in Bonds with 9-12% fixed returns: Start with ₹1000"; "SEBI Registered Broker | Start with just ₹1,000 today | Sell anytime"; "Fixed returns do not constitute guaranteed or assured returns"; the liquidity line "subject to availability of buyer and prevailing interest rate at the time of sell"; "Our initial investment into a particular bond is minimum 2%". No card or deposit product in the text read.
+
+## Re-read 13 Dec 2026 (for the 23 image ads added 12 to 13 Dec)
+
+Fetched https://www.wintwealth.com/ with curl through the session proxy (answered, 679 KB including page data). Nothing failed. Read to check the claims on the 23 new static ads (concepts c30 to c40 and more ads on c15, c16, c22).
+
+Unchanged: title "Wint Wealth: Invest in Bonds with 9-12% fixed returns: Start with ₹1000"; "Start with just ₹1,000 today | Sell anytime"; "Zero defaults" with "zero defaults in bond repayments"; the liquidity line "subject to availability of buyer and prevailing interest rate at the time of sell"; "minimum 2%"; the disclaimer that fixed returns do not constitute guaranteed or assured returns. Page data shows totalUsers 2,891,667 (28 lakh+).
+
+Newly readable: the FAQ answers came back this time. "What is the minimum amount required to invest in bonds?" is answered "You can start investing in Bonds as low as ₹10,000." The page title and the headline strip say ₹1,000; the FAQ says ₹10,000. So the ads' Rs 10,000 matches the FAQ, and the ₹1,000 start in the title is the figure that does not match. The secured-bond FAQ says a secured bond "is backed by some kind of collateral like property or asset of the Issuer", that for an NBFC it is "generally backed by the collaterals behind a pool of personal, gold, and vehicle loans", and that "senior" means higher priority in a default; it does not say secured means risk-free.
+
+| Claim in the new statics | Where | On the site (13 Dec) |
+|---|---|---|
+| "Sell Anytime" in a table, with the buyer line beneath in the smallest type | 950483237878001 | Site headline says "Sell anytime"; its own liquidity line carries the same buyer and rate condition. |
+| "Min Investment ₹ 10,000", "Start with ₹10,000", "₹10,000 Min. Investment" | 950483237878001, 1379417083963336, 1408416960927836 | FAQ: "as low as ₹10,000"; title and headline strip: "₹1,000". The site disagrees with itself. |
+| "11% fixed returns", "11.75% p.a", "Earn 11%" | all 23 | Site range is 9-12%; no single 11% rate is stated on the page text read. |
+| "Rating AA-" (6 month Navi Bond), "A rating" (3 month Navi Bond), "A- rating" (14 month Midland Bond) | 950483237878001, 21 others, 1379417083963336 | No rating or agency on the pages read; the listing renders in the browser and could not be checked. |
+| "Senior Secured Bond" in every foot line | all 23 | FAQ explains the term (collateral, priority in a default) and does not call it risk-free. |
+| "3L+ Investors" on a card and "3L+ trusted investors" in 14 ad headlines | 1408416960927836 and the headline | Page data on 12 Dec: about 4.2 lakh investors; 28 lakh+ users. "3L+" is an old figure. |
+| "11% FIXED RETURNS" carved in stone, disclaimer without "not guaranteed or assured" | 2119782825596262 | The site's disclaimer includes the sentence; this ad's does not. |
+| "No lock-in" in the ad text of 15 of the 23 | statics with the body text | Liquidity line: a sale before maturity depends on a buyer and the rate at the time. |

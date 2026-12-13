@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "GET MONTHLY PAYOUTS",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c40",
+    "product": "Bonds, monthly payout, sell anytime, AA-",
+    "one_line": "A tall white card says Get Monthly Payouts above a table: 11% fixed, Sell Anytime, monthly payout, Rs 10,000 minimum, AA- rating.",
+    "script_twin": null,
+    "offer_also": [
+      "other"
+    ],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

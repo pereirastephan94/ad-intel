@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "EARN MONTHLY INTEREST",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c36",
+    "product": "Bonds, monthly interest",
+    "one_line": "A white tall card says EARN MONTHLY INTEREST in heavy green 3D outlined capitals with \"with BONDS on Wint\" beneath.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

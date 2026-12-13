@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "11% FIXED RETURNS",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "WW-c38",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A misty gorge holds a stone block with 11% FIXED RETURNS carved into it, with a shorter risk disclaimer than the other cards.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}
