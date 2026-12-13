@@ -115,6 +115,12 @@
    "sort": "relevancy_monthly_grouped",
    "dir": "desc",
    "retry": 1
+  },
+  {
+   "media": "video",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc",
+   "retry": 1
   }
  ],
  "total": 1356,
@@ -224,37 +230,40 @@
   "2026-12-13T01:26:14.323Z   video 2029101588051304 ok (6.1s, 6 stills)",
   "2026-12-13T01:26:14.323Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":1} -> 30 ads (window total 1355), 30 new, 150 unique of ~1356",
   "2026-12-13T01:26:14.326Z stopping after 1 view(s) as asked",
-  "2026-12-13T01:26:14.326Z PAUSED: 150 unique ads of ~1356"
+  "2026-12-13T01:26:14.326Z PAUSED: 150 unique ads of ~1356",
+  "2026-12-13T01:52:07.016Z view {\"media\":\"video\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":1} -> 0 ads (window total 0), 0 new, 150 unique of ~1356",
+  "2026-12-13T01:52:07.021Z stopping after 1 view(s) as asked",
+  "2026-12-13T01:52:07.021Z PAUSED: 150 unique ads of ~1356"
  ],
  "keywordsQueued": true,
  "queue": [
   {
    "media": "video",
-   "sort": "relevancy_monthly_grouped",
+   "sort": "total_impressions",
+   "dir": "asc",
+   "retry": 1
+  },
+  {
+   "media": "meme",
+   "retry": 1
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
    "dir": "desc",
+   "retry": 1
+  },
+  {
+   "media": "meme",
+   "sort": "total_impressions",
+   "dir": "asc",
    "retry": 1
   },
   {
    "media": "video",
-   "sort": "total_impressions",
-   "dir": "asc",
-   "retry": 1
-  },
-  {
-   "media": "meme",
-   "retry": 1
-  },
-  {
-   "media": "meme",
-   "sort": "total_impressions",
+   "sort": "relevancy_monthly_grouped",
    "dir": "desc",
-   "retry": 1
-  },
-  {
-   "media": "meme",
-   "sort": "total_impressions",
-   "dir": "asc",
-   "retry": 1
+   "retry": 2
   }
  ],
  "stage": 2
