@@ -3,7 +3,8 @@ build.py assumes one snapshot date and one sample order. Here Stable Money's fir
 read on 19 Nov 2026 from views sorted by impressions, Stable Money's next 30 on 11 Dec and Wint Wealth's other 30 on
 12 Dec from views sorted by relevancy, Stable Money's 29 image ads on 12 Dec from its image-and-meme view in the default
 order, and its 8 October and November films on 13 Dec from its all-ads view sorted by lowest impressions, and Wint Wealth's
-23 image ads on 13 Dec from its image-and-meme view sorted by lowest impressions, so the lines that say otherwise are reworded. The pacing note says how many Wint
+23 image ads on 13 Dec from its image-and-meme view sorted by lowest impressions, and its 11 video ads started 12 Dec on 13 Dec from its
+all-ads view sorted by relevancy, so the lines that say otherwise are reworded. The pacing note says how many Wint
 Wealth videos are left out of the timing figures (no video file, so not measured). Each replacement must match exactly the stated number of times,
 else the script stops. A search of the page for template tokens ("{{") must come back empty.
 Usage: python3 fix_page.py <index.html>"""
@@ -22,32 +23,36 @@ FIX = [
      "(12 Dec), read the same way; Stable Money's 29 image ads read 12 Dec come from its image-and-meme view in the Library's default "
      "order, so the 3 of them that had run 30 days or fewer show what it was running, not what it shows most; the one of its 8 films "
      "read 13 Dec (from its all-ads view sorted by lowest impressions) that had run 30 days or fewer is among the ads it shows least. "
-     "None of Wint Wealth's 23 image ads read 13 Dec had run 30 days or fewer (each had run 50 days or more).", 1),
+     "None of Wint Wealth's 23 image ads read 13 Dec had run 30 days or fewer (each had run 50 days or more); its 11 video ads read 13 Dec "
+     "(all started 12 Dec) come from its all-ads view sorted by relevancy, so they show what it started that day, not what it shows most.", 1),
     ("Ads still in the sample, by start month. Impressions add up over time, so older months are favoured.",
      "Ads in the sample, by start month. Impressions add up over time, so older months are favoured in the 19 Nov views; "
      "each brand's December bar comes from a relevancy view (11 and 12 Dec), and 29 of Stable Money's July to November ads "
      "(all image ads) from its image-and-meme view in the default order (12 Dec); 8 of its October and November films from its "
      "all-ads view sorted by lowest impressions (13 Dec), which favours the ads it shows least; Wint Wealth's 23 May, September and "
-     "October image ads from its image-and-meme view sorted the same way (13 Dec).", 1),
+     "October image ads from its image-and-meme view sorted the same way (13 Dec); Wint Wealth's 11 video ads started 12 Dec from its all-ads "
+     "view sorted by relevancy (13 Dec).", 1),
     ("We use what is public: whether the Library ranks an ad highest by impressions, how long it has run, and how many versions run.",
      "We use what is public: whether the Library ranks an ad highest by impressions (19 Nov views), how long it has run, and how many "
      "versions run. The 11 and 12 Dec relevancy views and Stable Money's 12 Dec image-and-meme view in the default order are the "
      "Library's own undocumented orders, not a ranking by impressions or spend; its 13 Dec view sorted by lowest impressions lists the "
      "ads it shows least, so its 8 films from that view carry no sign of weight, and nor do Wint Wealth's 23 image ads from its "
-     "image-and-meme view sorted the same way on 13 Dec (dynamic creative, first card saved only).", 1),
+     "image-and-meme view sorted the same way on 13 Dec (dynamic creative, first card saved only); Wint Wealth's 13 Dec all-ads view sorted "
+     "by relevancy, which added 11 video ads started 12 Dec, is another undocumented order.", 1),
     ("<b>Snapshot.</b> 13 December 2026.", "<b>Snapshots.</b> 19 November, 11, 12 and 13 December 2026.", 1),
     ("Built from the public Meta Ad Library on 13 December 2026.", "Built from the public Meta Ad Library, read 19 November, 11, 12 and 13 December 2026.", 1),
     ("Medians over distinct videos, not ads, so one video run in many versions counts once.",
-     "Medians over distinct videos, not ads, so one video run in many versions counts once. Wint Wealth&#x27;s 11 videos started 9 to 11 Dec "
-     "could not be downloaded, so they are not measured and are left out: its figures cover 13 of its 24 distinct videos.", 1),
+     "Medians over distinct videos, not ads, so one video run in many versions counts once. Wint Wealth&#x27;s 11 videos first started 9 to 11 Dec "
+     "and its split-screen re-edit started 12 Dec could not be downloaded, so they are not measured and are left out: its figures cover 13 of "
+     "its 25 distinct videos.", 1),
     ("sampled ads launched in the last 30 days", "sampled ads had run 30 days or fewer when read", 2),
     # 13 Dec, 83 Wint Wealth ads: the first-card caveat wherever the builder counts or shows Wint Wealth image ads
     ("Stable Money has no image ads here. </p>", "Stable Money has no image ads here. FCNOTE</p>", 2),
     ('<span class="num">you 32, them 34 sampled</span></div>', '<span class="num">you 32, them 34 sampled</span></div><p class="smallbase">FCNOTE</p>', 1),
     ('<span class="num">you 34, them 32 sampled</span></div>', '<span class="num">you 34, them 32 sampled</span></div><p class="smallbase">FCNOTE</p>', 1),
     (" bonds image ads (", " bonds image ads, first cards only (", 3),
-    ("27 distinct images behind 83 ads (49 video ads, 34 image ads)",
-     "27 distinct images behind 83 ads (49 video ads, 34 image ads; each image ad is dynamic creative and only its first card was saved, so these are first cards)", 1),
+    ("27 distinct images behind 94 ads (60 video ads, 34 image ads)",
+     "27 distinct images behind 94 ads (60 video ads, 34 image ads; each image ad is dynamic creative and only its first card was saved, so these are first cards)", 1),
     ("Largest text, share of each brand&#x27;s sampled image ads.", "Largest text, share of each brand&#x27;s sampled image ads. FCNOTE", 1),
 ]
 BANNED = re.compile(r"[–—]|\b(works|winning|winner|effective|top|converts|successful|scaling)\b", re.I)
@@ -60,7 +65,7 @@ for old, new, n in FIX:
     s = s.replace(old, new)
 s = s.replace("FCNOTE", "Wint Wealth&#x27;s image ads are dynamic creative (3 or 4 cards each) and only the first card of each was saved, so its image rows count and show first cards.")
 # Appendix: every Wint Wealth image ad card says it shows the first card only (34 cards).
-APX = '<span class="sumlabel">Wint Wealth</span><span class="sumstat num">83 ads</span>'
+APX = '<span class="sumlabel">Wint Wealth</span><span class="sumstat num">94 ads</span>'
 if s.count(APX) != 1:
     sys.exit("fix_page: Wint Wealth appendix header not found once")
 head, tail = s.split(APX)

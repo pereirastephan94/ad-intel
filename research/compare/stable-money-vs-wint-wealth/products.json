@@ -39,7 +39,7 @@
   "B": [
    {
     "key": "bonds",
-    "claim": "\"9-12% fixed returns: Start with ₹1000\" in the title, but the FAQ (13 Dec) says \"as low as ₹10,000\", so the site gives two minimums; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; no single 11% rate, bond name or rating on the pages read",
+    "claim": "\"9-12% fixed returns: Start with ₹1000\" in the title, but the FAQ (13 Dec) says \"as low as ₹10,000\", so the site gives two minimums; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; the page text names no single bond, but its bond list (13 Dec) shows two A-rated Navi Finserv bonds at 11% with monthly interest, 49 days and 5 months left, none 22 months; the broker is now \"Wint Securities Private Limited (Formerly known as Fourdegreewater Services Private Limited)\"",
     "url": "https://www.wintwealth.com/"
    },
    {
@@ -233,6 +233,17 @@
   "1302346611958754": "bonds",
   "1736715504082419": "bonds",
   "1848886562781650": "bonds",
-  "1379417083963336": "bonds"
+  "1379417083963336": "bonds",
+  "1180241311631352": "bonds",
+  "1326456572999237": "bonds",
+  "1198770816054473": "bonds",
+  "921760527631652": "bonds",
+  "2538825116648041": "bonds",
+  "1185369574279113": "bonds",
+  "1207810205510158": "bonds",
+  "2205555246743017": "bonds",
+  "2894139480970567": "bonds",
+  "1477333597943340": "bonds",
+  "3016852571981271": "bonds"
  }
 }

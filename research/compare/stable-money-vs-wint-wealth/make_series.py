@@ -10,6 +10,9 @@ other Stable Money series are unchanged by the 8 new films (none joins Papa Expl
 34 (concepts.md "Image family"), which replaces the nine-ad "Earn Monthly Interest image set"; "Earn Fixed Returns cards" (c31, 5)
 from extras.json. c40's Sell Anytime table stays out of the sell series, as in concepts.md (with it, its 212 days would lift
 the series from fourth to second on one card from a fewest-impressions view). Only the first card of each dynamic-creative image ad was saved.
+13 Dec 2026 (94 Wint Wealth ads): 11 video ads started 12 Dec (an all-ads view in relevancy order) join old ideas: c11 four,
+c23 (a split-screen re-edit), c24 to c29 one each. Counts: second income 20 to 26, the Rs 10,000 script 10 to 11, "only 10%" 18
+to 24, sell any time 18 to 21, outdoor selfie 7 to 9; no new series.
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -61,20 +64,20 @@ series = {
          "note": "A grandmother learns to book an FD in the app; both ads started 2 Nov 2026."},
     ],
     "B": [
-        {"name": "Second source of income", "ads": by_c(cb, "WW", [1, 5, 9, 10, 11, 23, 27], 20),
-         "note": "The promise in seven ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa, and from 9 Dec the same Rs 10,000 script spoken by a man and a woman's selfie that opens on Rs 10,000."},
-        {"name": "Rs 10,000 second-income script, two presenters", "ads": by_c(cb, "WW", [10, 23], 10),
-         "note": "One script (\"10,000 rupiye se second source of income kaise banate hain?\") told by a woman drawing in a notebook (6 ads) and, from 9 Dec 2026, line for line by a man at a desk (4 ads on two uploads of the same footage)."},
-        {"name": "\"Only 10% of Indians know bonds\"", "ads": by_c(cb, "WW", [4, 9, 10, 11, 23, 24], 18),
-         "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in five ideas and spoken with no source in the sofa-couple film."},
+        {"name": "Second source of income", "ads": by_c(cb, "WW", [1, 5, 9, 10, 11, 23, 27], 26),
+         "note": "The promise in seven ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa, and from 9 Dec the same Rs 10,000 script spoken by a man and a woman's selfie that opens on Rs 10,000. The sofa couple runs on 6 ads, four of them started 12 Dec on one ad text."},
+        {"name": "Rs 10,000 second-income script, two presenters", "ads": by_c(cb, "WW", [10, 23], 11),
+         "note": "One script (\"10,000 rupiye se second source of income kaise banate hain?\") told by a woman drawing in a notebook (6 ads) and, from 9 Dec 2026, line for line by a man at a desk (5 ads: 4 on two uploads of the same footage, and from 12 Dec one split-screen re-edit whose foot strip names a 22-month Navi Finserv bond)."},
+        {"name": "\"Only 10% of Indians know bonds\"", "ads": by_c(cb, "WW", [4, 9, 10, 11, 23, 24], 24),
+         "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in five ideas (not in the saved frames of the 12 Dec split-screen re-edit) and spoken with no source in the sofa-couple film, now 6 ads."},
         {"name": "Image card family, one template", "ads": by_c(cb, "WW", list(range(13, 23)) + list(range(30, 41)), 34),
          "note": "Every Wint Wealth image ad (34, 21 ideas): a Wint logo, a short English headline (Earn Monthly Interest, Earn Fixed Returns, Earn 11% Fixed Returns, Get Monthly Payouts), a card with a giant 11% (11.75% on two) and a foot line naming one bond. All are dynamic creative with 3 or 4 cards and only the first card of each was saved, so this counts first cards only. 23 of them came from the image-and-meme view sorted by fewest impressions (13 Dec), so their number carries no sign of weight."},
         {"name": "Earn Fixed Returns cards", "ads": by_c(cb, "WW", [31], 5),
          "note": "One headline and gradient card in five image ads (square, landscape and two 9:16 shapes, started 16 Sep to 24 Oct): the card carries the 11% and Maturity: 3 months, the headline no figure. First cards only (dynamic creative)."},
-        {"name": "Sell any time or easy exit", "ads": by_c(cb, "WW", [3, 5, 6, 7, 9, 12, 25, 26, 27], 18),
+        {"name": "Sell any time or easy exit", "ads": by_c(cb, "WW", [3, 5, 6, 7, 9, 12, 25, 26, 27], 21),
          "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer. One image card, started 15 May, also puts Sell Anytime in a table; the write-up keeps that card out of this series, which holds films only."},
-        {"name": "Outdoor selfie, two openers", "ads": by_c(cb, "WW", [25, 26], 7),
-         "note": "One man, one outdoor set and one back half (a bond can be sold or traded on Wint Wealth), opened two ways from 10 Dec: a locked 12-month worry (4 ads) and a torn bond, 7 months before maturity (3 ads)."},
+        {"name": "Outdoor selfie, two openers", "ads": by_c(cb, "WW", [25, 26], 9),
+         "note": "One man, one outdoor set and one back half (a bond can be sold or traded on Wint Wealth), opened two ways from 10 Dec: a locked 12-month worry (5 ads) and a torn bond, 7 months before maturity (4 ads)."},
     ],
 }
 Path(sys.argv[1]).write_text(json.dumps(series, indent=1, ensure_ascii=False))

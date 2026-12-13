@@ -34,3 +34,13 @@ for f in VSTILLS:
     im.paste(band, VBOX[:2])
     im.save(out / f"1440232277965477_{f}", quality=90)
     print("blurred", f, VBOX)
+# 13 Dec 2026 (94 Wint Wealth ads): the director skit (WW-c29) is now a standout. At 9.1 s a one-word caption, "abhi",
+# sits over the two men in the park; the breakdown reads it as the word "now" and names nobody, but it could read as a
+# first name beside their faces, so the caption is blurred. 480 x 854 still.
+W29 = H.parents[1] / "wint-wealth" / "videos" / "4499799726899001"
+W29BOX = (180, 150, 300, 215)
+im = Image.open(W29 / "still06_9.1s.jpg").convert("RGB")
+band = im.crop(W29BOX).filter(ImageFilter.GaussianBlur(9))
+im.paste(band, W29BOX[:2])
+im.save(out / "4499799726899001_still06_9.1s.jpg", quality=90)
+print("blurred WW-c29 still06_9.1s.jpg", W29BOX)

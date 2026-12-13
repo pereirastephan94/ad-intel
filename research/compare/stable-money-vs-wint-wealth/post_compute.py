@@ -48,6 +48,13 @@ relevancy order).
    creative with 3 or 4 cards, and only the first card of each was saved: every image figure counts first cards only.
    Eight of them carry only "{{product.brand}}", "{{product.name}}" and "{{product.description}}" (33 placeholder ads
    in all, 9 of them Wint Wealth). None has a face or a name; none is recent (each had run 50 days or more when read).
+12. Rebuild of 13 Dec 2026, 94 Wint Wealth ads: 11 video ads started 12 Dec from the all-ads view sorted by relevancy,
+   read 13 Dec (30 shown, 19 already held, all of them 9 to 11 Dec videos). The crawler records that view under the same
+   "all" key as the 19 Nov impressions view, so the "all" ranks 1 to 30 appear twice; step 1 already keeps the first-30
+   line to ads read on 20 Nov, which is unchanged (19 video, 11 image). Ten of the 11 join older videos (c11 four, c23 to
+   c29 one each); one, 1621029136006836, is a split-screen re-edit of c23 with no video file, so 12 of Wint Wealth's 25
+   distinct videos are out of the timing figures (13 measured). Recent ads: Wint Wealth 42 (all 11 had run 1 day).
+   No new name beside a face: the new upload's man is unnamed, and the new ad texts hold no personal name.
 Usage: python3 post_compute.py <comparison.json>"""
 import datetime as dt
 import json
@@ -84,7 +91,7 @@ for k in "AB":
     recent = [l for l, a in ads.items() if a["brand"] == k and int(raw[k][l]["days_running"]) <= C["meta"]["thresholds"]["now_days"]]
     recent.sort(key=lambda l: ads[l]["start_date"], reverse=True)
     C["now"][k] = {"n": len(recent), "ad_ids": recent, "by_row": dict(Counter(ads[l]["row"] or "unclear" for l in recent))}
-assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (42, 31), (C["now"]["A"]["n"], C["now"]["B"]["n"])
+assert (C["now"]["A"]["n"], C["now"]["B"]["n"]) == (42, 42), (C["now"]["A"]["n"], C["now"]["B"]["n"])
 
 # 3. Placeholders
 PH = re.compile(r"\{\{product\.\w+\}\}")
@@ -246,6 +253,20 @@ ads = C["ads"]
 assert c66_swapped >= 1, c66_swapped
 assert not any(k in json.dumps(C) for k in C66_RED), "an unblurred SM-c66 opening still is left"
 
+# 13 Dec, 94 Wint Wealth ads: the director skit's 9.1 s caption "abhi" is blurred (make_redacted.py), as it could read
+# as a first name beside two faces; the page uses the blurred copy wherever that still appears.
+W29 = "videos/4499799726899001/still06_9.1s.jpg"
+W29_RED = "../compare/stable-money-vs-wint-wealth/redacted/4499799726899001_still06_9.1s.jpg"
+assert (HERE / "redacted" / Path(W29_RED).name).exists()
+C = json.loads(json.dumps(C, ensure_ascii=False).replace(json.dumps(W29), json.dumps(W29_RED)))
+ads = C["ads"]
+assert W29 not in json.dumps(C)
+# 13 Dec, 94 ads: the sofa couple (WW-c11) is now a standout; its last two stills (43.2 and 53.1 s) are the same end
+# card, so the later one is dropped (line 18: distinct frames).
+for s in C["standouts"]["B"]:
+    if s["idea"] == "WW-c11":
+        s["frames"] = [f for f in s["frames"] if not f["still"].endswith("still06_53.1s.jpg")]
+
 # 6. Words a minute
 LOW = {"1164032119285655", "1395729735988861", "1402156101838563", "1509941644220457", "2034608053871587",
        "2234426874179593", "2411352102712369", "25255254630838230", "966609952841691"}
@@ -271,21 +292,21 @@ for side in "AB":
     for r, dd in pc["by_row"].items():
         ws = [v for row_, v in vids.values() if row_ == r]
         dd["wpm"] = round(median(ws)) if ws else None
-assert "A" not in unmeasured and len(unmeasured["B"]) == 11, unmeasured
+assert "A" not in unmeasured and len(unmeasured["B"]) == 12, unmeasured
 nB = C["meta"]["brands"]["B"]["unique_videos"]
-assert C["pacing"]["B"]["all"]["videos"] == nB - 11 == 13, (nB, C["pacing"]["B"]["all"]["videos"])
-C["meta"]["unmeasured_note"] = (f"Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and "
-                                f"words a minute are not measured and are left out of every timing figure: its medians cover "
-                                f"{nB - 11} of its {nB} distinct videos.")
+assert C["pacing"]["B"]["all"]["videos"] == nB - 12 == 13, (nB, C["pacing"]["B"]["all"]["videos"])
+C["meta"]["unmeasured_note"] = (f"Wint Wealth's 11 videos first started 9 to 11 Dec and its split-screen re-edit started 12 Dec could not be "
+                                f"downloaded, so their length, cuts and words a minute are not measured and are left out of every timing "
+                                f"figure: its medians cover {nB - 12} of its {nB} distinct videos.")
 
 # 7. Method lines
 m = C["meta"]
 m["days_note"] = ("counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read "
                   "19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that "
-                  "day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos and Wint Wealth's 23 image ads read that day.")
+                  "day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos and Wint Wealth's 23 image ads and 11 video ads read that day.")
 m["snapshot_note"] = ("Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and "
                       "12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos) and 13 Dec 2026 (Stable Money's 8 videos from its "
-                      "all-ads view and Wint Wealth's 23 image ads from its image-and-meme view, both sorted by lowest impressions); an ad read on 19 Nov keeps "
+                      "all-ads view and Wint Wealth's 23 image ads from its image-and-meme view, both sorted by lowest impressions, and Wint Wealth's 11 video ads started 12 Dec from its all-ads view sorted by relevancy); an ad read on 19 Nov keeps "
                       "its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. " + C["meta"]["unmeasured_note"] +
                       " Scripts come from readings checked by hand against the captions; [?] marks a word that could not be "
                       "made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks "
@@ -297,7 +318,7 @@ m["order_note"] = ("Each brand's 30 December videos come from a view sorted by r
                    "Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme "
                    "view in the Library's default order; Stable Money's 8 videos read 13 Dec come from its all-ads view sorted by lowest "
                    "impressions, fewest first, and Wint Wealth's 23 image ads read 13 Dec from its image-and-meme view sorted the same way, "
-                   "so both sets are among the ads each brand shows least; everything else comes from views sorted by "
+                   "so both sets are among the ads each brand shows least; Wint Wealth's 11 video ads started 12 Dec come from its all-ads view sorted by relevancy (read 13 Dec), an order the Library does not explain; everything else comes from views sorted by "
                    "impressions, highest first, read 19 Nov.")
 m["order_method"] = ""
 # 8. Doubtful readings

@@ -3,9 +3,9 @@
   "snapshot_date": "2026-12-13",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on five days; the two samples differ in size and make-up (Stable Money 100 ads, Wint Wealth 83), so read shares, not counts. Stable Money: 100 of about 418 live ads (about 24%). 30 came from the video-only view sorted by impressions, highest first, and 3 more (all image ads) from the all-ads view sorted the same way, which showed 30 ads, 27 of them already held (both read 19 Nov 2026, days counted to 20 Nov); its image-only view sorted by impressions returned no ads in 3 tries, and the video view in default order (7 tries) and the all-ads view in default order (10 Dec) returned none. 30 more came from the all-ads view sorted by relevancy (read 11 Dec 2026), an order the Library does not explain: all 30 are videos started 1 to 10 Dec 2026, so they show what Stable Money started in December, not what it shows most. Six more views returned none (11 and 12 Dec): all ads and video by lowest impressions, video by relevancy, and image in default order, by relevancy and by lowest impressions. 29 more came from the image-and-meme view in the Library's default order (read 12 Dec 2026; it showed 30 of about 65, one already held): all 29 are image ads started 13 Jul to 18 Nov 2026 (days counted to 12 Dec), 16 selling the card, 8 FDs and 5 the RD, none bonds. So Stable Money's 32 image ads come from two orders: 3 from the impressions view (19 Nov) and 29 from the default order (12 Dec). Four more views returned none (12 Dec): the image-and-meme view by relevancy, by highest and by lowest impressions, and the all-ads view in default order. 8 more came from the all-ads view sorted by lowest impressions, fewest first (read 13 Dec 2026, days counted to 13 Dec; it returned none on 11 Dec): it showed 30 ads, 22 already held, and the 8 new ones are all videos started 13 Oct to 27 Nov 2026 (6 FD, 2 RD), so they are among the ads the Library shows least, not most. Wint Wealth: 83 of about 396 live ads (about 21%). 30 came from the all-ads view sorted by impressions, highest first (read 19 Nov 2026, days counted to 20 Nov); its video-only and image-only views sorted by impressions returned none (2 tries each), and its video view in default order (7 tries), its all-ads view in default order and by relevancy (11 Dec) and by lowest impressions (12 Dec), its video view by lowest impressions, its image view in default order, by relevancy and by lowest impressions, and its image-and-meme view in default order and by relevancy (12 Dec, after the video view below), and its image-and-meme view by highest impressions (13 Dec, which reported about 98 ads but listed none) returned none. 30 more came from the video-only view sorted by relevancy (read 12 Dec 2026, days counted to 12 Dec): all 30 are videos started 9 to 11 Dec 2026, so they show what Wint Wealth started in December, not what it shows most. 23 more came from the image-and-meme view sorted by lowest impressions, fewest first (read 13 Dec 2026, days counted to 13 Dec): it showed 30, 7 already held, and the 23 new ones are image ads started 15 May (one) and 16 Sep to 24 Oct 2026, all selling bonds. They are dynamic creative with 3 or 4 cards each and only the first card of each was saved, so every Wint Wealth image count and description is about first cards only; 7 of the 23 repeat another ad's image byte for byte (34 image ads on 27 distinct first cards). The view lists the ads the Library shows least, so they carry no sign of weight; yet the 7 it held were all in the 19 Nov all-ads view sorted by most impressions (ranks 2 to 27), so for these image ads neither order reads as weight. No Wint Wealth image ad in the sample started after 24 Oct. The top 30 line uses each brand's all-ads view sorted by impressions (19 Nov). Impressions are lifetime totals, so older ads are favoured; they are reach, not results. All 183 ads are written up.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on five days; the two samples differ in size and make-up (Stable Money 100 ads, Wint Wealth 94), so read shares, not counts. Stable Money: 100 of about 418 live ads (about 24%). 30 came from the video-only view sorted by impressions, highest first, and 3 more (all image ads) from the all-ads view sorted the same way, which showed 30 ads, 27 of them already held (both read 19 Nov 2026, days counted to 20 Nov); its image-only view sorted by impressions returned no ads in 3 tries, and the video view in default order (7 tries) and the all-ads view in default order (10 Dec) returned none. 30 more came from the all-ads view sorted by relevancy (read 11 Dec 2026), an order the Library does not explain: all 30 are videos started 1 to 10 Dec 2026, so they show what Stable Money started in December, not what it shows most. Six more views returned none (11 and 12 Dec): all ads and video by lowest impressions, video by relevancy, and image in default order, by relevancy and by lowest impressions. 29 more came from the image-and-meme view in the Library's default order (read 12 Dec 2026; it showed 30 of about 65, one already held): all 29 are image ads started 13 Jul to 18 Nov 2026 (days counted to 12 Dec), 16 selling the card, 8 FDs and 5 the RD, none bonds. So Stable Money's 32 image ads come from two orders: 3 from the impressions view (19 Nov) and 29 from the default order (12 Dec). Four more views returned none (12 Dec): the image-and-meme view by relevancy, by highest and by lowest impressions, and the all-ads view in default order. 8 more came from the all-ads view sorted by lowest impressions, fewest first (read 13 Dec 2026, days counted to 13 Dec; it returned none on 11 Dec): it showed 30 ads, 22 already held, and the 8 new ones are all videos started 13 Oct to 27 Nov 2026 (6 FD, 2 RD), so they are among the ads the Library shows least, not most. Wint Wealth: 94 of about 410 live ads (about 23%). 30 came from the all-ads view sorted by impressions, highest first (read 19 Nov 2026, days counted to 20 Nov); its video-only and image-only views sorted by impressions returned none (2 tries each), and its video view in default order (7 tries), its all-ads view in default order and by relevancy (11 Dec) and by lowest impressions (12 Dec), its video view by lowest impressions, its image view in default order, by relevancy and by lowest impressions, and its image-and-meme view in default order and by relevancy (12 Dec, after the video view below), and its image-and-meme view by highest impressions (13 Dec, which reported about 98 ads but listed none) returned none. 30 more came from the video-only view sorted by relevancy (read 12 Dec 2026, days counted to 12 Dec): all 30 are videos started 9 to 11 Dec 2026, so they show what Wint Wealth started in December, not what it shows most. 23 more came from the image-and-meme view sorted by lowest impressions, fewest first (read 13 Dec 2026, days counted to 13 Dec): it showed 30, 7 already held, and the 23 new ones are image ads started 15 May (one) and 16 Sep to 24 Oct 2026, all selling bonds. They are dynamic creative with 3 or 4 cards each and only the first card of each was saved, so every Wint Wealth image count and description is about first cards only; 7 of the 23 repeat another ad's image byte for byte (34 image ads on 27 distinct first cards). The view lists the ads the Library shows least, so they carry no sign of weight; yet the 7 it held were all in the 19 Nov all-ads view sorted by most impressions (ranks 2 to 27), so for these image ads neither order reads as weight. No Wint Wealth image ad in the sample started after 24 Oct. 11 more came from the all-ads view sorted by relevancy (read 13 Dec 2026, days counted to 13 Dec; the same view returned none on 11 Dec): it showed 30 ads, 19 already held (all videos started 9 to 11 Dec), and the 11 new ones are videos started 12 Dec 2026, ten more ads on older films and one new upload (a split-screen cut of the man's Rs 10,000 film), so they show what Wint Wealth started that day, not what it shows most. The top 30 line uses each brand's all-ads view sorted by impressions (19 Nov). Impressions are lifetime totals, so older ads are favoured; they are reach, not results. All 194 ads are written up.",
   "sample_order": "impressions",
-  "sample_short": "Library views by impressions (19 Nov), relevancy (11, 12 Dec), default order (12 Dec) and fewest impressions (13 Dec); about 24% and 21% of live ads",
+  "sample_short": "Library views by impressions (19 Nov), relevancy (11 to 13 Dec), default order (12 Dec) and fewest impressions (13 Dec); about 24% and 23% of live ads",
   "brands": {
    "A": {
     "name": "Stable Money",
@@ -27,10 +27,10 @@
    "B": {
     "name": "Wint Wealth",
     "dir": "research/wint-wealth",
-    "n": 83,
-    "n_video": 49,
+    "n": 94,
+    "n_video": 60,
     "n_image": 34,
-    "unique_videos": 24,
+    "unique_videos": 25,
     "unclear": {
      "video": 0,
      "image": 0
@@ -55,12 +55,12 @@
    "now_days": 30,
    "small_base": 10
   },
-  "unmeasured_note": "Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos.",
-  "days_note": "counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read 19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos and Wint Wealth's 23 image ads read that day.",
-  "snapshot_note": "Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and 12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos) and 13 Dec 2026 (Stable Money's 8 videos from its all-ads view and Wint Wealth's 23 image ads from its image-and-meme view, both sorted by lowest impressions); an ad read on 19 Nov keeps its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos. Scripts come from readings checked by hand against the captions; [?] marks a word that could not be made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit). Stable Money's 5 s RD card has no speech, so it shows no script and no words a minute. Wint Wealth's 23 image ads read 13 Dec are dynamic creative with 3 or 4 cards each, and only the first card of each was saved: every Wint Wealth image count and description is about first cards only.",
-  "order_note": "Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme view in the Library's default order; Stable Money's 8 videos read 13 Dec come from its all-ads view sorted by lowest impressions, fewest first, and Wint Wealth's 23 image ads read 13 Dec from its image-and-meme view sorted the same way, so both sets are among the ads each brand shows least; everything else comes from views sorted by impressions, highest first, read 19 Nov.",
+  "unmeasured_note": "Wint Wealth's 11 videos first started 9 to 11 Dec and its split-screen re-edit started 12 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 25 distinct videos.",
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read 19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos and Wint Wealth's 23 image ads and 11 video ads read that day.",
+  "snapshot_note": "Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and 12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos) and 13 Dec 2026 (Stable Money's 8 videos from its all-ads view and Wint Wealth's 23 image ads from its image-and-meme view, both sorted by lowest impressions, and Wint Wealth's 11 video ads started 12 Dec from its all-ads view sorted by relevancy); an ad read on 19 Nov keeps its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. Wint Wealth's 11 videos first started 9 to 11 Dec and its split-screen re-edit started 12 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 25 distinct videos. Scripts come from readings checked by hand against the captions; [?] marks a word that could not be made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit). Stable Money's 5 s RD card has no speech, so it shows no script and no words a minute. Wint Wealth's 23 image ads read 13 Dec are dynamic creative with 3 or 4 cards each, and only the first card of each was saved: every Wint Wealth image count and description is about first cards only.",
+  "order_note": "Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme view in the Library's default order; Stable Money's 8 videos read 13 Dec come from its all-ads view sorted by lowest impressions, fewest first, and Wint Wealth's 23 image ads read 13 Dec from its image-and-meme view sorted the same way, so both sets are among the ads each brand shows least; Wint Wealth's 11 video ads started 12 Dec come from its all-ads view sorted by relevancy (read 13 Dec), an order the Library does not explain; everything else comes from views sorted by impressions, highest first, read 19 Nov.",
   "order_method": "",
-  "doubtful_scripts": 99
+  "doubtful_scripts": 110
  },
  "rows": [
   {
@@ -87,11 +87,11 @@
     ]
    },
    "B": {
-    "n": 32,
-    "share": 0.6531,
+    "n": 41,
+    "share": 0.6833,
     "ideas": 11,
-    "median_days": 3.0,
-    "versions": 55,
+    "median_days": 2,
+    "versions": 81,
     "founder": 0,
     "ad_ids": [
      "1452959666055721",
@@ -121,16 +121,25 @@
      "2378374249616807",
      "2259099091689631",
      "2409958773095222",
+     "1326456572999237",
+     "2205555246743017",
+     "1180241311631352",
+     "921760527631652",
+     "1185369574279113",
+     "1207810205510158",
      "1178613091412203",
      "2106648713389088",
      "2222835171962184",
      "1690828056119849",
-     "28942695338741891"
+     "28942695338741891",
+     "2894139480970567",
+     "1477333597943340",
+     "3016852571981271"
     ]
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.25,
+   "ratio": 1.2,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -161,11 +170,11 @@
     ]
    },
    "B": {
-    "n": 14,
-    "share": 0.2857,
+    "n": 16,
+    "share": 0.2667,
     "ideas": 6,
     "median_days": 3.0,
-    "versions": 23,
+    "versions": 29,
     "founder": 0,
     "ad_ids": [
      "1042794292127507",
@@ -181,7 +190,9 @@
      "2707367999779364",
      "2461878131218956",
      "1116168614815630",
-     "1472340687800411"
+     "1472340687800411",
+     "1198770816054473",
+     "2538825116648041"
     ]
    },
    "status": "only_B",
@@ -246,7 +257,7 @@
    },
    "B": {
     "n": 3,
-    "share": 0.0612,
+    "share": 0.05,
     "ideas": 2,
     "median_days": 44,
     "versions": 6,
@@ -468,11 +479,11 @@
     ]
    },
    "B": {
-    "n": 32,
-    "share": 0.6531,
+    "n": 41,
+    "share": 0.6833,
     "ideas": 11,
-    "median_days": 3.0,
-    "versions": 55,
+    "median_days": 2,
+    "versions": 81,
     "founder": 0,
     "ad_ids": [
      "1452959666055721",
@@ -502,16 +513,25 @@
      "2378374249616807",
      "2259099091689631",
      "2409958773095222",
+     "1326456572999237",
+     "2205555246743017",
+     "1180241311631352",
+     "921760527631652",
+     "1185369574279113",
+     "1207810205510158",
      "1178613091412203",
      "2106648713389088",
      "2222835171962184",
      "1690828056119849",
-     "28942695338741891"
+     "28942695338741891",
+     "2894139480970567",
+     "1477333597943340",
+     "3016852571981271"
     ]
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.03,
+   "ratio": 1.08,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -563,11 +583,11 @@
     ]
    },
    "B": {
-    "n": 14,
-    "share": 0.2857,
+    "n": 16,
+    "share": 0.2667,
     "ideas": 6,
     "median_days": 3.0,
-    "versions": 23,
+    "versions": 29,
     "founder": 0,
     "ad_ids": [
      "1042794292127507",
@@ -583,12 +603,14 @@
      "2707367999779364",
      "2461878131218956",
      "1116168614815630",
-     "1472340687800411"
+     "1472340687800411",
+     "1198770816054473",
+     "2538825116648041"
     ]
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.18,
+   "ratio": 1.27,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -652,7 +674,7 @@
    },
    "B": {
     "n": 3,
-    "share": 0.0612,
+    "share": 0.05,
     "ideas": 2,
     "median_days": 44,
     "versions": 6,
@@ -875,8 +897,8 @@
     "ideas": 5
    },
    "B": {
-    "n": 83,
-    "n_video": 49,
+    "n": 94,
+    "n_video": 60,
     "n_image": 34,
     "ideas": 40
    }
@@ -891,7 +913,7 @@
     "bonds": 11
    },
    "B": {
-    "bonds": 83
+    "bonds": 94
    }
   },
   "labels": {
@@ -934,7 +956,7 @@
    "B": [
     {
      "key": "bonds",
-     "claim": "\"9-12% fixed returns: Start with ₹1000\" in the title, but the FAQ (13 Dec) says \"as low as ₹10,000\", so the site gives two minimums; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; no single 11% rate, bond name or rating on the pages read",
+     "claim": "\"9-12% fixed returns: Start with ₹1000\" in the title, but the FAQ (13 Dec) says \"as low as ₹10,000\", so the site gives two minimums; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; the page text names no single bond, but its bond list (13 Dec) shows two A-rated Navi Finserv bonds at 11% with monthly interest, 49 days and 5 months left, none 22 months; the broker is now \"Wint Securities Private Limited (Formerly known as Fourdegreewater Services Private Limited)\"",
      "url": "https://www.wintwealth.com/"
     },
     {
@@ -2174,7 +2196,7 @@
   },
   "B": {
    "all": {
-    "n": 83,
+    "n": 94,
     "ideas_total": 40,
     "top": [
      {
@@ -2201,6 +2223,61 @@
        "1302346611958754",
        "2284787195706926",
        "2597091097460967"
+      ]
+     },
+     {
+      "n": 7,
+      "versions": 14,
+      "longest_days": 3,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 10.6,
+      "lead_ad": "1557043622929718",
+      "rows": {
+       "V2": 7
+      },
+      "media": {
+       "video": 7
+      },
+      "idea": "WW-c29",
+      "ad_ids": [
+       "1557043622929718",
+       "2685379238631968",
+       "2069579327779808",
+       "1693399985812517",
+       "4648607855465510",
+       "1833693687960470",
+       "1198770816054473"
+      ]
+     },
+     {
+      "n": 6,
+      "versions": 14,
+      "longest_days": 15,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 10.5,
+      "lead_ad": "1122130514055415",
+      "rows": {
+       "V1": 6
+      },
+      "media": {
+       "video": 6
+      },
+      "idea": "WW-c11",
+      "ad_ids": [
+       "1122130514055415",
+       "2205555246743017",
+       "2222835171962184",
+       "2894139480970567",
+       "1477333597943340",
+       "3016852571981271"
       ]
      },
      {
@@ -2256,57 +2333,13 @@
        "28133518736321882",
        "1822092442159366"
       ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 212,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 8.07,
-      "lead_ad": "950483237878001",
-      "rows": {
-       "I2": 1
-      },
-      "media": {
-       "image": 1
-      },
-      "idea": "WW-c40",
-      "ad_ids": [
-       "950483237878001"
-      ]
-     },
-     {
-      "n": 1,
-      "versions": 2,
-      "longest_days": 193,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 7.93,
-      "lead_ad": "1452959666055721",
-      "rows": {
-       "V1": 1
-      },
-      "media": {
-       "video": 1
-      },
-      "idea": "WW-c08",
-      "ad_ids": [
-       "1452959666055721"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.0602,
-     "top3": 0.2048,
+     "top1": 0.0532,
+     "top3": 0.1915,
      "top1_n": 5,
-     "top3_n": 17
+     "top3_n": 18
     },
     "series": [
      {
@@ -2365,28 +2398,28 @@
        "1642456104162744",
        "2402074240326667"
       ],
-      "share": 0.4096
+      "share": 0.3617
      },
      {
-      "n": 20,
-      "versions": 34,
+      "n": 26,
+      "versions": 49,
       "longest_days": 44,
       "products": [
        "bonds"
       ],
       "cities": 0,
       "ideas": 7,
-      "score": 28.47,
+      "score": 38.97,
       "lead_ad": "26996845726680317",
       "rows": {
-       "V1": 19,
+       "V1": 25,
        "V2": 1
       },
       "media": {
-       "video": 20
+       "video": 26
       },
       "name": "Second source of income",
-      "note": "The promise in seven ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa, and from 9 Dec the same Rs 10,000 script spoken by a man and a woman's selfie that opens on Rs 10,000.",
+      "note": "The promise in seven ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa, and from 9 Dec the same Rs 10,000 script spoken by a man and a woman's selfie that opens on Rs 10,000. The sofa couple runs on 6 ads, four of them started 12 Dec on one ad text.",
       "ad_ids": [
        "1139217318446573",
        "1953272729391464",
@@ -2406,32 +2439,38 @@
        "2259099091689631",
        "2409958773095222",
        "2928029234264890",
+       "1180241311631352",
+       "1477333597943340",
        "2106648713389088",
-       "2222835171962184"
+       "2205555246743017",
+       "2222835171962184",
+       "2894139480970567",
+       "3016852571981271",
+       "921760527631652"
       ],
-      "share": 0.241
+      "share": 0.2766
      },
      {
-      "n": 18,
-      "versions": 35,
+      "n": 24,
+      "versions": 48,
       "longest_days": 44,
       "products": [
        "bonds"
       ],
       "cities": 0,
       "ideas": 6,
-      "score": 27.97,
+      "score": 37.47,
       "lead_ad": "1577736273613796",
       "rows": {
-       "V1": 13,
+       "V1": 18,
        "V4": 1,
-       "V2": 4
+       "V2": 5
       },
       "media": {
-       "video": 18
+       "video": 24
       },
       "name": "\"Only 10% of Indians know bonds\"",
-      "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in five ideas and spoken with no source in the sofa-couple film.",
+      "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in five ideas (not in the saved frames of the 12 Dec split-screen re-edit) and spoken with no source in the sofa-couple film, now 6 ads.",
       "ad_ids": [
        "1139217318446573",
        "1577736273613796",
@@ -2450,27 +2489,33 @@
        "2461878131218956",
        "2707367999779364",
        "2928029234264890",
-       "2222835171962184"
+       "1180241311631352",
+       "1477333597943340",
+       "2205555246743017",
+       "2222835171962184",
+       "2538825116648041",
+       "2894139480970567",
+       "3016852571981271"
       ],
-      "share": 0.2169
+      "share": 0.2553
      },
      {
-      "n": 18,
-      "versions": 29,
+      "n": 21,
+      "versions": 38,
       "longest_days": 44,
       "products": [
        "bonds"
       ],
       "cities": 0,
       "ideas": 9,
-      "score": 24.97,
+      "score": 30.97,
       "lead_ad": "2556193758207208",
       "rows": {
        "V2": 3,
-       "V1": 15
+       "V1": 18
       },
       "media": {
-       "video": 18
+       "video": 21
       },
       "name": "Sell any time or easy exit",
       "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer. One image card, started 15 May, also puts Sell Anytime in a table; the write-up keeps that card out of this series, which holds films only.",
@@ -2490,31 +2535,34 @@
        "2318170695629754",
        "2378374249616807",
        "1178613091412203",
+       "1185369574279113",
+       "1207810205510158",
        "1690828056119849",
        "2106648713389088",
-       "28942695338741891"
+       "28942695338741891",
+       "921760527631652"
       ],
-      "share": 0.2169
+      "share": 0.2234
      },
      {
-      "n": 10,
-      "versions": 17,
+      "n": 11,
+      "versions": 21,
       "longest_days": 36,
       "products": [
        "bonds"
       ],
       "cities": 0,
       "ideas": 2,
-      "score": 14.7,
+      "score": 17.2,
       "lead_ad": "1608750657392609",
       "rows": {
-       "V1": 10
+       "V1": 11
       },
       "media": {
-       "video": 10
+       "video": 11
       },
       "name": "Rs 10,000 second-income script, two presenters",
-      "note": "One script (\"10,000 rupiye se second source of income kaise banate hain?\") told by a woman drawing in a notebook (6 ads) and, from 9 Dec 2026, line for line by a man at a desk (4 ads on two uploads of the same footage).",
+      "note": "One script (\"10,000 rupiye se second source of income kaise banate hain?\") told by a woman drawing in a notebook (6 ads) and, from 9 Dec 2026, line for line by a man at a desk (5 ads: 4 on two uploads of the same footage, and from 12 Dec one split-screen re-edit whose foot strip names a 22-month Navi Finserv bond).",
       "ad_ids": [
        "1065702466447240",
        "1608750657392609",
@@ -2525,9 +2573,42 @@
        "29645655915093002",
        "3340963756109879",
        "2409958773095222",
-       "2928029234264890"
+       "2928029234264890",
+       "1180241311631352"
       ],
-      "share": 0.1205
+      "share": 0.117
+     },
+     {
+      "n": 9,
+      "versions": 16,
+      "longest_days": 2,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 12.57,
+      "lead_ad": "1632922038037727",
+      "rows": {
+       "V1": 9
+      },
+      "media": {
+       "video": 9
+      },
+      "name": "Outdoor selfie, two openers",
+      "note": "One man, one outdoor set and one back half (a bond can be sold or traded on Wint Wealth), opened two ways from 10 Dec: a locked 12-month worry (5 ads) and a torn bond, 7 months before maturity (4 ads).",
+      "ad_ids": [
+       "1632922038037727",
+       "1948479789839633",
+       "2318170695629754",
+       "2378374249616807",
+       "1178613091412203",
+       "1185369574279113",
+       "1207810205510158",
+       "1690828056119849",
+       "28942695338741891"
+      ],
+      "share": 0.0957
      },
      {
       "n": 5,
@@ -2555,42 +2636,12 @@
        "2284787195706926",
        "2597091097460967"
       ],
-      "share": 0.0602
-     },
-     {
-      "n": 7,
-      "versions": 10,
-      "longest_days": 2,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 2,
-      "score": 8.57,
-      "lead_ad": "1632922038037727",
-      "rows": {
-       "V1": 7
-      },
-      "media": {
-       "video": 7
-      },
-      "name": "Outdoor selfie, two openers",
-      "note": "One man, one outdoor set and one back half (a bond can be sold or traded on Wint Wealth), opened two ways from 10 Dec: a locked 12-month worry (4 ads) and a torn bond, 7 months before maturity (3 ads).",
-      "ad_ids": [
-       "1632922038037727",
-       "1948479789839633",
-       "2318170695629754",
-       "2378374249616807",
-       "1178613091412203",
-       "1690828056119849",
-       "28942695338741891"
-      ],
-      "share": 0.0843
+      "share": 0.0532
      }
     ]
    },
    "focus": {
-    "n": 83,
+    "n": 94,
     "ideas_total": 40,
     "top": [
      {
@@ -2617,6 +2668,61 @@
        "1302346611958754",
        "2284787195706926",
        "2597091097460967"
+      ]
+     },
+     {
+      "n": 7,
+      "versions": 14,
+      "longest_days": 3,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 10.6,
+      "lead_ad": "1557043622929718",
+      "rows": {
+       "V2": 7
+      },
+      "media": {
+       "video": 7
+      },
+      "idea": "WW-c29",
+      "ad_ids": [
+       "1557043622929718",
+       "2685379238631968",
+       "2069579327779808",
+       "1693399985812517",
+       "4648607855465510",
+       "1833693687960470",
+       "1198770816054473"
+      ]
+     },
+     {
+      "n": 6,
+      "versions": 14,
+      "longest_days": 15,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 10.5,
+      "lead_ad": "1122130514055415",
+      "rows": {
+       "V1": 6
+      },
+      "media": {
+       "video": 6
+      },
+      "idea": "WW-c11",
+      "ad_ids": [
+       "1122130514055415",
+       "2205555246743017",
+       "2222835171962184",
+       "2894139480970567",
+       "1477333597943340",
+       "3016852571981271"
       ]
      },
      {
@@ -2672,57 +2778,13 @@
        "28133518736321882",
        "1822092442159366"
       ]
-     },
-     {
-      "n": 1,
-      "versions": 1,
-      "longest_days": 212,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 8.07,
-      "lead_ad": "950483237878001",
-      "rows": {
-       "I2": 1
-      },
-      "media": {
-       "image": 1
-      },
-      "idea": "WW-c40",
-      "ad_ids": [
-       "950483237878001"
-      ]
-     },
-     {
-      "n": 1,
-      "versions": 2,
-      "longest_days": 193,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 7.93,
-      "lead_ad": "1452959666055721",
-      "rows": {
-       "V1": 1
-      },
-      "media": {
-       "video": 1
-      },
-      "idea": "WW-c08",
-      "ad_ids": [
-       "1452959666055721"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.0602,
-     "top3": 0.2048,
+     "top1": 0.0532,
+     "top3": 0.1915,
      "top1_n": 5,
-     "top3_n": 17
+     "top3_n": 18
     },
     "series": [
      {
@@ -2781,28 +2843,28 @@
        "1642456104162744",
        "2402074240326667"
       ],
-      "share": 0.4096
+      "share": 0.3617
      },
      {
-      "n": 20,
-      "versions": 34,
+      "n": 26,
+      "versions": 49,
       "longest_days": 44,
       "products": [
        "bonds"
       ],
       "cities": 0,
       "ideas": 7,
-      "score": 28.47,
+      "score": 38.97,
       "lead_ad": "26996845726680317",
       "rows": {
-       "V1": 19,
+       "V1": 25,
        "V2": 1
       },
       "media": {
-       "video": 20
+       "video": 26
       },
       "name": "Second source of income",
-      "note": "The promise in seven ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa, and from 9 Dec the same Rs 10,000 script spoken by a man and a woman's selfie that opens on Rs 10,000.",
+      "note": "The promise in seven ideas: a creator's kitchen skit, three reasons, two men on split screen, the woman who draws it out from Rs 10,000, a couple on a sofa, and from 9 Dec the same Rs 10,000 script spoken by a man and a woman's selfie that opens on Rs 10,000. The sofa couple runs on 6 ads, four of them started 12 Dec on one ad text.",
       "ad_ids": [
        "1139217318446573",
        "1953272729391464",
@@ -2822,32 +2884,38 @@
        "2259099091689631",
        "2409958773095222",
        "2928029234264890",
+       "1180241311631352",
+       "1477333597943340",
        "2106648713389088",
-       "2222835171962184"
+       "2205555246743017",
+       "2222835171962184",
+       "2894139480970567",
+       "3016852571981271",
+       "921760527631652"
       ],
-      "share": 0.241
+      "share": 0.2766
      },
      {
-      "n": 18,
-      "versions": 35,
+      "n": 24,
+      "versions": 48,
       "longest_days": 44,
       "products": [
        "bonds"
       ],
       "cities": 0,
       "ideas": 6,
-      "score": 27.97,
+      "score": 37.47,
       "lead_ad": "1577736273613796",
       "rows": {
-       "V1": 13,
+       "V1": 18,
        "V4": 1,
-       "V2": 4
+       "V2": 5
       },
       "media": {
-       "video": 18
+       "video": 24
       },
       "name": "\"Only 10% of Indians know bonds\"",
-      "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in five ideas and spoken with no source in the sofa-couple film.",
+      "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in five ideas (not in the saved frames of the 12 Dec split-screen re-edit) and spoken with no source in the sofa-couple film, now 6 ads.",
       "ad_ids": [
        "1139217318446573",
        "1577736273613796",
@@ -2866,27 +2934,33 @@
        "2461878131218956",
        "2707367999779364",
        "2928029234264890",
-       "2222835171962184"
+       "1180241311631352",
+       "1477333597943340",
+       "2205555246743017",
+       "2222835171962184",
+       "2538825116648041",
+       "2894139480970567",
+       "3016852571981271"
       ],
-      "share": 0.2169
+      "share": 0.2553
      },
      {
-      "n": 18,
-      "versions": 29,
+      "n": 21,
+      "versions": 38,
       "longest_days": 44,
       "products": [
        "bonds"
       ],
       "cities": 0,
       "ideas": 9,
-      "score": 24.97,
+      "score": 30.97,
       "lead_ad": "2556193758207208",
       "rows": {
        "V2": 3,
-       "V1": 15
+       "V1": 18
       },
       "media": {
-       "video": 18
+       "video": 21
       },
       "name": "Sell any time or easy exit",
       "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer. One image card, started 15 May, also puts Sell Anytime in a table; the write-up keeps that card out of this series, which holds films only.",
@@ -2906,31 +2980,34 @@
        "2318170695629754",
        "2378374249616807",
        "1178613091412203",
+       "1185369574279113",
+       "1207810205510158",
        "1690828056119849",
        "2106648713389088",
-       "28942695338741891"
+       "28942695338741891",
+       "921760527631652"
       ],
-      "share": 0.2169
+      "share": 0.2234
      },
      {
-      "n": 10,
-      "versions": 17,
+      "n": 11,
+      "versions": 21,
       "longest_days": 36,
       "products": [
        "bonds"
       ],
       "cities": 0,
       "ideas": 2,
-      "score": 14.7,
+      "score": 17.2,
       "lead_ad": "1608750657392609",
       "rows": {
-       "V1": 10
+       "V1": 11
       },
       "media": {
-       "video": 10
+       "video": 11
       },
       "name": "Rs 10,000 second-income script, two presenters",
-      "note": "One script (\"10,000 rupiye se second source of income kaise banate hain?\") told by a woman drawing in a notebook (6 ads) and, from 9 Dec 2026, line for line by a man at a desk (4 ads on two uploads of the same footage).",
+      "note": "One script (\"10,000 rupiye se second source of income kaise banate hain?\") told by a woman drawing in a notebook (6 ads) and, from 9 Dec 2026, line for line by a man at a desk (5 ads: 4 on two uploads of the same footage, and from 12 Dec one split-screen re-edit whose foot strip names a 22-month Navi Finserv bond).",
       "ad_ids": [
        "1065702466447240",
        "1608750657392609",
@@ -2941,9 +3018,42 @@
        "29645655915093002",
        "3340963756109879",
        "2409958773095222",
-       "2928029234264890"
+       "2928029234264890",
+       "1180241311631352"
       ],
-      "share": 0.1205
+      "share": 0.117
+     },
+     {
+      "n": 9,
+      "versions": 16,
+      "longest_days": 2,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 2,
+      "score": 12.57,
+      "lead_ad": "1632922038037727",
+      "rows": {
+       "V1": 9
+      },
+      "media": {
+       "video": 9
+      },
+      "name": "Outdoor selfie, two openers",
+      "note": "One man, one outdoor set and one back half (a bond can be sold or traded on Wint Wealth), opened two ways from 10 Dec: a locked 12-month worry (5 ads) and a torn bond, 7 months before maturity (4 ads).",
+      "ad_ids": [
+       "1632922038037727",
+       "1948479789839633",
+       "2318170695629754",
+       "2378374249616807",
+       "1178613091412203",
+       "1185369574279113",
+       "1207810205510158",
+       "1690828056119849",
+       "28942695338741891"
+      ],
+      "share": 0.0957
      },
      {
       "n": 5,
@@ -2971,37 +3081,7 @@
        "2284787195706926",
        "2597091097460967"
       ],
-      "share": 0.0602
-     },
-     {
-      "n": 7,
-      "versions": 10,
-      "longest_days": 2,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 2,
-      "score": 8.57,
-      "lead_ad": "1632922038037727",
-      "rows": {
-       "V1": 7
-      },
-      "media": {
-       "video": 7
-      },
-      "name": "Outdoor selfie, two openers",
-      "note": "One man, one outdoor set and one back half (a bond can be sold or traded on Wint Wealth), opened two ways from 10 Dec: a locked 12-month worry (4 ads) and a torn bond, 7 months before maturity (3 ads).",
-      "ad_ids": [
-       "1632922038037727",
-       "1948479789839633",
-       "2318170695629754",
-       "2378374249616807",
-       "1178613091412203",
-       "1690828056119849",
-       "28942695338741891"
-      ],
-      "share": 0.0843
+      "share": 0.0532
      }
     ]
    },
@@ -3185,8 +3265,19 @@
    }
   },
   "B": {
-   "n": 31,
+   "n": 42,
    "ad_ids": [
+    "1180241311631352",
+    "1326456572999237",
+    "1198770816054473",
+    "921760527631652",
+    "2538825116648041",
+    "1185369574279113",
+    "1207810205510158",
+    "2205555246743017",
+    "2894139480970567",
+    "1477333597943340",
+    "3016852571981271",
     "2222835171962184",
     "1690828056119849",
     "1178613091412203",
@@ -3220,8 +3311,8 @@
     "1122130514055415"
    ],
    "by_row": {
-    "V1": 21,
-    "V2": 10
+    "V1": 30,
+    "V2": 12
    }
   }
  },
@@ -3241,7 +3332,7 @@
    "2026-09": 4,
    "2026-10": 46,
    "2026-11": 1,
-   "2026-12": 30
+   "2026-12": 41
   }
  },
  "creatives": {
@@ -3254,10 +3345,10 @@
    "images": 27
   },
   "B": {
-   "ads": 83,
-   "versions": 137,
-   "video_ads": 49,
-   "videos": 24,
+   "ads": 94,
+   "versions": 169,
+   "video_ads": 60,
+   "videos": 25,
    "image_ads": 34,
    "images": 27
   }
@@ -3583,8 +3674,8 @@
    },
    {
     "from": "2026-12-09",
-    "to": "2026-12-11",
-    "n": 30,
+    "to": "2026-12-12",
+    "n": 41,
     "ad_ids": [
      "1192262223238986",
      "1557043622929718",
@@ -3615,14 +3706,25 @@
      "1690828056119849",
      "2106648713389088",
      "2222835171962184",
-     "28942695338741891"
+     "28942695338741891",
+     "1180241311631352",
+     "1185369574279113",
+     "1198770816054473",
+     "1207810205510158",
+     "1326456572999237",
+     "1477333597943340",
+     "2205555246743017",
+     "2538825116648041",
+     "2894139480970567",
+     "3016852571981271",
+     "921760527631652"
     ],
     "peak": [
      "2026-12-09",
      14
     ],
     "products": {
-     "bonds": 30
+     "bonds": 41
     }
    }
   ]
@@ -3652,9 +3754,9 @@
    },
    "B": {
     "video": {
-     "story_open": 25,
-     "question": 10,
-     "problem": 8,
+     "story_open": 33,
+     "question": 11,
+     "problem": 10,
      "callout": 4,
      "number_claim": 2
     },
@@ -3674,8 +3776,8 @@
     "discount": 1
    },
    "B": {
-    "rate_return": 70,
-    "none": 13
+    "rate_return": 80,
+    "none": 14
    }
   },
   "angle": {
@@ -3687,11 +3789,11 @@
     "convenience_speed": 2
    },
    "B": {
-    "outcome": 34,
-    "feature": 24,
-    "convenience_speed": 8,
-    "price_value": 8,
-    "unclear": 7,
+    "outcome": 36,
+    "feature": 28,
+    "convenience_speed": 10,
+    "price_value": 10,
+    "unclear": 8,
     "trust_safety": 2
    }
   },
@@ -3701,8 +3803,8 @@
     "english": 34
    },
    "B": {
-    "english": 42,
-    "hinglish": 41
+    "hinglish": 47,
+    "english": 47
    }
   },
   "production": {
@@ -3715,9 +3817,9 @@
     "animation_craft": 1
    },
    "B": {
-    "phone_lofi": 40,
+    "phone_lofi": 50,
     "designed_static": 33,
-    "high_film": 6,
+    "high_film": 7,
     "animation_craft": 3,
     "ai_or_stock": 1
    }
@@ -3731,10 +3833,10 @@
     "customer": 3
    },
    "B": {
+    "presenter": 38,
     "none": 36,
-    "presenter": 32,
-    "actor_model": 9,
-    "customer": 4,
+    "actor_model": 10,
+    "customer": 8,
     "creator": 2
    }
   },
@@ -3743,7 +3845,7 @@
     "app": 100
    },
    "B": {
-    "app": 83
+    "app": 94
    }
   },
   "deadline": {
@@ -4012,133 +4114,115 @@
   ],
   "B": [
    {
-    "ad_id": "1608750657392609",
-    "row": "V1",
-    "idea": "WW-c10",
-    "score": 9.7,
+    "ad_id": "1557043622929718",
+    "row": "V2",
+    "idea": "WW-c29",
+    "score": 10.6,
     "why": "",
     "frames": [
      {
       "t": 0,
-      "still": "videos/2378355306351298/still00_0s.jpg",
-      "spoken": "(doubtful) 10,000 rs se kaise second source of income banate [?] hain? Chalo woh sikhati hoon.",
+      "still": "videos/4499799726899001/still00_0s.jpg",
+      "spoken": "(doubtful) Phone kaan par rakhne ke ek second baad haath se neeche le lena [?]",
       "spoken_repeat": false
      },
      {
       "t": 0.5,
-      "still": "videos/2378355306351298/still01_0.5s.jpg",
-      "spoken": "(doubtful) 10,000 rs se kaise second source of income banate [?] hain? Chalo woh sikhati hoon.",
+      "still": "videos/4499799726899001/still01_0.5s.jpg",
+      "spoken": "(doubtful) Phone kaan par rakhne ke ek second baad haath se neeche le lena [?]",
       "spoken_repeat": true
      },
      {
       "t": 1,
-      "still": "videos/2378355306351298/still02_1s.jpg",
-      "spoken": "(doubtful) 10,000 rs se kaise second source of income banate [?] hain? Chalo woh sikhati hoon.",
+      "still": "videos/4499799726899001/still02_1s.jpg",
+      "spoken": "(doubtful) Phone kaan par rakhne ke ek second baad haath se neeche le lena [?]",
       "spoken_repeat": true
      },
      {
       "t": 2,
-      "still": "videos/2378355306351298/still03_2s.jpg",
-      "spoken": "(doubtful) 10,000 rs se kaise second source of income banate [?] hain? Chalo woh sikhati hoon.",
+      "still": "videos/4499799726899001/still03_2s.jpg",
+      "spoken": "(doubtful) Phone kaan par rakhne ke ek second baad haath se neeche le lena [?]",
       "spoken_repeat": true
      },
      {
       "t": 3,
-      "still": "videos/2378355306351298/still04_3s.jpg",
-      "spoken": "(doubtful) 10,000 rs se kaise second source of income banate [?] hain? Chalo woh sikhati hoon.",
-      "spoken_repeat": true
-     },
-     {
-      "t": 5.9,
-      "still": "videos/2378355306351298/still05_5.9s.jpg",
-      "spoken": "And yeh baat 10% Indians ko hi pata hai.",
+      "still": "videos/4499799726899001/still04_3s.jpg",
+      "spoken": "(doubtful) Aur phir se [?] kar dena",
       "spoken_repeat": false
      },
      {
-      "t": 41.9,
-      "still": "videos/2378355306351298/still06_41.9s.jpg",
-      "spoken": "Main bonds ke liye Wint Wealth app use karti hoon, yeh ek SEBI registered broker hai.",
-      "spoken_repeat": false
-     },
-     {
-      "t": 45.4,
-      "still": "videos/2378355306351298/still07_45.4s.jpg",
-      "spoken": "(doubtful) Aur yahan 3 lakh se zyada investors hain [?]",
-      "spoken_repeat": false
-     },
-     {
-      "t": 47.7,
-      "still": "videos/2378355306351298/still08_47.7s.jpg",
+      "t": 4.4,
+      "still": "videos/4499799726899001/still05_4.4s.jpg",
       "spoken": "",
       "spoken_repeat": false
      },
      {
-      "t": 52.4,
-      "still": "videos/2378355306351298/still09_52.4s.jpg",
-      "spoken": "Toh agar aap bhi side income earn karna chahte hain, uske liye aap sirf 10,000 se start kar sakte hain.",
+      "t": 9.1,
+      "still": "../compare/stable-money-vs-wint-wealth/redacted/4499799726899001_still06_9.1s.jpg",
+      "spoken": "(doubtful) Ab aap mujhse poochna ki aap Wint mein kaise invest karte ho [?]",
       "spoken_repeat": false
      },
      {
-      "t": 58.3,
-      "still": "videos/2378355306351298/still10_58.3s.jpg",
-      "spoken": "Fixed returns do not constitute guaranteed or assured returns. Investments in ... debt instruments are subject to credit risks, market risks and default risks, including delay and/or default in payment. Read all the offer related documents carefully.",
+      "t": 17.9,
+      "still": "videos/4499799726899001/still07_17.9s.jpg",
+      "spoken": "[speech not recovered]",
       "spoken_repeat": false
      },
      {
-      "t": 67.7,
-      "still": "videos/2378355306351298/still11_67.7s.jpg",
+      "t": 22.9,
+      "still": "videos/4499799726899001/still08_22.9s.jpg",
+      "spoken": "",
+      "spoken_repeat": false
+     },
+     {
+      "t": 29.2,
+      "still": "videos/4499799726899001/still09_29.2s.jpg",
       "spoken": "",
       "spoken_repeat": false
      }
     ]
    },
    {
-    "ad_id": "1452959666055721",
+    "ad_id": "1122130514055415",
     "row": "V1",
-    "idea": "WW-c08",
-    "score": 7.93,
+    "idea": "WW-c11",
+    "score": 10.5,
     "why": "",
     "frames": [
      {
       "t": 0,
-      "still": "videos/17958057075116488/still00_0s.jpg",
-      "spoken": "(doubtful) Ek brand hai jo mere paas aayi tha ki, bhai aap ek paid post karna [?]",
+      "still": "videos/2553317288476600/still00_0s.jpg",
+      "spoken": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
       "spoken_repeat": false
      },
      {
       "t": 0.5,
-      "still": "videos/17958057075116488/still01_0.5s.jpg",
-      "spoken": "(doubtful) Ek brand hai jo mere paas aayi tha ki, bhai aap ek paid post karna [?]",
+      "still": "videos/2553317288476600/still01_0.5s.jpg",
+      "spoken": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
       "spoken_repeat": true
      },
      {
       "t": 1,
-      "still": "videos/17958057075116488/still02_1s.jpg",
-      "spoken": "(doubtful) Ek brand hai jo mere paas aayi tha ki, bhai aap ek paid post karna [?]",
+      "still": "videos/2553317288476600/still02_1s.jpg",
+      "spoken": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
       "spoken_repeat": true
      },
      {
       "t": 2,
-      "still": "videos/17958057075116488/still03_2s.jpg",
-      "spoken": "(doubtful) Ek brand hai jo mere paas aayi tha ki, bhai aap ek paid post karna [?]",
+      "still": "videos/2553317288476600/still03_2s.jpg",
+      "spoken": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
       "spoken_repeat": true
      },
      {
       "t": 3,
-      "still": "videos/17958057075116488/still04_3s.jpg",
-      "spoken": "(doubtful) Ek brand hai jo mere paas aayi tha ki, bhai aap ek paid post karna [?]",
+      "still": "videos/2553317288476600/still04_3s.jpg",
+      "spoken": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
       "spoken_repeat": true
      },
      {
-      "t": 100.7,
-      "still": "videos/17958057075116488/still05_100.7s.jpg",
-      "spoken": "",
-      "spoken_repeat": false
-     },
-     {
-      "t": 110.7,
-      "still": "videos/17958057075116488/still06_110.7s.jpg",
-      "spoken": "...securities/securitised debt instruments are subject to credit risks, market risks and default risks, including delay and/or default in payment. Read all the offer related documents carefully.",
+      "t": 43.2,
+      "still": "videos/2553317288476600/still05_43.2s.jpg",
+      "spoken": "So if you are someone looking for monthly interest, check Wint Wealth now.",
       "spoken_repeat": false
      }
     ]
@@ -10599,7 +10683,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances. And the surprising part, only 10% of Indians know about it. This investment gives us 11% fixed returns a year, which comes into account every month. Look, when you start a family, you have more financial responsibilities, so it makes sense to have an investment in your portfolio that gives you some money every month. And that's why we invested in bonds on Wint Wealth. Talking about Wint Wealth, it's a SEBI registered broker with over 3 lakh investors. And the best part according to me is that Wint Wealth [puts?] 2% of their money in all the bonds [?], so they have skin in the game. And these bonds are backed by assets. So if you are someone looking for monthly interest, check Wint Wealth now. ...all the offer related documents carefully.",
    "asset": "2553317288476600",
    "sample_views": {
-    "video": 1
+    "video": 1,
+    "all": 20
    },
    "product_key": "bonds",
    "city": null
@@ -10651,7 +10736,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech bhi sakte hain, aap basically usko trade bhi kar sakte hain. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% annual return dene wali Muthoot jaisi companies ke options ab bane hain [?], jismein aap kam [?] paise daal kar bhi invest kar sakte ho. Wint Wealth, jo SEBI registered broker hai, jahan 3 lakh se zyada investors hain. Meri nazar mein personally, bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye. [risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]",
    "asset": "1897754734731148",
    "sample_views": {
-    "video": 2
+    "video": 2,
+    "all": 11
    },
    "product_key": "bonds",
    "city": null
@@ -10703,7 +10789,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech bhi sakte hain, aap basically usko trade bhi kar sakte hain. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% annual return dene wali Muthoot jaisi companies ke options ab bane hain [?], jismein aap kam [?] paise daal kar bhi invest kar sakte ho. Wint Wealth, jo SEBI registered broker hai, jahan 3 lakh se zyada investors hain. Meri nazar mein personally, bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye. [risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]",
    "asset": "1897754734731148",
    "sample_views": {
-    "video": 3
+    "video": 3,
+    "all": 12
    },
    "product_key": "bonds",
    "city": null
@@ -10753,7 +10840,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Logon ko bonds ki sabse badi confusion hoti hai: ek baar apne bond liya, 12 mahine ke liye, matlab aapne basically kisi ko paise karz pe de diye [?]. Woh paisa 12 mahine baad aayega, aur 12 mahine tak agar aapko paise chahiye toh wapas nahi milte [?]. Yeh hai sabse badi galatfehmi [?]. Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech sakte hain, kisi aur ko de sakte hain, aap basically usko trade bhi kar sakte hain. Main yeh isliye bata raha hoon ki logon ko lagta hai ek baar bond le liya toh phans gaye [?], jab tak bond mature nahi hota, kuch bhi zaroorat pad jaye toh bhi paise wapas nahi milne wale. Lekin aisa nahi hai. Bonds ko behtar [?] banane ke liye kuch kadam uthaaye gaye hain ki bonds easily tradable ban sakein. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, uski jagah ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% tak ki annual return dene wali Muthoot jaisi companies ke options aaj kal bane hain [?], jismein aap [?] paise daal kar bhi invest kar sakte ho. Wint Wealth jaise platform, jo SEBI registered broker hai, jahan 3 lakh se zyada investors bonds explore kar rahe hain [?]. Jab bhi aap kisi bond mein invest karte ho, uska jo bhi [?] hai woh apni maturity ke andar aa jata hai [?]. Yeh maine pehle bola hai, dobara bolta hoon: meri nazar mein personally bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye.",
    "asset": "1725819039179586",
    "sample_views": {
-    "video": 4
+    "video": 4,
+    "all": 14
    },
    "product_key": "bonds",
    "city": null
@@ -10803,7 +10891,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Logon ko bonds ki sabse badi confusion hoti hai: ek baar apne bond liya, 12 mahine ke liye, matlab aapne basically kisi ko paise karz pe de diye [?]. Woh paisa 12 mahine baad aayega, aur 12 mahine tak agar aapko paise chahiye toh wapas nahi milte [?]. Yeh hai sabse badi galatfehmi [?]. Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech sakte hain, kisi aur ko de sakte hain, aap basically usko trade bhi kar sakte hain. Main yeh isliye bata raha hoon ki logon ko lagta hai ek baar bond le liya toh phans gaye [?], jab tak bond mature nahi hota, kuch bhi zaroorat pad jaye toh bhi paise wapas nahi milne wale. Lekin aisa nahi hai. Bonds ko behtar [?] banane ke liye kuch kadam uthaaye gaye hain ki bonds easily tradable ban sakein. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, uski jagah ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% tak ki annual return dene wali Muthoot jaisi companies ke options aaj kal bane hain [?], jismein aap [?] paise daal kar bhi invest kar sakte ho. Wint Wealth jaise platform, jo SEBI registered broker hai, jahan 3 lakh se zyada investors bonds explore kar rahe hain [?]. Jab bhi aap kisi bond mein invest karte ho, uska jo bhi [?] hai woh apni maturity ke andar aa jata hai [?]. Yeh maine pehle bola hai, dobara bolta hoon: meri nazar mein personally bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye.",
    "asset": "1725819039179586",
    "sample_views": {
-    "video": 5
+    "video": 5,
+    "all": 15
    },
    "product_key": "bonds",
    "city": null
@@ -10855,7 +10944,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech bhi sakte hain, aap basically usko trade bhi kar sakte hain. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% annual return dene wali Muthoot jaisi companies ke options ab bane hain [?], jismein aap kam [?] paise daal kar bhi invest kar sakte ho. Wint Wealth, jo SEBI registered broker hai, jahan 3 lakh se zyada investors hain. Meri nazar mein personally, bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye. [risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]",
    "asset": "1632195544887336",
    "sample_views": {
-    "video": 6
+    "video": 6,
+    "all": 21
    },
    "product_key": "bonds",
    "city": null
@@ -10905,7 +10995,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Logon ko bonds ki sabse badi confusion hoti hai: ek baar apne bond liya, 12 mahine ke liye, matlab aapne basically kisi ko paise karz pe de diye [?]. Woh paisa 12 mahine baad aayega, aur 12 mahine tak agar aapko paise chahiye toh wapas nahi milte [?]. Yeh hai sabse badi galatfehmi [?]. Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech sakte hain, kisi aur ko de sakte hain, aap basically usko trade bhi kar sakte hain. Main yeh isliye bata raha hoon ki logon ko lagta hai ek baar bond le liya toh phans gaye [?], jab tak bond mature nahi hota, kuch bhi zaroorat pad jaye toh bhi paise wapas nahi milne wale. Lekin aisa nahi hai. Bonds ko behtar [?] banane ke liye kuch kadam uthaaye gaye hain ki bonds easily tradable ban sakein. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, uski jagah ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% tak ki annual return dene wali Muthoot jaisi companies ke options aaj kal bane hain [?], jismein aap [?] paise daal kar bhi invest kar sakte ho. Wint Wealth jaise platform, jo SEBI registered broker hai, jahan 3 lakh se zyada investors bonds explore kar rahe hain [?]. Jab bhi aap kisi bond mein invest karte ho, uska jo bhi [?] hai woh apni maturity ke andar aa jata hai [?]. Yeh maine pehle bola hai, dobara bolta hoon: meri nazar mein personally bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye.",
    "asset": "1464848845221033",
    "sample_views": {
-    "video": 7
+    "video": 7,
+    "all": 22
    },
    "product_key": "bonds",
    "city": null
@@ -10955,7 +11046,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Logon ko bonds ki sabse badi confusion hoti hai: ek baar apne bond liya, 12 mahine ke liye, matlab aapne basically kisi ko paise karz pe de diye [?]. Woh paisa 12 mahine baad aayega, aur 12 mahine tak agar aapko paise chahiye toh wapas nahi milte [?]. Yeh hai sabse badi galatfehmi [?]. Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech sakte hain, kisi aur ko de sakte hain, aap basically usko trade bhi kar sakte hain. Main yeh isliye bata raha hoon ki logon ko lagta hai ek baar bond le liya toh phans gaye [?], jab tak bond mature nahi hota, kuch bhi zaroorat pad jaye toh bhi paise wapas nahi milne wale. Lekin aisa nahi hai. Bonds ko behtar [?] banane ke liye kuch kadam uthaaye gaye hain ki bonds easily tradable ban sakein. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, uski jagah ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% tak ki annual return dene wali Muthoot jaisi companies ke options aaj kal bane hain [?], jismein aap [?] paise daal kar bhi invest kar sakte ho. Wint Wealth jaise platform, jo SEBI registered broker hai, jahan 3 lakh se zyada investors bonds explore kar rahe hain [?]. Jab bhi aap kisi bond mein invest karte ho, uska jo bhi [?] hai woh apni maturity ke andar aa jata hai [?]. Yeh maine pehle bola hai, dobara bolta hoon: meri nazar mein personally bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye.",
    "asset": "1464848845221033",
    "sample_views": {
-    "video": 8
+    "video": 8,
+    "all": 23
    },
    "product_key": "bonds",
    "city": null
@@ -11005,7 +11097,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) You've heard that money attracts money. Today I'll show you how you can get started with just rupees 10,000. The idea is simple, you don't always have to earn every rupee yourself. You can also put your existing money into investments that can earn you returns. And one way to do that is through bonds. Now you might ask, what is a bond? Buying a bond simply means lending your money to a company or the government. In return, they pay you fixed interest as per the bond terms. This agreement is what we call a bond. So you may ask, where can you find bonds to invest in? That's when I found an app called Wint Wealth. It's a SEBI registered broker with three lakh plus trusted investors. Wint offers 11% fixed returns and you can start investing from just rupees 10,000 only. But are these bonds secured? You may ask. These bonds are asset backed, meaning there's asset backing the investment. So yes, these are secured bonds. It [?] well because if you ever need the money in an emergency, you may be able to sell your bonds before maturity. So you've heard that money attracts money. Now understand how bonds could help you put your money to work. Explore bonds on Wint Wealth. [risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]",
    "asset": "1642984093575854",
    "sample_views": {
-    "video": 9
+    "video": 9,
+    "all": 24
    },
    "product_key": "bonds",
    "city": null
@@ -11107,7 +11200,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Pehle investment amount bahut zyada tha, but ab sirf 10,000 mein aap Wint Wealth mein invest kar sakte hain, jahan aapko 10% [?] ka fixed return milta hai. Aur yeh bhi clear hota hai ki exact payout dates kya hongi. Saara paisa direct aapke account mein aata hai. Toh is train ko miss mat karo [?]. And go check out Wint Wealth.",
    "asset": "1173183311755870",
    "sample_views": {
-    "video": 11
+    "video": 11,
+    "all": 25
    },
    "product_key": "bonds",
    "city": null
@@ -11159,7 +11253,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Pehle investment amount bahut zyada tha, but ab sirf 10,000 mein aap Wint Wealth mein invest kar sakte hain, jahan aapko 10% [?] ka fixed return milta hai. Aur yeh bhi clear hota hai ki exact payout dates kya hongi. Saara paisa direct aapke account mein aata hai. Toh is train ko miss mat karo [?]. And go check out Wint Wealth.",
    "asset": "1173183311755870",
    "sample_views": {
-    "video": 12
+    "video": 12,
+    "all": 26
    },
    "product_key": "bonds",
    "city": null
@@ -11211,7 +11306,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Pehle investment amount bahut zyada tha, but ab sirf 10,000 mein aap Wint Wealth mein invest kar sakte hain, jahan aapko 10% [?] ka fixed return milta hai. Aur yeh bhi clear hota hai ki exact payout dates kya hongi. Saara paisa direct aapke account mein aata hai. Toh is train ko miss mat karo [?]. And go check out Wint Wealth.",
    "asset": "1173183311755870",
    "sample_views": {
-    "video": 13
+    "video": 13,
+    "all": 27
    },
    "product_key": "bonds",
    "city": null
@@ -11263,7 +11359,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Pehle investment amount bahut zyada tha, but ab sirf 10,000 mein aap Wint Wealth mein invest kar sakte hain, jahan aapko 10% [?] ka fixed return milta hai. Aur yeh bhi clear hota hai ki exact payout dates kya hongi. Saara paisa direct aapke account mein aata hai. Toh is train ko miss mat karo [?]. And go check out Wint Wealth.",
    "asset": "1173183311755870",
    "sample_views": {
-    "video": 14
+    "video": 14,
+    "all": 28
    },
    "product_key": "bonds",
    "city": null
@@ -11313,7 +11410,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) You've heard that money attracts money. Today I'll show you how you can get started with just rupees 10,000. The idea is simple, you don't always have to earn every rupee yourself. You can also put your existing money into investments that can earn you returns. And one way to do that is through bonds. Now you might ask, what is a bond? Buying a bond simply means lending your money to a company or the government. In return, they pay you fixed interest as per the bond terms. This agreement is what we call a bond. So you may ask, where can you find bonds to invest in? That's when I found an app called Wint Wealth. It's a SEBI registered broker with three lakh plus trusted investors. Wint offers 11% fixed returns and you can start investing from just rupees 10,000 only. But are these bonds secured? You may ask. These bonds are asset backed, meaning there's asset backing the investment. So yes, these are secured bonds. It [?] well because if you ever need the money in an emergency, you may be able to sell your bonds before maturity. So you've heard that money attracts money. Now understand how bonds could help you put your money to work. Explore bonds on Wint Wealth. [risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]",
    "asset": "1874665213586770",
    "sample_views": {
-    "video": 15
+    "video": 15,
+    "all": 7
    },
    "product_key": "bonds",
    "city": null
@@ -11363,7 +11461,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) You've heard that money attracts money. Today I'll show you how you can get started with just rupees 10,000. The idea is simple, you don't always have to earn every rupee yourself. You can also put your existing money into investments that can earn you returns. And one way to do that is through bonds. Now you might ask, what is a bond? Buying a bond simply means lending your money to a company or the government. In return, they pay you fixed interest as per the bond terms. This agreement is what we call a bond. So you may ask, where can you find bonds to invest in? That's when I found an app called Wint Wealth. It's a SEBI registered broker with three lakh plus trusted investors. Wint offers 11% fixed returns and you can start investing from just rupees 10,000 only. But are these bonds secured? You may ask. These bonds are asset backed, meaning there's asset backing the investment. So yes, these are secured bonds. It [?] well because if you ever need the money in an emergency, you may be able to sell your bonds before maturity. So you've heard that money attracts money. Now understand how bonds could help you put your money to work. Explore bonds on Wint Wealth. [risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]",
    "asset": "1874665213586770",
    "sample_views": {
-    "video": 16
+    "video": 16,
+    "all": 8
    },
    "product_key": "bonds",
    "city": null
@@ -11413,7 +11512,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) 10,000 rupiye se second source of income kaise banate hain? Chalo sikhata hoon. Aur yeh baat sirf 10% Indians ko pata hai [?]. Main baat kar raha hoon bonds ki. Bonds ka concept bahut simple hai. Bond kharidna means aap kisi company ya government ko paise udhaar dete ho, aur badle mein woh aapko fixed interest dete hain. Is agreement ko bond bolte hain. Aapko bond se interest monthly, quarterly ya annually mil sakta hai, depending on your needs. Matlab jitna paisa diya tha, woh bhi wapas milta hai, plus upar se extra paisa fixed interest ke roop mein [?]. Toh is tarah paise se paisa banta hai. Aur sabse badi baat, return aapko pehle se fixed hota hai. Aapko shuru se pata hota hai ki kitna return milega. Ab 11% tak fixed return mil sakta hai [?]. Aur aapka return wahi rehta hai jo pehle decide hua tha. Main bonds ke liye Wint Wealth use karta hoon. Yeh SEBI registered broker hai. Yahan 3 lakh se zyada investors jude hain. Returns, tenure, payment dates pehle se bataye jaate hain [?]. Toh agar aap bhi side income banana chahte ho, aap sirf 10,000 rupaye se start kar sakte ho. Toh abhi Wint Wealth download karo.",
    "asset": "1182267644769690",
    "sample_views": {
-    "video": 17
+    "video": 17,
+    "all": 29
    },
    "product_key": "bonds",
    "city": null
@@ -11463,7 +11563,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) 10,000 rupiye se second source of income kaise banate hain? Chalo sikhata hoon. Aur yeh baat sirf 10% Indians ko pata hai [?]. Main baat kar raha hoon bonds ki. Bonds ka concept bahut simple hai. Bond kharidna means aap kisi company ya government ko paise udhaar dete ho, aur badle mein woh aapko fixed interest dete hain. Is agreement ko bond bolte hain. Aapko bond se interest monthly, quarterly ya annually mil sakta hai, depending on your needs. Matlab jitna paisa diya tha, woh bhi wapas milta hai, plus upar se extra paisa fixed interest ke roop mein [?]. Toh is tarah paise se paisa banta hai. Aur sabse badi baat, return aapko pehle se fixed hota hai. Aapko shuru se pata hota hai ki kitna return milega. Ab 11% tak fixed return mil sakta hai [?]. Aur aapka return wahi rehta hai jo pehle decide hua tha. Main bonds ke liye Wint Wealth use karta hoon. Yeh SEBI registered broker hai. Yahan 3 lakh se zyada investors jude hain. Returns, tenure, payment dates pehle se bataye jaate hain [?]. Toh agar aap bhi side income banana chahte ho, aap sirf 10,000 rupaye se start kar sakte ho. Toh abhi Wint Wealth download karo.",
    "asset": "1182267644769690",
    "sample_views": {
-    "video": 18
+    "video": 18,
+    "all": 30
    },
    "product_key": "bonds",
    "city": null
@@ -11515,7 +11616,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Phone kaan par rakhne ke ek second baad haath se neeche le lena [?] Aur phir se [?] kar dena [speech not recovered] Ab aap mujhse poochna ki aap Wint mein kaise invest karte ho [?] Phir main bolunga: Wint, haan [?] Jab se maine aapka puraana [?] video dekha hai, tab se main wahi kar raha hoon [?] Kya baat hai! [speech not recovered]",
    "asset": "4499799726899001",
    "sample_views": {
-    "video": 19
+    "video": 19,
+    "all": 4
    },
    "product_key": "bonds",
    "city": null
@@ -11567,7 +11669,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Phone kaan par rakhne ke ek second baad haath se neeche le lena [?] Aur phir se [?] kar dena [speech not recovered] Ab aap mujhse poochna ki aap Wint mein kaise invest karte ho [?] Phir main bolunga: Wint, haan [?] Jab se maine aapka puraana [?] video dekha hai, tab se main wahi kar raha hoon [?] Kya baat hai! [speech not recovered]",
    "asset": "4499799726899001",
    "sample_views": {
-    "video": 20
+    "video": 20,
+    "all": 5
    },
    "product_key": "bonds",
    "city": null
@@ -13200,6 +13303,562 @@
    "asset": null,
    "sample_views": {
     "meme": 30
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1180241311631352": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "10,000 rupiye se second source of income banate hain. Chalo sikhata hoon.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "WW-c23",
+    "product": "Bonds, up to 11% fixed, start from Rs 10,000",
+    "one_line": "The c23 desk explainer re-edited as a split screen: how a bond pays fixed interest, up to 11%, start from Rs 10,000, a named 22 month Navi bond in the foot strip, risk wording read out at the end.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "face",
+     "offer",
+     "production"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 4,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=1180241311631352",
+   "still": "videos/1621029136006836/still02_1s.jpg",
+   "hook_text": "10,000 rupiye se second source of income banate hain. Chalo sikhata hoon.",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) 10,000 rupiye se second source of income banate hain. Chalo sikhata hoon. Aur sirf 10% Indians ko iss ke baare mein pata hai [?]. Main baat kar raha hoon bonds ki. Toh bonds ka concept kaafi simple hai. Bond kharidna means tum kisi company ya government ko paise udhaar dete ho aur badle mein woh tumhe fixed interest dete hain. Is agreement ko bond bolte hain. Aapko bond se interest monthly, quarterly, annually mil sakta hai, depending on your needs. Matlab jitna paisa diya tha woh wapas milta hai, plus upar se extra paisa as a fixed interest. Toh is tarah paise se paisa banta hai. Best part: return aapko already fixed hota hai, pehle se pata hota hai kitna percent return milega. Zyadatar ab 11% fixed return milta hai [?], aur return wahi rehta hai jo pehle decide hua tha. Main bonds ke liye Wint Wealth use karta hoon. Yeh ek SEBI registered broker hai. Yahan 3 lakh se zyada investors already jude hain. Returns, tenure, payment dates pehle se transparently bataye jaate hain [?]. Toh agar aap bhi side income [banana chahte ho] [?], toh unke liye sirf 10,000 rupaye se start kar sakte ho. So download Wint Wealth right now. Fixed returns do not constitute guaranteed or assured returns. Investments in corporate debt securities, municipal debt securities and securitised debt instruments are subject to credit risks, market risks and default risks, including delay and/or default in payment. Read all the offer related documents carefully.",
+   "asset": "1621029136006836",
+   "sample_views": {
+    "all": 1
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1326456572999237": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Ek stage ke baad na, problem sirf paisa kamane ki nahi hoti. Problem yeh hoti hai ki jo paisa kamaya, ab uska karna kya hai?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "WW-c28",
+    "product": "Corporate bonds, 11% fixed, from Rs 10,000",
+    "one_line": "A man in a car says earning is not enough, says corporate bonds give 11% fixed return, are asset backed ('yes, secured'), start at Rs 10,000 and come in 3 to 6 month options.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 5,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=1326456572999237",
+   "still": "videos/3609091152602039/still02_1s.jpg",
+   "hook_text": "Ek stage ke baad na, problem sirf paisa kamane ki nahi hoti. Problem yeh hoti hai ki jo paisa kamaya, ab uska karna kya hai?",
+   "headline": "",
+   "body": "At a certain stage in life, earning money is not enough. Understanding what to do with that money becomes equally important.\n\nCorporate bonds are one investment option worth understanding as you explore diversification and scheduled interest payments.\n\nWith Wint Wealth, you can explore corporate bonds, starting from ₹10,000, and evaluate their interest rates, maturity periods and associated risks.\n\nDownload the Wint Wealth app to explore corporate bonds and make informed investment decisions.\n\nDisclaimer: Corporate bonds do not offer guaranteed returns. Investments are subject to credit risk, market risk and default risk, including delays or loss of capital. Secured bonds are not risk-free. Please evaluate all investment details and associated risks before investing. This content is for informational purposes only and does not constitute investment advice.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Ek stage ke baad na, problem sirf paisa kamane ki nahi hoti. Problem yeh hoti hai ki jo paisa kamaya, ab uska karna kya hai? Maan lo tum achha kama rahe ho, invest bhi kar rahe ho, lekin kisi bhi investment se fix return nahi mil raha. Toh ek interesting cheez hai jahan se 11% fixed return milta hai. Ab tum socho, 11% aakhir hai kahan se [?]? Corporate bonds se. Main samjhata hoon, simple hai. Bonds ek tarah ka loan hai, jahan kisi company ya government ko paise udhaar dete ho, aur badle mein aapko agreement ke hisaab se regular [?] interest milta hai. Ise bonds bolte hain. Ab agar aap corporate bonds explore karna chahte ho, toh Wint Wealth par kar sakte ho. Wint SEBI registered broker hai, with more than three lakh investors. But kya yeh bonds secure hain? These bonds are asset-backed, meaning there is an asset backing the investment. So yes, secured. Sochte honge investment amount zyada hoga. Wint par aap sirf 10,000 se investment shuru kar sakte ho. Aur short term dekh rahe ho toh 3 se 6 mahine ke options bhi available hain. Aap interest payment schedule, maturity aur bonds ki details check karke decide kar sakte ho ki woh aapke portfolio ke liye suitable hai ya nahi. Ek stage ke baad paisa kamana hi important nahi hai [?], lekin use kahan invest karna hai, yeh samajhna bhi bahut zaroori hai.",
+   "asset": "3609091152602039",
+   "sample_views": {
+    "all": 2
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1198770816054473": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "directing for a living",
+    "offer": "none",
+    "deadline": false,
+    "angle": "unclear",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "WW-c29",
+    "product": "Not stated (Wint named once in speech [?])",
+    "one_line": "A skit: a young man who 'directs for a living' coaches an older man on a park bench through a rehearsed question and answer about investing in Wint; no rate or offer is stated.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "angle",
+     "hook_text",
+     "language",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 5,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=1198770816054473",
+   "still": "videos/4499799726899001/still02_1s.jpg",
+   "hook_text": "directing for a living",
+   "headline": "",
+   "body": "director sahab",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Phone kaan par rakhne ke ek second baad haath se neeche le lena [?] Aur phir se [?] kar dena [speech not recovered] Ab aap mujhse poochna ki aap Wint mein kaise invest karte ho [?] Phir main bolunga: Wint, haan [?] Jab se maine aapka puraana [?] video dekha hai, tab se main wahi kar raha hoon [?] Kya baat hai! [speech not recovered]",
+   "asset": "4499799726899001",
+   "sample_views": {
+    "all": 3
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "921760527631652": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "You've heard that money attracts money.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "WW-c27",
+    "product": "Bonds, 11% fixed, from Rs 10,000",
+    "one_line": "A woman in a selfie says money attracts money, explains bonds, says Wint Wealth offers 11% fixed returns from Rs 10,000 on asset-backed bonds, then the risk disclaimer is read out.",
+    "script_twin": "1642984093575854",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 3,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=921760527631652",
+   "still": "videos/1874665213586770/still02_1s.jpg",
+   "hook_text": "You've heard that money attracts money.",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) You've heard that money attracts money. Today I'll show you how you can get started with just rupees 10,000. The idea is simple, you don't always have to earn every rupee yourself. You can also put your existing money into investments that can earn you returns. And one way to do that is through bonds. Now you might ask, what is a bond? Buying a bond simply means lending your money to a company or the government. In return, they pay you fixed interest as per the bond terms. This agreement is what we call a bond. So you may ask, where can you find bonds to invest in? That's when I found an app called Wint Wealth. It's a SEBI registered broker with three lakh plus trusted investors. Wint offers 11% fixed returns and you can start investing from just rupees 10,000 only. But are these bonds secured? You may ask. These bonds are asset backed, meaning there's asset backing the investment. So yes, these are secured bonds. It [?] well because if you ever need the money in an emergency, you may be able to sell your bonds before maturity. So you've heard that money attracts money. Now understand how bonds could help you put your money to work. Explore bonds on Wint Wealth. [risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]",
+   "asset": "1874665213586770",
+   "sample_views": {
+    "all": 6
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2538825116648041": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V2",
+   "tags": {
+    "row": "V2",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Log kehte hai chalti train [mein] chadhna [?]",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "WW-c24",
+    "product": "Bonds, 10 to 11% fixed, from Rs 10,000",
+    "one_line": "A man on a railway platform uses a moving train as a metaphor, says the minimum has fallen to Rs 10,000, shows an app list of 11% bonds and says do not miss this train.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "hook",
+     "angle",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=2538825116648041",
+   "still": "videos/1173183311755870/still02_1s.jpg",
+   "hook_text": "(doubtful) Log kehte hai chalti train [mein] chadhna [?]",
+   "headline": "",
+   "body": "You should not miss this train!!\n\nIndia’s bond market is one of the biggest financial markets that most Indians rarely talk about.\n\nEarlier, investing in corporate bonds required relatively large amounts of capital. But platforms like Wint Wealth are making this market more accessible to retail investors.\n\nWith Wint Wealth, you can:\n• Start investing from ₹10,000 in eligible bonds.\n• Receive scheduled payouts directly into your bank account.\n • Explore fixed-income opportunities.\n\nExplore corporate bonds and understand how they work with Wint Wealth.\n\nDownload Wint Wealth today.\n\n#WintWealth #BondMarket #ad\n\n[Indian bond market, corporate bond investment in India, fixed income investments, alternative investments, bonds, passive income India, Wint Wealth app, retail bond investing, portfolio diversification]",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Pehle investment amount bahut zyada tha, but ab sirf 10,000 mein aap Wint Wealth mein invest kar sakte hain, jahan aapko 10% [?] ka fixed return milta hai. Aur yeh bhi clear hota hai ki exact payout dates kya hongi. Saara paisa direct aapke account mein aata hai. Toh is train ko miss mat karo [?]. And go check out Wint Wealth.",
+   "asset": "1173183311755870",
+   "sample_views": {
+    "all": 9
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1185369574279113": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Why I tore my bond. 7 months before maturity",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "WW-c26",
+    "product": "Bonds, sell before maturity, up to 11%",
+    "one_line": "The same man holds up a paper under a title about tearing his bond 7 months early, then explains that bonds can be sold or traded on Wint Wealth, then a read-out risk disclaimer.",
+    "script_twin": "1632195544887336",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "hook_text",
+     "angle",
+     "language"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 3,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=1185369574279113",
+   "still": "videos/1897754734731148/still02_1s.jpg",
+   "hook_text": "Why I tore my bond. 7 months before maturity",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) [speech not recovered] Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech bhi sakte hain, aap basically usko trade bhi kar sakte hain. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% annual return dene wali Muthoot jaisi companies ke options ab bane hain [?], jismein aap kam [?] paise daal kar bhi invest kar sakte ho. Wint Wealth, jo SEBI registered broker hai, jahan 3 lakh se zyada investors hain. Meri nazar mein personally, bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye. [risk disclaimer read out: fixed returns do not constitute guaranteed or assured returns ...]",
+   "asset": "1897754734731148",
+   "sample_views": {
+    "all": 10
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1207810205510158": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Logon ko bonds ki sabse badi confusion hoti hai: ek baar apne bond liya, 12 mahine ke liye, matlab aapne basically kisi ko paise karz pe de diye.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "WW-c25",
+    "product": "Bonds, sell or trade early, up to 11%",
+    "one_line": "A man under a tree says the biggest bond myth is that your money is locked for the full term, says bonds can be sold or traded on Wint Wealth, and tells viewers to download it.",
+    "script_twin": "1464848845221033",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook_text",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 3,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=1207810205510158",
+   "still": "videos/1725819039179586/still02_1s.jpg",
+   "hook_text": "Logon ko bonds ki sabse badi confusion hoti hai: ek baar apne bond liya, 12 mahine ke liye, matlab aapne basically kisi ko paise karz pe de diye.",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Logon ko bonds ki sabse badi confusion hoti hai: ek baar apne bond liya, 12 mahine ke liye, matlab aapne basically kisi ko paise karz pe de diye [?]. Woh paisa 12 mahine baad aayega, aur 12 mahine tak agar aapko paise chahiye toh wapas nahi milte [?]. Yeh hai sabse badi galatfehmi [?]. Kai aise platforms hain, jinmein se ek Wint Wealth hai, jahan se main invest karta hoon. Us par jaake aap apne bond ko bech sakte hain, kisi aur ko de sakte hain, aap basically usko trade bhi kar sakte hain. Main yeh isliye bata raha hoon ki logon ko lagta hai ek baar bond le liya toh phans gaye [?], jab tak bond mature nahi hota, kuch bhi zaroorat pad jaye toh bhi paise wapas nahi milne wale. Lekin aisa nahi hai. Bonds ko behtar [?] banane ke liye kuch kadam uthaaye gaye hain ki bonds easily tradable ban sakein. Pehle bonds mein invest karne ke liye jitna minimum paisa chahiye hota tha, uski jagah ab aap kuch hazaaron mein [?] invest kar sakte hain. Isi liye 11% tak ki annual return dene wali Muthoot jaisi companies ke options aaj kal bane hain [?], jismein aap [?] paise daal kar bhi invest kar sakte ho. Wint Wealth jaise platform, jo SEBI registered broker hai, jahan 3 lakh se zyada investors bonds explore kar rahe hain [?]. Jab bhi aap kisi bond mein invest karte ho, uska jo bhi [?] hai woh apni maturity ke andar aa jata hai [?]. Yeh maine pehle bola hai, dobara bolta hoon: meri nazar mein personally bonds fixed return kamane ka ek underrated tareeka hai. Agar aap bonds ko explore karna chahte ho toh Wint Wealth download kijiye aur thoda samajh ke dekhiye.",
+   "asset": "1725819039179586",
+   "sample_views": {
+    "all": 13
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2205555246743017": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "WW-c11",
+    "product": "Bonds, 11% fixed, monthly interest",
+    "one_line": "A married couple on a sofa say a Wint Wealth bond pays them monthly interest at 11% fixed, backed by assets, and tell viewers to check the app.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 5,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=2205555246743017",
+   "still": "videos/2553317288476600/still02_1s.jpg",
+   "hook_text": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
+   "headline": "",
+   "body": "Managing money as a couple is not just about saving more, it’s about making smarter investment choices and building multiple income streams. 💰\n\nOne thing we’ve been exploring is investments that can generate regular monthly income and add another layer of diversification to our portfolio.\n\nWe recently came across Wint Wealth, which offers bond investment opportunities for those looking to explore options beyond traditional investments.\n\nIf you’re looking to diversify your portfolio and understand how bonds work, it’s worth exploring their offerings.\n\nAs always, do your own research, understand the risks involved, and invest according to your financial goals.\n\n#WintWealth #Bonds #PassiveIncome #PersonalFinance #Investing MoneyManagement WealthCreation",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances. And the surprising part, only 10% of Indians know about it. This investment gives us 11% fixed returns a year, which comes into account every month. Look, when you start a family, you have more financial responsibilities, so it makes sense to have an investment in your portfolio that gives you some money every month. And that's why we invested in bonds on Wint Wealth. Talking about Wint Wealth, it's a SEBI registered broker with over 3 lakh investors. And the best part according to me is that Wint Wealth [puts?] 2% of their money in all the bonds [?], so they have skin in the game. And these bonds are backed by assets. So if you are someone looking for monthly interest, check Wint Wealth now. ...all the offer related documents carefully.",
+   "asset": "2553317288476600",
+   "sample_views": {
+    "all": 16
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2894139480970567": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "WW-c11",
+    "product": "Bonds, 11% fixed, monthly interest",
+    "one_line": "A married couple on a sofa say a Wint Wealth bond pays them monthly interest at 11% fixed, backed by assets, and tell viewers to check the app.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=2894139480970567",
+   "still": "videos/2553317288476600/still02_1s.jpg",
+   "hook_text": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
+   "headline": "",
+   "body": "Managing money as a couple is not just about saving more, it’s about making smarter investment choices and building multiple income streams. 💰\n\nOne thing we’ve been exploring is investments that can generate regular monthly income and add another layer of diversification to our portfolio.\n\nWe recently came across Wint Wealth, which offers bond investment opportunities for those looking to explore options beyond traditional investments.\n\nIf you’re looking to diversify your portfolio and understand how bonds work, it’s worth exploring their offerings.\n\nAs always, do your own research, understand the risks involved, and invest according to your financial goals.\n\n#WintWealth #Bonds #PassiveIncome #PersonalFinance #Investing MoneyManagement WealthCreation",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances. And the surprising part, only 10% of Indians know about it. This investment gives us 11% fixed returns a year, which comes into account every month. Look, when you start a family, you have more financial responsibilities, so it makes sense to have an investment in your portfolio that gives you some money every month. And that's why we invested in bonds on Wint Wealth. Talking about Wint Wealth, it's a SEBI registered broker with over 3 lakh investors. And the best part according to me is that Wint Wealth [puts?] 2% of their money in all the bonds [?], so they have skin in the game. And these bonds are backed by assets. So if you are someone looking for monthly interest, check Wint Wealth now. ...all the offer related documents carefully.",
+   "asset": "2553317288476600",
+   "sample_views": {
+    "all": 17
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1477333597943340": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "WW-c11",
+    "product": "Bonds, 11% fixed, monthly interest",
+    "one_line": "A married couple on a sofa say a Wint Wealth bond pays them monthly interest at 11% fixed, backed by assets, and tell viewers to check the app.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=1477333597943340",
+   "still": "videos/2553317288476600/still02_1s.jpg",
+   "hook_text": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
+   "headline": "",
+   "body": "Managing money as a couple is not just about saving more, it’s about making smarter investment choices and building multiple income streams. 💰\n\nOne thing we’ve been exploring is investments that can generate regular monthly income and add another layer of diversification to our portfolio.\n\nWe recently came across Wint Wealth, which offers bond investment opportunities for those looking to explore options beyond traditional investments.\n\nIf you’re looking to diversify your portfolio and understand how bonds work, it’s worth exploring their offerings.\n\nAs always, do your own research, understand the risks involved, and invest according to your financial goals.\n\n#WintWealth #Bonds #PassiveIncome #PersonalFinance #Investing MoneyManagement WealthCreation",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances. And the surprising part, only 10% of Indians know about it. This investment gives us 11% fixed returns a year, which comes into account every month. Look, when you start a family, you have more financial responsibilities, so it makes sense to have an investment in your portfolio that gives you some money every month. And that's why we invested in bonds on Wint Wealth. Talking about Wint Wealth, it's a SEBI registered broker with over 3 lakh investors. And the best part according to me is that Wint Wealth [puts?] 2% of their money in all the bonds [?], so they have skin in the game. And these bonds are backed by assets. So if you are someone looking for monthly interest, check Wint Wealth now. ...all the offer related documents carefully.",
+   "asset": "2553317288476600",
+   "sample_views": {
+    "all": 18
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "3016852571981271": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "WW-c11",
+    "product": "Bonds, 11% fixed, monthly interest",
+    "one_line": "A married couple on a sofa say a Wint Wealth bond pays them monthly interest at 11% fixed, backed by assets, and tell viewers to check the app.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "face",
+     "hook",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 1,
+   "versions": 1,
+   "start_date": "2026-12-12",
+   "link": "https://www.facebook.com/ads/library/?id=3016852571981271",
+   "still": "videos/2553317288476600/still02_1s.jpg",
+   "hook_text": "As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances.",
+   "headline": "",
+   "body": "Managing money as a couple is not just about saving more, it’s about making smarter investment choices and building multiple income streams. 💰\n\nOne thing we’ve been exploring is investments that can generate regular monthly income and add another layer of diversification to our portfolio.\n\nWe recently came across Wint Wealth, which offers bond investment opportunities for those looking to explore options beyond traditional investments.\n\nIf you’re looking to diversify your portfolio and understand how bonds work, it’s worth exploring their offerings.\n\nAs always, do your own research, understand the risks involved, and invest according to your financial goals.\n\n#WintWealth #Bonds #PassiveIncome #PersonalFinance #Investing MoneyManagement WealthCreation",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) As a married couple, we have made one investment that pays us monthly interest and it has completely changed how we plan our finances. And the surprising part, only 10% of Indians know about it. This investment gives us 11% fixed returns a year, which comes into account every month. Look, when you start a family, you have more financial responsibilities, so it makes sense to have an investment in your portfolio that gives you some money every month. And that's why we invested in bonds on Wint Wealth. Talking about Wint Wealth, it's a SEBI registered broker with over 3 lakh investors. And the best part according to me is that Wint Wealth [puts?] 2% of their money in all the bonds [?], so they have skin in the game. And these bonds are backed by assets. So if you are someone looking for monthly interest, check Wint Wealth now. ...all the offer related documents carefully.",
+   "asset": "2553317288476600",
+   "sample_views": {
+    "all": 19
    },
    "product_key": "bonds",
    "city": null
