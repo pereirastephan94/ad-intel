@@ -1,5 +1,17 @@
 """Writes research/compare/atomberg-vs-qubo/perspectives.json (v4 schema: plan + scripts, shared product).
 
+Refresh of 13 Dec 2026 on Qubo's 95 ads (write-up 2a1aa59): 5 more Qubo ads from a keyword search for "your" among all ads
+in the default order (read 13 Dec; 30 shown of about 67, 25 already held), started 5 to 11 Dec: a 54 s cut of the Sunny
+heater test (joins QB-c32, now 16 ads on two cuts and 30 versions, Qubo's highest-scoring idea), a fifteenth ad on the long
+heater video, a "3 reasons not to buy" film for the Sunny 1200W run as 2 ads (QB-c58, joins the Don't buy lists, now 6 ads on
+four products) and a Puro Max car purifier film (QB-c59; speech lost, captions only). Qubo now 95 ads on 59 ideas, 59 video
+(31 videos, 3 of them unmeasured) and 36 image. Atomberg unchanged (128). What moved the plan: the 54 s cut's energy screen
+reads 16.00 against 20.96 kWh (23.7% less) while its voice and ad text say 30%, and the 1200W film says 30% with no test, so
+Qubo's second Stop or fix is now the saving figure (the sale-terms fix moves to the contradictions, with one day of the sale
+left); "a smart-plug test with no readable figure" became false. Heater prices appear in ad text only (₹5,490 and ₹2,990),
+matching the pages read 13 Dec; the 1200W page shows "Sold out" that day. The car film's "30 CADR" has no unit; its page
+says 30 m³/h. The snapshot moves to 13 Dec, so the now window starts 13 Nov (Atomberg 56, one Velza ad of 12 Nov out).
+
 Refresh of 12 Dec 2026 (evening) on Atomberg's 128 ads (write-up 2561994): 14 more Atomberg ads from a keyword search for
 "your" among video ads in the default order (read 12 Dec; 30 shown of about 149, 16 already held): 12 new videos in 11
 ideas (AT-c80 to c90) and a second ad on a technician film (AT-c11, now 3 ads). Atomberg now 128 ads on 90 ideas, 89 video
@@ -30,7 +42,7 @@ card's link line says 12+ months) and its second Qubo Stop or fix (now the sale'
 items stay in the contradictions, merged into one). Atomberg's third Start now answers the sale with a dated SL 1 offer
 card. Usage: python3 make_persp.py <out perspectives.json>
 A = Atomberg, B = Qubo. Focus product: smart door locks, still the only product both advertise (Atomberg's two SL 1 films
-and lock card, 5 of 128 ads, against Qubo's lock range, 19 of 90; five of Qubo's lock ads are new sale cards). Atomberg's Intellon is a
+and lock card, 5 of 128 ads, against Qubo's lock range, 19 of 95; five of Qubo's lock ads are new sale cards). Atomberg's Intellon is a
 water purifier and Qubo's purifiers clean air, so the purifiers sit in "What is comparable", with the seasonal pair (fan
 savings against the heater test) and the image ads in the one Library order both share, impressions highest first.
 Every figure was checked against comparison.json, research/<brand>/concepts.md, series.json or site.md
@@ -87,7 +99,12 @@ VELZA_CUT = ["1691521475936945", "1473547564253001", "1460767229368871"]        
 ZEPHYR_CUT = ["1515037817397216", "1092527247145312"]                                       # 1 minute: c37, c38
 CUST_B = ids("B", "QB-c04")                      # four customers on the lock, 620 days
 CARDS_B = ids("B", "QB-c08") + ids("B", "QB-c09") + ids("B", "QB-c06") + ids("B", "QB-c07")
-DONT_B = ids("B", "QB-c16") + ids("B", "QB-c21") + ids("B", "QB-c29")
+DONT_B = ids("B", "QB-c16") + ids("B", "QB-c21") + ids("B", "QB-c29") + ids("B", "QB-c58")
+HEAT54_B = ["1105424265876410"]                  # 95-ad pull: the 54 s cut, kWh screen 16.00 against 20.96 (23.7%), says 30%
+DONTHEAT_B = ids("B", "QB-c58")                  # Sunny 1200W "3 reasons not to buy", 2 ads, 30% said with no test
+CAR_B = ids("B", "QB-c59")                       # Puro Max car film: "30 CADR" caption, no unit; the page 30 m³/h
+HEAT_ALL_B = HEAT54_B + [l for l in HEAT_B if l not in HEAT54_B] + DONTHEAT_B
+assert len(HEAT54_B + DONTHEAT_B + CAR_B) == 4 and len(HEAT_ALL_B) == 18 and HEAT54_B[0] in HEAT_B
 BELL_B = ids("B", "QB-c03") + ids("B", "QB-c02")
 AIG_B = ids("B", "QB-c12")
 SD_B = ids("B", "QB-c41")                        # SD card film: 1,200 said, ₹995 drawn, "Up to 44% off" end card
@@ -95,7 +112,7 @@ DASH4G_B = ids("B", "QB-c42")                    # 4G dashcam: 2K in voice and t
 SMART_Q450_B = ["2418312845648219"]              # the seventh smoke-demo ad: Smart Presence text to the Q450 page
 Q450_SKIT_B = ids("B", "QB-c33")                 # "330 CADR" banter, both ads to Q450 pages
 SALE_B = ids("B", "QB-c50") + ids("B", "QB-c54") + ids("B", "QB-c55") + ids("B", "QB-c57")   # the five lock sale cards
-SALE_ALL_B = sorted((l for l, a in COMP["ads"].items() if a["brand"] == "B" and a["tags"].get("concept_id", "") >= "QB-c43"),
+SALE_ALL_B = sorted((l for l, a in COMP["ads"].items() if a["brand"] == "B" and "QB-c43" <= a["tags"].get("concept_id", "") <= "QB-c57"),  # c58, c59 (13 Dec) are films
                     key=lambda l: (COMP["ads"][l]["tags"]["concept_id"], l))
 SALE_ALL_B = ids("B", "QB-c43") + [l for l in SALE_ALL_B if l not in ids("B", "QB-c43")]   # the all-lines card first: "every order"
 assert len(SALE_B) == 5 and len(SALE_ALL_B) == 18
@@ -104,9 +121,9 @@ DASH_NOW_B = sorted((l for l, a in COMP["ads"].items() if a["brand"] == "B" and 
 assert len(SD_B) == 1 and len(DASH4G_B) == 1 and len(Q450_SKIT_B) == 2 and len(DASH_NOW_B) == 7
 for name, group, n in [("LOCK_A", LOCK_A, 2), ("TECH_A", TECH_A, 6), ("CHABI_A", CHABI_A, 1), ("MONSOON_A", MONSOON_A, 2),
                        ("WHITEFAN_A", WHITEFAN_A, 1), ("FLEX_A", FLEX_A, 2), ("TDS_A", TDS_A, 1), ("MALAYALAM_A", MALAYALAM_A, 1), ("GAG_A", GAG_A, 3),
-                       ("RISHTA_A", RISHTA_A, 3), ("SHOWROOM_A", SHOWROOM_A, 3), ("HEAT_B", HEAT_B, 14), ("Q450_B", Q450_B, 3), ("NANI_A", NANI_A, 4),
+                       ("RISHTA_A", RISHTA_A, 3), ("SHOWROOM_A", SHOWROOM_A, 3), ("HEAT_B", HEAT_B, 16), ("Q450_B", Q450_B, 3), ("NANI_A", NANI_A, 4),
                        ("CHUTNEY_A", CHUTNEY_A, 3), ("ORDER_A", ORDER_A, 2), ("DIWALI_A", DIWALI_A, 3),
-                       ("CUST_B", CUST_B, 1), ("CARDS_B", CARDS_B, 8), ("DONT_B", DONT_B, 4), ("BELL_B", BELL_B, 2),
+                       ("CUST_B", CUST_B, 1), ("CARDS_B", CARDS_B, 8), ("DONT_B", DONT_B, 6), ("BELL_B", BELL_B, 2),
                        ("BOLT_A", BOLT_A, 2), ("AMC_A", AMC_A, 9), ("ALTHEA_IMG_A", ALTHEA_IMG_A, 2), ("COMBO_B", COMBO_B, 3), ("BELLCARD_B", BELLCARD_B, 2)]:
     assert len(group) == n and all(l in COMP["ads"] for l in group), name
 
@@ -127,6 +144,7 @@ COMPLIANCE_B = [
     "No \"hack-proof\", \"unbreakable\" or \"India's #1\" without a test report or a source on screen.",
     "Fill the brand field before any catalogue ad goes live; no unfilled placeholder text.",
     "A free gift names the gift and its order floor as the site states it (\"above Rs 6,000\" in the 12 Dec header), with the sale's end date.",
+    "A saving is the figure your own test shows on screen, with what it was tested against and for how long (your 54-second heater cut shows 16.00 against 20.96 kWh, 23.7%, under a spoken 30%).",
     "Written consent from customers and any staff shown; hide house numbers; show the maid's access as a feature, never her face without consent.",
 ]
 MEASURE_A = [
@@ -167,7 +185,7 @@ rows = [
 A_SCRIPTS.append({
     "title": "Parents' front door in 40 seconds: the lock opens by second 5",
     "persona": "30 to 40, lives away from their parents, buys for the parents' home; speaks Hinglish.",
-    "why": "Your parents' film runs as 2 ads and 3 versions: a son fits the SL 1 for his parents. The lock appears at 25 s of 71.5, and the film ends with no card or price, as your Chabi skit does. All 19 of Qubo's lock ads are in English, and none of your 57 ads started from 12 Nov is a lock.",
+    "why": "Your parents' film runs as 2 ads and 3 versions: a son fits the SL 1 for his parents. The lock appears at 25 s of 71.5, and the film ends with no card or price, as your Chabi skit does. All 19 of Qubo's lock ads are in English, and none of your 56 ads started from 13 Nov is a lock.",
     "evidence_ads": LOCK_A,
     "format": "Family vlog, phone footage, one voiceover, vertical 9:16, captions on",
     "length": "40 seconds", "language": "Hinglish",
@@ -312,7 +330,7 @@ rows = [
 A_SCRIPTS.append({
     "title": "The same door in Tamil, Telugu and Malayalam, for South Indian homes",
     "persona": "Tamil, Telugu or Malayalam speaking son or daughter buying for parents in Chennai, Hyderabad or Kochi.",
-    "why": "12 of your 89 video ads are in Tamil (6), Telugu (4) or Malayalam (2), all started 2 Aug to 5 Oct; two carry English captions over the voice. None of Qubo's 54 video ads is regional, and all 19 of its lock ads are English.",
+    "why": "12 of your 89 video ads are in Tamil (6), Telugu (4) or Malayalam (2), all started 2 Aug to 5 Oct; two carry English captions over the voice. None of Qubo's 59 video ads is regional, and all 19 of its lock ads are English.",
     "evidence_ads": ZEN_A[:3] + WHITEFAN_A + MALAYALAM_A + ids("A", "AT-c14"),
     "format": "Direction 1's footage, three new voiceovers by native speakers, captions in each language with English captions under them, vertical",
     "length": "40 seconds", "language": "Tamil, Telugu and Malayalam (one cut each)",
@@ -347,7 +365,7 @@ rows = [
 B_SCRIPTS.append({
     "title": "\"Don't buy a smart lock\": three sarcastic reasons, in Hinglish",
     "persona": "25 to 40, rents or owns a flat in a city with domestic help, scrolls past product cards.",
-    "why": "Your Don't buy lists run 4 ads on a camera, a dashcam and a purifier, live up to 154 days. All 19 of your lock ads are English; none has a presenter. Atomberg's 3 lock films are Hinglish.",
+    "why": "Your Don't buy lists run 6 ads on four products, live up to 154 days; the newest, for the Sunny 1200W heater, started 8 Dec. All 19 of your lock ads are English; none has a presenter. Atomberg's 3 lock films are Hinglish.",
     "evidence_ads": DONT_B + LOCK_A[:1] + CHABI_A,
     "format": "One man to camera at a door, sarcastic list, cutaways to the lock and app, vertical",
     "length": "40 seconds", "language": "Hinglish",
@@ -434,7 +452,7 @@ rows = [
 B_SCRIPTS.append({
     "title": "Test it like the heater: one door, one fitter, a timer on screen",
     "persona": "Owner who wants a smart lock but fears drilling, damage or a long visit.",
-    "why": "Your newest idea, the Sunny heater test, runs as 14 of your 90 ads and 27 versions, started 8, 9 and 11 Dec: a presenter puts three problems to the product and tests each on camera. Two lock cards say \"Installed in Minutes\"; no lock ad of yours shows a fitting from start to end.",
+    "why": "Your highest-scoring idea, the Sunny heater test, runs as 16 of your 95 ads and 30 versions on two cuts, started 8, 9 and 11 Dec: a presenter puts three problems to the product and tests each on camera. Two lock cards say \"Installed in Minutes\"; no lock ad of yours shows a fitting from start to end.",
     "evidence_ads": HEAT_B[:1] + CARDS_B[:4],
     "format": "Test format, as in the heater film: a presenter, one fitter at one door, a timer on screen, vertical",
     "length": "40 seconds", "language": "Hinglish",
@@ -541,12 +559,12 @@ persp = {
                  "first_test": "Today: \"2-year No Service Cost warranty, then pay only for parts\" on every Intellon card and text; drop 12k pincodes or show its source."},
             ],
         },
-        "workhorse_read": "By the leaning score your ₹400 saving line leads (15 pedestal and wall fan ads, up to 168 days), then your Intellon no-AMC and service cards (9 image ads, 77 to 263 days) and the technician films (6 Intellon ads, up to 242 days). Your 128 ads sit on 90 ideas, none above 4 ads (the Nani review and the city tier list have 4 each); 8 of your 12 ads live 183 days or more are image cards, and one monsoon pedestal skit runs in two cuts with different openings. Qubo leans on its lock catalogue set, 10 ads up to 605 days, inside the product you share; its second series is a four-day sale, 18 image cards started 11 Dec, 5 of them locks.",
-        "now_read": "57 of your 128 started 12 Nov to 11 Dec: 19 Zenova (two Zenova Fresh juice cards and a second Flex blender ad among them), 7 Velza, 6 Intellon, 6 Zephyr, 5 Althea, 5 pedestal fan, 3 wall fan, 3 ceiling fan, 2 catalogue cards, 1 exhaust fan; 15 are image ads; no lock. Qubo's 47 from 16 Nov include 18 sale cards of 11 Dec (5 of them locks), 14 heater ads started 8, 9 and 11 Dec and 7 dashcam videos.",
+        "workhorse_read": "By the leaning score your ₹400 saving line leads (15 pedestal and wall fan ads, up to 168 days), then your Intellon no-AMC and service cards (9 image ads, 77 to 263 days) and the technician films (6 Intellon ads, up to 242 days). Your 128 ads sit on 90 ideas, none above 4 ads (the Nani review and the city tier list have 4 each); 8 of your 12 ads live 183 days or more are image cards, and one monsoon pedestal skit runs in two cuts with different openings. Qubo leans on its lock catalogue set, 10 ads up to 605 days, inside the product you share; its second series is a four-day sale, 18 image cards started 11 Dec, 5 of them locks, and its heater test, 16 ads on two cuts started 8 to 11 Dec, is now its highest-scoring idea.",
+        "now_read": "56 of your 128 started 13 Nov to 11 Dec: 19 Zenova (two Zenova Fresh juice cards and a second Flex blender ad among them), 6 Velza, 6 Intellon, 6 Zephyr, 5 Althea, 5 pedestal fan, 3 wall fan, 3 ceiling fan, 2 catalogue cards, 1 exhaust fan; 15 are image ads; no lock. Qubo's 52 from 16 Nov include 18 sale cards of 11 Dec (5 of them locks), 18 heater ads started 8 to 11 Dec, 7 dashcam videos and a car purifier film of 5 Dec.",
         "india_read": [
-            "Language: video, you speak Hinglish in 59 of 89, English in 15, Tamil in 6, Telugu in 4, Malayalam in 2, Hindi in 1 (2 unclear); the machine could not read 4 of the regional films and part of the Hindi one. Qubo Hinglish in 40 of 54, English in 14 (8 of them silent with English text). Image: 38 of your 39 English, 1 Hinglish; all 36 of Qubo's English. Locks: your 3 films Hinglish, 2 cards English; Qubo's 19 English.",
-            "Timing: your Diwali clean-up skit started 4 Dec (3 ads, 2 of them name Diwali), 26 days after Diwali (8 Nov 2026); your 8 ads of 4 to 6 Nov came 2 to 4 days before it, and your Zenova Fresh list (19 Oct) cites a festive-season upgrade; your monsoon pedestal skit started 14 Aug and your two Malayalam films 17 Sep and 5 Oct. Qubo's 10 ads of 26 Oct to 3 Nov, 8 of them purifiers, came 5 to 13 days before it; its heater ads started 8, 9 and 11 Dec, and its 18 sale cards on 11 Dec for a sale of 11 to 14 Dec that names no festival.",
-            "Destination: 127 of your 128 go to atomberg.com and 1 to Amazon.in; all 90 of Qubo's go to quboworld.com. Your parents' film lands on the SL 1 page, your Chabi skit and 2 lock cards on the smart-locks collection; 11 of Qubo's 19 land on its lock collection and 8 on a model's page.",
+            "Language: video, you speak Hinglish in 59 of 89, English in 15, Tamil in 6, Telugu in 4, Malayalam in 2, Hindi in 1 (2 unclear); the machine could not read 4 of the regional films and part of the Hindi one. Qubo Hinglish in 45 of 59, English in 14 (8 of them silent with English text; the car purifier film's speech was lost, its captions Hinglish). Image: 38 of your 39 English, 1 Hinglish; all 36 of Qubo's English. Locks: your 3 films Hinglish, 2 cards English; Qubo's 19 English.",
+            "Timing: your Diwali clean-up skit started 4 Dec (3 ads, 2 of them name Diwali), 26 days after Diwali (8 Nov 2026); your 8 ads of 4 to 6 Nov came 2 to 4 days before it, and your Zenova Fresh list (19 Oct) cites a festive-season upgrade; your monsoon pedestal skit started 14 Aug and your two Malayalam films 17 Sep and 5 Oct. Qubo's 10 ads of 26 Oct to 3 Nov, 8 of them purifiers, came 5 to 13 days before it; its 18 heater ads started 8 to 11 Dec and a car purifier film 5 Dec, and its 18 sale cards on 11 Dec for a sale of 11 to 14 Dec that names no festival.",
+            "Destination: 127 of your 128 go to atomberg.com and 1 to Amazon.in; all 95 of Qubo's go to quboworld.com. Your parents' film lands on the SL 1 page, your Chabi skit and 2 lock cards on the smart-locks collection; 11 of Qubo's 19 land on its lock collection and 8 on a model's page.",
         ],
         "scripts": A_SCRIPTS,
     },
@@ -554,7 +572,7 @@ persp = {
         "verdict": "Smart locks: Hinglish lock films are 3 of Atomberg's 128 ads; your 19 lock ads are all English. Your edge: lock cards, 7 of your 10 most shown image ads.",
         "plan": {
             "focus": {"title": "Run \"Don't buy a smart lock\" in Hinglish.",
-                      "why": "Your Don't buy lists run 4 ads on a camera, a dashcam and a purifier, live up to 154 days. All 19 of your lock ads are English, and none has a presenter.",
+                      "why": "Your Don't buy lists run 6 ads on four products, live up to 154 days; the newest, on the Sunny 1200W, started 8 Dec. All 19 of your lock ads are English, and none has a presenter.",
                       "basis": SER_B_DONT, "evidence": "strong", "effort": "Low",
                       "first_test": "One man, 40 seconds, Hinglish: three sarcastic reasons (keys, the maid's hours, who came in), then fingerprint, timed passcode, free fitting.",
                       "script": 1},
@@ -569,7 +587,7 @@ persp = {
                  "first_test": "Three customers, 40 seconds, English with Hinglish captions, end card with 7 ways and free fitting in 60+ cities.",
                  "script": 3},
                 {"title": "Test the lock on camera, like the heater.",
-                 "why": "Your heater test is 14 of 90 ads and 27 versions on one video, started 8 to 11 Dec; heater ads hold 4 of the first 11 places in your video view by impressions. No lock ad tests anything.",
+                 "why": "Your heater test, now your highest-scoring idea, is 16 of 95 ads in 30 versions, started 8 to 11 Dec; heater ads hold 4 of the first 11 places in your video view by impressions. No lock ad tests.",
                  "basis": "idea:B:QB-c32", "evidence": "strong", "effort": "Medium",
                  "first_test": "One fitting filmed in one take with a timer, 40 seconds, Hinglish, the fitting time as filmed.",
                  "script": 4},
@@ -579,23 +597,23 @@ persp = {
                  "why": "10 of your 19 lock ads show unfilled brand text in the Library. Two cards say 3 Years Warranty, two say 2+ Years; the Select page says 2 years, the Nova 3.",
                  "basis": "ads:" + ",".join(LOCK_FILL_B), "effort": "Low",
                  "first_test": "Today: check the catalogue fills the brand, set each card's warranty to its product page, drop \"Get offer\" where none exists."},
-                {"title": "Print the gift's terms on the 18 sale cards.",
-                 "why": "All 18 say a free gift with every order; your site header says above Rs 6,000. Five name no gift, ten a charger or power bank, three either. None shows a price.",
-                 "basis": "ads:" + ",".join(SALE_ALL_B), "effort": "Low",
-                 "first_test": "Today, before 14 Dec: add \"on orders above Rs 6,000\", the gift for each product and the sale price to every card and text."},
+                {"title": "Say the heater saving your own screen shows.",
+                 "why": "Your 54-second heater cut shows 16.00 against 20.96 kWh, 23.7% less, while its voice and text say 30%; your 1200W film says 30% with no test. The two product pages give no figure.",
+                 "basis": "ads:" + ",".join(HEAT54_B + DONTHEAT_B), "effort": "Low",
+                 "first_test": "Today: \"about 24% less than a blower in our test\" in every heater text and voice, kWh screen shown, or the test behind 30%."},
             ],
         },
-        "workhorse_read": "Your highest-scoring series is the lock catalogue set, 10 of 90 ads live 373 to 605 days, all made in 2025; its 8 cards were 7 of your 10 most shown image ads on 11 Dec. Next comes the Rewards Days Sale, 18 image cards in 15 ideas on four product lines and an all-lines card, all started 11 Dec, then the dashcam rank line on all 11 dashcam videos. Your heater test carries the most ads of any idea in either sample, 14 of 90 in 27 versions, and ranks third by idea score although no ad of it is older than 2 days. Atomberg's 128 ads sit on 90 ideas, none above 4 ads; its lock is two Hinglish films and one card.",
-        "now_read": "47 of your 90 started 16 Nov to 11 Dec: 18 sale cards on 11 Dec (5 locks, 6 dashcams, 5 purifiers, a doorbell, an all-lines card), 14 heater ads (8, 9 and 11 Dec), 7 dashcam videos (five road clips, the Pro 2K install film and the 4G service-centre film), 6 purifier ads (three combo cards, a second Q450 skit ad and two smoke-demo ads), the AI Guard explainer and the SD card bundle film; your only new lock ads are the 5 sale cards. Atomberg's 57 from 12 Nov are mostly kitchen: 19 Zenova, 7 Velza, 6 Zephyr, 5 Althea; no lock.",
+        "workhorse_read": "Your highest-scoring series is the lock catalogue set, 10 of 95 ads live 373 to 605 days, all made in 2025; its 8 cards were 7 of your 10 most shown image ads on 11 Dec. Next come the Rewards Days Sale, 18 image cards in 15 ideas, all started 11 Dec, then, level, the Don't buy lists (6 ads on four products, the heater the newest) and the dashcam rank line on all 11 dashcam videos. Your heater test is now your highest-scoring idea, 16 of 95 ads in 30 versions on two cuts, though no ad of it is older than 5 days. Atomberg's 128 ads sit on 90 ideas, none above 4 ads; its lock is two Hinglish films and one card.",
+        "now_read": "52 of your 95 started 16 Nov to 11 Dec: 18 sale cards on 11 Dec (5 locks, 6 dashcams, 5 purifiers, a doorbell, an all-lines card), 18 heater ads (8 to 11 Dec: 16 on two cuts of the test, 2 on the 1200W Don't buy film), 7 dashcam videos (five road clips, the Pro 2K install film and the 4G service-centre film), 7 purifier ads (three combo cards, a second Q450 skit ad, two smoke-demo ads and the Puro Max car film of 5 Dec), the AI Guard explainer and the SD card bundle film; your only new lock ads are the 5 sale cards. Atomberg's 56 from 13 Nov are mostly kitchen: 19 Zenova, 6 Velza, 6 Zephyr, 5 Althea; no lock.",
         "india_read": [
-            "Language: video, you speak Hinglish in 40 of 54 and English in 14 (8 of them silent with English text); Atomberg Hinglish in 59 of 89, English in 15, Tamil in 6, Telugu in 4, Malayalam in 2, Hindi in 1 (2 unclear). Image: all 36 of yours are English; Atomberg's 39 are 38 English and 1 Hinglish. Locks: your 19 English, Atomberg's 3 films Hinglish and 2 cards English.",
-            "Timing: your 10 ads of 26 Oct to 3 Nov, 8 of them purifiers, came 5 to 13 days before Diwali (8 Nov 2026); your heater ads started 8, 9 and 11 Dec. Atomberg started a Diwali clean-up skit on 4 Dec, 26 days after it (3 ads, 2 name Diwali). 11 of your 19 lock ads started between March and November 2025; your 18 sale cards started 11 Dec for a sale of 11 to 14 Dec that names no festival.",
-            "Destination: all 90 of yours go to quboworld.com, 11 lock ads to the lock collection, 4 to the Select page, 2 to the Ultra Wi-Fi page and 2 to the Essential page; 127 of Atomberg's 128 go to atomberg.com and 1 to Amazon.in.",
+            "Language: video, you speak Hinglish in 45 of 59 and English in 14 (8 of them silent with English text; the car purifier film's speech was lost, its captions Hinglish); Atomberg Hinglish in 59 of 89, English in 15, Tamil in 6, Telugu in 4, Malayalam in 2, Hindi in 1 (2 unclear). Image: all 36 of yours are English; Atomberg's 39 are 38 English and 1 Hinglish. Locks: your 19 English, Atomberg's 3 films Hinglish and 2 cards English.",
+            "Timing: your 10 ads of 26 Oct to 3 Nov, 8 of them purifiers, came 5 to 13 days before Diwali (8 Nov 2026); your 18 heater ads started 8 to 11 Dec and the car purifier film 5 Dec. Atomberg started a Diwali clean-up skit on 4 Dec, 26 days after it (3 ads, 2 name Diwali). 11 of your 19 lock ads started between March and November 2025; your 18 sale cards started 11 Dec for a sale of 11 to 14 Dec that names no festival.",
+            "Destination: all 95 of yours go to quboworld.com, 11 lock ads to the lock collection, 4 to the Select page, 2 to the Ultra Wi-Fi page and 2 to the Essential page; 127 of Atomberg's 128 go to atomberg.com and 1 to Amazon.in.",
         ],
         "scripts": B_SCRIPTS,
     },
     "extras": {
-        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md) and from each brand's website (research/<brand>/site.md: Atomberg read 8 Dec 2026, its Althea, Intellon, fan, lock, Zephyr and mixer pages again 11 Dec and its exhaust fan and Zenova Fresh pages 12 Dec, and its Zenova Flex, Aris Contour, Renesa Prime, pedestal fan, Intellon and SL 1 pages on the evening of 12 Dec; Qubo read 23 Nov 2026, its heater and Q450 pages 10 Dec, its lock, doorbell, combo, dashcam, bundle, Q450 and heater pages 11 Dec, and the store and the 11 pages its sale ads land on 12 Dec). Atomberg's sample is 128 of about 308 live ads, Qubo's 90 of about 110; the 29 Atomberg and 5 Qubo image ads read 11 Dec came from the image-and-meme view sorted by impressions, highest first, Qubo's 12 video ads of 11 Dec from its video view sorted the same way, Qubo's 18 sale cards from its image-and-meme view in the relevancy order on 12 Dec, 7 Atomberg and 13 Qubo ads from the view sorted lowest first, and Atomberg's 22 newest additions from keyword searches for \"you\" (8 ads) and \"your\" among video ads (14 ads) in the default order on 12 Dec. Compare shares, not counts.",
+        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md) and from each brand's website (research/<brand>/site.md: Atomberg read 8 Dec 2026, its Althea, Intellon, fan, lock, Zephyr and mixer pages again 11 Dec and its exhaust fan and Zenova Fresh pages 12 Dec, and its Zenova Flex, Aris Contour, Renesa Prime, pedestal fan, Intellon and SL 1 pages on the evening of 12 Dec; Qubo read 23 Nov 2026, its heater and Q450 pages 10 Dec, its lock, doorbell, combo, dashcam, bundle, Q450 and heater pages 11 Dec, the store and the 11 pages its sale ads land on 12 Dec, and its two heater pages and the Puro Max car purifier page 13 Dec). Atomberg's sample is 128 of about 308 live ads, Qubo's 95 of about 110; the 29 Atomberg and 5 Qubo image ads read 11 Dec came from the image-and-meme view sorted by impressions, highest first, Qubo's 12 video ads of 11 Dec from its video view sorted the same way, Qubo's 18 sale cards from its image-and-meme view in the relevancy order on 12 Dec, 7 Atomberg and 13 Qubo ads from the view sorted lowest first, Atomberg's 22 newest additions from keyword searches for \"you\" (8 ads) and \"your\" among video ads (14 ads) in the default order on 12 Dec, and Qubo's 5 newest from a keyword search for \"your\" in the default order on 13 Dec. Compare shares, not counts.",
         "contradictions": {
             "A": [
                 {"text": "Lock: the 2 lock cards say 5 levels of security on the image and 5 deadbolts in the text; the SL 1 title says 5 Stainless Steel Bolt and the landing collection says neither. The parents' film promises 6 ways in its text while the voice names four; the Chabi skit says three aloud and four in captions. The site lists six.",
@@ -610,16 +628,16 @@ persp = {
                  "ads": MONSOON_A[:1] + WHITEFAN_A + EXH_A + WALL_A + ["903369339373221", "1322308182660958"] + MALAYALAM_A},
             ],
             "B": [
-                {"text": "The lock cards say 3 Years Warranty with no asterisk in one pair of ads and 2+ Years Warranty with starred free installation and unstated terms in another; the Select page says 2 years.",
-                 "ads": ["1795297537743787", "1401638150930044", "2040285316467019", "972112558410325"]},
-                {"text": "Three combo cards promise 2 years (\"Breathe Easy for 2 Years\", \"Zero Worries\", \"You're Covered\") and save up to ₹3,000 with no base price; the Q450 pages give a 1 year warranty, filter life up to 9,000 hours and the combo at ₹9,990 against ₹19,990.",
-                 "ads": COMBO_B},
+                {"text": "Heater saving: the 54-second cut of the heater test shows 16.00 kWh against 20.96 kWh for a blower, 23.7% less, while its voice says approximately 30% and its text up to 30%; the blower panel reads 10 hours 29 minutes where the voice says over an hour. The 1200W Don't buy film says 30% with no test, and its text's second reason (tip-over) is not the spoken one (the bill). The heaters page says up to 30%; the two product pages give no figure. Both 1200W ads say now ₹2,990, shop now; its page showed Sold out on 13 Dec.",
+                 "ads": HEAT54_B + DONTHEAT_B + HEAT_B[:1]},
+                {"text": "Warranty: the lock cards say 3 Years Warranty with no asterisk in one pair of ads and 2+ Years Warranty with unstated terms in another, where the Select page says 2 years; three combo cards promise 2 years and save up to ₹3,000 with no base price, where the Q450 pages give a 1 year warranty and filter life up to 9,000 hours.",
+                 "ads": ["1795297537743787", "1401638150930044", "2040285316467019", "972112558410325"] + COMBO_B},
                 {"text": "All 18 sale cards promise a free gift with every order; the site header on every page they land on says above Rs 6,000. Five cards name no gift, ten name a wireless charger or power bank with no rule for which, three carousels say either; none shows a price, while the pages list Rs 6,990 to 19,990 at 33 to 56% off.",
                  "ads": SALE_ALL_B},
                 {"text": "The 4G dashcam ad says 2K in its text and voice; its page lists 1920*1080 and sells it with 1 or 3 years of CloudPlay, which the ad never names. The SD card film ends on Up to 44% off; the three bundles on the page are 27, 29 and 38% off.",
                  "ads": DASH4G_B + SD_B},
-                {"text": "The Q450 skit claims 330 CADR against a rival's 250, and a smoke-demo ad sends a Smart Presence text to the Q450 page; that page lists 300 m3/h (the 330 model is the Q400) and does not name Smart Presence.",
-                 "ads": Q450_SKIT_B + SMART_Q450_B},
+                {"text": "CADR: the Q450 skit claims 330 CADR against a rival's 250, where the Q450 page lists 300 m3/h (the 330 model is the Q400); the car purifier film captions 30 CADR with no unit, where its text and page say 30 m³/h, a tenth of the Q450. A smoke-demo ad sends a Smart Presence text to the Q450 page, which does not name Smart Presence.",
+                 "ads": Q450_SKIT_B + CAR_B + SMART_Q450_B},
             ],
         },
         "comparable": {
@@ -634,31 +652,31 @@ persp = {
                 {"label": "The purifier each one sells",
                  "A": {"text": "The Intellon water purifier: 37 of 128 ads in 26 ideas, 15 of them image ads; 15 lean on service visits, AMC or the cost after the warranty, and 2 more films say pay only for the part that fails, over one filter cutaway.",
                        "ads": AMC_A[:3] + TECH_A[:2] + CUTAWAY_A},
-                 "B": {"text": "Air purifiers: 21 of 90 ads in 13 ideas; the smoke demo carries 7, three combo cards promise 2 years, 3 are presenters on room size, auto mode or the Don't buy list, and 5 are sale cards with a free gift.",
-                       "ads": ids("B", "QB-c27")[:1] + COMBO_B[:1] + ids("B", "QB-c29") + ids("B", "QB-c30") + ids("B", "QB-c31") + ids("B", "QB-c46")}},
+                 "B": {"text": "Air purifiers: 22 of 95 ads in 14 ideas; the smoke demo carries 7, three combo cards promise 2 years, 3 are presenters on room size, auto mode or the Don't buy list, 5 are sale cards with a free gift, and a car purifier film (5 Dec) captions 30 CADR with no unit.",
+                       "ads": ids("B", "QB-c27")[:1] + COMBO_B[:1] + ids("B", "QB-c29") + ids("B", "QB-c30") + ids("B", "QB-c31") + ids("B", "QB-c46") + CAR_B}},
                 {"label": "An electricity saving",
                  "A": {"text": "20 fan ads give a rupee saving, ₹400 on 15 pedestal and wall fans and ₹1,500 on 5 ceiling fans, each a summer, a season or a year.",
                        "ads": SAVE_A},
-                 "B": {"text": "14 heater ads say about 30% less electricity than a blower, from a smart-plug test shown on a phone with no readable figure; the heaters page says up to 30% with smart temperature control.",
-                       "ads": HEAT_B}},
+                 "B": {"text": "18 heater ads say about 30% less electricity: 16 on two cuts of a smart-plug test against a blower, 2 on a Don't buy film with no test. The one readable screen, in the 54-second cut, gives 16.00 against 20.96 kWh, 23.7%; the heaters page says up to 30%.",
+                       "ads": HEAT_ALL_B}},
                 {"label": "The newest push",
-                 "A": {"text": "A kitchen launch: 39 of the 57 ads started from 12 Nov sell the Zenova, the Velza, the Zephyr, the Althea juicer or unnamed kitchen cards.",
+                 "A": {"text": "A kitchen launch: 38 of the 56 ads started from 13 Nov sell the Zenova, the Velza, the Zephyr, the Althea juicer or unnamed kitchen cards.",
                        "ads": RISHTA_A[:1] + ids("A", "AT-c40") + ids("A", "AT-c37") + ids("A", "AT-c47")[:1] + ids("A", "AT-c27")},
-                 "B": {"text": "A heater launch and a sale: 14 ads on one presenter test video, started 8, 9 and 11 Dec, and 18 sale cards on 11 Dec, beside 7 dashcam videos started 16 Nov to 5 Dec.",
-                       "ads": HEAT_B[:2] + SALE_ALL_B[:2] + DASH_NOW_B[:2]}},
+                 "B": {"text": "A heater launch and a sale: 18 heater ads on three videos (two cuts of a presenter test and a Don't buy film), started 8 to 11 Dec, and 18 sale cards on 11 Dec, beside 7 dashcam videos started 16 Nov to 5 Dec and a car purifier film of 5 Dec.",
+                       "ads": HEAT54_B + DONTHEAT_B[:1] + SALE_ALL_B[:2] + DASH_NOW_B[:2] + CAR_B}},
                 {"label": "A price in the ad",
                  "A": {"text": "None of 128 states a price in text, voice or image; 2 Zenova films show a phone order screen at ₹7,399, 2 cuts of the pedestal skit a phone screen at ₹3629, and the Althea couple debate 15K. On 12 Dec the site lists the Zenova Flex at ₹7,399, the Aris Contour at ₹7,099, the Renesa Prime at ₹3,949, the pedestal fan at ₹3,799 and the Intellon at ₹18,999 (₹17,999 on 8 Dec); no ad for them gives one.",
                        "ads": ORDER_A + MONSOON_A + ids("A", "AT-c48") + FLEX_A[:1] + ids("A", "AT-c87") + MALAYALAM_A},
-                 "B": {"text": "6 of 90 show or state one: ₹3,490 and ₹7,990 on images, INR 5990 and ₹6,490 in text, 19,900 and a 2,500 camera said aloud. Three combo cards say save up to ₹3,000 with no base price; the 18 sale cards give none.",
-                       "ads": ["1088717086222561", "1011962618598558", "1828691691913803", "1068646366168711", "1158325139855724"] + SD_B + COMBO_B}},
+                 "B": {"text": "9 of 95 show or state one: ₹3,490 and ₹7,990 on images, INR 5990 and ₹6,490 in text, 19,900 and a 2,500 camera said aloud, and in 3 heater texts only ₹5,490 (2000W) and ₹2,990 (1200W), both as on the pages 13 Dec. Three combo cards say save up to ₹3,000 with no base price; the sale cards give none.",
+                       "ads": ["1088717086222561", "1011962618598558", "1828691691913803", "1068646366168711", "1158325139855724"] + SD_B + HEAT54_B + DONTHEAT_B + COMBO_B}},
                 {"label": "Free installation",
                  "A": {"text": "None of 128 ads offers free installation; the SL 1 page does.", "ads": []},
-                 "B": {"text": "11 of 90 ads say free installation: 7 lock ads and 4 doorbell ads; no sale card does.",
+                 "B": {"text": "11 of 95 ads say free installation: 7 lock ads and 4 doorbell ads; no sale card does.",
                        "ads": INSTALL_B}},
                 {"label": "Made against sent",
                  "A": {"text": "110 distinct videos and images behind 128 ads and 157 versions; nine shoots are cut into 26 videos with different openings (the newest, a monsoon skit opened on the sofa or on the balcony), six image files run as two ads each and the statue card as three.",
                        "ads": MONSOON_A + RISHTA_A[:2] + NANI_A[:2] + BOLT_A},
-                 "B": {"text": "57 distinct videos and images behind 90 ads and 118 versions; the heater video runs as 14 ads, the smoke demo as 7, four lock cards and three sale cards as two ads each.",
+                 "B": {"text": "60 distinct videos and images behind 95 ads and 125 versions; the long heater video runs as 15 ads, the smoke demo as 7, the 1200W film, four lock cards and three sale cards as two ads each.",
                        "ads": HEAT_B[:2] + ids("B", "QB-c27")[:2] + CARDS_B[:2]}},
             ],
         },

@@ -22,7 +22,7 @@
   "sale_all_lines": "Sale card, four lines"
  },
  "site": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-13",
   "A": [
    {
     "key": "smart_lock",
@@ -93,7 +93,7 @@
    },
    {
     "key": "air_purifier",
-    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec; R250 ₹6,990 (56% off) on 12 Dec",
+    "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec; R250 ₹6,990 (56% off) on 12 Dec; Car Air Purifier Puro Max (New Launch) ₹5,490 (list ₹10,990) on 13 Dec, \"30 m³/h CADR\", True HEPA H13, auto mode with a PM2.5 sensor, a Type-C USB cable",
     "url": "https://www.quboworld.com/products/q1000-smart-air-purifier"
    },
    {
@@ -113,12 +113,12 @@
    },
    {
     "key": "room_heater",
-    "claim": "Sunny 2000W ₹5,490 (list ₹11,990) and Sunny 1200W ₹2,990: \"PTC Technology\", \"Up to 200 Sq. Ft.\", tip-over and overheat protection; the heaters collection (11 Dec) says \"Save up to 30% in electricity bills with smart temperature control\" and calls Smart Presence a reminder",
+    "claim": "Sunny 2000W ₹5,490 (list ₹11,990, 54% off) and Sunny 1200W ₹2,990 (list ₹5,990, 50% off, shown sold out on 13 Dec): \"PTC Technology\", 4 heating modes, 70° oscillation, \"Timer 12 Hours\", tip-over and overheat protection, a 16A plug (2000W) or 6A (1200W); the heaters collection (11 Dec) says \"Save up to 30% in electricity bills with smart temperature control\"; the two product pages (13 Dec) give no saving figure",
     "url": "https://www.quboworld.com/collections/smart-heaters"
    },
    {
     "key": "auto_other",
-    "claim": "Tyre inflators, jump starters, car air purifiers, GPS trackers, smart bulbs and plugs, power banks",
+    "claim": "Tyre inflators, jump starters, GPS trackers, smart bulbs and plugs, power banks (the car air purifier is now advertised, under air purifiers)",
     "url": "https://www.quboworld.com/"
    },
    {
@@ -346,6 +346,11 @@
   "1546750317263214": "dashcam",
   "1510271984358749": "dashcam",
   "4515106905486283": "dashcam",
-  "2074828333216607": "video_doorbell"
+  "2074828333216607": "video_doorbell",
+  "1692097112588446": "room_heater",
+  "2998857733801526": "room_heater",
+  "2269119363651095": "room_heater",
+  "1105424265876410": "room_heater",
+  "1462182008828087": "air_purifier"
  }
 }

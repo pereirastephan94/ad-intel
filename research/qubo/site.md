@@ -145,3 +145,11 @@ Fetched with curl through the session proxy and read as page text: /products/sma
 - **Electricity**: the pages give no running-cost or saving figure; the 30% line (voice and ad text) has no source on the site, and the kWh screen in the 54 s cut gives 23.7 per cent.
 - **Car purifier**: "30 m³/h CADR", "True HEPA H13", the PM2.5 auto mode and a Type-C connection are on the page. The ad text's "12V socket adapter in the box" and "mounts on the headrest" are not in the text read, which lists a Type-C USB cable only. The page's CADR for the car unit is one tenth of the Q450's 300 m³/h.
 - **Gift floor**: the three pages carry the "above Rs 6,000" header; all three products clear it, and none of the new ads mentions the gift.
+
+## Re-read 13 Dec 2026 for the Atomberg vs Qubo comparison build
+Fetched again with curl through the session proxy on the build day: /products/smart-heater-2000w, /products/smart-heater-1200w and /products/car-air-purifier-puro-max (page text and each page's Shopify `.js` record, all 200).
+- Prices unchanged from the write-up's read: Sunny 2000W Rs. 5,490 (MRP Rs. 11,990, 54% off), Sunny 1200W Rs. 2,990 (MRP Rs. 5,990, 50% off), Puro Max Rs. 5,490 (MRP Rs. 10,990, 50% off). So the ad text's "Now ₹5,490" and "now ₹2,990" match the pages.
+- The Sunny 1200W page shows "Sold out" (its only variant is marked unavailable) on 13 Dec, while both 1200W ads, started 8 and 10 Dec, say "now ₹2,990. Shop now."
+- The Puro Max page lists "30 m³/h CADR", "Auto Mode with PM 2.5 Sensor", "3-in-1 True HEPA H13 Filtration" and a "Type-C USB cable"; no 12V adapter in the text read. The page title calls it a "New Launch".
+- The two heater pages carry no electricity-saving figure in their text; the 30% line sits on the heaters collection page only (read 11 Dec).
+- The "above Rs 6,000" free-gift header is on all three pages.

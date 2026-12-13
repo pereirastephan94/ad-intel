@@ -1,11 +1,11 @@
 {
  "meta": {
-  "snapshot_date": "2026-12-12",
+  "snapshot_date": "2026-12-13",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on five days. Atomberg: 128 of about 308 live ads. 30 are the first 30 of all ads in the Library's default order (read 20 Nov 2026; 29 video, 1 image); 30 more came from the all-ads view sorted by relevancy (read 8 Dec; all started 3 to 8 Dec); 7 more from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 23 were already in the sample); 10 more from the video view sorted by relevancy (read 10 Dec; the 10 new ones started 9 or 10 Dec); and 29 more from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 57, of which 1 was already in the sample; all 29 are image or catalogue ads started 3 Mar to 30 Nov 2026); and 8 more from a keyword search for \"you\" in the Library's default order (read 12 Dec; it showed 23, of which 15 were already in the sample; the 8 started 13 Jul to 11 Dec 2026: an exhaust fan video, two Zenova Fresh juicer cards, two more ads on image files already held, and three more ads on videos already held); and 14 more from a keyword search for \"your\" among video ads in the Library's default order (read 12 Dec; it showed 30 of about 149, of which 16 were already in the sample; the 14 started 2 Jun to 1 Dec 2026: 12 new videos and a second ad on a technician film already held). The all-ads and video views sorted by impressions, highest first, returned no ads; the video-only and image-only views in default order returned none (3 and 9 tries); the image-only views in the relevancy order and sorted by impressions either way returned none (3 tries each), as did the video view sorted by impressions, lowest first (2 tries), and the image-and-meme view in default order (1 try) and in the relevancy order (3 tries), and a keyword search for \"your\" among all ads (1 try, 12 Dec); so about 180 Atomberg ads are unseen, most of them videos. Qubo: 90 of about 110 live ads. 30 came from the all-ads view in default order and 12 more from the video view in default order (both read 20 Nov 2026); 13 more came from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 17 were already in the sample); 5 more came from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it listed 18 ads in all, 13 of them already in the sample, so all 18 are in the sample); and 12 more from the video view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 70, of which 18 were already in the sample; the 12 started 16 Nov to 11 Dec, 5 of them heater ads); and 18 more from the image-and-meme view in the relevancy order (read 12 Dec; it showed 30 of about 36, of which 12 were already in the sample; all 18 are Rewards Days Sale image ads started 11 Dec). Qubo's relevancy views (all-ads and video, two tries each), its all-ads view sorted by impressions highest first (two tries), its video view sorted by impressions lowest first, its image-only views (10 tries in default order, twice in each sort) and its other image-and-meme views (default order twice, relevancy once before 12 Dec, impressions lowest first) returned none, and its video view sorted by impressions highest first returned none on 10 Dec before it returned 30 on 11 Dec. So three views sorted by most impressions returned ads, all read 11 Dec (Qubo's 18 sale cards of 12 Dec come from a relevancy view, which says nothing about impressions): Atomberg's 29 new image ads plus the one already held are its 30 most shown image-and-meme ads that day; the 18 image ads Qubo's view listed that day are all in the sample; and Qubo's 12 new videos are among its 30 most shown video ads that day (the other 18 were already held and the crawler did not mark them). All Atomberg's videos come from orders that say nothing about most impressions; the 7 Atomberg and 13 Qubo ads from the lowest-impressions view are among each brand's least shown. Days live are counted to the day each ad was read; an ad read on an earlier day was not checked again. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on six days. Atomberg: 128 of about 308 live ads. 30 are the first 30 of all ads in the Library's default order (read 20 Nov 2026; 29 video, 1 image); 30 more came from the all-ads view sorted by relevancy (read 8 Dec; all started 3 to 8 Dec); 7 more from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 23 were already in the sample); 10 more from the video view sorted by relevancy (read 10 Dec; the 10 new ones started 9 or 10 Dec); and 29 more from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 57, of which 1 was already in the sample; all 29 are image or catalogue ads started 3 Mar to 30 Nov 2026); and 8 more from a keyword search for \"you\" in the Library's default order (read 12 Dec; it showed 23, of which 15 were already in the sample; the 8 started 13 Jul to 11 Dec 2026: an exhaust fan video, two Zenova Fresh juicer cards, two more ads on image files already held, and three more ads on videos already held); and 14 more from a keyword search for \"your\" among video ads in the Library's default order (read 12 Dec; it showed 30 of about 149, of which 16 were already in the sample; the 14 started 2 Jun to 1 Dec 2026: 12 new videos and a second ad on a technician film already held). The all-ads and video views sorted by impressions, highest first, returned no ads; the video-only and image-only views in default order returned none (3 and 9 tries); the image-only views in the relevancy order and sorted by impressions either way returned none (3 tries each), as did the video view sorted by impressions, lowest first (2 tries), and the image-and-meme view in default order (1 try) and in the relevancy order (3 tries), and a keyword search for \"your\" among all ads (1 try, 12 Dec); after the last Atomberg ads were read, the search for \"your\" also returned none among video ads in the relevancy order, among image-and-meme ads and among image-only ads (12 and 13 Dec) and among all ads in the relevancy order, and a search for \"the\" returned none (1 try each, 13 Dec); so about 180 Atomberg ads are unseen, most of them videos. Qubo: 95 of about 110 live ads. 30 came from the all-ads view in default order and 12 more from the video view in default order (both read 20 Nov 2026); 13 more came from the all-ads view sorted by impressions, lowest first (read 10 Dec; it showed 30, of which 17 were already in the sample); 5 more came from the image-and-meme view sorted by impressions, highest first (read 11 Dec; it listed 18 ads in all, 13 of them already in the sample, so all 18 are in the sample); and 12 more from the video view sorted by impressions, highest first (read 11 Dec; it showed 30 of about 70, of which 18 were already in the sample; the 12 started 16 Nov to 11 Dec, 5 of them heater ads); and 18 more from the image-and-meme view in the relevancy order (read 12 Dec; it showed 30 of about 36, of which 12 were already in the sample; all 18 are Rewards Days Sale image ads started 11 Dec); and 5 more from a keyword search for \"your\" among all ads in the Library's default order (read 13 Dec; it showed 30 of about 67, of which 25 were already in the sample; the 5 started 5 to 11 Dec 2026: three new videos, a 54-second cut of the heater test, a Sunny 1200W film run as 2 ads and a Puro Max car purifier film, and a fifteenth ad on the long heater video). Qubo's other views returned none: the all-ads view in the relevancy order (2 tries) and sorted by impressions, highest first (3 tries); the video view in the relevancy order (3 tries) and sorted by impressions, lowest first (1 try); the image-only views (10 tries in default order, 3 in each of the relevancy order and the two impressions sorts); the image-and-meme view sorted by impressions, lowest first (3 tries, the last on 13 Dec); and a keyword search for \"you\" (1 try, 13 Dec). The all-ads and video views in default order each came back empty once on 20 Nov before returning ads, the video view sorted by impressions, highest first, came back empty on 10 Dec before it returned 30 on 11 Dec, and the image-and-meme view in default order came back empty twice on 11 Dec, then showed 30 of about 35 on 12 Dec, all already in the sample. So three views sorted by most impressions returned ads, all read 11 Dec (Qubo's 18 sale cards of 12 Dec come from a relevancy view and its 5 ads of 13 Dec from a keyword search in the default order, neither of which says anything about impressions): Atomberg's 29 new image ads plus the one already held are its 30 most shown image-and-meme ads that day; the 18 image ads Qubo's view listed that day are all in the sample; and Qubo's 12 new videos are among its 30 most shown video ads that day (the other 18 were already held and the crawler did not mark them). All Atomberg's videos come from orders that say nothing about most impressions; the 7 Atomberg and 13 Qubo ads from the lowest-impressions view are among each brand's least shown. No video file of the 3 Qubo videos first read 13 Dec (4 ads) could be downloaded, so they are left out of every timing figure. Days live are counted to the day each ad was read; an ad read on an earlier day was not checked again. Both samples are partial: shares say how each brand's sampled ads look, not what it pays most for.",
   "sample_order": "default",
-  "sample_short": "Atomberg's are 128 of about 308 live ads, Qubo's 90 of about 110, read 20 Nov to 12 Dec; only some ads read 11 Dec come from views sorted by most impressions",
+  "sample_short": "Atomberg's are 128 of about 308 live ads, Qubo's 95 of about 110, read 20 Nov to 13 Dec; only some ads read 11 Dec come from views sorted by most impressions",
   "brands": {
    "A": {
     "name": "Atomberg",
@@ -27,10 +27,10 @@
    "B": {
     "name": "Qubo",
     "dir": "research/qubo",
-    "n": 90,
-    "n_video": 54,
+    "n": 95,
+    "n_video": 59,
     "n_image": 36,
-    "unique_videos": 28,
+    "unique_videos": 31,
     "unclear": {
      "video": 0,
      "image": 0
@@ -55,11 +55,11 @@
    "now_days": 30,
    "small_base": 10
   },
-  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, 8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the next 17 of Atomberg and 13 of Qubo, and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view and the 12 Qubo videos from the video view sorted by impressions, and 12 Dec 2026 for Qubo's 18 sale cards from the image-and-meme view in the relevancy order and Atomberg's 8 ads from a keyword search for \"you\" and 14 from a search for \"your\" among video ads, both in the default order (an ad started the day before it was read counts as 1 day live).",
-  "snapshot_note": "Ads were read live on 20 Nov, 8 Dec, 10 Dec, 11 Dec and 12 Dec 2026 (Qubo's 18 sale cards and Atomberg's 22 keyword-search ads); an ad read on an earlier day was not checked again, even when a later view showed it.",
-  "order_note": "Atomberg's videos come from the Library's default and relevancy orders (18 of them, read 12 Dec, from keyword searches for \"you\" and \"your\" in the default order) and, for 7 Atomberg and 13 Qubo ads, impressions lowest first; three views read 11 Dec are sorted by impressions, highest first: Atomberg's 29 and Qubo's 5 new image ads, and Qubo's 12 video ads of that day; Qubo's 18 sale cards come from its image-and-meme view in the relevancy order, read 12 Dec.",
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for Qubo's first 42 and Atomberg's first 30, 8 Dec 2026 for Atomberg's next 30, 10 Dec 2026 for the next 17 of Atomberg and 13 of Qubo, and 11 Dec 2026 for the 29 Atomberg and 5 Qubo image ads from the image-and-meme view and the 12 Qubo videos from the video view sorted by impressions, and 12 Dec 2026 for Qubo's 18 sale cards from the image-and-meme view in the relevancy order and Atomberg's 8 ads from a keyword search for \"you\" and 14 from a search for \"your\" among video ads, both in the default order, and 13 Dec 2026 for Qubo's 5 ads from a keyword search for \"your\" among all ads in the default order (an ad started the day before it was read counts as 1 day live).",
+  "snapshot_note": "Ads were read live on 20 Nov, 8 Dec, 10 Dec, 11 Dec, 12 Dec (Qubo's 18 sale cards and Atomberg's 22 keyword-search ads) and 13 Dec 2026 (Qubo's 5 keyword-search ads); Atomberg was last read 12 Dec. An ad read on an earlier day was not checked again, even when a later view showed it.",
+  "order_note": "Atomberg's videos come from the Library's default and relevancy orders (18 of them, read 12 Dec, from keyword searches for \"you\" and \"your\" in the default order) and, for 7 Atomberg and 13 Qubo ads, impressions lowest first; three views read 11 Dec are sorted by impressions, highest first: Atomberg's 29 and Qubo's 5 new image ads, and Qubo's 12 video ads of that day; Qubo's 18 sale cards come from its image-and-meme view in the relevancy order, read 12 Dec, and its 5 newest ads from a keyword search for \"your\" in the default order, read 13 Dec.",
   "order_method": "The default and relevancy orders are the Library's own and are not documented, so neither is a ranking by impressions or spend; the ads from the lowest-impressions view are among each brand's least shown, and the 11 Dec image-and-meme views and Qubo's 11 Dec video view rank ads by Library impressions, which is reach, not results. Scripts come from each write-up's reading checked against the captions; [?] marks a word that could not be made out, and a script, opening line or frame line holding one is labelled doubtful.",
-  "doubtful_scripts": 119
+  "doubtful_scripts": 123
  },
  "rows": [
   {
@@ -367,11 +367,11 @@
     ]
    },
    "B": {
-    "n": 26,
-    "share": 0.4815,
-    "ideas": 12,
-    "median_days": 2.0,
-    "versions": 41,
+    "n": 31,
+    "share": 0.5254,
+    "ideas": 14,
+    "median_days": 3,
+    "versions": 48,
     "founder": 0,
     "ad_ids": [
      "914360977729905",
@@ -385,13 +385,18 @@
      "1158325139855724",
      "1153634123796001",
      "952919071005083",
+     "1462182008828087",
+     "2998857733801526",
+     "1105424265876410",
      "1140748798813160",
+     "2269119363651095",
      "2286946752251084",
      "1194500326289965",
      "2351431918947557",
      "1761073355592463",
      "1529681152424643",
      "1852509459418276",
+     "1692097112588446",
      "2599744367513998",
      "2390377878396506",
      "1522839056371623",
@@ -471,7 +476,7 @@
    },
    "B": {
     "n": 14,
-    "share": 0.2593,
+    "share": 0.2373,
     "ideas": 11,
     "median_days": 52.0,
     "versions": 17,
@@ -495,7 +500,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.6,
+   "ratio": 1.75,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -551,7 +556,7 @@
    },
    "B": {
     "n": 8,
-    "share": 0.1481,
+    "share": 0.1356,
     "ideas": 2,
     "median_days": 17.5,
     "versions": 11,
@@ -567,9 +572,9 @@
      "1835657900908613"
     ]
    },
-   "status": "even",
-   "lead": null,
-   "ratio": 1.97,
+   "status": "A_lead",
+   "lead": "A",
+   "ratio": 2,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -604,7 +609,7 @@
    },
    "B": {
     "n": 6,
-    "share": 0.1111,
+    "share": 0.1017,
     "ideas": 3,
     "median_days": 16.0,
     "versions": 10,
@@ -620,7 +625,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.98,
+   "ratio": 1.81,
    "evidence": "moderate",
    "small_base": false,
    "cards": {
@@ -859,10 +864,10 @@
     "catalogue_card": 2
    },
    "B": {
-    "air_purifier": 21,
+    "air_purifier": 22,
     "smart_lock": 19,
+    "room_heater": 18,
     "dashcam": 17,
-    "room_heater": 14,
     "security_camera": 10,
     "video_doorbell": 6,
     "security_bundle": 2,
@@ -892,7 +897,7 @@
    "sale_all_lines": "Sale card, four lines"
   },
   "site": {
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "A": [
     {
      "key": "smart_lock",
@@ -963,7 +968,7 @@
     },
     {
      "key": "air_purifier",
-     "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec; R250 ₹6,990 (56% off) on 12 Dec",
+     "claim": "Ten models from 200 to 1000 sq ft; Q1000 \"1000 sq. ft. coverage area and 600 m3/h CADR\", ₹19,990; Q450 \"300 m3/h CADR\" (the Q400 is the 330 m3/h model), up to 450 sq ft, 1 year warranty, filter life up to 9,000 hours; Q450 and filter combo ₹9,990 (list ₹19,990) on 11 Dec; R250 ₹6,990 (56% off) on 12 Dec; Car Air Purifier Puro Max (New Launch) ₹5,490 (list ₹10,990) on 13 Dec, \"30 m³/h CADR\", True HEPA H13, auto mode with a PM2.5 sensor, a Type-C USB cable",
      "url": "https://www.quboworld.com/products/q1000-smart-air-purifier"
     },
     {
@@ -983,12 +988,12 @@
     },
     {
      "key": "room_heater",
-     "claim": "Sunny 2000W ₹5,490 (list ₹11,990) and Sunny 1200W ₹2,990: \"PTC Technology\", \"Up to 200 Sq. Ft.\", tip-over and overheat protection; the heaters collection (11 Dec) says \"Save up to 30% in electricity bills with smart temperature control\" and calls Smart Presence a reminder",
+     "claim": "Sunny 2000W ₹5,490 (list ₹11,990, 54% off) and Sunny 1200W ₹2,990 (list ₹5,990, 50% off, shown sold out on 13 Dec): \"PTC Technology\", 4 heating modes, 70° oscillation, \"Timer 12 Hours\", tip-over and overheat protection, a 16A plug (2000W) or 6A (1200W); the heaters collection (11 Dec) says \"Save up to 30% in electricity bills with smart temperature control\"; the two product pages (13 Dec) give no saving figure",
      "url": "https://www.quboworld.com/collections/smart-heaters"
     },
     {
      "key": "auto_other",
-     "claim": "Tyre inflators, jump starters, car air purifiers, GPS trackers, smart bulbs and plugs, power banks",
+     "claim": "Tyre inflators, jump starters, GPS trackers, smart bulbs and plugs, power banks (the car air purifier is now advertised, under air purifiers)",
      "url": "https://www.quboworld.com/"
     },
     {
@@ -3286,9 +3291,46 @@
   },
   "B": {
    "all": {
-    "n": 90,
-    "ideas_total": 57,
+    "n": 95,
+    "ideas_total": 59,
     "top": [
+     {
+      "n": 16,
+      "versions": 30,
+      "longest_days": 5,
+      "products": [
+       "room_heater"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 23.17,
+      "lead_ad": "1105424265876410",
+      "rows": {
+       "V1": 16
+      },
+      "media": {
+       "video": 16
+      },
+      "idea": "QB-c32",
+      "ad_ids": [
+       "1105424265876410",
+       "2286946752251084",
+       "1194500326289965",
+       "2351431918947557",
+       "1761073355592463",
+       "1529681152424643",
+       "1852509459418276",
+       "1692097112588446",
+       "2599744367513998",
+       "2390377878396506",
+       "1522839056371623",
+       "2341160676679009",
+       "4423214191287000",
+       "1132551212948874",
+       "29579978265029346",
+       "1909383953390863"
+      ]
+     },
      {
       "n": 2,
       "versions": 2,
@@ -3332,41 +3374,6 @@
       "idea": "QB-c04",
       "ad_ids": [
        "1789087895202463"
-      ]
-     },
-     {
-      "n": 14,
-      "versions": 27,
-      "longest_days": 2,
-      "products": [
-       "room_heater"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 20.57,
-      "lead_ad": "2286946752251084",
-      "rows": {
-       "V1": 14
-      },
-      "media": {
-       "video": 14
-      },
-      "idea": "QB-c32",
-      "ad_ids": [
-       "2286946752251084",
-       "1194500326289965",
-       "2351431918947557",
-       "1761073355592463",
-       "1529681152424643",
-       "1852509459418276",
-       "2599744367513998",
-       "2390377878396506",
-       "1522839056371623",
-       "2341160676679009",
-       "4423214191287000",
-       "1132551212948874",
-       "29579978265029346",
-       "1909383953390863"
       ]
      },
      {
@@ -3416,10 +3423,10 @@
      }
     ],
     "concentration": {
-     "top1": 0.0222,
-     "top3": 0.1889,
-     "top1_n": 2,
-     "top3_n": 17
+     "top1": 0.1684,
+     "top3": 0.2,
+     "top1_n": 16,
+     "top3_n": 19
     },
     "series": [
      {
@@ -3455,7 +3462,7 @@
        "2040285316467019",
        "972112558410325"
       ],
-      "share": 0.1111
+      "share": 0.1053
      },
      {
       "n": 18,
@@ -3500,7 +3507,39 @@
        "4515106905486283",
        "853164491225140"
       ],
-      "share": 0.2
+      "share": 0.1895
+     },
+     {
+      "n": 6,
+      "versions": 8,
+      "longest_days": 154,
+      "products": [
+       "air_purifier",
+       "dashcam",
+       "room_heater",
+       "security_camera"
+      ],
+      "cities": 0,
+      "ideas": 4,
+      "score": 18.13,
+      "lead_ad": "914360977729905",
+      "rows": {
+       "V1": 6
+      },
+      "media": {
+       "video": 6
+      },
+      "name": "Don't buy X reverse-psychology lists",
+      "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam, a purifier or, since 8 December 2026, the Sunny 1200W heater, in Hinglish; six ads live 3 to 154 days.",
+      "ad_ids": [
+       "1074296351695746",
+       "1397233215855053",
+       "2155291762071003",
+       "2269119363651095",
+       "2998857733801526",
+       "914360977729905"
+      ],
+      "share": 0.0632
      },
      {
       "n": 11,
@@ -3537,36 +3576,7 @@
        "2933754496992514",
        "914360977729905"
       ],
-      "share": 0.1222
-     },
-     {
-      "n": 4,
-      "versions": 5,
-      "longest_days": 154,
-      "products": [
-       "air_purifier",
-       "dashcam",
-       "security_camera"
-      ],
-      "cities": 0,
-      "ideas": 3,
-      "score": 13.63,
-      "lead_ad": "914360977729905",
-      "rows": {
-       "V1": 4
-      },
-      "media": {
-       "video": 4
-      },
-      "name": "Don't buy X reverse-psychology lists",
-      "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam or a purifier, in Hinglish; live 59 to 154 days.",
-      "ad_ids": [
-       "1074296351695746",
-       "1397233215855053",
-       "2155291762071003",
-       "914360977729905"
-      ],
-      "share": 0.0444
+      "share": 0.1158
      },
      {
       "n": 8,
@@ -3598,7 +3608,7 @@
        "2418312845648219",
        "3010177869346117"
       ],
-      "share": 0.0889
+      "share": 0.0842
      },
      {
       "n": 5,
@@ -3628,7 +3638,7 @@
        "2613032559162528",
        "3319211058286132"
       ],
-      "share": 0.0556
+      "share": 0.0526
      },
      {
       "n": 6,
@@ -3658,7 +3668,7 @@
        "3003013503374014",
        "38686071964341789"
       ],
-      "share": 0.0667
+      "share": 0.0632
      },
      {
       "n": 3,
@@ -3686,7 +3696,7 @@
        "1573380394818838",
        "4450301535194720"
       ],
-      "share": 0.0333
+      "share": 0.0316
      },
      {
       "n": 3,
@@ -3712,7 +3722,7 @@
        "1573380394818838",
        "1803739257598711"
       ],
-      "share": 0.0333
+      "share": 0.0316
      },
      {
       "n": 2,
@@ -3737,7 +3747,7 @@
        "1120606077408108",
        "1158325139855724"
       ],
-      "share": 0.0222
+      "share": 0.0211
      },
      {
       "n": 2,
@@ -3763,7 +3773,7 @@
        "1785722476024970",
        "952919071005083"
       ],
-      "share": 0.0222
+      "share": 0.0211
      }
     ]
    },
@@ -3986,8 +3996,8 @@
    },
    "by_product": {
     "air_purifier": {
-     "n": 21,
-     "ideas_total": 13,
+     "n": 22,
+     "ideas_total": 14,
      "top": [
       {
        "n": 7,
@@ -4109,8 +4119,8 @@
       }
      ],
      "concentration": {
-      "top1": 0.3333,
-      "top3": 0.4762,
+      "top1": 0.3182,
+      "top3": 0.4545,
       "top1_n": 7,
       "top3_n": 10
      },
@@ -4145,7 +4155,7 @@
         "2418312845648219",
         "3010177869346117"
        ],
-       "share": 0.381
+       "share": 0.3636
       },
       {
        "n": 5,
@@ -4173,7 +4183,7 @@
         "1183328867483169",
         "2470056076862594"
        ],
-       "share": 0.2381
+       "share": 0.2273
       },
       {
        "n": 3,
@@ -4201,7 +4211,7 @@
         "1573380394818838",
         "4450301535194720"
        ],
-       "share": 0.1429
+       "share": 0.1364
       },
       {
        "n": 3,
@@ -4227,7 +4237,7 @@
         "1573380394818838",
         "1803739257598711"
        ],
-       "share": 0.1429
+       "share": 0.1364
       },
       {
        "n": 2,
@@ -4252,7 +4262,106 @@
         "1120606077408108",
         "1158325139855724"
        ],
-       "share": 0.0952
+       "share": 0.0909
+      }
+     ]
+    },
+    "room_heater": {
+     "n": 18,
+     "ideas_total": 2,
+     "top": [
+      {
+       "n": 16,
+       "versions": 30,
+       "longest_days": 5,
+       "products": [
+        "room_heater"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 23.17,
+       "lead_ad": "1105424265876410",
+       "rows": {
+        "V1": 16
+       },
+       "media": {
+        "video": 16
+       },
+       "idea": "QB-c32",
+       "ad_ids": [
+        "1105424265876410",
+        "2286946752251084",
+        "1194500326289965",
+        "2351431918947557",
+        "1761073355592463",
+        "1529681152424643",
+        "1852509459418276",
+        "1692097112588446",
+        "2599744367513998",
+        "2390377878396506",
+        "1522839056371623",
+        "2341160676679009",
+        "4423214191287000",
+        "1132551212948874",
+        "29579978265029346",
+        "1909383953390863"
+       ]
+      },
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 5,
+       "products": [
+        "room_heater"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.67,
+       "lead_ad": "2998857733801526",
+       "rows": {
+        "V1": 2
+       },
+       "media": {
+        "video": 2
+       },
+       "idea": "QB-c58",
+       "ad_ids": [
+        "2998857733801526",
+        "2269119363651095"
+       ]
+      }
+     ],
+     "concentration": {
+      "top1": 0.8889,
+      "top3": 1.0,
+      "top1_n": 16,
+      "top3_n": 18
+     },
+     "series": [
+      {
+       "n": 2,
+       "versions": 3,
+       "longest_days": 5,
+       "products": [
+        "room_heater"
+       ],
+       "cities": 0,
+       "ideas": 1,
+       "score": 2.67,
+       "lead_ad": "2998857733801526",
+       "rows": {
+        "V1": 2
+       },
+       "media": {
+        "video": 2
+       },
+       "name": "Don't buy X reverse-psychology lists",
+       "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam, a purifier or, since 8 December 2026, the Sunny 1200W heater, in Hinglish; six ads live 3 to 154 days.",
+       "ad_ids": [
+        "2269119363651095",
+        "2998857733801526"
+       ],
+       "share": 0.1111
       }
      ]
     },
@@ -4449,54 +4558,6 @@
       }
      ]
     },
-    "room_heater": {
-     "n": 14,
-     "ideas_total": 1,
-     "top": [
-      {
-       "n": 14,
-       "versions": 27,
-       "longest_days": 2,
-       "products": [
-        "room_heater"
-       ],
-       "cities": 0,
-       "ideas": 1,
-       "score": 20.57,
-       "lead_ad": "2286946752251084",
-       "rows": {
-        "V1": 14
-       },
-       "media": {
-        "video": 14
-       },
-       "idea": "QB-c32",
-       "ad_ids": [
-        "2286946752251084",
-        "1194500326289965",
-        "2351431918947557",
-        "1761073355592463",
-        "1529681152424643",
-        "1852509459418276",
-        "2599744367513998",
-        "2390377878396506",
-        "1522839056371623",
-        "2341160676679009",
-        "4423214191287000",
-        "1132551212948874",
-        "29579978265029346",
-        "1909383953390863"
-       ]
-      }
-     ],
-     "concentration": {
-      "top1": 1.0,
-      "top3": 1.0,
-      "top1_n": 14,
-      "top3_n": 14
-     },
-     "series": []
-    },
     "security_camera": {
      "n": 10,
      "ideas_total": 8,
@@ -4669,7 +4730,7 @@
         "video": 2
        },
        "name": "Don't buy X reverse-psychology lists",
-       "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam or a purifier, in Hinglish; live 59 to 154 days.",
+       "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam, a purifier or, since 8 December 2026, the Sunny 1200W heater, in Hinglish; six ads live 3 to 154 days.",
        "ad_ids": [
         "1074296351695746",
         "2155291762071003"
@@ -5073,7 +5134,9 @@
    "QB-c54": "Rewards Days Sale card, door locks",
    "QB-c55": "FREE Wireless Power Bank with Door Lock Select",
    "QB-c56": "FREE Wireless Charger with Dashcam Pro 2K F+R",
-   "QB-c57": "FREE Wireless Charger with Door Lock Essential"
+   "QB-c57": "FREE Wireless Charger with Door Lock Essential",
+   "QB-c58": "\"3 reasons not to buy\" the Sunny 1200W",
+   "QB-c59": "Puro Max car purifier, fitted in a car"
   }
  },
  "lean_rule": {
@@ -5086,7 +5149,7 @@
  ],
  "now": {
   "A": {
-   "n": 57,
+   "n": 56,
    "ad_ids": [
     "2047862752568435",
     "1709760933914217",
@@ -5143,20 +5206,19 @@
     "1009041048203246",
     "1130728039370399",
     "973756478770684",
-    "2132254627390386",
-    "1133059369425087"
+    "2132254627390386"
    ],
    "by_row": {
     "V4": 4,
     "V2": 14,
     "V3": 14,
-    "V1": 10,
+    "V1": 9,
     "I2": 13,
     "I3": 2
    }
   },
   "B": {
-   "n": 47,
+   "n": 52,
    "ad_ids": [
     "4423214191287000",
     "1132551212948874",
@@ -5181,6 +5243,8 @@
     "1510271984358749",
     "4515106905486283",
     "2074828333216607",
+    "1692097112588446",
+    "2269119363651095",
     "2390377878396506",
     "1522839056371623",
     "2341160676679009",
@@ -5190,7 +5254,10 @@
     "1761073355592463",
     "1529681152424643",
     "1852509459418276",
+    "2998857733801526",
+    "1105424265876410",
     "2933754496992514",
+    "1462182008828087",
     "1835657900908613",
     "1703514221352492",
     "2418312845648219",
@@ -5207,7 +5274,7 @@
     "1153413214215290"
    ],
    "by_row": {
-    "V1": 16,
+    "V1": 21,
     "I1": 18,
     "V2": 2,
     "V3": 3,
@@ -5239,7 +5306,7 @@
    "2026-09": 5,
    "2026-10": 14,
    "2026-11": 19,
-   "2026-12": 34
+   "2026-12": 39
   }
  },
  "creatives": {
@@ -5252,10 +5319,10 @@
    "images": 31
   },
   "B": {
-   "ads": 90,
-   "versions": 118,
-   "video_ads": 54,
-   "videos": 28,
+   "ads": 95,
+   "versions": 125,
+   "video_ads": 59,
+   "videos": 31,
    "image_ads": 36,
    "images": 29
   }
@@ -5758,23 +5825,27 @@
    {
     "from": "2026-11-25",
     "to": "2026-12-11",
-    "n": 38,
+    "n": 43,
     "ad_ids": [
      "1147619124411570",
      "2391477248260016",
      "2418312845648219",
      "1703514221352492",
      "1835657900908613",
+     "1462182008828087",
      "2933754496992514",
+     "1105424265876410",
      "1194500326289965",
      "1529681152424643",
      "1761073355592463",
      "1852509459418276",
      "2286946752251084",
      "2351431918947557",
+     "2998857733801526",
      "1522839056371623",
      "2341160676679009",
      "2390377878396506",
+     "2269119363651095",
      "1132551212948874",
      "1141126782156100",
      "1148766327760319",
@@ -5785,6 +5856,7 @@
      "1510271984358749",
      "1524628333049820",
      "1546750317263214",
+     "1692097112588446",
      "1698337858691438",
      "1909383953390863",
      "2074828333216607",
@@ -5801,12 +5873,12 @@
     ],
     "peak": [
      "2026-12-11",
-     23
+     24
     ],
     "products": {
-     "room_heater": 14,
+     "room_heater": 18,
      "dashcam": 10,
-     "air_purifier": 7,
+     "air_purifier": 8,
      "smart_lock": 5,
      "sale_all_lines": 1,
      "video_doorbell": 1
@@ -5841,12 +5913,12 @@
    },
    "B": {
     "video": {
-     "question": 24,
+     "question": 26,
      "problem": 9,
+     "callout": 8,
      "story_open": 6,
-     "callout": 6,
      "visual_only": 6,
-     "unclear": 1,
+     "unclear": 2,
      "social_proof": 1,
      "number_claim": 1
     },
@@ -5866,9 +5938,9 @@
     "free": 1
    },
    "B": {
-    "none": 50,
+    "none": 52,
     "free": 30,
-    "price_from": 4,
+    "price_from": 7,
     "discount": 4,
     "emi_or_bundle": 1,
     "other": 1
@@ -5886,10 +5958,10 @@
     "unclear": 1
    },
    "B": {
-    "feature": 23,
+    "feature": 26,
     "price_value": 22,
+    "outcome": 17,
     "trust_safety": 16,
-    "outcome": 15,
     "convenience_speed": 12,
     "quality_design": 2
    }
@@ -5906,7 +5978,7 @@
    },
    "B": {
     "english": 50,
-    "hinglish": 40
+    "hinglish": 45
    }
   },
   "production": {
@@ -5919,8 +5991,8 @@
    },
    "B": {
     "designed_static": 37,
-    "studio": 18,
-    "phone_lofi": 16,
+    "studio": 22,
+    "phone_lofi": 17,
     "high_film": 11,
     "ai_or_stock": 8
    }
@@ -5936,7 +6008,7 @@
    },
    "B": {
     "none": 40,
-    "presenter": 27,
+    "presenter": 32,
     "actor_model": 21,
     "customer": 2
    }
@@ -5946,7 +6018,7 @@
     "web": 128
    },
    "B": {
-    "web": 90
+    "web": 95
    }
   },
   "deadline": {
@@ -6591,7 +6663,7 @@
    "cta": "Learn more",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Har saal aro wale bhaiya aajthe hai, bolte hai aamc karwa lo, nek to bill badhega jada. Kyuki andar se kahin nahi dhar darr [?] raha tha ki aro kharab ho gaye to bhai, lamba kharcha baidh jaega, aamc karahi lete. Par isme ek cheez jo maine notice kari ki bhai, aap aamc karalit ho, lekin aapko yeh kabhi nahi samajh jaata ki kaunsa filter kharab hua, saare filter kyu change ho raha hai, yeh filter change hi kyu raha hai, kya yeh sachmuch kharab tha? Yeh sab transparency hi nahi rahi baaki aro purifier. garbled [?] garbled [?] garbled [?]",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Har saal aro wale bhaiya aajthe hai, bolte hai aamc karwa lo, nek to bill badhega jada. Kyuki andar se kahin nahi dhar darr [?] raha tha ki aro kharab ho gaye to bhai, lamba kharcha baidh jaega, aamc karahi lete. Par isme ek cheez jo maine notice kari ki bhai, aap aamc karalit ho, lekin aapko yeh kabhi nahi samajh jaata ki kaunsa filter kharab hua, saare filter kyu change ho raha hai, yeh filter change hi kyu raha hai, kya yeh sachmuch kharab tha? Yeh sab transparency hi nahi rahi baaki aro purifier.",
    "asset": "1447009797331087",
    "sample_views": {
     "all": 4
@@ -7204,7 +7276,7 @@
    "cta": "Learn more",
    "destination": "web",
    "campaign_tag": null,
-   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Are jab pehle se RO tha, toh naya kyun le aaye tum? Bhaiya, woh kya hai ki pichhle kuch samay se yahan paani ki badi takleef hai [?]. Abhi borewell ka paani aata hai toh abhi tanker aa jaata hai. garbled [?] Tumko wahi padega, main bata raha hoon [?]. Bhaiya, yeh Smart Water Purifier hai. App pe dikhata hai, kaun sa filter kharab hai aur kya badalna hai. Phir aapko real time mein [?], app pe TDS bhi dikhata hai. Hum toh kehte hain bhaiya, aap bhi yahi lagwa lijiye. Paani toh achha hai iska! garbled [?]",
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Are jab pehle se RO tha, toh naya kyun le aaye tum? Bhaiya, woh kya hai ki pichhle kuch samay se yahan paani ki badi takleef hai [?]. Abhi borewell ka paani aata hai toh abhi tanker aa jaata hai. Tumko wahi padega, main bata raha hoon [?]. Bhaiya, yeh Smart Water Purifier hai. App pe dikhata hai, kaun sa filter kharab hai aur kya badalna hai. Phir aapko real time mein [?], app pe TDS bhi dikhata hai. Hum toh kehte hain bhaiya, aap bhi yahi lagwa lijiye. Paani toh achha hai iska!",
    "asset": "1293325629580327",
    "sample_views": {
     "all": 16,
@@ -13007,7 +13079,8 @@
    "asset": "1756662012082062",
    "sample_views": {
     "all": 2,
-    "video": 2
+    "video": 2,
+    "keyword": 1
    },
    "product_key": "air_purifier",
    "city": null
@@ -13261,7 +13334,8 @@
    "asset": null,
    "sample_views": {
     "all": 7,
-    "meme": 1
+    "meme": 1,
+    "keyword": 7
    },
    "product_key": "security_bundle",
    "city": null
@@ -13426,7 +13500,8 @@
    "asset": null,
    "sample_views": {
     "all": 10,
-    "meme": 4
+    "meme": 4,
+    "keyword": 9
    },
    "product_key": "smart_lock",
    "city": null,
@@ -13640,7 +13715,8 @@
    "asset": "2384084102424090",
    "sample_views": {
     "all": 14,
-    "video": 8
+    "video": 8,
+    "keyword": 8
    },
    "product_key": "dashcam",
    "city": null
@@ -13798,7 +13874,8 @@
    "asset": "911547008685140",
    "sample_views": {
     "all": 17,
-    "video": 9
+    "video": 9,
+    "keyword": 10
    },
    "product_key": "air_purifier",
    "city": null
@@ -13901,7 +13978,8 @@
    "asset": null,
    "sample_views": {
     "all": 19,
-    "meme": 12
+    "meme": 12,
+    "keyword": 16
    },
    "product_key": "smart_lock",
    "city": null,
@@ -14063,7 +14141,8 @@
    "asset": null,
    "sample_views": {
     "all": 22,
-    "meme": 11
+    "meme": 11,
+    "keyword": 12
    },
    "product_key": "smart_lock",
    "city": null
@@ -14112,7 +14191,8 @@
    "asset": null,
    "sample_views": {
     "all": 23,
-    "meme": 10
+    "meme": 10,
+    "keyword": 11
    },
    "product_key": "smart_lock",
    "city": null
@@ -14161,7 +14241,8 @@
    "asset": "17924806026295640",
    "sample_views": {
     "all": 24,
-    "video": 14
+    "video": 14,
+    "keyword": 14
    },
    "product_key": "security_camera",
    "city": null
@@ -14210,7 +14291,8 @@
    "asset": "17924806026295640",
    "sample_views": {
     "all": 25,
-    "video": 15
+    "video": 15,
+    "keyword": 15
    },
    "product_key": "security_camera",
    "city": null
@@ -14260,7 +14342,8 @@
    "asset": null,
    "sample_views": {
     "all": 26,
-    "meme": 13
+    "meme": 13,
+    "keyword": 17
    },
    "product_key": "security_camera",
    "city": null
@@ -14313,7 +14396,8 @@
    "asset": "1110578050976689",
    "sample_views": {
     "all": 27,
-    "video": 16
+    "video": 16,
+    "keyword": 19
    },
    "product_key": "video_doorbell",
    "city": null
@@ -14920,7 +15004,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Kal ko tumhari gaadi mein peeche se koi bike wala aakar touch kar jaaye, ya phir wrong side se saamne se koi bike wala aakar maar de. Accident ke baad tum apni kahaani kya sunaoge? Tum apna proof kya dikhaoge? Kyunki galti toh hamesha gaadi wale ki hoti hai. Aur sirf isi kaaran se maine apni gaadi mein bhi dashcam install karwa rakha hai: Qubo ka dashcam, Pro 2K, jo ki front plus rear hai. Aur ek basic price range mein yeh perfect baitha hai. Front aur back simultaneously record hote hain; front 2K recording deta hai aur back HD [?]. Wifi se Qubo app ko connect karke aap clips directly phone mein save kar sakte ho. Dekho mere hisaab se dashcam ka kaam kisi ko rokna nahi hai, unbiased evidence dena hai. [?]",
    "asset": "959816260530618",
    "sample_views": {
-    "video": 27
+    "video": 27,
+    "keyword": 25
    },
    "product_key": "dashcam",
    "city": null
@@ -15119,7 +15204,8 @@
    "asset": "1756662012082062",
    "sample_views": {
     "all": 2,
-    "video": 2
+    "video": 2,
+    "keyword": 2
    },
    "product_key": "air_purifier",
    "city": null
@@ -15876,7 +15962,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 16
+    "meme": 16,
+    "keyword": 30
    },
    "product_key": "smart_lock",
    "city": null
@@ -15925,7 +16012,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "meme": 17
+    "meme": 17,
+    "keyword": 29
    },
    "product_key": "video_doorbell",
    "city": null,
@@ -16035,7 +16123,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Most of us have at least one of these heaters at home, right? Aur inmein 3 bahut badi problems hoti hain. Number 1, uncomfortable heat hoti hai. Rod heaters sirf tab warm karenge jab aap inke paas baithe hain. [?] Number 2, midnight struggle. Zara garmi ho, get out of your warm blanket to switch the heater off. Zara thand lag rahi hai, get out again, aapko switch on karna padega. Number 3, bijli ka bill. Agar aap heater ghanton tak chala rahe hain toh aapka electricity bill can seriously shoot up. Qubo claim karta hai ki inke naye Sunny room series heaters can solve all three problems. Let's test it. Test 1 hai heating performance. Sunny use karta hai PTC ceramic heating aur start karta hai blowing hot air in just two seconds. [?] Test number two. Can I control the heater without leaving my sofa? Sunny 2000W comes with an app and voice control. Hey Alexa, [?] And even in bed, I can set my preferred temperature here, just like we do with our AC. And Sunny 1200W comes with this remote. But what happened to the electricity bill? We ran a regular blower and Sunny for over an hour, tested with a smart plug. You can see that Sunny has used approximately 30% less electricity in our tests. Sunny 2000W has smart presence. And if you forget to switch off your heater before leaving home, you will get a reminder. And even in a very short time, when you are coming back home on a cold evening, you can switch on the heater remotely before you even get inside your house. Now tell me. Are you switching to smart heaters this winter, or are you sticking with these?",
    "asset": "1005232735533523",
    "sample_views": {
-    "video": 3
+    "video": 3,
+    "keyword": 3
    },
    "product_key": "room_heater",
    "city": null
@@ -16085,7 +16174,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Most of us have at least one of these heaters at home, right? Aur inmein 3 bahut badi problems hoti hain. Number 1, uncomfortable heat hoti hai. Rod heaters sirf tab warm karenge jab aap inke paas baithe hain. [?] Number 2, midnight struggle. Zara garmi ho, get out of your warm blanket to switch the heater off. Zara thand lag rahi hai, get out again, aapko switch on karna padega. Number 3, bijli ka bill. Agar aap heater ghanton tak chala rahe hain toh aapka electricity bill can seriously shoot up. Qubo claim karta hai ki inke naye Sunny room series heaters can solve all three problems. Let's test it. Test 1 hai heating performance. Sunny use karta hai PTC ceramic heating aur start karta hai blowing hot air in just two seconds. [?] Test number two. Can I control the heater without leaving my sofa? Sunny 2000W comes with an app and voice control. Hey Alexa, [?] And even in bed, I can set my preferred temperature here, just like we do with our AC. And Sunny 1200W comes with this remote. But what happened to the electricity bill? We ran a regular blower and Sunny for over an hour, tested with a smart plug. You can see that Sunny has used approximately 30% less electricity in our tests. Sunny 2000W has smart presence. And if you forget to switch off your heater before leaving home, you will get a reminder. And even in a very short time, when you are coming back home on a cold evening, you can switch on the heater remotely before you even get inside your house. Now tell me. Are you switching to smart heaters this winter, or are you sticking with these?",
    "asset": "1005232735533523",
    "sample_views": {
-    "video": 7
+    "video": 7,
+    "keyword": 4
    },
    "product_key": "room_heater",
    "city": null
@@ -16135,7 +16225,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Most of us have at least one of these heaters at home, right? Aur inmein 3 bahut badi problems hoti hain. Number 1, uncomfortable heat hoti hai. Rod heaters sirf tab warm karenge jab aap inke paas baithe hain. [?] Number 2, midnight struggle. Zara garmi ho, get out of your warm blanket to switch the heater off. Zara thand lag rahi hai, get out again, aapko switch on karna padega. Number 3, bijli ka bill. Agar aap heater ghanton tak chala rahe hain toh aapka electricity bill can seriously shoot up. Qubo claim karta hai ki inke naye Sunny room series heaters can solve all three problems. Let's test it. Test 1 hai heating performance. Sunny use karta hai PTC ceramic heating aur start karta hai blowing hot air in just two seconds. [?] Test number two. Can I control the heater without leaving my sofa? Sunny 2000W comes with an app and voice control. Hey Alexa, [?] And even in bed, I can set my preferred temperature here, just like we do with our AC. And Sunny 1200W comes with this remote. But what happened to the electricity bill? We ran a regular blower and Sunny for over an hour, tested with a smart plug. You can see that Sunny has used approximately 30% less electricity in our tests. Sunny 2000W has smart presence. And if you forget to switch off your heater before leaving home, you will get a reminder. And even in a very short time, when you are coming back home on a cold evening, you can switch on the heater remotely before you even get inside your house. Now tell me. Are you switching to smart heaters this winter, or are you sticking with these?",
    "asset": "1005232735533523",
    "sample_views": {
-    "video": 10
+    "video": 10,
+    "keyword": 5
    },
    "product_key": "room_heater",
    "city": null
@@ -16185,7 +16276,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Most of us have at least one of these heaters at home, right? Aur inmein 3 bahut badi problems hoti hain. Number 1, uncomfortable heat hoti hai. Rod heaters sirf tab warm karenge jab aap inke paas baithe hain. [?] Number 2, midnight struggle. Zara garmi ho, get out of your warm blanket to switch the heater off. Zara thand lag rahi hai, get out again, aapko switch on karna padega. Number 3, bijli ka bill. Agar aap heater ghanton tak chala rahe hain toh aapka electricity bill can seriously shoot up. Qubo claim karta hai ki inke naye Sunny room series heaters can solve all three problems. Let's test it. Test 1 hai heating performance. Sunny use karta hai PTC ceramic heating aur start karta hai blowing hot air in just two seconds. [?] Test number two. Can I control the heater without leaving my sofa? Sunny 2000W comes with an app and voice control. Hey Alexa, [?] And even in bed, I can set my preferred temperature here, just like we do with our AC. And Sunny 1200W comes with this remote. But what happened to the electricity bill? We ran a regular blower and Sunny for over an hour, tested with a smart plug. You can see that Sunny has used approximately 30% less electricity in our tests. Sunny 2000W has smart presence. And if you forget to switch off your heater before leaving home, you will get a reminder. And even in a very short time, when you are coming back home on a cold evening, you can switch on the heater remotely before you even get inside your house. Now tell me. Are you switching to smart heaters this winter, or are you sticking with these?",
    "asset": "1005232735533523",
    "sample_views": {
-    "video": 11
+    "video": 11,
+    "keyword": 6
    },
    "product_key": "room_heater",
    "city": null
@@ -16235,7 +16327,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Yahan to police ko bhi nahi chhoda, aur aapko lagta hai aap safe ho? Aaj ka driving lesson, isi viral video se inspired hai. Aap chaahe kitni bhi carefully drive kar lo, road par doosre log kya karenge, woh aapke control mein nahi hota. Aur aisi situations mein aapka sabse bada lesson hai, proof hona zaroori hai. Isliye maine apni gaadi mein install kiya hai yeh Qubo Dashcam Pro 2K front and rear. Yeh ek affordable dual channel dashcam hai, jo aapki gaadi ke aage aur peeche, dono taraf ki recording karta hai. Front mein aapko milti hai 2K recording aur rear mein full HD recording. Yeh hi nahi, recordings ko access aur download karna bhi bahut aasaan hai, Qubo Pro app ke through, jo ek Made in India app hai [?] Toh aaj ka lesson yeh hai ki gaadi achhe se chalao, aur apni protection bhi poori rakho, with Qubo Dashcam Pro 2K front and rear.",
    "asset": "1129076323347814",
    "sample_views": {
-    "video": 17
+    "video": 17,
+    "keyword": 18
    },
    "product_key": "dashcam",
    "city": null
@@ -16432,7 +16525,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Kya aap 2500 ke security camera ke saath, 2500 ka SD card bhi lena padega? Yeh toh bada mehenga padega. Ek time pe jo 128 GB ka SD card 1200 rupay ka hua karta tha, ab kabhi 2500 ka, kabhi 3000 ka, ya kabhi 4000 ka hota ja raha hai, aur pata bhi nahi hai ki yeh rate kahan tak jaayega. But iska solution hai Qubo ka Cloud Backup, jisme aapke security camera ki saari recordings directly cloud par save hoti hain, bina kisi SD card ke. Aur aap in recordings ko kahin se bhi, kabhi bhi dekh sakte hain. Yeh milta hai in just rupees 149 [?] ... agar aap Qubo security camera ka bundle lete ho, toh usmein aapko ek saal ka AI Guard pack bhi included milta hai, jo kaafi cost beneficial hota hai [?] Agar aap 5 Qubo smart security camera ke saath 5 SD card loge, toh aapko [?] hazaar tak kharch karna padega. [?] Agar aap 5 camera ka bundle lete ho with AI Guard, toh aapko 17,000 [?] mein yeh saari cheezein mil jaayengi: storage bhi, safe, aur aapke ghar ka har kona secure.",
    "asset": "2155095915090546",
    "sample_views": {
-    "video": 24
+    "video": 24,
+    "keyword": 21
    },
    "product_key": "security_bundle",
    "city": null
@@ -16482,7 +16576,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Agar aap bhi apni gaadi service mein dete ho, toh bhagwan na kare aapke saath bhi aisa ho! Bhai ki gaadi service center gayi thi, aur baad mein CCTV ki footage dekhne se pata chala ki unki gaadi ko kaise handle kiya gaya tha. Lekin meri gaadi ke saath yeh cheez kabhi nahi hogi, kyunki maine apni gaadi mein India ka pehla aisa dashcam install kiya hai jisme aap kahin se bhi apni gaadi ka live view dekh sakte ho. Chahe aapki gaadi service center ke paas ho, valet ke paas ho, ya kisi anjaan aadmi ke paas. Aap ghar baithe iska live view dekh sakte ho, live GPS track kar sakte ho, aur zaroorat pade toh us insaan se baat bhi kar sakte ho. [?] Qubo ki app mein overspeeding alerts aate hain, aur [?] driver ko speed kam karne ko keh sakte ho. [?] Saath mein 2K resolution ki crisp recording aur super capacitor bhi milta hai!",
    "asset": "1345894261057502",
    "sample_views": {
-    "video": 27
+    "video": 27,
+    "keyword": 22
    },
    "product_key": "dashcam",
    "city": null
@@ -16532,7 +16627,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Most of us have at least one of these heaters at home, right? Aur inmein 3 bahut badi problems hoti hain. Number 1, uncomfortable heat hoti hai. Rod heaters sirf tab warm karenge jab aap inke paas baithe hain. [?] Number 2, midnight struggle. Zara garmi ho, get out of your warm blanket to switch the heater off. Zara thand lag rahi hai, get out again, aapko switch on karna padega. Number 3, bijli ka bill. Agar aap heater ghanton tak chala rahe hain toh aapka electricity bill can seriously shoot up. Qubo claim karta hai ki inke naye Sunny room series heaters can solve all three problems. Let's test it. Test 1 hai heating performance. Sunny use karta hai PTC ceramic heating aur start karta hai blowing hot air in just two seconds. [?] Test number two. Can I control the heater without leaving my sofa? Sunny 2000W comes with an app and voice control. Hey Alexa, [?] And even in bed, I can set my preferred temperature here, just like we do with our AC. And Sunny 1200W comes with this remote. But what happened to the electricity bill? We ran a regular blower and Sunny for over an hour, tested with a smart plug. You can see that Sunny has used approximately 30% less electricity in our tests. Sunny 2000W has smart presence. And if you forget to switch off your heater before leaving home, you will get a reminder. And even in a very short time, when you are coming back home on a cold evening, you can switch on the heater remotely before you even get inside your house. Now tell me. Are you switching to smart heaters this winter, or are you sticking with these?",
    "asset": "1005232735533523",
    "sample_views": {
-    "video": 28
+    "video": 28,
+    "keyword": 13
    },
    "product_key": "room_heater",
    "city": null
@@ -16582,7 +16678,8 @@
    "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Jo pollution aapke aas-paas hai na, it's much worse than this smoke. Lekin humein nahi dikhti hai, isko dikhti hai. Ab is filter ki haalat dekhiye, we haven't even hit peak winter yet, jab pollution usually gets much much worse. Isi wajah se Qubo ne build kiye hain apne smart air purifiers, specifically for India and Indian air. Start with the first one, AI Sense. Yeh purifier sense karta hai the level of pollution and turns itself on and off accordingly. Ek aur smart feature, that's a game changer, Smart Presence. Jaise hi aap paas aate hain, Qubo automatically switch on [?]. It starts cleaning the air before you even walk through the door. Qubo uses 2 pre-filters including a washable one to catch the larger dust particles before they reach the actual HEPA filter. But here's something you should know before buying any air purifier, sirf room size ko mat dekhein. Look at CADR. CADR batata hai how much clean air the purifier can actually deliver. Qubo offers much higher CADR. It can give more purified performance for your money. Ab mera sawaal: do you know the CADR of your air purifier? Can it turn on and off on its own? Aur kya usko pata hai when you have actually left the room? And can it do this?",
    "asset": "1756662012082062",
    "sample_views": {
-    "video": 30
+    "video": 30,
+    "keyword": 27
    },
    "product_key": "air_purifier",
    "city": null
@@ -17449,6 +17546,259 @@
     "meme": 18
    },
    "product_key": "video_doorbell",
+   "city": null
+  },
+  "1692097112588446": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Most of us have at least one of these heaters at home, right?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "QB-c32",
+    "product": "Qubo Sunny 2000W and 1200W smart room heaters",
+    "one_line": "A presenter on a lit set names three problems with old heaters, then tests the Sunny for heating time, app and voice control and says it used about 30% less electricity than a blower.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 2,
+   "versions": 1,
+   "start_date": "2026-12-11",
+   "link": "https://www.facebook.com/ads/library/?id=1692097112588446",
+   "still": "videos/1005232735533523/still02_1s.jpg",
+   "hook_text": "Most of us have at least one of these heaters at home, right?",
+   "headline": "",
+   "body": "Rod heaters dry the air. Blowers get noisy and stuffy. Oil heaters take forever to warm up. 🥶\n\nSo we put the Qubo Sunny heaters to the test:\n✅ PTC ceramic heating with a 70° swing to spread warmth across the room\n✅ Set the exact temperature you want, with 4 heating modes and a 12-hour timer\n✅ Tip-over & overheat protection, with a flame-retardant body\n\nPick your Sunny:\n☀️ Sunny 2000W: control it from the Qubo app, with Smart Presence\n☀️ Sunny 1200W: compact, with a handheld remote and a regular 6A plug\n\nWinter, sorted.",
+   "link_description": "",
+   "cta": "See details",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Most of us have at least one of these heaters at home, right? Aur inmein 3 bahut badi problems hoti hain. Number 1, uncomfortable heat hoti hai. Rod heaters sirf tab warm karenge jab aap inke paas baithe hain. [?] Number 2, midnight struggle. Zara garmi ho, get out of your warm blanket to switch the heater off. Zara thand lag rahi hai, get out again, aapko switch on karna padega. Number 3, bijli ka bill. Agar aap heater ghanton tak chala rahe hain toh aapka electricity bill can seriously shoot up. Qubo claim karta hai ki inke naye Sunny room series heaters can solve all three problems. Let's test it. Test 1 hai heating performance. Sunny use karta hai PTC ceramic heating aur start karta hai blowing hot air in just two seconds. [?] Test number two. Can I control the heater without leaving my sofa? Sunny 2000W comes with an app and voice control. Hey Alexa, [?] And even in bed, I can set my preferred temperature here, just like we do with our AC. And Sunny 1200W comes with this remote. But what happened to the electricity bill? We ran a regular blower and Sunny for over an hour, tested with a smart plug. You can see that Sunny has used approximately 30% less electricity in our tests. Sunny 2000W has smart presence. And if you forget to switch off your heater before leaving home, you will get a reminder. And even in a very short time, when you are coming back home on a cold evening, you can switch on the heater remotely before you even get inside your house. Now tell me. Are you switching to smart heaters this winter, or are you sticking with these?",
+   "asset": "1005232735533523",
+   "sample_views": {
+    "keyword": 20
+   },
+   "product_key": "room_heater",
+   "city": null
+  },
+  "2998857733801526": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "3 reasons not to buy a Qubo Sunny Room Heater 1200W.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "QB-c58",
+    "product": "Qubo Sunny 1200W smart room heater, Rs 2,990",
+    "one_line": "A man sarcastically lists three reasons not to buy the Sunny 1200W (stuffy heat, bills, night switching) and names PTC heating, a 30% saving, a 6A plug and a set temperature as the fix.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production",
+     "offer",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 2,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=2998857733801526",
+   "still": "videos/993904206772678/still02_1s.jpg",
+   "hook_text": "3 reasons not to buy a Qubo Sunny Room Heater 1200W.",
+   "headline": "Qubo Sunny: Warm Room, No Stuffiness",
+   "body": "3 reasons NOT to buy the Qubo Sunny heater 🔥\n❌ You enjoy a stuffy room and dry skin\n❌ You don't mind a heater that keeps running even after it tips over\n❌ You like waking up at 2 AM to switch the heater off\n\nFor everyone else: PTC ceramic heating keeps your room warm without the harsh, stuffy feel. It runs on a regular 6A plug, holds the temperature you set, and works with a remote.\n\n🔥 Qubo Sunny 1200W, now ₹2,990. Shop now.",
+   "link_description": "Remote control · 12-hour timer · Tip-over & overheat protection",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) 3 reasons not to buy a Qubo Sunny Room Heater 1200W. Reason number 1. Aapko room heater nahi, tandoor chahiye. Room mein woh tapti garmi, stuffy, band kamre wali feeling [?]. ... thoda gala sookhe, thodi skin dry ho, [?] mazaa hai. Aur yeh rod heater aur yeh blower aapko full stuffy experience dete hain. But Qubo Sunny ki PTC ceramic heating technology gives you a comfortable warmth without any harsh or stuffy feeling. That's not interesting at all. Reason number 2. Aapko bijli ka bill nahi, shock chahiye. Heater chalane ka poora maza toh tab aata hai jab electricity bill dekh ke ... [?]. But Qubo Sunny toh aapka 30% electricity save karta hai. Matlab room bhi garam aur bill bhi kam. That's not fair. ... aur upar se yeh 6 ampere plug ghar ke kisi bhi socket mein lag jaata hai, matlab koi struggle nahi. Reason number 3. Raat ko kambal se bahar nikal ke neend mein heater on-off karne ka alag hi maza hai [?]. Heater chalau toh 15 minutes garmi, aur band karu toh 15 minutes thandi [?] [?]. But Qubo Sunny mein AC ki tarah temperature set karo aur aaram se so jao [?]. Aur itni aaram se neend kisko chahiye bhai? Thoda sa disturbance toh banta hai. If this is your lifestyle, then don't buy a Qubo Sunny heater at all. But if you think differently, then you know what to do.",
+   "asset": "993904206772678",
+   "sample_views": {
+    "keyword": 23
+   },
+   "product_key": "room_heater",
+   "city": null
+  },
+  "2269119363651095": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "3 reasons not to buy a Qubo Sunny Room Heater 1200W.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "QB-c58",
+    "product": "Qubo Sunny 1200W smart room heater, Rs 2,990",
+    "one_line": "A man sarcastically lists three reasons not to buy the Sunny 1200W (stuffy heat, bills, night switching) and names PTC heating, a 30% saving, a 6A plug and a set temperature as the fix.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "angle",
+     "production",
+     "offer",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 3,
+   "versions": 1,
+   "start_date": "2026-12-10",
+   "link": "https://www.facebook.com/ads/library/?id=2269119363651095",
+   "still": "videos/993904206772678/still02_1s.jpg",
+   "hook_text": "3 reasons not to buy a Qubo Sunny Room Heater 1200W.",
+   "headline": "Qubo Sunny: Warm Room, No Stuffiness",
+   "body": "3 reasons NOT to buy the Qubo Sunny heater 🔥\n❌ You enjoy a stuffy room and dry skin\n❌ You don't mind a heater that keeps running even after it tips over\n❌ You like waking up at 2 AM to switch the heater off\n\nFor everyone else: PTC ceramic heating keeps your room warm without the harsh, stuffy feel. It runs on a regular 6A plug, holds the temperature you set, and works with a remote.\n\n🔥 Qubo Sunny 1200W, now ₹2,990. Shop now.",
+   "link_description": "Remote control · 12-hour timer · Tip-over & overheat protection",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) 3 reasons not to buy a Qubo Sunny Room Heater 1200W. Reason number 1. Aapko room heater nahi, tandoor chahiye. Room mein woh tapti garmi, stuffy, band kamre wali feeling [?]. ... thoda gala sookhe, thodi skin dry ho, [?] mazaa hai. Aur yeh rod heater aur yeh blower aapko full stuffy experience dete hain. But Qubo Sunny ki PTC ceramic heating technology gives you a comfortable warmth without any harsh or stuffy feeling. That's not interesting at all. Reason number 2. Aapko bijli ka bill nahi, shock chahiye. Heater chalane ka poora maza toh tab aata hai jab electricity bill dekh ke ... [?]. But Qubo Sunny toh aapka 30% electricity save karta hai. Matlab room bhi garam aur bill bhi kam. That's not fair. ... aur upar se yeh 6 ampere plug ghar ke kisi bhi socket mein lag jaata hai, matlab koi struggle nahi. Reason number 3. Raat ko kambal se bahar nikal ke neend mein heater on-off karne ka alag hi maza hai [?]. Heater chalau toh 15 minutes garmi, aur band karu toh 15 minutes thandi [?] [?]. But Qubo Sunny mein AC ki tarah temperature set karo aur aaram se so jao [?]. Aur itni aaram se neend kisko chahiye bhai? Thoda sa disturbance toh banta hai. If this is your lifestyle, then don't buy a Qubo Sunny heater at all. But if you think differently, then you know what to do.",
+   "asset": "993904206772678",
+   "sample_views": {
+    "keyword": 24
+   },
+   "product_key": "room_heater",
+   "city": null
+  },
+  "1105424265876410": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Most of us have at least one of these heaters at home, right?",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "QB-c32",
+    "product": "Qubo Sunny 2000W and 1200W smart room heaters",
+    "one_line": "A 54 s cut of the Sunny three-problems test: old heaters, PTC heating, app and voice control, and a kWh screen (16.00 against 20.96) behind a spoken 30% saving; ad text says now Rs 5,490.",
+    "script_twin": "1005232735533523",
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "face",
+     "angle",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 5,
+   "versions": 2,
+   "start_date": "2026-12-08",
+   "link": "https://www.facebook.com/ads/library/?id=1105424265876410",
+   "still": "videos/1520963059639803/still02_1s.jpg",
+   "hook_text": "Most of us have at least one of these heaters at home, right?",
+   "headline": "Qubo Sunny 2000W: Put to the Test",
+   "body": "Rod heaters dry the air. Blowers get noisy and stuffy. Oil heaters take forever to warm up. 🥶\n\nSo we put Qubo Sunny 2000W to the test:\n✅ PTC ceramic heating with a 70° swing to spread warmth across the room\n✅ Set your exact temperature from the Qubo app, without leaving the sofa\n✅ Up to 30% less electricity than a regular room blower\n✅ Smart Presence, 4 heating modes and a 12-hour timer\n✅ Tip-over & overheat protection, with a flame-retardant body\n\nWinter, sorted. ☀️\n\n🔥 Now ₹5,490.",
+   "link_description": "App control · Smart Presence · Tip-over & overheat protection",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(Doubtful reading: [?] marks a word that could not be made out.) Most of us have at least one of these heaters at home, right? Aur inmein teen bahut badi problems hoti hain. Qubo claim karta hai ki inke naye Sunny room series heaters can solve all three problems. Let's test it. Test one is heating performance. Sunny uses PTC ceramic heating and starts blowing hot air in just 2 seconds. And in test, it took these many minutes [?]. Test number two. Can I control the heater without leaving my sofa? Sunny 2000W comes with an app and voice control and Sunny 1200W comes with this remote. But what happened to the electricity bill? We ran a regular blower and Sunny for over an hour, tested with a smart plug. You can see the results. Sunny used approximately 30% less electricity in our tests. Sunny 2000W has smart presence, and if you forget to switch off your heater before leaving home, you will get a reminder. Now tell me, are you switching to smart heaters this winter or are you sticking with these?",
+   "asset": "1520963059639803",
+   "sample_views": {
+    "keyword": 26
+   },
+   "product_key": "room_heater",
+   "city": null
+  },
+  "1462182008828087": {
+   "brand": "B",
+   "medium": "video",
+   "row": "V1",
+   "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "unclear",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "QB-c59",
+    "product": "Qubo Puro Max car air purifier",
+    "one_line": "A man in a car unboxes and fits the Puro Max on the headrest, with captions on 30 CADR, a Type-C port and auto on and off; his speech was not recovered.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "angle",
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 8,
+   "versions": 1,
+   "start_date": "2026-12-05",
+   "link": "https://www.facebook.com/ads/library/?id=1462182008828087",
+   "still": "videos/1516501400031251/still02_1s.jpg",
+   "hook_text": "Qubo Puro Max: Clean Air on Every Drive",
+   "headline": "Qubo Puro Max: Clean Air on Every Drive",
+   "body": "Here's what Qubo Car Air Purifier Puro Max does on every drive:\n\n✅ 30 m³/h CADR for fast cabin purification\n✅ Auto Mode with a PM2.5 sensor that adjusts to your car's air on its own\n✅ 3-in-1 True HEPA H13 filtration\n✅ Runs on your car's Type-C port, with a 12V socket adapter in the box\n✅ Mounts on the headrest, out of your way\n\n👉 Shop Qubo Car Air Purifier Puro Max today",
+   "link_description": "",
+   "cta": "Shop now",
+   "destination": "web",
+   "campaign_tag": null,
+   "transcript": "(From the burned-in captions only; the speech could not be read.) Aa gaya aa gaya. AQI dekh rahi hai? Car mein sukoon se. Isme 30 CADR (Clean Air Delivery Rate). Normal C-type port hai isme. Auto on off hota jaata hai.",
+   "asset": "1516501400031251",
+   "sample_views": {
+    "keyword": 28
+   },
+   "product_key": "air_purifier",
    "city": null
   }
  },

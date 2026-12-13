@@ -27,6 +27,11 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
 7. (128-ad rebuild, 12 Dec evening) Speech the machine could not read: AT-c88 and AT-c90 show "(No script: ...)", never
    machine text, and open on their ad text's first line; AT-c82 and AT-c86 are scripted from burned-in English captions and
    AT-c83 in part, each labelled before the first line; all five are left out of the words a minute medians.
+9. (95-ad Qubo pull, 13 Dec) Three Qubo videos first read 13 Dec have no video file (the host was blocked), so no
+   metrics.json: they are left out of every timing median (NOT_MEASURED). The Puro Max car film's speech was lost and its
+   machine text is noise in four scripts: its script is its burned-in captions, labelled, and it opens on its headline.
+   A reading cell "[garbled]" becomes "..." (a whole garbled cell is dropped), never "garbled [?]", which the 128-ad page
+   printed twice from Atomberg readings.
 6. (114-ad rebuild, 12 Dec) Doubtful readings: scripts, opening lines and standout frame lines holding [?] are labelled
    doubtful, as on the Stable Money vs Wint Wealth rebuild; the method says what [?] means.
 Usage: python3 post_compute.py <comparison.json>"""
@@ -96,7 +101,12 @@ CAPTIONED = {"1629033565256962": "(From the burned-in English captions; the Tami
              "2915953265436745": "(From the burned-in English captions; the Malayalam speech could not be read.) "}
 PARTIAL = {"1712781976519585": "(Partial reading: most of the Hindi speech could not be made out; only the lines below were.) "}
 NO_SCRIPT = "(No script: the speech could not be read.)"
-OPEN_FROM_TEXT = {"4182735358692262", "969111965558719", "1712781976519585"}  # no readable first line: the headline
+# 95-ad Qubo pull: the Puro Max car film (QB-c59): speech lost, captions only (breakdown.md "Caption seen" table, in order)
+CAPTION_ONLY = {"1516501400031251": "(From the burned-in captions only; the speech could not be read.) Aa gaya aa gaya. "
+                "AQI dekh rahi hai? Car mein sukoon se. Isme 30 CADR (Clean Air Delivery Rate). Normal C-type port hai isme. "
+                "Auto on off hota jaata hai."}
+NOT_MEASURED = {"1520963059639803", "993904206772678", "1516501400031251"}  # no video file, no metrics.json
+OPEN_FROM_TEXT = {"4182735358692262", "969111965558719", "1712781976519585", "1516501400031251"}  # no readable first line: the headline
 # Reading cells that mix a caption with a stage direction, and a bleeped brand name: the words heard or read, exactly.
 CELL_FIX = {("1371336388298948", '"Oh, it\'s so hot." The young man on the sofa scrolls his phone; she asks for the fan to be switched on. [?]'): "Oh, it's so hot. [?]",
             ("29121706244188212", '"Oh, it\'s so hot." [Hinglish line unclear] Then: "Hey, switch on the fan." [?]'): "Oh, it's so hot. Hey, switch on the fan. [?]",
@@ -113,6 +123,7 @@ GUESS = re.compile(r"\[(?!name\])([A-Za-z]+)\??\](?!\w)")  # [name] stays [name]
 def clean(txt):
     txt = re.sub(r"\s*\((?:caption|captions|machine text|gasp|laughs?|music|sfx)[^()]*(?:\([^()]*\)[^()]*)*\)", "", txt.strip(), flags=re.I)
     txt = re.sub(r"\[caption:[^\]]*\]\s*", "", txt, flags=re.I)
+    txt = re.sub(r"\[garbled\]", "...", txt, flags=re.I)  # 95-ad pull: never "garbled [?]"
     txt = GUESS.sub(lambda m: m.group(1) + " [?]", txt)  # a guessed word, [stuffy?] or [Sensor]: the word, marked unsure
     txt = re.sub(r"\[(?!\?\]|name\])[^\]]*\]\s*", "", txt)  # write-up notes in brackets; keep [?] and [name]
     txt = re.sub(r"\s*\((?!\?\))[^()]*\)", "", txt)  # write-up notes in parentheses
@@ -132,7 +143,7 @@ def reading(asset_dir):
         if tm and cells[1] and not NOSPEECH.match(cells[1]):
             fix = CELL_FIX.get((asset_dir.name, cells[1]))
             c = fix if fix else clean(cells[1])
-            if c and c != "[?]":
+            if c and c not in ("[?]", "...", "... [?]"):
                 rows.append((float(tm.group(1)), float(tm.group(2)), c))
     return rows
 
@@ -141,6 +152,9 @@ read_cache = {}
 romanised = set()
 for k, a in ads.items():
     if a["medium"] != "video" or not a.get("asset") or a["asset"] in SILENT | UNREADABLE:
+        continue
+    if a["asset"] in CAPTION_ONLY:
+        a["transcript"] = CAPTION_ONLY[a["asset"]]
         continue
     rows = read_cache.setdefault(a["asset"], reading(DIRS[a["brand"]] / "videos" / a["asset"]))
     if len(rows) < 3:
@@ -227,7 +241,11 @@ for side, b in (("A", "atomberg"), ("B", "qubo")):
     vids = {}
     for a in ads.values():
         if a["brand"] == side and a["medium"] == "video" and a.get("asset"):
-            m = json.loads((R / b / "videos" / a["asset"] / "metrics.json").read_text())
+            mf = R / b / "videos" / a["asset"] / "metrics.json"
+            if a["asset"] in NOT_MEASURED:
+                assert not mf.exists(), a["asset"]
+                continue
+            m = json.loads(mf.read_text())
             # 128-ad pull: speech that was not read (UNREADABLE, CAPTIONED, PARTIAL) has no reliable words a minute; left out
             if m.get("has_audio", True) and a["asset"] not in UNREADABLE | set(CAPTIONED) | set(PARTIAL):
                 vids[a["asset"]] = (a["row"], 0 if a["asset"] in SILENT else m.get("words_per_min"))
@@ -263,5 +281,7 @@ left = [m.group(0) for m in NAME.finditer(json.dumps(C, ensure_ascii=False))]
 assert not left, left
 assert "{{" not in json.dumps(C, ensure_ascii=False)
 assert not NONLATIN.search(json.dumps(C["ads"], ensure_ascii=False) + json.dumps(C["standouts"], ensure_ascii=False))
+assert not re.search(r"garbled \[\?\]", json.dumps(C, ensure_ascii=False), re.I)
+assert not re.search(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]", json.dumps(C["ads"], ensure_ascii=False))  # no CJK or Korean machine text
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
 print("post_compute: doubtful scripts", doubtful, "unsure openings", UNSURE, "romanised assets", len(romanised), "placeholders", fixed_ph, "named-face ads", len(named), "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])

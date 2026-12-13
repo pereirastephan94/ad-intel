@@ -1,6 +1,9 @@
 """Writes series.json for Atomberg (A) vs Qubo (B) from concept ids and ad text.
 Every series follows research/<brand>/concepts.md "Series and recurring devices"; ids are listed in full here,
 and each count is checked against the figure concepts.md gives (the script stops if one differs).
+95-ad Qubo pull (13 Dec 2026): the Sunny 1200W "3 reasons not to buy" film (QB-c58, 2 ads) joins the Don't buy lists.
+concepts.md's "Sunny heater ads" (c32 and c58, 18 ads) is a product grouping over two devices, not one creative, so it is
+not a series here; the per-product ranking shows it.
 Usage: python3 make_series.py <out series.json>"""
 import json
 import re
@@ -76,8 +79,8 @@ series = {
          "note": "Six camera ads use the line in an end card, headline or ad text; two reuse one night parking clip under different hooks."},
         {"name": "Smart lock catalogue cards", "ads": by_c(cb, "QB", [5, 6, 7, 8, 9]),
          "note": "Ten lock ads from the product catalogue with an unfilled brand field and a Hero Group headline, live 373 to 605 days."},
-        {"name": "Don't buy X reverse-psychology lists", "ads": by_c(cb, "QB", [16, 21, 29]),
-         "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam or a purifier, in Hinglish; live 59 to 154 days."},
+        {"name": "Don't buy X reverse-psychology lists", "ads": by_c(cb, "QB", [16, 21, 29, 58]),
+         "note": "A man sarcastically lists three reasons not to buy a camera, a dashcam, a purifier or, since 8 December 2026, the Sunny 1200W heater, in Hinglish; six ads live 3 to 154 days."},
         {"name": "India's #1 brand of dashcams end line", "ads": by_c(cb, "QB", [21, 22, 23, 24, 25, 26, 40, 42]),
          "note": "All eleven dashcam videos end on the same rank line, with no source or year: four presenters, five silent road clips (three started 16 to 25 November 2026), a voiceover install film and a service-centre film. None of the six dashcam sale cards of 11 December carries it."},
         {"name": "Purifier winter push", "ads": by_c(cb, "QB", [27, 28]),
@@ -100,7 +103,7 @@ series = {
 expect = {"Zenova December set": 8, "Rishta skit and showroom presenter (Zenova)": 6, "Velza hand blender launch": 7, "Saving line on pedestal and wall fans": 15,
           "Technician and AMC trust (Intellon)": 6, "Althea cold-press juicer launch": 3, "Zenova regional demo set": 6, "Zephyr nutri blender set": 3,
           "₹1,500 a year on ceiling fans": 5, "Monsoon couple skit, cut two ways": 2, "One filter cutaway, pay for the part (Intellon)": 4, "No AMC and service cards (Intellon)": 9, "Exhaust fan voiceover films": 2, "Zenova Fresh juice cards": 2, "Live demo invitations": 4, "Gag box, then the real product": 3,
-          "Doesn't just record. It protects.": 6, "Smart lock catalogue cards": 10, "Don't buy X reverse-psychology lists": 4,
+          "Doesn't just record. It protects.": 6, "Smart lock catalogue cards": 10, "Don't buy X reverse-psychology lists": 6,
           "India's #1 brand of dashcams end line": 11, "Purifier winter push": 8, "Q450 pair": 3, "Q450 combo triplet": 3, "October 2026 lock and camera images": 5,
           "November doorbell pair": 2, "Q1000 living-room pair": 2, "Rewards Days Sale, Winter Edition (11 to 14 Dec)": 18}
 for side in ("A", "B"):
