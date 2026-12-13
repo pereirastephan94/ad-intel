@@ -1,5 +1,5 @@
 {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from the 60-ad concepts.md (25 Nov 2026), Fitelo from its 166-ad concepts.md (all written up; the 11 ads of the late 11 Dec search for \"and\" joined on the third pass, the 17 of the 12 Dec searches for \"and\" among video ads on the fourth); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from its 150-ad concepts.md (13 Dec 2026; 29 image ads and one video joined from its images-and-memes view on 12 Dec, 30 Year End cards from its all-ads view on 13 Dec), Fitelo from its 175-ad concepts.md (all written up; the 11 ads of the late 11 Dec search for \"and\" joined on the third pass, the 17 of the 12 Dec searches for \"and\" among video ads on the fourth, 9 more on 13 Dec); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
  "A": [
   {
    "name": "Fitstart Days sale card",
@@ -73,7 +73,7 @@
    "note": "Five films, each with its own script, sell class variety as the cure for a boring routine: a man explaining three formats (3 ads), a train-anywhere voiceover (4), a workout-picker teaser (10), a first-timer mother (1) and a man who changed the room (1). All go to the app link."
   },
   {
-   "name": "Power Up Sale, one card per pass",
+   "name": "Power Up Sale, video cards and image statics",
    "ads": [
     "2313800742808787",
     "2070777043894497",
@@ -99,9 +99,54 @@
     "2212455756007603",
     "1178271091800782",
     "1540938241195482",
-    "1152570931000380"
+    "1152570931000380",
+    "1143885071600837",
+    "1127893670241018",
+    "1130742193288817",
+    "1862424124876336",
+    "1484223417244730",
+    "1618956370034825",
+    "1800497537701747",
+    "1184440607855294",
+    "2321602551745642"
    ],
-   "note": "A silent six-second card, \"POWER UP SALE\" and \"The Year-End Fitness Boost\" over a posed photograph, carries 25 ads started 8 to 12 December: a dumbbell curl for ELITE (11 ads, ₹1,099 to ₹1,727 by city), a swimmer for PLAY (12, ₹1,104 or ₹1,145) and a kettlebell for PRO (2, ₹699 or ₹625). In the same days a Price Drop Sale card (PLAY ₹1,104) and a Goal Rush Sale card (ELITE ₹1,233* for Thane) ran once each."
+   "note": "\"POWER UP SALE\" and \"The Year-End Fitness Boost\" over one posed photograph carries 34 ads started 8 to 12 December. Silent six-second video cards, one per pass: a dumbbell curl for ELITE (12 ads, ₹1,099 to ₹1,727 by city, one square carousel card with \"ENDS TONIGHT\" and no price), a swimmer for PLAY (12, ₹1,104 or ₹1,145) and a kettlebell for PRO (2, ₹699 or ₹625). From 11 December the dumbbell picture also runs as an image (8 ads, \"ENDS TODAY\", \"Starting\" ₹625, ₹949, ₹1,099 or ₹1,249 with no unit or pass, and a free month's extension). In the same days a Price Drop Sale card (PLAY ₹1,104) and a Goal Rush Sale card (ELITE ₹1,233* for Thane) ran once each."
+  },
+  {
+   "name": "Year End Sale, one card per pass",
+   "ads": [
+    "1022622390345911",
+    "1044012265425475",
+    "1147900271456268",
+    "1166279622935101",
+    "1194512276597706",
+    "1491569736507778",
+    "1618631676699044",
+    "1650064600191604",
+    "1653444096812761",
+    "1701642638276835",
+    "1705941910871352",
+    "1706481027505554",
+    "1719942523128486",
+    "1863656454944453",
+    "1869852760873210",
+    "1874618030422952",
+    "1932178124895219",
+    "2241805559709030",
+    "2337180100158095",
+    "2523289791532594",
+    "2563739957485967",
+    "2665240417244894",
+    "2673656103150227",
+    "29711854895100379",
+    "3599698933522387",
+    "4182328078727228",
+    "4594286684048237",
+    "4849152241974596",
+    "931924163341534",
+    "979029745091269"
+   ],
+   "note": "A silent six-second card, \"cult YEAR END SALE\" on paper over a photo strip, carries 30 ads started 12 December, one colour per pass: teal swimmers for PLAY (13 ads, ₹1,104 or ₹1,145), blue classes for ELITE (8, ₹1,162*, ₹1,185, ₹1,377 or ₹1,691) and purple barbells for PRO (9, ₹670, ₹691*, ₹966 or ₹979). No card names a city; the ELITE figures equal 24-month packs divided by 24 as they stood on 13 December. Four PRO ads carry \"Power Up Sale\" headline and text over the Year End picture. 19 go to the Play Store, 11 PLAY ads to a lead form."
   },
   {
    "name": "Fitness-spot headline over a centre name",
@@ -114,9 +159,13 @@
     "2070777043894497",
     "2199437447451896",
     "1178315918019044",
-    "1199284319429123"
+    "1199284319429123",
+    "1357444726445260",
+    "1858362758701204",
+    "2347874095999771",
+    "2773819289746470"
    ],
-   "note": "Nine December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\", naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice); the price card never names the centre."
+   "note": "Thirteen December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\", naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice, and from 9 and 10 December four image ads whose first card is a wordless still of the same man); the price card never names the centre."
   },
   {
    "name": "Request A Callback over a price card",
@@ -129,9 +178,28 @@
     "1846896766627648",
     "1516384813707659",
     "1498551972222463",
-    "1554864516697158"
+    "1554864516697158",
+    "1653444096812761",
+    "979029745091269"
    ],
-   "note": "Nine PLAY ads of 8 December put \"Request A Callback\" over a sale card that shows only a price; the ad text says the team will help you choose a plan."
+   "note": "Eleven PLAY ads put \"Request A Callback\" over a sale card that shows only a price: nine Power Up and Price Drop ads of 8 December and two Year End cards of 12 December; the ad text says the team will help you choose a plan."
+  },
+  {
+   "name": "Franchise cards for investors",
+   "ads": [
+    "1110726211999954",
+    "1758301602616688",
+    "1698889618306462",
+    "1732170405152112",
+    "1197525526106648",
+    "1804295587293081",
+    "1882017099599138",
+    "1917414492437807",
+    "1964582681653490",
+    "2051209195570679",
+    "2526243634532307"
+   ],
+   "note": "Eleven image ads of 10 and 11 December sell a cult gym franchise to investors, not a pass to members: from ₹1.5 Cr (1 ad), ₹1.8 Cr (6) or ₹2.8 Cr (the Wagholi, Pune four), a 20-30% return printed on six cards, an average 25% on the Wagholi four and \"up to 30%\" on one; one card says \"Assured Passive Income\", another a payback in 36-42 months* with unseen terms. All go to business.cult.fit, whose page says 1.8 to 3 Cr and an average 25% return, with no payback period."
   }
  ],
  "B": [
@@ -270,9 +338,12 @@
     "1899386748086564",
     "1154104250725270",
     "2829692677462980",
-    "1319110903791240"
+    "1319110903791240",
+    "2324856218297679",
+    "1132844706209975",
+    "1877747689912176"
    ],
-   "note": "Sixteen customer-story videos (32 ads) hand over to the same man in a Fitelo polo pointing at \"Lose weight, win 10X cashback\" or \"win upto ₹5,00,000/-\" and \"first 100 customers only\"; the ads do not name him. Since 9 December older videos gained more ads (three on 12 December), a cut of the nursing officer story ends on a prize card with no 10X, the 11 December pulls add a man's 102 kg to 79 kg story and a man who says he is a doctor, and the 12 December pull adds three more on the prize card: a CA from Guntur, a Delhi man's 20.5 kg and a mother whose one video names the offer three ways."
+   "note": "Sixteen customer-story videos (35 ads) hand over to the same man in a Fitelo polo pointing at \"Lose weight, win 10X cashback\" or \"win upto ₹5,00,000/-\" and \"first 100 customers only\"; the ads do not name him. Since 9 December older videos gained more ads (three on 12 December), a cut of the nursing officer story ends on a prize card with no 10X, the 11 December pulls add a man's 102 kg to 79 kg story and a man who says he is a doctor, and the 12 December pull adds three more on the prize card: a CA from Guntur, a Delhi man's 20.5 kg and a mother whose one video names the offer three ways. Found on 13 December: three more ads that started on 7 December on the homemaker's, the 102 kg man's and the CA's videos."
   },
   {
    "name": "Cashback cheque prop",
@@ -304,9 +375,12 @@
     "1899386748086564",
     "2691180654658830",
     "2327304661176046",
-    "1837072045088979"
+    "1837072045088979",
+    "2324856218297679",
+    "1877747689912176",
+    "1393589586024839"
    ],
-   "note": "A collage of cheques stamped \"100 % CASHBACK OFFER\" (about ₹4,250 to ₹16,000) in fourteen videos and 28 ads, while the voice in all but one promises 10X, a prize or a plan price. Three customer videos of the 11 December pull show their own cheque photo instead, a fourth opens on one (\"10X CASHBACK OFFER\") while its customer says her money came back, and a mother's video from the 12 December pull shows a 10X cheque while her voice says 100% cashback and the card a prize."
+   "note": "A collage of cheques stamped \"100 % CASHBACK OFFER\" (about ₹4,250 to ₹16,000) in fifteen videos and 31 ads, while the voice in all but one promises 10X, a prize or a plan price. Three customer videos of the 11 December pull show their own cheque photo instead, a fourth opens on one (\"10X CASHBACK OFFER\") while its customer says her money came back, and a mother's video from the 12 December pull shows a 10X cheque while her voice says 100% cashback and the card a prize. The 13 December pull adds a Vadodara man who says his fee came back as \"100% cashback\" over his own ₹12,000 cheque, then a voice says up to 5 lakh over the collage."
   },
   {
    "name": "₹1800 a month image set",
@@ -337,9 +411,10 @@
     "2691180654658830",
     "2327304661176046",
     "1837072045088979",
-    "1681827516731559"
+    "1681827516731559",
+    "1393589586024839"
    ],
-   "note": "Twelve videos (fifteen ads) end on one card, \"India's No. 1 Weight loss plan, NOW STARTS @ ₹60 /DAY\", with the grey-haired man pointing, and a thirteenth video on the same card at ₹1800 a month; none shows a was-price or a plan length. The 9 December one is a silent photo story under 10X cashback ad text; the four of 12 December are customer stories, three of which also say \"win up to 5 lakh\" aloud."
+   "note": "Thirteen videos (sixteen ads) end on one card, \"India's No. 1 Weight loss plan, NOW STARTS @ ₹60 /DAY\", with the grey-haired man pointing, and a fourteenth video on the same card at ₹1800 a month; none shows a was-price or a plan length. The 9 December one is a silent photo story under 10X cashback ad text; the four of 12 December are customer stories, three of which also say \"win up to 5 lakh\" aloud. The 13 December pull adds the Vadodara man's story, whose card adds \"Valid for this week only\"."
   },
   {
    "name": "Guaranteed weight loss or 100% money back",
@@ -443,9 +518,10 @@
     "2973283006377132",
     "1899386748086564",
     "2691180654658830",
-    "1837072045088979"
+    "1837072045088979",
+    "1877747689912176"
    ],
-   "note": "The grey-haired man in a Fitelo polo opens with a question and a number, then a captioned customer tells the story: \"Want to lose 20kg?\" (one video, three ads), \"Want to lose 10 kgs by New Year?\" and \"What can happen in 30 days?\". The number changes each time and none matches the result that follows exactly."
+   "note": "The grey-haired man in a Fitelo polo opens with a question and a number, then a captioned customer tells the story: \"Want to lose 20kg?\" (one video, four ads), \"Want to lose 10 kgs by New Year?\" and \"What can happen in 30 days?\". The number changes each time and none matches the result that follows exactly."
   },
   {
    "name": "\"I never trusted the ads\" opener",

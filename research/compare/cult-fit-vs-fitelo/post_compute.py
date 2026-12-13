@@ -1,6 +1,6 @@
 """Pair-local fixes to comparison.json after compute.py, face_note.py and fix_meta.py (run by build.sh; no shared tool is changed).
 Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md step 6, RUBRIC.md line 17):
-1. Unfilled catalogue placeholders. 19 ads (16 Cult.fit videos, 3 Fitelo) carry "{{product.name}}" as headline and
+1. Unfilled catalogue placeholders. 22 ads (16 Cult.fit videos, 3 Cult.fit franchise images of 10 Dec, 3 Fitelo) carry "{{product.name}}" as headline and
    "{{product.brand}}" (and "{{product.description}}" as link text) as ad text. The placeholders are dropped and the ad
    text panel shows "(catalogue placeholder, no text)". Opening lines already come from the ad's own first line.
 2. A person's name beside a face. Fitelo's result ads print a customer's name on a caption, in ad text ("X achieved her
@@ -13,7 +13,8 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    short spoken end (FT-c46, FT-c50) keep it but lose the machine's "Music" label. The 11 Dec pull adds three silent
    films (FT-c72 and FT-c73, text over music; FT-c83, a song under photos). The 12 Dec Cult.fit pull (90 ads) adds 13 silent
    December videos (the Power Up, Price Drop and Goal Rush cards, CF-c13 to c17, and the empty-gym tour, CF-c18), whose
-   breakdown readings are on-screen text, not speech; they stay blank.
+   breakdown readings are on-screen text, not speech; they stay blank. The 120-ad pull adds a 4.1 s square Power Up card
+   (1117949984623495), silent too, and the 150-ad pull (13 Dec) 13 silent Year End Sale cards (CF-c35 to c37).
 4. Names printed inside stills (11 Dec rebuild, RUBRIC.md line 17). 35 Fitelo stills (29, plus four from the 138-ad pull: c89's lower-third,
    the payees on c90's and c93's cheques with c90's lower-third, and c91's coat and desk plate; plus two from the 149-ad pull: the
    payee on c103's cheque and the lettering on c98's coat) print a name, or text that may be one, beside a face (caption,
@@ -31,6 +32,8 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    Runs before step 2, so names in the readings become [name] too.
 6. Doubtful readings (12 Dec rebuild on 166 Fitelo ads). Scripts holding [?] get a "Doubtful reading" lead-in, and the
    method line says what [?] means.
+7. Near-duplicate standout frames (12 Dec rebuild on 120 Cult.fit ads): a Cult.fit standout frame that repeats the last kept
+   frame is dropped (the 4.1 s Power Up carousel card, now the lead ad of the highest-scoring idea, settles at 2 s).
 Usage: python3 post_compute.py <comparison.json>"""
 import json
 import re
@@ -59,7 +62,16 @@ for k, a in ads.items():
         fixed_ph += 1
         if not (a["headline"] or "").strip() and not (a["body"] or "").strip():
             a["body"] = NONE_TEXT
-assert fixed_ph == 19, fixed_ph
+assert fixed_ph == 22, fixed_ph  # 19, plus three Cult.fit franchise cards of 10 Dec (c24, c26, c27)
+
+# 1b. Image ads (12 Dec, 120 Cult.fit ads). The four c30 stills have no words on the image and their tag says so in brackets;
+# a note must not print as a quoted opening line, so the hook becomes the ad's own headline.
+noword = 0
+for k, a in ads.items():
+    if a["medium"] == "image" and (a.get("hook_text") or "").startswith("("):
+        a["hook_text"] = a.get("headline") or ""
+        noword += 1
+assert noword == 4, noword
 
 # 5. Roman-script readings from breakdown.md (before the name pass)
 TIME = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*s?\s*$")
@@ -73,7 +85,12 @@ SILENT = {"1402061601673758",  # CF-c06
           # Cult.fit, 12 Dec (90 ads): the 13 silent December cards and the empty-gym tour; their breakdown "readings" are on-screen text, not speech
           "1202062189162909", "1204766692081607", "1447985973732304", "29254324077556750", "1497066075822001", "1635894741024550",  # CF-c13
           "1153188803969941", "1703097818216865", "1178220318246971", "1472595077612759",  # CF-c14, CF-c15
-          "1495162452375902", "1967886830762227", "1299756541308215"}  # CF-c16, CF-c17, CF-c18
+          "1495162452375902", "1967886830762227", "1299756541308215",  # CF-c16, CF-c17, CF-c18
+          "1117949984623495",  # CF-c13 square carousel card ("ENDS TONIGHT"), 12 Dec images-and-memes view: on-screen text only
+          # Cult.fit, 13 Dec (150 ads): the 13 silent six-second Year End Sale cards (CF-c35 PLAY, c36 ELITE, c37 PRO)
+          "995458093296635", "1040564261664071", "1204370922022607", "2300526330845245",  # CF-c35
+          "1559079196020440", "2395697477866233", "1217053994120979", "1172069061983662", "1687009479568606",  # CF-c36
+          "1031515949939417", "1188246220283944", "3265922960269506", "2029101588051304"}  # CF-c37
 
 
 def clean(txt):
@@ -145,6 +162,16 @@ for a in ads.values():
         t = a["transcript"]
         assert t.startswith("lose 20 kg by New Year? Listen to his story. [?] "), t[:60]
         a["transcript"] = "Want to lose 20kg? Listen to his story. " + t[len("lose 20 kg by New Year? Listen to his story. [?] "):]
+# FT-c86 is a standout from 13 Dec (175 ads): its first frames carried the half-heard opener ("lose 20 kg by New Year"); the
+# captions on those frames read "Want to lose 20kg" (0 to 1 s) and "Listen to his story" (2 to 3 s), so the frame lines follow them.
+for s in C["standouts"]["B"]:
+    if ads[s["ad_id"]].get("asset") == "1124882623422909":
+        for f in s["frames"]:
+            t = f.get("t")
+            if t is not None and t < 2:
+                f["spoken"], f["spoken_repeat"] = "Want to lose 20kg?", False
+            elif t is not None and t <= 3:
+                f["spoken"], f["spoken_repeat"] = "Listen to his story.", False
 # CF-c10 (2474498146331108): its one spoken line is stamped 0 to 23.4 s by a first-pass transcript; breakdown.md says the
 # woman speaks it to the lens at about 15 s and the rest is captions, so only frames from 15 s to the end card carry it.
 for s in C["standouts"]["A"]:
@@ -245,7 +272,33 @@ for still in BOX:
                 used.add(still)
 assert used == set(BOX), set(BOX) - used
 
+# 7. Near-duplicate standout frames (12 Dec, 120 Cult.fit ads). The Power Up dumbbell card is now Cult.fit's highest-scoring
+# idea and its lead ad is the 4.1 s square carousel card, whose stills at 2, 3 and 3.8 s are the same settled frame (mean
+# grey-level difference under 1 of 255). RUBRIC.md line 18 asks for distinct frames, so a frame that repeats the last kept one
+# is dropped (Cult.fit standouts only; Fitelo's frames are unchanged from the shipped page).
+from PIL import Image, ImageChops  # noqa: E402
+
+
+def _grey(p):
+    return Image.open(p).convert("L").resize((120, 120))
+
+
+dropped = 0
+for s in C["standouts"]["A"]:
+    kept, last = [], None
+    for f in s["frames"]:
+        g = _grey(R / "cult-fit" / f["still"]) if f.get("still") else None
+        if g is not None and last is not None:
+            d = ImageChops.difference(g, last)
+            if sum(d.getdata()) / (120 * 120) < 2:
+                dropped += 1
+                continue
+        kept.append(f)
+        last = g if g is not None else last
+    s["frames"] = kept
+assert dropped == 2, dropped
+
 blob = json.dumps(C, ensure_ascii=False)
 assert not NAME.search(blob) and "{{" not in blob
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: doubtful scripts", doubtful, "placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
+print("post_compute: wordless image hooks", noword, "doubtful scripts", doubtful, "placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])

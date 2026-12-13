@@ -6,7 +6,7 @@ The page never identifies anyone from a face, and RUBRIC.md line 17 asks that no
 These stills print a customer's, presenter's or public figure's name next to a person (a caption, a lower-third, a
 review card, a possessive line over a man holding the scale, the payee line on prop cheques). Each copy blurs only
 that band; boxes are fractions of the image (x0, y0, x1, y1), read from a gridded view of every Fitelo still the page
-uses (11 Dec 2026; four new ones from the 138-ad pull the same day, two from the 149-ad pull, three from the 166-ad pull on 12 Dec). Output: research/compare/cult-fit-vs-fitelo/redacted/<still path with / as _>. research/fitelo is not changed.
+uses (11 Dec 2026; four new ones from the 138-ad pull the same day, two from the 149-ad pull, three from the 166-ad pull on 12 Dec, one from the 175-ad pull). Output: research/compare/cult-fit-vs-fitelo/redacted/<still path with / as _>. research/fitelo is not changed.
 """
 from pathlib import Path
 
@@ -56,6 +56,11 @@ BOX = {
     "videos/3476598952522200/still02_1s.jpg": [(0.0, 0.655, 0.36, 0.745)],  # c105 lower-third name over "Mumbai"
     "videos/3132105973664383/still02_1s.jpg": [(0.02, 0.65, 0.46, 0.74)],  # c107 lower-third name over "CA, Guntur"
     "videos/2077440199635794/still02_1s.jpg": [(0.22, 0.60, 0.78, 0.675)],  # c112 caption naming a public figure beside the presenter and a composite image
+    # 12 Dec fifth pass (175 ads, a search for "for" among video ads): one new still prints a name beside a face
+    "videos/824497513269565/still02_1s.jpg": [(0.02, 0.695, 0.60, 0.775)],  # c116 lower-third name over "Businesswoman"
+    # 13 Dec: FT-c86 is now a standout (frame by frame), so its frames were gridded: a spoken-name caption and cheque payees
+    "videos/1124882623422909/still05_7.3s.jpg": [(0.12, 0.48, 0.88, 0.56)],  # c86 "Main [name]" caption beside the customer
+    "videos/1124882623422909/still14_40.9s.jpg": [(0.08, 0.23, 0.48, 0.30), (0.75, 0.24, 1.0, 0.31), (0.42, 0.57, 0.62, 0.63)],  # payee lines on the cheque collage
 }
 
 

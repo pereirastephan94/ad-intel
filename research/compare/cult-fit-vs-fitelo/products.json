@@ -15,14 +15,17 @@
   "coaching_no_offer": "Coaching, no offer in the ad",
   "plans_30_off": "Plans at up to 30% off",
   "plans_money_back": "Plans with 100% money back",
-  "centre_launch": "New centre launch, no pass or price"
+  "centre_launch": "New centre or pre-launch card",
+  "franchise": "Gym franchise, for investors",
+  "renewal": "Renewal offers for members",
+  "power_up_static": "Power Up Sale image, no pass named"
  },
  "site": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-13",
   "A": [
    {
     "key": "cultpass_elite",
-    "claim": "Unlimited group classes, gyms and home workouts; 24-month packs rose ₹860 between 25 Nov and 12 Dec on every pack read: Bangalore and Hyderabad ₹28,750 (₹1,198 a month), Chennai ₹29,310 (₹1,221), Mumbai ₹41,450 (₹1,727), Navi Mumbai and Thane ₹28,750 (₹1,198), Ahmedabad ₹26,350; offer on 12 Dec: Extra ₹2,200 off and a 1-month pause (Extra ₹3,000 off on 25 Nov)",
+    "claim": "Unlimited group classes, gyms and home workouts; 24-month packs rose ₹860 between 25 Nov and 12 Dec and fell back by ₹860 on 13 Dec: Bangalore and Hyderabad ₹27,890 (₹1,162 a month), Chennai and Pune ₹28,450 (₹1,185), Delhi NCR ₹33,050 (₹1,377), Mumbai ₹40,590 (₹1,691), Ahmedabad ₹25,490 (₹1,062); offer on 13 Dec: a free 2.5-month extension and Extra ₹2,500 off (12 Dec: Extra ₹2,200 off and a 1-month pause), while the pack pages say Extra ₹4,200 off",
     "url": "https://www.cult.fit/fitness"
    },
    {
@@ -33,46 +36,62 @@
    },
    {
     "key": "cultpass_play",
-    "claim": "In the menu under Sports; the page needs a browser and did not load and PLAY has no pack page, so the ads' ₹1,104 and ₹1,145 could not be checked",
+    "claim": "In the menu under Sports; the page needs a browser and did not load and PLAY has no pack page, so the ads' ₹1,104 and ₹1,145 (Fitstart, Power Up and Year End cards) could not be checked",
     "url": "https://www.cult.fit/play",
     "status": "not_read"
    },
    {
     "key": "cultpass_pro",
-    "claim": "Gyms plus 2 group classes a month; offer on 12 Dec: a free 1.5-month extension and Extra ₹1,300 off; no PRO pack page is in the sitemap, so the ads' ₹699 and ₹625 could not be checked",
+    "claim": "Gyms plus 2 group classes a month; offer on 13 Dec: Extra ₹2,500 off and a 1-month pause (12 Dec: a free 1.5-month extension and Extra ₹1,300 off); the PRO page redirects to next.cult.fit, which this session's proxy refuses, and no PRO pack page is in the sitemap, so the ads' ₹625 to ₹979 could not be checked",
     "url": "https://www.cult.fit/fitness"
    },
    {
+    "key": "power_up_static",
+    "claim": "No \"Power Up Sale\" on any page read; on 12 Dec, when the statics ran, no ELITE page showed a free 1-month extension (the ELITE offer was a 1-month pause, the extension was on PRO); the 12-month ELITE packs came to ₹1,474 a month in Pune (₹17,690), ₹1,483 in Coimbatore (₹17,790) and ₹1,733 in Amritsar (₹20,790), above all four static prices",
+    "url": "https://www.cult.fit/sitemap/fitness.xml"
+   },
+   {
+    "key": "renewal",
+    "claim": "No renewal offer on any page read (12 and 13 Dec); new buyers saw Extra ₹2,200 off on ELITE and Extra ₹1,300 off on PRO on 12 Dec, so the cards' ₹1,250 and ₹750 were about 57% and 58% of them, and Extra ₹2,500 off on both on 13 Dec",
+    "url": "https://www.cult.fit/fitness",
+    "status": "unclear"
+   },
+   {
+    "key": "franchise",
+    "claim": "\"Own a cult Gym Franchise\": \"1.8 - 3Cr Investment\", \"Avg. 25% Return on Investment\", revenue from before launch, FOCO model; no 20-30%, \"up to 30%\", \"Assured\", passive income, payback period, ₹1.5 Cr or \"150+ franchise partners\" on the page (read 12 Dec)",
+    "url": "https://business.cult.fit/franchise/fb1"
+   },
+   {
     "key": "centre_launch",
-    "claim": "The centre pages for Viman Nagar and the other December centres redirect to next.cult.fit, which this session's proxy refuses, so the new centres could not be confirmed",
+    "claim": "The centre pages for Viman Nagar, RS Puram and Mall Road redirect to next.cult.fit, which this session's proxy refuses, so the centres could not be confirmed; RS Puram's pre-launch ₹14,490 matches no Coimbatore ELITE pack (₹12,690 for 6 months, ₹17,790 for 12) and Mall Road's flat ₹2,000 off matches no Amritsar offer line (₹1,360, ₹1,800, ₹2,200, ₹3,340)",
     "url": "https://www.cult.fit/sitemap/center-pages.xml",
     "status": "not_read"
    },
    {
     "key": "home_workouts",
-    "claim": "cultpass HOME from ₹108 a month (24 months ₹2,599, read 25 Nov); offer on 11 and 12 Dec: a ₹200 Amazon Pay gift card and 3 months extension",
+    "claim": "cultpass HOME from ₹108 a month (24 months ₹2,599, read 25 Nov); offer on 11 to 13 Dec: a ₹200 Amazon Pay gift card and 3 months extension",
     "url": "https://www.cult.fit/fitness/cultpass-live"
    },
    {
     "key": "weight_loss_coaching",
-    "claim": "cult Transform: a coach on WhatsApp and calls for fat loss and weight loss, no gym included; the 12 Dec offer names Transform Plus (₹300 Amazon Pay gift card and a 1-month extension; ₹800 on 11 Dec); no price read",
+    "claim": "cult Transform: a coach on WhatsApp and calls for fat loss and weight loss, no gym included; the 13 Dec offer names cult TRANSFORM (a ₹1,100 Amazon Pay gift card and a 1.5-month extension; ₹300 and 1 month on 12 Dec); no price read",
     "url": "https://www.cult.fit/fitness"
    }
   ],
   "B": [
    {
     "key": "coaching_no_offer",
-    "claim": "\"A weight loss program made around you\", built on BodyMap (\"100+ parameters\"); no price on the site",
+    "claim": "\"A weight loss program made around you\", built on BodyMap (\"100+ parameters\"); no price on the site; the home page says 800+ and 300+ coaches where some ad texts say 1000+, and a pace of about half a kilo a week after a quicker first fortnight (re-read 13 Dec)",
     "url": "https://fitelo.co/"
    },
    {
     "key": "coaching_cashback",
-    "claim": "The programme is on the site, but no 10X, 100% or up to ₹5 lakh offer on any page read from 20 Nov to 12 Dec",
+    "claim": "The programme is on the site, but no 10X, 100% or up to ₹5 lakh offer on any page read from 20 Nov to 13 Dec, and no \"No. 1\" or other ranking (the home page states 2 lakh+ users, a 4.9 rating and 99.3% satisfaction)",
     "url": "https://fitelo.co/"
    },
    {
     "key": "plans_per_month",
-    "claim": "The plans are on the site with no price; ₹60 a day and ₹1800 a month appear on no page read, nor \"up to 5 kg by New Year\"",
+    "claim": "The plans are on the site with no price; ₹60 a day, ₹1800 a month and \"valid for this week only\" appear on no page read (home page re-read 13 Dec), nor \"up to 5 kg by New Year\"",
     "url": "https://fitelo.co/services/plans-overview/"
    },
    {
@@ -82,7 +101,7 @@
    },
    {
     "key": "plans_money_back",
-    "claim": "No money-back offer on the pages read (re-read 12 Dec); the terms say Fitelo \"claims no Guarantee of results\", \"No Refunds\", and keep a non-refundable fee of 40% of the plan price",
+    "claim": "No money-back offer on the pages read (re-read 13 Dec); the terms say Fitelo \"claims no Guarantee of results\", \"No Refunds\", and keep a non-refundable fee of 40% of the plan price",
     "url": "https://fitelo.co/terms-conditions/"
    },
    {
@@ -193,6 +212,66 @@
   "2212455756007603": "cultpass_play",
   "1178271091800782": "cultpass_play",
   "1554864516697158": "cultpass_play",
+  "1698889618306462": "franchise",
+  "1732170405152112": "franchise",
+  "1758301602616688": "franchise",
+  "1110726211999954": "franchise",
+  "1175615474878658": "renewal",
+  "2705247036581968": "renewal",
+  "1184440607855294": "power_up_static",
+  "1618956370034825": "power_up_static",
+  "1800497537701747": "power_up_static",
+  "1484223417244730": "power_up_static",
+  "2321602551745642": "power_up_static",
+  "1127893670241018": "power_up_static",
+  "1862424124876336": "power_up_static",
+  "1130742193288817": "power_up_static",
+  "1492209449690066": "centre_launch",
+  "29763346553296121": "centre_launch",
+  "4603766209863465": "centre_launch",
+  "1858362758701204": "cult_membership",
+  "1357444726445260": "cult_membership",
+  "2347874095999771": "cult_membership",
+  "2773819289746470": "cult_membership",
+  "1197525526106648": "franchise",
+  "2526243634532307": "franchise",
+  "1917414492437807": "franchise",
+  "1804295587293081": "franchise",
+  "2051209195570679": "franchise",
+  "1819925619261269": "centre_launch",
+  "1964582681653490": "franchise",
+  "1882017099599138": "franchise",
+  "1143885071600837": "cultpass_elite",
+  "2523289791532594": "cultpass_play",
+  "1166279622935101": "cultpass_play",
+  "1932178124895219": "cultpass_play",
+  "4182328078727228": "cultpass_play",
+  "2563739957485967": "cultpass_play",
+  "1618631676699044": "cultpass_play",
+  "1491569736507778": "cultpass_play",
+  "1194512276597706": "cultpass_play",
+  "1653444096812761": "cultpass_play",
+  "1701642638276835": "cultpass_play",
+  "979029745091269": "cultpass_play",
+  "1706481027505554": "cultpass_play",
+  "1705941910871352": "cultpass_play",
+  "1147900271456268": "cultpass_elite",
+  "2673656103150227": "cultpass_elite",
+  "1719942523128486": "cultpass_pro",
+  "2241805559709030": "cultpass_pro",
+  "1650064600191604": "cultpass_pro",
+  "1874618030422952": "cultpass_elite",
+  "2337180100158095": "cultpass_elite",
+  "1863656454944453": "cultpass_pro",
+  "1869852760873210": "cultpass_elite",
+  "4849152241974596": "cultpass_elite",
+  "3599698933522387": "cultpass_pro",
+  "2665240417244894": "cultpass_pro",
+  "931924163341534": "cultpass_pro",
+  "1022622390345911": "cultpass_pro",
+  "1044012265425475": "cultpass_elite",
+  "4594286684048237": "cultpass_elite",
+  "29711854895100379": "cultpass_pro",
   "2941541369549817": "smart_scale",
   "1912200749756133": "coaching_cashback",
   "2996269977403566": "coaching_cashback",
@@ -358,7 +437,16 @@
   "1319110903791240": "coaching_cashback",
   "1516675790385071": "smart_scale",
   "1164073663104375": "plans_per_month",
-  "2377383802801054": "plans_per_month"
+  "2377383802801054": "plans_per_month",
+  "1166338922940451": "coaching_no_offer",
+  "2069311676936277": "coaching_no_offer",
+  "2324856218297679": "coaching_cashback",
+  "1132844706209975": "coaching_cashback",
+  "1388824629844067": "coaching_no_offer",
+  "4706510642950239": "coaching_cashback",
+  "1877747689912176": "coaching_cashback",
+  "1393589586024839": "coaching_cashback",
+  "1792625012435598": "coaching_no_offer"
  },
  "cities": {
   "2404800830259411": "Mall Road, Amritsar",

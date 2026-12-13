@@ -1,7 +1,8 @@
 """Pair-local wording fix to the built page (run by build.sh after build.py; no shared tool is changed).
-The 12 Dec 2026 Cult.fit pull (90 ads) added 14 videos whose files could not be fetched (the video host is refused by this
-session's proxy), so they have no metrics.json and compute.py leaves them out of the timing medians; one more video was never
-captured at all. The pacing note says so: Cult.fit's figures cover 22 of its 37 videos, Fitelo's all 89.
+The 12 and 13 Dec 2026 Cult.fit pulls (90, 120, then 150 ads) added 28 videos (61 ads) whose files could not be fetched (the video
+host is refused by this session's proxy), so they have no metrics.json and compute.py leaves them out of the timing medians; one
+more video was never captured at all. Fitelo's 175-ad pull added 2 such videos (4 ads). The pacing note says so: Cult.fit's
+figures cover 22 of its 51 videos, Fitelo's 89 of 91.
 Each replacement must match exactly the stated number of times, else the script stops. A search of the page for template
 tokens ("{{") must come back empty.
 Usage: python3 fix_page.py <index.html>"""
@@ -13,10 +14,11 @@ p = Path(sys.argv[1])
 s = p.read_text()
 FIX = [
     ("Medians over distinct videos, not ads, so one video run in many versions counts once.",
-     "Medians over distinct videos, not ads, so one video run in many versions counts once. Cult.fit&#x27;s 14 videos started "
-     "8 to 12 December (30 ads: the Power Up, Price Drop and Goal Rush cards, the gag&#x27;s square cut and the empty-gym tour) "
+     "Medians over distinct videos, not ads, so one video run in many versions counts once. Cult.fit&#x27;s 28 videos started "
+     "8 to 12 December (61 ads: the Power Up, Price Drop, Goal Rush and Year End cards, among them a 4.1-second square Power Up card, the gag&#x27;s square cut and the empty-gym tour) "
      "could not be fetched, so their cuts, tempo and music are not measured, and one September video was never captured: its "
-     "figures cover 22 of its 37 videos. Fitelo&#x27;s cover all 89.", 1),
+     "figures cover 22 of its 51 videos. Fitelo&#x27;s 2 newest videos (4 ads, started 7 to 11 December) could not be fetched either: "
+     "its figures cover 89 of its 91.", 1),
 ]
 BANNED = re.compile(r"[–—]|\b(works|winning|winner|effective|top|converts|successful|scaling)\b", re.I)
 for old, new, n in FIX:

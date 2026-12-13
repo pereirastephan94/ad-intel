@@ -1,10 +1,22 @@
 {
- "centre_launch": [
-  "new cult gym centre",
-  "viman nagar"
+ "franchise": [
+  "franchise"
+ ],
+ "renewal": [
+  "renewal"
+ ],
+ "power_up_static": [
+  "free 1 month extension"
  ],
  "cultpass_pro": [
   "cultpass pro"
+ ],
+ "centre_launch": [
+  "new cult gym centre",
+  "viman nagar",
+  "pre-launch",
+  "trainer-led",
+  "flat ₹2,000 off"
  ],
  "cultpass_elite": [
   "cultpass elite",
@@ -17,7 +29,8 @@
  "cult_membership": [
   "cult membership",
   "cult group workouts",
-  "group workouts"
+  "group workouts",
+  "no pass or price"
  ],
  "smart_scale": [
   "smart scale",
