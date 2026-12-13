@@ -109,6 +109,12 @@
    "media": "meme",
    "sort": "total_impressions",
    "dir": "asc"
+  },
+  {
+   "media": "all",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc",
+   "retry": 1
   }
  ],
  "total": 1356,
@@ -202,16 +208,26 @@
   "2026-12-12T18:17:35.628Z PAUSED: 120 unique ads of ~1356",
   "2026-12-12T21:48:18.083Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 0 ads (window total 0), 0 new, 120 unique of ~1356",
   "2026-12-12T21:48:18.086Z stopping after 1 view(s) as asked",
-  "2026-12-12T21:48:18.086Z PAUSED: 120 unique ads of ~1356"
+  "2026-12-12T21:48:18.086Z PAUSED: 120 unique ads of ~1356",
+  "2026-12-13T01:25:24.273Z   video 995458093296635 ok (6.1s, 6 stills)",
+  "2026-12-13T01:25:28.182Z   video 1040564261664071 ok (6.1s, 6 stills)",
+  "2026-12-13T01:25:32.176Z   video 1204370922022607 ok (6.1s, 6 stills)",
+  "2026-12-13T01:25:36.457Z   video 2300526330845245 ok (6.1s, 6 stills)",
+  "2026-12-13T01:25:40.477Z   video 1559079196020440 ok (6.1s, 6 stills)",
+  "2026-12-13T01:25:45.070Z   video 1031515949939417 ok (6.1s, 6 stills)",
+  "2026-12-13T01:25:49.538Z   video 1188246220283944 ok (6.1s, 6 stills)",
+  "2026-12-13T01:25:53.495Z   video 1217053994120979 ok (6.1s, 6 stills)",
+  "2026-12-13T01:25:57.397Z   video 1172069061983662 ok (6.1s, 6 stills)",
+  "2026-12-13T01:26:01.959Z   video 3265922960269506 ok (6.1s, 6 stills)",
+  "2026-12-13T01:26:05.904Z   video 1687009479568606 ok (6.1s, 6 stills)",
+  "2026-12-13T01:26:10.111Z   video 2395697477866233 ok (6.1s, 6 stills)",
+  "2026-12-13T01:26:14.323Z   video 2029101588051304 ok (6.1s, 6 stills)",
+  "2026-12-13T01:26:14.323Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":1} -> 30 ads (window total 1355), 30 new, 150 unique of ~1356",
+  "2026-12-13T01:26:14.326Z stopping after 1 view(s) as asked",
+  "2026-12-13T01:26:14.326Z PAUSED: 150 unique ads of ~1356"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "all",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc",
-   "retry": 1
-  },
   {
    "media": "video",
    "sort": "relevancy_monthly_grouped",
