@@ -27,7 +27,7 @@
       ],
       [
         "Gifting and work-bag mixes",
-        4
+        5
       ],
       [
         "Apple Watch straps",
@@ -42,7 +42,7 @@
         1
       ]
     ],
-    "note": "Of 83 ads, 20 sell phone cases and Stack add-ons, 13 sell artist-collection cases, 17 sell bags (two of them catalogue briefcase cards), 10 sell Loop-page power banks, 7 sell the Node, 5 sell desk organisers, 4 mix gifts, 3 sell Apple Watch straps, 3 sell the Loft charging station and 1 sells the Vault tech organiser; no ad shows or states a price."
+    "note": "Of 84 ads, 20 sell phone cases and Stack add-ons, 13 sell artist-collection cases, 17 sell bags (two of them catalogue briefcase cards), 10 sell Loop-page power banks, 7 sell the Node, 5 sell desk organisers, 5 mix gifts (one is the corporate gifting carousel run twice), 3 sell Apple Watch straps, 3 sell the Loft charging station and 1 sells the Vault tech organiser; no ad shows or states a price."
   },
   "series": [
     {
@@ -177,9 +177,10 @@
         "1564852298753483",
         "2043223553225748",
         "2186526818902668",
-        "1138848682392949"
+        "1138848682392949",
+        "1188950933531303"
       ],
-      "note": "Seven image ads, all with no price or offer: two Stack Leatherette carousels, two catalogue briefcase cards with placeholder headlines, a corporate gifting box, a Loft charging station and an Idyll tote. The tote has run 144 days and the Loft carousel 107. The Loft carousel was re-run as ad 1138848682392949 on 2026-12-11, so there are eight image ads."
+      "note": "Seven image ads, all with no price or offer: two Stack Leatherette carousels, two catalogue briefcase cards with placeholder headlines, a corporate gifting box, a Loft charging station and an Idyll tote. The tote has run 144 days and the Loft carousel 107. The Loft carousel was re-run as ad 1138848682392949 on 2026-12-11, so there are eight image ads. The corporate gifting carousel was also re-run (1188950933531303, 2026-12-12, same image and text), so there are nine image ads."
     },
     {
       "name": "Node films, four new in two weeks",
@@ -219,6 +220,14 @@
         "2223798238516182"
       ],
       "note": "The Loft image carousel was re-run on 2026-12-11 with the same image and text, and a creator-style video calls the same product a power strip and captions '4 devices at once'. The site names it a Loft Charging Station 65W."
+    },
+    {
+      "name": "Corporate gifting carousel, run twice",
+      "ads": [
+        "1112398714597669",
+        "1188950933531303"
+      ],
+      "note": "The green gift-box carousel (c58) started on 2026-10-08 and was re-listed on 2026-12-12 with the same image, text, \"See details\" button and /gifting link; the ad text is the first sentence of the gifting page. No price, minimum order or date in either."
     }
   ],
   "contradictions": [
@@ -274,7 +283,8 @@
         "1186568893916292",
         "1121538427365932",
         "1564852298753483",
-        "1112398714597669"
+        "1112398714597669",
+        "1188950933531303"
       ]
     },
     {

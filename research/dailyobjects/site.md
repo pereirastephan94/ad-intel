@@ -92,3 +92,6 @@ Not checked: the Node ads (c70, c71, c73, c79; "one power cable", "the lamp has 
 
 ## Re-read at the 83-ad build (11 Dec 2026, late)
 Same curl method, two pages the comparison plan quotes (200 each): the Idyll tote list (/tote-bags/lp?f=cid~1204,type~idyll-tote) still shows Idyll Tote ₹3,499 (₹4,499) and the Cardinal Love Idyll Tote Bag ₹3,499 (₹4,699); the Pivot Taiga page (/pivot-taiga-backpack-basalt/dp?f=pid~BSLT-PVOT-TAIGA-BACKPACK) still shows ₹4,499 (₹5,499). No change from the earlier 11 Dec reads.
+
+## Re-read at the 84-ad build (13 Dec 2026)
+https://www.dailyobjects.com/gifting (200, curl) and https://www.dailyobjects.com/corporate-gifting (200). The gifting page still opens its "CORPORATE GIFTING" block with "We've simplified the modern art and science of Corporate Gifting by breaking down the ultimate gifting equation in equal parts-thought, function and experience ...", which is the ad text of c58 and its 12 December re-run (1188950933531303); the sentence has no price, minimum order or turnaround. The page lists curated bundles at ₹1,299 to ₹3,499 and the corporate page shows a corporatesales email address, "CO-BRANDING" and "CORPORATE PICKS" blocks and a customer quote about customisation; neither page states a minimum order. No ad shows or states a price, so there is nothing to mismatch.
