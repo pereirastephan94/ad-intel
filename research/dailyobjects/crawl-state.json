@@ -184,6 +184,9 @@
   },
   {
    "q": "you"
+  },
+  {
+   "q": "your"
   }
  ],
  "total": 70,
@@ -373,12 +376,29 @@
   "2026-12-12T14:44:30.892Z DONE: 83 unique ads of ~70",
   "2026-12-12T19:44:29.522Z view {\"q\":\"you\"} -> 2 ads (window total 2), 1 new, 84 unique of ~70",
   "2026-12-12T19:44:29.524Z all reported ads collected",
-  "2026-12-12T19:44:29.524Z DONE: 84 unique ads of ~70"
+  "2026-12-12T19:44:29.524Z DONE: 84 unique ads of ~70",
+  "2026-12-12T23:03:39.838Z view {\"q\":\"your\"} -> 0 ads (window total 10), 0 new, 84 unique of ~70",
+  "2026-12-12T23:03:39.842Z all reported ads collected",
+  "2026-12-12T23:03:39.842Z DONE: 84 unique ads of ~70"
  ],
  "keywordsQueued": true,
  "queue": [
   {
-   "q": "your"
+   "q": "your",
+   "media": "video"
+  },
+  {
+   "q": "your",
+   "media": "meme"
+  },
+  {
+   "q": "your",
+   "media": "image"
+  },
+  {
+   "q": "your",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
   },
   {
    "q": "the"
@@ -478,6 +498,10 @@
   },
   {
    "q": "India"
+  },
+  {
+   "q": "your",
+   "retry": 1
   }
  ],
  "stage": 1

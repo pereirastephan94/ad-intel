@@ -171,6 +171,9 @@
   },
   {
    "q": "why"
+  },
+  {
+   "q": "how"
   }
  ],
  "total": 73,
@@ -322,13 +325,13 @@
   "2026-12-12T15:54:30.091Z DONE: 79 unique ads of ~73",
   "2026-12-12T18:38:42.015Z view {\"q\":\"why\"} -> 0 ads (window total 0), 0 new, 79 unique of ~73",
   "2026-12-12T18:38:42.018Z all reported ads collected",
-  "2026-12-12T18:38:42.019Z DONE: 79 unique ads of ~73"
+  "2026-12-12T18:38:42.019Z DONE: 79 unique ads of ~73",
+  "2026-12-12T22:06:43.333Z view {\"q\":\"how\"} -> 0 ads (window total 0), 0 new, 79 unique of ~73",
+  "2026-12-12T22:06:43.336Z all reported ads collected",
+  "2026-12-12T22:06:43.336Z DONE: 79 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "how"
-  },
   {
    "q": "you"
   },
@@ -417,6 +420,10 @@
   },
   {
    "q": "why",
+   "retry": 1
+  },
+  {
+   "q": "how",
    "retry": 1
   }
  ],
