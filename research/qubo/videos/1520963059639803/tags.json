@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Most of us have at least one of these heaters at home, right?",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "QB-c32",
+    "product": "Qubo Sunny 2000W and 1200W smart room heaters",
+    "one_line": "A 54 s cut of the Sunny three-problems test: old heaters, PTC heating, app and voice control, and a kWh screen (16.00 against 20.96) behind a spoken 30% saving; ad text says now Rs 5,490.",
+    "script_twin": "1005232735533523",
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "row",
+      "face",
+      "angle",
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

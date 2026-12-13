@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "unclear",
+    "hook_text": "",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "QB-c59",
+    "product": "Qubo Puro Max car air purifier",
+    "one_line": "A man in a car unboxes and fits the Puro Max on the headrest, with captions on 30 CADR, a Type-C port and auto on and off; his speech was not recovered.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle",
+      "row"
+    ],
+    "human_checked": false
+  }
+}

@@ -4,7 +4,7 @@
 - Length, shape: 83.2 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish, mostly English sentences with Hindi in the problem list
 - Format: presenter-led test and comparison, with product, app and acted home cut-ins
-- Ads using it: 14 (one ad carries 13 copies), earliest start 2026-12-08, total copies 27; Instagram only; links:
+- Ads using it: 15 (one ad carries 13 copies), earliest start 2026-12-08, total copies 28; links:
   - https://www.facebook.com/ads/library/?id=2286946752251084
   - https://www.facebook.com/ads/library/?id=1194500326289965
   - https://www.facebook.com/ads/library/?id=2390377878396506
@@ -19,6 +19,7 @@
   - https://www.facebook.com/ads/library/?id=2599744367513998 (added 2026-12-11, started 2026-12-11, same ad text, landing page the heaters collection)
   - https://www.facebook.com/ads/library/?id=29579978265029346 (added 2026-12-11, started 2026-12-11, same ad text, landing page the heaters collection)
   - https://www.facebook.com/ads/library/?id=1909383953390863 (added 2026-12-11, started 2026-12-11, same ad text, landing page the heaters collection)
+  - https://www.facebook.com/ads/library/?id=1692097112588446 (added 2026-12-13, started 2026-12-11)
 
 ## Script (verbatim)
 Second-pass transcript used for 0 to 50 s and 68 to 80 s (Hinglish, partly romanised by me); the 50 to 68 s stretch is missing from it, so those lines come from the first pass and the captions. Doubtful words are [?]. Speech stops at 79.8 s.
@@ -70,7 +71,7 @@ Measured by software, not heard, so genre and track cannot be named: 50 cuts in 
 
 ## Claims and proof
 - "starts blowing hot air in just two seconds": a stopwatch is on screen at 33 s; the result line is garbled, so what it was compared with is not clear.
-- "approximately 30% less electricity in our tests": a phone app screen with a smart plug is shown (56.7 s) with no readable kWh figures or comparison model; the run was against "a regular blower" only, not the rod and oil heaters pictured at the start.
+- "approximately 30% less electricity in our tests": (the 54 s cut, 1520963059639803, shows readable figures on a split screen: 16.00 kWh Sunny 2000W against 20.96 kWh for a regular room blower, 23.7% less) a phone app screen with a smart plug is shown (56.7 s) with no readable kWh figures or comparison model; the run was against "a regular blower" only, not the rod and oil heaters pictured at the start.
 - Ad text claims not in the video: "70° swing", "4 heating modes", "12-hour timer", "Tip-over & overheat protection, with a flame-retardant body". The video says "PTC ceramic heating", as the ad text does.
 
 ## Offer and call to action

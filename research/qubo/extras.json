@@ -7,7 +7,7 @@
    ],
    [
     "Smart air purifiers",
-    21
+    22
    ],
    [
     "Smart security cameras",
@@ -15,7 +15,7 @@
    ],
    [
     "Smart room heaters",
-    14
+    18
    ],
    [
     "Dashcams",
@@ -34,7 +34,7 @@
     1
    ]
   ],
-  "note": "Sixteen of 72 ads sell air purifiers and fourteen sell smart door locks, fourteen sell the Sunny room heaters (one video, one ad text), eleven sell dashcams, ten sell security cameras, five the video doorbell and two a camera bundle (one with a doorbell, one with Cloud Backup and AI Guard); the twelve ads added on 11 Dec are five more heater ads, four more dashcam ads on existing clips, one more purifier ad and two new dashcam videos plus an SD card and Cloud Backup video. Eight ads show or state a price, plus a bundle saving of up to ₹3,000 on three cards and \"Up to 44% off\" on the c41 end card; the new dashcam ads state none. 12 Dec pass: eighteen Rewards Days Sale cards (11 to 14 Dec) add five lock, five purifier, six dashcam and one doorbell ad and one all-lines card; none states a price."
+  "note": "Sixteen of 72 ads sell air purifiers and fourteen sell smart door locks, fourteen sell the Sunny room heaters (one video, one ad text), eleven sell dashcams, ten sell security cameras, five the video doorbell and two a camera bundle (one with a doorbell, one with Cloud Backup and AI Guard); the twelve ads added on 11 Dec are five more heater ads, four more dashcam ads on existing clips, one more purifier ad and two new dashcam videos plus an SD card and Cloud Backup video. Eight ads show or state a price, plus a bundle saving of up to ₹3,000 on three cards and \"Up to 44% off\" on the c41 end card; the new dashcam ads state none. 12 Dec pass: eighteen Rewards Days Sale cards (11 to 14 Dec) add five lock, five purifier, six dashcam and one doorbell ad and one all-lines card; none states a price. 13 Dec pass: five video ads add a car air purifier (Puro Max, one ad), two ads on a \"3 reasons not to buy\" film for the Sunny 1200W, a 54 s cut of the Sunny 2000W test (one ad) and a fifteenth ad on the long test; heaters are now 18 of 95 ads, and the new heater ads are the first to state a price in the ad text (₹5,490 and ₹2,990), none in the video."
  },
  "series": [
   {
@@ -42,9 +42,10 @@
    "ads": [
     "1074296351695746",
     "914360977729905",
-    "1397233215855053"
+    "1397233215855053",
+    "2998857733801526"
    ],
-   "note": "Four ads in which a man sarcastically lists three reasons not to buy a camera, a dashcam or a purifier; started 2026-06-19 to 2026-09-22 and have run 59 to 154 days."
+   "note": "Six ads (c16 x2, c21, c29 and, added 13 Dec, c58 x2) in which a man sarcastically lists three reasons not to buy a camera, a dashcam, a purifier or the Sunny 1200W heater; started 2026-06-19 to 2026-12-10."
   },
   {
    "name": "India's #1 brand of dashcams end line",
@@ -115,9 +116,10 @@
     "1529681152424643",
     "1852509459418276",
     "4423214191287000",
-    "1132551212948874"
+    "1132551212948874",
+    "1105424265876410"
    ],
-   "note": "Fourteen Instagram ads on one test video and one ad text, started 2026-12-08 (six), 2026-12-09 (three) and 2026-12-11 (five), one of them with 13 copies; the first heaters in the sample, 19 per cent of all 72 ads. The five newest link to the heaters collection, not the 2000W page."
+   "note": "Fourteen Instagram ads on one test video and one ad text, started 2026-12-08 (six), 2026-12-09 (three) and 2026-12-11 (five), one of them with 13 copies; the first heaters in the sample, 19 per cent of all 72 ads. The five newest link to the heaters collection, not the 2000W page. 13 Dec: the heater range adds a 54 s cut of the test (1105424265876410, ad text with Now ₹5,490) and a \"3 reasons not to buy\" film for the 1200W (2998857733801526, 2269119363651095, now ₹2,990); 18 heater ads in all."
   },
   {
    "name": "Q450 pair",
@@ -175,6 +177,15 @@
     "853164491225140"
    ],
    "note": "Eighteen Facebook and Instagram ads started 2026-12-11 in one dark template with a free gift and dates 11 to 14 Dec: five \"Exciting\" unnamed-gift category cards (three also as carousels) and ten product cards naming a wireless charger or a wireless power bank; no price or discount figure on any."
+  },
+  {
+   "name": "Sunny heaters, price in the ad text only",
+   "ads": [
+    "1105424265876410",
+    "2998857733801526",
+    "2269119363651095"
+   ],
+   "note": "The three heater ads added 13 Dec put a price in the ad text (₹5,490 for the 2000W, ₹2,990 for the 1200W, 50 to 54 per cent below the MRPs on the product pages); no film shows a price and the 14 earlier heater ads give none."
   }
  ],
  "contradictions": [
@@ -368,6 +379,25 @@
     "2404754587014295",
     "2683927728721435",
     "853164491225140"
+   ]
+  },
+  {
+   "text": "The 54 s Sunny 2000W cut shows 16.00 kWh against 20.96 kWh for a regular blower, which is 23.7 per cent less, while its voice says 'approximately 30% less' and its ad text 'Up to 30% less'; the blower panel shows a 10 hour 29 minute runtime, the voice says 'over an hour'.",
+   "ads": [
+    "1105424265876410"
+   ]
+  },
+  {
+   "text": "The 1200W film says '30% electricity save' with no test shown, and its ad text's second reason (a heater that keeps running after it tips over) is not the spoken second reason (the electricity bill).",
+   "ads": [
+    "2998857733801526",
+    "2269119363651095"
+   ]
+  },
+  {
+   "text": "The car purifier caption says '30 CADR' with no unit; the ad text and page say 30 m3/h, a tenth of the Q450 page's 300 m3/h, and the ad text's '12V socket adapter in the box' is not on the page text read.",
+   "ads": [
+    "1462182008828087"
    ]
   }
  ]

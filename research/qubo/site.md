@@ -130,3 +130,18 @@ Fetched with curl through the session proxy and read as page text: /pages/store 
 - Prices against MRP: Pro 3K Rs. 12,990 (41% off, MRP 21,990); 4G Rs. 6,990 (56% off, 15,990); Pro 4K Rs. 13,990 (39% off, 22,990); Pro 2K F+R Rs. 6,990 (50% off, 13,990); Q1000 Rs. 19,990 (33% off, 29,990); Q450 Rs. 9,990 (50% off, 19,990); R250 Rs. 6,990 (56% off, 15,990); Essential Rs. 9,490 (53% off, 19,990); Select Rs. 13,990 (39% off, 22,990); Ultra Wi-Fi Rs. 19,990 (44% off, 35,990); Video Doorbell Pro Rs. 8,990 (40% off, 14,990). So the pages the sale ads land on run from Rs. 6,990 to Rs. 19,990 at 33 to 56% off, and every product shown is above the Rs 6,000 floor.
 - Another R250 handle (/products/r250-smart-air-purifier) shows Rs. 8,990 (44% off) against the same MRP; the sale ad's landing page shows Rs. 6,990.
 - No ad states the Rs 6,000 floor, a price or a percentage (ad text and the words on each image, checked by script).
+
+## Added 13 Dec 2026: pages read for the five ads added 13 Dec (heaters and the car purifier)
+Fetched with curl through the session proxy and read as page text: /products/smart-heater-2000w, /products/smart-heater-1200w and /products/car-air-purifier-puro-max (all 200). Header bar on each: "Qubo Rewards Days Sale is Live. Get Free Gift with Every Order* above Rs 6,000."
+
+- Sunny 2000W: Rs. 5,490 against MRP Rs. 11,990 (54% off). Specs: 2000W, 200 sq. ft., App Control, 4 heating modes, ~8.7A, 16A plug, 70° oscillation, Timer 12 Hours, "Tip-over & Overheat Protection + Flame Retardant Body", 1.6 kg. Compare table: the 2000W is controlled by app and the 1200W by a handheld remote; a Smart Presence row is listed but which model carries it is not readable in the text.
+- Sunny 1200W: Rs. 2,990 against MRP Rs. 5,990 (50% off). Specs: 1200W, 120 sq. ft., Handheld Remote, 4 heating modes, ~5.2A, 6A plug, 70° oscillation, Timer 12 Hours, same safety line, 1.27 kg.
+- Puro Max car purifier: Rs. 5,490 against MRP Rs. 10,990 (50% off); CADR 30 m³/h, 7 W, PM2.5 detection, "3 in 1" filters with True HEPA H13, filter life about 1000 hrs, 198 x 180 x 75 mm, 1 Year warranty, "Auto Mode with PM 2.5 Sensor", "Type-C USB cable". The smaller Puro is 15 m³/h at 2.5 W. The page notes that the reviews shown (4.x stars, 384 five-star of about 654) are shared across a product group and not its own.
+
+### How the new ads differ from the site
+- **Prices**: the ad text's "Now ₹5,490" (2000W) and "now ₹2,990" (1200W) match the pages; neither ad states the MRP or the 50 to 54 per cent saving, and no film shows a price.
+- **Features in the ad text**: "70° swing", "4 heating modes", "12-hour timer", tip-over and overheat protection and the flame-retardant body are all on the pages. The 2000W page's own reviews include three that say "Wish it came with a timer setting", against its listed 12 hour timer.
+- **Smart Presence**: the 54 s cut says the 2000W has it and gives a reminder; the page lists a Smart Presence row (the model column is not readable in the text) and earlier notes say the page treats it as a reminder.
+- **Electricity**: the pages give no running-cost or saving figure; the 30% line (voice and ad text) has no source on the site, and the kWh screen in the 54 s cut gives 23.7 per cent.
+- **Car purifier**: "30 m³/h CADR", "True HEPA H13", the PM2.5 auto mode and a Type-C connection are on the page. The ad text's "12V socket adapter in the box" and "mounts on the headrest" are not in the text read, which lists a Type-C USB cable only. The page's CADR for the car unit is one tenth of the Q450's 300 m³/h.
+- **Gift floor**: the three pages carry the "above Rs 6,000" header; all three products clear it, and none of the new ads mentions the gift.

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "3 reasons not to buy a Qubo Sunny Room Heater 1200W.",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "feature",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "QB-c58",
+    "product": "Qubo Sunny 1200W smart room heater, Rs 2,990",
+    "one_line": "A man sarcastically lists three reasons not to buy the Sunny 1200W (stuffy heat, bills, night switching) and names PTC heating, a 30% saving, a 6A plug and a set temperature as the fix.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle",
+      "production",
+      "offer",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}
