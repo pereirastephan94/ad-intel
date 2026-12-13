@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "EARLY BIRD OR LATE OWL?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c49",
+    "product": "Cult gym access, open 6 AM to 10 PM, no price",
+    "one_line": "A giant day and night switch between two gym-goers under \"Early bird or late owl? We're both\", open 6 AM to 10 PM.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

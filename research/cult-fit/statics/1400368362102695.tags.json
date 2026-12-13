@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Build healthier and happier teams this 2026, with",
+    "offer": "other",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c51",
+    "product": "cult for corporates, workplace wellness, book a demo",
+    "one_line": "A trainer helping an employee with a medicine ball under \"Build healthier and happier teams this 2026\", with a Book a demo button.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "offer"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Convinced yet?",
+    "offer": "none",
+    "deadline": false,
+    "angle": "unclear",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c58",
+    "product": "cultpass ELITE, no price",
+    "one_line": "A woman on a bench press under \"Convinced yet? Tap to explore cultpass ELITE.\", the closing card of a five-card catalogue ad.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "DON'T HAVE A WORKOUT PLAN?",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c31",
+    "product": "Group classes, unlimited trainer-led, from ₹1,162/month*",
+    "one_line": "The \"Don't have a workout plan? Perfect!\" card over a neon class photo, with \"Starting at ₹1,162/month*\" in place of the \"best prices\" line.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

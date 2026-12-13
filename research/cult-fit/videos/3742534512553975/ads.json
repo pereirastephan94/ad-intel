@@ -64,5 +64,71 @@
    "image": 4
   },
   "video_asset": "3742534512553975"
+ },
+ {
+  "library_id": "1356713583295155",
+  "link": "https://www.facebook.com/ads/library/?id=1356713583295155",
+  "page_id": "392046674300717",
+  "page_name": "cult",
+  "is_active": true,
+  "start_date": "2026-08-06",
+  "days_running": 129,
+  "media_type": "VIDEO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Get offer",
+  "landing_url": "http://fb.me/",
+  "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMYgzpaNJd9ylh7SVEQ-MkA7O4HVXbU8C5fLPJbBUotf4sR6_9Mga_zAf4YFuJ4zbDEz4Y_40nvAWDpsEyIwWE7pAodmB8T5AMwHrY1U11lkw.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=uR1ocpCREIEQ7kNvwHFhJp_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM3NDI1MzQ1MTI1NTM5NzUsImFzc2V0X2FnZV9kYXlzIjoxMzIsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=81e71351b01cde29&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83RjQ3NzdEQTk1RUQ3RDg3MkQ4NkY4MjM4NDZCRTZBQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IzNDY3OTA1MjFGOEU1MjkzMTM2RkQyRjY2MEEzRjlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbuv_GCl_SlDRUCKAJDMywXQC93S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=I95AwS_jPfXR5qGsSMzOzA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7WblvSzU4D8VTGyHlFXEmk7rwHeQnuAOeFov8CTJ-g0aPE7nCKyi9vz0HmI56eaLVO9Xui1P6FJrDsVzZAW__dh0YrhdDkROqQhWi6ol1Q6xxkHIh9iPjosXU8&oh=00_AQVD1XGJvvuTCrEYUigyK0d6HGpcGv8Xnvyjh7Ub3zed-A&oe=6B243174",
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/762553407_2150168119048995_4896376844971489742_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Jb3tGo90Ka8Q7kNvwGZmIsk&_nc_oc=AdqOwl9AS6AxqQkzZ_jn5WY6HTntRWaZksPbxbzKWjgBj0M7xTTee05lCOHVbOigQ2k&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=I95AwS_jPfXR5qGsSMzOzA&_nc_ss=7b389&oh=00_AQXSPMb9ovGi8RgPnUoavO5MAHp4W0nIRJfD0XxKMXzznA&oe=6B243B09",
+  "copies": 9,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 5,
+   "display_format": "DCO",
+   "categories": [
+    "Health & wellness website"
+   ]
+  },
+  "sample_views": {
+   "meme": 25
+  },
+  "video_asset": "3742534512553975"
+ },
+ {
+  "library_id": "990132013508068",
+  "link": "https://www.facebook.com/ads/library/?id=990132013508068",
+  "page_id": "392046674300717",
+  "page_name": "cult",
+  "is_active": true,
+  "start_date": "2026-08-06",
+  "days_running": 129,
+  "media_type": "VIDEO",
+  "body": "{{product.brand}}",
+  "headline": "{{product.name}}",
+  "link_description": "{{product.description}}",
+  "cta": "Get offer",
+  "landing_url": "http://fb.me/",
+  "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMYgzpaNJd9ylh7SVEQ-MkA7O4HVXbU8C5fLPJbBUotf4sR6_9Mga_zAf4YFuJ4zbDEz4Y_40nvAWDpsEyIwWE7pAodmB8T5AMwHrY1U11lkw.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=uR1ocpCREIEQ7kNvwHFhJp_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM3NDI1MzQ1MTI1NTM5NzUsImFzc2V0X2FnZV9kYXlzIjoxMzIsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=81e71351b01cde29&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83RjQ3NzdEQTk1RUQ3RDg3MkQ4NkY4MjM4NDZCRTZBQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IzNDY3OTA1MjFGOEU1MjkzMTM2RkQyRjY2MEEzRjlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbuv_GCl_SlDRUCKAJDMywXQC93S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=I95AwS_jPfXR5qGsSMzOzA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6Ff-18mo46zdDewYN9K5bJ9hnizVR4BI9dfHbygvwzoFCJYa_J0PnQeYwuAjdHGmWPJcAZSBvTT7P8SUmWI4DsW3RGM9QyD5jc-tJfZkQgZe7q0pditWGZjjU8&oh=00_AQUfKixKxJL1qIWLDZkLWK6L6daxEl2fZBYgH3EZn56TuA&oe=6B243174",
+  "thumbnail_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/761306960_3985004951801070_3911279137822513564_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=A3nSb75ePFEQ7kNvwERNwwg&_nc_oc=Adr5OiQah44uUFJ85KQJ1IvjLDVQxuBjWx-g1b4NDi_2a5Uj5f52P6ifFqOF4Kvy-yQ&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=I95AwS_jPfXR5qGsSMzOzA&_nc_ss=7b389&oh=00_AQWN0bcGl8BkQoLAKOb602eSi8UKpBswd0I7KWOgwrefMg&oe=6B242342",
+  "copies": 1,
+  "platforms": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "extra": {
+   "cards": 5,
+   "display_format": "DCO",
+   "categories": [
+    "Health & wellness website"
+   ]
+  },
+  "sample_views": {
+   "meme": 26
+  },
+  "video_asset": "3742534512553975"
  }
 ]

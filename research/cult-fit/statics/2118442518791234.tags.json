@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "There's always a cult gym near you",
+    "offer": "none",
+    "deadline": false,
+    "angle": "convenience_speed",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c55",
+    "product": "Cult gyms near you, no price",
+    "one_line": "A man looks up at neon signs for gyms 50 m to 2 km away under \"There's always a cult gym near you\".",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "production"
+    ],
+    "human_checked": false
+  }
+}

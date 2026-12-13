@@ -4,9 +4,11 @@
 - Length, shape: 1:1 square (480 x 480 still size; 15.8 s). The man fills the square; it is a re-crop of the 9:16 film (1775031486837424), with no bars
 - Language: Hinglish
 - Format: one man to camera in quick gags, then an end card
-- Ads using it: 2, earliest start 2026-12-10, total copies 4 (1+3); links:
+- Ads using it: 4, earliest start 2026-08-06, total copies 14 (1+3+9+1); links:
   - https://www.facebook.com/ads/library/?id=1199284319429123
   - https://www.facebook.com/ads/library/?id=1178315918019044
+  - https://www.facebook.com/ads/library/?id=1356713583295155 (added 13 Dec, started 2026-08-06, 9 copies, 5-card dynamic ad, placeholder text)
+  - https://www.facebook.com/ads/library/?id=990132013508068 (added 13 Dec, started 2026-08-06, 1 copy, 5-card dynamic ad, placeholder text)
 
 ## Script (verbatim)
 Captions win where they show words; the fourth line is only in the machine transcript. The machine pass wrote Urdu script; it is romanised here from the captions and the vertical twin, and marked [?] where only the machine had it.
@@ -50,6 +52,7 @@ Not measured: the video file could not be downloaded (the proxy refused the vide
 ## Offer and call to action
 Spoken invite only. Button "Get offer", landing "http://fb.me/" (a lead form; the ad texts say a team will call). Ad texts:
 - Headline "India's Top Fitness Spot!", body "Your fitness upgrade is here! 🎉 / Cult Gym - a state-of-the-art fitness destination designed to help you crush your goals. / 👉 Sign up today and we’ll call you with all the details. Let's get moving!" (1199284319429123, 1178315918019044)
+- 1356713583295155 and 990132013508068: ad text is filled in by Facebook when the ad is shown; it is not in the Library data (body "{{product.brand}}", headline "{{product.name}}", link description "{{product.description}}"). Button "Get offer" to fb.me. These two started on 2026-08-06, four months before the "India's Top Fitness Spot!" ads, so the square film has been run since August under catalogue text; the 5-card count means the video is one card of several and the other cards are not captured.
 
 ## Why it may work, and where it is weak
 Strengths:

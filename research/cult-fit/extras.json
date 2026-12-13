@@ -3,11 +3,11 @@
     "items": [
       [
         "cultpass ELITE gym pass",
-        74
+        79
       ],
       [
         "Cult gym and group workouts, no pass named",
-        17
+        29
       ],
       [
         "cultpass PLAY sports pass",
@@ -15,7 +15,11 @@
       ],
       [
         "cultpass PRO",
-        11
+        12
+      ],
+      [
+        "cultpass, tier not named (catalogue cards)",
+        9
       ],
       [
         "Power Up static, cultpass tier not named",
@@ -30,7 +34,11 @@
         11
       ],
       [
-        "New centre launch or pre-launch offer",
+        "cult for corporates (business-to-business)",
+        3
+      ],
+      [
+        "New centre launch or pre-launch offer (c18, c31, c32, c33, c34)",
         5
       ],
       [
@@ -50,7 +58,7 @@
         1
       ]
     ],
-    "note": "Of 174 ads, 145 are video and 29 are image (9 single images, 1 carousel, 19 dynamic-creative ads; first card only). The 29 images are the first image ads in the sample: 11 sell a franchise to investors, 8 are the Power Up Sale as a static with four prices, 2 are renewal offers, 4 are launch or pre-launch cards and 4 are a wordless still of the break-up gag man. Sixty-four ads sell ELITE, 34 PLAY and 11 PRO (the 30 ads added on 13 December are all Year End Sale video cards: 13 PLAY, 8 ELITE, 9 PRO); one ad (1891868971786839) has no video captured. The 24 ads added on 13 December are all video and none could be downloaded: 11 reuse four earlier videos (c03, c06, c10, c12, so they join ELITE or no-pass counts) and 13 are written up from the ad record only (8 centre cards, 2 brand, 1 swim, 1 yoga, 1 Sweat Squad)."
+    "note": "Of 174 ads, 145 are video and 29 are image (9 single images, 1 carousel, 19 dynamic-creative ads; first card only). The 29 images are the first image ads in the sample: 11 sell a franchise to investors, 8 are the Power Up Sale as a static with four prices, 2 are renewal offers, 4 are launch or pre-launch cards and 4 are a wordless still of the break-up gag man. Sixty-four ads sell ELITE, 34 PLAY and 11 PRO (the 30 ads added on 13 December are all Year End Sale video cards: 13 PLAY, 8 ELITE, 9 PRO); one ad (1891868971786839) has no video captured. The 24 ads added on 13 December are all video and none could be downloaded: 11 reuse four earlier videos (c03, c06, c10, c12, so they join ELITE or no-pass counts) and 13 are written up from the ad record only (8 centre cards, 2 brand, 1 swim, 1 yoga, 1 Sweat Squad). On 13 December 30 more ads were added (28 images, 2 video ads on the c03 square film): 204 ads, 147 video and 57 image, in 59 concepts. The new ads sell ELITE (5), PRO (1), cultpass with no tier named on the card (9, catalogue cards), a Cult gym with no pass named (12) and cult for corporates (3, the first business-to-business ads)."
   },
   "series": [
     {
@@ -245,6 +253,43 @@
         "2964778107212428"
       ],
       "note": "\"Join the Fitness Squad\" (with text, c12) and \"Join the Sweat Squad\" (no text, c40), both started 26 November."
+    },
+    {
+      "name": "Five-line catalogue sequence (c45, c48, c50, c56, c58)",
+      "ads": [
+        "1343343797857725",
+        "1639005821050613",
+        "1011841784746488",
+        "1154046890869023",
+        "2219746705283853"
+      ],
+      "note": "Ten five-card catalogue ads share one text and read as one sequence across their saved first cards: 'If this price doesn't do it...', 'Maybe 7+ workout formats will.', 'Or access to 700+ centres.', 'Or the FREE BCA tests.', 'Convinced yet? Tap to explore cultpass ELITE.' (order inferred). No saved card shows a price."
+    },
+    {
+      "name": "cult for corporates statics (c51, c53, c54)",
+      "ads": [
+        "1400368362102695",
+        "1448399246865856",
+        "1470553557804818"
+      ],
+      "note": "Three Instagram-only B2B statics started 2026-03-12 and live on 13 Dec under 'this 2026'; Book a demo or Request a demo; landing corporate.cult.fit not read."
+    },
+    {
+      "name": "Centre price cards (c47, c52)",
+      "ads": [
+        "1131121373098352",
+        "2184164932171507",
+        "1429927806016453"
+      ],
+      "note": "One picture, two Andhra centres at ₹625/month* (PRO centres) and a square card for Raja Park at ₹1099/month*; asterisk without footnote, 'Limited time deal!' without a date."
+    },
+    {
+      "name": "Hours and closeness cards (c49, c55)",
+      "ads": [
+        "1162362739708177",
+        "1476737614431792"
+      ],
+      "note": "'Early bird or late owl? We're both' (open 6 AM to 10 PM) and 'There's always a cult gym near you' (signs 50 m to 2 km); 'Best prices + bonus offers' has no figure."
     }
   ],
   "contradictions": [
@@ -486,6 +531,58 @@
       "ads": [
         "2450491432430497",
         "2681829188990030"
+      ]
+    },
+    {
+      "text": "Rs 625 a month at Gajuwaka and Eluru Road (PRO centres) against the centre pages: the cheapest PRO pack on them is the 24-month at Rs 816 a month, 31% higher.",
+      "ads": [
+        "1131121373098352",
+        "2184164932171507"
+      ]
+    },
+    {
+      "text": "The same picture says 'Best prices + bonus offers' with no figure in one ad and 'Starting at Rs 1,162/month*' in another; Rs 1,162 equals the Bangalore 24-month ELITE pack, not named on the card.",
+      "ads": [
+        "1492209449690066",
+        "1565948112008580"
+      ]
+    },
+    {
+      "text": "'20K+ women work out with us in Delhi - NCR' and a women-only extra Rs 1,000 off cultpass PRO have no source or terms; the site shows PRO 'Extra Rs 2,500 OFF' for everyone on 13 Dec.",
+      "ads": [
+        "1112574724926608"
+      ]
+    },
+    {
+      "text": "Workout format counts: '5+' (Raja Park card), '7+' (catalogue card) and six on the site FAQ.",
+      "ads": [
+        "1429927806016453",
+        "1639005821050613"
+      ]
+    },
+    {
+      "text": "'Or access to 700+ centres.' against the franchise page's '700+ gyms | 60+ cities' and '580+ gyms ... 50+ cities'.",
+      "ads": [
+        "1011841784746488"
+      ]
+    },
+    {
+      "text": "'Or the FREE BCA tests.': BCA is not spelled out and appears on no page read; the centre pages offer 'Free Full Body Analysis'.",
+      "ads": [
+        "1154046890869023"
+      ]
+    },
+    {
+      "text": "Corporate statics say 'this 2026' and were still live on 13 Dec after 276 days; the headline says 'cultpass for Corporates' while the image says 'cult for corporates'.",
+      "ads": [
+        "1470553557804818",
+        "1400368362102695"
+      ]
+    },
+    {
+      "text": "Catalogue teaser 'If this price doesn't do it...' points to a price that none of the five saved cards shows; the text price is filled in by Facebook.",
+      "ads": [
+        "1343343797857725"
       ]
     }
   ]

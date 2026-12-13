@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "Or access to 700+ centres.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "popularity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c45",
+    "product": "cultpass, 700+ centres claim, no price",
+    "one_line": "A dusk photo of a Kannada-signed cult.fit hybrid gym under the line \"Or access to 700+ centres.\", one card of a five-card catalogue ad.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": false
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "₹625/month*",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c47",
+    "product": "Cult gym at a named centre, ₹625/month*, PRO access",
+    "one_line": "A man mid dumbbell row under \"Make fitness fit in your life\" and a yellow ₹625/month* for one named Andhra centre, \"Limited time deal!\".",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

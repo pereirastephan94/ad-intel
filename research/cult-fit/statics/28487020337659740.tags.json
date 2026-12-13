@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "₹1,099 /month",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c59",
+    "product": "cultpass ELITE, from ₹1,099/month",
+    "one_line": "An unnamed man wrapping his wrist beside \"Workouts for every fitness level\", four format chips and cultpass ELITE at ₹1,099/month.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

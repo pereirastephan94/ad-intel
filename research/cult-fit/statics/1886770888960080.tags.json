@@ -1,0 +1,26 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Gym or group class?",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c57",
+    "product": "Cult gym and group classes, from ₹1,099/month",
+    "one_line": "A woman in a goblet squat beside \"Gym or group class?\" and four format chips, with ₹1,099/month.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row"
+    ],
+    "human_checked": false
+  }
+}

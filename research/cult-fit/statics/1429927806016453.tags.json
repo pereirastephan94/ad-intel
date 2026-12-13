@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Fitness that feels like fun!",
+    "offer": "price_from",
+    "deadline": false,
+    "angle": "quality_design",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c52",
+    "product": "Cult Gym Raja Park, ₹1099/month*, 5+ formats",
+    "one_line": "Three people squatting with medicine balls under \"Fitness that feels like fun!\" and ₹1099/month* at Cult Gym, Raja Park.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "visual_only",
+    "hook_text": "(no words on the image)",
+    "offer": "none",
+    "deadline": false,
+    "angle": "unclear",
+    "language": "english",
+    "production": "phone_lofi",
+    "concept_id": "CF-c30",
+    "product": "Cult Gym, no pass or price",
+    "one_line": "A close-up of a wide-eyed bearded man with hands on his head, with no words; the first frame of the break-up gag film.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "face",
+      "angle",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}

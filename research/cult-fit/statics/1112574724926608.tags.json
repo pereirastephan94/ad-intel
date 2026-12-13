@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "social_proof",
+    "hook_text": "20K+ women work out with us in Delhi - NCR",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "popularity",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "CF-c46",
+    "product": "cultpass PRO, extra ₹1,000 off for women, Delhi NCR",
+    "one_line": "Two laughing women under \"20K+ women work out with us in Delhi - NCR\" and a women-only extra ₹1,000 off cultpass PRO.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "row",
+      "hook"
+    ],
+    "human_checked": false
+  }
+}
