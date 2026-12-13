@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Lock up to 8.50% p.a. for every future deposit.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "SM-c65",
+    "product": "Recurring deposit, up to 8.50% p.a. locked",
+    "one_line": "A five-second card with a giant 3D 8.5% on a purple sofa, selling an RD whose rate is locked for the full tenure.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

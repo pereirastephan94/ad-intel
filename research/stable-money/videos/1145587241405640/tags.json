@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Pichle 2 saalon se stock market ne humein sirf rulaya hai.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "SM-c61",
+    "product": "Fixed deposits, up to 8.5% p.a.",
+    "one_line": "A man says his dad's FD file beat the Nifty, then pitches Stable Money's 8.5% FDs as a way to skip the paperwork.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

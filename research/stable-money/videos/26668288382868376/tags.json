@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Hum Indians ko best deal chahiye, flight ya hotel book karna ho toh 4-5 platform check karke deal hunt karte hain.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "SM-c68",
+    "product": "Fixed deposits, 8.5%, compare 11+ banks",
+    "one_line": "A man says Indians hunt deals for flights and phones but book FDs without comparing, and pitches comparing 11-plus banks for 8.5% on Stable Money.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

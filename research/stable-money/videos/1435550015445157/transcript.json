@@ -29,24 +29,9 @@
   }
  ],
  "transcript": {
-  "language": "en",
-  "text": "I'm not a fan of the game. I'm not a fan of the game. I'm not a fan of the game.",
-  "segments": [
-   {
-    "start": 0,
-    "end": 2,
-    "text": "I'm not a fan of the game."
-   },
-   {
-    "start": 2,
-    "end": 4,
-    "text": "I'm not a fan of the game."
-   },
-   {
-    "start": 4,
-    "end": 6,
-    "text": "I'm not a fan of the game."
-   }
-  ]
+  "language": "none",
+  "text": "",
+  "segments": [],
+  "note": "No speech. The machine text did not fit the pictures and was removed."
  }
 }

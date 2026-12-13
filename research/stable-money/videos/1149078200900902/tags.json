@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "story_open",
+    "hook_text": "Hey, Bali chale kya?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "high_film",
+    "concept_id": "SM-c62",
+    "product": "Recurring deposit, up to 8.5% p.a.",
+    "one_line": "Two men in a car: one bought a phone in the Diwali sale without EMI, using an RD; the other will start one.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

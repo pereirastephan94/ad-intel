@@ -1,6 +1,6 @@
 # Stable Money: concepts
 
-92 ads (60 video, 32 image) fall into 60 concepts. Counts are ads in ads.json whose `video_asset` equals the asset id (image ads count 1 each). A concept's count is the sum over its assets. Rules: same footage in another shape, length or end card is one concept; the same script performed by a different person is a new concept (linked by `script_twin`).
+100 ads (68 video, 32 image) fall into 68 concepts. Counts are ads in ads.json whose `video_asset` equals the asset id (image ads count 1 each). A concept's count is the sum over its assets. Rules: same footage in another shape, length or end card is one concept; the same script performed by a different person is a new concept (linked by `script_twin`).
 
 | Concept | Short name | Row | Assets or library ids | Ads | Idea |
 |---|---|---|---|---|---|
@@ -64,6 +64,14 @@
 | SM-c58 | Static: "The only free credit card you need" | I2 | 3404012889759642 | 1 | Two hands hold the card under a blue sky; three green toggles for lounge, UPI cashback and "8.1% return on FD". |
 | SM-c59 | Static: pinching fingers, FD 8.50% | I2 | 40104116149175314 | 1 | "You're this close to... get up to 8.50%* p.a." with a "Book your FD" button between pinched fingers. |
 | SM-c60 | Static: bricks, RD 8.50% | I2 | 878936188242410 | 1 | "Brick By Brick. That's how wealth gets built. RD returns up to 8.50%* p.a." with three stamped bricks. |
+| SM-c61 | Presenter: dad's FD file beat the Nifty | V1 | 1145587241405640 | 1 | A man says his dad's FD-only portfolio beat the Nifty, shows the file of FD papers, and pitches one app for up to 8.5% FDs; a chart overlay covers about 11 months against a spoken "2 saalon". |
+| SM-c62 | Back-seat skit: Diwali-sale phone paid by an RD | V2 | 1149078200900902 | 1 | Two men in a car: one bought a phone in the Diwali sale with no EMI by saving in an RD; the other will start one; end card "India's Top RD Rates" 8.50%. |
+| SM-c63 | Outside the office: "I booked 8.3%" | V1 | 1377615337478973 | 1 | A man walking outside an office asks what your FD returns, says he booked India's highest FD rate, 8.3%, with 5 lakh cover, in minutes, on Stable Money. |
+| SM-c64 | Auto-rickshaw: "one mistake people make with FDs" | V1 | 1383687157143472 | 1 | A man leaning on an auto-rickshaw says people compare only their own bank's FD rate; use the app to compare and book the highest, 8.3%. |
+| SM-c65 | Motion card: lock 8.50% for every future deposit | V4 | 1435550015445157 | 1 | A 5 s card with a giant puffy 3D 8.5% on a purple sofa: "Lock up to 8.50%* p.a. for every future deposit. One RD, rate locked for the full tenure." |
+| SM-c66 | Tier list: where to put 1 lakh | V1 | 1440232277965477 | 1 | A man reads a viewer's 1 lakh question and ranks savings (D), mutual funds (A), gold (C) and FDs (B at 5-6%, S at 8.5%) on a tier board. |
+| SM-c67 | Animated traffic: "a faster lane called a fixed deposit" | V4 | 1899355434573575 | 1 | A flat animation: savings stuck in slow traffic, an FD as the faster lane, up to 8.50% fixed for the tenure, ending on "India's top FD rates". |
+| SM-c68 | Table presenter: we compare flights, not FDs | V1 | 26668288382868376 | 1 | A man says Indians hunt deals for flights and phones but never compare FDs, which could give 30-40% more; pitches comparing 11-plus banks for 8.5%. |
 
 ## Series and recurring devices
 
@@ -89,6 +97,11 @@
 - **"PERKS THAT FLY" sign-off**: c44, c47 and c56.
 - **Gold and wallet look for FDs**: c42, c52, c55 and c59 share a brown and gold palette and a coin or notes motif, all with "up to 8.50%*" and a Senior Citizen small print.
 - **Card as a reframe**: "Your credit limit earns" (c46), "Let your FD card pay you" (c56), "Real Cash Rewards. No Useless Coins" (c57) and "I have two moods" (c47) all set the card against "other cards".
+- **Compare before you book**: c20, c63, c64 and c68 all tell viewers that comparing FD rates across banks is the step they skip. c68 sets it against flights, hotels and phones; c64 calls it "ek galti"; c63 says the speaker did it and got 8.3%. Four scripts, four presenters, no shared lines.
+- **Rate ceiling in the voice**: the new FD films say 8.5% (c61, c66, c68) or 8.3% (c63, c64); c67 says "up to 8.50%". c63's ad text says 8.5% over a voice that says 8.3%, and c64's ad text says 8.3%. The site's FD ceiling on 13 Dec is 8.70%.
+- **A rate strip under the headline**: c65 and c67 print "Senior Citizen 8.50% p.a. | Standard 8.00% p.a. | 5Y" in the strip under the 8.50% headline; this is the same disclosure c48 prints as 8.00% for 1Y 4M 15D.
+- **Product in a dated event**: c62 ties the RD to the Diwali sale (a phone with no EMI); the film started 3 Nov and still runs.
+- **Dynamic creative, three or four cards**: all eight films added in this pass are Library "DCO" ads with 3 cards (4 for c63) and carry the shared FD or RD text; only the video asset is written up.
 
 ## Numbers that disagree across ads
 
@@ -123,13 +136,22 @@
 - **Monthly income**: c50 shows "+₹25,000" with no amount, rate or tenure; at the 8.3% in its ad text a monthly ₹25,000 needs about ₹36 lakh invested (simple arithmetic, not stated in the ad).
 - **Ad text rates against the picture**: c49 says "up to 8.3%" in the text and "8.30%" in the image; c43 ads say "up to 8.5%" (1076011868200246, 1442423787867702) with no rate on the image.
 
+- **FD ceiling, November films**: "India ki highest FD rate, 8.3%" (c63 voice) and "highest rates ... 8.3%" (c64 voice and ad text) against "8.5%" in c61, c66, c67, c68 and in the ad text over c63; the site on 13 Dec says 8.70%.
+- **Chart against speech**: c61 says "pichle 2 saalon", captions "Last 2 Years", and overlays a chart dated 13 Nov 2025 to 9 Oct 2026 (about 11 months, -12.98%).
+- **DICGC wording**: c61 says DICGC is "RBI ki hi subsidiary [?]"; the site says "owned by RBI" and "RBI's subsidiary DICGC".
+- **More return maths**: c68 says comparing gives "30-40% zyada return"; 8.5% against 5-6% (c66) is 42-70% more.
+- **Customers**: c68's end card says "60 Lakh+ Customers" and "₹7000 Cr+", where the FD end cards of c01 and c05 say "50L+ Users"; the site says 60 lakh.
+- **RD end card on an FD-like claim**: c62 says "India's Top RD Rates" over 8.50% whose small print is a Senior Citizen rate (2Y and 2Y 3M, Shivalik Small Finance Bank); the RD page on 13 Dec lists Shivalik SF Bank "Up to 8.50% p.a." as "Coming soon".
+- **Rate lock**: c65 says "for every future deposit" then "one RD, rate locked for the full tenure"; the RD page says "Rate stays locked" and that top-ups earn "at the same locked-in rate".
+- **Time to book**: "minto mein" (c63), "paanch [?] minute" (c66, c68) and the headline "in 3 Minutes" (c64, not said in the film) against "under 10 minutes" in the shared ad text.
+
 ## Products advertised
 
 | Product | Ads | Concepts |
 |---|---|---|
-| Fixed deposits (FD marketplace, monthly payout, small finance banks) | 25 | c01, c02, c03, c04 (3), c07, c13, c17, c18, c20, c26 (2), c27, c36 (2), c42, c48 (2), c50, c52 (2), c55, c59 |
+| Fixed deposits (FD marketplace, monthly payout, small finance banks) | 31 | c01, c02, c03, c04 (3), c07, c13, c17, c18, c20, c26 (2), c27, c36 (2), c42, c48 (2), c50, c52 (2), c55, c59, c61, c63, c64, c66, c67, c68 |
 | FD-backed credit card (lounge access, 0 forex) | 33 | c06, c08, c09, c15, c19, c22 (2), c23, c24 (3), c25 (2), c32 (6), c44, c45, c46 (2), c47 (2), c51, c53 (2), c54, c56, c57, c58 |
 | Bonds (9 to 12% fixed returns) | 11 | c10, c11, c12, c14, c31 (3) |
-| Recurring deposit (RD) | 23 | c05, c16, c21, c28, c29 (3), c30, c33, c34, c35, c37, c38, c39, c40, c41, c43 (3), c49, c60 |
+| Recurring deposit (RD) | 25 | c05, c16, c21, c28, c29 (3), c30, c33, c34, c35, c37, c38, c39, c40, c41, c43 (3), c49, c60, c62, c65 |
 
-25 + 33 + 11 + 23 = 92, the number of ads in ads.json; all 92 are written up (60 video, 32 image). Every new December video ad ends on the Install now or See details button to the app listing (Google Play 49 ads, App Store 14 across the sample).
+31 + 33 + 11 + 25 = 100, the number of ads in ads.json; all 100 are written up (68 video, 32 image). Every new December video ad ends on the Install now or See details button to the app listing (Google Play 49 ads, App Store 14 across the sample). The eight films added on 13 Dec all end on Install now (Google Play for c61, c63, c65, c67 and c68; App Store for c62, c64 and c66).

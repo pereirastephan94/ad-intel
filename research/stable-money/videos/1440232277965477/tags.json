@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "Mere savings account mein 1 lakh rupaye hain, mujhe kahan invest karna chahiye?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "studio",
+    "concept_id": "SM-c66",
+    "product": "Fixed deposits, 8.5% against 5-6% at banks",
+    "one_line": "A man answers a 1 lakh question by ranking savings, funds, gold and FDs in a tier list, placing an 8.5% FD in S tier.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

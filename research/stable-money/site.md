@@ -74,3 +74,28 @@ Checked against the claims handed to this build:
 - Bonds page: title "Bonds: Secure Investments for Guaranteed Returns", no rate. Unchanged.
 
 Faces and names: three card pictures in the ads (1111323598488251, 1453015220310707, 1022650000551778) print a sample cardholder name on the card beside a woman's face; the comparison page shows them with that band blurred.
+
+## Re-read 13 Dec 2026 (for the 100-ad pass, 8 new video ads)
+
+Fetched 13 Dec 2026 with curl through the session proxy: https://stablemoney.in/, /rd, /credit-card and /bonds (all answered, page text read). The card terms PDF was not tried.
+
+Unchanged since 12 Dec: home title "Stable Money - Earn Up to 8.70% with High-Yield Fixed Deposits" and heading "8.70% — India's highest FD rates"; "Choose from 12 banks and 3 NBFCs"; "Over 60 lakh users"; "Trusted by 60 lakh+ customers"; "DICGC, owned by RBI, insures up to ₹5 lakh per bank, per depositor"; "Insurance provided by RBI's subsidiary DICGC"; RD page "Earn up to 8.50% p.a." with Shivalik SF Bank "Up to 8.50% p.a." marked "Coming soon"; "You can withdraw your RD anytime after 7 days of booking."; bonds title "Guaranteed Returns" with no rate; card page "Minimum FD of ₹50,000 required."
+
+Claims in the 8 new video ads worth checking, and what the pages say:
+
+| Ad claim (exact) | Ads | What the site pages say |
+|---|---|---|
+| "India ki highest FD rate, 8.3%" (voice); ad text "up to 8.3% returns" | 1377615337478973 (text says 8.5%), 1383687157143472 | Home: 8.70% beside "India's highest FD rates". The voice and the text are below the site's own figure and below the 8.5% in other ads. |
+| "India's Top FD Rates" over "up to 8.50%*" (small print: a Senior Citizen rate offered by select banks) | 1145587241405640, 1440232277965477, 1899355434573575, 26668288382868376 | Home says "India's highest FD rates" over 8.70%; no page read gives a Senior Citizen versus standard split. The animated film's strip prints "Standard 8.00% p.a." beside "Senior Citizen 8.50% p.a." for 5Y. |
+| "India's Top RD Rates" 8.50%, small print: Senior Citizen, 2Y and 2Y 3M, Shivalik Small Finance Bank | 1149078200900902 | RD page: "Earn up to 8.50% p.a."; the Shivalik SF Bank 8.50% row is marked "Coming soon" (four times on the page). The ad has run since 3 Nov. |
+| "Lock up to 8.50% p.a. for every future deposit. One RD, rate locked for the full tenure." | 1435550015445157 | RD page: "Rate stays locked: The rate you book applies till maturity, even if bank rates fall"; top-up "extra amount also earns at the same locked-in rate". Supported for one RD and its top-ups; "every future deposit" (separate RDs) is not on the page. |
+| RD "pause" and "withdraw" at will | 1149078200900902 | "Withdraw anytime: Close your RD online anytime" and "anytime after 7 days of booking"; no page uses "pause" (unchanged). |
+| "Stable Money aapke paise ko touch bhi nahi karta" | 26668288382868376 | "We never hold or pool your money"; "You directly pay the bank you choose, from your own account". Supported. |
+| "gyarah se zyada [?] RBI regulated banks" | 26668288382868376 | "Choose from 12 banks and 3 NBFCs". Consistent if the voice says more than eleven; the spoken number is doubtful. |
+| "FD ... bina paperwork", "ghar baithe" | 1145587241405640 and the shared FD text | "Everything happens on your phone, with no paperwork or branch visit". Supported. |
+| "DICGC ... RBI ki hi subsidiary [?]" | 1145587241405640 | "Insurance provided by RBI's subsidiary DICGC" and "owned by RBI". Consistent with the page; the earlier ads' wording differed. |
+| "minto mein", "paanch [?] minute", headline "in 3 Minutes", ad text "under 10 minutes" | 1377615337478973, 1440232277965477, 26668288382868376, 1383687157143472 | No booking-time claim on the pages read. |
+| "30-40% zyada return" by comparing | 26668288382868376 | Not on the pages read. |
+| "7000 crore", "60 Lakh+ Customers" | 1377615337478973, 26668288382868376 | Site: "Over 60 lakh users"; an animated FD investment counter could not be read as text. |
+
+No new card, bond or safety claim appears in these 8 ads; the card claims from the 12 Dec read ("only free credit card", "100% approval", "No CIBIL check needed") are unchanged and none is repeated in the video ads added today.

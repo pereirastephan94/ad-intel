@@ -3,11 +3,11 @@
   "items": [
    [
     "Fixed deposits (marketplace, monthly payout, small finance banks)",
-    25
+    31
    ],
    [
     "Recurring deposit (RD), up to 8.3% to 8.5%",
-    23
+    25
    ],
    [
     "FD-backed credit card (lounge access, 0 forex)",
@@ -18,7 +18,7 @@
     11
    ]
   ],
-  "note": "Thirty-three of 92 ads sell the FD-backed credit card, 25 sell fixed deposits, 23 the recurring deposit and 11 bonds. The 29 ads added in this pass are all images (24 different pictures): 16 card, 8 FD, 5 RD, none bonds; they started between 2026-07-13 and 2026-11-18, before the December video push. The rate on offer differs by ad: FD and RD images say up to 8.50% (a Senior Citizen rate in the small print), one RD image says 8.30%, the card images say up to 8.10%, 8% or 8.50%, and no image sells bonds. All 92 ads are written up."
+  "note": "Thirty-three of 100 ads sell the FD-backed credit card, 31 sell fixed deposits, 25 the recurring deposit and 11 bonds. The 29 ads added in this pass are all images (24 different pictures): 16 card, 8 FD, 5 RD, none bonds; they started between 2026-07-13 and 2026-11-18, before the December video push. The rate on offer differs by ad: FD and RD images say up to 8.50% (a Senior Citizen rate in the small print), one RD image says 8.30%, the card images say up to 8.10%, 8% or 8.50%, and no image sells bonds. The 8 ads added on 13 Dec are all videos (6 FD, 2 RD): the six FD films quote 8.5% (four) or 8.3% (two) in the voice, one RD film ends on 'India's Top RD Rates' 8.50% and one is a five-second RD card that locks the rate. All 100 ads are written up (68 video, 32 image)."
  },
  "series": [
   {
@@ -143,6 +143,23 @@
     "1844745619893714"
    ],
    "note": "Three airport and travel pictures list 0 forex markup and 'Up to ₹4,000 off on first visa'; only 1844745619893714 names the partner (Atlys), and no small print covers the offer."
+  },
+  {
+   "name": "Compare before you book",
+   "ads": [
+    "1612823406974879",
+    "1153974680463849",
+    "2602060886903458"
+   ],
+   "note": "Four FD films (and one earlier woman presenter) tell viewers that comparing rates across banks is the step they skip: 'ek galti' beside an auto-rickshaw, flights and phones against FDs, and 'I booked 8.3%'. Four scripts, four presenters, no shared lines."
+  },
+  {
+   "name": "Rate strip under an 8.50% headline",
+   "ads": [
+    "1263314566242667",
+    "1134375615639638"
+   ],
+   "note": "A five-second RD card and an animated FD film both print 'Senior Citizen 8.50% p.a. | Standard 8.00% p.a. | 5Y' under a headline of up to 8.50% 'fixed for the full tenure' or 'locked for the full tenure'."
   }
  ],
  "contradictions": [
@@ -222,6 +239,39 @@
    "ads": [
     "1844745619893714",
     "1453015220310707"
+   ]
+  },
+  {
+   "text": "The November FD films give three ceilings: the voice says 8.3% as 'India's highest FD rate' (two films), 8.5% (four films), and the ad text over one of the 8.3% films says 8.5%; the site says 8.70% 'India's highest FD rates' on 13 Dec.",
+   "ads": [
+    "2602060886903458",
+    "1612823406974879",
+    "1673939567425617"
+   ]
+  },
+  {
+   "text": "A presenter says 'pichle 2 saalon' and the caption says 'Last 2 Years' over a falling chart dated 13 Nov 2025 to 9 Oct 2026, about 11 months (-12.98%); the same film says DICGC is 'RBI ki hi subsidiary'.",
+   "ads": [
+    "1625743432027538"
+   ]
+  },
+  {
+   "text": "'India's Top RD Rates' 8.50% ends the Diwali-sale RD skit; the small print says a Senior Citizen rate (2Y and 2Y 3M) of Shivalik Small Finance Bank, which the RD page lists as 'Coming soon' on 13 Dec. The voice says pause and withdraw at will; the page says withdrawal after 7 days.",
+   "ads": [
+    "28376893855321482"
+   ]
+  },
+  {
+   "text": "'30-40% zyada return' by comparing banks, against 8.5% over the 5-6% quoted in the tier-list film, which is 42-70% more; the same end card claims '60 Lakh+ Customers' where other FD end cards say 50L+ users.",
+   "ads": [
+    "1153974680463849",
+    "1673939567425617"
+   ]
+  },
+  {
+   "text": "'Lock up to 8.50% for every future deposit' sits beside 'One RD, rate locked for the full tenure' and a strip giving Standard 8.00% against Senior Citizen 8.50% for 5Y; the RD page says the rate stays locked and top-ups earn the same locked-in rate.",
+   "ads": [
+    "1263314566242667"
    ]
   }
  ]

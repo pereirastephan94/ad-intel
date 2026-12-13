@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "Log FD karte waqt ek galti hamesha karte hain.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "SM-c64",
+    "product": "Fixed deposits, 8.3% spoken and in text",
+    "one_line": "A man leaning on an auto-rickshaw says people only compare their own bank's FD rates and should use Stable Money to compare and book 8.3%.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

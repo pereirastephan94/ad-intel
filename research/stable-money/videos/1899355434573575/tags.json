@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "V4",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "What if your savings earned up to 8.50% per annum?",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "animation_craft",
+    "concept_id": "SM-c67",
+    "product": "Fixed deposits, up to 8.50% p.a. fixed",
+    "one_line": "An animated road scene: savings are stuck in slow traffic, a fixed deposit is the faster lane, up to 8.50% fixed for the tenure.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "production"
+    ],
+    "human_checked": false
+  }
+}
