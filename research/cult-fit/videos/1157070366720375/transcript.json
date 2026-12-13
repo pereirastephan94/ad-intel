@@ -1,0 +1,107 @@
+{
+ "asset": "1157070366720375",
+ "first_seen_in": "2124059788316707",
+ "duration_s": 39.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.5,
+   "why": "scene change"
+  },
+  {
+   "t": 6.3,
+   "why": "scene change"
+  },
+  {
+   "t": 7,
+   "why": "scene change"
+  },
+  {
+   "t": 11.1,
+   "why": "scene change"
+  },
+  {
+   "t": 12.4,
+   "why": "scene change"
+  },
+  {
+   "t": 20.1,
+   "why": "scene change"
+  },
+  {
+   "t": 22.3,
+   "why": "scene change"
+  },
+  {
+   "t": 27.1,
+   "why": "scene change"
+  },
+  {
+   "t": 27.9,
+   "why": "scene change"
+  },
+  {
+   "t": 28.5,
+   "why": "scene change"
+  },
+  {
+   "t": 39.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Hey, I'm at Kull gym in Ghaziabad and if you think all gyms are same same, take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness. Yoga, strength and more. At Kull, you won't have to pick one. You can do it all.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 5.4,
+    "text": "Hey, I'm at Kull gym in Ghaziabad and if you think all gyms are same same, take a look at this."
+   },
+   {
+    "start": 7.2,
+    "end": 9.8,
+    "text": "There's the gym with all the best equipment."
+   },
+   {
+    "start": 13.8,
+    "end": 18,
+    "text": "And you also get group classes like dance fitness."
+   },
+   {
+    "start": 21.1,
+    "end": 24.4,
+    "text": "Yoga, strength and more."
+   },
+   {
+    "start": 25.4,
+    "end": 27.2,
+    "text": "At Kull, you won't have to pick one."
+   },
+   {
+    "start": 27.2,
+    "end": 30.2,
+    "text": "You can do it all."
+   }
+  ]
+ }
+}

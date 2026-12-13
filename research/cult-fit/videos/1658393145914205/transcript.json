@@ -1,0 +1,82 @@
+{
+ "asset": "1658393145914205",
+ "first_seen_in": "1129988176106848",
+ "duration_s": 15.9,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.3,
+   "why": "scene change"
+  },
+  {
+   "t": 3.7,
+   "why": "scene change"
+  },
+  {
+   "t": 3.9,
+   "why": "scene change"
+  },
+  {
+   "t": 4.4,
+   "why": "scene change"
+  },
+  {
+   "t": 6.6,
+   "why": "scene change"
+  },
+  {
+   "t": 6.6,
+   "why": "scene change"
+  },
+  {
+   "t": 8.1,
+   "why": "scene change"
+  },
+  {
+   "t": 9.7,
+   "why": "scene change"
+  },
+  {
+   "t": 11.3,
+   "why": "scene change"
+  },
+  {
+   "t": 11.7,
+   "why": "scene change"
+  },
+  {
+   "t": 15.6,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Whoopeeuesta",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3.5,
+    "text": "Whoopeeuesta"
+   }
+  ]
+ }
+}

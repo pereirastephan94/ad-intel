@@ -121,6 +121,12 @@
    "sort": "relevancy_monthly_grouped",
    "dir": "desc",
    "retry": 1
+  },
+  {
+   "media": "video",
+   "sort": "total_impressions",
+   "dir": "asc",
+   "retry": 1
   }
  ],
  "total": 1356,
@@ -233,16 +239,26 @@
   "2026-12-13T01:26:14.326Z PAUSED: 150 unique ads of ~1356",
   "2026-12-13T01:52:07.016Z view {\"media\":\"video\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":1} -> 0 ads (window total 0), 0 new, 150 unique of ~1356",
   "2026-12-13T01:52:07.021Z stopping after 1 view(s) as asked",
-  "2026-12-13T01:52:07.021Z PAUSED: 150 unique ads of ~1356"
+  "2026-12-13T01:52:07.021Z PAUSED: 150 unique ads of ~1356",
+  "2026-12-13T05:19:25.423Z   video 830649150093682 FAILED: Could not download the video (video.xx.fbcdn.net answered 410). Facebook video links expire after a few hours; call list_ads again for a fresh link.",
+  "2026-12-13T05:19:34.643Z   video 905322355934805 ok (39.8s, 16 stills)",
+  "2026-12-13T05:19:40.205Z   video 1126406819995788 ok (15.1s, 7 stills)",
+  "2026-12-13T05:19:48.908Z   video 1464305952558944 ok (39.8s, 16 stills)",
+  "2026-12-13T05:19:57.577Z   video 1408678058007591 ok (39.8s, 16 stills)",
+  "2026-12-13T05:20:06.277Z   video 1526049099581777 ok (39.8s, 16 stills)",
+  "2026-12-13T05:20:14.381Z   video 2194586124532271 ok (39.8s, 16 stills)",
+  "2026-12-13T05:20:22.304Z   video 1839950230484512 ok (39.8s, 16 stills)",
+  "2026-12-13T05:20:30.405Z   video 2988554681353579 ok (47.2s, 15 stills)",
+  "2026-12-13T05:20:38.655Z   video 1157070366720375 ok (39.8s, 16 stills)",
+  "2026-12-13T05:20:46.448Z   video 1658393145914205 ok (15.9s, 16 stills)",
+  "2026-12-13T05:20:54.254Z   video 1129010933447659 ok (39.5s, 16 stills)",
+  "2026-12-13T05:21:01.641Z   video 477865905086828 ok (6.1s, 6 stills)",
+  "2026-12-13T05:21:01.641Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":1} -> 30 ads (window total 937), 24 new, 174 unique of ~1356",
+  "2026-12-13T05:21:01.644Z stopping after 1 view(s) as asked",
+  "2026-12-13T05:21:01.644Z PAUSED: 174 unique ads of ~1356"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "video",
-   "sort": "total_impressions",
-   "dir": "asc",
-   "retry": 1
-  },
   {
    "media": "meme",
    "retry": 1

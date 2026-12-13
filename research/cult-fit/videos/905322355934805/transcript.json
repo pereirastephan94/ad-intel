@@ -1,0 +1,112 @@
+{
+ "asset": "905322355934805",
+ "first_seen_in": "1138270535586234",
+ "duration_s": 39.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.9,
+   "why": "scene change"
+  },
+  {
+   "t": 6.3,
+   "why": "scene change"
+  },
+  {
+   "t": 7,
+   "why": "scene change"
+  },
+  {
+   "t": 11.1,
+   "why": "scene change"
+  },
+  {
+   "t": 12.4,
+   "why": "scene change"
+  },
+  {
+   "t": 20.1,
+   "why": "scene change"
+  },
+  {
+   "t": 22.3,
+   "why": "scene change"
+  },
+  {
+   "t": 27.1,
+   "why": "scene change"
+  },
+  {
+   "t": 27.9,
+   "why": "scene change"
+  },
+  {
+   "t": 28.5,
+   "why": "scene change"
+  },
+  {
+   "t": 39.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Hey I'm at Kull gym in Gurugram and if you think all gyms are same same take a look at this We dealt with gym with all the best equipment And you also get group classes like dance fitness Yoga Strength and more At Kull you won't have to pick one You can do it all",
+  "segments": [
+   {
+    "start": 0,
+    "end": 5.8,
+    "text": "Hey I'm at Kull gym in Gurugram and if you think all gyms are same same take a look at this"
+   },
+   {
+    "start": 7,
+    "end": 9.6,
+    "text": "We dealt with gym with all the best equipment"
+   },
+   {
+    "start": 13.7,
+    "end": 17.7,
+    "text": "And you also get group classes like dance fitness"
+   },
+   {
+    "start": 21,
+    "end": 22.6,
+    "text": "Yoga"
+   },
+   {
+    "start": 22.6,
+    "end": 24.6,
+    "text": "Strength and more"
+   },
+   {
+    "start": 25.4,
+    "end": 27.4,
+    "text": "At Kull you won't have to pick one"
+   },
+   {
+    "start": 27.4,
+    "end": 30.2,
+    "text": "You can do it all"
+   }
+  ]
+ }
+}

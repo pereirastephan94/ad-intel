@@ -1,0 +1,98 @@
+{
+ "asset": "2988554681353579",
+ "first_seen_in": "1143121995193400",
+ "duration_s": 47.2,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 17.9,
+   "why": "scene change"
+  },
+  {
+   "t": 21.3,
+   "why": "scene change"
+  },
+  {
+   "t": 27.3,
+   "why": "scene change"
+  },
+  {
+   "t": 28.8,
+   "why": "scene change"
+  },
+  {
+   "t": 30.4,
+   "why": "scene change"
+  },
+  {
+   "t": 32.9,
+   "why": "scene change"
+  },
+  {
+   "t": 34.5,
+   "why": "scene change"
+  },
+  {
+   "t": 37.4,
+   "why": "scene change"
+  },
+  {
+   "t": 42.7,
+   "why": "scene change"
+  },
+  {
+   "t": 46.9,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Dancing is where I always find myself. This is where I feel free balance, stability, control, that's always the goal. So, I track this. Way harder to hold than I thought. No one's trying to get it perfect. Everyone's just doing what feels right. It's small things and holding it steady. You start to notice more. Book your free sessions now at Kult in Pune.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 7,
+    "text": "Dancing is where I always find myself. This is where I feel free balance, stability,"
+   },
+   {
+    "start": 7,
+    "end": 15,
+    "text": "control, that's always the goal. So, I track this."
+   },
+   {
+    "start": 15,
+    "end": 25.5,
+    "text": "Way harder to hold than I thought. No one's trying to get it perfect. Everyone's just doing"
+   },
+   {
+    "start": 25.5,
+    "end": 35.5,
+    "text": "what feels right. It's small things and holding it steady. You start to notice more."
+   },
+   {
+    "start": 35.5,
+    "end": 42.5,
+    "text": "Book your free sessions now at Kult in Pune."
+   }
+  ]
+ }
+}

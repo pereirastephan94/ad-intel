@@ -47,6 +47,11 @@
    "media": "image",
    "sort": "relevancy_monthly_grouped",
    "dir": "desc"
+  },
+  {
+   "media": "image",
+   "sort": "total_impressions",
+   "dir": "desc"
   }
  ],
  "total": 46,
@@ -111,15 +116,13 @@
   "2026-12-12T20:59:36.485Z DONE: 60 unique ads of ~46",
   "2026-12-13T00:26:03.240Z view {\"media\":\"image\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 60 unique of ~46",
   "2026-12-13T00:26:03.244Z all reported ads collected",
-  "2026-12-13T00:26:03.244Z DONE: 60 unique ads of ~46"
+  "2026-12-13T00:26:03.244Z DONE: 60 unique ads of ~46",
+  "2026-12-13T05:01:16.925Z view {\"media\":\"image\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 60 unique of ~46",
+  "2026-12-13T05:01:16.928Z all reported ads collected",
+  "2026-12-13T05:01:16.928Z DONE: 60 unique ads of ~46"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "image",
-   "sort": "total_impressions",
-   "dir": "desc"
-  },
   {
    "media": "image",
    "sort": "total_impressions",
@@ -174,6 +177,12 @@
   {
    "media": "image",
    "sort": "relevancy_monthly_grouped",
+   "dir": "desc",
+   "retry": 1
+  },
+  {
+   "media": "image",
+   "sort": "total_impressions",
    "dir": "desc",
    "retry": 1
   }

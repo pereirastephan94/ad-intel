@@ -177,6 +177,9 @@
   },
   {
    "q": "you"
+  },
+  {
+   "q": "your"
   }
  ],
  "total": 73,
@@ -334,13 +337,13 @@
   "2026-12-12T22:06:43.336Z DONE: 79 unique ads of ~73",
   "2026-12-13T01:31:24.633Z view {\"q\":\"you\"} -> 0 ads (window total 0), 0 new, 79 unique of ~73",
   "2026-12-13T01:31:24.636Z all reported ads collected",
-  "2026-12-13T01:31:24.636Z DONE: 79 unique ads of ~73"
+  "2026-12-13T01:31:24.636Z DONE: 79 unique ads of ~73",
+  "2026-12-13T04:20:34.640Z view {\"q\":\"your\"} -> 0 ads (window total 0), 0 new, 79 unique of ~73",
+  "2026-12-13T04:20:34.643Z all reported ads collected",
+  "2026-12-13T04:20:34.643Z DONE: 79 unique ads of ~73"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "your"
-  },
   {
    "q": "the"
   },
@@ -431,6 +434,10 @@
   },
   {
    "q": "you",
+   "retry": 1
+  },
+  {
+   "q": "your",
    "retry": 1
   }
  ],

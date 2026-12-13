@@ -184,6 +184,9 @@
   },
   {
    "q": "you"
+  },
+  {
+   "q": "your"
   }
  ],
  "total": 34,
@@ -325,13 +328,13 @@
   "2026-12-12T20:38:23.235Z PAUSED: 32 unique ads of ~34",
   "2026-12-13T00:04:40.046Z view {\"q\":\"you\"} -> 0 ads (window total 0), 0 new, 32 unique of ~34",
   "2026-12-13T00:04:40.048Z stopping after 1 view(s) as asked",
-  "2026-12-13T00:04:40.048Z PAUSED: 32 unique ads of ~34"
+  "2026-12-13T00:04:40.048Z PAUSED: 32 unique ads of ~34",
+  "2026-12-13T04:42:30.824Z view {\"q\":\"your\"} -> 0 ads (window total 0), 0 new, 32 unique of ~34",
+  "2026-12-13T04:42:30.826Z stopping after 1 view(s) as asked",
+  "2026-12-13T04:42:30.826Z PAUSED: 32 unique ads of ~34"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "your"
-  },
   {
    "q": "the"
   },
@@ -422,6 +425,10 @@
   },
   {
    "q": "you",
+   "retry": 1
+  },
+  {
+   "q": "your",
    "retry": 1
   }
  ],

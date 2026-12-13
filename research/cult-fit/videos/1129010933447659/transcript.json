@@ -1,0 +1,112 @@
+{
+ "asset": "1129010933447659",
+ "first_seen_in": "1889192198934268",
+ "duration_s": 39.5,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 5.4,
+   "why": "scene change"
+  },
+  {
+   "t": 5.9,
+   "why": "scene change"
+  },
+  {
+   "t": 6.6,
+   "why": "scene change"
+  },
+  {
+   "t": 10.7,
+   "why": "scene change"
+  },
+  {
+   "t": 12,
+   "why": "scene change"
+  },
+  {
+   "t": 19.7,
+   "why": "scene change"
+  },
+  {
+   "t": 21.9,
+   "why": "scene change"
+  },
+  {
+   "t": 26.7,
+   "why": "scene change"
+  },
+  {
+   "t": 27.5,
+   "why": "scene change"
+  },
+  {
+   "t": 28.1,
+   "why": "scene change"
+  },
+  {
+   "t": 39.2,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "If you live in Faridabad and your workouts are starting to feel a little same, take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness. Yoga, strength and more. At cult you won't have to pick one. You can do it all.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3.8,
+    "text": "If you live in Faridabad and your workouts are starting to feel a little same,"
+   },
+   {
+    "start": 3.8,
+    "end": 5.5,
+    "text": "take a look at this."
+   },
+   {
+    "start": 5.5,
+    "end": 9.4,
+    "text": "There's the gym with all the best equipment."
+   },
+   {
+    "start": 13.4,
+    "end": 17.5,
+    "text": "And you also get group classes like dance fitness."
+   },
+   {
+    "start": 20.6,
+    "end": 23.8,
+    "text": "Yoga, strength and more."
+   },
+   {
+    "start": 25,
+    "end": 26.8,
+    "text": "At cult you won't have to pick one."
+   },
+   {
+    "start": 26.8,
+    "end": 29.6,
+    "text": "You can do it all."
+   }
+  ]
+ }
+}

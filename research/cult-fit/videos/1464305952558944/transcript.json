@@ -1,0 +1,112 @@
+{
+ "asset": "1464305952558944",
+ "first_seen_in": "29334490719526262",
+ "duration_s": 39.8,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 6,
+   "why": "scene change"
+  },
+  {
+   "t": 6.5,
+   "why": "scene change"
+  },
+  {
+   "t": 9.7,
+   "why": "scene change"
+  },
+  {
+   "t": 11.7,
+   "why": "scene change"
+  },
+  {
+   "t": 15.9,
+   "why": "scene change"
+  },
+  {
+   "t": 21.2,
+   "why": "scene change"
+  },
+  {
+   "t": 25,
+   "why": "scene change"
+  },
+  {
+   "t": 27.6,
+   "why": "scene change"
+  },
+  {
+   "t": 28.2,
+   "why": "scene change"
+  },
+  {
+   "t": 29,
+   "why": "scene change"
+  },
+  {
+   "t": 39.5,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "en",
+  "text": "Hey guys, I'm at the Kull gym in Noida. If you think all gyms are same, same, take a look at this. There's the gym with all the best equipment. And you also get group classes like dance fitness. Yoga, strength and more. At Kull, you won't have to pick one. You can do it all.",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "text": "Hey guys, I'm at the Kull gym in Noida."
+   },
+   {
+    "start": 2.4,
+    "end": 5.6,
+    "text": "If you think all gyms are same, same, take a look at this."
+   },
+   {
+    "start": 7.1,
+    "end": 9.8,
+    "text": "There's the gym with all the best equipment."
+   },
+   {
+    "start": 13.7,
+    "end": 18,
+    "text": "And you also get group classes like dance fitness."
+   },
+   {
+    "start": 21,
+    "end": 24.4,
+    "text": "Yoga, strength and more."
+   },
+   {
+    "start": 25.4,
+    "end": 27.4,
+    "text": "At Kull, you won't have to pick one."
+   },
+   {
+    "start": 27.4,
+    "end": 30.4,
+    "text": "You can do it all."
+   }
+  ]
+ }
+}
