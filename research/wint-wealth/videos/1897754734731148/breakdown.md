@@ -5,9 +5,10 @@
 - Language: Hinglish (first 28 s not recovered)
 - Format: phone selfie talking head with title tags, inserted cards and a read-out disclaimer
 - Same footage as: 1632195544887336 (identical stills and length)
-- Ads using it: 2, earliest start 2026-12-10, total copies 3; links:
+- Ads using it: 3, earliest start 2026-12-10, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=1632922038037727
   - https://www.facebook.com/ads/library/?id=2318170695629754
+  - https://www.facebook.com/ads/library/?id=1185369574279113 (added 2026-12-13, started 2026-12-12)
 - Metrics: not measured (video file not downloadable here)
 ## Script (verbatim)
 The machine transcript is noise for 0 to 28 s (Latin, Thai and Chinese fragments) and garbled Urdu script after that. 0 to 28 s below is rebuilt from the burned-in captions only, so most of what was said there is not recovered. From 28 s the lines are the same as 1464848845221033 (checked by sound and by captions) and are hand-corrected to Roman Hinglish. Doubtful words marked [?]. The video could not be re-run through the second transcription pass.

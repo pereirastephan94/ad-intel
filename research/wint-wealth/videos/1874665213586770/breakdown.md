@@ -5,9 +5,10 @@
 - Language: English
 - Format: phone selfie talking head with captions
 - Same footage as: 1642984093575854 (identical stills and length)
-- Ads using it: 2, earliest start 2026-12-09, total copies 3; links:
+- Ads using it: 3, earliest start 2026-12-09, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=1681935813433146
   - https://www.facebook.com/ads/library/?id=2097764487547944
+  - https://www.facebook.com/ads/library/?id=921760527631652 (added 2026-12-13, started 2026-12-12)
 - Metrics: not measured (video file not downloadable here)
 ## Script (verbatim)
 The machine transcript is English and mostly right; fixes are made against the word-by-word captions. The machine heard "semi-registered broker" (read as "SEBI registered broker") and "WinTWELT" (read as "Wint Wealth"). The video could not be re-run through the second transcription pass.

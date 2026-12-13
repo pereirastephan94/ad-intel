@@ -4,13 +4,14 @@
 - Length, shape: 29.5 s, vertical 9:16 (480 x 854 in the frames)
 - Language: Hinglish
 - Format: acted skit, two locations
-- Ads using it: 6, earliest start 2026-12-09, total copies 9; links:
+- Ads using it: 7, earliest start 2026-12-09, total copies 14; links:
   - https://www.facebook.com/ads/library/?id=1557043622929718
   - https://www.facebook.com/ads/library/?id=1693399985812517 (Apple App Store link)
   - https://www.facebook.com/ads/library/?id=1833693687960470
   - https://www.facebook.com/ads/library/?id=2069579327779808
   - https://www.facebook.com/ads/library/?id=2685379238631968
   - https://www.facebook.com/ads/library/?id=4648607855465510
+  - https://www.facebook.com/ads/library/?id=1198770816054473 (added 2026-12-13, started 2026-12-12)
 - Metrics: not measured (video file not downloadable here)
 ## Script (verbatim)
 The machine transcript is garbled Urdu script with long gaps. The Roman Hinglish below is a best reading by sound sense; most lines are doubtful. There is no end card in the frames and no spoken rate. Speech is picked up from 0 to 28.9 s; nothing was caught from 4.5 to 8.7 s. The video could not be re-run through the second transcription pass. What was said from about 17.8 s on is mostly not recoverable.

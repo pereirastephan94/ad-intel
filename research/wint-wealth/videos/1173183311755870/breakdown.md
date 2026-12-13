@@ -4,11 +4,12 @@
 - Length, shape: 53.9 s, vertical 9:16 (480 x 854 in the frames)
 - Language: Hinglish
 - Format: creator-style vlog on a station platform with paper-cut and app-screen inserts
-- Ads using it: 4, earliest start 2026-12-10, total copies 7; links:
+- Ads using it: 5, earliest start 2026-12-10, total copies 8; links:
   - https://www.facebook.com/ads/library/?id=1116168614815630
   - https://www.facebook.com/ads/library/?id=1472340687800411 (Apple App Store link)
   - https://www.facebook.com/ads/library/?id=2461878131218956
   - https://www.facebook.com/ads/library/?id=2707367999779364
+  - https://www.facebook.com/ads/library/?id=2538825116648041 (added 2026-12-13, started 2026-12-12)
 - Metrics: not measured (video file not downloadable here)
 ## Script (verbatim)
 Speech runs about 0 to 43.2 s; 43.2 to 53.9 s is the end card. The machine transcript lost 0 to 26.9 s (noise) and is Urdu script and English after that. Lines below from 26.9 s are hand-corrected to Roman Hinglish against sound sense and the captions; 0 to 26.9 s is rebuilt from burned-in captions only, so what was said there is not recovered.

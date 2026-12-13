@@ -5,9 +5,10 @@
 - Language: Hinglish
 - Format: phone selfie talking head
 - Same footage as: 1464848845221033 (identical stills and length)
-- Ads using it: 2, earliest start 2026-12-10, total copies 3; links:
+- Ads using it: 3, earliest start 2026-12-10, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=1948479789839633
   - https://www.facebook.com/ads/library/?id=2378374249616807
+  - https://www.facebook.com/ads/library/?id=1207810205510158 (added 2026-12-13, started 2026-12-12)
 - Metrics: not measured (video file not downloadable here)
 ## Script (verbatim)
 The machine transcript is garbled Urdu script all the way through. The Roman Hinglish below is rebuilt by hand from sound sense and from the same lines in the 72.8 s sibling cut (1632195544887336), where captions confirm some of them. The video could not be re-run through the second transcription pass. Many words are doubtful and marked [?]. Speech runs 0 to 67.9 s; 67.9 to 77.9 s is the end card.

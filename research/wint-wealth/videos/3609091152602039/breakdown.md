@@ -4,11 +4,12 @@
 - Length, shape: 81.2 s, vertical 9:16 (480 x 854 in the frames)
 - Language: Hinglish with English lines
 - Format: phone selfie talking head (car) with lapel microphone
-- Ads using it: 4, earliest start 2026-12-09, total copies 7; links:
+- Ads using it: 5, earliest start 2026-12-09, total copies 12; links:
   - https://www.facebook.com/ads/library/?id=1192262223238986
   - https://www.facebook.com/ads/library/?id=1867593614550948
   - https://www.facebook.com/ads/library/?id=2185315722062261 (Apple App Store link)
   - https://www.facebook.com/ads/library/?id=3340406486142467
+  - https://www.facebook.com/ads/library/?id=1326456572999237 (added 2026-12-13, started 2026-12-12)
 - Metrics: not measured (video file not downloadable here)
 ## Script (verbatim)
 The machine transcript is Urdu script mixed with English and is only partly right. The Roman Hinglish below is hand-corrected by sound sense; the video could not be re-run through the second transcription pass. Doubtful words are marked [?]. Speech runs 0 to 68 s; 68 to 81.2 s is the end card (no speech caught).

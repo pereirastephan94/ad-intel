@@ -66,3 +66,20 @@ Newly readable: the FAQ answers came back this time. "What is the minimum amount
 Fetched https://www.wintwealth.com/ again at build time with curl through the session proxy (answered, about 679 KB). Nothing failed. Unchanged from the morning read: the title "Wint Wealth: Invest in Bonds with 9-12% fixed returns: Start with ₹1000"; "Start with just ₹1,000 today | Sell anytime" (three times); the FAQ answer "You can start investing in Bonds as low as ₹10,000." (once); "subject to availability of buyer"; "minimum 2%"; "Zero defaults"; "Fixed returns do not constitute guaranteed or assured returns." So the page still gives two minimums: ₹1,000 in the title and headline strip, ₹10,000 in the FAQ. The earlier finding "the ads say ₹10,000, the site says ₹1,000" is revised to: the ads match the FAQ, and the site disagrees with itself.
 
 Ad facts checked against the saved first cards the same day: 950483237878001 shows "Sell Anytime" in a table (with Payout Monthly, Min Investment ₹ 10,000, Rating AA-) and the buyer line only in its smallest type, and its foot line reads "Navi Bond | 6 months tenure | AA- rating", where 30 of the 32 Navi Bond cards say 3 months and an A rating (one more says 6 months and A); 1379417083963336 offers 11.75% p.a. on "Midland Bond | 14 months tenure | A- rating"; 2119782825596262 shows "11% FIXED RETURNS" carved in stone and its disclaimer has no "guaranteed or assured" sentence, which the 22 other image ads read 13 Dec keep (checked on each first card's foot).
+
+## Re-read 13 Dec 2026 (for the 11 video ads added 12 to 13 Dec, 94 ads in all)
+
+Fetched https://www.wintwealth.com/ with curl through the session proxy (answered, about 673 KB). Nothing failed. Read to check the claims of the new split-screen upload (1621029136006836) and the ten ads added to older videos.
+
+Unchanged: title "Wint Wealth: Invest in Bonds with 9-12% fixed returns: Start with ₹1000"; "SEBI Registered Broker | Start with just ₹1,000 today | Sell anytime"; the FAQ answer "You can start investing in Bonds as low as ₹10,000"; "Zero defaults" with the note that this "does not guarantee that defaults will not occur in the future"; the liquidity line "subject to availability of buyer and prevailing interest rate at the time of sell"; "minimum 2%"; "Fixed returns do not constitute guaranteed or assured returns"; "interest ranging from 9% to 12% fixed returns p.a."; page data totalUsers 2,892,099 (28.9 lakh).
+
+| Claim in the new ads | Where | On the site (13 Dec) |
+|---|---|---|
+| "3 lakh se zyada investors", app card "3 Lakh+ Investors", headline "3L+ trusted investors" | 1621029136006836 and the four headline ads | Page data: about 28.9 lakh users; "3L+" is an old figure. |
+| "up to 11%", "11% YTM" on a "Navi Finserv | 22 months tenure | A rating" strip | 1621029136006836 | Site range is 9% to 12% fixed; no rating, agency or single bond is in the text read. |
+| "Sell Anytime" button; ad text "No lock-in" | 1621029136006836, all new ads | Site headline says "Sell anytime", and the liquidity line makes a sale depend on a buyer and the rate. |
+| "Monthly Payout", "monthly interest" | 1621029136006836, the "3L+" ads | Not stated as a rule on the site; the strip's bond is 22 months. |
+| "sirf 10,000 rupaye se start" and the app card "₹10,000 min. Investment" | 1621029136006836, 1326456572999237, 2538825116648041 | FAQ says "as low as ₹10,000"; title and headline say ₹1,000. |
+| "Fixed returns are not guaranteed" in the ad text of 1326456572999237 and "Secured bonds are not risk-free" | 1326456572999237 | Matches the site's own "not guaranteed or assured" line. |
+| Foot strip "Fourdegreewater Services Private Limited (SEBI Registration No. INZ000313632)" | 1621029136006836 | Site text names "Wint Securities Private Limited (Formerly known as Fourdegreewater Services Private Limited)", registration INZ000313632 unchanged. |
+| App ratings (none in the new ads) | none | Site text shows Google Play 4.5 and App Store 4.7 with "10L+ Downloads" on Google Play; page data holds 4.4. |

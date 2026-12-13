@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "presenter",
+    "founder_evidence": "",
+    "hook": "question",
+    "hook_text": "10,000 rupiye se second source of income banate hain. Chalo sikhata hoon.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "WW-c23",
+    "product": "Bonds, up to 11% fixed, start from Rs 10,000",
+    "one_line": "The c23 desk explainer re-edited as a split screen: how a bond pays fixed interest, up to 11%, start from Rs 10,000, a named 22 month Navi bond in the foot strip, risk wording read out at the end.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "hook",
+      "face",
+      "offer",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

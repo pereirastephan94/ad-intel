@@ -3,7 +3,7 @@
   "items": [
    [
     "Bonds for second or monthly income (video)",
-    20
+    26
    ],
    [
     "Bonds, 11% fixed on a short Navi Bond or with easy exit (video)",
@@ -11,11 +11,11 @@
    ],
    [
     "Bonds, you can sell or trade before maturity (video)",
-    7
+    9
    ],
    [
     "Bond education, 11% fixed and a Rs 10,000 start (video)",
-    8
+    10
    ],
    [
     "Brand and creator story, bond education (video)",
@@ -23,14 +23,14 @@
    ],
    [
     "Skit, Wint named once, no product claim in the frames (video)",
-    6
+    7
    ],
    [
     "Bonds, \"Earn Monthly Interest\" or \"Earn Fixed Returns\" (static)",
     34
    ]
   ],
-  "note": "All 83 ads sell Wint Wealth bonds through the app. Twenty video ads sell bonds as a second or monthly income (seven concepts), seven sell an 11% fixed short bond or easy exit, seven are about selling or trading a bond before maturity, eight are education with a Rs 10,000 start, one is a creator story, six are a skit that names Wint once, and thirty-four are statics (\"Earn Monthly Interest\", \"Earn Fixed Returns\", \"Get Monthly Payouts\"; 23 added on 12 to 13 Dec, all dynamic-creative image ads)."
+  "note": "All 94 ads sell Wint Wealth bonds through the app. Twenty-six video ads sell bonds as a second or monthly income (seven concepts), seven sell an 11% fixed short bond or easy exit, nine are about selling or trading a bond before maturity, ten are education with a Rs 10,000 start, one is a creator story, seven are a skit that names Wint once, and thirty-four are statics (\"Earn Monthly Interest\", \"Earn Fixed Returns\", \"Get Monthly Payouts\"; 23 added on 12 to 13 Dec, all dynamic-creative image ads). The 11 ads added 12 to 13 Dec 2026 are all video: one new upload (a split-screen cut of c23) and ten on older videos."
  },
  "series": [
   {
@@ -40,7 +40,7 @@
     "1608750657392609",
     "2928029234264890"
    ],
-   "note": "A line or a caption citing the SEBI Investor Survey 2025 opens or sits early in 18 ads across six concepts (c04, c09, c10, c11, c23, c24)."
+   "note": "A line or a caption citing the SEBI Investor Survey 2025 opens or sits early in 24 ads across six concepts (c04, c09, c10, c11, c23, c24)."
   },
   {
    "name": "Second source of income from Rs 10,000",
@@ -49,7 +49,7 @@
     "2928029234264890",
     "2106648713389088"
    ],
-   "note": "Twenty ads promise a second income; c23 repeats the c10 script in a man's voice and c27 opens on the same Rs 10,000 figure."
+   "note": "Twenty-six ads promise a second income (seven concepts); c23 repeats the c10 script in a man's voice (now on three uploads, one a split-screen re-edit), c11 runs on six ads and c27 opens on the same Rs 10,000 figure."
   },
   {
    "name": "Sell Anytime end card",
@@ -67,7 +67,7 @@
     "1178613091412203",
     "2106648713389088"
    ],
-   "note": "The same 'Start your monthly interest today with bonds. No lock-in. Invest now.' text and '3L+ trusted investors.' headline runs on 39 ads, 29 of them new (15 on 9 to 11 Dec videos, 14 on the 12 to 13 Dec statics); 2578523755982480 keeps the text with the headline 'Transparent Investing Always'. Eight of the 23 new statics carry unfilled placeholders instead."
+   "note": "The same 'Start your monthly interest today with bonds. No lock-in. Invest now.' text and '3L+ trusted investors.' headline runs on 43 ads, 33 of them new (19 on 9 to 12 Dec videos, 14 on the 12 to 13 Dec statics); 2578523755982480 keeps the text with the headline 'Transparent Investing Always'. Eight of the 23 new statics carry unfilled placeholders instead."
   },
   {
    "name": "Same footage uploaded twice",
@@ -76,7 +76,7 @@
     "1948479789839633",
     "2097764487547944"
    ],
-   "note": "Four new concepts (c23, c25, c26, c27) each run as two video assets with identical stills and length, two ads each (three on c26)."
+   "note": "Four new concepts (c23, c25, c26, c27) each run as two video assets with identical stills and length, two ads each (three on c26). The c23 script now also runs as a third upload, a split-screen re-edit (1621029136006836, 70.6 s)."
   },
   {
    "name": "Same outdoor set-up, new opener",
@@ -94,7 +94,7 @@
     "2106648713389088",
     "2259099091689631"
    ],
-   "note": "c26 and c27 end with the risk wording read aloud in the first-pass transcript; the older videos print it only."
+   "note": "c26 and c27, and the new split-screen cut of c23, end with the risk wording read aloud in the first-pass transcript; the older videos print it only."
   },
   {
    "name": "Earn Monthly Interest statics",
@@ -217,6 +217,18 @@
     "1475318671441666",
     "1417419656412368",
     "2154558845942948"
+   ]
+  },
+  {
+   "text": "A foot strip names a 22 month Navi Finserv bond ('A rating', '11% YTM', 'Monthly Payout') under ad text that says 'No lock-in' and a 'Sell Anytime' end card whose print makes a sale depend on a buyer; every static names a 3 month Navi Bond.",
+   "ads": [
+    "1180241311631352"
+   ]
+  },
+  {
+   "text": "The new split-screen video's foot strips use 'Fourdegreewater Services Private Limited'; the Wint site on 13 Dec names 'Wint Securities Private Limited (Formerly known as Fourdegreewater Services Private Limited)' with the same registration number.",
+   "ads": [
+    "1180241311631352"
    ]
   }
  ]
