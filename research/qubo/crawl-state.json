@@ -213,6 +213,9 @@
    "sort": "total_impressions",
    "dir": "asc",
    "retry": 2
+  },
+  {
+   "q": "you"
   }
  ],
  "total": 110,
@@ -377,13 +380,13 @@
   "2026-12-13T00:45:27.343Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"asc\",\"retry\":2} -> 0 ads (window total 0), 0 new, 90 unique of ~110",
   "2026-12-13T00:45:27.344Z queue was empty: added 35 new view(s), first {\"q\":\"you\"}",
   "2026-12-13T00:45:27.346Z stopping after 1 view(s) as asked",
-  "2026-12-13T00:45:27.346Z PAUSED: 90 unique ads of ~110"
+  "2026-12-13T00:45:27.346Z PAUSED: 90 unique ads of ~110",
+  "2026-12-13T04:00:59.359Z view {\"q\":\"you\"} -> 0 ads (window total 0), 0 new, 90 unique of ~110",
+  "2026-12-13T04:00:59.362Z stopping after 1 view(s) as asked",
+  "2026-12-13T04:00:59.363Z PAUSED: 90 unique ads of ~110"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "q": "you"
-  },
   {
    "q": "your"
   },
@@ -485,6 +488,10 @@
   },
   {
    "q": "India"
+  },
+  {
+   "q": "you",
+   "retry": 1
   }
  ],
  "stage": 1
