@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Not just a spark, YOU'RE THE WHOLE PATAKA",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c103",
+    "product": "Pataka collection pinwheel studs, flat 15% off over 999",
+    "one_line": "Pinwheel enamel studs on a stone under \"Not just a spark, you're the whole pataka\", with a NEW15 bar (square crop).",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

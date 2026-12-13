@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Solo or stacked, ALWAYS THE PATAKA",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c102",
+    "product": "Pataka collection open ring with star flower and square motifs, flat 15% off over 999",
+    "one_line": "A two-motif enamel open ring on a plinth with a hand inset under \"Solo or stacked, always the pataka\", with a NEW15 bar.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

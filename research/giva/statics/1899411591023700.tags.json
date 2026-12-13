@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "BUY 2 GET 15% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c111",
+    "product": "Everyday silver rings and bracelets, buy 2 get 15% off",
+    "one_line": "A winking model with stacked jewellery under a wear-on-repeat line, with a boxed BUY 2 GET 15% OFF, code COMBO15.",
+    "script_twin": null,
+    "offer_also": [
+      "emi_or_bundle"
+    ]
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

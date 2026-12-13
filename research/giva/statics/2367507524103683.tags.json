@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "problem",
+    "hook_text": "YOUR EX WAS FAKE. YOUR JEWELLERY DOESN'T HAVE TO BE.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c109",
+    "product": "GIVA Ultimate Jewellery Swap (exchange), no piece shown",
+    "one_line": "A truck-door joke about a fake ex and fake jewellery, the first of six cards for a returning jewellery swap, with no offer on the card.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "angle",
+      "production"
+    ],
+    "human_checked": false
+  }
+}

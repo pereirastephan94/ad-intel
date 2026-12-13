@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 15% OFF on purchase of ₹999",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c110",
+    "product": "Everyday silver rings and bracelets, flat 15% off over 999",
+    "one_line": "A winking model with stacked jewellery under a wear-on-repeat line, with a boxed FLAT 15% OFF, code NEW15.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

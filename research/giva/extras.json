@@ -3,7 +3,7 @@
   "items": [
    [
     "Everyday 925 silver jewellery (mixed pieces)",
-    82
+    84
    ],
    [
     "Price-drop bestsellers and the BOSS sale, silver up to 50% off",
@@ -15,7 +15,7 @@
    ],
    [
     "Bling Out Season Sale, flat 20% (STEAL) or 15% (NEW15)",
-    4
+    8
    ],
    [
     "GIVA franchise (store ownership, not jewellery)",
@@ -31,7 +31,7 @@
    ],
    [
     "Heer by GIVA, gold with lab-grown diamonds",
-    7
+    10
    ],
    [
     "Boxed gift set, Buy 2 Get 15% off",
@@ -40,9 +40,17 @@
    [
     "GIVA Wrapped title card (no product)",
     1
+   ],
+   [
+    "Pataka Collection (festive 925 silver, enamel)",
+    15
+   ],
+   [
+    "Ultimate Jewellery Swap (exchange, no piece shown)",
+    2
    ]
   ],
-  "note": "Eighty-two of 130 ads sell the everyday silver range, seventeen carry the up-to-50% price-drop and BOSS sale messages, eight the Black Friday sale, four the Bling Out Season Sale codes, four a franchise opportunity, four the Thalassa collection, two GIVA Men, seven Heer gold with lab-grown diamonds, one a boxed gift set and one a year-in-review card; no ad states a price for a piece and all 130 ads are written up."
+  "note": "Eighty-four of 156 ads sell the everyday silver range, seventeen carry the up-to-50% price-drop and BOSS sale messages, eight the Black Friday sale, eight the Bling Out Season Sale codes (four of them new gift-box cards with 15% NEW15 or 20% STEAL), fifteen the festive Pataka Collection, ten Heer gold with lab-grown diamonds, four a franchise opportunity, four the Thalassa collection, two GIVA Men, two a jewellery swap with no piece shown, one a boxed gift set and one a year-in-review card; no ad states a price for a piece and all 156 ads are written up (114 image ads, 42 video ads)."
  },
  "series": [
   {
@@ -50,9 +58,12 @@
    "ads": [
     "1131794193178758",
     "1247021461306981",
-    "1177318801472404"
+    "1177318801472404",
+    "1121912830751983",
+    "1701449704943261",
+    "29586940857609998"
    ],
-   "note": "Fifty-five of 125 ads carry the code (49 in the ad text or headline, 6 on a card only); 18 ad texts say first order, first purchase or new customer, 19 say 999 or above and 12 say neither."
+   "note": "Seventy-three of 156 ads carry the code (67 in the ad text or headline, 6 on a card only); 18 ad texts say first order, first purchase or new customer, 36 say 999 or above and 13 say neither. The newest 18 texts (15 Pataka cards, c110, c112 x2) give a 999 minimum or nothing, none says first order."
   },
   {
    "name": "Black Friday, up to 30% off from 25th November",
@@ -206,15 +217,65 @@
    "note": "A couple skit, a car talk about return gifts and a chai-stall film started 2026-11-27 to 2026-12-01, all to the gifts-for-her page with no offer; two carry #AD and a bridesmaid-edit hashtag and all three end on the 350+ stores card."
   },
   {
-   "name": "Heer 0 making charges card, five photos",
+   "name": "Heer 0 making charges card, eight photos",
    "ads": [
     "1098069136144231",
     "1153798747306953",
     "1578773300145860",
     "2217443275835970",
-    "4532349197038583"
+    "4532349197038583",
+    "1086023991082727",
+    "2901340426909219",
+    "4670564886510670"
    ],
-   "note": "One card layout (a large 0, MAKING CHARGES, a SHOP NOW bar and an unreadable T&C line) over five photos and lines, a hand with rings, turtle earrings, a proposal, a workday and an instant photo, all started 14 or 15 October with the same headline."
+   "note": "One card layout (a large 0, MAKING CHARGES, a SHOP NOW bar and an unreadable T&C line) over eight photos and lines (a hand with rings, turtle earrings, a proposal, a workday, an instant photo, star and lightning pendants, a pendant on a gift bow and a starfish pendant), all started 14 or 15 October with the same headline."
+  },
+  {
+   "name": "Pataka Collection cards, 18 and 24 November",
+   "ads": [
+    "1121912830751983",
+    "1143822138141325",
+    "1148200074363316",
+    "1152785920443824",
+    "1419911140332017",
+    "2274253730163143",
+    "1450411809878355",
+    "1451822506374280",
+    "1466478501565617",
+    "2231487944099272",
+    "1662894485224520",
+    "1664982091898403",
+    "1756549232097092",
+    "2004307690245069",
+    "4683664245238719"
+   ],
+   "note": "Fifteen ads on thirteen ideas (c96 to c108) share one card template: collection line, an italic lead over a bold maroon line, ON YOU and UP CLOSE photos and a maroon bar with Flat 15% OFF above 999 and code NEW15. No price on any card; the landing page is titled Shop Diwali Pataka Jewellery Collection (97 products, 96 925 Silver, first 20 at 499 to 2,499 and 38% to 55% below a struck price) and no ad says Diwali. Hinglish lines (pataka, dhamaka) in Roman script."
+  },
+  {
+   "name": "Repeat-wear pair on one photo",
+   "ads": [
+    "1701449704943261",
+    "1899411591023700"
+   ],
+   "note": "One winking-model photo with gold-toned stacks under 'Silver pieces you'll want to wear on repeat': FLAT 15% OFF on purchase of 999 (NEW15) in one, BUY 2 GET 15% OFF (COMBO15) in the other, both started 2026-10-14."
+  },
+  {
+   "name": "BOSS gifting photo with two offers",
+   "ads": [
+    "1829936744898440",
+    "29586940857609998",
+    "2073868107334724",
+    "2242716256316533"
+   ],
+   "note": "One rendered gift-box photo with two gold-toned diamond rings under 'Silver gifts that make you their favourite': FLAT 15% OFF NEW15 (two ads) and FLAT 20% OFF STEAL (two ads); the sale-page ads add a 999 or 1,999 minimum in the text, the app-listing ads give none."
+  },
+  {
+   "name": "Jewellery swap carousel, Instagram only",
+   "ads": [
+    "1631421121636942",
+    "2367507524103683"
+   ],
+   "note": "Card 1 of 6 saved: a box truck on a pink street printed with 'Your ex was fake. Your jewellery doesn't have to be.' for a returning Ultimate Jewellery Swap; no terms, dates or offer in the saved card or the text."
   }
  ],
  "contradictions": [
@@ -353,6 +414,40 @@
     "1578773300145860",
     "2217443275835970",
     "4532349197038583"
+   ]
+  },
+  {
+   "text": "Three more Heer cards repeat the 0 making charges block. The lab-grown page (read 13 Dec) prints 0% making charges beside a struck price with 6% to 30% off, says hallmarked gold, gives lifetime exchange and a 15-day return, has no buyback line and says lab-grown diamonds are not typically financial investments; the ad text lists 'BIS Hallmark' and 'Lifetime Exchange & Buyback' and 'Little Luxuries collection', which is not on the page, and the ad link returns HTTP 404.",
+   "ads": [
+    "1086023991082727",
+    "2901340426909219",
+    "4670564886510670"
+   ]
+  },
+  {
+   "text": "The 15 Pataka ads say 925 Sterling Silver over gold-toned enamel pieces and print Flat 15% off above 999, while the collection page they link to is titled Shop Diwali Pataka Jewellery Collection, lists 96 of 97 pieces as 925 Silver and shows 38% to 55% off struck prices on its first 20; no ad says Diwali or shows a price.",
+   "ads": [
+    "1121912830751983",
+    "1143822138141325",
+    "1450411809878355",
+    "1466478501565617",
+    "4683664245238719"
+   ]
+  },
+  {
+   "text": "One photo, two minimums: the gift-box card with FLAT 15% OFF NEW15 has a 999 minimum in the text of the sale-page ad and none in the app-listing ad; the FLAT 20% OFF STEAL card has 1,999 in the sale-page text and none in the app-listing text. The cards never print a minimum.",
+   "ads": [
+    "1829936744898440",
+    "29586940857609998",
+    "2073868107334724",
+    "2242716256316533"
+   ]
+  },
+  {
+   "text": "The jewellery swap carousel announces that the Ultimate Jewellery Swap is coming back and lists silver jewellery offer among hashtags, with no terms, dates or value on the saved first card or in the text; five cards per ad were not saved.",
+   "ads": [
+    "1631421121636942",
+    "2367507524103683"
    ]
   }
  ]

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Don't blend in, BURST OUT",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c108",
+    "product": "Pataka collection swirl enamel studs, flat 15% off over 999",
+    "one_line": "A close worn crop and a flat photo of swirl enamel studs under \"Don't blend in, burst out\", with a NEW15 bar.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

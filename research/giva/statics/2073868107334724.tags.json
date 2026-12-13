@@ -1,0 +1,27 @@
+{
+  "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "FLAT 20% OFF",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "GV-c113",
+    "product": "Gold-toned rings, silver gifting, BOSS sale flat 20% off with STEAL",
+    "one_line": "A gift box and two sparkling rings under \"Silver gifts that make you their favourite\", with a large FLAT 20% OFF and code STEAL.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

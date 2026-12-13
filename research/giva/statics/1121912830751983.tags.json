@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Weekend look? PATAKA APPROVED",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c96",
+    "product": "Pataka collection rocket ring, flat 15% off over 999",
+    "one_line": "A two-photo card of a rocket-inspired open ring under \"Weekend look? Pataka approved\", with a NEW15 bar at the foot.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

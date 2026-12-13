@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Quiet look? NOT FOR YOU, PATAKA",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c100",
+    "product": "Pataka collection enamel flower nose pin, flat 15% off over 999",
+    "one_line": "The 4:5 nose-pin card cut to a landscape split layout with the same dare line and NEW15 bar.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

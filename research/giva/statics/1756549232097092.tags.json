@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Heads turn WHEN YOU WALK IN",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c106",
+    "product": "Pataka collection pinwheel studs, flat 15% off over 999",
+    "one_line": "A model in profile wearing pinwheel studs beside a flat photo, under \"Heads turn when you walk in\", with a NEW15 bar.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "One look from you, TOTAL DHAMAKA",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c101",
+    "product": "Pataka collection enamel flower nose pin, flat 15% off over 999",
+    "one_line": "The enamel nose pin with a model inset under \"One look from you, total dhamaka\", with a NEW15 bar.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Not just a guest, THE PATAKA OF THE PARTY",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c98",
+    "product": "Pataka collection open ring with blue and clear stones, flat 15% off over 999",
+    "one_line": "A stone-set open ring on a pedestal under \"Not just a guest, the pataka of the party\", with a NEW15 bar.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

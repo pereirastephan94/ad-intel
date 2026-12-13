@@ -1,0 +1,29 @@
+{
+  "tags": {
+    "row": "I2",
+    "face": "actor_model",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Outfit ready? NOW GO FULL PATAKA",
+    "offer": "discount",
+    "deadline": false,
+    "angle": "identity",
+    "language": "hinglish",
+    "production": "designed_static",
+    "concept_id": "GV-c97",
+    "product": "Pataka collection enamel hoops, flat 15% off over 999",
+    "one_line": "Enamel hoops on a cream dish with a model inset under \"Outfit ready? Now go full pataka\", and a NEW15 bar.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "opus",
+    "unsure": [
+      "hook",
+      "language",
+      "angle",
+      "face"
+    ],
+    "human_checked": false
+  }
+}
