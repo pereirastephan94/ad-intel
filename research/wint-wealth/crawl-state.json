@@ -90,9 +90,15 @@
    "media": "meme",
    "sort": "total_impressions",
    "dir": "asc"
+  },
+  {
+   "media": "all",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc",
+   "retry": 1
   }
  ],
- "total": 396,
+ "total": 410,
  "log": [
   "2026-11-19T21:04:53.251Z view {\"media\":\"all\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 0 unique of ~null",
   "2026-11-19T21:11:28.083Z view {\"media\":\"video\",\"sort\":\"total_impressions\",\"dir\":\"desc\"} -> 0 ads (window total 0), 0 new, 0 unique of ~null",
@@ -164,16 +170,14 @@
   "2026-12-13T03:22:24.582Z PAUSED: 60 unique ads of ~396",
   "2026-12-13T06:44:03.746Z view {\"media\":\"meme\",\"sort\":\"total_impressions\",\"dir\":\"asc\"} -> 30 ads (window total 98), 23 new, 83 unique of ~396",
   "2026-12-13T06:44:03.748Z stopping after 1 view(s) as asked",
-  "2026-12-13T06:44:03.748Z PAUSED: 83 unique ads of ~396"
+  "2026-12-13T06:44:03.748Z PAUSED: 83 unique ads of ~396",
+  "2026-12-13T09:00:07.988Z   video 1621029136006836 ok (70.6s, 11 stills)",
+  "2026-12-13T09:00:07.990Z view {\"media\":\"all\",\"sort\":\"relevancy_monthly_grouped\",\"dir\":\"desc\",\"retry\":1} -> 30 ads (window total 410), 11 new, 94 unique of ~410",
+  "2026-12-13T09:00:07.991Z stopping after 1 view(s) as asked",
+  "2026-12-13T09:00:07.991Z PAUSED: 94 unique ads of ~410"
  ],
  "keywordsQueued": true,
  "queue": [
-  {
-   "media": "all",
-   "sort": "relevancy_monthly_grouped",
-   "dir": "desc",
-   "retry": 1
-  },
   {
    "media": "all",
    "sort": "total_impressions",
