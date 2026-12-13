@@ -39,7 +39,7 @@
   "B": [
    {
     "key": "bonds",
-    "claim": "\"9-12% fixed returns: Start with ₹1000\"; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; no minimum of ₹10,000 or single 11% rate on the pages read",
+    "claim": "\"9-12% fixed returns: Start with ₹1000\" in the title, but the FAQ (13 Dec) says \"as low as ₹10,000\", so the site gives two minimums; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; no single 11% rate, bond name or rating on the pages read",
     "url": "https://www.wintwealth.com/"
    },
    {
@@ -210,6 +210,29 @@
   "2928029234264890": "bonds",
   "2409958773095222": "bonds",
   "4648607855465510": "bonds",
-  "1833693687960470": "bonds"
+  "1833693687960470": "bonds",
+  "1119086460654775": "bonds",
+  "2031897274220305": "bonds",
+  "2578523755982480": "bonds",
+  "1117161794302447": "bonds",
+  "2154558845942948": "bonds",
+  "2365606494272012": "bonds",
+  "1400019195631049": "bonds",
+  "1115593127819224": "bonds",
+  "2284787195706926": "bonds",
+  "2597091097460967": "bonds",
+  "1475318671441666": "bonds",
+  "1843857206602403": "bonds",
+  "2178201562726290": "bonds",
+  "1408416960927836": "bonds",
+  "1381715597095726": "bonds",
+  "1840303343988634": "bonds",
+  "950483237878001": "bonds",
+  "1417419656412368": "bonds",
+  "2119782825596262": "bonds",
+  "1302346611958754": "bonds",
+  "1736715504082419": "bonds",
+  "1848886562781650": "bonds",
+  "1379417083963336": "bonds"
  }
 }

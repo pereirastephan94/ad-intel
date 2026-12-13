@@ -3,9 +3,9 @@
   "snapshot_date": "2026-12-13",
   "country": "IN",
   "rules_version": "rows-v1",
-  "sample_rule": "Meta ads in India, from Ad Library views read on five days; the two samples differ in size and make-up (Stable Money 100 ads, Wint Wealth 60), so read shares, not counts. Stable Money: 100 of about 418 live ads (about 24%). 30 came from the video-only view sorted by impressions, highest first, and 3 more (all image ads) from the all-ads view sorted the same way, which showed 30 ads, 27 of them already held (both read 19 Nov 2026, days counted to 20 Nov); its image-only view sorted by impressions returned no ads in 3 tries, and the video view in default order (7 tries) and the all-ads view in default order (10 Dec) returned none. 30 more came from the all-ads view sorted by relevancy (read 11 Dec 2026), an order the Library does not explain: all 30 are videos started 1 to 10 Dec 2026, so they show what Stable Money started in December, not what it shows most. Six more views returned none (11 and 12 Dec): all ads and video by lowest impressions, video by relevancy, and image in default order, by relevancy and by lowest impressions. 29 more came from the image-and-meme view in the Library's default order (read 12 Dec 2026; it showed 30 of about 65, one already held): all 29 are image ads started 13 Jul to 18 Nov 2026 (days counted to 12 Dec), 16 selling the card, 8 FDs and 5 the RD, none bonds. So Stable Money's 32 image ads come from two orders: 3 from the impressions view (19 Nov) and 29 from the default order (12 Dec). Four more views returned none (12 Dec): the image-and-meme view by relevancy, by highest and by lowest impressions, and the all-ads view in default order. 8 more came from the all-ads view sorted by lowest impressions, fewest first (read 13 Dec 2026, days counted to 13 Dec; it returned none on 11 Dec): it showed 30 ads, 22 already held, and the 8 new ones are all videos started 13 Oct to 27 Nov 2026 (6 FD, 2 RD), so they are among the ads the Library shows least, not most. Wint Wealth: 60 of about 396 live ads (about 15%). 30 came from the all-ads view sorted by impressions, highest first (read 19 Nov 2026, days counted to 20 Nov); its video-only and image-only views sorted by impressions returned none (2 tries each), and its video view in default order (7 tries), its all-ads view in default order and by relevancy (11 Dec) and by lowest impressions (12 Dec), its video view by lowest impressions, its image view in default order, by relevancy and by lowest impressions, and its image-and-meme view in default order and by relevancy (12 Dec, after the video view below), and its image-and-meme view by highest impressions (13 Dec) returned none. 30 more came from the video-only view sorted by relevancy (read 12 Dec 2026, days counted to 12 Dec): all 30 are videos started 9 to 11 Dec 2026, so they show what Wint Wealth started in December, not what it shows most; no image view returned ads after 19 Nov, so no Wint Wealth image ad started later is in the sample. The top 30 line uses each brand's all-ads view sorted by impressions (19 Nov). Impressions are lifetime totals, so older ads are favoured; they are reach, not results. All 160 ads are written up.",
+  "sample_rule": "Meta ads in India, from Ad Library views read on five days; the two samples differ in size and make-up (Stable Money 100 ads, Wint Wealth 83), so read shares, not counts. Stable Money: 100 of about 418 live ads (about 24%). 30 came from the video-only view sorted by impressions, highest first, and 3 more (all image ads) from the all-ads view sorted the same way, which showed 30 ads, 27 of them already held (both read 19 Nov 2026, days counted to 20 Nov); its image-only view sorted by impressions returned no ads in 3 tries, and the video view in default order (7 tries) and the all-ads view in default order (10 Dec) returned none. 30 more came from the all-ads view sorted by relevancy (read 11 Dec 2026), an order the Library does not explain: all 30 are videos started 1 to 10 Dec 2026, so they show what Stable Money started in December, not what it shows most. Six more views returned none (11 and 12 Dec): all ads and video by lowest impressions, video by relevancy, and image in default order, by relevancy and by lowest impressions. 29 more came from the image-and-meme view in the Library's default order (read 12 Dec 2026; it showed 30 of about 65, one already held): all 29 are image ads started 13 Jul to 18 Nov 2026 (days counted to 12 Dec), 16 selling the card, 8 FDs and 5 the RD, none bonds. So Stable Money's 32 image ads come from two orders: 3 from the impressions view (19 Nov) and 29 from the default order (12 Dec). Four more views returned none (12 Dec): the image-and-meme view by relevancy, by highest and by lowest impressions, and the all-ads view in default order. 8 more came from the all-ads view sorted by lowest impressions, fewest first (read 13 Dec 2026, days counted to 13 Dec; it returned none on 11 Dec): it showed 30 ads, 22 already held, and the 8 new ones are all videos started 13 Oct to 27 Nov 2026 (6 FD, 2 RD), so they are among the ads the Library shows least, not most. Wint Wealth: 83 of about 396 live ads (about 21%). 30 came from the all-ads view sorted by impressions, highest first (read 19 Nov 2026, days counted to 20 Nov); its video-only and image-only views sorted by impressions returned none (2 tries each), and its video view in default order (7 tries), its all-ads view in default order and by relevancy (11 Dec) and by lowest impressions (12 Dec), its video view by lowest impressions, its image view in default order, by relevancy and by lowest impressions, and its image-and-meme view in default order and by relevancy (12 Dec, after the video view below), and its image-and-meme view by highest impressions (13 Dec, which reported about 98 ads but listed none) returned none. 30 more came from the video-only view sorted by relevancy (read 12 Dec 2026, days counted to 12 Dec): all 30 are videos started 9 to 11 Dec 2026, so they show what Wint Wealth started in December, not what it shows most. 23 more came from the image-and-meme view sorted by lowest impressions, fewest first (read 13 Dec 2026, days counted to 13 Dec): it showed 30, 7 already held, and the 23 new ones are image ads started 15 May (one) and 16 Sep to 24 Oct 2026, all selling bonds. They are dynamic creative with 3 or 4 cards each and only the first card of each was saved, so every Wint Wealth image count and description is about first cards only; 7 of the 23 repeat another ad's image byte for byte (34 image ads on 27 distinct first cards). The view lists the ads the Library shows least, so they carry no sign of weight; yet the 7 it held were all in the 19 Nov all-ads view sorted by most impressions (ranks 2 to 27), so for these image ads neither order reads as weight. No Wint Wealth image ad in the sample started after 24 Oct. The top 30 line uses each brand's all-ads view sorted by impressions (19 Nov). Impressions are lifetime totals, so older ads are favoured; they are reach, not results. All 183 ads are written up.",
   "sample_order": "impressions",
-  "sample_short": "Library views by impressions (19 Nov), relevancy (11, 12 Dec), default order (12 Dec) and fewest impressions (13 Dec); about 24% and 15% of live ads",
+  "sample_short": "Library views by impressions (19 Nov), relevancy (11, 12 Dec), default order (12 Dec) and fewest impressions (13 Dec); about 24% and 21% of live ads",
   "brands": {
    "A": {
     "name": "Stable Money",
@@ -27,9 +27,9 @@
    "B": {
     "name": "Wint Wealth",
     "dir": "research/wint-wealth",
-    "n": 60,
+    "n": 83,
     "n_video": 49,
-    "n_image": 11,
+    "n_image": 34,
     "unique_videos": 24,
     "unclear": {
      "video": 0,
@@ -56,9 +56,9 @@
    "small_base": 10
   },
   "unmeasured_note": "Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos.",
-  "days_note": "counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read 19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos read that day.",
-  "snapshot_note": "Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and 12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos) and 13 Dec 2026 (Stable Money's 8 videos from its all-ads view sorted by lowest impressions); an ad read on 19 Nov keeps its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos. Scripts come from readings checked by hand against the captions; [?] marks a word that could not be made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit). Stable Money's 5 s RD card has no speech, so it shows no script and no words a minute.",
-  "order_note": "Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme view in the Library's default order; Stable Money's 8 videos read 13 Dec come from its all-ads view sorted by lowest impressions, fewest first, so they are among the ads it shows least; everything else comes from views sorted by impressions, highest first, read 19 Nov.",
+  "days_note": "counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read 19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos and Wint Wealth's 23 image ads read that day.",
+  "snapshot_note": "Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and 12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos) and 13 Dec 2026 (Stable Money's 8 videos from its all-ads view and Wint Wealth's 23 image ads from its image-and-meme view, both sorted by lowest impressions); an ad read on 19 Nov keeps its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. Wint Wealth's 11 videos started 9 to 11 Dec could not be downloaded, so their length, cuts and words a minute are not measured and are left out of every timing figure: its medians cover 13 of its 24 distinct videos. Scripts come from readings checked by hand against the captions; [?] marks a word that could not be made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit). Stable Money's 5 s RD card has no speech, so it shows no script and no words a minute. Wint Wealth's 23 image ads read 13 Dec are dynamic creative with 3 or 4 cards each, and only the first card of each was saved: every Wint Wealth image count and description is about first cards only.",
+  "order_note": "Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme view in the Library's default order; Stable Money's 8 videos read 13 Dec come from its all-ads view sorted by lowest impressions, fewest first, and Wint Wealth's 23 image ads read 13 Dec from its image-and-meme view sorted the same way, so both sets are among the ads each brand shows least; everything else comes from views sorted by impressions, highest first, read 19 Nov.",
   "order_method": "",
   "doubtful_scripts": 99
  },
@@ -284,27 +284,32 @@
     "ad_ids": []
    },
    "B": {
-    "n": 2,
-    "share": 0.1818,
-    "ideas": 2,
-    "median_days": 44.0,
-    "versions": 3,
+    "n": 7,
+    "share": 0.2059,
+    "ideas": 5,
+    "median_days": 67,
+    "versions": 9,
     "founder": 0,
     "ad_ids": [
+     "2031897274220305",
+     "1117161794302447",
+     "1119086460654775",
+     "2119782825596262",
+     "1848886562781650",
      "955959980393839",
      "1102709929308735"
     ]
    },
-   "status": "neither",
-   "lead": null,
+   "status": "only_B",
+   "lead": "B",
    "ratio": null,
-   "evidence": "thin",
+   "evidence": "moderate",
    "small_base": true,
    "cards": {
     "A": [],
     "B": [
-     "955959980393839",
-     "1102709929308735"
+     "2031897274220305",
+     "1117161794302447"
     ]
    }
   },
@@ -322,13 +327,31 @@
     "ad_ids": []
    },
    "B": {
-    "n": 9,
-    "share": 0.8182,
-    "ideas": 8,
-    "median_days": 44,
-    "versions": 12,
+    "n": 27,
+    "share": 0.7941,
+    "ideas": 16,
+    "median_days": 60,
+    "versions": 44,
     "founder": 0,
     "ad_ids": [
+     "950483237878001",
+     "2578523755982480",
+     "1115593127819224",
+     "1475318671441666",
+     "2365606494272012",
+     "2178201562726290",
+     "1408416960927836",
+     "1417419656412368",
+     "1840303343988634",
+     "1381715597095726",
+     "2154558845942948",
+     "1843857206602403",
+     "1400019195631049",
+     "1302346611958754",
+     "1379417083963336",
+     "2284787195706926",
+     "1736715504082419",
+     "2597091097460967",
      "1768821550864003",
      "1637283661235770",
      "1375574504560912",
@@ -348,8 +371,8 @@
    "cards": {
     "A": [],
     "B": [
-     "1768821550864003",
-     "1375574504560912"
+     "950483237878001",
+     "2578523755982480"
     ]
    }
   },
@@ -682,20 +705,25 @@
     ]
    },
    "B": {
-    "n": 2,
-    "share": 0.1818,
-    "ideas": 2,
-    "median_days": 44.0,
-    "versions": 3,
+    "n": 7,
+    "share": 0.2059,
+    "ideas": 5,
+    "median_days": 67,
+    "versions": 9,
     "founder": 0,
     "ad_ids": [
+     "2031897274220305",
+     "1117161794302447",
+     "1119086460654775",
+     "2119782825596262",
+     "1848886562781650",
      "955959980393839",
      "1102709929308735"
     ]
    },
-   "status": "only_A",
-   "lead": "A",
-   "ratio": null,
+   "status": "even",
+   "lead": null,
+   "ratio": 1.67,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -704,8 +732,8 @@
      "1568442998239332"
     ],
     "B": [
-     "955959980393839",
-     "1102709929308735"
+     "2031897274220305",
+     "1117161794302447"
     ]
    }
   },
@@ -744,13 +772,31 @@
     ]
    },
    "B": {
-    "n": 9,
-    "share": 0.8182,
-    "ideas": 8,
-    "median_days": 44,
-    "versions": 12,
+    "n": 27,
+    "share": 0.7941,
+    "ideas": 16,
+    "median_days": 60,
+    "versions": 44,
     "founder": 0,
     "ad_ids": [
+     "950483237878001",
+     "2578523755982480",
+     "1115593127819224",
+     "1475318671441666",
+     "2365606494272012",
+     "2178201562726290",
+     "1408416960927836",
+     "1417419656412368",
+     "1840303343988634",
+     "1381715597095726",
+     "2154558845942948",
+     "1843857206602403",
+     "1400019195631049",
+     "1302346611958754",
+     "1379417083963336",
+     "2284787195706926",
+     "1736715504082419",
+     "2597091097460967",
      "1768821550864003",
      "1637283661235770",
      "1375574504560912",
@@ -764,7 +810,7 @@
    },
    "status": "even",
    "lead": null,
-   "ratio": 1.31,
+   "ratio": 1.27,
    "evidence": "strong",
    "small_base": false,
    "cards": {
@@ -773,8 +819,8 @@
      "878936188242410"
     ],
     "B": [
-     "1768821550864003",
-     "1375574504560912"
+     "950483237878001",
+     "2578523755982480"
     ]
    }
   },
@@ -829,10 +875,10 @@
     "ideas": 5
    },
    "B": {
-    "n": 60,
+    "n": 83,
     "n_video": 49,
-    "n_image": 11,
-    "ideas": 29
+    "n_image": 34,
+    "ideas": 40
    }
   }
  },
@@ -845,7 +891,7 @@
     "bonds": 11
    },
    "B": {
-    "bonds": 60
+    "bonds": 83
    }
   },
   "labels": {
@@ -888,7 +934,7 @@
    "B": [
     {
      "key": "bonds",
-     "claim": "\"9-12% fixed returns: Start with ₹1000\"; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; no minimum of ₹10,000 or single 11% rate on the pages read",
+     "claim": "\"9-12% fixed returns: Start with ₹1000\" in the title, but the FAQ (13 Dec) says \"as low as ₹10,000\", so the site gives two minimums; \"Sell anytime\", subject to a buyer; \"Fixed returns do not constitute guaranteed or assured returns\"; no single 11% rate, bond name or rating on the pages read",
      "url": "https://www.wintwealth.com/"
     },
     {
@@ -2128,9 +2174,62 @@
   },
   "B": {
    "all": {
-    "n": 60,
-    "ideas_total": 29,
+    "n": 83,
+    "ideas_total": 40,
     "top": [
+     {
+      "n": 5,
+      "versions": 13,
+      "longest_days": 66,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 11.2,
+      "lead_ad": "1840303343988634",
+      "rows": {
+       "I2": 5
+      },
+      "media": {
+       "image": 5
+      },
+      "idea": "WW-c31",
+      "ad_ids": [
+       "1840303343988634",
+       "1381715597095726",
+       "1302346611958754",
+       "2284787195706926",
+       "2597091097460967"
+      ]
+     },
+     {
+      "n": 6,
+      "versions": 9,
+      "longest_days": 87,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 10.4,
+      "lead_ad": "2578523755982480",
+      "rows": {
+       "I2": 6
+      },
+      "media": {
+       "image": 6
+      },
+      "idea": "WW-c16",
+      "ad_ids": [
+       "2578523755982480",
+       "1115593127819224",
+       "1843857206602403",
+       "1400019195631049",
+       "1768821550864003",
+       "1637283661235770"
+      ]
+     },
      {
       "n": 6,
       "versions": 11,
@@ -2160,6 +2259,28 @@
      },
      {
       "n": 1,
+      "versions": 1,
+      "longest_days": 212,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 8.07,
+      "lead_ad": "950483237878001",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "WW-c40",
+      "ad_ids": [
+       "950483237878001"
+      ]
+     },
+     {
+      "n": 1,
       "versions": 2,
       "longest_days": 193,
       "products": [
@@ -2179,92 +2300,73 @@
       "ad_ids": [
        "1452959666055721"
       ]
-     },
-     {
-      "n": 6,
-      "versions": 9,
-      "longest_days": 3,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 7.6,
-      "lead_ad": "1557043622929718",
-      "rows": {
-       "V2": 6
-      },
-      "media": {
-       "video": 6
-      },
-      "idea": "WW-c29",
-      "ad_ids": [
-       "1557043622929718",
-       "2685379238631968",
-       "2069579327779808",
-       "1693399985812517",
-       "4648607855465510",
-       "1833693687960470"
-      ]
-     },
-     {
-      "n": 4,
-      "versions": 7,
-      "longest_days": 3,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 5.6,
-      "lead_ad": "3340406486142467",
-      "rows": {
-       "V1": 4
-      },
-      "media": {
-       "video": 4
-      },
-      "idea": "WW-c28",
-      "ad_ids": [
-       "3340406486142467",
-       "2185315722062261",
-       "1192262223238986",
-       "1867593614550948"
-      ]
-     },
-     {
-      "n": 4,
-      "versions": 7,
-      "longest_days": 2,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 5.57,
-      "lead_ad": "2707367999779364",
-      "rows": {
-       "V2": 4
-      },
-      "media": {
-       "video": 4
-      },
-      "idea": "WW-c24",
-      "ad_ids": [
-       "2707367999779364",
-       "2461878131218956",
-       "1116168614815630",
-       "1472340687800411"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.1,
-     "top3": 0.2167,
-     "top1_n": 6,
-     "top3_n": 13
+     "top1": 0.0602,
+     "top3": 0.2048,
+     "top1_n": 5,
+     "top3_n": 17
     },
     "series": [
+     {
+      "n": 34,
+      "versions": 53,
+      "longest_days": 212,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 21,
+      "score": 50.57,
+      "lead_ad": "950483237878001",
+      "rows": {
+       "I2": 27,
+       "I1": 7
+      },
+      "media": {
+       "image": 34
+      },
+      "name": "Image card family, one template",
+      "note": "Every Wint Wealth image ad (34, 21 ideas): a Wint logo, a short English headline (Earn Monthly Interest, Earn Fixed Returns, Earn 11% Fixed Returns, Get Monthly Payouts), a card with a giant 11% (11.75% on two) and a foot line naming one bond. All are dynamic creative with 3 or 4 cards and only the first card of each was saved, so this counts first cards only. 23 of them came from the image-and-meme view sorted by fewest impressions (13 Dec), so their number carries no sign of weight.",
+      "ad_ids": [
+       "950483237878001",
+       "1117161794302447",
+       "2031897274220305",
+       "1115593127819224",
+       "2578523755982480",
+       "1119086460654775",
+       "1408416960927836",
+       "1417419656412368",
+       "1475318671441666",
+       "1848886562781650",
+       "2119782825596262",
+       "2178201562726290",
+       "2365606494272012",
+       "1381715597095726",
+       "1840303343988634",
+       "1843857206602403",
+       "2154558845942948",
+       "1400019195631049",
+       "1302346611958754",
+       "1379417083963336",
+       "1736715504082419",
+       "2284787195706926",
+       "2597091097460967",
+       "1078474831621182",
+       "1102709929308735",
+       "1375574504560912",
+       "1637283661235770",
+       "1653556886374383",
+       "1768821550864003",
+       "1819131125779645",
+       "2603917993354573",
+       "955959980393839",
+       "1642456104162744",
+       "2402074240326667"
+      ],
+      "share": 0.4096
+     },
      {
       "n": 20,
       "versions": 34,
@@ -2307,7 +2409,7 @@
        "2106648713389088",
        "2222835171962184"
       ],
-      "share": 0.3333
+      "share": 0.241
      },
      {
       "n": 18,
@@ -2350,7 +2452,7 @@
        "2928029234264890",
        "2222835171962184"
       ],
-      "share": 0.3
+      "share": 0.2169
      },
      {
       "n": 18,
@@ -2371,7 +2473,7 @@
        "video": 18
       },
       "name": "Sell any time or easy exit",
-      "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer.",
+      "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer. One image card, started 15 May, also puts Sell Anytime in a table; the write-up keeps that card out of this series, which holds films only.",
       "ad_ids": [
        "1010246932113130",
        "1042794292127507",
@@ -2392,7 +2494,7 @@
        "2106648713389088",
        "28942695338741891"
       ],
-      "share": 0.3
+      "share": 0.2169
      },
      {
       "n": 10,
@@ -2425,40 +2527,35 @@
        "2409958773095222",
        "2928029234264890"
       ],
-      "share": 0.1667
+      "share": 0.1205
      },
      {
-      "n": 9,
+      "n": 5,
       "versions": 13,
-      "longest_days": 44,
+      "longest_days": 66,
       "products": [
        "bonds"
       ],
       "cities": 0,
-      "ideas": 8,
-      "score": 12.47,
-      "lead_ad": "1768821550864003",
+      "ideas": 1,
+      "score": 11.2,
+      "lead_ad": "1840303343988634",
       "rows": {
-       "I2": 8,
-       "I1": 1
+       "I2": 5
       },
       "media": {
-       "image": 9
+       "image": 5
       },
-      "name": "Earn Monthly Interest image set",
-      "note": "Nine of the eleven image ads say Monthly Interest in the main text, over a card that says \"Maturity: 3 months\".",
+      "name": "Earn Fixed Returns cards",
+      "note": "One headline and gradient card in five image ads (square, landscape and two 9:16 shapes, started 16 Sep to 24 Oct): the card carries the 11% and Maturity: 3 months, the headline no figure. First cards only (dynamic creative).",
       "ad_ids": [
-       "1078474831621182",
-       "1375574504560912",
-       "1637283661235770",
-       "1653556886374383",
-       "1768821550864003",
-       "1819131125779645",
-       "2603917993354573",
-       "955959980393839",
-       "1642456104162744"
+       "1381715597095726",
+       "1840303343988634",
+       "1302346611958754",
+       "2284787195706926",
+       "2597091097460967"
       ],
-      "share": 0.15
+      "share": 0.0602
      },
      {
       "n": 7,
@@ -2488,14 +2585,67 @@
        "1690828056119849",
        "28942695338741891"
       ],
-      "share": 0.1167
+      "share": 0.0843
      }
     ]
    },
    "focus": {
-    "n": 60,
-    "ideas_total": 29,
+    "n": 83,
+    "ideas_total": 40,
     "top": [
+     {
+      "n": 5,
+      "versions": 13,
+      "longest_days": 66,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 11.2,
+      "lead_ad": "1840303343988634",
+      "rows": {
+       "I2": 5
+      },
+      "media": {
+       "image": 5
+      },
+      "idea": "WW-c31",
+      "ad_ids": [
+       "1840303343988634",
+       "1381715597095726",
+       "1302346611958754",
+       "2284787195706926",
+       "2597091097460967"
+      ]
+     },
+     {
+      "n": 6,
+      "versions": 9,
+      "longest_days": 87,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 10.4,
+      "lead_ad": "2578523755982480",
+      "rows": {
+       "I2": 6
+      },
+      "media": {
+       "image": 6
+      },
+      "idea": "WW-c16",
+      "ad_ids": [
+       "2578523755982480",
+       "1115593127819224",
+       "1843857206602403",
+       "1400019195631049",
+       "1768821550864003",
+       "1637283661235770"
+      ]
+     },
      {
       "n": 6,
       "versions": 11,
@@ -2525,6 +2675,28 @@
      },
      {
       "n": 1,
+      "versions": 1,
+      "longest_days": 212,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 1,
+      "score": 8.07,
+      "lead_ad": "950483237878001",
+      "rows": {
+       "I2": 1
+      },
+      "media": {
+       "image": 1
+      },
+      "idea": "WW-c40",
+      "ad_ids": [
+       "950483237878001"
+      ]
+     },
+     {
+      "n": 1,
       "versions": 2,
       "longest_days": 193,
       "products": [
@@ -2544,92 +2716,73 @@
       "ad_ids": [
        "1452959666055721"
       ]
-     },
-     {
-      "n": 6,
-      "versions": 9,
-      "longest_days": 3,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 7.6,
-      "lead_ad": "1557043622929718",
-      "rows": {
-       "V2": 6
-      },
-      "media": {
-       "video": 6
-      },
-      "idea": "WW-c29",
-      "ad_ids": [
-       "1557043622929718",
-       "2685379238631968",
-       "2069579327779808",
-       "1693399985812517",
-       "4648607855465510",
-       "1833693687960470"
-      ]
-     },
-     {
-      "n": 4,
-      "versions": 7,
-      "longest_days": 3,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 5.6,
-      "lead_ad": "3340406486142467",
-      "rows": {
-       "V1": 4
-      },
-      "media": {
-       "video": 4
-      },
-      "idea": "WW-c28",
-      "ad_ids": [
-       "3340406486142467",
-       "2185315722062261",
-       "1192262223238986",
-       "1867593614550948"
-      ]
-     },
-     {
-      "n": 4,
-      "versions": 7,
-      "longest_days": 2,
-      "products": [
-       "bonds"
-      ],
-      "cities": 0,
-      "ideas": 1,
-      "score": 5.57,
-      "lead_ad": "2707367999779364",
-      "rows": {
-       "V2": 4
-      },
-      "media": {
-       "video": 4
-      },
-      "idea": "WW-c24",
-      "ad_ids": [
-       "2707367999779364",
-       "2461878131218956",
-       "1116168614815630",
-       "1472340687800411"
-      ]
      }
     ],
     "concentration": {
-     "top1": 0.1,
-     "top3": 0.2167,
-     "top1_n": 6,
-     "top3_n": 13
+     "top1": 0.0602,
+     "top3": 0.2048,
+     "top1_n": 5,
+     "top3_n": 17
     },
     "series": [
+     {
+      "n": 34,
+      "versions": 53,
+      "longest_days": 212,
+      "products": [
+       "bonds"
+      ],
+      "cities": 0,
+      "ideas": 21,
+      "score": 50.57,
+      "lead_ad": "950483237878001",
+      "rows": {
+       "I2": 27,
+       "I1": 7
+      },
+      "media": {
+       "image": 34
+      },
+      "name": "Image card family, one template",
+      "note": "Every Wint Wealth image ad (34, 21 ideas): a Wint logo, a short English headline (Earn Monthly Interest, Earn Fixed Returns, Earn 11% Fixed Returns, Get Monthly Payouts), a card with a giant 11% (11.75% on two) and a foot line naming one bond. All are dynamic creative with 3 or 4 cards and only the first card of each was saved, so this counts first cards only. 23 of them came from the image-and-meme view sorted by fewest impressions (13 Dec), so their number carries no sign of weight.",
+      "ad_ids": [
+       "950483237878001",
+       "1117161794302447",
+       "2031897274220305",
+       "1115593127819224",
+       "2578523755982480",
+       "1119086460654775",
+       "1408416960927836",
+       "1417419656412368",
+       "1475318671441666",
+       "1848886562781650",
+       "2119782825596262",
+       "2178201562726290",
+       "2365606494272012",
+       "1381715597095726",
+       "1840303343988634",
+       "1843857206602403",
+       "2154558845942948",
+       "1400019195631049",
+       "1302346611958754",
+       "1379417083963336",
+       "1736715504082419",
+       "2284787195706926",
+       "2597091097460967",
+       "1078474831621182",
+       "1102709929308735",
+       "1375574504560912",
+       "1637283661235770",
+       "1653556886374383",
+       "1768821550864003",
+       "1819131125779645",
+       "2603917993354573",
+       "955959980393839",
+       "1642456104162744",
+       "2402074240326667"
+      ],
+      "share": 0.4096
+     },
      {
       "n": 20,
       "versions": 34,
@@ -2672,7 +2825,7 @@
        "2106648713389088",
        "2222835171962184"
       ],
-      "share": 0.3333
+      "share": 0.241
      },
      {
       "n": 18,
@@ -2715,7 +2868,7 @@
        "2928029234264890",
        "2222835171962184"
       ],
-      "share": 0.3
+      "share": 0.2169
      },
      {
       "n": 18,
@@ -2736,7 +2889,7 @@
        "video": 18
       },
       "name": "Sell any time or easy exit",
-      "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer.",
+      "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer. One image card, started 15 May, also puts Sell Anytime in a table; the write-up keeps that card out of this series, which holds films only.",
       "ad_ids": [
        "1010246932113130",
        "1042794292127507",
@@ -2757,7 +2910,7 @@
        "2106648713389088",
        "28942695338741891"
       ],
-      "share": 0.3
+      "share": 0.2169
      },
      {
       "n": 10,
@@ -2790,40 +2943,35 @@
        "2409958773095222",
        "2928029234264890"
       ],
-      "share": 0.1667
+      "share": 0.1205
      },
      {
-      "n": 9,
+      "n": 5,
       "versions": 13,
-      "longest_days": 44,
+      "longest_days": 66,
       "products": [
        "bonds"
       ],
       "cities": 0,
-      "ideas": 8,
-      "score": 12.47,
-      "lead_ad": "1768821550864003",
+      "ideas": 1,
+      "score": 11.2,
+      "lead_ad": "1840303343988634",
       "rows": {
-       "I2": 8,
-       "I1": 1
+       "I2": 5
       },
       "media": {
-       "image": 9
+       "image": 5
       },
-      "name": "Earn Monthly Interest image set",
-      "note": "Nine of the eleven image ads say Monthly Interest in the main text, over a card that says \"Maturity: 3 months\".",
+      "name": "Earn Fixed Returns cards",
+      "note": "One headline and gradient card in five image ads (square, landscape and two 9:16 shapes, started 16 Sep to 24 Oct): the card carries the 11% and Maturity: 3 months, the headline no figure. First cards only (dynamic creative).",
       "ad_ids": [
-       "1078474831621182",
-       "1375574504560912",
-       "1637283661235770",
-       "1653556886374383",
-       "1768821550864003",
-       "1819131125779645",
-       "2603917993354573",
-       "955959980393839",
-       "1642456104162744"
+       "1381715597095726",
+       "1840303343988634",
+       "1302346611958754",
+       "2284787195706926",
+       "2597091097460967"
       ],
-      "share": 0.15
+      "share": 0.0602
      },
      {
       "n": 7,
@@ -2853,7 +3001,7 @@
        "1690828056119849",
        "28942695338741891"
       ],
-      "share": 0.1167
+      "share": 0.0843
      }
     ]
    },
@@ -2944,23 +3092,34 @@
    "WW-c10": "Woman draws: second income from Rs 10,000",
    "WW-c11": "Sofa couple: monthly second income",
    "WW-c12": "First salary skit: mother invests",
-   "WW-c13": "Static: interest receipt",
-   "WW-c14": "Static: Bonds on Wint, huge 11%",
-   "WW-c15": "Static: desert card, 11.75%",
-   "WW-c16": "Static: Earn Monthly Interest over an 11% card",
-   "WW-c17": "Static: stickers, no rate",
-   "WW-c18": "Static: credited to your bank account",
-   "WW-c19": "Static: dark calendar with 11%",
-   "WW-c20": "Static: why bonds belong in your portfolio",
-   "WW-c21": "Static: you invest, you earn",
-   "WW-c22": "Static: 11% fixed, 3 months, stat row",
+   "WW-c13": "Static: interest receipt (first card only)",
+   "WW-c14": "Static: Bonds on Wint, huge 11% (first card only)",
+   "WW-c15": "Static: desert card, 11.75% (first card only)",
+   "WW-c16": "Static: Earn Monthly Interest over an 11% card (first card only)",
+   "WW-c17": "Static: stickers, no rate (first card only)",
+   "WW-c18": "Static: credited to your bank account (first card only)",
+   "WW-c19": "Static: dark calendar with 11% (first card only)",
+   "WW-c20": "Static: why bonds belong in your portfolio (first card only)",
+   "WW-c21": "Static: you invest, you earn (first card only)",
+   "WW-c22": "Static: 11% fixed, 3 months, stat row (first card only)",
    "WW-c23": "Desk explainer: second income from Rs 10,000 (man)",
    "WW-c24": "Railway platform: do not miss this train",
    "WW-c25": "Outdoor selfie: bonds do not lock your money",
    "WW-c26": "Outdoor selfie: why I tore my bond",
    "WW-c27": "Woman selfie: money attracts money",
    "WW-c28": "Man in a car: what to do with the money you earned",
-   "WW-c29": "Kiosk and park skit: directing for a living"
+   "WW-c29": "Kiosk and park skit: directing for a living",
+   "WW-c30": "Static: white card, \"EARN 11% FIXED RETURNS\" (first card only)",
+   "WW-c31": "Static: \"Earn Fixed Returns\" over a gradient 11% card (first card only)",
+   "WW-c32": "Static: \"Earn Monthly Interest\" over a red-orange card (first card only)",
+   "WW-c33": "Static: \"Monthly Interest is calling\" (first card only)",
+   "WW-c34": "Static: three term cards (first card only)",
+   "WW-c35": "Static: months of note stacks (first card only)",
+   "WW-c36": "Static: 3D green \"EARN MONTHLY INTEREST\" (first card only)",
+   "WW-c37": "Static: black card, \"EARN 11% FIXED RETURNS\" (first card only)",
+   "WW-c38": "Static: 11% carved in stone (first card only)",
+   "WW-c39": "Static: desktop pop-up window with 11% (first card only)",
+   "WW-c40": "Static: Get Monthly Payouts table (first card only)"
   }
  },
  "lean_rule": {
@@ -3078,8 +3237,9 @@
    "2026-12": 30
   },
   "B": {
-   "2026-05": 1,
-   "2026-10": 28,
+   "2026-05": 2,
+   "2026-09": 4,
+   "2026-10": 46,
    "2026-11": 1,
    "2026-12": 30
   }
@@ -3094,12 +3254,12 @@
    "images": 27
   },
   "B": {
-   "ads": 60,
-   "versions": 99,
+   "ads": 83,
+   "versions": 137,
    "video_ads": 49,
    "videos": 24,
-   "image_ads": 11,
-   "images": 11
+   "image_ads": 34,
+   "images": 27
   }
  },
  "clusters": {
@@ -3316,46 +3476,79 @@
   ],
   "B": [
    {
+    "from": "2026-09-16",
+    "to": "2026-09-17",
+    "n": 4,
+    "ad_ids": [
+     "1117161794302447",
+     "2031897274220305",
+     "1115593127819224",
+     "2578523755982480"
+    ],
+    "peak": [
+     "2026-09-16",
+     2
+    ],
+    "products": {
+     "bonds": 4
+    }
+   },
+   {
     "from": "2026-10-07",
     "to": "2026-10-08",
-    "n": 20,
+    "n": 30,
     "ad_ids": [
      "1010246932113130",
      "1042794292127507",
      "1078474831621182",
      "1102709929308735",
+     "1119086460654775",
      "1139217318446573",
      "1375574504560912",
+     "1408416960927836",
+     "1417419656412368",
+     "1475318671441666",
      "1574326737333320",
      "1577736273613796",
      "1637283661235770",
      "1653556886374383",
      "1768821550864003",
      "1819131125779645",
+     "1848886562781650",
      "1953272729391464",
+     "2119782825596262",
+     "2178201562726290",
      "2292299894864285",
+     "2365606494272012",
      "2556193758207208",
      "2603917993354573",
      "26996845726680317",
      "955959980393839",
+     "1381715597095726",
      "1642456104162744",
+     "1840303343988634",
      "2402074240326667"
     ],
     "peak": [
      "2026-10-07",
-     18
+     26
     ],
     "products": {
-     "bonds": 20
+     "bonds": 30
     }
    },
    {
     "from": "2026-10-12",
     "to": "2026-10-17",
-    "n": 8,
+    "n": 13,
     "ad_ids": [
      "1087294090969954",
      "1768735924383603",
+     "1843857206602403",
+     "2154558845942948",
+     "1400019195631049",
+     "1302346611958754",
+     "1379417083963336",
      "1065702466447240",
      "1608750657392609",
      "1868487757472978",
@@ -3364,11 +3557,28 @@
      "28133518736321882"
     ],
     "peak": [
-     "2026-10-15",
+     "2026-10-12",
      4
     ],
     "products": {
-     "bonds": 8
+     "bonds": 13
+    }
+   },
+   {
+    "from": "2026-10-24",
+    "to": "2026-10-24",
+    "n": 3,
+    "ad_ids": [
+     "1736715504082419",
+     "2284787195706926",
+     "2597091097460967"
+    ],
+    "peak": [
+     "2026-10-24",
+     3
+    ],
+    "products": {
+     "bonds": 3
     }
    },
    {
@@ -3449,8 +3659,8 @@
      "number_claim": 2
     },
     "image": {
-     "callout": 8,
-     "offer": 2,
+     "callout": 26,
+     "offer": 7,
      "question": 1
     }
    }
@@ -3464,8 +3674,8 @@
     "discount": 1
    },
    "B": {
-    "rate_return": 50,
-    "none": 10
+    "rate_return": 70,
+    "none": 13
    }
   },
   "angle": {
@@ -3477,12 +3687,12 @@
     "convenience_speed": 2
    },
    "B": {
-    "outcome": 25,
-    "feature": 11,
+    "outcome": 34,
+    "feature": 24,
     "convenience_speed": 8,
     "price_value": 8,
     "unclear": 7,
-    "trust_safety": 1
+    "trust_safety": 2
    }
   },
   "language": {
@@ -3491,8 +3701,8 @@
     "english": 34
    },
    "B": {
-    "hinglish": 41,
-    "english": 19
+    "english": 42,
+    "hinglish": 41
    }
   },
   "production": {
@@ -3506,9 +3716,10 @@
    },
    "B": {
     "phone_lofi": 40,
-    "designed_static": 11,
+    "designed_static": 33,
     "high_film": 6,
-    "animation_craft": 3
+    "animation_craft": 3,
+    "ai_or_stock": 1
    }
   },
   "face": {
@@ -3520,8 +3731,8 @@
     "customer": 3
    },
    "B": {
+    "none": 36,
     "presenter": 32,
-    "none": 13,
     "actor_model": 9,
     "customer": 4,
     "creator": 2
@@ -3532,7 +3743,7 @@
     "app": 100
    },
    "B": {
-    "app": 60
+    "app": 83
    }
   },
   "deadline": {
@@ -8955,7 +9166,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 2
+    "all": 2,
+    "meme": 1
    },
    "product_key": "bonds",
    "city": null
@@ -9488,7 +9700,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 13
+    "all": 13,
+    "meme": 7
    },
    "product_key": "bonds",
    "city": null
@@ -9588,7 +9801,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 15
+    "all": 15,
+    "meme": 2
    },
    "product_key": "bonds",
    "city": null
@@ -9687,7 +9901,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 17
+    "all": 17,
+    "meme": 11
    },
    "product_key": "bonds",
    "city": null
@@ -9835,7 +10050,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 20
+    "all": 20,
+    "meme": 12
    },
    "product_key": "bonds",
    "city": null
@@ -10084,7 +10300,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 25
+    "all": 25,
+    "meme": 19
    },
    "product_key": "bonds",
    "city": null
@@ -10181,7 +10398,8 @@
    "transcript": "",
    "asset": null,
    "sample_views": {
-    "all": 27
+    "all": 27,
+    "meme": 5
    },
    "product_key": "bonds",
    "city": null
@@ -11854,6 +12072,1134 @@
    "asset": "4499799726899001",
    "sample_views": {
     "video": 30
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1119086460654775": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "EARN 11% FIXED RETURNS",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c30",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A white square says Earn 11% Fixed Returns in huge green type above a black card repeating 11% and a 3 month maturity.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 67,
+   "versions": 2,
+   "start_date": "2026-10-07",
+   "link": "https://www.facebook.com/ads/library/?id=1119086460654775",
+   "still": "images/1119086460654775.jpg",
+   "hook_text": "EARN 11% FIXED RETURNS",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 3
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2031897274220305": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "EARN 11% FIXED RETURNS",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c30",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A white square says Earn 11% Fixed Returns in huge green type above a black card repeating 11% and a 3 month maturity.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 88,
+   "versions": 1,
+   "start_date": "2026-09-16",
+   "link": "https://www.facebook.com/ads/library/?id=2031897274220305",
+   "still": "images/2031897274220305.jpg",
+   "hook_text": "EARN 11% FIXED RETURNS",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 4
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2578523755982480": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "EARN MONTHLY INTEREST",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c16",
+    "product": "Bonds, monthly interest, 11% fixed",
+    "one_line": "A white square says Earn Monthly Interest in huge gradient type above a purple card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 87,
+   "versions": 1,
+   "start_date": "2026-09-17",
+   "link": "https://www.facebook.com/ads/library/?id=2578523755982480",
+   "still": "images/2578523755982480.jpg",
+   "hook_text": "EARN MONTHLY INTEREST",
+   "headline": "✅ Transparent Investing Always",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 6
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1117161794302447": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "11% FIXED RETURNS* p.a.",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c22",
+    "product": "Bonds, 11% fixed, 3 months",
+    "one_line": "A white square shows a huge 11% fixed returns figure on a brown card, a 3 Months pill, the words Earn Monthly Interest and a stat row.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [],
+    "human_checked": false
+   },
+   "days": 88,
+   "versions": 1,
+   "start_date": "2026-09-16",
+   "link": "https://www.facebook.com/ads/library/?id=1117161794302447",
+   "still": "images/1117161794302447.jpg",
+   "hook_text": "11% FIXED RETURNS* p.a.",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 8
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2154558845942948": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Monthly Interest",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c32",
+    "product": "Bonds, monthly interest, 11% fixed",
+    "one_line": "A tall white card says Earn Monthly Interest in huge black type above a red-orange card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 62,
+   "versions": 2,
+   "start_date": "2026-10-12",
+   "link": "https://www.facebook.com/ads/library/?id=2154558845942948",
+   "still": "images/2154558845942948.jpg",
+   "hook_text": "Earn Monthly Interest",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 9
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2365606494272012": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Monthly Interest",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c32",
+    "product": "Bonds, monthly interest, 11% fixed",
+    "one_line": "A tall white card says Earn Monthly Interest in huge black type above a red-orange card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 67,
+   "versions": 1,
+   "start_date": "2026-10-07",
+   "link": "https://www.facebook.com/ads/library/?id=2365606494272012",
+   "still": "images/2365606494272012.jpg",
+   "hook_text": "Earn Monthly Interest",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 10
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1400019195631049": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Monthly Interest",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c16",
+    "product": "Bonds, monthly interest, 11% fixed",
+    "one_line": "A white card says Earn Monthly Interest in huge black type above an orange card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 61,
+   "versions": 1,
+   "start_date": "2026-10-13",
+   "link": "https://www.facebook.com/ads/library/?id=1400019195631049",
+   "still": "images/1400019195631049.jpg",
+   "hook_text": "Earn Monthly Interest",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 13
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1115593127819224": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Monthly Interest",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c16",
+    "product": "Bonds, monthly interest, 11% fixed",
+    "one_line": "A white card says Earn Monthly Interest in huge black type above an orange card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 87,
+   "versions": 1,
+   "start_date": "2026-09-17",
+   "link": "https://www.facebook.com/ads/library/?id=1115593127819224",
+   "still": "images/1115593127819224.jpg",
+   "hook_text": "Earn Monthly Interest",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 14
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2284787195706926": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Fixed Returns",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c31",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A tall white card says Earn Fixed Returns in huge black type above an orange card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 50,
+   "versions": 5,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=2284787195706926",
+   "still": "images/2284787195706926.jpg",
+   "hook_text": "Earn Fixed Returns",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 15
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2597091097460967": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Fixed Returns",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c31",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A tall white card says Earn Fixed Returns in huge black type above an orange card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 50,
+   "versions": 1,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=2597091097460967",
+   "still": "images/2597091097460967.jpg",
+   "hook_text": "Earn Fixed Returns",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 16
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1475318671441666": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Monthly interest with bonds",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c35",
+    "product": "Bonds, monthly interest",
+    "one_line": "A white square says Earn Monthly interest with bonds above a row of green note stacks labelled June, July and August.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 67,
+   "versions": 2,
+   "start_date": "2026-10-07",
+   "link": "https://www.facebook.com/ads/library/?id=1475318671441666",
+   "still": "images/1475318671441666.jpg",
+   "hook_text": "Earn Monthly interest with bonds",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 17
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1843857206602403": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "EARN MONTHLY INTEREST",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c16",
+    "product": "Bonds, monthly interest, 11% fixed",
+    "one_line": "A white square says Earn Monthly Interest in huge gradient type above a purple card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 62,
+   "versions": 1,
+   "start_date": "2026-10-12",
+   "link": "https://www.facebook.com/ads/library/?id=1843857206602403",
+   "still": "images/1843857206602403.jpg",
+   "hook_text": "EARN MONTHLY INTEREST",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 18
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2178201562726290": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "EARN MONTHLY INTEREST",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c39",
+    "product": "Bonds, monthly interest, 11% fixed",
+    "one_line": "A blue-sky square says Earn Monthly Interest in white capitals above a desktop-style pop-up window showing 11% fixed returns and 3 months.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 67,
+   "versions": 1,
+   "start_date": "2026-10-07",
+   "link": "https://www.facebook.com/ads/library/?id=2178201562726290",
+   "still": "images/2178201562726290.jpg",
+   "hook_text": "EARN MONTHLY INTEREST",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 20
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1408416960927836": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Monthly Interest is calling",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c33",
+    "product": "Bonds, monthly interest, Rs 10,000 start",
+    "one_line": "A green card styled as an incoming call says Monthly Interest is calling over a stack of notes, with an Invest slider and three trust stats.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook",
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 67,
+   "versions": 1,
+   "start_date": "2026-10-07",
+   "link": "https://www.facebook.com/ads/library/?id=1408416960927836",
+   "still": "images/1408416960927836.jpg",
+   "hook_text": "Monthly Interest is calling",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 21
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1381715597095726": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Fixed Returns",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c31",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A landscape white card says Earn Fixed Returns in huge black type beside an orange card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 66,
+   "versions": 1,
+   "start_date": "2026-10-08",
+   "link": "https://www.facebook.com/ads/library/?id=1381715597095726",
+   "still": "images/1381715597095726.jpg",
+   "hook_text": "Earn Fixed Returns",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 22
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1840303343988634": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Fixed Returns",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c31",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A tall white card says Earn Fixed Returns in huge black type above a blue card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 66,
+   "versions": 3,
+   "start_date": "2026-10-08",
+   "link": "https://www.facebook.com/ads/library/?id=1840303343988634",
+   "still": "images/1840303343988634.jpg",
+   "hook_text": "Earn Fixed Returns",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 23
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "950483237878001": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "GET MONTHLY PAYOUTS",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c40",
+    "product": "Bonds, monthly payout, sell anytime, AA-",
+    "one_line": "A tall white card says Get Monthly Payouts above a table: 11% fixed, Sell Anytime, monthly payout, Rs 10,000 minimum, AA- rating.",
+    "script_twin": null,
+    "offer_also": [
+     "other"
+    ],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 212,
+   "versions": 1,
+   "start_date": "2026-05-15",
+   "link": "https://www.facebook.com/ads/library/?id=950483237878001",
+   "still": "images/950483237878001.jpg",
+   "hook_text": "GET MONTHLY PAYOUTS",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 24
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1417419656412368": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn MONTHLY INTEREST",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c34",
+    "product": "Bonds, monthly interest, 3, 6, 12 months",
+    "one_line": "A white square says Earn Monthly Interest in huge crimson type above three fanned cards for 3, 6 and 12 months, only the first showing 11%.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 67,
+   "versions": 1,
+   "start_date": "2026-10-07",
+   "link": "https://www.facebook.com/ads/library/?id=1417419656412368",
+   "still": "images/1417419656412368.jpg",
+   "hook_text": "Earn MONTHLY INTEREST",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 25
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "2119782825596262": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "11% FIXED RETURNS",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "trust_safety",
+    "language": "english",
+    "production": "ai_or_stock",
+    "concept_id": "WW-c38",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A misty gorge holds a stone block with 11% FIXED RETURNS carved into it, with a shorter risk disclaimer than the other cards.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "production",
+     "angle"
+    ],
+    "human_checked": false
+   },
+   "days": 67,
+   "versions": 1,
+   "start_date": "2026-10-07",
+   "link": "https://www.facebook.com/ads/library/?id=2119782825596262",
+   "still": "images/2119782825596262.jpg",
+   "hook_text": "11% FIXED RETURNS",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 26
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1302346611958754": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "Earn Fixed Returns",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c31",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A white square says Earn Fixed Returns in huge black type above a blue card showing 11% fixed returns and 3 months maturity.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row",
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 60,
+   "versions": 3,
+   "start_date": "2026-10-14",
+   "link": "https://www.facebook.com/ads/library/?id=1302346611958754",
+   "still": "images/1302346611958754.jpg",
+   "hook_text": "Earn Fixed Returns",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 27
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1736715504082419": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "EARN MONTHLY INTEREST",
+    "offer": "none",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c36",
+    "product": "Bonds, monthly interest",
+    "one_line": "A white tall card says EARN MONTHLY INTEREST in heavy green 3D outlined capitals with \"with BONDS on Wint\" beneath.",
+    "script_twin": null,
+    "offer_also": []
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "offer"
+    ],
+    "human_checked": false
+   },
+   "days": 50,
+   "versions": 4,
+   "start_date": "2026-10-24",
+   "link": "https://www.facebook.com/ads/library/?id=1736715504082419",
+   "still": "images/1736715504082419.jpg",
+   "hook_text": "EARN MONTHLY INTEREST",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 28
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1848886562781650": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I1",
+   "tags": {
+    "row": "I1",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "EARN 11% FIXED RETURNS",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c37",
+    "product": "Bonds, 11% fixed returns",
+    "one_line": "A black tall card says Earn 11% Fixed Returns in green and silver above a glowing green glass card with a cropped 11%.",
+    "script_twin": null,
+    "offer_also": [],
+    "ad_text_missing": true
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "hook"
+    ],
+    "human_checked": false
+   },
+   "days": 67,
+   "versions": 1,
+   "start_date": "2026-10-07",
+   "link": "https://www.facebook.com/ads/library/?id=1848886562781650",
+   "still": "images/1848886562781650.jpg",
+   "hook_text": "EARN 11% FIXED RETURNS",
+   "headline": "",
+   "body": "(catalogue field left unfilled, no ad text)",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 29
+   },
+   "product_key": "bonds",
+   "city": null
+  },
+  "1379417083963336": {
+   "brand": "B",
+   "medium": "image",
+   "row": "I2",
+   "tags": {
+    "row": "I2",
+    "face": "none",
+    "founder_evidence": "",
+    "hook": "callout",
+    "hook_text": "GET MONTHLY INTEREST",
+    "offer": "rate_return",
+    "deadline": false,
+    "angle": "feature",
+    "language": "english",
+    "production": "designed_static",
+    "concept_id": "WW-c15",
+    "product": "Bonds, monthly interest, 11.75% fixed",
+    "one_line": "A peach desert card says Get Monthly Interest, start with Rs 10,000, above a tilted card showing 11.75% p.a. on a 14 month A- bond.",
+    "script_twin": null,
+    "offer_also": [
+     "other"
+    ]
+   },
+   "tagging": {
+    "model": "sonnet",
+    "unsure": [
+     "row"
+    ],
+    "human_checked": false
+   },
+   "days": 60,
+   "versions": 2,
+   "start_date": "2026-10-14",
+   "link": "https://www.facebook.com/ads/library/?id=1379417083963336",
+   "still": "images/1379417083963336.jpg",
+   "hook_text": "GET MONTHLY INTEREST",
+   "headline": "✅ 3L+ trusted investors.",
+   "body": "Start your monthly interest today with bonds. No lock-in. Invest now.",
+   "link_description": "",
+   "cta": "Install now",
+   "destination": "app",
+   "campaign_tag": null,
+   "transcript": "",
+   "asset": null,
+   "sample_views": {
+    "meme": 30
    },
    "product_key": "bonds",
    "city": null

@@ -15,6 +15,17 @@ Citizen rate, which the RD page lists as "Coming soon"; one film claims "30-40% 
 new film that shows 8.50% calls it a Senior Citizen rate in the small print (30 of 100 ads now); the 5 s RD card is
 silent. Stable Money's first Stop or fix now leads on the ceiling; the withdraw fix counts the skit (seven RD films); the
 contradictions fold the deposit-cover item into the bonds item to stay at five.
+13 Dec, 83 Wint Wealth ads: 23 image ads (WW-c30 to c40 and six more on c15, c16, c22; started 15 May and 16 Sep to 24 Oct)
+read 13 Dec from its image-and-meme view sorted by lowest impressions. Each is dynamic creative with 3 or 4 cards and only
+the first card was saved, so every image count and description says "first cards". Re-read against them: the image family
+(34 ads) now outscores second income, but only through the 23 cards from a view of the ads Wint Wealth shows least, so
+Wint Wealth's Focus stays on second income (its highest-scoring film series) and says why; "the longest-running bond ad
+in either sample" (Papa's 200 days) and "your longest-running ad" (the creator, 193) fell to the 212-day Sell Anytime
+table card, so both say films; Monthly Interest and Sell Anytime fixes count the new cards; the minimum item now says
+the site disagrees with itself (title ₹1,000, FAQ ₹10,000); a contradiction adds the stone card's dropped "not
+guaranteed or assured" sentence, the Navi Bond at 6 months and AA- against 3 months and A, and 11.75% on a 14-month
+A- bond. Image claims are set side by side with Stable Money's 32 image ads only where fair (how each states its rate
+and where the condition sits), never rate against rate.
 Usage: python3 make_persp.py <out perspectives.json>"""
 import json
 import sys
@@ -91,7 +102,7 @@ A_SCRIPTS = [
     {
         "title": "Papa Explaining, bond episode: \"bech na paaye toh?\"",
         "persona": "The 25 to 35 year old son or daughter who handles the family's money questions and asks a parent what a bond really is.",
-        "why": "Papa Explaining is 7 of your 100 ads across bonds, FDs and RD; its bond film has run 200 days, the longest-running bond ad in either sample. Its son already asks \"bonds mein paise atak to nahi jaate?\"",
+        "why": "Papa Explaining is 7 of your 100 ads across bonds, FDs and RD; its bond film has run 200 days, longer than any bond film in either sample (only one Wint Wealth image card, 212 days, has run longer). Its son already asks \"bonds mein paise atak to nahi jaate?\"",
         "evidence_ads": ["1359085176241049", "1690045142234207", "2029258324332952"],
         "format": "Scene or story, vertical 9:16, same cast and set, title card \"Papa Explaining\"",
         "length": "45 seconds",
@@ -123,7 +134,7 @@ A_SCRIPTS = [
     {
         "title": "Answer \"second income\": one bond's payout dates, read off the app",
         "persona": "Salaried, 26 to 40, who has seen Wint Wealth's \"second source of income\" ads and wants to know what lands in the account, and when.",
-        "why": "Second income carries 20 of Wint Wealth's 60 ads in seven ideas; its lead script (10 ads, a woman and from 9 Dec a man, line for line) opens \"10,000 rs se kaise second source of income banate [?] hain?\" None of your 11 bond ads promises a second income.",
+        "why": "Second income carries 20 of Wint Wealth's 83 ads in seven ideas; its lead script (10 ads, a woman and from 9 Dec a man, line for line) opens \"10,000 rs se kaise second source of income banate [?] hain?\" None of your 11 bond ads promises a second income.",
         "evidence_ads": ["1608750657392609", "2928029234264890", "1953272729391464"],
         "format": "Person to camera holding the phone to the lens, vertical, captions",
         "length": "40 seconds",
@@ -218,7 +229,7 @@ B_SCRIPTS = [
     {
         "title": "Second-income script, third take: one bond on screen, the catch said aloud",
         "persona": "Salaried, 26 to 40, wants a side income without trading, has heard of bonds but not bought one.",
-        "why": "Second income is your highest-scoring series (20 of your 60 ads). Its Rs 10,000 script runs in two voices: a woman drawing (6 ads, 11 versions) and from 9 Dec a man at a desk (4 ads), whose take shows no bond and says \"woh bhi wapas milta hai\" over a \"not guaranteed\" banner. Stable Money's idle-money script has three performers.",
+        "why": "Second income is your highest-scoring film series (20 of your 83 ads). Its Rs 10,000 script runs in two voices: a woman drawing (6 ads, 11 versions) and from 9 Dec a man at a desk (4 ads), whose take shows no bond and says \"woh bhi wapas milta hai\" over a \"not guaranteed\" banner. Stable Money's idle-money script has three performers.",
         "evidence_ads": ["1608750657392609", "2928029234264890", "29645655915093002"],
         "format": "Person to camera with a notebook, phone, vertical (your workhorse format)",
         "length": "45 seconds",
@@ -244,13 +255,13 @@ B_SCRIPTS = [
             S("35-40 s", "Risk bhi samjho: company late kar sakti hai, aur beech mein bechna ho toh buyer chahiye.", "Caption: \"Credit risk | Sale subject to a buyer\"."),
             S("40-45 s", "Wint Wealth download karo. " + DISC, "End card, disclaimer, SEBI strip."),
         ],
-        "on_screen": "The tenure, payout schedule and minimum must be the same in voice, app screen and end card; no \"3 Month\" card over a longer bond. Say the minimum the app shows for that bond: your site says \"Start with just ₹1,000\", the script says ₹10,000.",
+        "on_screen": "The tenure, payout schedule and minimum must be the same in voice, app screen and end card; no \"3 Month\" card over a longer bond. Say the minimum the app shows for that bond: the script and your site's FAQ say ₹10,000, your site's title \"Start with just ₹1,000\".",
         "end_card": "One bond: rate, tenure and payout schedule as on the app that day; minimum; risk line; broker strip.",
     },
     {
         "title": "A parent and an adult child on bonds, every episode the same pair",
         "persona": "The young professional who helps a parent move savings, and the parent who saved all their life in FDs.",
-        "why": "Stable Money's Papa Explaining runs 7 of its 100 ads across three products; its bond film has run 200 days, longer than any of yours (193). Your first-salary skit already has a son help his mother invest; it runs once.",
+        "why": "Stable Money's Papa Explaining runs 7 of its 100 ads across three products; its bond film has run 200 days, longer than any of your films (193; one image card of yours has run 212). Your first-salary skit already has a son help his mother invest; it runs once.",
         "evidence_ads": ["1359085176241049", "2029258324332952", "2292299894864285"],
         "format": "Scene or story, vertical, one fixed pair and one set, a title card that repeats every episode",
         "length": "45 seconds",
@@ -280,7 +291,7 @@ B_SCRIPTS = [
     {
         "title": "Creator first person: \"I buy bonds on Wint Wealth, and here is who should not\"",
         "persona": "25 to 35, follows finance creators, distrusts paid posts, wants to hear the catch.",
-        "why": "Your creator's \"first paid post\" has run 193 days, your longest-running ad, and a creator skit carries the second-income promise. Stable Money names or credits no creator in 100 ads.",
+        "why": "Your creator's \"first paid post\" has run 193 days, your longest-running film, and a creator skit carries the second-income promise. Stable Money names or credits no creator in 100 ads.",
         "evidence_ads": ["1452959666055721", "1953272729391464"],
         "format": "Creator to camera in their own setting, \"#ad\" and partnership label, vertical",
         "length": "45 seconds",
@@ -395,11 +406,20 @@ SELL = ["2928029234264890", "2409958773095222", "29645655915093002", "3340963756
         "2106648713389088", "2259099091689631", "2097764487547944", "1681935813433146",
         "2707367999779364", "2461878131218956", "1116168614815630", "1472340687800411",
         "3340406486142467", "2185315722062261", "1192262223238986", "1867593614550948"]
+# 13 Dec: the image card that puts "Sell Anytime" in a table (c40, started 15 May), buyer line in its smallest type.
+SELL_IMG = "950483237878001"
+# 13 Dec: image ads whose main area says Monthly Interest or Monthly Payouts (23 of 34, first cards), receipt card first.
+MONTHLY_IMG = ["1078474831621182", "950483237878001", "1379417083963336", "1375574504560912", "1819131125779645",
+               "1637283661235770", "1768821550864003", "955959980393839", "1642456104162744", "1653556886374383",
+               "2603917993354573", "2578523755982480", "1117161794302447", "2154558845942948", "2365606494272012",
+               "1400019195631049", "1115593127819224", "1475318671441666", "1843857206602403", "2178201562726290",
+               "1408416960927836", "1417419656412368", "1736715504082419"]
+STONE = "2119782825596262"
 MONEYBACK = ["2928029234264890", "2409958773095222", "29645655915093002", "3340963756109879"]
 
 persp = {
     "A": {
-        "verdict": "On bonds, Wint Wealth runs 11 of its 60 ads as images; you run none of 11. Your edge: one idle-money script carries 8 of your 11 bond ads.",
+        "verdict": "Bonds: Wint Wealth runs 34 of 83 ads as image cards (first cards only); you, none of 11. Your edge: one idle-money script carries 8 of your 11 bond ads.",
         "plan": {
             "focus": {"title": "Shoot a fourth take of your idle-money bond script, led by 9 to 12%.",
                       "why": "8 of your 11 bond ads use this one script, three performers since 5 Aug. The 9 Dec take says \"up to 12%\" aloud; its own strip says 9-12%.",
@@ -407,17 +427,17 @@ persp = {
                       "first_test": "Same script, new presenter, 45 s: say \"9 se 12 percent tak\" with tenure, and that a sale needs a buyer.",
                       "script": 1},
             "start": [
-                {"title": "Answer Wint Wealth's Monthly Interest cards with bond image ads.",
-                 "why": "9 of its 11 image ads say Monthly Interest; its 30 ads ranked highest by impressions include 11 images. You run 32 image ads for the card, FDs and RD; none sells bonds.",
-                 "basis": "series:B:Earn Monthly Interest image set", "evidence": "strong", "effort": "Low",
+                {"title": "Answer Wint Wealth's 11% cards with bond image ads.",
+                 "why": "11 of its 30 ads ranked highest by impressions (19 Nov) are image cards; all 34 of its image ads share one 11% card template (first cards only). None of your 32 image ads sells bonds.",
+                 "basis": "series:B:Image card family, one template", "evidence": "strong", "effort": "Low",
                  "first_test": "Three cards in your FD picture style: payout schedule as the largest text, 9-12% with tenure, broker line at the foot."},
                 {"title": "Shoot a Papa Explaining bond episode on the buyer question.",
-                 "why": "Its bond film has run 200 days in 2 ads, the longest-running bond ad in either sample (Wint Wealth's longest: 193). The series is 7 of your 100 ads.",
+                 "why": "Its bond film has run 200 days in 2 ads, longer than any bond film in either sample (Wint Wealth's longest film: 193 days). The series is 7 of your 100 ads.",
                  "basis": "idea:A:SM-c14", "evidence": "strong", "effort": "Medium",
                  "first_test": "45 s episode: the son asks \"bech na paaye toh?\"; Papa explains the buyer rule and maturity.",
                  "script": 2},
                 {"title": "Answer second income with one bond's payout dates.",
-                 "why": "Second income carries 20 of Wint Wealth's 60 ads in seven ideas, and since 9 Dec its script has two presenters; none of your 11 bond ads promises it.",
+                 "why": "Second income carries 20 of Wint Wealth's 83 ads in seven ideas, and since 9 Dec its script has two presenters; none of your 11 bond ads promises it.",
                  "basis": "series:B:Second source of income", "evidence": "strong", "effort": "Low",
                  "first_test": "Presenter holds the app to camera: one bond's payout dates, tenure and rate, 40 s, Hinglish.",
                  "script": 3},
@@ -433,31 +453,31 @@ persp = {
                  "first_test": "Re-voice the seven lines: \"7 din baad kabhi bhi nikaal sakte ho, penalty ke saath\"; keep the small print."},
             ],
         },
-        "workhorse_read": "You spread 100 ads over 68 ideas and lean on series: RD as the SIP of FDs (16 ads), Papa Explaining (7) and the idle-money bond script (8); four FD presenters, each with his own script, tell people to compare rates first. Your largest product is the FD-backed card (33 of 100), which Wint Wealth does not sell. Wint Wealth leans on one promise: second income carries 20 of its 60, its Rs 10,000 script 10 in two voices.",
-        "now_read": "Your 30 December films (1 to 10 Dec): 13 RD, 8 card, 6 FD and 3 a new idle-money bond take; your 29 image ads read 12 Dec started 13 Jul to 18 Nov, none for bonds; 8 films read 13 Dec from the view of fewest impressions (6 FD, 2 RD, 13 Oct to 27 Nov) put the FD rate at 8.3% or 8.5%. Wint Wealth started 30 of its 60 on 9 to 11 Dec, all bond videos: a man re-tells its Rs 10,000 script, and 23 end on a \"Sell Anytime\" button.",
+        "workhorse_read": "You spread 100 ads over 68 ideas and lean on series: RD as the SIP of FDs (16 ads), Papa Explaining (7) and the idle-money bond script (8); four FD presenters, each with his own script, tell people to compare rates first. Your largest product is the FD-backed card (33 of 100), which Wint Wealth does not sell. Wint Wealth's highest-scoring series is one 11% image card template (all 34 image ads, first cards only), but 23 of them come from a view of the ads it shows least; among films it leans on second income, 20 of its 83 ads, its Rs 10,000 script 10 in two voices.",
+        "now_read": "Your 30 December films (1 to 10 Dec): 13 RD, 8 card, 6 FD and 3 a new idle-money bond take; your 29 image ads read 12 Dec started 13 Jul to 18 Nov, none for bonds; 8 films read 13 Dec from the view of fewest impressions (6 FD, 2 RD, 13 Oct to 27 Nov) put the FD rate at 8.3% or 8.5%. Wint Wealth started 30 of its 83 on 9 to 11 Dec, all bond videos: a man re-tells its Rs 10,000 script, and 23 end on a \"Sell Anytime\" button. Its 23 image cards read 13 Dec (from the view of fewest impressions) started 15 May and 16 Sep to 24 Oct; none is recent.",
         "india_read": [
-            "Language: video, you speak Hinglish in 66 of 68 (one English voice-over, one silent English card) and Wint Wealth in 41 of 49 (8 in English); image, all 32 of yours and all 11 of its are in English.",
-            "Timing: Wint Wealth started 20 of its 60 on 7 and 8 Oct 2026, a month before Diwali (8 Nov), and 30 on 9 to 11 Dec; you started 37 on 13 Oct to 5 Nov (23 films, 14 image ads), and only one, the RD skit of 3 Nov, names the Diwali sale; then 30 films on 1 to 10 Dec; your oldest two started 4 May.",
+            "Language: video, you speak Hinglish in 66 of 68 (one English voice-over, one silent English card) and Wint Wealth in 41 of 49 (8 in English); image, all 32 of yours and all 34 of its (first cards) are in English.",
+            "Timing: Wint Wealth started 30 of its 83 on 7 and 8 Oct 2026 (21 image ads, 9 films), a month before Diwali (8 Nov), 16 on 12 to 24 Oct and 30 on 9 to 11 Dec; you started 37 on 13 Oct to 5 Nov (23 films, 14 image ads), and only one, the RD skit of 3 Nov, names the Diwali sale; then 30 films on 1 to 10 Dec; your oldest two started 4 May.",
             "Destination: every sampled ad of both brands opens an app store listing (Google Play or the App Store); none uses a web page, WhatsApp or a form.",
         ],
         "scripts": A_SCRIPTS,
     },
     "B": {
-        "verdict": "On bonds, your edge is images: 11 of your 60 ads, Stable Money none of 11. Your gap: its Papa Explaining series, 7 of 100 ads.",
+        "verdict": "Bonds: your edge is image cards, 34 of your 83 ads (first cards only); Stable Money runs none of 11. Your gap: its Papa Explaining series, 7 of 100 ads.",
         "plan": {
             "focus": {"title": "Give your second-income script a third take, one bond on screen.",
-                      "why": "Second income is your highest-scoring series: 20 of 60 ads. Its script runs in two voices; the man's take (4 ads, from 9 Dec) shows no bond and says the money comes back over a \"not guaranteed\" banner.",
+                      "why": "Second income, 20 of your 83 ads, is your highest-scoring film series; your image cards outscore it only through 23 from a fewest-impressions view. The man's take shows no bond and says the money comes back.",
                       "basis": "series:B:Second source of income", "evidence": "strong", "effort": "Low",
                       "first_test": "Same script, third presenter, 45 s: one bond's tenure and payout dates on screen; \"paisa wapas, agar company pay kare\".",
                       "script": 1},
             "start": [
                 {"title": "Answer Papa Explaining with a parent-and-child series.",
-                 "why": "Papa Explaining is 7 of Stable Money's 100 ads across three products; its bond film has run 200 days, longer than any of yours. Your first-salary skit runs once.",
+                 "why": "Papa Explaining is 7 of Stable Money's 100 ads across three products; its bond film has run 200 days, longer than any of your films. Your first-salary skit runs once.",
                  "basis": "series:A:Papa Explaining", "evidence": "strong", "effort": "Medium",
                  "first_test": "Two 45 s episodes, one parent and one adult child: \"bond hota kya hai\" and \"paisa atak toh nahi jaayega\".",
                  "script": 2},
                 {"title": "Add a creator \"who should not buy\" episode.",
-                 "why": "Your creator's first paid post has run 193 days, your longest-running ad; Stable Money names or credits no creator in 100 ads.",
+                 "why": "Your creator's first paid post has run 193 days, your longest-running film; Stable Money names or credits no creator in 100 ads.",
                  "basis": "idea:B:WW-c08", "evidence": "moderate", "effort": "Low",
                  "first_test": "Same creator, 45 s: who should not buy a bond, then one bond on his own screen.",
                  "script": 3},
@@ -468,21 +488,21 @@ persp = {
                  "script": 4},
             ],
             "stop": [
-                {"title": "Stop promising monthly interest over a 3-month card.",
-                 "why": "9 of your 11 image ads say Monthly Interest over a card or foot line that says 3 months; one app screen shows \"Interest Quarterly\"; other cards and screens show 6, 18 and 20 months.",
-                 "basis": "ads:1078474831621182,1637283661235770,1768821550864003,955959980393839,2292299894864285", "effort": "Low",
+                {"title": "Say \"monthly\" only over a bond that pays monthly.",
+                 "why": "23 of your 34 image ads (first cards) say Monthly Interest or Monthly Payouts; 19 of their foot lines name a 3-month bond, four 6, 12 or 14 months. One app screen shows \"Interest Quarterly\".",
+                 "basis": "ads:" + ",".join(MONTHLY_IMG + ["2292299894864285"]), "effort": "Low",
                  "first_test": "One card per bond: payout schedule, tenure and rate exactly as that bond's page shows them."},
                 {"title": "Put the buyer rule beside every \"Sell Anytime\" button.",
-                 "why": "23 of your 30 December ads end on a \"Sell Anytime\" button and 15 of their texts say \"No lock-in\"; the print on the same card says a sale needs a buyer.",
-                 "basis": "ads:" + ",".join(SELL), "effort": "Low",
+                 "why": "23 of your 30 December films end on a \"Sell Anytime\" button, and an image card puts it in a table; 40 ad texts say \"No lock-in\". Each card's small print says a sale needs a buyer.",
+                 "basis": "ads:" + ",".join(SELL + [SELL_IMG]), "effort": "Low",
                  "first_test": "Re-cut the end card: \"Sell Anytime, buyer milne par\" on the button line, and say it once in the voice."},
             ],
         },
-        "workhorse_read": "You lean on one promise: second income carries 20 of your 60 ads in seven ideas, its Rs 10,000 script 10 in two voices. Stable Money spreads 100 ads over 68 ideas and leans on series: RD as the SIP of FDs, Papa Explaining and its idle-money bond script; its largest product is an FD-backed card (33 of 100), which you do not sell.",
-        "now_read": "You started 30 of your 60 on 9 to 11 Dec, all video: four new ideas run as two uploads of identical footage, and a 6-ad director skit shows no rate, end card or SEBI strip. Stable Money started 30 films on 1 to 10 Dec; its 29 image ads read 12 Dec (13 Jul to 18 Nov) and 8 films read 13 Dec (13 Oct to 27 Nov) sell the card, FDs and RD, none bonds.",
+        "workhorse_read": "Your highest-scoring series is one 11% image card template, all 34 image ads (first cards only), but it ranks first only through 23 cards from a view of the ads you show least; among films you lean on second income, 20 of your 83 ads in seven ideas, its Rs 10,000 script 10 in two voices. Stable Money spreads 100 ads over 68 ideas and leans on series: RD as the SIP of FDs, Papa Explaining and its idle-money bond script; its largest product is an FD-backed card (33 of 100), which you do not sell.",
+        "now_read": "Your 23 image cards read 13 Dec started 15 May and 16 Sep to 24 Oct (none recent). You started 30 of your 83 on 9 to 11 Dec, all video: four new ideas run as two uploads of identical footage, and a 6-ad director skit shows no rate, end card or SEBI strip. Stable Money started 30 films on 1 to 10 Dec; its 29 image ads read 12 Dec (13 Jul to 18 Nov) and 8 films read 13 Dec (13 Oct to 27 Nov) sell the card, FDs and RD, none bonds.",
         "india_read": [
-            "Language: video, you speak Hinglish in 41 of 49 (8 in English) and Stable Money in 66 of 68 (one English voice-over, one silent English card); image, all 11 of yours and all 32 of its are in English.",
-            "Timing: you started 20 of your 60 on 7 and 8 Oct 2026, a month before Diwali (8 Nov), and 30 on 9 to 11 Dec; Stable Money started 37 on 13 Oct to 5 Nov (23 films, 14 image ads; only its RD skit of 3 Nov names the Diwali sale) and 30 films on 1 to 10 Dec.",
+            "Language: video, you speak Hinglish in 41 of 49 (8 in English) and Stable Money in 66 of 68 (one English voice-over, one silent English card); image, all 34 of yours (first cards) and all 32 of its are in English.",
+            "Timing: you started 30 of your 83 on 7 and 8 Oct 2026 (21 image ads, 9 films), a month before Diwali (8 Nov), 16 on 12 to 24 Oct and 30 on 9 to 11 Dec; Stable Money started 37 on 13 Oct to 5 Nov (23 films, 14 image ads; only its RD skit of 3 Nov names the Diwali sale) and 30 films on 1 to 10 Dec.",
             "Destination: every sampled ad of both brands opens an app store listing (Google Play or the App Store); none uses a web page, WhatsApp or a form.",
         ],
         "scripts": B_SCRIPTS,
@@ -490,13 +510,13 @@ persp = {
     "extras": {
         "source": ("Read from each brand's ad text, transcripts, frames and end-card small print (research/<brand>/concepts.md and the breakdowns), "
                    "and from each website, re-read 11, 12 and 13 Dec 2026 (the card page's benefits picture included). 100 Stable Money ads "
-                   "(30 films started 1 to 10 Dec, 29 image ads read 12 Dec, 8 films read 13 Dec) against 60 Wint Wealth ads (30 of them started 9 to 11 Dec); "
+                   "(30 films started 1 to 10 Dec, 29 image ads read 12 Dec, 8 films read 13 Dec) against 83 Wint Wealth ads (30 started 9 to 11 Dec; 23 image ads read 13 Dec, first cards only); "
                    "read shares, not counts."),
         "product_mix": {
             "A": {"items": [["FD-backed credit card", 33], ["Fixed deposits", 31], ["Recurring deposit (RD)", 25], ["Bonds", 11]],
                   "note": "The card is the largest product in the sample, 33 of 100 (14 videos, 19 image ads); Wint Wealth sells no card, so it is not compared, only shown. Of the 29 image ads read 12 Dec, 16 sell the card, 8 FDs and 5 the RD; of the 30 December films, 13 the RD, 8 the card, 6 FDs and 3 bonds; of the 8 films read 13 Dec, 6 FDs and 2 the RD."},
-            "B": {"items": [["Bonds", 60]],
-                  "note": "Every ad sells bonds in the app; 20 frame them as second income on video and 11 as Earn Monthly Interest image ads. The 6 director-skit ads name no product; bonds are Wint Wealth's only product, so they count here."},
+            "B": {"items": [["Bonds", 83]],
+                  "note": "Every ad sells bonds in the app: 49 films (20 framed as second income) and 34 image ads on one 11% card template. Each image ad is dynamic creative with 3 or 4 cards and only the first card was saved, so image counts and descriptions are first cards only (27 distinct). Image claims side by side: 27 of its 34 lead on 11% or 11.75%, each tied in the foot line to one named bond (30 on a 3-month Navi Bond rated A); 14 of Stable Money's 32 lead on a rate, and on 9 the small print makes 8.50% a Senior Citizen rate. Both keep the condition in the small print; bonds and deposits differ, so the rates themselves are not compared. The 6 director-skit ads name no product; bonds are Wint Wealth's only product, so they count here."},
         },
         "contradictions": {
             "A": [
@@ -512,16 +532,16 @@ persp = {
                  "ads": ["1183267224436441", "1094477860035639", "1359085176241049", "2326904344601231"]},
             ],
             "B": [
-                {"text": "Sell any time: 23 of the 30 December ads end on a \"Sell Anytime\" button (one card: \"Need money back? Sell Anytime\") and 25 ad texts say \"No lock-in\"; the print on that end card and the site say a sale is \"subject to availability of buyer\". An older film says \"No questions asked\".",
-                 "ads": ["1632922038037727", "2928029234264890", "2556193758207208"]},
-                {"text": "Money back: the man re-telling the Rs 10,000 script says \"woh bhi wapas milta hai\" (the money you put in comes back) while a banner in the same frame reads \"*Fixed returns are not guaranteed or assured.\"",
-                 "ads": MONEYBACK},
+                {"text": "Sell any time: 23 of the 30 December films end on a \"Sell Anytime\" button (one card: \"Need money back? Sell Anytime\"), an image card started 15 May puts \"Sell Anytime\" in a table with the buyer line beneath it in its smallest type, and 40 ad texts say \"No lock-in\"; that print and the site say a sale is \"subject to availability of buyer\". An older film says \"No questions asked\".",
+                 "ads": [SELL_IMG, "1632922038037727", "2928029234264890", "2556193758207208"]},
+                {"text": "Guarantee wording: the man re-telling the Rs 10,000 script says \"woh bhi wapas milta hai\" (the money you put in comes back) under a banner reading \"*Fixed returns are not guaranteed or assured.\" An image card carves \"11% FIXED RETURNS\" in stone, and its disclaimer drops the sentence \"Fixed returns do not constitute guaranteed or assured returns\", which the site and the 22 other image cards read 13 Dec keep (first cards).",
+                 "ads": MONEYBACK + [STONE]},
                 {"text": "Secured: the man-in-a-car film and the money-attracts-money film say the bonds are asset backed, \"So yes, secured\" (8 ads); the man-in-a-car film's own ad text says \"Secured bonds are not risk-free\" and warns of \"delays or loss of capital\", and the other ends on a read-out of credit, market and default risk.",
                  "ads": ["3340406486142467", "2106648713389088", "2185315722062261"]},
-                {"text": "Minimum: 22 video ads say Rs 10,000 (the Rs 10,000 script in both voices, the railway film with app cards \"Min. ₹10k\", the money-attracts-money and man-in-a-car films); one older film says \"sirf 1000 rupay\" over a list showing \"Min. 10k\"; the site says \"Start with just ₹1,000\".",
-                 "ads": ["2707367999779364", "3340406486142467", "1577736273613796"]},
-                {"text": "Tenure, payout and rate: \"Monthly Interest\" on nine image ads over a 3-month card; screens and cards show 6, 18 and 20 months and \"Interest Quarterly\"; 11%, 11.75%, \"up to 11%\" and, as the reading hears it, \"10% [?]\" against 9 to 12% in the print.",
-                 "ads": ["1375574504560912", "2292299894864285", "1078474831621182"]},
+                {"text": "Minimum: 22 video ads and 7 image cards say Rs 10,000; one older film says \"sirf 1000 rupay\" over a list showing \"Min. 10k\". The site disagrees with itself: its title and headline strip say \"Start with just ₹1,000\", its FAQ (13 Dec) \"as low as ₹10,000\", so the ads match the FAQ and not the title.",
+                 "ads": ["2707367999779364", "1379417083963336", "950483237878001", "1577736273613796"]},
+                {"text": "Bond, tenure and rate: 30 of the 32 image cards naming a Navi Bond say 3 months and an A rating, one says 6 months and A, and the Sell Anytime table says 6 months and AA-. One card offers 11.75% on a 14-month Midland Bond rated A-. 23 image cards say Monthly Interest or Payouts over these terms; app screens show 18 and 20 months and \"Interest Quarterly\"; the print says 9 to 12% (first cards).",
+                 "ads": ["950483237878001", "1379417083963336", "1819131125779645", "2292299894864285"]},
             ],
         },
     },

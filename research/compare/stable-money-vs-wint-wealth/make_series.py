@@ -6,6 +6,10 @@ the product row) and "A trip as the saving goal" (five films across the card and
 count the card film's six ads as a re-cut for a second product). Both are named in the text instead.
 13 Dec 2026 (100 Stable Money ads): "Compare FD rates before you book" added from concepts.md (c20, c63, c64, c68); the
 other Stable Money series are unchanged by the 8 new films (none joins Papa Explaining, the SIP set or the RD end cards).
+13 Dec 2026 (83 Wint Wealth ads): the 23 new image ads (c30 to c40 and six more on c15, c16, c22) join one image family of
+34 (concepts.md "Image family"), which replaces the nine-ad "Earn Monthly Interest image set"; "Earn Fixed Returns cards" (c31, 5)
+from extras.json. c40's Sell Anytime table stays out of the sell series, as in concepts.md (with it, its 212 days would lift
+the series from fourth to second on one card from a fewest-impressions view). Only the first card of each dynamic-creative image ad was saved.
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -63,14 +67,15 @@ series = {
          "note": "One script (\"10,000 rupiye se second source of income kaise banate hain?\") told by a woman drawing in a notebook (6 ads) and, from 9 Dec 2026, line for line by a man at a desk (4 ads on two uploads of the same footage)."},
         {"name": "\"Only 10% of Indians know bonds\"", "ads": by_c(cb, "WW", [4, 9, 10, 11, 23, 24], 18),
          "note": "A recurring early line, captioned \"As per the SEBI Investor Survey 2025\" in five ideas and spoken with no source in the sofa-couple film."},
-        {"name": "Earn Monthly Interest image set", "ads": [k for k in by_c(cb, "WW", list(range(13, 23)), 11) if cb[k] not in ("WW-c14", "WW-c20")],
-         "note": "Nine of the eleven image ads say Monthly Interest in the main text, over a card that says \"Maturity: 3 months\"."},
+        {"name": "Image card family, one template", "ads": by_c(cb, "WW", list(range(13, 23)) + list(range(30, 41)), 34),
+         "note": "Every Wint Wealth image ad (34, 21 ideas): a Wint logo, a short English headline (Earn Monthly Interest, Earn Fixed Returns, Earn 11% Fixed Returns, Get Monthly Payouts), a card with a giant 11% (11.75% on two) and a foot line naming one bond. All are dynamic creative with 3 or 4 cards and only the first card of each was saved, so this counts first cards only. 23 of them came from the image-and-meme view sorted by fewest impressions (13 Dec), so their number carries no sign of weight."},
+        {"name": "Earn Fixed Returns cards", "ads": by_c(cb, "WW", [31], 5),
+         "note": "One headline and gradient card in five image ads (square, landscape and two 9:16 shapes, started 16 Sep to 24 Oct): the card carries the 11% and Maturity: 3 months, the headline no figure. First cards only (dynamic creative)."},
         {"name": "Sell any time or easy exit", "ads": by_c(cb, "WW", [3, 5, 6, 7, 9, 12, 25, 26, 27], 18),
-         "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer."},
+         "note": "Nine ideas say the bond can be sold any time or traded before maturity (three of them from 9 Dec); one older film captions that a sale depends on a buyer. One image card, started 15 May, also puts Sell Anytime in a table; the write-up keeps that card out of this series, which holds films only."},
         {"name": "Outdoor selfie, two openers", "ads": by_c(cb, "WW", [25, 26], 7),
          "note": "One man, one outdoor set and one back half (a bond can be sold or traded on Wint Wealth), opened two ways from 10 Dec: a locked 12-month worry (4 ads) and a torn bond, 7 months before maturity (3 ads)."},
     ],
 }
-assert len(series["B"][3]["ads"]) == 9
 Path(sys.argv[1]).write_text(json.dumps(series, indent=1, ensure_ascii=False))
 print({s: [(x["name"], len(x["ads"])) for x in series[s]] for s in "AB"})

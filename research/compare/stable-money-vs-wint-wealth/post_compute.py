@@ -42,6 +42,12 @@ relevancy order).
    minute (the software's 246 a minute counts nothing heard). SM-c66 opens on a viewer's comment card that prints a first
    name and town beside the presenter's face: its stills are shown with that line blurred (make_redacted.py) and the
    name is [name] in every text. Recent ads: 42 (SM-c61, started 27 Nov, had run 16 days when read).
+11. Rebuild of 13 Dec 2026, 83 Wint Wealth ads: 23 image ads (WW-c30 to c40 and six more on c15, c16, c22, started 15 May
+   and 16 Sep to 24 Oct) from the image-and-meme view sorted by lowest impressions, fewest first, read 13 Dec (30 shown,
+   7 already held). The crawler records them under `sample_views.meme`, so step 1 is unchanged. All 23 are dynamic
+   creative with 3 or 4 cards, and only the first card of each was saved: every image figure counts first cards only.
+   Eight of them carry only "{{product.brand}}", "{{product.name}}" and "{{product.description}}" (33 placeholder ads
+   in all, 9 of them Wint Wealth). None has a face or a name; none is recent (each had run 50 days or more when read).
 Usage: python3 post_compute.py <comparison.json>"""
 import datetime as dt
 import json
@@ -95,7 +101,8 @@ for l, a in ads.items():
         fixed.append(l)
         if not (a["headline"] or "").strip() and not (a["body"] or "").strip():
             a["body"] = NONE_TEXT
-assert len(fixed) == 25, len(fixed)
+assert len(fixed) == 33, len(fixed)
+assert sum(ads[l]["brand"] == "B" for l in fixed) == 9
 assert not any("{{" in (a.get("hook_text") or "") for a in ads.values())
 
 
@@ -275,19 +282,22 @@ C["meta"]["unmeasured_note"] = (f"Wint Wealth's 11 videos started 9 to 11 Dec co
 m = C["meta"]
 m["days_note"] = ("counted to the day each ad was read: 20 Nov 2026 for the 30 Wint Wealth ads and 33 Stable Money ads read "
                   "19 Nov, 11 Dec 2026 for Stable Money's 30 December videos, and 12 Dec 2026 for Stable Money's 29 image ads read that "
-                  "day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos read that day.")
+                  "day and Wint Wealth's 30 December videos, and 13 Dec 2026 for Stable Money's 8 videos and Wint Wealth's 23 image ads read that day.")
 m["snapshot_note"] = ("Ads were read live on 19 Nov (days counted to 20 Nov), 11 Dec (Stable Money's December videos) and "
                       "12 Dec 2026 (Stable Money's 29 image ads and Wint Wealth's December videos) and 13 Dec 2026 (Stable Money's 8 videos from its "
-                      "all-ads view sorted by lowest impressions); an ad read on 19 Nov keeps "
+                      "all-ads view and Wint Wealth's 23 image ads from its image-and-meme view, both sorted by lowest impressions); an ad read on 19 Nov keeps "
                       "its days live to 20 Nov, including the one Stable Money image ad that the 12 Dec view showed again. " + C["meta"]["unmeasured_note"] +
                       " Scripts come from readings checked by hand against the captions; [?] marks a word that could not be "
                       "made out, a script or opening line holding one is labelled doubtful, and [speech not recovered] marks "
                       "stretches the reading lost (the first 27 to 28 s of three Wint Wealth videos, most of its director skit). Stable Money's 5 s RD "
-                      "card has no speech, so it shows no script and no words a minute.")
+                      "card has no speech, so it shows no script and no words a minute. Wint Wealth's 23 image ads read 13 Dec are dynamic "
+                      "creative with 3 or 4 cards each, and only the first card of each was saved: every Wint Wealth image count and "
+                      "description is about first cards only.")
 m["order_note"] = ("Each brand's 30 December videos come from a view sorted by relevancy (Stable Money all ads, read 11 Dec; "
                    "Wint Wealth video only, read 12 Dec), and Stable Money's 29 image ads read 12 Dec from its image-and-meme "
                    "view in the Library's default order; Stable Money's 8 videos read 13 Dec come from its all-ads view sorted by lowest "
-                   "impressions, fewest first, so they are among the ads it shows least; everything else comes from views sorted by "
+                   "impressions, fewest first, and Wint Wealth's 23 image ads read 13 Dec from its image-and-meme view sorted the same way, "
+                   "so both sets are among the ads each brand shows least; everything else comes from views sorted by "
                    "impressions, highest first, read 19 Nov.")
 m["order_method"] = ""
 # 8. Doubtful readings
@@ -318,6 +328,11 @@ for l in dev:
     assert ads[l]["body"] == DEV_BODY, ads[l]["body"]
     ads[l]["body"] = ROMAN_BODY
 assert not NONLATIN.search(json.dumps(C, ensure_ascii=False)), "non-Latin script left in comparison.json"
+# 11. Wint Wealth's image ads are dynamic creative and only their first card was saved: every image idea name says so.
+wimg = {a["tags"].get("concept_id") for a in ads.values() if a["brand"] == "B" and a["medium"] == "image"}
+assert len(wimg) == 21, len(wimg)
+for c in wimg:
+    C["idea_names"]["B"][c] += " (first card only)"
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
 print("doubtful scripts", doubtful)
 print("post_compute: top30", m["brands"]["A"]["top30_all"], m["brands"]["B"]["top30_all"], "now", C["now"]["A"]["n"], C["now"]["B"]["n"],
