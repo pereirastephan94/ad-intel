@@ -10,6 +10,8 @@
   "gift_set": "Boxed gift set, buy 2",
   "franchise": "Franchise (store ownership)",
   "wrapped_card": "GIVA Wrapped card, no product",
+  "pataka": "Pataka collection, festive silver, 15% over ₹999",
+  "jewellery_swap": "Jewellery swap teaser, no terms",
   "diamond_50_making": "Diamond jewellery, 50% off making",
   "brand_film": "Brand and mood ads, no offer",
   "gifting_gold_gem": "Gold gemstone studs, gifting line, no offer",
@@ -42,7 +44,7 @@
    },
    {
     "key": "bling_out",
-    "claim": "\"Bling Out Season Sale\", 3,506 pieces, the same first 20 as the all-jewellery page; no 20% STEAL code on the page",
+    "claim": "\"Bling Out Season Sale\", 3,573 pieces on 13 Dec, the first 20 at ₹999 to ₹4,499, each 27% to 72% below a struck price; the banner shows NEW15, and the 20% STEAL code is not on the page",
     "url": "https://www.giva.co/collections/bling-out-season-sale"
    },
    {
@@ -57,8 +59,19 @@
    },
    {
     "key": "heer_lab_diamond",
-    "claim": "\"Prices Starting at ₹6,000\" and \"0% Making charges\" under every listed piece, beside a struck price and a discount (17% and 20% on the two pieces read on 12 Dec); \"hallmarked 9K, 14K, and 18K gold\", not \"BIS Hallmark\"; \"Lifetime exchange\", no buyback line; 15-day returns",
+    "claim": "\"Prices Starting at ₹6,000\"; on 13 Dec all 20 first pieces print \"0% Making charges\" beside a struck price 6% to 30% higher (median 23.5%), ₹5,117 to ₹20,970; \"hallmarked 9K, 14K, and 18K gold\", not \"BIS Hallmark\"; \"Lifetime exchange\", no buyback line; lab-grown diamonds \"not typically considered financial investments\"; 15-day returns. The Heer page the ads link to returned 404",
     "url": "https://www.giva.co/collections/lab-grown-diamonds"
+   },
+   {
+    "key": "pataka",
+    "claim": "Titled \"Shop Diwali Pataka Jewellery Collection\" on 13 Dec, 97 pieces, 96 of them 925 silver (colour filter: Gold 64, Silver 27, Rose Gold 5); the first 20 run ₹499 to ₹2,499, each 38% to 55% below a struck price (median 40%); banner \"New here? Flat 15% off with code NEW15\"",
+    "url": "https://www.giva.co/collections/patakha-collection"
+   },
+   {
+    "key": "jewellery_swap",
+    "claim": "\"Ultimate Jewellery Swap\" and \"GIVAExchangeFest\" are on none of the silver or sale pages read on 13 Dec; the carousel links to Instagram and the Facebook page",
+    "url": "https://www.giva.co/collections/bling-out-season-sale",
+    "status": "unclear"
    },
    {
     "key": "gift_set",
@@ -91,7 +104,7 @@
   "B": [
    {
     "key": "diamond_50_making",
-    "claim": "\"Flat 50% off on Making Charges\" on 10,652 designs, 26 Nov to 27 Dec; the first 20 pieces are 1.6% to 15.6% below list (median 6.5%), from ₹14,639 to ₹16,36,072; the same on 11 Dec. The Dhruva page one ad opens (110 designs, same offer) was 1.1% to 3.8% below list on 11 Dec (median 1.75%). No extra 25% on any page read",
+    "claim": "The offer page the ads open still heads itself \"Flat 50% Off Making On Charges\", but on 12 and 13 Dec every listed piece says \"Flat 100% off on Making Charges\", 12 to 27 Dec: on 13 Dec the first 20 are 1.5% to 22.2% below list (median 12.6%), against 1.6% to 15.6% (median 6.5%) under 50% on 10 and 11 Dec. The Dhruva page: 100% too, 2.2% to 7.7% below list. No extra 25% on any page read",
     "url": "https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html"
    },
    {
@@ -102,7 +115,7 @@
    },
    {
     "key": "gifting_gold_gem",
-    "claim": "The latest designs page it opens (230 designs) showed \"Flat 50% off on Making Charges\" on all of its first 20 pieces on 11 Dec, 3.3% to 10.8% below list; the ad names no offer",
+    "claim": "The latest designs page it opens showed \"Flat 50% off on Making Charges\" on all of its first 20 pieces on 11 Dec (3.3% to 10.8% below list) and \"Flat 100% off on Making Charges\" on 13 Dec (6.5% to 18.4%); the ad names no offer",
     "url": "https://www.caratlane.com/jewellery/latest+designs.html"
    },
    {
@@ -269,6 +282,32 @@
   "2217443275835970": "heer_lab_diamond",
   "1578773300145860": "heer_lab_diamond",
   "4532349197038583": "heer_lab_diamond",
+  "2073868107334724": "bling_out",
+  "29586940857609998": "bling_out",
+  "4670564886510670": "heer_lab_diamond",
+  "2901340426909219": "heer_lab_diamond",
+  "2367507524103683": "jewellery_swap",
+  "1631421121636942": "jewellery_swap",
+  "1899411591023700": "silver_everyday",
+  "1701449704943261": "silver_everyday",
+  "1086023991082727": "heer_lab_diamond",
+  "1148200074363316": "pataka",
+  "1121912830751983": "pataka",
+  "1419911140332017": "pataka",
+  "2242716256316533": "bling_out",
+  "1451822506374280": "pataka",
+  "1466478501565617": "pataka",
+  "1662894485224520": "pataka",
+  "1829936744898440": "bling_out",
+  "1664982091898403": "pataka",
+  "2274253730163143": "pataka",
+  "1152785920443824": "pataka",
+  "1143822138141325": "pataka",
+  "4683664245238719": "pataka",
+  "2231487944099272": "pataka",
+  "1450411809878355": "pataka",
+  "2004307690245069": "pataka",
+  "1756549232097092": "pataka",
   "1617652059568448": "unstudded_gold",
   "2016240772378404": "gold_22kt",
   "29717509097914887": "diamond_50_making",

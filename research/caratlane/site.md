@@ -79,3 +79,13 @@ The two offer landings were read again the same way (plain curl through the sess
 - https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html (landing of 20 of the 32 ads; the address still says 50 percent): all of the first 20 pieces carry "Flat 100% off on Making Charges", 12 to 27 Dec; list ₹14,513 to ₹16,33,034, 4 under ₹25,000; offer price 3.1 to 30.9 percent below list (median 13.1), against 1.6 to 15.6 (median 6.5) on 10 and 11 Dec.
 - Neither page shows "extra 25%" or a ₹1 lakh threshold in any form.
 So from 12 Dec the 23 ads that say "FLAT 50% off making charges" understate the offer on the pages they open, which now take all of the making charge off; the ads' extra 25% is still on no page read.
+
+## Re-read on 13 Dec 2026 (09:36 UTC), for the comparison refresh on 156 against 32
+The six landing pages of the 32 ads that carry an offer were read again the same way (plain curl through the session proxy; HTTP 302 to the US host, India page read from the body; first 20 pieces of each listing, sorted "Featured"):
+- https://www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html (landing of 20 ads): every one of the first 20 pieces still says "Flat 100% off on Making Charges", valid 12 Dec 2026 00:00 to 27 Dec 2026, but the page's own heading still reads "Flat 50% Off Making On Charges" and its FAQ still explains "flat 50% off on making charges". The first 20 are a different set from 12 Dec: list ₹20,870 to ₹16,04,241, 1 of them under ₹25,000; offer price 1.5% to 22.2% below list (median 12.6%), against 3.1% to 30.9% (median 13.1%) on 12 Dec and 1.6% to 15.6% (median 6.5%) under the 50% text on 10 and 11 Dec.
+- https://www.caratlane.com/jewellery/dhruva+by+caratlane.html: 100% off making on all first 20, 12 to 27 Dec; list ₹83,236 to ₹16,04,241, none under ₹25,000; 2.2% to 7.7% below list (median 3.5), as on 12 Dec.
+- https://www.caratlane.com/jewellery/latest+designs.html (landing of the gifting card): all first 20 now say "Flat 100% off on Making Charges" (50% on 11 Dec); 6.5% to 18.4% below list (median 11.7), list ₹23,108 to ₹2,53,552.
+- https://www.caratlane.com/jewellery/silver+diamond.html: "Flat 20% on MRP", 25 Nov to 16 Dec, exactly 20.0% on all 20 (₹5,100 to ₹13,200 at list).
+- https://www.caratlane.com/jewellery/plain+gold-14kt+yellow-18kt+yellow.html: "Flat 15% off on Making Charges", 26 Nov to 27 Dec; 3.9% to 8.0% below list (median 5.0).
+- https://www.caratlane.com/jewellery/22kt+gold.html: "Flat 10% off on Making Charges", 26 Nov to 27 Dec; 1.6% to 1.9% below list.
+- Still no "extra 25%" and no ₹1 lakh threshold in any page data (the only "1 Lakh" is the filter "Gold Necklaces Under 1 Lakh"). All 23 offer ads still say 50%.

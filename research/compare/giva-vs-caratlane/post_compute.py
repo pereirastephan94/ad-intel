@@ -52,7 +52,7 @@ default = [k for k, a in raw.items() if read_on(a) == "2026-11-23" and "all" in 
 default.append("1796770731264473")
 assert len(default) == 30 and sorted(views(raw[k])["all"] for k in default) == list(range(1, 31)), len(default)
 ads = C["ads"]
-assert sum(a["brand"] == "A" for a in ads.values()) == 130 and sum(a["brand"] == "B" for a in ads.values()) == 32
+assert sum(a["brand"] == "A" for a in ads.values()) == 156 and sum(a["brand"] == "B" for a in ads.values()) == 32
 C["meta"]["brands"]["A"]["top30_all"] = {"video": sum(ads[k]["medium"] == "video" for k in default),
                                         "image": sum(ads[k]["medium"] == "image" for k in default), "n": 30}
 # CaratLane's all-ads view returned ads once, 27 of 32 sorted by impressions lowest first (11 Dec): not a first-30 line.
@@ -222,13 +222,13 @@ for side, b in (("A", "giva"), ("B", "caratlane")):
         d["wpm"] = round(median(v for row_, v in vids.values() if row_ == r), 1)
 
 # 6. Method lines
-C["meta"]["snapshot_note"] = ("GIVA's ads were read on 22 to 23 Nov, 25 Nov, 8 Dec, 10 Dec, 11 Dec and 12 Dec 2026, CaratLane's on 3 Dec, "
+C["meta"]["snapshot_note"] = ("GIVA's ads were read on 22 to 23 Nov, 25 Nov, 8 Dec, 10 Dec, 11 Dec, 12 Dec and 13 Dec 2026, CaratLane's on 3 Dec, "
                               "10 Dec and 11 Dec; an ad read on an earlier day was not checked again unless a later view showed it. "
-                              "Every ad both brands' views returned is written up: GIVA 130, CaratLane 32.")
+                              "Every ad both brands' views returned is written up: GIVA 156, CaratLane 32.")
 C["meta"]["days_note"] = ("counted to the day each ad was read: 23 Nov for GIVA's first 57, 26 Nov for 17, 8 to 9 Dec for 30, 10 Dec for 10, "
-                          "11 Dec for 11 and 12 Dec for its 5 Heer ads; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos "
+                          "11 Dec for 11, 12 Dec for its 5 Heer ads and 13 Dec for its 26 newest image ads; 3 Dec for CaratLane's 2 November catalogue ads, 10 Dec for its 8 videos "
                           "and 11 Dec for its 22 newest image ads.")
-C["meta"]["order_note"] = ("GIVA's sample mixes the Library's default order, its relevancy order, a keyword search and, for 20 ads, impressions "
+C["meta"]["order_note"] = ("GIVA's sample mixes the Library's default order, its relevancy order, two keyword searches and, for 20 ads, impressions "
                            "lowest first (one more came from its image view sorted highest first); CaratLane's 8 videos come from its video view "
                            "sorted by impressions, highest first, its 21 image-and-meme ads from a view that gave the same 21 by relevancy and by "
                            "impressions, highest first, and its Dhruva ad from its all-ads view sorted lowest first.")

@@ -1,12 +1,14 @@
 """Writes research/compare/giva-vs-caratlane/perspectives.json (v4 schema: plan + scripts, no shared product).
 
 Usage: python3 make_persp.py <out perspectives.json>
-A = GIVA (130 written-up ads, 92 ideas), B = CaratLane (32 ads, 28 ideas). Every figure was checked against comparison.json,
+A = GIVA (156 written-up ads, 113 ideas), B = CaratLane (32 ads, 28 ideas). Every figure was checked against comparison.json,
 research/<brand>/concepts.md and research/<brand>/site.md (both sites read 10 Dec 2026, CaratLane's offer, latest-designs and Dhruva pages again 11 Dec, GIVA's Heer
-page and CaratLane's two offer pages again 12 Dec); check_figures.py re-checks them.
+page and CaratLane's two offer pages again 12 Dec, GIVA's Heer, Pataka and sale pages and CaratLane's six offer pages again 13 Dec); check_figures.py re-checks them.
 The pair is lopsided: CaratLane's 32 ads all started 15 Nov to 10 Dec, 25 of them on 8 Dec or later, so its plan rests on one December push and says so.
 Rebuilt 12 Dec 2026 on GIVA's 130 ads (5 new Heer cards among 16 new) and CaratLane's 32 (a Dhruva catalogue ad). On 12 Dec
 CaratLane's offer pages switched to "Flat 100% off on Making Charges" while its 23 ads say 50%: the plan says so.
+Refreshed 13 Dec 2026 on GIVA's 156 ads (26 new image ads from a keyword search: 15 Pataka cards, 4 BOSS gift-box cards, 3 Heer cards,
+2 jewellery swap carousels, 2 repeat-wear cards). The Pataka series (15 ads) gets a Start item and a script; CaratLane's pages still say 100% on 13 Dec.
 No face is identified: CaratLane's 18-years film has a name in its ad text only, and the page never ties it to the woman shown.
 """
 import json
@@ -28,7 +30,7 @@ COMPLIANCE_GIVA = [
 COMPLIANCE_CARAT = [
     "Always \"off making charges\", never \"50% off\" alone, and show the rupee saving on a named piece as the listing prices it on the day of the edit.",
     "Put the offer's end date on the card (the pages say 27 Dec; Shaya's 20% ends 16 Dec); \"*TCA\" only with the terms one tap away.",
-    "Say the offer the landing page shows that day: from 12 Dec the pages say 100% off making charges while the ads say 50%.",
+    "Say the offer the landing page shows that day: on 12 and 13 Dec every listed piece says 100% off making charges while the ads, and the offer page's own heading, say 50%.",
     "No extra (\"EXTRA 25% on ₹1 lakh+\") in an ad until the landing page and end card show it with its terms.",
     "\"Under ₹X\" only over pieces that are under ₹X on the page the button opens.",
     "BIS hallmark, diamond certification, return and exchange lines exactly as the site words them, with their conditions (\"Online Only\" on returns).",
@@ -36,8 +38,8 @@ COMPLIANCE_CARAT = [
 ]
 MEASURE_GIVA = [
     "Hold to 3 seconds and to 15 seconds against the current film in the same row",
-    "NEW15 redemptions and first orders by ad, the one signal shared by 55 of your 130 ads",
-    "Add to cart and orders from the landing page; installs for the 21 ads that open the Play Store",
+    "NEW15 redemptions and first orders by ad, the one signal shared by 73 of your 156 ads",
+    "Add to cart and orders from the landing page; installs for the 23 ads that open the Play Store",
     "Comments asking about silver, plating, lab-grown or price",
 ]
 MEASURE_CARAT = [
@@ -52,8 +54,8 @@ A_SCRIPTS = [
     {
         "title": "Heer in 30 seconds: diamonds in real gold, 0% making charges",
         "persona": "26 to 35, buying a first diamond piece as a gift or for herself with ₹6,000 to ₹25,000 in mind, and seeing a big jeweller's making-charge offer the same week.",
-        "why": "CaratLane's largest series, 23 of its 32 ads, sells 50% off making on diamonds; from 12 Dec its page says 100% off making, a median 13.1% off its first 20 pieces. Your site prints 0% making charges under every Heer piece, from ₹6,000; only seven October image ads say so, and no film.",
-        "evidence_ads": ["1098069136144231", "2313116952778069", "4532349197038583", "1985191039531895", "1140734635439378"],
+        "why": "CaratLane's largest series, 23 of its 32 ads, sells 50% off making on diamonds; from 12 Dec its page says 100% off making, a median 12.6% off its first 20 pieces on 13 Dec. Your site prints 0% making charges under every Heer piece, from ₹6,000; only ten October image ads say so, and no film.",
+        "evidence_ads": ["1098069136144231", "2313116952778069", "4532349197038583", "2901340426909219", "1985191039531895", "1140734635439378"],
         "format": "Presenter to camera at a desk or counter, close-ups of one stud pair and one ring, vertical 9:16, captions on",
         "length": "32 seconds",
         "language": "English, with one Hinglish opening to test",
@@ -112,7 +114,7 @@ A_SCRIPTS = [
     {
         "title": "Read the stars aloud: one bestseller, its rating, its reviews",
         "persona": "Buying silver online for the first time, unsure a ₹2,000 piece will look like the photo.",
-        "why": "None of your 88 image ads leads with proof, yet three catalogue texts claim it (\"20 lakh+ customers\", \"the pieces GIVA customers rate highest\"). On 10 Dec your price-drop page showed 4.85 to 4.89 stars on 1,679 to 5,178 reviews a piece.",
+        "why": "None of your 114 image ads leads with proof, yet three catalogue texts claim it (\"20 lakh+ customers\", \"the pieces GIVA customers rate highest\"). On 10 Dec your price-drop page showed 4.85 to 4.89 stars on 1,679 to 5,178 reviews a piece.",
         "evidence_ads": ["1919395042743834", "1129714790039248", "1785047006039991", "1655569609248443"],
         "format": "Hands and packshot, the rating and review lines on screen as the page shows them, voice-over, vertical",
         "length": "30 seconds",
@@ -172,7 +174,7 @@ A_SCRIPTS = [
     {
         "title": "One code, said once and right: NEW15 for your first order",
         "persona": "A first-time visitor who has seen three GIVA ads give NEW15 three different conditions.",
-        "why": "NEW15 is your largest series: 55 of your 130 ads, 37 ideas. Of the 49 texts that carry it, 18 tie it to a first order, 19 to ₹999 and above, 12 to nothing; your site's banner says \"New here?\".",
+        "why": "NEW15 is your largest series: 73 of your 156 ads, 52 ideas. Of the 67 texts that carry it, 18 tie it to a first order, 36 to ₹999 and above, 13 to nothing; your site's banner says \"New here?\".",
         "evidence_ads": ["933997239574786", "1129714790039248", "1044702731949010", "1801625404293475"],
         "format": "Creator to camera, phone, with the checkout screen recorded, vertical",
         "length": "30 seconds",
@@ -199,6 +201,36 @@ A_SCRIPTS = [
         "on_screen": "The real checkout and discount; the condition in the same words as the banner, the card and the ad text.",
         "end_card": "NEW15 | 15% off [the one condition] | GIVA | Shop now",
     },
+    {
+        "title": "Pataka with prices: the piece, its page price, then the code",
+        "persona": "18 to 30, buying a small party piece under ₹2,500 for herself or as a gift, who sees a code but no price.",
+        "why": "Your 15 Pataka cards, 13 ideas, started 18 and 24 Nov, print one bar, Flat 15% off above ₹999, and no price. The page they open lists its first 20 at ₹499 to ₹2,499, each 38% to 55% below a struck price.",
+        "evidence_ads": ["1121912830751983", "1662894485224520", "1419911140332017", "1466478501565617", "4683664245238719"],
+        "format": "Your Pataka card template (ON YOU and UP CLOSE photos) with the page price and struck price added, and a 30-second motion cut of four cards, music, captions; plays silent",
+        "length": "30 seconds",
+        "language": "English with pataka and dhamaka in Roman script, as the cards",
+        "openings": [
+            "Pataka pieces from [lowest price on the day].",
+            "The rocket ring, [price on the day]. Total pataka.",
+            "Not just a spark: [piece name] at [price on the day].",
+        ],
+        "beats": [
+            {"t": "0-3 s", "beat": "Hook", "note": "A pun line and the lowest price the page shows that day."},
+            {"t": "3-10 s", "beat": "Piece one", "note": "ON YOU and UP CLOSE, with the price and the struck price."},
+            {"t": "10-18 s", "beat": "Piece two", "note": "A second piece in another price band, the same way."},
+            {"t": "18-25 s", "beat": "Code", "note": "NEW15 only with the condition the terms give, and whether it adds to the page price."},
+            {"t": "25-30 s", "beat": "Call to action", "note": "The Pataka bar and Shop now."},
+        ],
+        "script": [
+            {"t": "0-3 s", "voice": "(Music, no voice; the cards play silent.)", "screen": "Card: \"Pataka pieces from [lowest price on the day]\"."},
+            {"t": "3-10 s", "voice": "", "screen": "Rocket ring ON YOU and UP CLOSE. Caption: \"[piece name] | [price on the day], was [struck price]\"."},
+            {"t": "10-18 s", "voice": "", "screen": "Pinwheel studs the same way: \"[piece name] | [price on the day], was [struck price]\"."},
+            {"t": "18-25 s", "voice": "", "screen": "\"[NEW15 with its condition, as the terms word it]\"."},
+            {"t": "25-30 s", "voice": "", "screen": "End card with the Pataka bar and SHOP NOW."},
+        ],
+        "on_screen": "Price and struck price exactly as the page shows them that day; \"925 silver\" with \"gold-plated\" where the piece is gold-toned; no Diwali line now that Diwali (8 Nov) has passed, and ask for the page title to match.",
+        "end_card": "GIVA | The Pataka Collection | From [lowest price on the day] | [NEW15 with its condition] | Shop now",
+    },
 ]
 
 # ---------------------------------------------------------------- scripts: CaratLane
@@ -206,7 +238,7 @@ B_SCRIPTS = [
     {
         "title": "The making-charge offer in rupees: the phone carousel with three numbers a piece",
         "persona": "28 to 40, shopping a diamond piece for a wedding or anniversary, who knows the term making charges but not what half of them saves.",
-        "why": "Your largest series, 23 of your 32 ads, says 50% off making; no film or card shows a price. From 12 Dec the page they open says 100% off making: its first 20 pieces 3.1% to 30.9% below list, median 13.1%. No ad says so.",
+        "why": "Your largest series, 23 of your 32 ads, says 50% off making; no film or card shows a price. Since 12 Dec every piece on the page they open says 100% off making: on 13 Dec its first 20 were 1.5% to 22.2% below list, median 12.6%. No ad says so.",
         "evidence_ads": ["1985191039531895", "1075102452284633", "1242555411427878", "1140734635439378"],
         "format": "Text and motion on your phone mock-up, one piece per slide with three numbers, music, captions; plays silent",
         "length": "30 seconds",
@@ -236,7 +268,7 @@ B_SCRIPTS = [
     {
         "title": "The bride's side picks diamonds: a wedding-season scene",
         "persona": "A bride's mother or sister, 30 to 55, buying diamond pieces for the wedding.",
-        "why": "GIVA runs a wedding set of 9 of its 130 ads on 8 ideas, started 27 Nov to 8 Dec, a sangeet skit and a guest to camera among them; none of your 32 ads mentions a wedding. Your one film with a voice is in Hinglish.",
+        "why": "GIVA runs a wedding set of 9 of its 156 ads on 8 ideas, started 27 Nov to 8 Dec, a sangeet skit and a guest to camera among them; none of your 32 ads mentions a wedding. Your one film with a voice is in Hinglish.",
         "evidence_ads": ["1032357245781607", "1799050587814614", "1468476385471717", "1136132985712913"],
         "format": "Scene, a family at a store counter or at home, one shoot day, vertical and square",
         "length": "40 seconds",
@@ -296,7 +328,7 @@ B_SCRIPTS = [
     {
         "title": "What every piece comes with: your site's promises, in one film",
         "persona": "An online jewellery buyer, 25 to 40, worried about returns and exchange on a costly piece.",
-        "why": "Your home page lists 15-day returns (online only), lifetime exchange, a 1-year warranty, BIS hallmark and 24/7 support; none of your 32 ad texts carries them; 28 end on \"*TCA\". GIVA lists a 6-month warranty in 47 of its 130 ad texts.",
+        "why": "Your home page lists 15-day returns (online only), lifetime exchange, a 1-year warranty, BIS hallmark and 24/7 support; none of your 32 ad texts carries them; 28 end on \"*TCA\". GIVA lists a 6-month warranty in 68 of its 156 ad texts.",
         "evidence_ads": ["1792767265096075", "1145626634506584", "1985191039531895", "1617652059568448"],
         "format": "Text and motion over packing and unboxing footage, captions, music; plays silent",
         "length": "30 seconds",
@@ -328,7 +360,7 @@ B_SCRIPTS = [
     {
         "title": "Nine pieces under ₹25,000, each named and priced",
         "persona": "A gift buyer with a ₹25,000 ceiling, 25 to 40, scrolling for a diamond gift.",
-        "why": "Your nine-tile grid, 2 of your 32 ads, says \"Under ₹25000\" and opens the offer page, where 4 of the first 20 pieces were under ₹25,000 on 12 Dec (3 on 10 and 11 Dec). GIVA's site lists lab-grown diamonds in gold from ₹6,000.",
+        "why": "Your nine-tile grid, 2 of your 32 ads, says \"Under ₹25000\" and opens the offer page, where 1 of the first 20 pieces was under ₹25,000 on 13 Dec (4 on 12 Dec, 3 on 10 and 11 Dec). GIVA's site lists lab-grown diamonds in gold from ₹6,000.",
         "evidence_ads": ["1242555411427878", "29717509097914887", "2313116952778069"],
         "format": "Your nine-tile grid, one tile at a time with name and price, then the full grid; captions, music",
         "length": "30 seconds",
@@ -368,35 +400,37 @@ for s in B_SCRIPTS:
 SER_B_50 = "series:B:Flat 50% off making charges"
 SER_A_WED = "series:A:Wedding season set"
 SER_A_READY = "series:A:Getting ready against the clock"
-NEW15_ADS = "ads:933997239574786,1129714790039248,1792767265096075,1044702731949010"
-HEER_ADS = "ads:1098069136144231,1153798747306953,1578773300145860,2217443275835970,4532349197038583"
+NEW15_ADS = "ads:933997239574786,1829936744898440,29586940857609998,1129714790039248,1792767265096075,1044702731949010"
+SER_A_PATAKA = "series:A:Pataka cards"
+HEER_ADS = "ads:1098069136144231,1153798747306953,1578773300145860,2217443275835970,4532349197038583,1086023991082727,2901340426909219,4670564886510670,2313116952778069,3084999575164828"
 PROOF_ADS = "ads:1919395042743834,1129714790039248,1785047006039991"
 OFFER_ADS = "ads:1140734635439378,1182609284299485,2622358961510636,1539256091383646,1075102452284633,4792251427728797"
 UNDER25 = "ads:1242555411427878,29717509097914887"
 TRUST_ADS = "ads:1792767265096075,1145626634506584"
 
 LANG_A = ("Language: your videos are English or silent in 38 of 42 and Hinglish in 4 (one a silent film with a Hinglish title card); "
-          "87 of your 88 image ads are in English. CaratLane's 8 videos carry English on-screen text and no speech, except one Hinglish voice film; "
+          "98 of your 114 image ads are in English and 16 in Hinglish (the 15 Pataka cards, English lines with pataka or dhamaka, and a Hindi film-title card). CaratLane's 8 videos carry English on-screen text and no speech, except one Hinglish voice film; "
           "its 24 image ads are in English, and 18 of them are catalogue cards with no words on the picture.")
 LANG_B = ("Language: 7 of your 8 videos carry English on-screen text and no speech, one is a Hinglish voice film, and your 24 image ads are in English, "
-          "18 of them catalogue cards with no words on the picture. GIVA's videos are English or silent in 38 of 42 and Hinglish in 4; 87 of its 88 image ads are in English.")
-TIME_A = ("Timing: you started 35 ads on 12 to 15 Oct, about four weeks before Diwali (8 Nov), the 7 Heer cards among them; four Black Friday films on 20 to 22 Nov for a sale "
-          "\"starting 25th November\", two days before Black Friday (27 Nov); the BOSS sale on 5 to 7 Dec. CaratLane started 28 of its 32 "
+          "18 of them catalogue cards with no words on the picture. GIVA's videos are English or silent in 38 of 42 and Hinglish in 4; 98 of its 114 image ads are in English and 16 in Hinglish, 15 of them Pataka cards.")
+TIME_A = ("Timing: you started 40 ads on 12 to 15 Oct, about four weeks before Diwali (8 Nov), the 10 Heer cards among them; 15 Pataka cards on 18 and 24 Nov, 10 and 16 days after Diwali, "
+          "for a page still titled Diwali on 13 Dec; four Black Friday films on 20 to 22 Nov for a sale "
+          "\"starting 25th November\", two days before Black Friday (27 Nov); the BOSS sale on 5 to 11 Dec. CaratLane started 28 of its 32 "
           "from 4 Dec, 25 on 8 to 10 Dec; its site's offers end 16 Dec (Shaya) and 27 Dec.")
 TIME_B = ("Timing: you started all 32 from 15 Nov to 10 Dec, a week or more after Diwali (8 Nov), 25 of them on 8 to 10 Dec; your site's offers end 16 Dec (Shaya) and 27 Dec, and no ad "
-          "says so. GIVA started 35 ads on 12 to 15 Oct, about four weeks before Diwali, Black Friday films on 20 to 22 Nov and its BOSS sale on 5 to 7 Dec.")
-DEST_A = ("Destination: 68 of your 130 go to giva.co, 30 to checkout.giva.co collections, 21 to the app's Play Store page, 5 to Instagram, "
-          "4 to a franchise lead form and 2 to the Facebook page; all 5 new Heer cards open a Heer page that returned 404 on 10 and 12 Dec. CaratLane sends 28 of 32 to caratlane.com (7 pages; 20 to its offer page), "
+          "says so. GIVA started 40 ads on 12 to 15 Oct, about four weeks before Diwali, its Pataka cards on 18 and 24 Nov, after Diwali, Black Friday films on 20 to 22 Nov and its BOSS sale on 5 to 11 Dec.")
+DEST_A = ("Destination: 90 of your 156 go to giva.co, 30 to checkout.giva.co collections, 23 to the app's Play Store page, 6 to Instagram, "
+          "4 to a franchise lead form and 3 to the Facebook page; 9 of your 10 Heer ads open a Heer page that returned 404 on 10, 12 and 13 Dec. CaratLane sends 28 of 32 to caratlane.com (7 pages; 20 to its offer page), "
           "2 to Facebook canvas pages and 2 to its Instagram profile.")
-DEST_B = ("Destination: 28 of your 32 go to caratlane.com (7 pages; 20 to the offer page, 1 to Dhruva), 2 to Facebook canvas pages and 2 to your Instagram profile. GIVA sends 68 of "
-          "130 to giva.co, 30 to checkout.giva.co collections, 21 to its app's Play Store page and 4 to a franchise lead form.")
+DEST_B = ("Destination: 28 of your 32 go to caratlane.com (7 pages; 20 to the offer page, 1 to Dhruva), 2 to Facebook canvas pages and 2 to your Instagram profile. GIVA sends 90 of "
+          "156 to giva.co, 30 to checkout.giva.co collections, 23 to its app's Play Store page and 4 to a franchise lead form.")
 
 persp = {
     "A": {
-        "verdict": "No product is shared. CaratLane runs 23 of its 32 ads on 50% off making; your Heer, 7 of 130, all image. Your edge: offer-led images, 37 of 88.",
+        "verdict": "No product is shared. CaratLane runs 23 of its 32 ads on 50% off making; your Heer, 10 of 156, all image. Your edge: offer-led images, 46 of 114.",
         "plan": {
             "focus": {"title": "Put Heer's 0% making charges on video now.",
-                      "why": "CaratLane's largest series sells off making charges: 23 of its 32 ads, started 4 to 10 Dec. Heer's 0% making charges is in 7 of your 130, all October image ads.",
+                      "why": "CaratLane's largest series sells off making charges: 23 of its 32 ads, started 4 to 10 Dec. Heer's 0% making charges is in 10 of your 156, all October image ads.",
                       "basis": SER_B_50, "evidence": "strong", "effort": "Medium",
                       "first_test": "A 30-second Heer film in English: one stud pair from ₹6,000, \"0% making charges\" said and on the card, beside the current Heer cards.",
                       "script": 1},
@@ -407,45 +441,45 @@ persp = {
                  "first_test": "Two guests to camera, 40 seconds, English with Hindi wedding words: the gift they take, one piece, NEW15 for new customers.",
                  "script": 2},
                 {"title": "Make proof ads from your site's ratings.",
-                 "why": "None of your 88 image ads leads with proof, yet three texts claim it (\"20 lakh+ customers\", \"pieces customers rate highest\"). Your price-drop page shows 4.85 to 4.89 stars on 1,679 to 5,178 reviews.",
+                 "why": "None of your 114 image ads leads with proof, yet three texts claim it (\"20 lakh+ customers\", \"pieces customers rate highest\"). Your price-drop page shows 4.85 to 4.89 stars on 1,679 to 5,178 reviews.",
                  "basis": PROOF_ADS, "effort": "Low",
                  "first_test": "Three cards and one 30-second film: a bestseller each, its rating and review count as the page shows them, and NEW15.",
                  "script": 3},
-                {"title": "Re-cut the getting-ready films for weddings.",
-                 "why": "Your getting-ready pair runs 4 ads, live up to 42 days, as long as any film of yours; your 9 wedding ads are all 13 days old or less.",
-                 "basis": SER_A_READY, "evidence": "moderate", "effort": "Low",
-                 "first_test": "Re-shoot the 30-minutes film as 30 minutes before the sangeet: same pace, timer and end card.",
-                 "script": 4},
+                {"title": "Print Pataka's page prices on its cards.",
+                 "why": "Your 15 Pataka cards, 13 ideas, show only Flat 15% off above ₹999; the page lists its first 20 at ₹499 to ₹2,499, each 38% to 55% below a struck price, 4 under ₹999.",
+                 "basis": SER_A_PATAKA, "evidence": "strong", "effort": "Low",
+                 "first_test": "Re-cut four Pataka cards with the page price and struck price in the UP CLOSE photo, beside the current four.",
+                 "script": 6},
             ],
             "stop": [
                 {"title": "Give NEW15 one condition, the site's.",
-                 "why": "Of 49 ad texts with NEW15, 18 say first order, 19 say ₹999 and above, 12 neither; one card prints ₹999 over text saying first order. Your site's banner says \"New here?\".",
+                 "why": "Of 67 ad texts with NEW15, 18 say first order, 36 say ₹999 and above, 13 neither; one gift-box photo has ₹999 in one text and none in its twin. Your banner says \"New here?\".",
                  "basis": NEW15_ADS, "effort": "Low",
-                 "first_test": "Rewrite the NEW15 line in the catalogue ad texts to the banner's condition this week, starting with the 19 that say ₹999.",
+                 "first_test": "Rewrite the NEW15 line in the catalogue ad texts to the banner's condition this week, starting with the 36 that say ₹999.",
                  "script": 5},
                 {"title": "Make the Heer cards match the Heer page.",
-                 "why": "Five Heer cards list \"BIS Hallmark\" and \"Lifetime Exchange & Buyback\"; the page says hallmarked gold and lifetime exchange, no buyback, and shows 6% to 30% off a struck price beside 0% making.",
+                 "why": "All 10 Heer texts list \"BIS Hallmark\" and \"Lifetime Exchange & Buyback\"; the page says hallmarked gold and lifetime exchange, no buyback, and shows 6% to 30% off a struck price beside 0% making.",
                  "basis": HEER_ADS, "effort": "Low",
-                 "first_test": "Edit the five texts to the page's words and point them at the lab-grown collection; their Heer page returns 404.",
+                 "first_test": "Edit the ten texts to the page's words and point nine at the lab-grown collection; their Heer page returned 404 on 13 Dec.",
                  "script": 1},
             ],
         },
-        "workhorse_read": "You spread 130 ads over 92 ideas: no idea carries more than 4 (a price-drop card and the franchise cards) and the three highest-scoring carry 10 (8%). What you lean on is a code: NEW15 sits on 55 of your 130 ads across 37 ideas, then price-drop lines (14) and creator-style films (11). CaratLane spreads 32 ads over 28 ideas, but one offer carries 23 of them: 50% off making, all started 4 to 10 Dec.",
-        "now_read": "79 of your 130 started in the 30 days to 12 Dec: 38 in December, among them the BOSS sale (14 on 5 to 7 Dec), 4 franchise ads and 3 Christmas films, and 9 wedding ads from 27 Nov. All 32 of CaratLane's started 15 Nov to 10 Dec, 25 of them on 8 to 10 Dec (15 on 8 Dec alone).",
+        "workhorse_read": "You spread 156 ads over 113 ideas: no idea carries more than 4 (a price-drop card and the franchise cards) and the three highest-scoring carry 10 (6%). What you lean on is a code: NEW15 sits on 73 of your 156 ads across 52 ideas, then the December BOSS sale (18 ads), price-drop lines (14), creator-style films (11) and the Pataka cards (15, one template, no price). CaratLane spreads 32 ads over 28 ideas, but one offer carries 23 of them: 50% off making, all started 4 to 10 Dec.",
+        "now_read": "96 of your 156 started in the 30 days to 13 Dec: 44 in December, among them the BOSS sale (18 on 5 to 11 Dec), 4 franchise ads, 3 Christmas films and 2 jewellery swap carousels of 11 Dec whose saved first card of six states no terms; 15 Pataka cards from 18 and 24 Nov and 9 wedding ads from 27 Nov. All 32 of CaratLane's started 15 Nov to 10 Dec, 25 of them on 8 to 10 Dec (15 on 8 Dec alone).",
         "india_read": [LANG_A, TIME_A, DEST_A],
         "scripts": A_SCRIPTS,
     },
     "B": {
-        "verdict": "No product is shared. GIVA runs 9 wedding ads of its 130; you, none of 32. Your edge: 50% off making charges, 23 of your 32 ads.",
+        "verdict": "No product is shared. GIVA runs 9 wedding ads of its 156; you, none of 32. Your edge: 50% off making charges, 23 of your 32 ads.",
         "plan": {
             "focus": {"title": "Show the rupees saved in every making-charge ad.",
-                      "why": "Your largest series: 23 of your 32 ads, 19 ideas; none shows a price. From 12 Dec the page they open says 100% off making, 3.1% to 30.9% below list, median 13.1%; no ad says so.",
+                      "why": "Your largest series: 23 of your 32 ads, 19 ideas; none shows a price. Since 12 Dec every piece on the page they open says 100% off making, on 13 Dec a median 12.6% below list; no ad says so.",
                       "basis": SER_B_50, "evidence": "strong", "effort": "Low",
                       "first_test": "Frame the 13 catalogue cards on the offer with list price, making saved and price paid, as the listing shows them.",
                       "script": 1},
             "start": [
                 {"title": "Make wedding films; GIVA runs nine.",
-                 "why": "GIVA's wedding set: 9 of its 130 ads, 8 ideas, started 27 Nov to 8 Dec, among them a sangeet skit and a guest to camera. None of your 32 mentions a wedding.",
+                 "why": "GIVA's wedding set: 9 of its 156 ads, 8 ideas, started 27 Nov to 8 Dec, among them a sangeet skit and a guest to camera. None of your 32 mentions a wedding.",
                  "basis": SER_A_WED, "evidence": "strong", "effort": "Medium",
                  "first_test": "A 40-second Hinglish scene: the bride's side picks one diamond piece; the making saving said in rupees.",
                  "script": 2},
@@ -455,53 +489,53 @@ persp = {
                  "first_test": "One staff member, 35 seconds, Hinglish: what making charges are and what the offer saves on one ring.",
                  "script": 3},
                 {"title": "Carry your site's promises into the ads.",
-                 "why": "Your home page lists 15-day returns, lifetime exchange, a 1-year warranty and BIS hallmark; none of your 32 ad texts carries them; 28 end on \"*TCA\". GIVA lists a 6-month warranty in 47 of its 130 ad texts.",
+                 "why": "Your home page lists 15-day returns, lifetime exchange, a 1-year warranty and BIS hallmark; none of your 32 ad texts carries them; 28 end on \"*TCA\". GIVA lists a 6-month warranty in 68 of its 156 ad texts.",
                  "basis": TRUST_ADS, "effort": "Low",
                  "first_test": "Add the four site lines to the text of the 23 making-charge ads, and a 30-second promise film.",
                  "script": 4},
             ],
             "stop": [
                 {"title": "Say the offer the page shows, and drop EXTRA 25%.",
-                 "why": "From 12 Dec both pages your 23 offer ads open say 100% off making; the ads still say 50%. 22 also promise an extra 25% on ₹1 lakh+ bills that no page shows.",
+                 "why": "On 12 and 13 Dec every piece on both pages your 23 offer ads open says 100% off making; the ads, and the offer page's heading, still say 50%. 22 also promise an extra 25% no page shows.",
                  "basis": OFFER_ADS, "effort": "Low",
                  "first_test": "Today: put the page's offer and end date on the cards and texts, and take out the extra 25% until a page shows it."},
                 {"title": "Make \"Under ₹25000\" true on the page it opens.",
-                 "why": "The nine-tile grid says Under ₹25000 and opens the offer page, where 4 of the first 20 pieces were under ₹25,000 on 12 Dec (3 on 10 and 11 Dec).",
+                 "why": "The nine-tile grid says Under ₹25000 and opens the offer page, where 1 of the first 20 pieces was under ₹25,000 on 13 Dec (4 on 12 Dec, 3 on 10 and 11 Dec).",
                  "basis": UNDER25, "effort": "Low",
                  "first_test": "Point both grid ads at a listing filtered to under ₹25,000, or name the nine pieces with prices.",
                  "script": 5},
             ],
         },
-        "workhorse_read": "Strictly, your 32 ads are 28 ideas, none above 2 ads; but one offer carries 23 of them, 50% off making, under five text families, and 18 of your 24 image ads are catalogue cards built from 5 templates. GIVA spreads 130 over 92 ideas, none above 4 ads; it leans on the NEW15 code (55 ads), price-drop lines (14), a December BOSS sale (14) and a wedding set (9).",
-        "now_read": "All 32 of your ads started 15 Nov to 10 Dec: 4 in November (three catalogue cards and the 18-years film) and 28 in December, 25 of them on 8 to 10 Dec. GIVA started 79 of its 130 in the 30 days to 12 Dec, 38 of them in December; its 5 newest-read ads, Heer cards, started 14 and 15 Oct.",
+        "workhorse_read": "Strictly, your 32 ads are 28 ideas, none above 2 ads; but one offer carries 23 of them, 50% off making, under five text families, and 18 of your 24 image ads are catalogue cards built from 5 templates. GIVA spreads 156 over 113 ideas, none above 4 ads; it leans on the NEW15 code (73 ads), a December BOSS sale (18), price-drop lines (14), Pataka cards (15) and a wedding set (9).",
+        "now_read": "All 32 of your ads started 15 Nov to 10 Dec: 4 in November (three catalogue cards and the 18-years film) and 28 in December, 25 of them on 8 to 10 Dec. GIVA started 96 of its 156 in the 30 days to 13 Dec, 44 of them in December; of its 26 newest-read ads, 15 are Pataka cards from 18 and 24 Nov and 3 are Heer cards from 14 and 15 Oct.",
         "india_read": [LANG_B, TIME_B, DEST_B],
         "scripts": B_SCRIPTS,
     },
     "extras": {
-        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md: GIVA's 130 written-up ads, CaratLane's 32) and from each brand's website on 10 Dec 2026, CaratLane's offer, latest-designs and Dhruva pages again on 11 Dec, and GIVA's Heer page and CaratLane's two offer pages again on 12 Dec (research/<brand>/site.md): GIVA's collection pages, and CaratLane's India pages read from the body of a redirect to its US shop. Prices are the first 20 pieces of each listing only.",
-        "products_note": "Lopsided sample: 130 ads against 32, CaratLane's all started 15 Nov to 10 Dec. No shared product: GIVA sells 925 silver, CaratLane diamonds and gold.",
-        "map_note": "These two sell different things, 925 silver from ₹999 against natural diamonds and gold from about ₹15,000, so this map compares each whole sample, not one product; the nearest overlap, diamonds in gold, is in What is comparable below. CaratLane's 8 videos are a small base, so its video cells show counts, are not shaded and carry at most moderate evidence; its 24 image ads are a full base, but 18 of them are catalogue cards whose picture the feed picks. Read every CaratLane row as one December push: 25 of its 32 ads started on 8 to 10 Dec. GIVA's first-30 line comes from its 22 to 23 Nov default view (its all-ads view sorted by most impressions returned 30 ads already held, with no ranks recorded); CaratLane's all-ads view returned ads once, 27 of its 32 sorted lowest impressions first, so its lean is not recorded.",
+        "source": "Read from each brand's ads by hand (research/<brand>/concepts.md: GIVA's 156 written-up ads, CaratLane's 32) and from each brand's website on 10 Dec 2026, CaratLane's offer, latest-designs and Dhruva pages again on 11 Dec, GIVA's Heer page and CaratLane's two offer pages again on 12 Dec, and GIVA's Heer, Pataka and sale pages and CaratLane's six offer pages again on 13 Dec (research/<brand>/site.md): GIVA's collection pages, and CaratLane's India pages read from the body of a redirect to its US shop. Prices are the first 20 pieces of each listing only.",
+        "products_note": "Lopsided sample: 156 ads against 32, CaratLane's all started 15 Nov to 10 Dec. No shared product: GIVA sells 925 silver, CaratLane diamonds and gold.",
+        "map_note": "These two sell different things, 925 silver from ₹499 against natural diamonds and gold from about ₹15,000, so this map compares each whole sample, not one product; the nearest overlap, diamonds in gold, is in What is comparable below. CaratLane's 8 videos are a small base, so its video cells show counts, are not shaded and carry at most moderate evidence; its 24 image ads are a full base, but 18 of them are catalogue cards whose picture the feed picks. Read every CaratLane row as one December push: 25 of its 32 ads started on 8 to 10 Dec. GIVA's first-30 line comes from its 22 to 23 Nov default view (its all-ads view sorted by most impressions returned 30 ads already held, with no ranks recorded); CaratLane's all-ads view returned ads once, 27 of its 32 sorted lowest impressions first, so its lean is not recorded.",
         "comparable": {
             "title": "What is comparable",
             "lede": "Different products, often the same buyer and the same month. These are the parts of the two brands' ads that can be set side by side.",
             "rows": [
                 {"label": "Diamonds in gold, the one near-overlap",
-                 "A": {"text": "Heer, lab-grown diamonds in 9 to 18 KT gold: 7 of 130 ads, all image, started 12 to 15 Oct, all \"0 making charges\". On 12 Dec the site printed \"0% Making charges\" under each of its first 20 pieces, beside a struck price 6% to 30% higher; Heer starts at ₹6,000.",
+                 "A": {"text": "Heer, lab-grown diamonds in 9 to 18 KT gold: 10 of 156 ads, all image, started 12 to 15 Oct, all \"0 making charges\". On 13 Dec the site printed \"0% Making charges\" under each of its first 20 pieces, beside a struck price and 6% to 30% off it; Heer starts at ₹6,000.",
                        "ads": ["1098069136144231", "2313116952778069", "3084999575164828", "4532349197038583"]},
-                 "B": {"text": "Natural diamonds in gold: 23 of 32 ads sell 50% off making on all diamond designs, started 4 to 10 Dec. From 12 Dec the pages they open say 100% off making; the offer page's first 20 run ₹14,513 to ₹16,33,034 at list, 4 under ₹25,000, and the Dhruva page's from ₹83,174.",
+                 "B": {"text": "Natural diamonds in gold: 23 of 32 ads sell 50% off making on all diamond designs, started 4 to 10 Dec. Since 12 Dec every piece on the pages they open says 100% off making; on 13 Dec the offer page's first 20 ran ₹20,870 to ₹16,04,241 at list, 1 under ₹25,000, and the Dhruva page's from ₹83,236.",
                        "ads": ["1985191039531895", "1182609284299485", "4792251427728797", "1854161102385264"]}},
                 {"label": "Silver",
-                 "A": {"text": "925 silver on 118 of 130 ads; the site's first 20 pieces run ₹999 to ₹4,499.",
+                 "A": {"text": "925 silver on 139 of 156 ads; the site's first 20 pieces run ₹999 to ₹4,499, the Pataka page's ₹499 to ₹2,499.",
                        "ads": ["1129714790039248", "1785816762978457", "1131794193178758"]},
                  "B": {"text": "Shaya, natural diamonds set in 925 silver: 3 of 32 ads (a film and two catalogue cards), 20% off the full price to 16 Dec; all 20 first pieces under ₹25,000. None shows the Shaya name or the 20% on screen.",
                        "ads": ["1780986442970547", "4597823090497138", "1817788369501286"]}},
                 {"label": "What the percentage is off",
-                 "A": {"text": "The struck price. Codes take 15% (NEW15), 20% (STEAL, ROYAL) or 10% (LOYAL); cards say up to 30% or 50%. On 10 Dec the first 20 pieces of most pages showed 27% to 72% off a struck price. Heer's 0% is off the making charge, and the page adds 6% to 30% off a struck price.",
+                 "A": {"text": "The struck price. Codes take 15% (NEW15), 20% (STEAL, ROYAL) or 10% (LOYAL); cards say up to 30% or 50%. On 10 and 13 Dec the first 20 pieces of most pages showed 27% to 72% off a struck price, Pataka's 38% to 55%. Heer's 0% is off the making charge, and the page adds 6% to 30% off a struck price.",
                        "ads": ["1785816762978457", "1097749866583674", "4774264762858697", "1098069136144231"]},
-                 "B": {"text": "The making charge, on 25 of 32 ads (50%, 15%, 10%). On 12 Dec the pages said 100% off making: 3.1% to 30.9% off the price on the offer page, 2.2% to 7.7% on Dhruva (1.1% to 3.8% under the 50% text on 11 Dec). Only the 20% on its 3 silver ads is off the full price.",
+                 "B": {"text": "The making charge, on 25 of 32 ads (50%, 15%, 10%). On 13 Dec the pieces said 100% off making: 1.5% to 22.2% off the price on the offer page, 2.2% to 7.7% on Dhruva (1.1% to 3.8% under the 50% text on 11 Dec). Only the 20% on its 3 silver ads is off the full price.",
                        "ads": ["1985191039531895", "4792251427728797", "1617652059568448", "1780986442970547"]}},
                 {"label": "Trust lines in the ads",
-                 "A": {"text": "Ad texts list a 6-month warranty (47 of 130) and lifetime plating (49); end cards print a store count; 3 texts a customer count; five Heer texts list BIS Hallmark and buyback, which the Heer page does not. No image ad shows a rating, though the site shows one beside every piece.",
+                 "A": {"text": "Ad texts list a 6-month warranty (68 of 156) and lifetime plating (70); end cards print a store count; 3 texts a customer count; all 10 Heer texts list BIS Hallmark and buyback, which the Heer page does not. No image ad shows a rating, though the site shows one beside every piece.",
                        "ads": ["1792767265096075", "1129714790039248", "1098069136144231", "1919395042743834"]},
                  "B": {"text": "\"A TATA Product\" in 8 ad texts and on every film; \"*TCA\" ends 28 of 32 texts. The site's 15-day return, lifetime exchange and 1-year warranty are in none.",
                        "ads": ["1617652059568448", "1985191039531895"]}},
@@ -511,17 +545,17 @@ persp = {
                  "B": {"text": "No one speaks to camera in 32 ads; 7 of 8 videos have no speech. A face is shown in 2 ads, a Hinglish voice film and a portrait; the rest show pieces, hands, an arm, an ear or a cat.",
                        "ads": ["1140734635439378", "2116935985607297", "1136132985712913"]}},
                 {"label": "Where the button goes",
-                 "A": {"text": "68 of 130 to giva.co, 30 to checkout.giva.co collections, 21 to the app's Play Store page, 5 to Instagram, 4 to a franchise lead form, 2 to the Facebook page.",
+                 "A": {"text": "90 of 156 to giva.co, 30 to checkout.giva.co collections, 23 to the app's Play Store page, 6 to Instagram, 4 to a franchise lead form, 3 to the Facebook page.",
                        "ads": ["1801625404293475", "1141463245405595", "1097749866583674"]},
                  "B": {"text": "28 of 32 to caratlane.com, 7 pages (20 to the offer page, 1 to Dhruva), 2 to Facebook canvas pages, 2 to the Instagram profile.",
                        "ads": ["1985191039531895", "4792251427728797", "1136132985712913", "2116935985607297"]}},
                 {"label": "Dates and deadlines",
-                 "A": {"text": "Ads started 12 Oct to 9 Dec. Black Friday cards give a start date (\"starting 25th November\") and no ad gives an end date.",
-                       "ads": ["2121373598516440", "1618294676370194", "1200329775767002"]},
+                 "A": {"text": "Ads started 12 Oct to 11 Dec. Black Friday cards give a start date (\"starting 25th November\") and no ad gives an end date; the swap carousels of 11 Dec say the swap \"is coming back\" with no date.",
+                       "ads": ["2121373598516440", "1618294676370194", "1631421121636942"]},
                  "B": {"text": "All 32 started 15 Nov to 10 Dec, 25 on 8 to 10 Dec. The site's offers end 16 Dec (Shaya) and 27 Dec; no ad gives an end date.",
                        "ads": ["2016240772378404", "1780986442970547", "1242555411427878"]}},
                 {"label": "How the image ads are built",
-                 "A": {"text": "43 of 88 image ads are catalogue ads whose picture the feed picks; 37 of 88 put the offer as the largest text, 12 of them December BOSS sale cards and 6 Heer cards.",
+                 "A": {"text": "43 of 114 image ads are catalogue ads whose picture the feed picks; 46 of 114 put the offer as the largest text, 16 of them December BOSS sale cards and 9 Heer cards; 15 Pataka cards share one template.",
                        "ads": ["1118339297245197", "1581706486594228", "1645445383702495", "1098069136144231"]},
                  "B": {"text": "18 of 24 image ads are catalogue cards with no words on the picture, 5 templates in all; 4 put the 50% on the picture. One offer runs under five ad texts, and the 15 image ads that open the offer page carry 14 campaign tags.",
                        "ads": ["2577128372777645", "1539256091383646", "1355606913287955", "1182609284299485"]}},
@@ -529,23 +563,23 @@ persp = {
         },
         "contradictions": {
             "A": [
-                {"text": "NEW15's condition: of 49 ad texts with the code, 18 say first order, 19 say ₹999 and above, 12 neither; one card prints \"on purchase of ₹999\" over text saying first order. The site's banner says \"New here?\".",
-                 "ads": ["933997239574786", "1129714790039248", "1792767265096075", "1044702731949010"]},
-                {"text": "Heer: five cards say \"0 MAKING* CHARGES\" and their texts list \"BIS Hallmark\" and \"Lifetime Exchange & Buyback\"; on 12 Dec the Heer page said hallmarked gold and lifetime exchange, no buyback, and showed 6% to 30% off a struck price beside \"0% Making charges\", which no card mentions.",
-                 "ads": ["1098069136144231", "1153798747306953", "1578773300145860", "2217443275835970", "4532349197038583"]},
+                {"text": "NEW15's condition: of 67 ad texts with the code, 18 say first order, 36 say ₹999 and above, 13 neither; one card prints \"on purchase of ₹999\" over text saying first order. One gift-box photo carries ₹999 in one ad's text and no minimum in its twin's (with STEAL, ₹1,999 and none); no gift-box card prints a minimum. The site's banner says \"New here?\".",
+                 "ads": ["933997239574786", "1829936744898440", "29586940857609998", "2242716256316533", "2073868107334724"]},
+                {"text": "Heer: all 10 texts list \"BIS Hallmark\" and \"Lifetime Exchange & Buyback\"; on 13 Dec the Heer page said hallmarked gold and lifetime exchange, no buyback, that lab-grown diamonds are \"not typically considered financial investments\", and showed 6% to 30% off a struck price beside \"0% Making charges\". Nine of the ads open a Heer page that returned 404.",
+                 "ads": ["1086023991082727", "2901340426909219", "4670564886510670", "1098069136144231", "1153798747306953", "1578773300145860", "2217443275835970", "4532349197038583"]},
+                {"text": "Pataka: 15 cards print only \"Flat 15% OFF above ₹999\" and their texts say \"925 Sterling Silver\" over gold-toned and enamel pieces. The page they open is titled \"Shop Diwali Pataka Jewellery Collection\", though no card says Diwali and all started 10 or 16 days after it, and lists its first 20 at ₹499 to ₹2,499, each 38% to 55% below a struck price, 4 under the ₹999 floor.",
+                 "ads": ["1121912830751983", "1143822138141325", "1419911140332017", "1466478501565617", "4683664245238719"]},
                 {"text": "Store count: end cards say 350+ (six films), 400 (seven) or 400+ (six from 1 Dec); the 350+ wedding films started the same days as a 400+ card, and the franchise cards of 7 Dec say 270+.",
                  "ads": ["1799050587814614", "2190944584828299", "1641202894463916", "1141463245405595"]},
-                {"text": "\"UPTO 50% OFF\" on 17 cards; 16 open the price-drop page, where 7 of the first 20 pieces were more than 50% below their struck price on 10 Dec (up to 72%).",
-                 "ads": ["1785816762978457", "1385021503594157", "1645445383702495", "2511514862590783"]},
-                {"text": "\"Lifetime Plating\" in 49 of 130 ad texts and on end cards; the site's silver page says \"lifetime replating guarantee on select pieces\".",
+                {"text": "\"Lifetime Plating\" in 70 of 156 ad texts and on end cards; the site's silver page says \"lifetime replating guarantee on select pieces\".",
                  "ads": ["1792767265096075", "933997239574786", "4478219495729119"]},
             ],
             "B": [
-                {"text": "The ads say \"FLAT 50% off\" making; from 12 Dec both pages they open say \"Flat 100% off on Making Charges\" (to 27 Dec). On 11 Dec the Dhruva page's 50% came to 1.1% to 3.8% below list; on 12 Dec, 2.2% to 7.7%.",
+                {"text": "The ads say \"FLAT 50% off\" making; on 12 and 13 Dec every piece on both pages they open says \"Flat 100% off on Making Charges\" (12 to 27 Dec), while the offer page's own heading still says \"Flat 50% Off\". On 11 Dec the Dhruva page's 50% came to 1.1% to 3.8% below list; on 13 Dec, 2.2% to 7.7%.",
                  "ads": ["4792251427728797", "1985191039531895", "1140734635439378"]},
-                {"text": "\"EXTRA 25%\" on a ₹1 lakh+ bill in 22 ad texts; on the picture of only the 2 gold-plinth cards, in no film, and on no page read on 10 to 12 Dec, the Dhruva page included.",
+                {"text": "\"EXTRA 25%\" on a ₹1 lakh+ bill in 22 ad texts; on the picture of only the 2 gold-plinth cards, in no film, and on no page read on 10 to 13 Dec, the Dhruva page included.",
                  "ads": ["1182609284299485", "2622358961510636", "4792251427728797", "1539256091383646"]},
-                {"text": "\"Under ₹25000\" on the nine-tile grid opens the offer page, where 4 of the first 20 pieces were under ₹25,000 on 12 Dec (3 on 10 and 11 Dec).",
+                {"text": "\"Under ₹25000\" on the nine-tile grid opens the offer page, where 1 of the first 20 pieces was under ₹25,000 on 13 Dec (4 on 12 Dec, 3 on 10 and 11 Dec).",
                  "ads": ["1242555411427878", "29717509097914887"]},
                 {"text": "Three ads sell silver diamond at 20% off MRP; none shows the 20% or the Shaya name on screen, and the film that names Shaya Diamonds shows silver rings and a coffee cup.",
                  "ads": ["1780986442970547", "4597823090497138", "1817788369501286"]},

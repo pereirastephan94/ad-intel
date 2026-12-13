@@ -6,8 +6,9 @@ four-platform catalogue set (12) and unfilled placeholders (33), which are produ
 creative series; CaratLane's wordless catalogue cards (18 ads across 5 products: as a series the score would count the feed's
 products as re-cuts and rank a production device above the offer it carries), its five text families and audience-split
 campaign tags (both inside the 50% set), "same file, two shapes" (4 pairs) and silent films (7 of 8).
-NEW15 is built from the ad texts (49 carry the code) plus the 6 ads that print it on the card only (c21, c22, c33),
-as concepts.md counts it (55 of 130).
+NEW15 is built from the ad texts (67 carry the code) plus the 6 ads that print it on the card only (c21, c22, c33),
+as concepts.md counts it (73 of 156). The Pataka cards (c96 to c108, 15 ads) are their own series too: one card template, one
+landing page, one offer bar; they sit in NEW15 as well, as concepts.md counts them in both.
 Usage: python3 make_series.py <out series.json>"""
 import json
 import sys
@@ -21,7 +22,7 @@ def load(b):
     cid = {}
     for k, a in ads.items():
         f = (R / b / "videos" / a["video_asset"] / "tags.json") if a.get("video_asset") else (R / b / "statics" / f"{k}.tags.json")
-        if f.exists():  # written-up ads only (all 130 and 32 are written up on 12 Dec)
+        if f.exists():  # written-up ads only (all 156 and 32 are written up on 13 Dec)
             cid[k] = json.loads(f.read_text())["tags"]["concept_id"]
     return ads, cid
 
@@ -47,26 +48,28 @@ CREATOR = ("1131794193178758 39690423243905854 1125336073326009 2338917666965850
            "1177318801472404 1468476385471717 1799050587814614 2230506757843046 1200329775767002").split()
 TXT = {k: " ".join(str(a.get(f) or "") for f in ("body", "headline", "link_description")) for k, a in A.items() if k in ca}
 NEW15 = sorted(k for k in ca if "NEW15" in TXT[k].upper() or ca[k] in ("GV-c21", "GV-c22", "GV-c33"))
-assert set(NEW15_OLD) <= set(NEW15) and sum("NEW15" in TXT[k].upper() for k in NEW15) == 49
+assert set(NEW15_OLD) <= set(NEW15) and sum("NEW15" in TXT[k].upper() for k in NEW15) == 67
 for lid in NEW15 + CREATOR:
     assert lid in A, lid
-assert len(set(NEW15)) == 55 and len(set(CREATOR)) == 11
+assert len(set(NEW15)) == 73 and len(set(CREATOR)) == 11
 
 series = {
     "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md and extras.json, every ad id listed. Read by compute.py --series.",
     "A": [
         {"name": "NEW15, the 15% code", "ads": NEW15,
-         "note": "One code, 15% off, on 55 of 130 ads across 37 ideas, started 12 Oct to 6 Dec 2026; of the 49 ad texts that carry it, 18 tie it to a first order, 19 to ₹999 and above and 12 to nothing, and 6 ads print it on the card only."},
-        {"name": "BOSS sale, December", "ads": by_c(ca, "GV", [63, 64, 65, 66, 67, 68, 69, 70, 71]),
-         "note": "Fourteen image ads on 9 ideas, started 5 to 7 Dec 2026: ten pink cards with a maroon BOSS badge and UPTO 50% OFF, each idea in a tall and a square crop, and four Bling Out Season Sale ads with FLAT 20% (STEAL) or 15% (NEW15)."},
+         "note": "One code, 15% off, on 73 of 156 ads across 52 ideas, started 12 Oct to 11 Dec 2026; of the 67 ad texts that carry it, 18 tie it to a first order, 36 to ₹999 and above and 13 to nothing, and 6 ads print it on the card only."},
+        {"name": "Pataka cards", "ads": by_c(ca, "GV", list(range(96, 109))),
+         "note": "Fifteen image ads on 13 ideas, started 18 and 24 Nov 2026, ten and sixteen days after Diwali (8 Nov): one card template (a pun line with pataka or dhamaka, an \"ON YOU\" and an \"UP CLOSE\" photo, a bar \"Flat 15% OFF above ₹999 | Code: NEW15\"), one landing page; no card shows a price or says Diwali."},
+        {"name": "BOSS sale, December", "ads": by_c(ca, "GV", [63, 64, 65, 66, 67, 68, 69, 70, 71, 112, 113]),
+         "note": "Eighteen image ads on 11 ideas, started 5 to 11 Dec 2026: ten pink cards with a maroon BOSS badge and UPTO 50% OFF, each idea in a tall and a square crop, four Bling Out Season Sale ads with FLAT 20% (STEAL) or 15% (NEW15), and one gift-box photo in four ads, two at 15% with NEW15 and two at 20% with STEAL."},
         {"name": "Wedding season set", "ads": by_c(ca, "GV", [56, 59, 72, 73, 74, 76, 77, 78]),
          "note": "Nine ads on 8 ideas, started 27 Nov to 8 Dec 2026, every ad text about weddings: a sangeet skit, a wedding-guest talk from a car, a chai-stall bride's side against groom's side, a haldi film and Instagram cards; none carries an offer."},
         {"name": "Black Friday, up to 30% off", "ads": by_c(ca, "GV", [17, 18, 19, 20, 53, 54]),
          "note": "Four films that end on one black-cat card, \"UPTO 30% OFF\", \"starting 25th November\", started 20 to 22 Nov 2026, and three catalogue ads, \"no code needed\", started 24 and 25 Nov."},
         {"name": "Prices crashed and price drop", "ads": by_c(ca, "GV", [24, 32, 34, 35, 81, 85, 87]),
-         "note": "Fourteen ads, started 12 Oct to 23 Nov 2026, built on lower prices that are a code or an up-to figure, never a stated price: \"Our prices crashed!\", \"Less price, same silver sparkle\", \"Upto 50% OFF\"."},
-        {"name": "Heer, 0 making charges", "ads": by_c(ca, "GV", [29, 30, 88, 89, 90, 91, 92]),
-         "note": "Seven image ads for Heer by GIVA, lab-grown diamonds in gold, started 12 to 15 Oct 2026: five cards in one layout with a large \"0 MAKING* CHARGES\" over five photos and lines (self-treat, self-love, proposal, workwear, love story), a ring card in a velvet box and a catalogue packshot; no film."},
+         "note": "Fourteen ads, started 12 Oct to 24 Nov 2026, built on lower prices that are a code or an up-to figure, never a stated price: \"Our prices crashed!\", \"Less price, same silver sparkle\", \"Upto 50% OFF\"."},
+        {"name": "Heer, 0 making charges", "ads": by_c(ca, "GV", [29, 30, 88, 89, 90, 91, 92, 93, 94, 95]),
+         "note": "Ten image ads for Heer by GIVA, lab-grown diamonds in gold, started 12 to 15 Oct 2026: eight cards in one layout with a large \"0 MAKING* CHARGES\" over eight photos and lines (self-treat, self-love, proposal, workwear, love story, a workday pendant, a gift bow, a starfish), a ring card in a velvet box and a catalogue packshot; no film."},
         {"name": "Creator-style first person", "ads": CREATOR,
          "note": "Eleven ads, started 29 Oct to 9 Dec 2026, spoken in the first person or credited to a handle in the text (\"Shop through my Wishlink!\", \"my code NEW15\"); no name is given on screen."},
         {"name": "Getting ready against the clock", "ads": by_c(ca, "GV", [4, 5]),
@@ -89,8 +92,8 @@ series = {
          "note": "Two catalogue ads with a placeholder headline, started 25 and 26 Nov 2026: 15% off making on unstudded gold and 10% off making on 22 KT."},
     ],
 }
-want = {"NEW15, the 15% code": 55, "BOSS sale, December": 14, "Wedding season set": 9, "Black Friday, up to 30% off": 8,
-        "Prices crashed and price drop": 14, "Heer, 0 making charges": 7, "Creator-style first person": 11, "Getting ready against the clock": 4,
+want = {"NEW15, the 15% code": 73, "Pataka cards": 15, "BOSS sale, December": 18, "Wedding season set": 9, "Black Friday, up to 30% off": 8,
+        "Prices crashed and price drop": 14, "Heer, 0 making charges": 10, "Creator-style first person": 11, "Getting ready against the clock": 4,
         "Silent brand films": 4, "Christmas gifting films": 3, "Repeat-customer codes": 4,
         "Flat 50% off making charges": 23, "Silver diamond, 20% off MRP": 3, "Brand and mood, no offer": 3,
         "Catalogue cards on making charges": 2}

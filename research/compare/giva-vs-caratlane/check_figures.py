@@ -11,9 +11,9 @@ persp = json.loads((P / "perspectives.json").read_text())
 ads = c["ads"]
 A = {i: a for i, a in ads.items() if a["brand"] == "A"}
 B = {i: a for i, a in ads.items() if a["brand"] == "B"}
-rawA = {k: v for k, v in json.loads(Path("research/giva/ads.json").read_text()).items() if k in ads}  # all 130 written up
+rawA = {k: v for k, v in json.loads(Path("research/giva/ads.json").read_text()).items() if k in ads}  # all 156 written up
 rawB = json.loads(Path("research/caratlane/ads.json").read_text())
-assert len(rawA) == 130 and len(rawB) == 32
+assert len(rawA) == 156 and len(rawB) == 32
 gsite = Path("research/giva/site.md").read_text()
 csite = Path("research/caratlane/site.md").read_text()
 fails = n = 0
@@ -38,15 +38,15 @@ def cid(i):
 
 row = {r["id"]: r for r in c["rows"]}
 mb = c["meta"]["brands"]
-ok(mb["A"]["n"] == 130 and mb["A"]["n_video"] == 42 and mb["A"]["n_image"] == 88, "GIVA 130 = 42 + 88")
+ok(mb["A"]["n"] == 156 and mb["A"]["n_video"] == 42 and mb["A"]["n_image"] == 114, "GIVA 156 = 42 + 114")
 ok(mb["B"]["n"] == 32 and mb["B"]["n_video"] == 8 and mb["B"]["n_image"] == 24, "CaratLane 32 = 8 + 24")
 ok(mb["B"]["top30_all"] is None, "CaratLane lean not recorded")
 ok(mb["A"]["top30_all"] == {"video": 1, "image": 29, "n": 30}, "GIVA first 30: 1 video, 29 image")
 # verdicts and rows
 ok(row["V1"]["A"]["n"] == 7 and row["V1"]["A"]["ideas"] == 6 and row["V1"]["B"]["n"] == 0, "V1 7 of 42, 6 ideas; CaratLane 0")
 ok(row["V1"]["evidence"] == "moderate" and row["V1"]["status"] == "only_A", "V1 only GIVA, moderate")
-ok(row["V2"]["A"]["n"] == 30 and row["I1"]["A"]["n"] == 37 and row["I2"]["A"]["n"] == 51, "V2 30, I1 37, I2 51")
-ok(row["I1"]["status"] == "A_lead" and row["I1"]["A"]["ideas"] == 26 and row["I1"]["B"]["n"] == 4 and row["I1"]["evidence"] == "strong", "I1 GIVA 2x, 37 of 88, 26 ideas, strong")
+ok(row["V2"]["A"]["n"] == 30 and row["I1"]["A"]["n"] == 46 and row["I2"]["A"]["n"] == 68, "V2 30, I1 46, I2 68")
+ok(row["I1"]["status"] == "A_lead" and row["I1"]["A"]["ideas"] == 33 and row["I1"]["B"]["n"] == 4 and row["I1"]["evidence"] == "strong", "I1 GIVA lead, 46 of 114, 33 ideas, strong")
 ok(row["I3"]["A"]["n"] == 0 and row["I3"]["B"]["n"] == 0, "no proof image ads on either side")
 ser = {s["name"]: s for k in "AB" for s in c["lean"][k]["all"]["series"]}
 s50 = ser["Flat 50% off making charges"]
@@ -67,25 +67,36 @@ ok(not any(re.search(r"wedding|bride|shaadi", body(i), re.I) for i in B), "no Ca
 ok([cid(i) for i in wed["ad_ids"] if ads[i]["row"] == "V1"] == ["GV-c77"], "only the car talk is to camera in the wedding set")
 ok(all(ads[i]["tags"].get("offer") == "none" for i in wed["ad_ids"]), "wedding set: no offer")
 new15 = ser["NEW15, the 15% code"]
-ok(new15["n"] == 55 and new15["ideas"] == 37, "NEW15 55 ads, 37 ideas")
-ok(c["lean"]["A"]["all"]["series"][0]["name"] == "NEW15, the 15% code" and c["lean"]["A"]["all"]["series"][1]["name"] == "Prices crashed and price drop" and ser["Prices crashed and price drop"]["n"] == 14 and ser["Creator-style first person"]["n"] == 11, "series ranking NEW15, price drop 14, creator 11")
+ok(new15["n"] == 73 and new15["ideas"] == 52, "NEW15 73 ads, 52 ideas")
+ok([x["name"] for x in c["lean"]["A"]["all"]["series"][:5]] == ["NEW15, the 15% code", "BOSS sale, December", "Prices crashed and price drop", "Creator-style first person", "Pataka cards"] and ser["Prices crashed and price drop"]["n"] == 14 and ser["Creator-style first person"]["n"] == 11, "series ranking NEW15, BOSS 18, price drop 14, creator 11, Pataka 15")
+pat = ser["Pataka cards"]
+ok(pat["n"] == 15 and pat["ideas"] == 13 and {ads[i]["start_date"] for i in pat["ad_ids"]} == {"2026-11-18", "2026-11-24"} and all(ads[i]["medium"] == "image" for i in pat["ad_ids"]), "Pataka 15 image ads, 13 ideas, 18 and 24 Nov")
+ok(all("patakha-collection" in rawA[i]["landing_url"] and "999" in body(i) and "NEW15" in body(i) and "diwali" not in body(i).lower() and not re.search(r"₹\s?(?!999)\d", body(i)) for i in pat["ad_ids"]), "Pataka: one page, NEW15 over 999, no Diwali, no piece price")
+ok(all("925 Sterling Silver" in body(i) for i in pat["ad_ids"]), "Pataka texts say 925 Sterling Silver")
+ok("Shop Diwali Pataka Jewellery Collection" in gsite and "₹499 to ₹2,499, each 38% to 55% below a struck price" in gsite and "96 of them 925 Silver" in gsite, "site: Pataka page")
+ok(set(pat["ad_ids"]) <= set(new15["ad_ids"]), "Pataka inside NEW15")
+GB = ["1829936744898440", "29586940857609998", "2073868107334724", "2242716256316533"]
+ok("₹999" in body("1829936744898440") and "999" not in body("29586940857609998") and "₹1,999" in body("2242716256316533") and "1,999" not in body("2073868107334724") and "STEAL" in body("2073868107334724") and "NEW15" in body("29586940857609998"), "gift-box photo: two minimums")
+SW = ["1631421121636942", "2367507524103683"]
+ok(all(rawA[i]["extra"]["cards"] == 6 and "Ultimate Jewellery Swap" in body(i) and not re.search(r"\d+%|₹", body(i)) for i in SW) and {ads[i]["start_date"] for i in SW} == {"2026-12-11"}, "swap: 6 cards, no terms, 11 Dec")
 heer = ser["Heer, 0 making charges"]
-ok(heer["n"] == 7 and all(ads[i]["medium"] == "image" for i in heer["ad_ids"]) and min(ads[i]["start_date"] for i in heer["ad_ids"]) == "2026-10-12" and max(ads[i]["start_date"] for i in heer["ad_ids"]) == "2026-10-15", "Heer 7 image ads, 12 to 15 Oct")
-ok(sum(ads[i]["row"] == "I1" for i in heer["ad_ids"]) == 6, "6 Heer cards offer-led")
+ok(heer["n"] == 10 and all(ads[i]["medium"] == "image" for i in heer["ad_ids"]) and min(ads[i]["start_date"] for i in heer["ad_ids"]) == "2026-10-12" and max(ads[i]["start_date"] for i in heer["ad_ids"]) == "2026-10-15", "Heer 10 image ads, 12 to 15 Oct")
+ok(sum(ads[i]["row"] == "I1" for i in heer["ad_ids"]) == 9, "9 Heer cards offer-led")
 H5 = ["1098069136144231", "1153798747306953", "1578773300145860", "2217443275835970", "4532349197038583"]
-ok(all("BIS Hallmark" in body(i) and "Lifetime Exchange & Buyback" in body(i) and "heer-by-giva" in rawA[i]["landing_url"] for i in H5), "5 Heer texts list BIS Hallmark and buyback, land on the Heer page")
+ok(all("BIS Hallmark" in body(i) and "Lifetime Exchange & Buyback" in body(i) for i in heer["ad_ids"]) and sum("heer-by-giva" in rawA[i]["landing_url"] for i in heer["ad_ids"]) == 9, "all 10 Heer texts list BIS Hallmark and buyback, 9 land on the Heer page")
+ok("returned HTTP 404 again" in gsite and "not typically considered financial investments" in gsite, "site: Heer 13 Dec, 404, not investments")
 rd = ser["Getting ready against the clock"]
 ok(rd["n"] == 4 and rd["longest_days"] == 42 and max(a["days"] for a in A.values() if a["medium"] == "video") == 42, "getting ready 4 ads, 42 days = longest film")
 conc = c["lean"]["A"]["all"]["concentration"]
-ok(conc["top1_n"] == 4 and conc["top3_n"] == 10 and c["lean"]["A"]["all"]["ideas_total"] == 92, "GIVA 92 ideas, top 4, top three 10")
+ok(conc["top1_n"] == 4 and conc["top3_n"] == 10 and c["lean"]["A"]["all"]["ideas_total"] == 113, "GIVA 113 ideas, top 4, top three 10")
 ok({t["idea"] for t in c["lean"]["A"]["all"]["top"][:2]} == {"GV-c34", "GV-c75"}, "two 4-ad ideas: price drop and franchise")
 # NEW15 conditions over the ad texts that carry it
 texts = [" ".join(str(a.get(f) or "") for f in ("body", "headline", "link_description")) for a in rawA.values()]
 texts = [t for t in texts if "NEW15" in t.upper()]
-ok(len(texts) == 49, f"49 ad texts with NEW15 (got {len(texts)})")
+ok(len(texts) == 67, f"67 ad texts with NEW15 (got {len(texts)})")
 fo = [t for t in texts if re.search(r"first (order|purchase)|new customer", t, re.I)]
 n9 = [t for t in texts if t not in fo and re.search(r"₹\s?999|999\s?\+|above ₹?999", t)]
-ok(len(fo) == 18 and len(n9) == 19 and len(texts) - len(fo) - len(n9) == 12, f"NEW15 18 / 19 / 12 (got {len(fo)}, {len(n9)})")
+ok(len(fo) == 18 and len(n9) == 36 and len(texts) - len(fo) - len(n9) == 13, f"NEW15 18 / 36 / 13 (got {len(fo)}, {len(n9)})")
 ok("on purchase of ₹999" in (ads["933997239574786"]["hook_text"] or "") and "first order" in body("933997239574786"), "c84 card ₹999, text first order")
 # Heer
 ok("6% to 30% off, median 23.5%" in gsite and "not a \"BIS Hallmark\" claim" in gsite and "the word \"buyback\" is not on the page" in gsite, "site: Heer 12 Dec re-read")
@@ -93,9 +104,9 @@ ok("Prices Starting at ₹6,000" in gsite and "0% Making charges" in gsite, "sit
 ok("4.85 to 4.89 stars on 1,679 to 5,178" in gsite, "site ratings")
 ok("7 of the 20 are more than 50% below" in gsite, "site: 7 of 20 over 50%")
 ok("lifetime replating guarantee on select pieces" in gsite, "site: select pieces")
-ok(sum(bool(re.search("lifetime plating", a["body"] or "", re.I)) for a in rawA.values()) == 49, "49 texts lifetime plating")
-ok(sum(bool(re.search(r"6[- ]?months?[- ]warranty", " ".join(str(a.get(f) or "") for f in ("body", "headline", "link_description")), re.I)) for a in rawA.values()) == 47, "47 texts 6-month warranty")
-ok(sum(c["products"]["counts"]["A"][k] for k in c["products"]["counts"]["A"] if k not in ("heer_lab_diamond", "franchise", "wrapped_card")) == 118, "118 silver ads")
+ok(sum(bool(re.search("lifetime plating", a["body"] or "", re.I)) for a in rawA.values()) == 70, "70 texts lifetime plating")
+ok(sum(bool(re.search(r"6[- ]?months?[- ]warranty", " ".join(str(a.get(f) or "") for f in ("body", "headline", "link_description")), re.I)) for a in rawA.values()) == 68, "68 texts 6-month warranty")
+ok(sum(c["products"]["counts"]["A"][k] for k in c["products"]["counts"]["A"] if k not in ("heer_lab_diamond", "franchise", "wrapped_card", "jewellery_swap")) == 139, "139 silver ads")
 # proof texts
 ok("20 lakh+" in body("1129714790039248") and "20 lakh+" in body("1785047006039991") and "rate highest" in body("1919395042743834"), "proof claims in 3 texts")
 ok("1 Crore+" in body("1792767265096075"), "1 crore text")
@@ -108,6 +119,7 @@ ok(len(ext) == 22 and set(ext) < set(s50["ad_ids"]), "EXTRA 25% on 22 of the 23"
 ok("Only the two files of c14 (1182609284299485, 2622358961510636) show it on the picture" in Path("research/caratlane/concepts.md").read_text(), "only the plinth cards show 25%")
 ok("Still no extra 25%" in csite and "3.3% to 10.8% below list (median 6.4%)" in csite, "site 11 Dec re-read")
 ok("1.6% to 15.6%, median 6.5%" in csite and "3 of the first 20 pieces on the 50% page are priced below ₹25,000" in csite, "site 50% figures, under 25k")
+ok("1.5% to 22.2% below list (median 12.6%)" in csite and "Flat 50% Off Making On Charges" in csite and "1 of them under ₹25,000" in csite, "site 13 Dec CaratLane re-read")
 ok("\"Flat 100% off on Making Charges\", valid 12 Dec 2026" in csite and "3.1 to 30.9 percent below list (median 13.1)" in csite and "2.2 to 7.7 percent below (median 3.5)" in csite and "4 under ₹25,000" in csite, "site 12 Dec: 100% off making")
 ok("1.1 to 3.8 percent below (median 1.75)" in csite and "No \"extra 25%\"" in csite, "site 11 Dec Dhruva")
 ok("dhruva" in rawB["4792251427728797"]["landing_url"], "Dhruva ad lands on Dhruva")
@@ -120,28 +132,30 @@ hB = Counter(re.sub(r"^https?://([^/?]+)(/[^?]*)?.*", r"\1\2", a["landing_url"] 
 ok(sum(v for k, v in hB.items() if "caratlane.com" in k and "instagram" not in k) == 28 and len([k for k in hB if "caratlane.com" in k and "instagram" not in k]) == 7 and hB["www.caratlane.com/jewellery/flat+50+percent+on+making+charges.html"] == 20, f"CaratLane hosts {hB}")
 ok(sum(1 for a in B.values() if a["tags"].get("language") == "english") == 31, "CaratLane 31 English")
 ok(Counter(a["tags"]["concept_id"] for a in B.values() if a["tags"].get("face") == "actor_model")["CL-c01"] == 1, "faces")
-ok(c["now"]["A"]["n"] == 79 and c["launches"]["A"]["2026-12"] == 38, "GIVA 79 recent, 38 Dec")
+ok(c["now"]["A"]["n"] == 96 and c["launches"]["A"]["2026-12"] == 44, "GIVA 96 recent, 44 Dec")
 boss = ser["BOSS sale, December"]
-ok(boss["n"] == 14 and {ads[i]["start_date"] for i in boss["ad_ids"]} <= {"2026-12-05", "2026-12-06", "2026-12-07"}, "BOSS 14 on 5 to 7 Dec")
-ok(sum(1 for a in A.values() if "2026-10-12" <= a["start_date"] <= "2026-10-15") == 35, "35 on 12 to 15 Oct")
+ok(boss["n"] == 18 and boss["ideas"] == 11 and min(ads[i]["start_date"] for i in boss["ad_ids"]) == "2026-12-05" and max(ads[i]["start_date"] for i in boss["ad_ids"]) == "2026-12-11", "BOSS 18 on 11 ideas, 5 to 11 Dec")
+ok(sum(1 for a in A.values() if "2026-10-12" <= a["start_date"] <= "2026-10-15") == 40, "40 on 12 to 15 Oct")
 bf = [i for i in ser["Black Friday, up to 30% off"]["ad_ids"] if ads[i]["medium"] == "video"]
 ok(len({cid(i) for i in bf}) == 4 and {ads[i]["start_date"] for i in bf} <= {"2026-11-20", "2026-11-21", "2026-11-22"}, "four BF films 20 to 22 Nov")
 lang = Counter((a["medium"], a["tags"].get("language")) for a in A.values())
-ok(lang[("video", "english")] == 38 and lang[("video", "hinglish")] == 4 and lang[("image", "english")] == 87, "GIVA language split")
+ok(lang[("video", "english")] == 38 and lang[("video", "hinglish")] == 4 and lang[("image", "english")] == 98 and lang[("image", "hinglish")] == 16, "GIVA language split")
 hosts = Counter(re.sub(r"^https?://([^/]+).*", r"\1", a["landing_url"] or "") for a in rawA.values())
-ok(hosts["www.giva.co"] + hosts["giva.co"] == 68 and hosts["checkout.giva.co"] == 30 and hosts["play.google.com"] == 21
-   and hosts["instagram.com"] == 5 and hosts["fb.me"] == 4 and hosts["www.facebook.com"] == 2, f"GIVA hosts {hosts}")
+ok(hosts["www.giva.co"] + hosts["giva.co"] == 90 and hosts["checkout.giva.co"] == 30 and hosts["play.google.com"] == 23
+   and hosts["instagram.com"] == 6 and hosts["fb.me"] == 4 and hosts["www.facebook.com"] == 3, f"GIVA hosts {hosts}")
 # verdict lengths
 for k in "AB":
     ok(len(persp[k]["verdict"].split()) <= 30, f"verdict {k} <= 30 words")
 ids = re.findall(r"\b\d{15,17}\b", json.dumps(persp))
 ok(all(i in ads for i in ids), f"unknown ids {[i for i in ids if i not in ads][:5]}")
-ok(boss["rows"].get("I1") == 12, "12 BOSS cards offer-led")
+ok(boss["rows"].get("I1") == 16, "16 BOSS cards offer-led")
 page = Path("/tmp/claude-0/-home-user-ad-intel/a4bcc5c6-4d1a-5676-b1b0-2dff902eac6b/scratchpad/pages/giva-vs-caratlane/index.html").read_text()
 pd = [i for i in A if c["ads"][i]["tags"]["concept_id"] in {f"GV-c{n}" for n in (34, 35, 63, 64, 65, 66, 67, 81)}]
 ok(len(pd) == 17 and sum("price-drop" in rawA[i]["landing_url"] for i in pd) == 16, "17 UPTO 50% cards, 16 to price drop")
 ok(sum(rawA[i]["media_type"] == "DPA" for i in A) == 43, "43 GIVA catalogue ads")
-ok(sum(1 for i in A if ads[i]["row"] == "I1" and ads[i]["tags"]["concept_id"] in {f"GV-c{n}" for n in range(63, 72)}) == 12, "12 BOSS I1")
+ok(sum(1 for i in A if ads[i]["row"] == "I1" and ads[i]["tags"]["concept_id"] in {f"GV-c{n}" for n in list(range(63, 72)) + [112, 113]}) == 16, "16 BOSS I1")
+ok(sum(1 for i in A if ads[i]["medium"] == "image" and ads[i]["tags"]["language"] == "hinglish" and ads[i]["tags"]["concept_id"] in {f"GV-c{n}" for n in range(96, 109)}) == 15, "15 Pataka cards Hinglish")
+ok(max(a["days"] for a in A.values() if a["medium"] == "video") == 42 and max(a["days"] for a in A.values() if a["medium"] == "image") == 60, "longest film 42, image 60")
 for bad in ["{{", "Yami", "yami", "Saloni", "SALONI", "Surina", "(no text on the image)", "Jeeva", "Jeeba", "\u2014", "\u2013"]:
     ok(bad not in page, f"page holds {bad!r}")
 text = re.sub(r"<[^>]+>", " ", re.sub(r"data:[^\"')]+", "", page))
