@@ -18,14 +18,17 @@
   "centre_launch": "New centre or pre-launch card",
   "franchise": "Gym franchise, for investors",
   "renewal": "Renewal offers for members",
-  "power_up_static": "Power Up Sale image, no pass named"
+  "power_up_static": "Power Up Sale image, no pass named",
+  "centre_card": "Centre cards, Delhi region (video not seen)",
+  "brand_video": "Brand video, no product (video not seen)",
+  "sports_membership": "Sports membership, free swim (video not seen)"
  },
  "site": {
   "fetched": "2026-12-13",
   "A": [
    {
     "key": "cultpass_elite",
-    "claim": "Unlimited group classes, gyms and home workouts; 24-month packs rose ₹860 between 25 Nov and 12 Dec and fell back by ₹860 on 13 Dec: Bangalore and Hyderabad ₹27,890 (₹1,162 a month), Chennai and Pune ₹28,450 (₹1,185), Delhi NCR ₹33,050 (₹1,377), Mumbai ₹40,590 (₹1,691), Ahmedabad ₹25,490 (₹1,062); offer on 13 Dec: a free 2.5-month extension and Extra ₹2,500 off (12 Dec: Extra ₹2,200 off and a 1-month pause), while the pack pages say Extra ₹4,200 off",
+    "claim": "Unlimited group classes, gyms and home workouts; 24-month packs rose ₹860 between 25 Nov and 12 Dec and fell back by ₹860 on 13 Dec and were unchanged at a later read that day: Bangalore and Hyderabad ₹27,890 (₹1,162 a month), Chennai and Pune ₹28,450 (₹1,185), Delhi NCR ₹33,050 (₹1,377), Mumbai ₹40,590 (₹1,691), Ahmedabad ₹25,490 (₹1,062); offer on 13 Dec: a free 2.5-month extension and Extra ₹2,500 off (12 Dec: Extra ₹2,200 off and a 1-month pause), while the pack pages say Extra ₹4,200 off; the Indirapuram centre page shows the 24-month pack at ₹27,890 (₹1,162 a month), while the Delhi NCR pack page shows ₹33,050",
     "url": "https://www.cult.fit/fitness"
    },
    {
@@ -65,6 +68,23 @@
     "key": "centre_launch",
     "claim": "The centre pages for Viman Nagar, RS Puram and Mall Road redirect to next.cult.fit, which this session's proxy refuses, so the centres could not be confirmed; RS Puram's pre-launch ₹14,490 matches no Coimbatore ELITE pack (₹12,690 for 6 months, ₹17,790 for 12) and Mall Road's flat ₹2,000 off matches no Amritsar offer line (₹1,360, ₹1,800, ₹2,200, ₹3,340)",
     "url": "https://www.cult.fit/sitemap/center-pages.xml",
+    "status": "not_read"
+   },
+   {
+    "key": "centre_card",
+    "claim": "All eight centres the cards name are in the centre sitemap and their pages loaded (13 Dec); no page ranks a centre or says it is the leading spot, and every page carries the same one-line review; only Indirapuram's page has a pack table (24 months ₹27,890, ₹1,162 a month, the Bangalore price, against ₹33,050 on the Delhi NCR pack page); nearby centres are listed from ₹1,153 and ₹682 a month; none of the eight ads shows a price",
+    "url": "https://www.cult.fit/cult/cult-pass/delhi-ncr/cult-gym-indirapuram-hybrid/2546"
+   },
+   {
+    "key": "brand_video",
+    "claim": "No \"small wins\" line on any page read (13 Dec); the ad names no product, price or offer, so there is nothing on the site to check it against",
+    "url": "https://www.cult.fit/fitness",
+    "status": "unclear"
+   },
+   {
+    "key": "sports_membership",
+    "claim": "\"Try Swimming for FREE\", swimming, badminton and table tennis appear nowhere on the /fitness page (13 Dec); sports sit under PLAY, whose page did not load, so no free swim, limit, centre or price could be checked",
+    "url": "https://www.cult.fit/fitness",
     "status": "not_read"
    },
    {
@@ -272,6 +292,30 @@
   "1044012265425475": "cultpass_elite",
   "4594286684048237": "cultpass_elite",
   "29711854895100379": "cultpass_pro",
+  "1919114345894040": "cultpass_elite",
+  "4500935493383399": "cultpass_elite",
+  "4238122606478446": "cultpass_elite",
+  "1149215877490455": "cultpass_elite",
+  "1819571305831568": "cultpass_elite",
+  "4251541404979355": "cultpass_elite",
+  "1844911209880001": "cultpass_elite",
+  "1109210078598829": "cultpass_elite",
+  "2636742530098029": "cultpass_elite",
+  "1740343217659724": "cultpass_elite",
+  "1459589436355802": "cult_membership",
+  "1138270535586234": "centre_card",
+  "2450491432430497": "brand_video",
+  "2681829188990030": "brand_video",
+  "29334490719526262": "centre_card",
+  "1468533175224902": "centre_card",
+  "1774299601367670": "centre_card",
+  "2191513174778754": "centre_card",
+  "29252107371107986": "centre_card",
+  "1143121995193400": "cult_membership",
+  "2124059788316707": "centre_card",
+  "1129988176106848": "sports_membership",
+  "1889192198934268": "centre_card",
+  "2964778107212428": "cult_membership",
   "2941541369549817": "smart_scale",
   "1912200749756133": "coaching_cashback",
   "2996269977403566": "coaching_cashback",

@@ -1,5 +1,5 @@
 {
- "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from its 150-ad concepts.md (13 Dec 2026; 29 image ads and one video joined from its images-and-memes view on 12 Dec, 30 Year End cards from its all-ads view on 13 Dec), Fitelo from its 175-ad concepts.md (all written up; the 11 ads of the late 11 Dec search for \"and\" joined on the third pass, the 17 of the 12 Dec searches for \"and\" among video ads on the fourth, 9 more on 13 Dec); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
+ "_note": "Series and recurring devices per brand, from research/<brand>/concepts.md ('Series and recurring devices') and extras.json. Cult.fit from its 174-ad concepts.md (13 Dec 2026; 29 image ads and one video joined from its images-and-memes view on 12 Dec, 30 Year End cards from its all-ads view on 13 Dec, 24 video ads from its video-only view sorted by fewest impressions later on 13 Dec, whose videos were not seen), Fitelo from its 175-ad concepts.md (all written up; the 11 ads of the late 11 Dec search for \"and\" joined on the third pass, the 17 of the 12 Dec searches for \"and\" among video ads on the fourth, 9 more on 13 Dec); Fitelo's 'Identical image, different ad' pairs are a production note, not a series, so they are left out; so is the grey-haired man in a Fitelo polo on many image ads and end cards, a face across several products rather than one creative (the page names him as a device in the text, never by name). Library ids, all ads listed (extras.json lists three examples each). compute.py reads this with --series.",
  "A": [
   {
    "name": "Fitstart Days sale card",
@@ -43,9 +43,11 @@
     "1533712601774060",
     "1091108850133335",
     "1178315918019044",
-    "1199284319429123"
+    "1199284319429123",
+    "1919114345894040",
+    "1740343217659724"
    ],
-   "note": "One man reacts to four life events and says \"chalo cult chalte hai\" each time; the same clip runs in eight ads: four under different centres, two September \"For Every Moment\" ads with no centre and, from 10 and 11 December, a square cut under a headline that ranks India's Cult Gym first for fitness, with no centre or price."
+   "note": "One man reacts to four life events and says \"chalo cult chalte hai\" each time; the same clip runs in ten ads: four under different centres, four \"For Every Moment\" ads with no centre (two from September, two from 26 November, read 13 Dec on the video's asset id only) and, from 10 and 11 December, a square cut under a headline that ranks India's Cult Gym first for fitness, with no centre or price."
   },
   {
    "name": "Many formats, never bored",
@@ -68,9 +70,13 @@
     "1994434544566484",
     "978478648611022",
     "1428286499400835",
-    "1376362647553567"
+    "1376362647553567",
+    "4500935493383399",
+    "4238122606478446",
+    "1149215877490455",
+    "1459589436355802"
    ],
-   "note": "Five films, each with its own script, sell class variety as the cure for a boring routine: a man explaining three formats (3 ads), a train-anywhere voiceover (4), a workout-picker teaser (10), a first-timer mother (1) and a man who changed the room (1). All go to the app link."
+   "note": "Five films, each with its own script, sell class variety as the cure for a boring routine: a man explaining three formats (3 ads), a train-anywhere voiceover (4), a workout-picker teaser (13), a first-timer mother (1) and a man who changed the room (2). Four of the 23 (three picker ads and one room ad) started 26 November and are matched to their films by asset id only. All go to the app link."
   },
   {
    "name": "Power Up Sale, video cards and image statics",
@@ -163,9 +169,17 @@
     "1357444726445260",
     "1858362758701204",
     "2347874095999771",
-    "2773819289746470"
+    "2773819289746470",
+    "1138270535586234",
+    "29334490719526262",
+    "1774299601367670",
+    "29252107371107986",
+    "1468533175224902",
+    "2191513174778754",
+    "2124059788316707",
+    "1889192198934268"
    ],
-   "note": "Thirteen December ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\", naming a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice, and from 9 and 10 December four image ads whose first card is a wordless still of the same man); the price card never names the centre."
+   "note": "Twenty-one ads carry a headline that ranks a place first for fitness (\"<place>'s ... Fitness Spot!\") over one text, \"Your fitness upgrade is here!\". Thirteen from December name a centre (Lokhandwala, Kalyan, T Nagar, Alwarpet, Thubarahalli, Jakkur, Thane Anand Nagar) or none (the break-up gag's square cut, twice, and four image ads whose first card is a wordless still of the same man); the price card never names the centre. Eight more, single videos started 26 November, name centres in Gurugram (1), Noida (3), Ghaziabad (3) and Faridabad (1), so three Noida and three Ghaziabad centres each get the same headline; their text says sign up and we will call you, the button says Download. Their videos were not seen, and they are grouped as one idea on identical text alone, which may split once frames exist."
   },
   {
    "name": "Request A Callback over a price card",

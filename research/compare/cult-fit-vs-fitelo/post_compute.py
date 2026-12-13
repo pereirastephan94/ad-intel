@@ -32,6 +32,13 @@ Three defect classes found on the Mokobara and GIVA rebuilds (COMPARE_RUNBOOK.md
    Runs before step 2, so names in the readings become [name] too.
 6. Doubtful readings (12 Dec rebuild on 166 Fitelo ads). Scripts holding [?] get a "Doubtful reading" lead-in, and the
    method line says what [?] means.
+8. Videos not seen (13 Dec, 174 Cult.fit ads). The 24 ads of the later 13 Dec pass include 13 ads on 12 videos new to the sample
+   (CF-c38 to c42). The write-up could not download them (the video host answered 403), so it was made from the ad record only and
+   marks them "video not seen"; the puller's earlier pass had left stills and a machine transcript in each folder, but nobody has
+   looked at those frames or checked those words (one transcript is a single Chinese character, another a nonsense word). So these
+   13 ads show no still and no script, are never a standout and have no metrics.json (out of the timing figures); their
+   opening line is the ad text's, as tagged. The 11 ads on four videos already written up (c03, c06, c10, c12) keep those videos'
+   stills, scripts and metrics.
 7. Near-duplicate standout frames (12 Dec rebuild on 120 Cult.fit ads): a Cult.fit standout frame that repeats the last kept
    frame is dropped (the 4.1 s Power Up carousel card, now the lead ad of the highest-scoring idea, settles at 2 s).
 Usage: python3 post_compute.py <comparison.json>"""
@@ -298,7 +305,28 @@ for s in C["standouts"]["A"]:
     s["frames"] = kept
 assert dropped == 2, dropped
 
+# 8. Videos not seen (13 Dec, 174 ads): no still, no machine transcript, never a standout
+NOT_SEEN = {"905322355934805", "1464305952558944", "1526049099581777", "1839950230484512", "1408678058007591",
+            "2194586124532271", "1157070366720375", "1129010933447659",  # CF-c42, eight Delhi-region centre cards
+            "1126406819995788", "1658393145914205", "477865905086828", "2988554681353579"}  # CF-c38 to c41
+unseen = 0
+for k, a in ads.items():
+    if a["brand"] == "A" and a.get("asset") in NOT_SEEN:
+        assert a["tags"].get("video_not_seen") and a.get("row") is None, k
+        assert not (R / "cult-fit" / "videos" / a["asset"] / "metrics.json").exists(), k
+        a["still"], a["transcript"] = None, ""
+        unseen += 1
+assert unseen == 13, unseen
+assert not any(ads[s["ad_id"]].get("asset") in NOT_SEEN for s in C["standouts"]["A"])
+# Their idea names say the video was not seen; CF-c42's name quotes the ad's ranking headline, which the lint reads as the
+# page's own word, so it is described instead (as the series note does).
+IN = C["idea_names"]["A"]
+assert IN["CF-c42"].startswith('"<Place>\'s Top Fitness Spot!"'), IN["CF-c42"]
+IN["CF-c42"] = "Place-first fitness headline: eight centre cards, Gurugram, Noida, Ghaziabad, Faridabad"
+for cid_ in ("CF-c38", "CF-c39", "CF-c40", "CF-c41", "CF-c42"):
+    IN[cid_] += " (video not seen)"
+
 blob = json.dumps(C, ensure_ascii=False)
 assert not NAME.search(blob) and "{{" not in blob
 p.write_text(json.dumps(C, indent=1, ensure_ascii=False))
-print("post_compute: wordless image hooks", noword, "doubtful scripts", doubtful, "placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])
+print("post_compute: not-seen ads blanked", unseen, "wordless image hooks", noword, "doubtful scripts", doubtful, "placeholders", fixed_ph, "romanised", len(romanised), "redacted stills", red, "wpm", C["pacing"]["A"]["all"]["wpm"], C["pacing"]["B"]["all"]["wpm"])

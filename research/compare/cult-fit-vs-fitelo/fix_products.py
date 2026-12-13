@@ -17,7 +17,7 @@ card only gives a starting price (c106, the same Mumbai shoot as c105 with no pr
 The 175-ad pull (13 Dec) adds FT-c115 (1393589586024839): a customer says his fee came back as "100% cashback", a voice says
 "win up to 5 lakh", the ad text sells 10X cashback and the card gives ₹60 a day; concepts.md puts it under cashback (49 ads).
 This sets the seven ads to coaching_cashback and checks Fitelo's counts against that table. It also checks Cult.fit's 150-ad
-counts (12 Dec: franchise, renewal and Power Up static keys added in product_rules.json, before the pass keys; 13 Dec: the 30
+counts (13 Dec, 174 ads: centre_card, brand_video and sports_membership keys first in product_rules.json; 12 Dec: franchise, renewal and Power Up static keys added in product_rules.json, before the pass keys; 13 Dec: the 30
 Year End cards fall under the PLAY, ELITE and PRO keys, 13, 8 and 9 ads).
 """
 import json
@@ -38,12 +38,14 @@ want = {"coaching_cashback": 49, "body_map_review": 30, "smart_scale": 37, "plan
         "plans_per_month": 27, "plans_money_back": 7, "coaching_no_offer": 18}  # concepts.md, Products advertised (175)
 assert dict(got) == want, got
 # Cult.fit, 150 ads (12 Dec, 29 image ads and one video from its images-and-memes view; 13 Dec, 30 Year End cards from its
-# all-ads view): concepts.md, Products advertised (its table still sums to 120; the Year End cards add PLAY 13, ELITE 8, PRO 9).
+# all-ads view): concepts.md, Products advertised. 174 ads (13 Dec, later puller pass, 24 ads, videos not downloadable): 11 ads on
+# four old videos (ELITE +10 on c03, c06, c10; no pass +1 on c12), 8 Delhi-region centre cards (centre_card), the small-wins brand
+# pair (brand_video), the free-swim ad (sports_membership) and the Sweat Squad and yoga ads (no pass named); concepts.md sums to 174.
 # The franchise cards sell to investors, not members, so they get their own key and are never compared with Fitelo.
 cf = json.loads((R / "cult-fit" / "ads.json").read_text())
 got_a = Counter(d["ads"][k] for k in cf)
-want_a = {"cultpass_elite": 64, "cult_membership": 14, "cultpass_play": 34, "cultpass_pro": 11, "power_up_static": 8,
-          "renewal": 2, "franchise": 11, "centre_launch": 5, "unclear": 1}
+want_a = {"cultpass_elite": 74, "cult_membership": 17, "cultpass_play": 34, "cultpass_pro": 11, "power_up_static": 8,
+          "renewal": 2, "franchise": 11, "centre_launch": 5, "centre_card": 8, "brand_video": 2, "sports_membership": 1, "unclear": 1}
 assert dict(got_a) == want_a, got_a
 p.write_text(json.dumps(d, indent=1, ensure_ascii=False))
 print("fix_products: Fitelo", dict(got), "Cult.fit", dict(got_a))
