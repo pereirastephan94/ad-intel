@@ -4,10 +4,11 @@
 - Length, shape: 55.6 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: voiceover over captions, stock footage and photos; end card with app badges
-- Ads using it: 3, earliest start 2026-12-07, total copies 4; links:
+- Ads using it: 4, earliest start 2026-12-07, total copies 5; links:
   - https://www.facebook.com/ads/library/?id=1162492456181198
   - https://www.facebook.com/ads/library/?id=1205945098658688
   - https://www.facebook.com/ads/library/?id=990451537156020
+  - https://www.facebook.com/ads/library/?id=1388824629844067
 
 ## Script (verbatim)
 Second-pass transcript (small model), corrected by hand against the on-screen captions. Where the machine text looped or failed, the line is taken from the first-pass transcript and marked, or marked [unclear]. Doubtful words carry [?]. Names are replaced by [name].
@@ -61,6 +62,8 @@ Measured by software, not heard, so genre and track cannot be named. 12 cuts (2.
 No price or discount. End card: get a customised diet plan today, join now, app download. Button "Book now", headline "Unlock a Healthy Lifestyle Today | Fitelo", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (customer name replaced): "[name] achieved her fitness goals with Fitelo's customised diet plan / Transformation is possible with Fitelo's: 1000+ experienced coaches; Customised diet plan; 1000+ healthy recipes; Multiple cheat meals; And more! / Enroll now". The button says "Book now" while the end card says app download.
 
 Small print against the pitch: The button says book a consultation, the end card says join and download the app, and the text says "Enroll now": three different next steps. The old-style logo is the only video in this batch not on the current wordmark, and the voice says the story is a woman's ("unki") while the machine first pass mixes "he" and "she".
+
+Added ad 1388824629844067 (start 2026-12-07, 1 copy): headline "Unlock a Healthy Lifestyle Today | Fitelo", landing https://wellness.fitelo.co/weightloss-with-fitelo/; text as the others except it ends "Enroll now" and the first line names the customer (replaced by [name]); the Library page category on this ad is "Health & wellness website".
 
 ## Why it may work, and where it is weak
 May draw attention:

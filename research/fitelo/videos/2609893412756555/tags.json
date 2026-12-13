@@ -1,0 +1,30 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "offer",
+    "hook_text": "Jo maine fees meri pay ki thi Fitelo mein, I'm getting that 100% cashback return",
+    "offer": "cashback",
+    "deadline": false,
+    "angle": "price_value",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c115",
+    "product": "Weight-loss coaching, 100% cashback, from ₹60 a day",
+    "one_line": "A customer from Vadodara (lower-third, [name]) says his fees came back as 100% cashback, that he lost about 27 kg from 112 kg with no timeframe, then a ₹60 a day, this-week end card; small print says 2-3 kg in 4 weeks.",
+    "script_twin": null,
+    "offer_also": [
+      "price_from"
+    ]
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "hook",
+      "angle"
+    ],
+    "human_checked": false
+  }
+}

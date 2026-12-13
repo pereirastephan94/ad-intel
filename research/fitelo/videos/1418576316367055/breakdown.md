@@ -4,10 +4,11 @@
 - Length, shape: 46.1 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish
 - Format: customer testimonial to camera with b-roll, then a presenter offer outro
-- Ads using it: 3, earliest start 2026-10-22, total copies 5; links:
+- Ads using it: 4, earliest start 2026-10-22, total copies 6; links:
   - https://www.facebook.com/ads/library/?id=1637013901394490
   - https://www.facebook.com/ads/library/?id=1920286686070316
   - https://www.facebook.com/ads/library/?id=1130206799365682
+  - https://www.facebook.com/ads/library/?id=2324856218297679
 
 ## Script (verbatim)
 Full script. The Devanagari line at 28.9 s is romanised by me; the outro is from the first-pass transcript.
@@ -65,6 +66,8 @@ Measured by software, not heard, so genre and track cannot be named. 20 cuts (4.
 
 ## Offer and call to action
 Spoken "Book your consultation now"; button "Book now", headline "Trusted by 2 Lakh+ Indians"; landing https://wellness.fitelo.co/weightloss-with-fitelo/ (ad 1637013901394490) and /v31/ (ad 1130206799365682). Outro matches 1031452079918986 and 1061307573599046. Ad text A: "INDIA'S BIGGEST WEIGHT-LOSS OFFER IS HERE! / Get 10X CASHBACK ... / Trusted by 2 lakh+ Indians across 70+ countries! / 10X CASHBACK is available for the first 100 customers only! / Book your consultation now!" (feature list and middle lines omitted) Variant B (the /v31/ ad) opens with an alarm emoji, says "A plan built around your health, habits & lifestyle, with:" and "Fitness & movement support", and drops "Ready to start doing weight loss differently?".
+
+Added ad 2324856218297679 (start 2026-12-07, 1 copy): same headline "Trusted by 2 Lakh+ Indians", same text as 1637013901394490 (the "INDIA'S BIGGEST WEIGHT-LOSS OFFER IS HERE!" text), landing https://wellness.fitelo.co/weightloss-with-fitelo/.
 
 ## Why it may work, and where it is weak
 Works:

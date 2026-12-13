@@ -3,7 +3,7 @@
   "items": [
    [
     "Weight-loss coaching with a cashback offer or prize",
-    44
+    49
    ],
    [
     "Body Map Review at ₹199",
@@ -27,10 +27,10 @@
    ],
    [
     "Weight-loss coaching, no offer in the creative",
-    14
+    18
    ]
   ],
-  "note": "Forty-four of 166 ads sell weight-loss coaching with a cashback offer or prize, thirty the ₹199 Body Map Review, thirty-seven the smart scale (twenty-one at ₹949, six at ₹960 or ₹999 on 11 December, and the earlier ₹999 ads), and the other fifty-five sell plans from ₹1800 a month or ₹60 a day (twenty-seven), plans up to 30% off (seven), a 100% money-back guarantee (seven) or coaching with no offer in the creative (fourteen)."
+  "note": "Forty-nine of 175 ads sell weight-loss coaching with a cashback offer or prize, thirty the ₹199 Body Map Review, thirty-seven the smart scale (twenty-one at ₹949, six at ₹960 or ₹999 on 11 December, and the earlier ₹999 ads), and the other fifty-nine sell plans from ₹1800 a month or ₹60 a day (twenty-seven), plans up to 30% off (seven), a 100% money-back guarantee (seven) or coaching with no offer in the creative (eighteen)."
  },
  "series": [
   {
@@ -247,6 +247,33 @@
     "1681827516731559"
    ],
    "note": "Six customer stories end on a maroon card with the grey-haired man pointing: 'win upto ₹5,00,000/-, first 100 customers only' (three) or '₹60 /DAY' (three)."
+  },
+  {
+   "name": "Seven-December ads on videos already written up",
+   "ads": [
+    "2324856218297679",
+    "1877747689912176",
+    "4706510642950239",
+    "1132844706209975",
+    "1388824629844067"
+   ],
+   "note": "Five ads that started on 7 December reuse videos from c13, c86, c15, c107 and c94; the first four carry the 10X cashback or up-to-30% text, so the cashback offer has run on the same cuts for at least six days."
+  },
+  {
+   "name": "Testimonial, then the ₹60 a day card (c115)",
+   "ads": [
+    "1393589586024839"
+   ],
+   "note": "A customer's cheque and 27 kg story ends on the maroon card with 'India's No. 1 Weight loss plan', ₹60 a day and 'Valid for this week only', the pointing man unnamed; the ad text sells 10X cashback."
+  },
+  {
+   "name": "Businesswoman testimonial with no offer (c116)",
+   "ads": [
+    "1166338922940451",
+    "2069311676936277",
+    "1792625012435598"
+   ],
+   "note": "One lower-third customer, 84-85 kg and about 15 kg in 3 months, runs in three ads from 7, 9 and 11 December with the 'customised diet plan' text and a Book Now button, and no offer."
   }
  ],
  "contradictions": [
@@ -517,6 +544,25 @@
    "text": "A December ad shows the Fitelo app with a 'Diwali MEGA SALE 50% OFF' banner on screen next to a ₹60 a day card.",
    "ads": [
     "1681827516731559"
+   ]
+  },
+  {
+   "text": "One video names the offer three ways: the customer says '100% cashback return' over a '100 % CASHBACK OFFER' cheque (₹12,000), then 'win up to 5 lakh', while the ad text says 10X for the first 100 and the end card says ₹60 a day, valid this week only.",
+   "ads": [
+    "1393589586024839"
+   ]
+  },
+  {
+   "text": "The end card says 'India's No. 1 Weight loss plan' with no source; the site gives '2 lakh+ users', a 4.9 rating and 99.3% satisfaction but no ranking.",
+   "ads": [
+    "1393589586024839"
+   ]
+  },
+  {
+   "text": "A businesswoman's '15 kgs in 3 months' is about 5 kg a month, 1.7 to 2.5 times the 2-3 kg in 4 weeks on the small print shown throughout; another customer's 27 kg has no timeframe, about 36 to 54 weeks at that pace.",
+   "ads": [
+    "1166338922940451",
+    "1393589586024839"
    ]
   }
  ]

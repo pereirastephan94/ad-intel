@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "row": "V1",
+    "face": "customer",
+    "founder_evidence": "",
+    "hook": "number_claim",
+    "hook_text": "3 months mein bilkul apne purane kapdon mein wapis aa gayi.",
+    "offer": "none",
+    "deadline": false,
+    "angle": "outcome",
+    "language": "hinglish",
+    "production": "phone_lofi",
+    "concept_id": "FT-c116",
+    "product": "Weight-loss diet plan, no price or offer",
+    "one_line": "A businesswoman ([name], lower-third) says she fit her old clothes in 3 months, went from 84-85 kg and lost around 15 kg with home-style food and weekly dietitian support; no offer or price.",
+    "script_twin": null,
+    "offer_also": []
+  },
+  "tagging": {
+    "model": "sonnet",
+    "unsure": [
+      "production",
+      "hook",
+      "face"
+    ],
+    "human_checked": false
+  }
+}

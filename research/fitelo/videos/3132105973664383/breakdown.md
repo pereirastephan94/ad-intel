@@ -4,8 +4,9 @@
 - Length, shape: 58.5 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish (Hindi story, English outro)
 - Format: customer interview to camera with burned-in captions, photos and b-roll, prize end card
-- Ads using it: 1, earliest start 2026-12-11, total copies 1; links:
+- Ads using it: 2, earliest start 2026-12-07, total copies 2; links:
   - https://www.facebook.com/ads/library/?id=1154104250725270
+  - https://www.facebook.com/ads/library/?id=1132844706209975
 
 ## Script (verbatim)
 Second-pass text is usable for 0 to 28 s (Roman) and garbled after; 28 to 50 s is the second-pass Devanagari romanised by me and checked against the captions. 50 to 54 s is the first pass, doubtful. Name replaced by [name].
@@ -60,6 +61,8 @@ Measured by software, not heard, so genre and track cannot be named. 18 cuts (3.
 The offer is a prize of up to ₹5,00,000 for the first 100 customers (card) with Book Now; the video states no price. Button "Book now", headline "Book Now & Get upto 30% OFF", link description "Fitelo By Dietitian Mac Singh", landing https://wellness.fitelo.co/weightloss-with-fitelo/. Ad text (customer name replaced): "[name] achieved his fitness goals with Fitelo's customised diet plan  👇 /  / Transformation is possible with Fitelo's 👇 /  / ✔️ 1000+ experienced coaches / 🍱 Customised diet plan / 🍲 1000+ healthy recipes / 🍔 Multiple cheat meals / And more! 🤩 /  / Click Book Now to get diet plan details 👉"
 
 Small print against the pitch: The video carries the "2-3 kg in 4 weeks" small print while the story is 24 kg with no timeframe, and the prize line spoken at the end ("win up to 5 lakh") is on a card that adds a first-100 limit the voice omits. No cheque collage appears in this edit.
+
+Added ad 1132844706209975 (start 2026-12-07, 1 copy): same headline, text and landing as 1154104250725270 except the first text line, "[name] achieved his fitness goals with Fitelo's customised diet plan" (customer name replaced).
 
 ## Why it may work, and where it is weak
 May draw attention:

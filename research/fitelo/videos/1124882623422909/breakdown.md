@@ -4,10 +4,11 @@
 - Length, shape: 49.0 s, vertical 9:16 (720 x 1280)
 - Language: Hinglish (English opener and outro, Hindi captions)
 - Format: presenter opener, customer story over captions with b-roll, cheque collage, end card
-- Ads using it: 3, earliest start 2026-10-19, total copies 6; links:
+- Ads using it: 4, earliest start 2026-10-19, total copies 7; links:
   - https://www.facebook.com/ads/library/?id=3358973224311193
   - https://www.facebook.com/ads/library/?id=2973283006377132
   - https://www.facebook.com/ads/library/?id=1899386748086564
+  - https://www.facebook.com/ads/library/?id=1877747689912176
 
 ## Script (verbatim)
 The machine heard speech only at 0-3 s and 30-48 s. From 3 s to 30 s the picture shows a man in a light shirt and a dark shirt with Hinglish captions, but the software found no speech there (it measured a music or sound bed at the same level as the voice, gaps at -17.2 dB against speech at -18.2 dB). The captions below are what is on screen; I have not assigned them to a heard voice. The machine second pass produced only noise for this file and was discarded.
@@ -56,6 +57,8 @@ Measured by software, not heard, so genre and track cannot be named. 16 cuts (3.
 Spoken: "lose weight and win 10 times cashback", first 100 customers, "book your consultation now". Button "Book now", headline "Trusted by 2 Lakh+ Indians", link description "Fitelo By Dietitian Mac Singh", landing https://wellness.fitelo.co/v31/. Ad text (both ads): "INDIA’S BIGGEST WEIGHT-LOSS OFFER IS HERE! / Get 10X CASHBACK when you start your personalised weight-loss journey with Fitelo! / Because weight loss isn’t just about following a diet. / It’s about having the right plan for your health, habits & lifestyle. / With Fitelo, you get: Personalised weight-loss plan; 1-on-1 dietitian guidance; Expert coaching & support; Movement, yoga & fitness support; Progress tracking through the Fitelo app / Trusted by 2 lakh+ Indians across 70+ countries! / 10X CASHBACK is available for the first 100 customers only! / Ready to start doing weight loss differently? / Book your consultation now!". Voice, text and card agree on 10X cashback and the first 100.
 
 Small print against the pitch: Sections agree. Same intro and outro words as 2158128178114203 (c05) with a different customer: script twin. The small print says 2-3 kg in 4 weeks while the customer claims 23 kg, and the video never says how long it took.
+
+Added ad 1877747689912176 (start 2026-12-07, 1 copy): headline "Trusted by 2 Lakh+ Indians", same text as 2973283006377132, landing https://wellness.fitelo.co/weightloss-with-fitelo/.
 
 ## Why it may work, and where it is weak
 May draw attention:
