@@ -1,32 +1,28 @@
 {
   "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
+    "row": "V1",
+    "face": "presenter",
     "hook": "callout",
-    "hook_text": "Consistency is just small wins on repeat.",
+    "hook_text": "Here at Cult, we are really big on the small wins.",
     "offer": "none",
-    "deadline": false,
     "angle": "identity",
     "language": "english",
-    "production": "unclear",
+    "production": "high_film",
     "product": "Cult brand, no pass or price",
-    "one_line": "Ad text only: a brand line about small wins and Cult cheering you on, bought as reach and frequency; video not seen.",
+    "one_line": "A man in a gym says Cult is big on the small wins, a short office cutaway, then a trophy end card saying proud sponsor of small wins and download the app; the button says Sign up.",
     "concept_id": "CF-c38",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
   },
   "tagging": {
     "model": "sonnet",
     "unsure": [
       "row",
       "face",
-      "production",
-      "concept_id",
       "hook",
-      "angle"
+      "production"
     ],
     "human_checked": false
   }

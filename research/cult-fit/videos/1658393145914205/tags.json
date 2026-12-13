@@ -1,32 +1,28 @@
 {
   "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
-    "hook": "offer",
-    "hook_text": "Try Swimming for FREE",
+    "row": "V2",
+    "face": "actor_model",
+    "hook": "visual_only",
+    "hook_text": "cult.fit",
     "offer": "free",
-    "deadline": false,
     "angle": "feature",
     "language": "english",
-    "production": "unclear",
-    "product": "Sports membership: swimming, badminton, table tennis",
-    "one_line": "Ad text only: a free swim headline over unlimited access to swimming, badminton and table tennis, with an install button; video not seen.",
+    "production": "high_film",
+    "product": "cultpass PLAY, swimming and sports membership",
+    "one_line": "A silent pool montage with a heated-pools card and a Buy now end card; the headline offers a free swim try and the text adds badminton and table tennis, which the video does not show.",
     "concept_id": "CF-c39",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
   },
   "tagging": {
     "model": "sonnet",
     "unsure": [
       "row",
       "face",
-      "production",
-      "concept_id",
-      "hook",
-      "angle"
+      "angle",
+      "offer"
     ],
     "human_checked": false
   }

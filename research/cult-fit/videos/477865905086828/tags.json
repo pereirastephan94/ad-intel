@@ -1,32 +1,27 @@
 {
   "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
-    "hook": "callout",
-    "hook_text": "Join the Sweat Squad",
-    "offer": "none",
-    "deadline": false,
+    "row": "V2",
+    "face": "actor_model",
+    "hook": "visual_only",
+    "hook_text": "Push your fitness limits with like-minded people.",
+    "offer": "free",
     "angle": "identity",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult app, group workouts (inferred)",
-    "one_line": "Headline only: an invitation to join the Sweat Squad with an install button; no body text and video not seen.",
+    "production": "high_film",
+    "product": "Cult group classes, free first class",
+    "one_line": "Six silent seconds of people in a dark class room, then a card saying push your fitness limits with like-minded people and book a free class now; the button says Install now.",
     "concept_id": "CF-c40",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
   },
   "tagging": {
     "model": "sonnet",
     "unsure": [
       "row",
       "face",
-      "production",
-      "concept_id",
-      "hook",
-      "angle"
+      "production"
     ],
     "human_checked": false
   }

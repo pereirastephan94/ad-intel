@@ -1,32 +1,26 @@
 {
   "tags": {
-    "row": "unclear",
-    "face": "unclear",
+    "row": "V2",
+    "face": "presenter",
     "founder_evidence": "",
     "hook": "callout",
-    "hook_text": "Your fitness upgrade is here!",
+    "hook_text": "Hey, I'm at the cult gym in Ghaziabad, and if you think all gyms are same same, take a look at this.",
     "offer": "none",
     "deadline": false,
     "angle": "quality_design",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult Indirapuram - Hybrid, centre promo, no pass or price",
-    "one_line": "Ad text only: a Ghaziabad centre (Cult Indirapuram - Hybrid) is called a state-of-the-art fitness destination and a sign-up gets a call back; video not seen.",
-    "concept_id": "CF-c42",
-    "script_twin": null,
-    "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "production": "phone_lofi",
+    "product": "Cult centre card, Ghaziabad, no price",
+    "one_line": "A presenter's selfie opener names Ghaziabad, then gym and class b-roll and a \"Best Offer\" end card with no figure; ad text says to sign up for a call, button says Download.",
+    "concept_id": "CF-c43",
+    "script_twin": "1408678058007591",
+    "offer_also": []
   },
   "tagging": {
     "model": "sonnet",
     "unsure": [
       "row",
-      "face",
-      "production",
-      "concept_id",
-      "hook",
-      "angle"
+      "hook"
     ],
     "human_checked": false
   }

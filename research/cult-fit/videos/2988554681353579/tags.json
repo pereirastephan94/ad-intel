@@ -1,32 +1,28 @@
 {
   "tags": {
-    "row": "unclear",
-    "face": "unclear",
-    "founder_evidence": "",
+    "row": "V2",
+    "face": "actor_model",
     "hook": "story_open",
-    "hook_text": "From beats to breathing",
-    "offer": "none",
-    "deadline": false,
-    "angle": "outcome",
+    "hook_text": "Dancing is where I always find myself.",
+    "offer": "free",
+    "angle": "identity",
     "language": "english",
-    "production": "unclear",
-    "product": "Cult yoga and group classes, no price",
-    "one_line": "Ad text only: yoga classes are sold as calm mind and strong body with a push to try a group class; video not seen.",
+    "production": "phone_lofi",
+    "product": "Cult yoga and group classes, free sessions in Pune",
+    "one_line": "A first-person voiceover over a home dance clip and a yoga class, ending on a spoken invitation to book free sessions at Cult in Pune; the button says Learn more.",
     "concept_id": "CF-c41",
-    "script_twin": null,
+    "founder_evidence": "",
+    "deadline": false,
     "offer_also": [],
-    "ad_text_missing": false,
-    "video_not_seen": true
+    "script_twin": null
   },
   "tagging": {
     "model": "sonnet",
     "unsure": [
       "row",
       "face",
-      "production",
-      "concept_id",
-      "hook",
-      "angle"
+      "angle",
+      "offer"
     ],
     "human_checked": false
   }

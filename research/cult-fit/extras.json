@@ -205,18 +205,30 @@
       "note": "The four PRO ads at ₹670 carry \"Power Up Sale\" text over a card that reads YEAR END SALE."
     },
     {
-      "name": "Centre cards, Delhi region (c42)",
+      "name": "Centre cards, Delhi region, Noida cut (c42)",
       "ads": [
-        "1138270535586234",
         "29334490719526262",
         "1774299601367670",
-        "29252107371107986",
+        "29252107371107986"
+      ],
+      "note": "Three Noida ads started 26 November share one selfie-and-b-roll edit (\"Hey guys, I'm at the cult gym in Noida\"); the button is \"Download\" to the app link, the end card says \"Visit the centers for Best Offer\" with no figure, and the stills differ only by encoding."
+    },
+    {
+      "name": "Centre cards, Delhi region, Ghaziabad and Gurugram cut (c43)",
+      "ads": [
         "1468533175224902",
         "2191513174778754",
         "2124059788316707",
+        "1138270535586234"
+      ],
+      "note": "Three Ghaziabad ads and the Gurugram ad share one script and b-roll after about 6 s; only the opening take and the place named differ (the Gurugram opening is a different shot). Two of the Ghaziabad videos have identical stills. Same \"Download\" button and \"Best Offer\" end card."
+    },
+    {
+      "name": "Centre cards, Delhi region, Faridabad cut (c44)",
+      "ads": [
         "1889192198934268"
       ],
-      "note": "Eight single videos started 26 November, each headed \"<place>'s Top Fitness Spot!\" over the same text with a different centre (Gurugram 1, Noida 3, Ghaziabad 3, Faridabad 1); the button is \"Download\" to the app link and the video was not seen."
+      "note": "The Faridabad ad uses the same b-roll but opens \"If you live in Faridabad and your workouts are starting to feel a little same\", so it is its own concept."
     },
     {
       "name": "First tracked brand ad (c38)",
