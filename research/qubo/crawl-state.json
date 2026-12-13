@@ -216,6 +216,9 @@
   },
   {
    "q": "you"
+  },
+  {
+   "q": "your"
   }
  ],
  "total": 110,
@@ -383,12 +386,32 @@
   "2026-12-13T00:45:27.346Z PAUSED: 90 unique ads of ~110",
   "2026-12-13T04:00:59.359Z view {\"q\":\"you\"} -> 0 ads (window total 0), 0 new, 90 unique of ~110",
   "2026-12-13T04:00:59.362Z stopping after 1 view(s) as asked",
-  "2026-12-13T04:00:59.363Z PAUSED: 90 unique ads of ~110"
+  "2026-12-13T04:00:59.363Z PAUSED: 90 unique ads of ~110",
+  "2026-12-13T07:28:27.327Z   video 993904206772678 ok (76.4s, 16 stills)",
+  "2026-12-13T07:28:36.871Z   video 1520963059639803 ok (54.1s, 16 stills)",
+  "2026-12-13T07:29:19.802Z   video 1516501400031251 ok (64.1s, 16 stills)",
+  "2026-12-13T07:29:19.802Z view {\"q\":\"your\"} -> 30 ads (window total 67), 5 new, 95 unique of ~110",
+  "2026-12-13T07:29:19.805Z stopping after 1 view(s) as asked",
+  "2026-12-13T07:29:19.805Z PAUSED: 95 unique ads of ~110"
  ],
  "keywordsQueued": true,
  "queue": [
   {
-   "q": "your"
+   "q": "your",
+   "media": "video"
+  },
+  {
+   "q": "your",
+   "media": "meme"
+  },
+  {
+   "q": "your",
+   "media": "image"
+  },
+  {
+   "q": "your",
+   "sort": "relevancy_monthly_grouped",
+   "dir": "desc"
   },
   {
    "q": "the"

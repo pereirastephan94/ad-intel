@@ -1,0 +1,192 @@
+{
+ "asset": "1520963059639803",
+ "first_seen_in": "1105424265876410",
+ "duration_s": 54.1,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 6,
+   "why": "scene change"
+  },
+  {
+   "t": 7.9,
+   "why": "scene change"
+  },
+  {
+   "t": 11.7,
+   "why": "scene change"
+  },
+  {
+   "t": 17.7,
+   "why": "scene change"
+  },
+  {
+   "t": 22.8,
+   "why": "scene change"
+  },
+  {
+   "t": 26.9,
+   "why": "scene change"
+  },
+  {
+   "t": 30.8,
+   "why": "scene change"
+  },
+  {
+   "t": 34.7,
+   "why": "scene change"
+  },
+  {
+   "t": 41.7,
+   "why": "scene change"
+  },
+  {
+   "t": 45.3,
+   "why": "scene change"
+  },
+  {
+   "t": 53.8,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "Most of us have at least one of these heaters at home, right? For him, there are three very big problems. You bookleave him that his new Sunny Room Series heaters can solve all three problems. Let's test it. Test one is a heating performance. Sunny uses the TTC ceramic heating and starts blowing hot air in just 2 seconds. And in test, it took these many minutes. Test number two. Can I control the heater without leaving my sofa? Sunny 2000WJ comes with an app and voice control and Sunny 1200W comes with this remote. But what happened to the electricity bill? We have run a regular blower and Sunny for over an hour. Tested with a smart plug. You can see the results. Sunny used approximately 30% less electricity in our tests. Sunny 2000WJ has been a smart presence and if you forget to switch off your heater before leaving home, you will get a reminder. Now tell me, are you switching to smart heaters this winter or are you sticking with these?",
+  "segments": [
+   {
+    "start": 0,
+    "end": 2.6,
+    "text": "Most of us have at least one of these heaters at home, right?"
+   },
+   {
+    "start": 2.6,
+    "end": 4.4,
+    "text": "For him, there are three very big problems."
+   },
+   {
+    "start": 4.4,
+    "end": 9,
+    "text": "You bookleave him that his new Sunny Room Series heaters can solve all three problems."
+   },
+   {
+    "start": 9,
+    "end": 9.8,
+    "text": "Let's test it."
+   },
+   {
+    "start": 9.8,
+    "end": 11,
+    "text": "Test one is a heating performance."
+   },
+   {
+    "start": 11,
+    "end": 13.2,
+    "text": "Sunny uses the TTC ceramic heating"
+   },
+   {
+    "start": 13.2,
+    "end": 15.3,
+    "text": "and starts blowing hot air in just 2 seconds."
+   },
+   {
+    "start": 15.3,
+    "end": 17.5,
+    "text": "And in test, it took these many minutes."
+   },
+   {
+    "start": 17.5,
+    "end": 18.4,
+    "text": "Test number two."
+   },
+   {
+    "start": 18.4,
+    "end": 20.9,
+    "text": "Can I control the heater without leaving my sofa?"
+   },
+   {
+    "start": 20.9,
+    "end": 24.1,
+    "text": "Sunny 2000WJ comes with an app and voice control"
+   },
+   {
+    "start": 24.1,
+    "end": 26.7,
+    "text": "and Sunny 1200W comes with this remote."
+   },
+   {
+    "start": 26.7,
+    "end": 28.5,
+    "text": "But what happened to the electricity bill?"
+   },
+   {
+    "start": 28.6,
+    "end": 32,
+    "text": "We have run a regular blower and Sunny for over an hour."
+   },
+   {
+    "start": 32,
+    "end": 33.6,
+    "text": "Tested with a smart plug."
+   },
+   {
+    "start": 33.6,
+    "end": 34.6,
+    "text": "You can see the results."
+   },
+   {
+    "start": 34.6,
+    "end": 39,
+    "text": "Sunny used approximately 30% less electricity in our tests."
+   },
+   {
+    "start": 39,
+    "end": 41.1,
+    "text": "Sunny 2000WJ has been a smart presence"
+   },
+   {
+    "start": 41.1,
+    "end": 43.9,
+    "text": "and if you forget to switch off your heater before leaving home,"
+   },
+   {
+    "start": 43.9,
+    "end": 45.2,
+    "text": "you will get a reminder."
+   },
+   {
+    "start": 45.2,
+    "end": 46,
+    "text": "Now tell me,"
+   },
+   {
+    "start": 46,
+    "end": 48.3,
+    "text": "are you switching to smart heaters this winter"
+   },
+   {
+    "start": 48.3,
+    "end": 50.8,
+    "text": "or are you sticking with these?"
+   }
+  ]
+ }
+}

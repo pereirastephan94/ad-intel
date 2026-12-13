@@ -1,0 +1,302 @@
+{
+ "asset": "993904206772678",
+ "first_seen_in": "2998857733801526",
+ "duration_s": 76.4,
+ "stills": [
+  {
+   "t": 0,
+   "why": "opening"
+  },
+  {
+   "t": 0.5,
+   "why": "opening"
+  },
+  {
+   "t": 1,
+   "why": "opening"
+  },
+  {
+   "t": 2,
+   "why": "opening"
+  },
+  {
+   "t": 3,
+   "why": "opening"
+  },
+  {
+   "t": 3.5,
+   "why": "scene change"
+  },
+  {
+   "t": 6.8,
+   "why": "scene change"
+  },
+  {
+   "t": 15.1,
+   "why": "scene change"
+  },
+  {
+   "t": 26.6,
+   "why": "scene change"
+  },
+  {
+   "t": 33.3,
+   "why": "scene change"
+  },
+  {
+   "t": 42.9,
+   "why": "scene change"
+  },
+  {
+   "t": 50,
+   "why": "scene change"
+  },
+  {
+   "t": 53.9,
+   "why": "scene change"
+  },
+  {
+   "t": 58.1,
+   "why": "scene change"
+  },
+  {
+   "t": 64,
+   "why": "scene change"
+  },
+  {
+   "t": 76.1,
+   "why": "last frame"
+  }
+ ],
+ "transcript": {
+  "language": "hi",
+  "text": "3 Reasons Not to Buy A Cubos Sunny Heater 3 Reason Number 1 آپ کو Room Heater نہیں Tandoor Chaiye Room میں وہ Tapti Gharmi Stuffy Band Kamrai Wally جو Feeling ھو Teeh Bho Ni Aayi Ghi Taptak Kozi Kya Sa Lakh Gha Gha Aarai Tho Da Gala Sookhe Tho Da Skin Dry Ho Sae Mitho Maza hai Aur یہ Roar Deater Aur یہ Blow Ar Yaap Kho Full Essar Experience Dithin But Cubos Ani Ki PTC Sera Mek Heating Technology Gives You A Comfortable Wond Without Any Harsh Or Stuffy Feeling That's Not Interesting At All Reason Number 2 آپ کو Bijali Ka Bill Nhi Shokhe Chaiye Shok Heater Chalane Ka Sli Maza Tho Man Thain Mai Ata Hai Jabil Electricity Bill Deak Ke Aap Ke PTC Na Chut Jai PTC Na Thre Na But Cubos Ani Tho Aap To 30% Electricity Saif Karta Hai Matlab Room Be Gharam Aur Bill Be Kamm That's Not Fair Bahi Te Nai PTC Maza Kya Abhani Ban Naai Kya Aur Upar Sae Ye Six Ampere Plag Ghar Ke Kisee B Socket Mala Gha Ata Hai Matlab Koi Straugal Ne Gharnaa Reason Number 3 Rakh Kobar Bar Kambal Sae Bahar Nekal Ke Niend Mee Heater Aur On Off Karnaka Aalagi Maza Hai Abheater Chalau To 15 Minutes Gharmi Aur Heater Ban Karu To 15 Minutes Gharnaa But Cubos Ani Mee Heasi Ke Tara Temperature Coz Set Karu Aur Aram Sae Soja Ke Aap Bekar Chaiye Aur It Ni Aram Sae Niend Kisko Chaiye Bahi Tho Da Sae Disturbance To Banda Hai If This Is Your Lifestyle Then Don't Buy A Cubos Ani Heater At All But If You Think Differently Then You Know What To Do",
+  "segments": [
+   {
+    "start": 0,
+    "end": 3.4,
+    "text": "3 Reasons Not to Buy A Cubos Sunny Heater"
+   },
+   {
+    "start": 3.5,
+    "end": 4.5,
+    "text": "3 Reason Number 1"
+   },
+   {
+    "start": 4.5,
+    "end": 6.8,
+    "text": "آپ کو Room Heater نہیں Tandoor Chaiye"
+   },
+   {
+    "start": 6.8,
+    "end": 8.2,
+    "text": "Room میں وہ Tapti Gharmi"
+   },
+   {
+    "start": 8.2,
+    "end": 9.4,
+    "text": "Stuffy Band Kamrai Wally"
+   },
+   {
+    "start": 9.4,
+    "end": 11.3,
+    "text": "جو Feeling ھو Teeh Bho Ni Aayi Ghi Taptak Kozi"
+   },
+   {
+    "start": 11.3,
+    "end": 12,
+    "text": "Kya Sa Lakh Gha Gha"
+   },
+   {
+    "start": 12,
+    "end": 14.2,
+    "text": "Aarai Tho Da Gala Sookhe Tho Da Skin Dry Ho"
+   },
+   {
+    "start": 14.2,
+    "end": 15.1,
+    "text": "Sae Mitho Maza hai"
+   },
+   {
+    "start": 15.1,
+    "end": 16.8,
+    "text": "Aur یہ Roar Deater Aur یہ Blow Ar"
+   },
+   {
+    "start": 16.8,
+    "end": 18.6,
+    "text": "Yaap Kho Full Essar Experience Dithin"
+   },
+   {
+    "start": 18.6,
+    "end": 21.6,
+    "text": "But Cubos Ani Ki PTC Sera Mek Heating Technology"
+   },
+   {
+    "start": 21.6,
+    "end": 23,
+    "text": "Gives You A Comfortable Wond"
+   },
+   {
+    "start": 23,
+    "end": 24.9,
+    "text": "Without Any Harsh Or Stuffy Feeling"
+   },
+   {
+    "start": 24.9,
+    "end": 26.5,
+    "text": "That's Not Interesting At All"
+   },
+   {
+    "start": 26.5,
+    "end": 27.5,
+    "text": "Reason Number 2"
+   },
+   {
+    "start": 27.5,
+    "end": 29.1,
+    "text": "آپ کو Bijali Ka Bill Nhi"
+   },
+   {
+    "start": 29.2,
+    "end": 30.7,
+    "text": "Shokhe Chaiye Shok"
+   },
+   {
+    "start": 30.7,
+    "end": 33,
+    "text": "Heater Chalane Ka Sli Maza Tho Man Thain Mai"
+   },
+   {
+    "start": 33,
+    "end": 33.5,
+    "text": "Ata Hai"
+   },
+   {
+    "start": 33.5,
+    "end": 36.2,
+    "text": "Jabil Electricity Bill Deak Ke Aap Ke PTC Na Chut Jai"
+   },
+   {
+    "start": 36.2,
+    "end": 37.3,
+    "text": "PTC Na Thre Na"
+   },
+   {
+    "start": 37.3,
+    "end": 40.2,
+    "text": "But Cubos Ani Tho Aap To 30% Electricity Saif Karta Hai"
+   },
+   {
+    "start": 40.2,
+    "end": 41.5,
+    "text": "Matlab Room Be Gharam Aur"
+   },
+   {
+    "start": 41.5,
+    "end": 42.9,
+    "text": "Bill Be Kamm That's Not Fair"
+   },
+   {
+    "start": 42.9,
+    "end": 45.4,
+    "text": "Bahi Te Nai PTC Maza Kya Abhani Ban Naai Kya"
+   },
+   {
+    "start": 45.4,
+    "end": 47,
+    "text": "Aur Upar Sae Ye Six Ampere Plag"
+   },
+   {
+    "start": 47,
+    "end": 48.7,
+    "text": "Ghar Ke Kisee B Socket Mala Gha Ata Hai"
+   },
+   {
+    "start": 48.7,
+    "end": 50,
+    "text": "Matlab Koi Straugal Ne Gharnaa"
+   },
+   {
+    "start": 50,
+    "end": 51,
+    "text": "Reason Number 3"
+   },
+   {
+    "start": 51,
+    "end": 53.2,
+    "text": "Rakh Kobar Bar Kambal Sae Bahar Nekal Ke"
+   },
+   {
+    "start": 53.2,
+    "end": 55.2,
+    "text": "Niend Mee Heater Aur On Off Karnaka"
+   },
+   {
+    "start": 55.2,
+    "end": 56,
+    "text": "Aalagi Maza Hai"
+   },
+   {
+    "start": 56,
+    "end": 58,
+    "text": "Abheater Chalau To 15 Minutes Gharmi"
+   },
+   {
+    "start": 58,
+    "end": 60.1,
+    "text": "Aur Heater Ban Karu To 15 Minutes Gharnaa"
+   },
+   {
+    "start": 60.1,
+    "end": 62.5,
+    "text": "But Cubos Ani Mee Heasi Ke Tara Temperature"
+   },
+   {
+    "start": 62.5,
+    "end": 63.1,
+    "text": "Coz Set Karu"
+   },
+   {
+    "start": 63.1,
+    "end": 64,
+    "text": "Aur Aram Sae Soja"
+   },
+   {
+    "start": 64,
+    "end": 65.1,
+    "text": "Ke Aap Bekar Chaiye"
+   },
+   {
+    "start": 65.1,
+    "end": 67.1,
+    "text": "Aur It Ni Aram Sae Niend Kisko Chaiye Bahi"
+   },
+   {
+    "start": 67.1,
+    "end": 68.9,
+    "text": "Tho Da Sae Disturbance To Banda Hai"
+   },
+   {
+    "start": 68.9,
+    "end": 70.5,
+    "text": "If This Is Your Lifestyle"
+   },
+   {
+    "start": 70.5,
+    "end": 73.3,
+    "text": "Then Don't Buy A Cubos Ani Heater At All"
+   },
+   {
+    "start": 73.3,
+    "end": 74.9,
+    "text": "But If You Think Differently"
+   },
+   {
+    "start": 74.9,
+    "end": 76.3,
+    "text": "Then You Know What To Do"
+   }
+  ]
+ }
+}
